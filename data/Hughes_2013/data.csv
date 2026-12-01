@@ -1,6 +1,6 @@
 taxon_name,taxon_rank,entity_type,rank_scored_from,commonness_qualifier,population_region,form,entity_measured,trait,in_traits.yml,trait_value_raw,trait_value,trait_value_clean,value_type,unit,source_section,pdf_page,printed_page,notes,source_id,value,trait_scoring_method
-Lijndenia,,species,,,,,,inflorescence_type,x,cyme,cyme,cyme,mode,,"Description, p.270",8,270,,Hughes_2013,cyme,inferred_from_species
-Lijndenia,,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.270",8,270,,Hughes_2013,shrub,inferred_from_species
+Lijndenia,genus,species,,,,,,inflorescence_type,x,cyme,cyme,cyme,mode,,"Description, p.270",8,270,,Hughes_2013,cyme,inferred_from_genus
+Lijndenia,genus,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.270",8,270,,Hughes_2013,shrub,inferred_from_genus
 Lijndenia laurina,species,species,family,,,,,flower_anther_dehiscence,x,dehiscing through slits,short_apical_slits,short_apical_slits,mode,,"Family description, p.269",7,269,Copied from the Memecylaceae description.,Hughes_2013,short_apical_slits,inferred_from_family
 Lijndenia laurina,species,species,,,,,petals,flower_colour,x,white,white_cream,white_cream,mode,,"Description, p.271",9,271,,Hughes_2013,white_cream,inferred_from_species
 Lijndenia laurina,species,species,,,,,,fruit_colour,x,black,black,black,mode,,"Description, p.271",9,271,,Hughes_2013,black,inferred_from_species
@@ -10,13 +10,13 @@ Lijndenia laurina,species,species,,,,,,leaf_apex_shape,x,acuminate,acuminate,acu
 Lijndenia laurina,species,species,family,,,,,leaf_phyllotaxis,x,opposite,opposite,opposite,mode,,"Family description, p.269",7,269,Copied from the Memecylaceae description.,Hughes_2013,opposite,inferred_from_family
 Lijndenia laurina,species,species,,,,,,leaf_shape,x,elliptic | lanceolate,elliptical lanceolate,elliptical lanceolate,mode,,"Description, p.271",9,271,,Hughes_2013,elliptical lanceolate,inferred_from_species
 Lijndenia laurina,species,species,,,,,,plant_growth_form,x,Tree,tree,tree,mode,,"Description, p.271",9,271,,Hughes_2013,tree,inferred_from_species
-Memecylaceae,,species,,,,,,flower_anther_dehiscence,x,dehiscing through slits,short_apical_slits,short_apical_slits,mode,,"Description, p.269",7,269,,Hughes_2013,short_apical_slits,inferred_from_species
-Memecylaceae,,species,,,,,,fruit_type,x,berry,berry,berry,mode,,"Description, p.269",7,269,,Hughes_2013,berry,inferred_from_species
-Memecylaceae,,species,,,,,,inflorescence_type,x,cyme | umbellate,cyme umbel,cyme umbel,mode,,"Description, p.269",7,269,,Hughes_2013,cyme umbel,inferred_from_species
-Memecylaceae,,species,,,,,,leaf_phyllotaxis,x,opposite,opposite,opposite,mode,,"Description, p.269",7,269,,Hughes_2013,opposite,inferred_from_species
-Memecylaceae,,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.269",7,269,,Hughes_2013,shrub,inferred_from_species
-Memecylon,,species,,,,,,inflorescence_type,x,cyme | umbellate,cyme umbel,cyme umbel,mode,,"Description, p.273",11,273,,Hughes_2013,cyme umbel,inferred_from_species
-Memecylon,,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.273",11,273,,Hughes_2013,shrub,inferred_from_species
+Memecylaceae,family,species,,,,,,flower_anther_dehiscence,x,dehiscing through slits,short_apical_slits,short_apical_slits,mode,,"Description, p.269",7,269,,Hughes_2013,short_apical_slits,inferred_from_family
+Memecylaceae,family,species,,,,,,fruit_type,x,berry,berry,berry,mode,,"Description, p.269",7,269,,Hughes_2013,berry,inferred_from_family
+Memecylaceae,family,species,,,,,,inflorescence_type,x,cyme | umbellate,cyme umbel,cyme umbel,mode,,"Description, p.269",7,269,,Hughes_2013,cyme umbel,inferred_from_family
+Memecylaceae,family,species,,,,,,leaf_phyllotaxis,x,opposite,opposite,opposite,mode,,"Description, p.269",7,269,,Hughes_2013,opposite,inferred_from_family
+Memecylaceae,family,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.269",7,269,,Hughes_2013,shrub,inferred_from_family
+Memecylon,genus,species,,,,,,inflorescence_type,x,cyme | umbellate,cyme umbel,cyme umbel,mode,,"Description, p.273",11,273,,Hughes_2013,cyme umbel,inferred_from_genus
+Memecylon,genus,species,,,,,,plant_growth_form,x,Shrub,shrub,shrub,mode,,"Description, p.273",11,273,,Hughes_2013,shrub,inferred_from_genus
 Memecylon acuminatissimum,species,species,family,,,,,flower_anther_dehiscence,x,dehiscing through slits,short_apical_slits,short_apical_slits,mode,,"Family description, p.269",7,269,Copied from the Memecylaceae description.,Hughes_2013,short_apical_slits,inferred_from_family
 Memecylon acuminatissimum,species,species,,,,,petals,flower_colour,x,white,white_cream,white_cream,mode,,"Description, p.280",18,280,,Hughes_2013,white_cream,inferred_from_species
 Memecylon acuminatissimum,species,species,,,,,,fruit_type,x,berry,berry,berry,mode,,"Description, p.280",18,280,,Hughes_2013,berry,inferred_from_species
