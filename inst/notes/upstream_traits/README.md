@@ -11,13 +11,14 @@ the file in. Never edit `config/traits.yml` here.
 | File | Edited by | Purpose |
 |---|---|---|
 | `decisions.csv` | hand | One row per organ + character: what to do with it. |
-| `make_report.R` | hand (rarely) | Pools the unmapped terms, joins decisions, writes the two outputs. |
+| `make_report.R` | hand (rarely) | Pools the unmapped terms, joins decisions, writes the three outputs. |
 | `unmapped_pooled.csv` | script | Every pooled organ + character with counts, example and decision. |
 | `requests.md` | script | The page sent to APD colleagues. |
+| `requests.csv` | script | The same requests, one row per proposed trait, for filtering in R. |
 | `README.md` | hand | This file. |
 
-Never edit `unmapped_pooled.csv` or `requests.md` by hand. The script
-overwrites them.
+Never edit `unmapped_pooled.csv`, `requests.md` or `requests.csv` by hand.
+The script overwrites them.
 
 ## Regenerate
 
@@ -33,48 +34,56 @@ Inputs:
   (`flora_unmapped_summary()`).
 - `data/*/raw/trait_data.csv`, for the families in each dataset.
 - `decisions.csv`.
-- `config/traits.yml`, to check that each `template_trait` exists.
+- `config/traits.yml`, to check each `template_trait` and to show its type,
+  units, levels and definition.
 - `config/traits.yml` on the austraits.build `develop` branch, to spot
   proposals that now exist upstream. If the download fails, the script warns
   and uses the local file. `requests.md` states which list it used.
 
-The script prints how many traits are requested and deferred, and the top 15
-undecided pairs by taxa.
+The script prints how many traits are requested, how many `existing` pairs
+are still unmapped (skill fixes), and the top 15 undecided pairs by taxa,
+then the same 15 pairs as stub rows to paste into `decisions.csv`.
+
+## What colleagues see
+
+`requests.md` ranks the requests so the APD maintainer can start with the
+cheapest, largest gains:
+
+1. **Clones**: `propose`, tier `easy`, with a `template_trait`. Grouped by
+   template, largest group first, so one group is one edit pattern. The
+   type column comes from the template in `traits.yml`, not from
+   `proposed_type`.
+2. **New traits with simple levels**: `propose`, tier `easy`, no template.
+3. **Not requested yet**: tiers `medium` and `hard`, listed for information.
+
+A summary table and the five largest clones ("quick wins") come first. Flora
+wording, datasets and template definitions sit in a collapsed "Evidence"
+section. Once any row has `status = sent`, unsent requests are marked
+**new**.
 
 ## Update cycle
 
-Run this after each wave of new flora datasets.
+Run this after each wave of new flora datasets has merged, on a branch from
+`origin/main`. Do not run it on a family branch: parallel branches would
+conflict on the generated files.
 
 1. Run the script.
-2. Read the undecided pairs it prints. For the full list, filter
-   `unmapped_pooled.csv` for a blank `decision`, sorted by `n_taxa`.
-3. Add a row to `decisions.csv` for each pair worth a decision (see below).
-4. Run the script again. Fix any error it stops on.
-5. Commit `decisions.csv`, `unmapped_pooled.csv` and `requests.md` together.
-6. Send colleagues a permalink to `requests.md` at that commit. On GitHub,
+2. Paste the stub rows it prints into `decisions.csv` and fill them in (see
+   below). For the full list, filter `unmapped_pooled.csv` for a blank
+   `decision`, sorted by `n_taxa`.
+3. Run the script again. Fix any error it stops on.
+4. Commit the whole folder together and open a PR.
+5. After the merge, send colleagues a permalink to `requests.md`. On GitHub,
    press `y` on the file page to get it.
-7. In `decisions.csv`, set `status = sent` and `sent_date` (YYYY-MM-DD) on
+6. In `decisions.csv`, set `status = sent` and `sent_date` (YYYY-MM-DD) on
    the rows you sent. Commit.
-8. When upstream adds a trait, set `status = accepted`. Copy the new
-   `config/traits.yml` in and map the trait in the extraction skill. If
+7. When upstream adds a trait, the page lists it under "Already in the APD".
+   Set `status = accepted`, copy the new `config/traits.yml` in, and map the
+   trait (skill section "Rerunning processed datasets for a new trait"). If
    upstream declines, set `status = rejected`.
 
 You do not need to decide every pair. Most of the tail has few taxa. Decide
 the top of the list and leave the rest blank.
-
-To list undecided pairs as stub rows to paste into `decisions.csv`:
-
-```r
-library(dplyr)
-library(readr)
-
-read_csv("inst/notes/upstream_traits/unmapped_pooled.csv",
-         col_types = cols(.default = "c")) |>
-  dplyr::filter(is.na(decision)) |>
-  mutate(n_taxa = as.integer(n_taxa)) |>
-  slice_max(n_taxa, n = 20) |>
-  select(organ, character, n_taxa, n_datasets, example_text)
-```
 
 ## `decisions.csv` columns
 
@@ -89,7 +98,7 @@ as in `unmapped_pooled.csv`. Each key appears once.
 | `tier` | `easy`, `medium`, `hard` | Required for `propose`; blank otherwise. |
 | `template_trait` | APD trait name | Must exist in `config/traits.yml`. For `existing`, the trait it maps to. For `propose`, the trait the proposal copies. |
 | `proposed_name` | new trait name | Required for `propose`. Rows with the same name merge into one request. |
-| `proposed_type` | e.g. `numeric (mm)`, `categorical (glabrous / hairy)` | Free text shown in the request. |
+| `proposed_type` | e.g. `numeric (mm)`, `categorical (glabrous / hairy)` | Free text. Shown for proposals without a template; with a template, its first word must match the template's type. |
 | `status` | blank, `draft`, `sent`, `accepted`, `rejected` | `accepted` and `rejected` rows leave the request. |
 | `sent_date` | YYYY-MM-DD | When the request was sent. |
 | `notes` | text | Shown in the request for proposals. Quote it if it has a comma. |
@@ -105,14 +114,20 @@ as in `unmapped_pooled.csv`. Each key appears once.
 
 ### Choosing a tier
 
-Only `easy` proposals go in "Requested now". `medium` and `hard` are listed
-by name only.
+Only `easy` proposals are requested now (sections 1 and 2 of the page).
+`medium` and `hard` are listed under "Not requested yet".
 
 - `easy`: copies an existing APD trait for another organ, so definition,
   type and units follow that template. Example: `flower_petal_hairs` from
-  `fruit_surface_hairs`. Set `template_trait`.
+  `fruit_surface_hairs`. Set `template_trait`. An `easy` row with no
+  template (obvious levels, e.g. `leaf_domatia` absent / present) goes in
+  section 2.
 - `medium`: needs a new set of categorical levels, e.g. `leaf_texture`.
 - `hard`: needs a new concept or vocabulary, e.g. tertiary venation pattern.
+
+Pick the closest template for the organ type: `fruit_surface_hairs` for
+flower parts and bracts, `stem_hairs` for axes (petiole, pedicel,
+inflorescence), `petiole_length` or `pedicel_length` for stalk lengths.
 
 ## Checks the script runs
 
@@ -122,7 +137,9 @@ It stops when:
 - `decision` is not `existing`, `propose` or `ignore`;
 - a `propose` row has no valid `tier` or no `proposed_name`;
 - `status` is not blank, `draft`, `sent`, `accepted` or `rejected`;
-- a `template_trait` is not in `config/traits.yml`.
+- a `template_trait` is not in `config/traits.yml`;
+- a proposal's `proposed_type` (first word) differs from its template's
+  type.
 
 ## Known limits
 
