@@ -1228,6 +1228,24 @@ the searchable index of the floras, and new traits rarely need the PDFs.
 For a trait that touches many datasets, use one branch, one commit per
 dataset, and check `git diff --stat data/` after `flora_rebuild()`.
 
+## Upstream trait requests
+
+Characters with no trait in `config/traits.yml` are ranked and sent to the
+APD maintainer from `inst/notes/upstream_traits/` (read its `README.md`).
+Do not edit that folder on a family branch; parallel branches would
+conflict on its generated files. Write each such character as an unmapped
+note (`flora_unmapped_note()`), so it reaches the ranking.
+
+After a wave of families merges, on one branch from `origin/main`:
+
+1. `uvr run inst/notes/upstream_traits/make_report.R`.
+2. Paste the stub rows it prints into `decisions.csv` and fill them in.
+3. Rerun, commit the folder, and open a PR. The PR body lists new
+   proposals and the count of `existing` pairs still unmapped.
+
+When upstream adds a trait, `requests.md` lists it under "Already in the
+APD". Copy `config/traits.yml` in, then map it with the previous section.
+
 ## Known inconsistencies (do not repeat)
 
 | Observed | Do instead |
