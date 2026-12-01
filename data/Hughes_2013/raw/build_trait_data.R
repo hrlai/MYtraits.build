@@ -359,7 +359,12 @@ out <- bind_rows(
   inherited,
   unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
-  left_join(taxa |> select(block, taxon_rank = rank), by = "block") |>
+  left_join(
+    paras |>
+      filter(rank %in% c("family", "genus", "species", "variety")) |>
+      distinct(block, taxon_rank = rank),
+    by = "block"
+  ) |>
   transmute(
     taxon_name = block,
     taxon_rank,
