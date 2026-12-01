@@ -26,7 +26,7 @@ build_mytraits_reference <- function(
   taxonAlign::check_taxonomic_reference(reference)
 
   reference <- reference |>
-    dplyr::mutate(taxonomic_dataset = paste0("WCVP v", wcvp_version))
+    dplyr::mutate(taxonomic_dataset = "WCVP")
 
   arrow::write_parquet(reference, output_path)
   message(
@@ -48,25 +48,27 @@ build_mytraits_reference <- function(
 #' Preparing the whole WCVP takes a few minutes. Load once per session.
 #'
 #' @param path Path to the reference written by `build_mytraits_reference()`.
+#' @param wcvp_version WCVP version number. Use the version the reference was
+#'   built with.
 #'
 #' @return A list with `regional` and `combined` (prepared with
 #'   `taxonAlign::prepare_taxonomic_resources()`), `reference` (the regional
 #'   and whole-WCVP tables bound together, with a `source` column) and
 #'   `canonical_names` (every name in `reference`).
 load_mytraits_resources <- function(
-  path = "inst/taxonomy/taxonomic_reference.parquet"
+  path = "inst/taxonomy/taxonomic_reference.parquet",
+  wcvp_version = 16
 ) {
   if (!file.exists(path)) {
     stop(path, " not found. Build it with build_mytraits_reference().")
   }
   regional <- arrow::read_parquet(path) |> dplyr::as_tibble()
-  dataset <- unique(regional$taxonomic_dataset)
-  wcvp_version <- as.numeric(sub("^WCVP v", "", dataset))
-  if (length(dataset) != 1 || is.na(wcvp_version)) {
-    stop("Expected one `taxonomic_dataset` like 'WCVP v16' in ", path)
+  if (!identical(unique(regional$taxonomic_dataset), "WCVP")) {
+    stop("Expected `taxonomic_dataset` 'WCVP' in ", path,
+         ". Rebuild it with build_mytraits_reference().")
   }
   global <- taxonAlign.dataprep::load_WCVP(wcvp_version) |>
-    dplyr::mutate(taxonomic_dataset = dataset)
+    dplyr::mutate(taxonomic_dataset = "WCVP")
 
   list(
     regional = taxonAlign::prepare_taxonomic_resources(regional),
@@ -76,36 +78,5 @@ load_mytraits_resources <- function(
     reference = dplyr::bind_rows(regional = regional, global = global,
                                  .id = "source"),
     canonical_names = unique(c(regional$canonical_name, global$canonical_name))
-  )
-}
-
-#' Align names, crash-safe.
-#'
-#' `taxonAlign::align_taxa()` stops on some names (e.g. the hyphenated genus
-#' "Neo-uvaria"). If the whole call fails, align names one at a time and
-#' return `NA` for those that fail.
-#'
-#' @param original_name Names to align.
-#' @param ... Passed to `taxonAlign::align_taxa()`.
-#'
-#' @return The output of `taxonAlign::align_taxa()`, one row per name.
-#' @keywords internal
-safe_align_taxa <- function(original_name, ...) {
-  tryCatch(
-    taxonAlign::align_taxa(original_name, ...),
-    error = function(e) {
-      # shortcut: name-by-name is slow; remove once taxonAlign fixes the crash
-      rows <- lapply(original_name, function(x) {
-        tryCatch(
-          taxonAlign::align_taxa(x, ...),
-          error = function(e) {
-            warning("taxonAlign::align_taxa() failed on '", x, "': ",
-                    conditionMessage(e), call. = FALSE)
-            dplyr::tibble(original_name = x)
-          }
-        )
-      })
-      dplyr::bind_rows(rows)
-    }
   )
 }
