@@ -5,22 +5,18 @@ version = "4.6.0"
 
 [[package]]
 name = "APCalign"
-version = "2.0.1"
+version = "2.1.0"
 source = "github"
-url = "https://api.github.com/repos/traitecoevo/APCalign/tarball/6050b445dab47c0d5956bf7a961dfdb9dfc78b9c"
-checksum = "git:6050b445dab47c0d5956bf7a961dfdb9dfc78b9c"
+url = "https://api.github.com/repos/traitecoevo/APCalign/tarball/76a53c09f93218011fa425525e84f5e61df1e953"
+checksum = "git:76a53c09f93218011fa425525e84f5e61df1e953"
 requires = [
-    "readr",
-    "purrr",
     "dplyr",
-    "stringr",
-    "stringi",
     "stringdist",
-    "crayon",
+    "cli",
     "httr",
     "jsonlite",
     "curl",
-    "arrow",
+    "nanoparquet",
     "rlang",
 ]
 
@@ -1873,7 +1869,7 @@ requires = [
 name = "taxonAlign"
 version = "0.1.0"
 source = "git:https://github.com/traitecoevo/taxonAlign.git"
-checksum = "git:10aa2d7138b143aabb5101afe9b29d758a5982c2"
+checksum = "git:7fabe88c6b1e9cb4ba6afbdba88ef8b4e77b5c40"
 requires = [
     "APCalign",
     "cli",
@@ -1889,7 +1885,7 @@ requires = [
 name = "taxonAlign.dataprep"
 version = "0.0.0-4.9000"
 source = "git:https://github.com/traitecoevo/taxonAlign.dataprep.git"
-checksum = "git:f0e55971de93892c761fbd4ac4b20104e4b89d81"
+checksum = "git:ffa7bc0a0081948860c0bac7b67ad2c424642613"
 requires = [
     "APCalign",
     "arrow",

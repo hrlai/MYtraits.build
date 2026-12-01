@@ -11,8 +11,9 @@ source("R/build_update_taxon_list.R")
 database_path <- "export/data/curr/MYtraits.rds"
 review_path <- "inst/taxonomy/alignment_review.csv"
 
-build_mytraits_reference(wcvp_version = 16, countries = c("MY", "BN", "SG"))
-resources <- load_mytraits_resources()
+wcvp_version <- 16
+build_mytraits_reference(wcvp_version, countries = c("MY", "BN", "SG"))
+resources <- load_mytraits_resources(wcvp_version = wcvp_version)
 
 if (!file.exists(database_path)) source("build.R", local = new.env())
 database <- readRDS(database_path)

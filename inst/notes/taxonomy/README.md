@@ -151,8 +151,10 @@ aside. Afterwards:
    `data/*/metadata.yml` and `config/taxon_list.csv`. Trait values should not
    change; only `taxon_name` and the taxonomy tables should.
 
-To change the WCVP version or the countries, edit the arguments to
-`build_mytraits_reference()` in that script. Record the change in the PR.
+To change the WCVP version or the countries, edit `wcvp_version` and the
+arguments to `build_mytraits_reference()` in that script. Record the change
+in the PR. Pass the same `wcvp_version` to `load_mytraits_resources()`
+elsewhere.
 
 ## Keeping up with taxonAlign
 
@@ -173,7 +175,7 @@ Known upstream issues (as of 2026-11-16). Recheck after each bump:
   `taxon_distribution`. It has no `establishment_means` either.
 - WCVP has no family records. taxonAlign adds one per family when it
   prepares the resources, with `taxon_ID`
-  `"<taxonomic_dataset>_family_<family>"` (here `WCVP v16_family_Lauraceae`)
+  `"<taxonomic_dataset>_family_<family>"` (here `WCVP_family_Lauraceae`)
   and no IPNI ID.
 
 ## To explore: World Flora Online
