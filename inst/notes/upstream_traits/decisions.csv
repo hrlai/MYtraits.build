@@ -46,7 +46,7 @@ petals,size,existing,,flower_petal_length,,,,,
 leaves,colour,existing,,leaf_surface_colour,,,,,
 stems,size,existing,,stem_diameter,,,,,Trunk diameter may fit plant_diameter_breast_height.
 seeds,count,existing,,seeds_per_fruit,,,,,Some counts are per carpel.
-fruit stalk,size,existing,,pedicel_length,,,,,Fruiting pedicel; check life stage.
+fruit stalk,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,
 male flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.
 female flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.
 cupules,size,ignore,,,,,,,Fagaceae only.
@@ -80,3 +80,47 @@ leaflets,glands,propose,medium,,leaflet_glands,categorical (absent / present),dr
 leaflet,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,
 valves,texture,propose,medium,,fruit_valve_texture,categorical,draft,,Pod valve texture; twisting during dehiscence (Hou_2000; #188).
 fruits,armature,propose,medium,,fruit_spines,categorical (absent / present),draft,,Sindora pods (Hou_2000; #188).
+twigs,size,propose,easy,branch_terminal_twig_length,branch_terminal_twig_diameter,numeric (mm),draft,,"Twig diameter, often near the apex. stem_diameter is at the plant base."
+fruiting pedicels,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,The skill keeps fruiting pedicels apart from flower pedicels (Turner_2014).
+pedicels,indumentum,propose,easy,stem_hairs,pedicel_hairs,categorical (glabrous / hairy),draft,,
+bracts,indumentum,propose,easy,fruit_surface_hairs,flower_bract_hairs,categorical (glabrous / hairy),draft,,Includes bracteoles.
+calyx,indumentum,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,
+outer petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,
+inner petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,
+sepals,count,propose,easy,flower_perianth_parts_count,flower_sepal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.
+leaf intercostal venation,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,
+leaf blade,texture,propose,medium,,leaf_texture,categorical,draft,,
+leaf midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,
+bracteoles,persistence,propose,medium,,bract_persistence,categorical,draft,,
+pedicels,size,existing,,pedicel_length,,,,,Flower pedicels; check why these stayed unmapped.
+male flower pedicel,size,existing,,pedicel_length,,,,,Sex-specific; check how to record.
+peduncle,size,existing,,peduncle_length,,,,,
+bracts,size,existing,,flower_bract_length,,,,,
+bracteoles,size,existing,,flower_bract_length,,,,,Check entity_measured.
+inflorescences,size,existing,,inflorescence_length,,,,,Some rows are shapes; check.
+inflorescences,count,existing,,flowers_per_inflorescence,,,,,Some rows count branches.
+fruits,size,existing,,fruit_width,,,,,Example is a diameter; lengths go to fruit_length.
+nuts,size,existing,,fruit_width,,,,,The dipterocarp nut is the fruit (Ashton_2004).
+bark,colour,existing,,bark_colour,,,,,
+petals,colour,existing,,flower_colour,,,,,
+stamens,count,existing,,flower_fertile_stamens_count,,,,,Some are whorl counts (flower_androecium_structural_whorls_count).
+leaf blade,indumentum,existing,,leaf_hairs_adult_leaves,,,,,
+midrib,indumentum,existing,,leaf_hairs_adult_leaves,,,,,Hairs on the midrib only; decide whether they count as leaf hairs.
+twigs,colour,ignore,,,,,,,Mostly dried-specimen colour; revisit with a dried-colour context (Turner_2014 question 2).
+petiole,colour,ignore,,,,,,,Mostly dried-specimen colour.
+monocarps,colour,ignore,,,,,,,Mostly dried-specimen colour.
+indumentum,indumentum,ignore,,,,,,,Hair type with no organ.
+flowers,indumentum,ignore,,,,,,,Organ too vague; organ-specific hair traits are requested instead.
+leaves,venation,ignore,,,,,,,Vein relief and visibility; see leaf_midrib_upper_surface and leaf_tertiary_venation_pattern.
+leaf blade,venation,ignore,,,,,,,Same as leaves | venation.
+female inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.
+male inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.
+branchlets,count,ignore,,,,,,,Example counts flowers per branch; one dataset.
+fruit calyx,indumentum,ignore,,,,,,,Dipterocarp wing hairs; one family.
+syconia,size,ignore,,,,,,,Ficus only; as syncarps.
+flowers apex,indumentum,ignore,,,,,,,Too fine-grained.
+male flower bud,shape,ignore,,,,,,,Too fine-grained.
+male flower lobes,size,ignore,,,,,,,Myristicaceae perianth lobe thickness.
+male flower androphore,size,ignore,,,,,,,Myristicaceae only.
+dots,glands,ignore,,,,,,,Too family-specific.
+connective,indumentum,ignore,,,,,,,Too fine-grained.
