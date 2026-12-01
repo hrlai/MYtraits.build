@@ -361,12 +361,12 @@ report <- c(
   "",
   paste0(
     "**Updated ", format(Sys.Date()), ".** MYtraits compiles plant traits ",
-    "for Malaysia with `traits.build`, as AusTraits does for Australia. We ",
-    "score them from flora treatments (Flora of Peninsular Malaysia, Tree ",
-    "Flora of Sabah and Sarawak). The characters below are common in these ",
-    "floras but have no trait in the APD. We ask you to add them to ",
-    "[`APD_traits_input.yml`](", apd_input_url, "); we then copy ",
-    "`config/traits.yml` from austraits.build."
+    "for Malaysia with `traits.build`. We score them from flora treatments ",
+    "(Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). The ",
+    "characters below are common in these floras but have no trait in the ",
+    "APD. We summarise them into a table for you to decide if they can be ",
+    "included in [`APD_traits_input.yml`](", apd_input_url, "); we will ",
+    "then copy a new `config/traits.yml` from austraits.build."
   ),
   "",
   "## Summary",
@@ -384,22 +384,15 @@ report <- c(
   paste0(
     "*Taxa* counts taxon descriptions that state the character; a taxon ",
     "described in two floras counts twice. *Families* counts plant families. ",
-    "Counts come from ", length(files), " flora datasets."
+    "Counts come from ", length(files), " flora datasets.",
+    if (any_sent) " **new** marks traits added since our last request."
   ),
   "",
-  "## How to reply",
+  "The same list as a table, [`requests.csv`](requests.csv). In R:",
   "",
-  paste0("- Reply to the email, or [open an issue]",
-         "(https://github.com/hrlai/MYtraits.build/issues/new) in ",
-         "MYtraits.build."),
-  "- Rename or merge traits as you see fit; tell us the final names.",
-  if (any_sent) "- **new** marks traits added since our last request.",
-  "- The same list as a table, [`requests.csv`](requests.csv). In R:",
-  "",
-  "  ```r",
-  paste0("  requests <- readr::read_csv(\"", repo_raw_url,
-         "/requests.csv\")"),
-  "  ```",
+  "```r",
+  paste0("requests <- readr::read_csv(\"", repo_raw_url, "/requests.csv\")"),
+  "```",
   "",
   section(
     "1. Clones of an existing trait (start here)", clones,
