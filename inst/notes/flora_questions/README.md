@@ -1,33 +1,33 @@
 # Flora questions for botanists and flora editors
 
 This folder collects the open questions that flora extraction leaves in each
-flora dataset's `metadata.yml` (`questions:`). It groups them into themes,
-ranks them, and writes a page, `questions.md`, that we send to taxonomists,
-botanists and flora editors. It is the companion of the coverage report
-(`inst/notes/flora_coverage/`): that one shows what the database holds, this
-one asks what we could not decide.
+flora dataset's `metadata.yml` (`questions:`). It groups them into themes and
+ranks them. `questions.qmd` renders them twice: as a page on GitHub,
+`questions.md`, which keeps the record, and as one Word file per reviewer
+audience, which we email to taxonomists, botanists and flora editors. It is
+the companion of the coverage report (`inst/notes/flora_coverage/`): that one
+shows what the database holds, this one asks what we could not decide.
 
 Questions that need a new trait or level go to the AusTraits Plant Dictionary
-through `inst/notes/upstream_traits/`; this page lists them only for
+through `inst/notes/upstream_traits/`; the page lists them only for
 completeness.
 
 ## For reviewers
 
-A reviewer (taxonomist, botanist or flora editor) needs one file:
-`questions.md`, opened from the permalink we send. The repository is public,
-so GitHub shows the page without an account.
+Most reviewers do not use GitHub, so they work in Word only:
 
-- Read the section for your audience. Start at Tier 1; each item names the
-  ID to reply by and opens to show the questions it groups.
-- Reply to whoever sent the link, by email or any other channel. Give the ID
-  (a theme such as `compound_fruit_size`, or a question such as
-  `Kochummen_2000 q2`) and your view in a sentence. "Not sure" is an answer.
-- `questions.csv` holds the same questions as a table, for reviewers who
-  prefer a spreadsheet. It is optional.
+1. We email each reviewer the Word file for their audience:
+   `questions_taxonomist.docx` (how to read the botany) or
+   `questions_flora_editor.docx` (the printed source).
+2. The reviewer starts at Tier 1 and types a sentence or two in the shaded
+   box under each item. "Not sure" is an answer; an empty box skips the item.
+3. The reviewer adds their name in the box at the top, saves the file with
+   their name in the file name, and emails it back.
 
-Reviewers do not edit any file, need no GitHub account and never see
-`themes.csv`, `decisions.csv` or `metadata.yml`. The dataset curators copy
-each answer into `decisions.csv` (see [Update cycle](#update-cycle)).
+Reviewers edit only the answer boxes. They need no GitHub account and never
+see `themes.csv`, `decisions.csv` or `metadata.yml`. Anyone who prefers
+GitHub can read `questions.md` and reply by email with the item's ID (a theme
+such as `compound_fruit_size`, or a question such as `Kochummen_2000 q2`).
 
 ## Files
 
@@ -35,21 +35,31 @@ each answer into `decisions.csv` (see [Update cycle](#update-cycle)).
 |---|---|---|
 | `themes.csv` | hand | One row per theme: `audience` and one general `ask`. |
 | `decisions.csv` | hand | One row per question: theme, audience, status, answer. |
-| `make_report.R` | hand (rarely) | Reads the questions and citations, joins the two files, ranks, writes the outputs. |
-| `questions.md` | script | The page sent to reviewers. |
-| `questions.csv` | script | Every question with theme, tier, counts and status, for filtering in R. |
+| `questions.qmd` | hand (rarely) | Reads the questions and citations, joins the two files, ranks, renders the outputs. |
+| `questions.md` | Quarto | Every audience, committed: the record on GitHub. |
+| `questions_<audience>.docx` | Quarto | One audience with answer boxes, git-ignored: sent by email. |
 | `README.md` | hand | This file. |
 
-Never edit `questions.md` or `questions.csv` by hand. The script overwrites
-them.
+Never edit `questions.md` by hand. Quarto overwrites it.
 
-## Regenerate
+## Render
 
-Run from the project root:
+Run from the project root. Quarto comes with Positron and RStudio; cloud
+agents get it from `.github/agent-setup.sh`.
 
 ```bash
-uvr run inst/notes/flora_questions/make_report.R
+quarto render inst/notes/flora_questions/questions.qmd --to gfm
+quarto render inst/notes/flora_questions/questions.qmd --to docx \
+  -P audience:taxonomist -M output-file:questions_taxonomist.docx
+quarto render inst/notes/flora_questions/questions.qmd --to docx \
+  -P audience:flora_editor -M output-file:questions_flora_editor.docx
 ```
+
+The first command writes `questions.md`. The other two write the Word files
+next to it; `-M output-file` keeps them there, where `--output` would put
+them in the project root. The Word files carry no section for the trait
+vocabulary, the MYtraits team or answered questions, since those need no
+reply.
 
 Inputs:
 
@@ -61,10 +71,10 @@ Inputs:
   question.
 - `themes.csv` and `decisions.csv`.
 
-The script stops on a typo in the hand files: a question that no longer
+The render stops on a typo in the hand files: a question that no longer
 exists, an unknown theme, audience or status, an answered row without an
-answer, or a question whose audience differs from its theme's. It prints
-counts by audience and tier, then stub rows for questions not yet in
+answer, or a question whose audience differs from its theme's. The render
+log shows the counts, then stub rows for questions not yet in
 `decisions.csv`.
 
 ## The hand files
@@ -118,19 +128,27 @@ Run this after each wave of flora datasets has merged, or when answers come
 back, on a branch from `origin/main`. Do not run it on a family branch:
 parallel branches would conflict on the generated files.
 
-1. Run the script.
-2. Paste the stub rows it prints into `decisions.csv`. Give each an audience,
-   and a theme when it repeats an existing one (or add a theme to
+1. Render `questions.md`.
+2. Paste the stub rows from the render log into `decisions.csv`. Give each an
+   audience, and a theme when it repeats an existing one (or add a theme to
    `themes.csv` when two or more questions share a new decision).
-3. Run the script again. Fix any error it stops on.
-4. Commit the whole folder together and open a PR.
-5. After the merge, send reviewers a permalink to `questions.md` (press `y`
-   on the GitHub file page). Set `status = sent` and `sent_date` on what you
-   sent.
-6. When an answer comes back: set `status = answered` with the answer, change
-   the skill rule (drop its `provisional` marker or rewrite it), and rebuild
-   the affected datasets as the skill describes. Keep the question in
-   `metadata.yml`; it is the record of what was asked.
+3. Render again. Fix any error it stops on.
+4. Commit the folder (the `.docx` files stay untracked) and open a PR.
+5. After the merge, render the two Word files from `main` and email each
+   reviewer the one for their audience. Set `status = sent` and `sent_date`
+   on what you sent.
+6. When a Word file comes back, save it outside the repository and ask an
+   agent to ingest it. The agent reads it with
+   `quarto pandoc <file>.docx -t gfm`, where each answer box follows its
+   item's ID heading. A theme's answer goes to every question in that theme.
+   For each answered question it sets `status = answered`, `answer`,
+   `answered_by` (the name at the top) and `answer_date` (the day it came
+   back) in `decisions.csv`, and leaves empty boxes open.
+7. Act on the answers: change the skill rule (drop its `provisional` marker
+   or rewrite it), and rebuild the affected datasets as the skill describes.
+   Keep the question in `metadata.yml`; it is the record of what was asked.
+   Render again so `questions.md` moves the question to "Answered".
 
 Related: the accuracy audit of extracted values (#151) goes to the same
-reviewers but uses its own review sheet.
+reviewers; its review sheet is a guide, and the same Word format can serve
+it.

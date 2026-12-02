@@ -1,9 +1,16 @@
-# Rank the open questions in the flora datasets and write the page for
-# botanists, taxonomists and flora editors.
-#
-# Run from the project root after each wave of flora datasets, or after
-# answers come back:
-#   uvr run inst/notes/flora_questions/make_report.R
+---
+# Rank the open questions in the flora datasets and write them for
+# botanists, taxonomists and flora editors. Render from the project root
+# after each wave of flora datasets, or after answers come back:
+#   quarto render inst/notes/flora_questions/questions.qmd --to gfm
+# and one Word file per reviewer audience (git-ignored, sent by email):
+#   quarto render inst/notes/flora_questions/questions.qmd --to docx \
+#     -P audience:taxonomist -M output-file:questions_taxonomist.docx
+#   quarto render inst/notes/flora_questions/questions.qmd --to docx \
+#     -P audience:flora_editor -M output-file:questions_flora_editor.docx
+# (-M output-file keeps the file next to this one; --output would put it in
+# the project root.) The counts and any stub rows for decisions.csv are
+# printed to the render log.
 #
 # Inputs:
 #   data/*/metadata.yml   flora datasets (basis_of_record preserved_specimen)
@@ -18,11 +25,28 @@
 #     question: theme, audience, status, sent_date, answer, answered_by,
 #     answer_date, notes
 #
-# Outputs (all regenerated, never edit by hand):
-#   inst/notes/flora_questions/questions.md    the page sent to reviewers
-#   inst/notes/flora_questions/questions.csv   every question with its theme,
-#     tier, counts and status, for filtering in R
+# Outputs (regenerated, never edit by hand):
+#   questions.md   all audiences, the record on GitHub
+#   questions_<audience>.docx   one audience, with an answer box per item
+title: "Open questions from the MYtraits flora extraction"
+params:
+  # Blank: every audience (the GitHub page). taxonomist or flora_editor: that
+  # audience only, for a reviewer's Word file.
+  audience: ""
+format:
+  gfm:
+    wrap: none
+    # Keep quotes straight, as written in metadata.yml.
+    from: markdown-smart
+  docx: default
+execute:
+  echo: false
+---
 
+```{r}
+#| include: false
+#| message: false
+#| warning: false
 library(dplyr)
 library(purrr)
 library(readr)
@@ -39,6 +63,18 @@ audiences <- c("taxonomist", "flora_editor", "apd", "dataset_curator")
 statuses <- c("open", "sent", "answered", "withdrawn")
 # A single-dataset question affecting this many rows or more ranks tier 3.
 tier3_rows <- 10
+coverage_url <- paste0(
+  "https://github.com/hrlai/MYtraits.build/blob/main/",
+  "inst/notes/flora_coverage/flora_summary.md"
+)
+
+audience <- params$audience
+stopifnot(
+  "audience must be blank, taxonomist or flora_editor" = audience %in%
+    c("", "taxonomist", "flora_editor")
+)
+is_docx <- identical(knitr::pandoc_to(), "docx")
+show_audience <- function(a) audience %in% c("", a)
 
 # Questions --------------------------------------------------------------------
 
@@ -286,32 +322,12 @@ units <- all_q |>
   ) |>
   arrange(tier, desc(n_rows), desc(n_datasets), unit)
 
-all_q |>
-  left_join(select(units, unit, tier), by = "unit") |>
-  arrange(tier, unit, dataset_id, q_num) |>
-  select(
-    id,
-    dataset_id,
-    question,
-    families,
-    theme,
-    audience,
-    tier,
-    status,
-    n_rows,
-    rows_cited,
-    cited_in,
-    skill_lines,
-    sent_date,
-    answer,
-    answered_by,
-    answer_date,
-    notes,
-    text
-  ) |>
-  write_csv(file.path(dir_out, "questions.csv"), na = "")
+answered <- all_q |>
+  filter(status %in% c("answered", "withdrawn")) |>
+  arrange(desc(answer_date), dataset_id, q_num)
+n_unsorted <- sum(!all_q$sorted)
 
-# Report -----------------------------------------------------------------------
+# Markdown helpers -------------------------------------------------------------
 
 md_cell <- function(x) {
   x |>
@@ -327,6 +343,42 @@ md_table <- function(d, align) {
     paste0("| ", paste(md_cell(names(d)), collapse = " | "), " |"),
     paste0("|", paste(align, collapse = "|"), "|"),
     paste0("| ", do.call(paste, c(body, sep = " | ")), " |")
+  )
+}
+
+# A collapsed block on GitHub. Raw HTML, so pandoc passes the tags through
+# instead of rewrapping them.
+details <- function(summary, body) {
+  c(
+    "```{=html}",
+    "<details>",
+    paste0("<summary>", summary, "</summary>"),
+    "```",
+    "",
+    body,
+    "",
+    "```{=html}",
+    "</details>",
+    "```"
+  )
+}
+
+# A bordered, shaded empty box for the reviewer to type in (Word only).
+answer_box <- function(height_twips = 1400) {
+  border <- 'w:val="single" w:sz="8" w:space="0" w:color="7F7F7F"'
+  c(
+    "```{=openxml}",
+    paste0(
+      '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/><w:tblBorders>',
+      paste0("<w:", c("top", "left", "bottom", "right"), " ", border, "/>",
+        collapse = ""
+      ),
+      "</w:tblBorders></w:tblPr><w:tblGrid><w:gridCol/></w:tblGrid>",
+      '<w:tr><w:trPr><w:trHeight w:val="', height_twips, '"/></w:trPr>',
+      '<w:tc><w:tcPr><w:shd w:val="clear" w:color="auto" w:fill="F2F6FA"/>',
+      "</w:tcPr><w:p/></w:tc></w:tr></w:tbl>"
+    ),
+    "```"
   )
 }
 
@@ -368,22 +420,23 @@ unit_block <- function(u) {
     if_else(u$sent, paste0(" Sent ", u$sent_date, ", awaiting reply."), "")
   )
   bullets <- question_bullets(u$unit)
-  body <- if (u$themed) {
-    c(
-      "<details>",
-      paste0("<summary>", length(bullets), " question(s) as written</summary>"),
-      "",
-      bullets,
-      "",
-      "</details>"
-    )
-  } else {
+  body <- if (!u$themed) {
     bullets
+  } else if (is_docx) {
+    c(paste0("*", length(bullets), " question(s) as written:*"), "", bullets)
+  } else {
+    details(paste(length(bullets), "question(s) as written"), bullets)
   }
-  c(head_ask, facts, "", body, "")
+  answer <- if (is_docx) {
+    c("", paste0("**Your answer to `", u$unit, "`:**"), "", answer_box(), "")
+  }
+  c(head_ask, facts, "", body, answer, "")
 }
 
 audience_section <- function(aud, title, intro) {
+  if (!show_audience(aud)) {
+    return(NULL)
+  }
   d <- filter(units, audience == aud)
   if (nrow(d) == 0) {
     return(c(paste("##", title), "", "None open.", ""))
@@ -406,10 +459,8 @@ collapsed_list <- function(aud, summary) {
   if (nrow(d) == 0) {
     return("None.")
   }
-  c(
-    "<details>",
-    paste0("<summary>", summary, " (", nrow(d), ")</summary>"),
-    "",
+  details(
+    paste0(summary, " (", nrow(d), ")"),
     paste0(
       "- **",
       d$id,
@@ -417,15 +468,9 @@ collapsed_list <- function(aud, summary) {
       if_else(is.na(d$theme), "", paste0(" [`", d$theme, "`]")),
       ": ",
       d$text
-    ),
-    "",
-    "</details>"
+    )
   )
 }
-
-answered <- all_q |>
-  filter(status %in% c("answered", "withdrawn")) |>
-  arrange(desc(answer_date), dataset_id, q_num)
 
 summary_table <- units |>
   mutate(
@@ -448,47 +493,48 @@ summary_table <- units |>
   ) |>
   select(Audience = audience, Questions, starts_with("Tier ")) |>
   md_table(c("---", rep("---:", 5)))
+```
 
-n_unsorted <- sum(!all_q$sorted)
-
-report <- c(
-  "# Open questions from the MYtraits flora extraction",
-  "",
-  paste0(
-    "<!-- Generated by ",
-    dir_out,
-    "/make_report.R. Do not edit by hand. -->"
-  ),
-  "",
-  paste0(
-    "**Updated ",
-    format(Sys.Date()),
-    ".** MYtraits scores plant traits for ",
-    "Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora ",
-    "of Sabah and Sarawak). While scoring, we noted where the text could be ",
-    "read more than one way. Below are those questions, grouped so that one ",
-    "answer settles many, and ranked so the most consequential come first."
-  ),
-  "",
+```{r}
+#| output: asis
+intro <- paste0(
+  "**Updated ",
+  format(Sys.Date()),
+  ".** MYtraits scores plant traits for ",
+  "Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora ",
+  "of Sabah and Sarawak). While scoring, we noted where the text could be ",
+  "read more than one way. Below are those questions, grouped so that one ",
+  "answer settles many, and ranked so the most consequential come first."
+)
+coverage <- paste0(
+  "What the database holds is summarised in the companion [coverage report](",
+  coverage_url,
+  ")."
+)
+how_to_reply <- if (is_docx) {
+  c(
+    paste(
+      "**How to reply:** type your view in the shaded box under each item,",
+      "in a sentence or two. \"Not sure\" is a useful answer too; leave a",
+      "box empty to skip an item. Add your name below, save this file with",
+      "your name in the file name, and email it back to whoever sent it."
+    ),
+    "",
+    "**Your name:**",
+    "",
+    answer_box(500)
+  )
+} else {
   paste(
     "**How to reply:** write to whoever sent you this page, by email or any",
     "other channel. Give the ID (for example `compound_fruit_size` or",
     "`Kochummen_2000 q2`) and your view in a sentence. You do not need a",
     "GitHub account or to edit any file. \"Not sure\" is a useful answer",
-    "too. What the database holds",
-    "is summarised in the companion",
-    "[coverage report](../flora_coverage/flora_summary.md)."
-  ),
-  "",
-  "## Summary",
-  "",
-  paste(
-    "Open questions by who can answer them. Tier columns count the items to",
-    "answer: a theme counts once however many questions it groups."
-  ),
-  "",
-  summary_table,
-  "",
+    "too."
+  )
+}
+
+tiers_legend <- c(
   "- **Tier 1**: an extraction rule is provisional until this is answered;",
   "  the answer changes how every later flora is scored.",
   "- **Tier 2**: the same decision recurs in several floras.",
@@ -503,24 +549,11 @@ report <- c(
     "*Rows affected* counts trait rows whose notes cite the question, or the",
     "row count the question states, whichever is larger. Not every flora",
     "cites its questions in row notes, so treat it as a lower bound."
-  ),
-  "",
-  audience_section(
-    "taxonomist",
-    "Questions for taxonomists and botanists",
-    paste(
-      "How to read the botany: what a term means, whether a structure counts",
-      "as a given organ, whether hedged wording should be scored."
-    )
-  ),
-  audience_section(
-    "flora_editor",
-    "Questions for flora editors",
-    paste(
-      "About the printed source: misprints, unclear headings, page or voucher",
-      "citations. These also go with the request for electronic source files."
-    )
-  ),
+  )
+)
+
+# The GitHub page also lists what needs no reply from reviewers.
+record <- c(
   "## Trait vocabulary questions",
   "",
   paste(
@@ -541,14 +574,8 @@ report <- c(
   "## Answered",
   "",
   if (nrow(answered) > 0) {
-    c(
-      "<details>",
-      paste0(
-        "<summary>Answered or withdrawn questions (",
-        nrow(answered),
-        ")</summary>"
-      ),
-      "",
+    details(
+      paste0("Answered or withdrawn questions (", nrow(answered), ")"),
       answered |>
         transmute(
           ID = id,
@@ -557,9 +584,7 @@ report <- c(
           By = answered_by,
           Date = answer_date
         ) |>
-        md_table(rep("---", 5)),
-      "",
-      "</details>"
+        md_table(rep("---", 5))
     )
   } else {
     "None yet."
@@ -575,11 +600,65 @@ report <- c(
   }
 )
 
-write_lines(report, file.path(dir_out, "questions.md"))
+report <- c(
+  if (!is_docx) {
+    c(
+      paste0(
+        "<!-- Generated by ",
+        dir_out,
+        "/questions.qmd. Do not edit by hand. -->"
+      ),
+      ""
+    )
+  },
+  intro,
+  "",
+  how_to_reply,
+  "",
+  coverage,
+  "",
+  if (!is_docx) {
+    c(
+      "## Summary",
+      "",
+      paste(
+        "Open questions by who can answer them. Tier columns count the items",
+        "to answer: a theme counts once however many questions it groups."
+      ),
+      "",
+      summary_table,
+      ""
+    )
+  },
+  tiers_legend,
+  "",
+  audience_section(
+    "taxonomist",
+    "Questions for taxonomists and botanists",
+    paste(
+      "How to read the botany: what a term means, whether a structure counts",
+      "as a given organ, whether hedged wording should be scored."
+    )
+  ),
+  audience_section(
+    "flora_editor",
+    "Questions for flora editors",
+    paste(
+      "About the printed source: misprints, unclear headings, page or voucher",
+      "citations. These also go with the request for electronic source files."
+    )
+  ),
+  if (!is_docx && audience == "") record
+)
 
-# Maintainer summary -----------------------------------------------------------
+cat(report, sep = "\n")
+```
 
-message(
+```{r}
+#| include: false
+# For the dataset curator: written to the render log (stderr), not the page.
+log_line <- function(...) cat(..., "\n", sep = "", file = stderr())
+log_line(
   nrow(questions),
   " questions in ",
   n_distinct(questions$dataset_id),
@@ -593,12 +672,17 @@ message(
   n_unsorted,
   " not in decisions.csv."
 )
-print(count(units, audience, tier))
 if (n_unsorted > 0) {
-  message("Stub rows to paste into decisions.csv and fill in:")
   unsorted <- filter(all_q, !sorted)
-  cat(
-    paste0(unsorted$dataset_id, ",", unsorted$question, ",,,open,,,,,"),
-    sep = "\n"
+  log_line(
+    "Stub rows to paste into decisions.csv and fill in:\n",
+    paste0(
+      unsorted$dataset_id,
+      ",",
+      unsorted$question,
+      ",,,open,,,,,",
+      collapse = "\n"
+    )
   )
 }
+```
