@@ -39,7 +39,8 @@ jobs:
           # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
           # system libraries (apt), and packages then fail to load.
           path: ~/.uvr
-          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock') }}
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
       - name: Install R, uvr and packages
         run: bash .github/agent-setup.sh
       - name: Run Claude Code
