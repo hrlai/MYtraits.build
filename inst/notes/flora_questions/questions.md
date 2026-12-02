@@ -21,7 +21,7 @@ What the database holds is summarised in the companion [coverage report](https:/
 Open questions by who can answer them. Tier columns count the items to answer: a theme counts once however many questions it groups.
 
 | Audience               | Questions | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|------------------------|----------:|-------:|-------:|-------:|-------:|
+|:-----------------------|----------:|-------:|-------:|-------:|-------:|
 | Taxonomists            |       180 |     28 |     18 |      0 |      4 |
 | Flora editors          |        41 |      1 |      7 |      0 |      1 |
 | Trait vocabulary (APD) |        41 |      5 |      3 |      0 |      2 |
@@ -1015,7 +1015,7 @@ Scope and data-format choices we make ourselves; no reply needed.
 <summary>Answered or withdrawn questions (6)</summary>
 
 | ID | Status | Answer | By | Date |
-|----|----|----|----|----|
+|:---|:---|:---|:---|:---|
 | Beentje_2023 q8 | answered | Cultivated and not-native taxa are scored with a note naming the section, with harvested sizes and values from elsewhere also scored with a note and a blank population_region. | Hao Ran Lai | 2026-11-02 |
 | Cheek_2012 q9 | answered | Cited observations on a named species are scored on that species with the cited work as source_id and a blank population_region unless a place is stated. | Hao Ran Lai | 2026-11-02 |
 | Prance_2012 q4 | answered | Hairs confined to stomatal cavities or crypts do not make a leaf hairy, so those Parinari rows are not scored. | Hao Ran Lai | 2026-11-02 |
