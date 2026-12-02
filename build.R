@@ -198,7 +198,7 @@ Yao_2010_raw <- dataset_process("data/Yao_2010/data.csv", Yao_2010_config, schem
 Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
 
 
-MYtraits_raw <- austraits::bind_databases(
+MYtraits_raw <- traits.use::bind_databases(
   Adema_1996,
   Ashton_2004,
   Baltzer_2009,
@@ -253,6 +253,9 @@ git_SHA <- util_get_SHA()
 
 # Combine all the source into one resource
 MYtraits <- build_add_version(MYtraits_raw, version_number, git_SHA)
+
+# Post-build step: runs `post_build()` from R/post_build.R, if that file exists
+MYtraits <- build_post_process(MYtraits)
 
 # Save to file
 dir.create("export/data/curr", FALSE, TRUE)
