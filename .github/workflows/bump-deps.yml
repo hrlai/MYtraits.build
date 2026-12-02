@@ -1,9 +1,9 @@
-name: Bump traits.build and austraits
+name: Bump traits.build, austraits and traits.use
 
-# Moves traits.build and austraits to their latest commits, rebuilds the
-# database before and after, and opens (or updates) a PR with uvr.lock and the
-# waldo::compare() of the two builds. Only uvr.lock is committed; the built
-# databases stay on the runner.
+# Moves traits.build, austraits and traits.use to their latest commits,
+# rebuilds the database before and after, and opens (or updates) a PR with
+# uvr.lock and the waldo::compare() of the two builds. Only uvr.lock is
+# committed; the built databases stay on the runner.
 #
 # GitHub cron has no "every 14 days", so this runs on the 1st and 15th of each
 # month. taxonAlign is not bumped here: a bump needs the taxonomy rebuild in
@@ -45,10 +45,10 @@ jobs:
         run: |
           uvr run build.R
           cp export/data/curr/MYtraits.rds "$RUNNER_TEMP/old.rds"
-      - name: Bump traits.build and austraits
+      - name: Bump traits.build, austraits and traits.use
         id: lock
         run: |
-          uvr lock -P traits.build -P austraits
+          uvr lock -P traits.build -P austraits -P traits.use
           if git diff --quiet -- uvr.lock; then
             echo "uvr.lock unchanged; nothing to do."
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -83,7 +83,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           {
-            echo "Automated bump of \`traits.build\` and \`austraits\` (\`uvr lock -P traits.build -P austraits\`)."
+            echo "Automated bump of \`traits.build\`, \`austraits\` and \`traits.use\` (\`uvr lock -P traits.build -P austraits -P traits.use\`)."
             echo
             echo "## Lockfile changes"
             echo
@@ -99,12 +99,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
           git add uvr.lock
-          git commit -m "Bump traits.build and austraits"
+          git commit -m "Bump traits.build, austraits and traits.use"
           git push --force origin "$BRANCH"
           if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
           else
             gh pr create --base main --head "$BRANCH" \
-              --title "Bump traits.build and austraits" \
+              --title "Bump traits.build, austraits and traits.use" \
               --body-file "$RUNNER_TEMP/body.md"
           fi

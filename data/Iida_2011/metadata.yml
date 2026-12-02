@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Iida_2011
     bibtype: Article
     year: "2011"
@@ -26,7 +26,7 @@ contributors:
 dataset:
   data_is_long_format: no
   custom_R_code: .na
-  collection_date: 11-2006/7-2007
+  collection_date: 2006-11/2007-07
   taxon_name: Species
   location_name: unknown
   description:

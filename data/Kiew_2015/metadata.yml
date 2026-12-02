@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Kiew_2015
     bibtype: InBook
     year: 2015
@@ -12,8 +12,8 @@ source:
     place: Kepong, Malaysia
     pages: 207--219
     isbn: 978-967-0622-39-2
-  secondary:
-    key: Williamson_1994
+  source:
+  - key: Williamson_1994
     bibtype: InCollection
     year: 1994
     author: P. S. Williamson and E. L. Schneider
@@ -22,8 +22,7 @@ source:
     pages: 159--173
     publisher: Springer
     doi: 10.1007/978-3-7091-6910-0_9
-  secondary_2:
-    key: Mabberley_2008
+  - key: Mabberley_2008
     bibtype: Book
     year: 2008
     author: D. J. Mabberley

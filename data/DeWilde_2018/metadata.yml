@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: DeWilde_2018
     bibtype: InBook
     year: 2018
@@ -13,8 +13,8 @@ source:
     pages: 127--256
     isbn: 978-967-2149-28-6
     doi: 10.26525/FPM27004
-  secondary:
-    key: Sinclair_1958
+  source:
+  - key: Sinclair_1958
     bibtype: Article
     year: 1958
     author: J. Sinclair
@@ -22,8 +22,7 @@ source:
     journal: Gardens' Bulletin, Singapore
     volume: 16
     pages: 205--472
-  secondary_2:
-    key: Sinclair_1961
+  - key: Sinclair_1961
     bibtype: Article
     year: 1961
     author: J. Sinclair
@@ -31,8 +30,7 @@ source:
     journal: Gardens' Bulletin, Singapore
     volume: 18
     pages: 102--327
-  secondary_3:
-    key: Corner_1988
+  - key: Corner_1988
     bibtype: Book
     year: 1988
     author: E. J. H. Corner

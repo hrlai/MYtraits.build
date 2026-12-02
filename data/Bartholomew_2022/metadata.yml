@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Bartholomew_2022
     bibtype: Misc
     year: "2022"
@@ -19,7 +19,7 @@ source:
     language: en
     copyright: Creative Commons Zero v1.0 Universal
   secondary:
-    key: Bartholomew_2022_2
+  - key: Bartholomew_2022_2
     bibtype: Article
     year: "2022"
     author:

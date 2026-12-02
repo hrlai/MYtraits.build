@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Coode_2018
     bibtype: InBook
     year: 2018
@@ -12,6 +12,28 @@ source:
     place: Kepong, Selangor, Malaysia
     pages: 33--126
     isbn: 978-967-2149-28-6
+  source:
+  - key: Corner_1988
+    bibtype: Book
+    year: 1988
+    author: E. J. H. Corner
+    title: Wayside Trees of Malaya, 3rd edition
+    publisher: Malayan Nature Society
+    place: Kuala Lumpur, Malaysia
+  - key: Roubik_2006
+    bibtype: Book
+    year: 2006
+    author: D. W. Roubik and S. Sakai and A. A. Hamid Karim
+    title: 'Pollination Ecology and the Rain Forest: Sarawak Studies'
+    publisher: Springer
+    place: New York, U.S.A.
+  - key: Ng_2014
+    bibtype: Book
+    year: 2014
+    author: F. S. P. Ng
+    title: Tropical Forest Fruits, Seeds, Seedlings and Trees
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
 contributors:
   data_collectors:
     - last_name: Coode

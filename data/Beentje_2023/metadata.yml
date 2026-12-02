@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Beentje_2023
     bibtype: InBook
     year: 2023
@@ -12,8 +12,8 @@ source:
     place: Kepong, Selangor, Malaysia
     pages: 117--215
     isbn: 978-967-2810-64-3
-  secondary:
-    key: Corner_1978
+  source:
+  - key: Corner_1978
     bibtype: Article
     year: 1978
     author: E. J. H. Corner

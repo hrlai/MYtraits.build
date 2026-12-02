@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Carle_2025
     bibtype: Article
     year: '2026'
@@ -13,7 +13,7 @@ source:
     doi: 10.1111/1365-2435.70427
     issn: 1365-2435
   secondary:
-    key: Carle_2025_2
+  - key: Carle_2025_2
     bibtype: Misc
     year: '2025'
     author: Hannah Carle and Elia Godoong and Patrick Meir and Michael O'brien

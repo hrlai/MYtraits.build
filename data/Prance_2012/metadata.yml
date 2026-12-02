@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Prance_2012
     bibtype: InBook
     year: 2012
@@ -13,8 +13,8 @@ source:
     pages: 13--46
     isbn: 978-967-5221-73-6
     doi: 10.26525/FPM23001
-  secondary:
-    key: Prance_1988
+  source:
+  - key: Prance_1988
     bibtype: Article
     year: 1988
     author: G. T. Prance and F. White
@@ -22,8 +22,7 @@ source:
     journal: Philosophical Transactions of the Royal Society of London, Series B
     volume: 320
     pages: 1--184
-  secondary_2:
-    key: Corner_1988
+  - key: Corner_1988
     bibtype: Book
     year: 1988
     author: E. J. H. Corner

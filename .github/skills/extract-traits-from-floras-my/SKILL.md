@@ -955,7 +955,7 @@ Bespoke checklist (decisions that changed per family):
   questions 2, 3 and 8). Score every leaf kind (lateral, median, axillary,
   main-stem and basal stem leaves) into the leaf traits and name it in
   `entity_measured`. Lateral and median leaves in four rows (heterophylly)
-  are `leaf_heterogeneity = anisophyllous`. "Suberect" ("arched ascending")
+  are `leaf_heterophylly = anisophyllous`. "Suberect" ("arched ascending")
   is `stem_growth_habit = decumbent`. Rhizophores, strobilus symmetry,
   sporophylls, arista length and spores have no trait: keep them unmapped.
 
@@ -1120,18 +1120,16 @@ above; it already follows house style), or start from
 `traits.build::metadata_create_template()`. Replace every field it carries
 from the other source, then check:
 
-- `source.primary`: `bibtype: InBook`, the actual treatment author, `booktitle`
-  (FPM Series I: Ferns and Lycophytes vol. N, FPM Series II: Seed Plants
-  vol. N, or TFSS vol. N), editors, series, publisher, pages. Check the series
-  in `assets/myflora_metadata.csv`: "vol. 1 (2010)" exists in both FPM series
-  (NorEzzawanis_2010 is Series I, Malayan Forest Records No. 48; Lim_2010 is
-  Series II, No. 49).
-  Keep FPM and TFSS primary citations in separate datasets even for the same
-  family. Add every cited secondary source (for example `Yii_1995`) as its
-  own entry: `secondary:` for the first, then `secondary_2:`, `secondary_3:`
-  and so on (Kiew_2015). Do not write a list under `secondary:`;
-  `dataset_test()` rejects it ("source 'secondary' - does not contain:
-  'key' ...").
+- `source.dataset` (keyed by the dataset ID): `bibtype: InBook`, the actual
+  treatment author, `booktitle` (FPM Series I: Ferns and Lycophytes vol. N, FPM
+  Series II: Seed Plants vol. N, or TFSS vol. N), editors, series, publisher,
+  pages. Check the series in `assets/myflora_metadata.csv`: "vol. 1 (2010)"
+  exists in both FPM series (NorEzzawanis_2010 is Series I, Malayan Forest
+  Records No. 48; Lim_2010 is Series II, No. 49). Keep FPM and TFSS primary
+  citations in separate datasets even for the same family. Add every cited work
+  that rows take a `source_id` from (for example `Yii_1995`) as an item of the
+  `source:` list (Kiew_2015). `dataset_test()` fails a `source_id` with no
+  `source` entry, and a `source` entry no row uses.
 - `dataset`: `data_is_long_format: yes`, `basis_of_record: preserved_specimen`,
   `life_stage: adult`, `entity_type: species`, and a `sampling_strategy`
   describing the extraction. For a born-digital source, state that rows came
@@ -1254,7 +1252,7 @@ APD". Copy `config/traits.yml` in, then map it with the previous section.
 | Mixed dashes in source text | `flora_finalise()` normalizes numeric ranges in `trait_value_raw`, `trait_value` and `notes`; check other text columns separately |
 | Unmapped records were inconsistent (fixed 2026-10: all four keep rows in `trait_data.csv`) | step 6 |
 | Duplicate keys: 23 Coode pairs (same value from two ranks), Yao failed `dataset_test()` | `flora_drop_redundant_ranks()`, `flora_merge_duplicate_keys()`, QA table |
-| `source_id` set by regex on `notes` (Coode, Lim); Coode cites `Corner_1988`, `Roubik_2006`, `Ng_2014` with no `source.secondary` entry | `source_id` column, QA table, add the sources |
+| `source_id` set by regex on `notes` (Coode, Lim); Coode cites `Corner_1988`, `Roubik_2006`, `Ng_2014` with no `source` entry | `source_id` column, QA table, add the sources |
 | `manual_rows.csv` columns differ (Coode has no `rank_scored_from`) | same columns as `trait_data.csv` |
 | Voucher vocabulary differs (`illustrated specimen` vs `figure specimen`; `possible type`) | one vocabulary, step 8 |
 | Hedged statements scored in Yao, skipped in Coode | decide once per family, ask |
