@@ -1,4 +1,6 @@
-source(".github/skills/extract-traits-from-floras-my/scripts/flora_references.R")
+source(
+  ".github/skills/extract-traits-from-floras-my/scripts/flora_references.R"
+)
 
 # Lines as pdftools gives them after a "References" heading.
 lines <- c(
@@ -22,8 +24,15 @@ r <- .flora_ref_split(lines, seq_along(lines))
 stopifnot(
   identical(
     r$key,
-    c("Chua_2010", "Ranker_2004", "Ashton_1995", "Anderson_1963",
-      "DingHou_1958", "Anon_undated", "Stone_1980")
+    c(
+      "Chua_2010",
+      "Ranker_2004",
+      "Ashton_1995",
+      "Anderson_1963",
+      "DingHou_1958",
+      "Anon_undated",
+      "Stone_1980"
+    )
   ),
   str_detect(r$citation[1], "Flora of Peninsular Malaysia 2, 1: 47-54\\.$"),
   str_detect(r$citation[3], "Pp\\. XLIII-LI\\.$"),
