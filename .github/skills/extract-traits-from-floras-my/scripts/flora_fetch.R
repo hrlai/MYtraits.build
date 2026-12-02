@@ -14,7 +14,11 @@
   paste0("https://myflora.frim.gov.my/PDF/", sub("^pdf/", "", filename))
 }
 
-flora_fetch <- function(family, flora = NULL, dest = "inst/extdata/myflora/pdf") {
+flora_fetch <- function(
+  family,
+  flora = NULL,
+  dest = "inst/extdata/myflora/pdf"
+) {
   meta <- utils::read.csv(
     ".github/skills/extract-traits-from-floras-my/assets/myflora_metadata.csv"
   )
@@ -25,13 +29,18 @@ flora_fetch <- function(family, flora = NULL, dest = "inst/extdata/myflora/pdf")
   if (nrow(hit) == 0) {
     near <- unique(meta$family[agrep(family, meta$family, ignore.case = TRUE)])
     stop(
-      "No MyFlora PDF for '", family, "'", if (!is.null(flora)) paste0(" in ", flora),
+      "No MyFlora PDF for '",
+      family,
+      "'",
+      if (!is.null(flora)) paste0(" in ", flora),
       if (length(near)) paste0(". Close names: ", paste(near, collapse = ", "))
     )
   }
   if (nrow(hit) > 1) {
     stop(
-      "'", family, "' is in more than one flora; set flora to one of: ",
+      "'",
+      family,
+      "' is in more than one flora; set flora to one of: ",
       paste(sub("^pdf/([^/]+)/.*", "\\1", hit$filename), collapse = ", ")
     )
   }
@@ -39,7 +48,14 @@ flora_fetch <- function(family, flora = NULL, dest = "inst/extdata/myflora/pdf")
   if (file.exists(path)) {
     n <- pdftools::pdf_info(path)$pages
     if (n != hit$pages) {
-      warning(path, " has ", n, " pages, metadata says ", hit$pages, "; not downloading again")
+      warning(
+        path,
+        " has ",
+        n,
+        " pages, metadata says ",
+        hit$pages,
+        "; not downloading again"
+      )
     }
     return(path)
   }
@@ -49,9 +65,13 @@ flora_fetch <- function(family, flora = NULL, dest = "inst/extdata/myflora/pdf")
     age <- as.numeric(difftime(Sys.time(), file.mtime(stamp), units = "mins"))
     if (age < 10) {
       stop(
-        "Last FRIM download attempt was ", round(age, 1), " min ago (",
-        readLines(stamp, 1), "). Wait 10 min between downloads, or delete ",
-        stamp, " to override."
+        "Last FRIM download attempt was ",
+        round(age, 1),
+        " min ago (",
+        readLines(stamp, 1),
+        "). Wait 10 min between downloads, or delete ",
+        stamp,
+        " to override."
       )
     }
   }
@@ -64,18 +84,32 @@ flora_fetch <- function(family, flora = NULL, dest = "inst/extdata/myflora/pdf")
   old <- options(HTTPUserAgent = "MYtraits-build (R)", timeout = 600)
   on.exit(options(old), add = TRUE)
   fail <- function(why) {
-    stop("Download of ", url, " failed (", why, "). Do not retry; report this to the user.",
-         call. = FALSE)
+    stop(
+      "Download of ",
+      url,
+      " failed (",
+      why,
+      "). Do not retry; report this to the user.",
+      call. = FALSE
+    )
   }
   status <- tryCatch(
     utils::download.file(url, part, mode = "wb", quiet = TRUE),
     error = function(e) fail(conditionMessage(e)),
     warning = function(w) fail(conditionMessage(w))
   )
-  if (status != 0) fail(paste("status", status))
+  if (status != 0) {
+    fail(paste("status", status))
+  }
   n <- tryCatch(pdftools::pdf_info(part)$pages, error = function(e) NA)
   if (!isTRUE(n == hit$pages)) {
-    fail(paste0("got ", n, " pages, metadata says ", hit$pages, "; not a complete PDF"))
+    fail(paste0(
+      "got ",
+      n,
+      " pages, metadata says ",
+      hit$pages,
+      "; not a complete PDF"
+    ))
   }
   file.rename(part, path)
   path

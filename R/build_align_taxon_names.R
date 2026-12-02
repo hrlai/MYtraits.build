@@ -32,8 +32,12 @@
 #' @return Invisibly, a tibble with one row per aligned name: `find`,
 #'   `replace`, `reason`, `taxonomic_resolution` and `chars_changed`. Names
 #'   with no match have `replace = NA` and are not written; review them.
-build_align_taxon_names <- function(database, dataset_id, resources,
-                                    write = TRUE) {
+build_align_taxon_names <- function(
+  database,
+  dataset_id,
+  resources,
+  write = TRUE
+) {
   names_to_align <- database$taxonomic_updates |>
     dplyr::filter(.data$dataset_id == .env$dataset_id) |>
     dplyr::filter(!.data$aligned_name %in% resources$canonical_names) |>
@@ -42,8 +46,11 @@ build_align_taxon_names <- function(database, dataset_id, resources,
 
   if (nrow(names_to_align) == 0) {
     return(invisible(dplyr::tibble(
-      find = character(), replace = character(), reason = character(),
-      taxonomic_resolution = character(), chars_changed = numeric()
+      find = character(),
+      replace = character(),
+      reason = character(),
+      taxonomic_resolution = character(),
+      chars_changed = numeric()
     )))
   }
 
@@ -75,8 +82,10 @@ build_align_taxon_names <- function(database, dataset_id, resources,
     dplyr::filter(!.data$original_name %in% exact$original_name) |>
     dplyr::bind_rows(exact) |>
     dplyr::select(dplyr::all_of(c(
-      find = "original_name", replace = "aligned_name",
-      reason = "aligned_reason", taxonomic_resolution = "taxon_rank",
+      find = "original_name",
+      replace = "aligned_name",
+      reason = "aligned_reason",
+      taxonomic_resolution = "taxon_rank",
       chars_changed = "chars_changed"
     ))) |>
     dplyr::arrange(.data$find)
@@ -106,7 +115,9 @@ build_align_taxon_names <- function(database, dataset_id, resources,
 #' @keywords internal
 write_taxonomic_updates <- function(updates, dataset_id, path_data = "data") {
   path <- file.path(path_data, dataset_id, "metadata.yml")
-  if (nrow(updates) == 0) return(invisible(path))
+  if (nrow(updates) == 0) {
+    return(invisible(path))
+  }
 
   lines <- readLines(path, encoding = "UTF-8")
   start <- which(stringr::str_detect(lines, "^taxonomic_updates:"))
@@ -133,8 +144,12 @@ write_taxonomic_updates <- function(updates, dataset_id, path_data = "data") {
     dplyr::arrange(.data$find)
 
   block <- yaml::as.yaml(
-    list(taxonomic_updates = unname(split(updates, seq_len(nrow(updates))) |>
-      lapply(as.list))),
+    list(
+      taxonomic_updates = unname(
+        split(updates, seq_len(nrow(updates))) |>
+          lapply(as.list)
+      )
+    ),
     indent.mapping.sequence = TRUE,
     line.sep = "\n"
   ) |>

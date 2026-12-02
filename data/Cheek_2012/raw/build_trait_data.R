@@ -104,8 +104,15 @@ k <- function(piece, trait, value, clean = value, q = NA, em = NA, notes = NA) {
     notes
   )
 }
-num <- function(piece, trait, txt = piece, dim = NA, em = NA, q = NA,
-              notes = NA) {
+num <- function(
+  piece,
+  trait,
+  txt = piece,
+  dim = NA,
+  em = NA,
+  q = NA,
+  notes = NA
+) {
   r <- if (is.na(dim)) {
     flora_num_rows(flora_parse_range(txt))
   } else {
@@ -145,249 +152,581 @@ habit <- function(piece, h, substrate = "Terrestrial") {
 
 scored <- list(
   "Nepenthes" = bind_rows(
-    k("Carnivorous", "plant_alternative_energy_and_nutrient_acquisition_strategy", "carnivorous"),
+    k(
+      "Carnivorous",
+      "plant_alternative_energy_and_nutrient_acquisition_strategy",
+      "carnivorous"
+    ),
     k("dioecious", "sex_type", "dioecious"),
-    k("woody climbers", "plant_growth_form", "woody_climbers", "climber_woody",
-      q = "usually"),
-    k("or sometimes a sub-shrub (N. mirabilis)", "plant_growth_form",
-      "sub-shrub", "subshrub", q = "sometimes"),
-    k("terrestrial or epiphytic", "plant_growth_substrate",
-      "terrestrial epiphytic", "terrestrial epiphyte"),
-    k("Leaves spirally arranged", "leaf_arrangement", "spirally_arranged", "spiral"),
+    k(
+      "woody climbers",
+      "plant_growth_form",
+      "woody_climbers",
+      "climber_woody",
+      q = "usually"
+    ),
+    k(
+      "or sometimes a sub-shrub (N. mirabilis)",
+      "plant_growth_form",
+      "sub-shrub",
+      "subshrub",
+      q = "sometimes"
+    ),
+    k(
+      "terrestrial or epiphytic",
+      "plant_growth_substrate",
+      "terrestrial epiphytic",
+      "terrestrial epiphyte"
+    ),
+    k(
+      "Leaves spirally arranged",
+      "leaf_arrangement",
+      "spirally_arranged",
+      "spiral"
+    ),
     k("simple", "leaf_compoundness", "simple"),
     k("Inflorescences terminal", "inflorescence_type", "terminal"),
-    k("a paniculoid thyrse or raceme", "inflorescence_type",
-      "paniculoid_thyrse raceme", "panicle raceme",
-      notes = "Paniculoid thyrse scored as panicle (Cheek_2012 question 7)."),
-    k("locules opening by longitudinal slits", "flower_anther_dehiscence",
-      "longitudinal_slits", "longitudinal_slit"),
+    k(
+      "a paniculoid thyrse or raceme",
+      "inflorescence_type",
+      "paniculoid_thyrse raceme",
+      "panicle raceme",
+      notes = "Paniculoid thyrse scored as panicle (Cheek_2012 question 7)."
+    ),
+    k(
+      "locules opening by longitudinal slits",
+      "flower_anther_dehiscence",
+      "longitudinal_slits",
+      "longitudinal_slit"
+    ),
     k("extrorse", "flower_anther_orientation", "extrorse"),
-    k("gynoecium lacking", "flower_structural_sex_type", "unisexual",
-      notes = "Male flowers lack a gynoecium and female flowers an androecium."),
-    k("androecium lacking", "flower_structural_sex_type", "unisexual",
-      notes = "Male flowers lack a gynoecium and female flowers an androecium."),
-    num("a single whorl of 4 tepals (also interpreted as two whorls of two)",
-      "flower_perianth_parts_count", txt = "4 mm",
-      notes = "Tepals counted as perianth parts.") |>
+    k(
+      "gynoecium lacking",
+      "flower_structural_sex_type",
+      "unisexual",
+      notes = "Male flowers lack a gynoecium and female flowers an androecium."
+    ),
+    k(
+      "androecium lacking",
+      "flower_structural_sex_type",
+      "unisexual",
+      notes = "Male flowers lack a gynoecium and female flowers an androecium."
+    ),
+    num(
+      "a single whorl of 4 tepals (also interpreted as two whorls of two)",
+      "flower_perianth_parts_count",
+      txt = "4 mm",
+      notes = "Tepals counted as perianth parts."
+    ) |>
       mutate(unit = "{count}"),
-    k("free or basally united", "flower_perianth_fusion_categorical",
-      "free basally_united", "perianth_parts_unfused perianth_parts_fused_at_base"),
-    k("nectariferous", "flower_pollinator_reward", "nectariferous", "nectar",
-      notes = "Nectariferous tepals; the Reproductive biology paragraph adds that sessile glands cover the adaxial tepal surface with nectar."),
-    k(c("green", "brown or red"), "flower_colour", "green brown red",
-      "green red_brown", notes = "Tepal colour (female flowers; male perianth 'as in female') scored as flower colour."),
+    k(
+      "free or basally united",
+      "flower_perianth_fusion_categorical",
+      "free basally_united",
+      "perianth_parts_unfused perianth_parts_fused_at_base"
+    ),
+    k(
+      "nectariferous",
+      "flower_pollinator_reward",
+      "nectariferous",
+      "nectar",
+      notes = "Nectariferous tepals; the Reproductive biology paragraph adds that sessile glands cover the adaxial tepal surface with nectar."
+    ),
+    k(
+      c("green", "brown or red"),
+      "flower_colour",
+      "green brown red",
+      "green red_brown",
+      notes = "Tepal colour (female flowers; male perianth 'as in female') scored as flower colour."
+    ),
     k("ovary superior", "flower_ovary_position", "superior"),
     num("4-carpellate", "flower_structural_carpels_count", txt = "4 mm") |>
       mutate(unit = "{count}"),
-    k("placentation lamellar", "flower_gynoecium_placentation", "lamellar",
-      "laminar", notes = "Lamellar placentation scored as laminar (Cheek_2012 question 7)."),
-    k("Fruit a loculicidally dehiscent capsule of 4 valves containing 50–500 seeds",
-      "fruit_type", "capsule"),
-    k("Fruit a loculicidally dehiscent capsule of 4 valves containing 50–500 seeds",
-      "fruit_dehiscence", "dehiscent"),
+    k(
+      "placentation lamellar",
+      "flower_gynoecium_placentation",
+      "lamellar",
+      "laminar",
+      notes = "Lamellar placentation scored as laminar (Cheek_2012 question 7)."
+    ),
+    k(
+      "Fruit a loculicidally dehiscent capsule of 4 valves containing 50–500 seeds",
+      "fruit_type",
+      "capsule"
+    ),
+    k(
+      "Fruit a loculicidally dehiscent capsule of 4 valves containing 50–500 seeds",
+      "fruit_dehiscence",
+      "dehiscent"
+    ),
     k("Seeds fusiform", "seed_shape", "fusiform"),
-    num("3–25 mm long", "seed_length",
-      notes = "Seed length includes the long basal and apical appendages.")
+    num(
+      "3–25 mm long",
+      "seed_length",
+      notes = "Seed length includes the long basal and apical appendages."
+    )
   ),
   "Nepenthes albomarginata" = bind_rows(
     habit("Terrestrial climber 2(–10) m tall", "2(–10) m"),
-    k("narrowly oblanceolate to spathulate", "leaf_shape",
-      "narrowly_oblanceolate spathulate"),
+    k(
+      "narrowly oblanceolate to spathulate",
+      "leaf_shape",
+      "narrowly_oblanceolate spathulate"
+    ),
     k("margins entire", "leaf_margin", "entire"),
-    num("basal rosette leaves 20–36 × 2–3.5 cm", "leaf_length", dim = 1, em = rl),
-    num("basal rosette leaves 20–36 × 2–3.5 cm", "leaf_width", dim = 2, em = rl),
-    num("leaves on climbing stems 7–17 × 1.2–2 cm", "leaf_length", dim = 1, em = cl),
-    num("leaves on climbing stems 7–17 × 1.2–2 cm", "leaf_width", dim = 2, em = cl),
+    num(
+      "basal rosette leaves 20–36 × 2–3.5 cm",
+      "leaf_length",
+      dim = 1,
+      em = rl
+    ),
+    num(
+      "basal rosette leaves 20–36 × 2–3.5 cm",
+      "leaf_width",
+      dim = 2,
+      em = rl
+    ),
+    num(
+      "leaves on climbing stems 7–17 × 1.2–2 cm",
+      "leaf_length",
+      dim = 1,
+      em = cl
+    ),
+    num(
+      "leaves on climbing stems 7–17 × 1.2–2 cm",
+      "leaf_width",
+      dim = 2,
+      em = cl
+    ),
     k("apex acute", "leaf_apex_shape", "acute", em = cl),
     num("Male inflorescences 11–45 cm long", "inflorescence_length", em = mi),
-    num("tepals 1.75–2.5 × 1.2–1.5 mm", "flower_sepal_length", dim = 1, em = mf,
-      notes = tep),
-    num("Fruits: valves 25–29 × 2.2–2 mm", "fruit_length", dim = 1, notes = valve),
+    num(
+      "tepals 1.75–2.5 × 1.2–1.5 mm",
+      "flower_sepal_length",
+      dim = 1,
+      em = mf,
+      notes = tep
+    ),
+    num(
+      "Fruits: valves 25–29 × 2.2–2 mm",
+      "fruit_length",
+      dim = 1,
+      notes = valve
+    ),
     num("Seeds 10–12 mm long", "seed_length")
   ),
   "Nepenthes ampullaria" = bind_rows(
     habit("Terrestrial climber to 15 m tall", "to 15 m"),
-    k("laminas lanceolate to spathulate", "leaf_shape", "lanceolate spathulate"),
+    k(
+      "laminas lanceolate to spathulate",
+      "leaf_shape",
+      "lanceolate spathulate"
+    ),
     k("margins entire", "leaf_margin", "entire"),
     num("rosette leaves 2–5 × c. 0.5 cm", "leaf_length", dim = 1, em = rl),
     num("rosette leaves 2–5 × c. 0.5 cm", "leaf_width", dim = 2, em = rl),
-    num("climbing leaves c. 25 × 6 cm", "leaf_length", txt = "c. 25 cm", em = cl),
-    num("climbing leaves c. 25 × 6 cm", "leaf_width", txt = "c. 6 cm", em = cl,
-      notes = "'c.' read as applying to both dimensions."),
+    num(
+      "climbing leaves c. 25 × 6 cm",
+      "leaf_length",
+      txt = "c. 25 cm",
+      em = cl
+    ),
+    num(
+      "climbing leaves c. 25 × 6 cm",
+      "leaf_width",
+      txt = "c. 6 cm",
+      em = cl,
+      notes = "'c.' read as applying to both dimensions."
+    ),
     k("base attenuate", "leaf_base_shape", "attenuate"),
     k("apex acute", "leaf_apex_shape", "acute", q = "usually"),
     k("rarely acuminate", "leaf_apex_shape", "acuminate", q = "rarely"),
-    k("Male inflorescences paniculate to 40 cm long", "inflorescence_type",
-      "paniculate", "panicle", em = mi),
-    num("Male inflorescences paniculate to 40 cm long", "inflorescence_length",
-      txt = "to 40 cm", em = mi),
-    k("tepals green to yellow broadly elliptic", "flower_colour",
-      "green yellow", "green yellow_orange", em = mf,
-      notes = "Tepal colour scored as flower colour."),
+    k(
+      "Male inflorescences paniculate to 40 cm long",
+      "inflorescence_type",
+      "paniculate",
+      "panicle",
+      em = mi
+    ),
+    num(
+      "Male inflorescences paniculate to 40 cm long",
+      "inflorescence_length",
+      txt = "to 40 cm",
+      em = mi
+    ),
+    k(
+      "tepals green to yellow broadly elliptic",
+      "flower_colour",
+      "green yellow",
+      "green yellow_orange",
+      em = mf,
+      notes = "Tepal colour scored as flower colour."
+    ),
     num("4–5 × 3–5 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
     num("Fruits 25–30 mm long", "fruit_length"),
     num("Seeds 12–15 mm long", "seed_length")
   ),
   "Nepenthes benstonei" = bind_rows(
     habit("Terrestrial climber to 10 m tall", "to 10 m"),
-    k("sparse on stem", "stem_hairs", "hairs", "hairy",
-      notes = "Simple white hairs to 1 mm long, sparse on the stem."),
-    k("Leaves in life dull green with a white-blue waxy (glaucous) sheen",
-      "leaf_glaucousness", "glaucous"),
-    k("broadly linear-lanceolate to slightly spathulate", "leaf_shape",
-      "linear-lanceolate spathulate", "linear lanceolate spathulate",
-      notes = "Hyphenated shape scored as both levels; 'broadly' and 'slightly' not scored."),
-    num("lower leaf laminas 25–30(–60) × 4–5(–9) cm", "leaf_length", dim = 1,
-      em = "lower leaf"),
-    num("lower leaf laminas 25–30(–60) × 4–5(–9) cm", "leaf_width", dim = 2,
-      em = "lower leaf"),
-    k("upper surface with white hairs to 1 mm long", "leaf_hairs_adult_leaves",
-      "hairs", "hairy", em = "lower leaf upper surface"),
-    num("upper laminas to 20 × 4.5 cm", "leaf_length", txt = "to 20 cm",
-      em = "upper leaf"),
-    num("upper laminas to 20 × 4.5 cm", "leaf_width", txt = "to 4.5 cm",
-      em = "upper leaf"),
-    k("to a broad amplexicaul sheath clasping the stem for half to three-quarters of its circumference",
-      "leaf_base_shape", "sheath", "sheathing",
-      notes = "Amplexicaul sheath scored as sheathing (Cheek_2012 question 8)."),
+    k(
+      "sparse on stem",
+      "stem_hairs",
+      "hairs",
+      "hairy",
+      notes = "Simple white hairs to 1 mm long, sparse on the stem."
+    ),
+    k(
+      "Leaves in life dull green with a white-blue waxy (glaucous) sheen",
+      "leaf_glaucousness",
+      "glaucous"
+    ),
+    k(
+      "broadly linear-lanceolate to slightly spathulate",
+      "leaf_shape",
+      "linear-lanceolate spathulate",
+      "linear lanceolate spathulate",
+      notes = "Hyphenated shape scored as both levels; 'broadly' and 'slightly' not scored."
+    ),
+    num(
+      "lower leaf laminas 25–30(–60) × 4–5(–9) cm",
+      "leaf_length",
+      dim = 1,
+      em = "lower leaf"
+    ),
+    num(
+      "lower leaf laminas 25–30(–60) × 4–5(–9) cm",
+      "leaf_width",
+      dim = 2,
+      em = "lower leaf"
+    ),
+    k(
+      "upper surface with white hairs to 1 mm long",
+      "leaf_hairs_adult_leaves",
+      "hairs",
+      "hairy",
+      em = "lower leaf upper surface"
+    ),
+    num(
+      "upper laminas to 20 × 4.5 cm",
+      "leaf_length",
+      txt = "to 20 cm",
+      em = "upper leaf"
+    ),
+    num(
+      "upper laminas to 20 × 4.5 cm",
+      "leaf_width",
+      txt = "to 4.5 cm",
+      em = "upper leaf"
+    ),
+    k(
+      "to a broad amplexicaul sheath clasping the stem for half to three-quarters of its circumference",
+      "leaf_base_shape",
+      "sheath",
+      "sheathing",
+      notes = "Amplexicaul sheath scored as sheathing (Cheek_2012 question 8)."
+    ),
     k("margins entire", "leaf_margin", "entire"),
     k("apex rounded to acute@1", "leaf_apex_shape", "rounded acute"),
     num("male inflorescences to 50 cm long", "inflorescence_length", em = mi),
-    k("tepals green", "flower_colour", "green", em = mf,
-      notes = "Tepal colour scored as flower colour."),
+    k(
+      "tepals green",
+      "flower_colour",
+      "green",
+      em = mf,
+      notes = "Tepal colour scored as flower colour."
+    ),
     num("c. 4 × 3.5 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
     num("Fruits c. 16 mm long", "fruit_length"),
     num("Seeds 7–10 mm long", "seed_length")
   ),
   "Nepenthes gracilis" = bind_rows(
     habit("Terrestrial climber 2(–5) m tall", "2(–5) m"),
-    k("Indumentum absent from stems and upper surface of leaves", "stem_hairs",
-      "absent", "glabrous"),
-    k("Indumentum absent from stems and upper surface of leaves",
-      "leaf_hairs_adult_leaves", "absent", "glabrous", em = "upper surface"),
-    k("laminas of the climbing stems narrowly lanceolate", "leaf_shape",
-      "narrowly_lanceolate", em = cl),
+    k(
+      "Indumentum absent from stems and upper surface of leaves",
+      "stem_hairs",
+      "absent",
+      "glabrous"
+    ),
+    k(
+      "Indumentum absent from stems and upper surface of leaves",
+      "leaf_hairs_adult_leaves",
+      "absent",
+      "glabrous",
+      em = "upper surface"
+    ),
+    k(
+      "laminas of the climbing stems narrowly lanceolate",
+      "leaf_shape",
+      "narrowly_lanceolate",
+      em = cl
+    ),
     num("(6.5–)12–19 × (1–)1.5–2.8(–3.7) cm", "leaf_length", dim = 1, em = cl),
     num("(6.5–)12–19 × (1–)1.5–2.8(–3.7) cm", "leaf_width", dim = 2, em = cl),
     k("apex acute", "leaf_apex_shape", "acute", q = "usually", em = cl),
-    k("rarely acuminate", "leaf_apex_shape", "acuminate", q = "rarely", em = cl),
+    k(
+      "rarely acuminate",
+      "leaf_apex_shape",
+      "acuminate",
+      q = "rarely",
+      em = cl
+    ),
     num("basal rosette leaves to 3 cm long", "leaf_length", em = rl),
-    num("Male inflorescences (9.5–)15–22(–30) cm long", "inflorescence_length",
-      em = mi),
-    num("2.5–5 × 1.5–2.5 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
+    num(
+      "Male inflorescences (9.5–)15–22(–30) cm long",
+      "inflorescence_length",
+      em = mi
+    ),
+    num(
+      "2.5–5 × 1.5–2.5 mm",
+      "flower_sepal_length",
+      dim = 1,
+      em = mf,
+      notes = tep
+    ),
     num("Seeds c. 15 mm long", "seed_length"),
-    k("papillate at the centre", "seed_surface_texture", "papillate", "bumpy",
-      notes = seedtex)
+    k(
+      "papillate at the centre",
+      "seed_surface_texture",
+      "papillate",
+      "bumpy",
+      notes = seedtex
+    )
   ),
   "Nepenthes gracillima" = bind_rows(
     k("Terrestrial climber", "plant_growth_form", "climber"),
     k("Terrestrial climber", "plant_growth_substrate", "terrestrial"),
     num("1–5 m tall", "plant_height_climbing_plant", notes = climb_h),
-    k("laminas of climbing stems lanceolate to oblanceolate", "leaf_shape",
-      "lanceolate oblanceolate", em = cl),
+    k(
+      "laminas of climbing stems lanceolate to oblanceolate",
+      "leaf_shape",
+      "lanceolate oblanceolate",
+      em = cl
+    ),
     num("5–10(–16) × 1–1.5(–2) cm", "leaf_length", dim = 1, em = cl),
     num("5–10(–16) × 1–1.5(–2) cm", "leaf_width", dim = 2, em = cl),
     k("glabrous", "leaf_hairs_adult_leaves", "glabrous"),
     k("base cuneate", "leaf_base_shape", "cuneate", em = cl),
-    k("slightly auriculate", "leaf_base_shape", "auriculate", em = cl,
-      notes = "'slightly' not scored."),
+    k(
+      "slightly auriculate",
+      "leaf_base_shape",
+      "auriculate",
+      em = cl,
+      notes = "'slightly' not scored."
+    ),
     k("margin entire", "leaf_margin", "entire", em = cl),
     k("apex acute", "leaf_apex_shape", "acute", em = cl),
     k("rosette leaves oblanceolate", "leaf_shape", "oblanceolate", em = rl),
     num("4–7× 1–1.5 cm", "leaf_length", dim = 1, em = rl),
     num("4–7× 1–1.5 cm", "leaf_width", dim = 2, em = rl),
     num("Male inflorescences 23–27 cm long", "inflorescence_length", em = mi),
-    num("3.5–4 × 2 mm", "flower_sepal_length", dim = 1, em = mf,
-      notes = paste(tep, "Unit added in source_fixes.csv (Cheek_2012 question 5).")),
+    num(
+      "3.5–4 × 2 mm",
+      "flower_sepal_length",
+      dim = 1,
+      em = mf,
+      notes = paste(
+        tep,
+        "Unit added in source_fixes.csv (Cheek_2012 question 5)."
+      )
+    ),
     num("Fruits: valves c. 18 × 3 mm", "fruit_length", dim = 1, notes = valve),
     num("Seeds 9–10 mm long", "seed_length"),
     k("central body smooth", "seed_surface_texture", "smooth", notes = seedtex)
   ),
   "Nepenthes macfarlanei" = bind_rows(
     k("Terrestrial", "plant_growth_substrate", "terrestrial", q = "usually"),
-    k("sometimes epiphytic or climber to 3 m tall", "plant_growth_substrate",
-      "epiphytic", "epiphyte", q = "sometimes"),
-    k("sometimes epiphytic or climber to 3 m tall", "plant_growth_form",
-      "climber", q = "sometimes"),
-    num("sometimes epiphytic or climber to 3 m tall",
-      "plant_height_climbing_plant", txt = "to 3 m", notes = climb_h),
-    k("laminas oblong or narrowly elliptic-oblanceolate", "leaf_shape",
+    k(
+      "sometimes epiphytic or climber to 3 m tall",
+      "plant_growth_substrate",
+      "epiphytic",
+      "epiphyte",
+      q = "sometimes"
+    ),
+    k(
+      "sometimes epiphytic or climber to 3 m tall",
+      "plant_growth_form",
+      "climber",
+      q = "sometimes"
+    ),
+    num(
+      "sometimes epiphytic or climber to 3 m tall",
+      "plant_height_climbing_plant",
+      txt = "to 3 m",
+      notes = climb_h
+    ),
+    k(
+      "laminas oblong or narrowly elliptic-oblanceolate",
+      "leaf_shape",
       "oblong narrowly_elliptic-oblanceolate",
       "oblong narrowly_elliptical oblanceolate",
-      notes = "Hyphenated shape scored as both levels; 'narrowly' read with the first."),
+      notes = "Hyphenated shape scored as both levels; 'narrowly' read with the first."
+    ),
     k("base cuneate", "leaf_base_shape", "cuneate"),
     k("auriculate", "leaf_base_shape", "auriculate"),
     k("margin entire", "leaf_margin", "entire"),
     k("apex rounded to acute", "leaf_apex_shape", "rounded acute"),
-    num("c. 15.5–35 × 1.8–4 cm", "leaf_length", txt = "15.5–35 × 1.8–4 cm",
-      dim = 1, em = "short-stem leaf", notes = "Printed 'c.': approximate range."),
-    num("c. 15.5–35 × 1.8–4 cm", "leaf_width", txt = "15.5–35 × 1.8–4 cm",
-      dim = 2, em = "short-stem leaf", notes = "Printed 'c.': approximate range."),
+    num(
+      "c. 15.5–35 × 1.8–4 cm",
+      "leaf_length",
+      txt = "15.5–35 × 1.8–4 cm",
+      dim = 1,
+      em = "short-stem leaf",
+      notes = "Printed 'c.': approximate range."
+    ),
+    num(
+      "c. 15.5–35 × 1.8–4 cm",
+      "leaf_width",
+      txt = "15.5–35 × 1.8–4 cm",
+      dim = 2,
+      em = "short-stem leaf",
+      notes = "Printed 'c.': approximate range."
+    ),
     num("4–10.5(–11.9) × 1.5–2.3(–2.7) cm", "leaf_length", dim = 1, em = cl),
     num("4–10.5(–11.9) × 1.5–2.3(–2.7) cm", "leaf_width", dim = 2, em = cl),
     num("Male inflorescences 14–26 cm long", "inflorescence_length", em = mi),
     num("c. 4 × 2.5 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
     num("Fruits: valves 14.5–20 mm long", "fruit_length", notes = valve),
     num("Seeds 10–12 mm long", "seed_length"),
-    k("tuberculate at centre", "seed_surface_texture", "tuberculate", "bumpy",
-      notes = seedtex)
+    k(
+      "tuberculate at centre",
+      "seed_surface_texture",
+      "tuberculate",
+      "bumpy",
+      notes = seedtex
+    )
   ),
   "Nepenthes mirabilis" = bind_rows(
-    k("Terrestrial sub-shrub or climber to 10 m tall", "plant_growth_form",
-      "sub-shrub climber", "subshrub climber"),
-    k("Terrestrial sub-shrub or climber to 10 m tall", "plant_growth_substrate",
-      "terrestrial"),
-    num("Terrestrial sub-shrub or climber to 10 m tall",
-      "plant_height_climbing_plant", txt = "to 10 m", notes = climb_h),
-    k("laminas lanceolate or oblong", "leaf_shape", "lanceolate oblong",
-      em = "rosette and short-stem leaf"),
-    k("apex acuminate", "leaf_apex_shape", "acuminate",
-      em = "rosette and short-stem leaf"),
+    k(
+      "Terrestrial sub-shrub or climber to 10 m tall",
+      "plant_growth_form",
+      "sub-shrub climber",
+      "subshrub climber"
+    ),
+    k(
+      "Terrestrial sub-shrub or climber to 10 m tall",
+      "plant_growth_substrate",
+      "terrestrial"
+    ),
+    num(
+      "Terrestrial sub-shrub or climber to 10 m tall",
+      "plant_height_climbing_plant",
+      txt = "to 10 m",
+      notes = climb_h
+    ),
+    k(
+      "laminas lanceolate or oblong",
+      "leaf_shape",
+      "lanceolate oblong",
+      em = "rosette and short-stem leaf"
+    ),
+    k(
+      "apex acuminate",
+      "leaf_apex_shape",
+      "acuminate",
+      em = "rosette and short-stem leaf"
+    ),
     num("3–20 cm long", "petiole_length", em = cl),
-    k(c("obovate", "oblong or lanceolate"), "leaf_shape",
-      "obovate oblong lanceolate", em = cl),
+    k(
+      c("obovate", "oblong or lanceolate"),
+      "leaf_shape",
+      "obovate oblong lanceolate",
+      em = cl
+    ),
     num("(15–)20–40 × 4–10 cm", "leaf_length", dim = 1, em = cl),
     num("(15–)20–40 × 4–10 cm", "leaf_width", dim = 2, em = cl),
     k("margin entire", "leaf_margin", "entire", em = cl),
     k("apex acute", "leaf_apex_shape", "acute", em = cl),
-    num("Male inflorescences 24–41(–50) cm long", "inflorescence_length", em = mi),
-    num("(2–)4–4.5(–6) × (2–)3.5–4(–4.5) mm", "flower_sepal_length", dim = 1,
-      em = mf, notes = tep),
+    num(
+      "Male inflorescences 24–41(–50) cm long",
+      "inflorescence_length",
+      em = mi
+    ),
+    num(
+      "(2–)4–4.5(–6) × (2–)3.5–4(–4.5) mm",
+      "flower_sepal_length",
+      dim = 1,
+      em = mf,
+      notes = tep
+    ),
     num("Fruits: valves 18–20 mm long", "fruit_length", notes = valve),
     num("Seeds 15–16 mm long", "seed_length")
   ),
   "Nepenthes rafflesiana" = bind_rows(
     habit("Terrestrial climber 2–6 m tall", "2–6 m"),
     num("4–17 cm long", "petiole_length"),
-    k("of short stems narrowly oblong", "leaf_shape", "narrowly_oblong",
-      em = "short-stem leaf"),
-    num("(12–)17–37(–45) × (3–)4–7(–11) cm", "leaf_length", dim = 1,
-      em = "short-stem leaf"),
-    num("(12–)17–37(–45) × (3–)4–7(–11) cm", "leaf_width", dim = 2,
-      em = "short-stem leaf"),
-    k("base abruptly acute or attenuate", "leaf_base_shape", "acute attenuate",
-      em = "short-stem leaf", notes = "'abruptly' not scored."),
+    k(
+      "of short stems narrowly oblong",
+      "leaf_shape",
+      "narrowly_oblong",
+      em = "short-stem leaf"
+    ),
+    num(
+      "(12–)17–37(–45) × (3–)4–7(–11) cm",
+      "leaf_length",
+      dim = 1,
+      em = "short-stem leaf"
+    ),
+    num(
+      "(12–)17–37(–45) × (3–)4–7(–11) cm",
+      "leaf_width",
+      dim = 2,
+      em = "short-stem leaf"
+    ),
+    k(
+      "base abruptly acute or attenuate",
+      "leaf_base_shape",
+      "acute attenuate",
+      em = "short-stem leaf",
+      notes = "'abruptly' not scored."
+    ),
     k("margin entire", "leaf_margin", "entire", em = "short-stem leaf"),
-    k("apex acute or slightly acuminate", "leaf_apex_shape", "acute acuminate",
-      em = "short-stem leaf", notes = "'slightly' not scored."),
+    k(
+      "apex acute or slightly acuminate",
+      "leaf_apex_shape",
+      "acute acuminate",
+      em = "short-stem leaf",
+      notes = "'slightly' not scored."
+    ),
     num("10–20(–30) × (3–)3.5–5.5(–7) cm", "leaf_length", dim = 1, em = cl),
     num("10–20(–30) × (3–)3.5–5.5(–7) cm", "leaf_width", dim = 2, em = cl),
-    num("Male inflorescences (12–)18.5–49 cm long", "inflorescence_length",
-      em = mi),
-    k("tepals red or brown-red", "flower_colour", "red brown-red", "red_brown",
-      em = mf, notes = "Tepal colour scored as flower colour."),
+    num(
+      "Male inflorescences (12–)18.5–49 cm long",
+      "inflorescence_length",
+      em = mi
+    ),
+    k(
+      "tepals red or brown-red",
+      "flower_colour",
+      "red brown-red",
+      "red_brown",
+      em = mf,
+      notes = "Tepal colour scored as flower colour."
+    ),
     num("(5–)6–7 × 5 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
-    num("valves (16–)28–40 × (0.5–)0.6–10 mm", "fruit_length", dim = 1,
-      notes = valve),
+    num(
+      "valves (16–)28–40 × (0.5–)0.6–10 mm",
+      "fruit_length",
+      dim = 1,
+      notes = valve
+    ),
     num("Seeds (12–)17–18 × 0.2–0.4 mm", "seed_length", dim = 1),
     num("Seeds (12–)17–18 × 0.2–0.4 mm", "seed_width", dim = 2)
   ),
   "Nepenthes ramispina" = bind_rows(
     habit("Terrestrial climber to 5 m tall", "to 5 m"),
-    k("Indumentum on stems sparingly tomentose", "stem_hairs", "tomentose",
-      "hairy"),
-    k("laminas obovate-oblong", "leaf_shape", "obovate-oblong", "obovate oblong",
-      notes = "Hyphenated shape scored as both levels."),
+    k(
+      "Indumentum on stems sparingly tomentose",
+      "stem_hairs",
+      "tomentose",
+      "hairy"
+    ),
+    k(
+      "laminas obovate-oblong",
+      "leaf_shape",
+      "obovate-oblong",
+      "obovate oblong",
+      notes = "Hyphenated shape scored as both levels."
+    ),
     num("to 16 × 3.1 cm", "leaf_length", txt = "to 16 cm"),
     num("to 16 × 3.1 cm", "leaf_width", txt = "to 3.1 cm"),
     k("glabrous", "leaf_hairs_adult_leaves", "glabrous"),
@@ -398,48 +737,109 @@ scored <- list(
     num("c. 4.5 × 2 mm", "flower_sepal_length", dim = 1, em = mf, notes = tep),
     num("Fruits: valves c. 20 × 3 mm", "fruit_length", dim = 1, notes = valve),
     num("Seeds c. 12 mm long", "seed_length"),
-    k("central body tuberculate", "seed_surface_texture", "tuberculate", "bumpy",
-      notes = seedtex)
+    k(
+      "central body tuberculate",
+      "seed_surface_texture",
+      "tuberculate",
+      "bumpy",
+      notes = seedtex
+    )
   ),
   "Nepenthes sanguinea" = bind_rows(
     habit("Terrestrial climber to at least 6 m tall", "to 6 m") |>
-      mutate(notes = if_else(
-        trait == "plant_height_climbing_plant",
-        paste(climb_h, "Printed 'to at least 6 m': scored as a maximum of 6 m."),
-        notes
-      )),
-    k("thinnest and long-spathulate", "leaf_shape", "long-spathulate",
-      "spathulate", em = "lower climbing-stem leaf"),
-    num("to 20 × 5.2 cm", "leaf_length", txt = "to 20 cm",
-      em = "lower climbing-stem leaf"),
-    num("to 20 × 5.2 cm", "leaf_width", txt = "to 5.2 cm",
-      em = "lower climbing-stem leaf"),
+      mutate(
+        notes = if_else(
+          trait == "plant_height_climbing_plant",
+          paste(
+            climb_h,
+            "Printed 'to at least 6 m': scored as a maximum of 6 m."
+          ),
+          notes
+        )
+      ),
+    k(
+      "thinnest and long-spathulate",
+      "leaf_shape",
+      "long-spathulate",
+      "spathulate",
+      em = "lower climbing-stem leaf"
+    ),
+    num(
+      "to 20 × 5.2 cm",
+      "leaf_length",
+      txt = "to 20 cm",
+      em = "lower climbing-stem leaf"
+    ),
+    num(
+      "to 20 × 5.2 cm",
+      "leaf_width",
+      txt = "to 5.2 cm",
+      em = "lower climbing-stem leaf"
+    ),
     k("glabrous", "leaf_hairs_adult_leaves", "glabrous"),
-    k("base spathulate or cuneate", "leaf_base_shape", "cuneate",
+    k(
+      "base spathulate or cuneate",
+      "leaf_base_shape",
+      "cuneate",
       em = "lower climbing-stem leaf",
-      notes = "'spathulate' base has no leaf_base_shape level; not scored."),
-    k("auriculate", "leaf_base_shape", "auriculate", q = "usually",
+      notes = "'spathulate' base has no leaf_base_shape level; not scored."
+    ),
+    k(
+      "auriculate",
+      "leaf_base_shape",
+      "auriculate",
+      q = "usually",
       em = "lower climbing-stem leaf",
-      notes = "'rarely not auriculate' is a negative phrase; not scored."),
-    k("apex obtuse to slightly acuminate", "leaf_apex_shape", "obtuse acuminate",
-      em = "lower climbing-stem leaf", notes = "'slightly' not scored."),
+      notes = "'rarely not auriculate' is a negative phrase; not scored."
+    ),
+    k(
+      "apex obtuse to slightly acuminate",
+      "leaf_apex_shape",
+      "obtuse acuminate",
+      em = "lower climbing-stem leaf",
+      notes = "'slightly' not scored."
+    ),
     k("oblong", "leaf_shape", "oblong", em = "upper climbing-stem leaf"),
-    num("10–15.5 × 2.1–3.4 cm", "leaf_length", dim = 1,
-      em = "upper climbing-stem leaf"),
-    num("10–15.5 × 2.1–3.4 cm", "leaf_width", dim = 2,
-      em = "upper climbing-stem leaf"),
-    k("leaf laminas of the basal rosettes mostly oblanceolate-spathulate",
-      "leaf_shape", "oblanceolate-spathulate", "oblanceolate spathulate",
-      q = "mostly", em = rl, notes = "Hyphenated shape scored as both levels."),
+    num(
+      "10–15.5 × 2.1–3.4 cm",
+      "leaf_length",
+      dim = 1,
+      em = "upper climbing-stem leaf"
+    ),
+    num(
+      "10–15.5 × 2.1–3.4 cm",
+      "leaf_width",
+      dim = 2,
+      em = "upper climbing-stem leaf"
+    ),
+    k(
+      "leaf laminas of the basal rosettes mostly oblanceolate-spathulate",
+      "leaf_shape",
+      "oblanceolate-spathulate",
+      "oblanceolate spathulate",
+      q = "mostly",
+      em = rl,
+      notes = "Hyphenated shape scored as both levels."
+    ),
     num("7–8.5 × c. 2.5 cm", "leaf_length", dim = 1, em = rl),
     num("7–8.5 × c. 2.5 cm", "leaf_width", dim = 2, em = rl),
     num("Male inflorescences 35–65 cm long", "inflorescence_length", em = mi),
-    num("c. 3 × 1.5(–2) mm long", "flower_sepal_length", txt = "c. 3 mm",
-      em = mf, notes = tep),
+    num(
+      "c. 3 × 1.5(–2) mm long",
+      "flower_sepal_length",
+      txt = "c. 3 mm",
+      em = mf,
+      notes = tep
+    ),
     num("Fruits: valves 20–25 mm long", "fruit_length", notes = valve),
     num("Seeds 8–12 mm long", "seed_length"),
-    k("rugose in centre", "seed_surface_texture", "rugose", "rough",
-      notes = seedtex)
+    k(
+      "rugose in centre",
+      "seed_surface_texture",
+      "rugose",
+      "rough",
+      notes = seedtex
+    )
   )
 )
 
@@ -448,19 +848,23 @@ scored <- list(
 scored_rows <- imap(scored, \(rows, b) {
   pb <- pieces |> filter(block == b)
   rows |>
-    mutate(pid = map(piece, \(ps) {
-      map_int(ps, \(x) {
-        # "text@2": the second piece with this text (repeated wording).
-        occ <- as.integer(str_match(x, "@(\\d)$")[, 2])
-        x <- str_remove(x, "@\\d$")
-        hit <- pb$pid[pb$piece == x]
-        if (!is.na(occ)) hit <- hit[occ]
-        if (length(hit) != 1) {
-          stop(b, ": piece '", x, "' matched ", length(hit), " pieces")
-        }
-        hit
+    mutate(
+      pid = map(piece, \(ps) {
+        map_int(ps, \(x) {
+          # "text@2": the second piece with this text (repeated wording).
+          occ <- as.integer(str_match(x, "@(\\d)$")[, 2])
+          x <- str_remove(x, "@\\d$")
+          hit <- pb$pid[pb$piece == x]
+          if (!is.na(occ)) {
+            hit <- hit[occ]
+          }
+          if (length(hit) != 1) {
+            stop(b, ": piece '", x, "' matched ", length(hit), " pieces")
+          }
+          hit
+        })
       })
-    }))
+    )
 }) |>
   bind_rows()
 
@@ -511,9 +915,30 @@ organ_of <- function(x) {
 character_of <- function(x) {
   ch <- c(
     if (str_detect(x, "\\d")) "size or number",
-    if (str_detect(x, "\\b(green|red|white|yellow|brown|purple|maroon|cream|coppery|black|ivory|pink|glaucous|colour)\\b")) "colour",
-    if (str_detect(x, "hairs|glabr|tomentose|pubescent|velvety|indumentum|Indumentum|glands")) "indumentum or glands",
-    if (str_detect(x, "late|form|ovoid|cylindric|globose|elliptic|ovate|orbicular|shaped|oblong|angular|terete|flattened|hipped|ventricose|spathulate")) "shape"
+    if (
+      str_detect(
+        x,
+        "\\b(green|red|white|yellow|brown|purple|maroon|cream|coppery|black|ivory|pink|glaucous|colour)\\b"
+      )
+    ) {
+      "colour"
+    },
+    if (
+      str_detect(
+        x,
+        "hairs|glabr|tomentose|pubescent|velvety|indumentum|Indumentum|glands"
+      )
+    ) {
+      "indumentum or glands"
+    },
+    if (
+      str_detect(
+        x,
+        "late|form|ovoid|cylindric|globose|elliptic|ovate|orbicular|shaped|oblong|angular|terete|flattened|hipped|ventricose|spathulate"
+      )
+    ) {
+      "shape"
+    }
   )
   if (length(ch)) paste(ch, collapse = ", ") else "description"
 }
@@ -542,8 +967,15 @@ desc_unmapped <- pieces |>
     notes = flora_unmapped_note(organ, map_chr(trait_value_raw, character_of)),
     source_section = "Description"
   ) |>
-  select(block, rank, trait_value_raw, pdf_page, printed_page, notes,
-         source_section)
+  select(
+    block,
+    rank,
+    trait_value_raw,
+    pdf_page,
+    printed_page,
+    notes,
+    source_section
+  )
 
 # ---- other sections ------------------------------------------------------------------
 
@@ -587,8 +1019,18 @@ sec_unmapped <- map(seq_len(nrow(sec_paras)), \(r) {
 # Scored statements from the genus Morphology and Reproductive biology
 # paragraphs and from species Ecology. `taxon` is the taxon the statement is
 # about; it can be a species named inside a genus paragraph.
-sec <- function(taxon, from, section, fragment, trait, value, clean = value,
-                q = NA, notes = NA, source_id = NA) {
+sec <- function(
+  taxon,
+  from,
+  section,
+  fragment,
+  trait,
+  value,
+  clean = value,
+  q = NA,
+  notes = NA,
+  source_id = NA
+) {
   p <- paras |> filter(block == from, .data$section == .env$section)
   stopifnot(nrow(p) == 1, str_detect(p$text_n, fixed(fragment)))
   pg <- page_of(p, fragment)
@@ -612,44 +1054,98 @@ sec <- function(taxon, from, section, fragment, trait, value, clean = value,
 }
 RB <- "Reproductive biology"
 sec_scored <- bind_rows(
-  sec("Nepenthes", "Nepenthes", "Morphology",
-      "finally become lianas with climbing stems and even longer internodes, the stems being supported by the twining leaf tendrils",
-      "plant_climbing_mechanism", "tendrils"),
-  sec("Nepenthes", "Nepenthes", RB,
-      "Being dioecious, all Nepenthes species are obligate outbreeders",
-      "breeding_system", "obligate_outbreeders", "allogamy",
-      notes = "Obligate outbreeding scored as allogamy."),
-  sec("Nepenthes", "Nepenthes", RB,
-      "At maturity, the capsule valves open slightly allowing the light seeds with air-filled, thread-like appendages to be blown away by gusts of wind",
-      "dispersal_syndrome", "blown_away_by_gusts_of_wind", "anemochory"),
-  sec("Nepenthes gracilis", "Nepenthes", RB,
-      "In N. gracilis pollen is shed between 1600 and 1800 h when both the male and female flowers emit a heavy foetid smell (Lim & Prakash, 1973)",
-      "flower_scent_production", "heavy_foetid_smell", "scent_produced",
-      notes = "From the genus Reproductive biology paragraph, citing Lim & Prakash (1973).",
-      source_id = "Lim_1973"),
-  sec("Nepenthes macfarlanei", "Nepenthes", RB,
-      "For N. macfarlanei, Chua (2000) observed flower odour as slightly musky or foetid",
-      "flower_scent_production", "slightly_musky_or_foetid", "scent_produced",
-      notes = "From the genus Reproductive biology paragraph, citing Chua (2000).",
-      source_id = "Chua_2000"),
-  sec("Nepenthes macfarlanei", "Nepenthes", RB,
-      "She suggested muscid flies as the pollinators because they occasionally visited the flowers",
-      "flower_visitor", "muscid_flies", "fly",
-      notes = "Visits observed (Chua 2000); the suggested pollinator role is hedged and not scored.",
-      source_id = "Chua_2000"),
-  sec("Nepenthes ampullaria", "Nepenthes", RB,
-      "Clarke (2001) recorded that N. ampullaria flowers produce a ‘foul musky smell’ in daytime",
-      "flower_scent_production", "foul_musky_smell", "scent_produced",
-      notes = "From the genus Reproductive biology paragraph, citing Clarke (2001); the suggested carrion-fly pollination is hedged and not scored.",
-      source_id = "Clarke_2001"),
-  sec("Nepenthes mirabilis", "Nepenthes", RB,
-      "noted that inflorescences of N. mirabilis smelled of mice droppings",
-      "flower_scent_production", "smelled_of_mice_droppings", "scent_produced",
-      notes = "From the genus Reproductive biology paragraph, citing Cheek & Jebb (2001), Flora Malesiana.",
-      source_id = "Cheek_2001"),
-  sec("Nepenthes sanguinea", "Nepenthes sanguinea", "Ecology",
-      "sometimes epiphytic on branches and tree trunks covered by a thick layer of moss",
-      "plant_growth_substrate", "epiphytic", "epiphyte", q = "sometimes")
+  sec(
+    "Nepenthes",
+    "Nepenthes",
+    "Morphology",
+    "finally become lianas with climbing stems and even longer internodes, the stems being supported by the twining leaf tendrils",
+    "plant_climbing_mechanism",
+    "tendrils"
+  ),
+  sec(
+    "Nepenthes",
+    "Nepenthes",
+    RB,
+    "Being dioecious, all Nepenthes species are obligate outbreeders",
+    "breeding_system",
+    "obligate_outbreeders",
+    "allogamy",
+    notes = "Obligate outbreeding scored as allogamy."
+  ),
+  sec(
+    "Nepenthes",
+    "Nepenthes",
+    RB,
+    "At maturity, the capsule valves open slightly allowing the light seeds with air-filled, thread-like appendages to be blown away by gusts of wind",
+    "dispersal_syndrome",
+    "blown_away_by_gusts_of_wind",
+    "anemochory"
+  ),
+  sec(
+    "Nepenthes gracilis",
+    "Nepenthes",
+    RB,
+    "In N. gracilis pollen is shed between 1600 and 1800 h when both the male and female flowers emit a heavy foetid smell (Lim & Prakash, 1973)",
+    "flower_scent_production",
+    "heavy_foetid_smell",
+    "scent_produced",
+    notes = "From the genus Reproductive biology paragraph, citing Lim & Prakash (1973).",
+    source_id = "Lim_1973"
+  ),
+  sec(
+    "Nepenthes macfarlanei",
+    "Nepenthes",
+    RB,
+    "For N. macfarlanei, Chua (2000) observed flower odour as slightly musky or foetid",
+    "flower_scent_production",
+    "slightly_musky_or_foetid",
+    "scent_produced",
+    notes = "From the genus Reproductive biology paragraph, citing Chua (2000).",
+    source_id = "Chua_2000"
+  ),
+  sec(
+    "Nepenthes macfarlanei",
+    "Nepenthes",
+    RB,
+    "She suggested muscid flies as the pollinators because they occasionally visited the flowers",
+    "flower_visitor",
+    "muscid_flies",
+    "fly",
+    notes = "Visits observed (Chua 2000); the suggested pollinator role is hedged and not scored.",
+    source_id = "Chua_2000"
+  ),
+  sec(
+    "Nepenthes ampullaria",
+    "Nepenthes",
+    RB,
+    "Clarke (2001) recorded that N. ampullaria flowers produce a ‘foul musky smell’ in daytime",
+    "flower_scent_production",
+    "foul_musky_smell",
+    "scent_produced",
+    notes = "From the genus Reproductive biology paragraph, citing Clarke (2001); the suggested carrion-fly pollination is hedged and not scored.",
+    source_id = "Clarke_2001"
+  ),
+  sec(
+    "Nepenthes mirabilis",
+    "Nepenthes",
+    RB,
+    "noted that inflorescences of N. mirabilis smelled of mice droppings",
+    "flower_scent_production",
+    "smelled_of_mice_droppings",
+    "scent_produced",
+    notes = "From the genus Reproductive biology paragraph, citing Cheek & Jebb (2001), Flora Malesiana.",
+    source_id = "Cheek_2001"
+  ),
+  sec(
+    "Nepenthes sanguinea",
+    "Nepenthes sanguinea",
+    "Ecology",
+    "sometimes epiphytic on branches and tree trunks covered by a thick layer of moss",
+    "plant_growth_substrate",
+    "epiphytic",
+    "epiphyte",
+    q = "sometimes"
+  )
 )
 
 # ---- copy-down and assembly ------------------------------------------------------------
@@ -669,7 +1165,9 @@ members <- tibble(
 )
 copied <- flora_copy_down(genus_scored, own, members)
 rejected <- attr(copied, "rejected")
-if (nrow(rejected)) print(rejected)
+if (nrow(rejected)) {
+  print(rejected)
+}
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
@@ -686,9 +1184,19 @@ out <- bind_rows(
     # FPM species descriptions describe the species in Peninsular Malaysia;
     # genus values and statements cited from other works have no region.
     population_region = if_else(
-      taxon_name %in% species & is.na(rank_scored_from) & is.na(source_id) &
-        source_section %in% c("Description", "Ecology", "Distribution", "Note",
-                              "Uses", "Conservation status"),
+      taxon_name %in%
+        species &
+        is.na(rank_scored_from) &
+        is.na(source_id) &
+        source_section %in%
+          c(
+            "Description",
+            "Ecology",
+            "Distribution",
+            "Note",
+            "Uses",
+            "Conservation status"
+          ),
       PM,
       NA_character_
     ),
@@ -722,11 +1230,24 @@ n_mapped <- out |>
   filter(!is.na(trait)) |>
   count(taxon_name, name = "n_mapped_rows")
 tibble(
-  taxon_name = c("Nepenthes", species, hybrids,
-                 "Nepenthes alata", "Nepenthes reinwardtiana"),
-  taxon_rank = c("genus", rep("species", length(species) + length(hybrids) + 2)),
-  status = c("accepted", rep("accepted", length(species)),
-             rep("named hybrid", length(hybrids)), "excluded", "excluded")
+  taxon_name = c(
+    "Nepenthes",
+    species,
+    hybrids,
+    "Nepenthes alata",
+    "Nepenthes reinwardtiana"
+  ),
+  taxon_rank = c(
+    "genus",
+    rep("species", length(species) + length(hybrids) + 2)
+  ),
+  status = c(
+    "accepted",
+    rep("accepted", length(species)),
+    rep("named hybrid", length(hybrids)),
+    "excluded",
+    "excluded"
+  )
 ) |>
   left_join(n_mapped, by = "taxon_name") |>
   mutate(

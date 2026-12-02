@@ -16,7 +16,16 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.github/hooks/check_main_up_to_date.py\""
+            "command": "command -v uvr >/dev/null 2>&1 || exit 0; cd \"$CLAUDE_PROJECT_DIR\" && R_PROFILE_USER=/dev/null uvr run -q .github/hooks/check_bash_command.R"
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v uvr >/dev/null 2>&1 || exit 0; cd \"$CLAUDE_PROJECT_DIR\" && R_PROFILE_USER=/dev/null uvr run -q .github/hooks/check_generated_files.R"
           }
         ]
       }
@@ -27,7 +36,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.github/hooks/check_metadata_yml.py\""
+            "command": "command -v uvr >/dev/null 2>&1 || exit 0; cd \"$CLAUDE_PROJECT_DIR\" && R_PROFILE_USER=/dev/null uvr run -q .github/hooks/check_metadata_yml.R"
           }
         ]
       }

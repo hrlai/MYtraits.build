@@ -74,4 +74,6 @@ paras <- flora_segment(
   # hybrids give a comparative paragraph opening "Intermediate".
   desc_start_re = "^(Carnivorous|Terrestrial|Intermediate)\\b"
 ) |>
-  mutate(section = str_replace(section, "Conservation Status", "Conservation status"))
+  mutate(
+    section = str_replace(section, "Conservation Status", "Conservation status")
+  )

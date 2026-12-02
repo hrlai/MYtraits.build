@@ -93,7 +93,10 @@ headers <- list(
     ),
     rank = \(x) if (str_detect(x, " var\\. ")) "variety" else "species",
     block = \(x, sp) {
-      str_extract(x, paste0("(", gen_re, ") [a-z-]+( Decne\\. var\\. [a-z]+)?")) |>
+      str_extract(
+        x,
+        paste0("(", gen_re, ") [a-z-]+( Decne\\. var\\. [a-z]+)?")
+      ) |>
         str_remove(" Decne\\.")
     },
     sets_species = TRUE
@@ -103,7 +106,9 @@ headers <- list(
     name = "infra",
     re = "^(forma|subsp\\.|var\\.) [a-z-]+",
     rank = rank_of,
-    block = \(x, sp) paste(sp, str_extract(x, "^(forma|subsp\\.|var\\.) [a-z-]+"))
+    block = \(x, sp) {
+      paste(sp, str_extract(x, "^(forma|subsp\\.|var\\.) [a-z-]+"))
+    }
   )
 )
 
@@ -168,7 +173,8 @@ single_infra <- c(
 paras <- paras |>
   mutate(
     section = case_when(
-      rank %in% c("forma", "subspecies", "variety") &
+      rank %in%
+        c("forma", "subspecies", "variety") &
         section != "Description" &
         !block %in% single_infra ~
         "Infraspecific annotation",

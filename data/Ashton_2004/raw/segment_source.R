@@ -14,8 +14,15 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Dipterocarpaceae.pdf"
 genera <- c(
-  "Anisoptera", "Cotylelobium", "Dipterocarpus", "Dryobalanops", "Hopea",
-  "Parashorea", "Shorea", "Upuna", "Vatica"
+  "Anisoptera",
+  "Cotylelobium",
+  "Dipterocarpus",
+  "Dryobalanops",
+  "Hopea",
+  "Parashorea",
+  "Shorea",
+  "Upuna",
+  "Vatica"
 )
 gen_re <- paste(genera, collapse = "|")
 
@@ -33,7 +40,8 @@ lines <- flora_read_pdf_lines(
 ) |>
   mutate(
     # footnote to the family introduction (p. 65)
-    drop = drop | str_detect(t, "^\\*Brunig, E\\.F\\. 1966|^Vegetation und Ökologie")
+    drop = drop |
+      str_detect(t, "^\\*Brunig, E\\.F\\. 1966|^Vegetation und Ökologie")
   )
 
 sp_of <- \(b) str_remove(b, " subsp\\. [a-z-]+$")
@@ -57,7 +65,9 @@ headers <- list(
     name = "species",
     # Upuna borneensis, the one species of its genus, is unnumbered
     re = paste0(
-      "^\\d{1,3}\\. (", gen_re, ") [a-z-]+ (\\(|[A-Z])|",
+      "^\\d{1,3}\\. (",
+      gen_re,
+      ") [a-z-]+ (\\(|[A-Z])|",
       "^Upuna borneensis Symington"
     ),
     rank = "species",
@@ -97,7 +107,11 @@ paras <- flora_segment(
     resume <- FALSE
     for (i in seq_len(nrow(l))) {
       if (!is.na(l$hdr[i])) {
-        head_ind <- if (l$hdr[i] == "infra" && l$indent[i] >= 3) -1L else NA_integer_
+        head_ind <- if (l$hdr[i] == "infra" && l$indent[i] >= 3) {
+          -1L
+        } else {
+          NA_integer_
+        }
         resume <- FALSE
         next
       }

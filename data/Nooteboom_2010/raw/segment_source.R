@@ -42,9 +42,14 @@ headers <- list(
     rank = "genus",
     block = \(x, sp) "Symplocos"
   ),
-  list(name = "key", re = "^(Key to |Addendum$)", rank = "key", block = \(x, sp) {
-    paste("KEY", x)
-  }),
+  list(
+    name = "key",
+    re = "^(Key to |Addendum$)",
+    rank = "key",
+    block = \(x, sp) {
+      paste("KEY", x)
+    }
+  ),
   list(
     name = "species",
     re = "^\\d{1,2}\\. Symplocos [a-z]+ ",

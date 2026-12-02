@@ -17,11 +17,13 @@ stopifnot(
 )
 
 # first matching dictionary row wins, as in the old per-row loop
-dict <- list(leaf_shape = c(
-  "elliptic-oblong" = "",
-  "elliptic" = "elliptic",
-  "oblong" = "oblong"
-))
+dict <- list(
+  leaf_shape = c(
+    "elliptic-oblong" = "",
+    "elliptic" = "elliptic",
+    "oblong" = "oblong"
+  )
+)
 stopifnot(
   flora_term_level("leaf_shape", "elliptic-oblong", dict) == "",
   flora_term_level("leaf_shape", "Elliptic", dict) == "elliptic",
@@ -46,14 +48,20 @@ stopifnot(length(s) == 2, endsWith(s[1], "simple"))
 
 # flora_cat_rows() keeps a term that a blank row claimed in context, although
 # the term alone matches a level (Adema_1996 p. 324)
-d <- list(flower_colour = c(
-  "greenish(?= white)" = "",
-  "white" = "white_cream",
-  "greenish" = "green"
-))
+d <- list(
+  flower_colour = c(
+    "greenish(?= white)" = "",
+    "white" = "white_cream",
+    "greenish" = "green"
+  )
+)
 stopifnot(
-  flora_cat_rows("flower_colour", "creamish or greenish white", d)$
-    trait_value_clean == "white_cream"
+  flora_cat_rows(
+    "flower_colour",
+    "creamish or greenish white",
+    d
+  )$trait_value_clean ==
+    "white_cream"
 )
 
 # shared dictionary rows
@@ -77,10 +85,17 @@ stopifnot(
 stopifnot(
   is.null(flora_cat_rows("dispersal_appendage", "seeds without aril", seed)),
   is.null(flora_cat_rows("dispersal_appendage", "pods not winged", seed)),
-  flora_cat_rows("dispersal_appendage", "seeds with a red aril", seed)$
-    trait_value_clean == "aril",
-  is.null(flora_cat_rows("leaf_glaucousness", "not white or glaucous beneath",
-    seed)),
+  flora_cat_rows(
+    "dispersal_appendage",
+    "seeds with a red aril",
+    seed
+  )$trait_value_clean ==
+    "aril",
+  is.null(flora_cat_rows(
+    "leaf_glaucousness",
+    "not white or glaucous beneath",
+    seed
+  )),
   # papery only when stated (Hou_2000 p. 134)
   is.null(flora_cat_rows("bark_texture", "only slightly peeling", seed))
 )
@@ -89,9 +104,12 @@ d1 <- flora_parse_dims("pinnules to 9 × 1.5 cm")
 d2 <- flora_parse_dims("5 to 9 × 2 cm")
 d3 <- flora_parse_dims("8–10 × 3–4 mm")
 stopifnot(
-  d1$len$value_type == "maximum", d1$len$value == 9,
-  d1$wid$value_type == "maximum", d1$wid$value == 1.5,
-  d2$len$value_type == "mean", d2$wid$value_type == "mean",
+  d1$len$value_type == "maximum",
+  d1$len$value == 9,
+  d1$wid$value_type == "maximum",
+  d1$wid$value == 1.5,
+  d2$len$value_type == "mean",
+  d2$wid$value_type == "mean",
   identical(d3$len$value_type, c("minimum", "maximum")),
   identical(d3$wid$value, c(3, 4))
 )
@@ -121,8 +139,11 @@ stopifnot(
 g2 <- flora_grab_dims("Leaflets 5–9 × 2–3 cm, glabrous")
 g3 <- flora_grab_dims("Pods (4–)6–8 × c. 3 × 0.5 cm")
 stopifnot(
-  identical(g2$parts, c("5–9", "2–3")), g2$unit == "cm",
-  length(g3$parts) == 3, g3$parts[1] == "(4–)6–8", g3$parts[3] == "0.5",
+  identical(g2$parts, c("5–9", "2–3")),
+  g2$unit == "cm",
+  length(g3$parts) == 3,
+  g3$parts[1] == "(4–)6–8",
+  g3$parts[3] == "0.5",
   is.null(flora_grab_dims("Leaves 5 cm long"))
 )
 # a count takes the commonness word of its chunk (Turner_2014,
@@ -138,7 +159,8 @@ stopifnot(
 # a qualifier carries over the rest of a comma list (Turner_2014 p. 1)
 pc <- flora_score_cat(
   "petals mostly green, white or yellow, sometimes orange, red or purple",
-  "flower_colour", seed
+  "flower_colour",
+  seed
 )
 stopifnot(
   setequal(pc$cq, c("mostly", "sometimes")),
@@ -147,10 +169,21 @@ stopifnot(
 # ... but not past a chunk with no term of the trait (Coode_2018), nor to a
 # list with no "or" (Kochummen_1995 p. 71)
 stopifnot(
-  is.na(flora_score_cat("Flowers usually bisexual, petals white",
-    "flower_colour", seed)$cq),
-  setequal(flora_score_cat("base often unequal, rounded to broadly cuneate",
-    "leaf_base_shape", seed)$cq, c("often", "usually"))
+  is.na(
+    flora_score_cat(
+      "Flowers usually bisexual, petals white",
+      "flower_colour",
+      seed
+    )$cq
+  ),
+  setequal(
+    flora_score_cat(
+      "base often unequal, rounded to broadly cuneate",
+      "leaf_base_shape",
+      seed
+    )$cq,
+    c("often", "usually")
+  )
 )
 # "seemingly" is a hedge (Turner_2014, Polyalthia dolichopoda)
 stopifnot(

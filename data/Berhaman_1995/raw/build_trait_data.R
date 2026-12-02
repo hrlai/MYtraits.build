@@ -166,7 +166,11 @@ family <- bind_rows(
     p = "p33",
     notes = "Ovary cells scored as carpels (one locule per carpel assumed)."
   ),
-  f$un("style long, stigma 2-lobed", "style, stigma | length, lobes", p = "p33"),
+  f$un(
+    "style long, stigma 2-lobed",
+    "style, stigma | length, lobes",
+    p = "p33"
+  ),
   f$row(
     "flower_nectar_production",
     "nectary usually present and ring-like",
@@ -260,8 +264,18 @@ family <- bind_rows(
 # ---- 1. Deplanchea ----------------------------------------------------------
 g <- mk("Deplanchea", "genus", "genus", sec = "Genus description")
 deplanchea_g <- bind_rows(
-  g$row("plant_growth_form", "Small to medium-sized trees", "trees", "tree", p = "p36"),
-  g$un("Bark often lenticellate. Sapwood soft.", "bark, sapwood | lenticels, softness", p = "p36"),
+  g$row(
+    "plant_growth_form",
+    "Small to medium-sized trees",
+    "trees",
+    "tree",
+    p = "p36"
+  ),
+  g$un(
+    "Bark often lenticellate. Sapwood soft.",
+    "bark, sapwood | lenticels, softness",
+    p = "p36"
+  ),
   g$row(
     "leaf_compoundness",
     "Leaves simple, in whorls",
@@ -301,7 +315,11 @@ deplanchea_g <- bind_rows(
     "inflorescence | shape, branch number and angle",
     p = "p36"
   ),
-  g$un("Flowers large; calyx 5-lobed", "flower, calyx | size, lobes", p = "p36"),
+  g$un(
+    "Flowers large; calyx 5-lobed",
+    "flower, calyx | size, lobes",
+    p = "p36"
+  ),
   g$row(
     "flower_perianth_symmetry",
     "corolla irregular (zygomorphic)",
@@ -321,7 +339,13 @@ deplanchea_g <- bind_rows(
     "corolla tube | shape",
     p = "p36"
   ),
-  g$row("flower_colour", "lobes 5, yellow", "yellow", "yellow_orange", p = "p36"),
+  g$row(
+    "flower_colour",
+    "lobes 5, yellow",
+    "yellow",
+    "yellow_orange",
+    p = "p36"
+  ),
   g$row(
     "flower_fertile_stamens_count",
     "stamens strongly exserted, 4 (rarely 5), didynamous",
@@ -357,7 +381,11 @@ deplanchea_g <- bind_rows(
     p = "p36",
     notes = "Ovary cells scored as carpels (one locule per carpel assumed)."
   ),
-  g$un("style long exserted; stigma 2-lobed", "style, stigma | exsertion, lobes", p = "p36"),
+  g$un(
+    "style long exserted; stigma 2-lobed",
+    "style, stigma | exsertion, lobes",
+    p = "p36"
+  ),
   g$row(
     "fruit_type",
     "Fruit a 2-valved capsule",
@@ -397,7 +425,14 @@ deplanchea_bancana <- bind_rows(
     "tree",
     p = "p36"
   ),
-  s$rng("plant_height", "Small to large trees 10--45 m tall", "10", "45", "m", p = "p36"),
+  s$rng(
+    "plant_height",
+    "Small to large trees 10--45 m tall",
+    "10",
+    "45",
+    "m",
+    p = "p36"
+  ),
   s$rng(
     "plant_diameter_breast_height",
     "25--70 cm diameter",
@@ -446,8 +481,22 @@ deplanchea_bancana <- bind_rows(
     "obovate elliptical",
     p = "p36"
   ),
-  s$rng("leaf_length", "Leaves obovate to elliptic, 9--34 x 5.5--20 cm", "9", "34", "cm", p = "p36"),
-  s$rng("leaf_width", "Leaves obovate to elliptic, 9--34 x 5.5--20 cm", "5.5", "20", "cm", p = "p36"),
+  s$rng(
+    "leaf_length",
+    "Leaves obovate to elliptic, 9--34 x 5.5--20 cm",
+    "9",
+    "34",
+    "cm",
+    p = "p36"
+  ),
+  s$rng(
+    "leaf_width",
+    "Leaves obovate to elliptic, 9--34 x 5.5--20 cm",
+    "5.5",
+    "20",
+    "cm",
+    p = "p36"
+  ),
   s$un("chartaceous to coriaceous", "leaf | texture", p = "p36"),
   s$row(
     "leaf_base_shape",
@@ -464,7 +513,11 @@ deplanchea_bancana <- bind_rows(
     q = "usually",
     p = "p36"
   ),
-  s$un("rarely acuminate-acute", "leaf apex | 'acuminate-acute' (no single level)", p = "p36"),
+  s$un(
+    "rarely acuminate-acute",
+    "leaf apex | 'acuminate-acute' (no single level)",
+    p = "p36"
+  ),
   s$un(
     "midrib glabrous to yellow-hairy on lower surface; lateral veins 7--8 pairs, raised and glabrous to yellow-hairy on the lower surface",
     "midrib, veins | hairs, number, relief",
@@ -489,13 +542,23 @@ deplanchea_bancana <- bind_rows(
     p = "p36",
     notes = "Inflorescence 'stalk' read as peduncle."
   ),
-  s$un("Inflorescences showy ... Flowers showy", "inflorescence, flower | showiness", p = "p36"),
+  s$un(
+    "Inflorescences showy ... Flowers showy",
+    "inflorescence, flower | showiness",
+    p = "p36"
+  ),
   s$un(
     "calyx 12--16 mm long, with scattered glands, teeth 5",
     "calyx | length (no calyx trait), glands, teeth",
     p = "p36"
   ),
-  s$row("flower_colour", "corolla c. 3.5 x 2.5 cm, yellow, 5-lobed", "yellow", "yellow_orange", p = "p36"),
+  s$row(
+    "flower_colour",
+    "corolla c. 3.5 x 2.5 cm, yellow, 5-lobed",
+    "yellow",
+    "yellow_orange",
+    p = "p36"
+  ),
   s$un(
     "corolla c. 3.5 x 2.5 cm ... 5-lobed, the upper 2 lobes recurved",
     "corolla | length and width (candidate), lobes",
@@ -520,8 +583,23 @@ deplanchea_bancana <- bind_rows(
     "ovary, style, stigma | placentas, colour, exsertion, lobes",
     p = "p36"
   ),
-  s$rng("fruit_length", "Fruits oblong, 10--14 x 3.5 cm", "10", "14", "cm", p = "p36"),
-  s$row("fruit_width", "Fruits oblong, 10--14 x 3.5 cm", "3.5", "3.5", "mean", "cm", p = "p36"),
+  s$rng(
+    "fruit_length",
+    "Fruits oblong, 10--14 x 3.5 cm",
+    "10",
+    "14",
+    "cm",
+    p = "p36"
+  ),
+  s$row(
+    "fruit_width",
+    "Fruits oblong, 10--14 x 3.5 cm",
+    "3.5",
+    "3.5",
+    "mean",
+    "cm",
+    p = "p36"
+  ),
   s$un("Fruits oblong", "fruit | shape", p = "p36"),
   s$row(
     "seed_length",
@@ -550,7 +628,11 @@ deplanchea_bancana <- bind_rows(
     "wings",
     p = "p36"
   ),
-  s$un("Seeds flat ... wing broad, very thinly transparent, irregularly lobed", "seed | shape; wing shape and texture", p = "p36"),
+  s$un(
+    "Seeds flat ... wing broad, very thinly transparent, irregularly lobed",
+    "seed | shape; wing shape and texture",
+    p = "p36"
+  ),
   s$un(
     "Sumatra, Peninsular Malaysia and Borneo. In Sabah and Sarawak uncommon.",
     "section | text | distribution; abundance",
@@ -569,7 +651,13 @@ deplanchea_bancana <- bind_rows(
 g <- mk("Dolichandrone", "genus", "genus", sec = "Genus description")
 dolichandrone_g <- bind_rows(
   g$row("plant_growth_form", "Medium-sized trees", "trees", "tree", p = "p37"),
-  g$row("leaf_compoundness", "Leaves once pinnate", "pinnate", "compound", p = "p37"),
+  g$row(
+    "leaf_compoundness",
+    "Leaves once pinnate",
+    "pinnate",
+    "compound",
+    p = "p37"
+  ),
   g$row(
     "leaf_lamina_division",
     "Leaves once pinnate",
@@ -639,7 +727,13 @@ dolichandrone_g <- bind_rows(
     p = "p37"
   ),
   g$un("subcylindric", "fruit | shape", p = "p37"),
-  g$row("dispersal_appendage", "Seeds hyaline-winged", "winged", "wings", p = "p37"),
+  g$row(
+    "dispersal_appendage",
+    "Seeds hyaline-winged",
+    "winged",
+    "wings",
+    p = "p37"
+  ),
   g$un(
     "9 species, from East Africa through tropical Asia to Australia; 4 species in tropical SE Asia; 1 species in Sabah and Sarawak.",
     "section | text | distribution",
@@ -651,7 +745,15 @@ dolichandrone_g <- bind_rows(
 s <- mk("Dolichandrone spathacea", "species", region = SS)
 dolichandrone_spathacea <- bind_rows(
   s$row("plant_growth_form", "Tree to 25 m tall", "tree", "tree", p = "p37"),
-  s$row("plant_height", "Tree to 25 m tall", "25", "25", "maximum", "m", p = "p37"),
+  s$row(
+    "plant_height",
+    "Tree to 25 m tall",
+    "25",
+    "25",
+    "maximum",
+    "m",
+    p = "p37"
+  ),
   s$rng(
     "plant_diameter_breast_height",
     "10--40 cm diameter",
@@ -661,7 +763,13 @@ dolichandrone_spathacea <- bind_rows(
     p = "p37",
     notes = "Stem diameter as printed; height of measurement not stated."
   ),
-  s$row("bark_colour", "Bark pale brown, smooth to fissured", "pale_brown", "brown_light", p = "p37"),
+  s$row(
+    "bark_colour",
+    "Bark pale brown, smooth to fissured",
+    "pale_brown",
+    "brown_light",
+    p = "p37"
+  ),
   s$row(
     "bark_texture",
     "Bark pale brown, smooth to fissured",
@@ -674,7 +782,13 @@ dolichandrone_spathacea <- bind_rows(
     "stem | inner bark, sapwood, young twigs",
     p = "p37"
   ),
-  s$row("leaf_compoundness", "Leaves once pinnate, opposite", "pinnate", "compound", p = "p37"),
+  s$row(
+    "leaf_compoundness",
+    "Leaves once pinnate, opposite",
+    "pinnate",
+    "compound",
+    p = "p37"
+  ),
   s$row(
     "leaf_lamina_division",
     "Leaves once pinnate, opposite",
@@ -682,7 +796,13 @@ dolichandrone_spathacea <- bind_rows(
     "pinnately_compound",
     p = "p37"
   ),
-  s$row("leaf_phyllotaxis", "Leaves once pinnate, opposite", "opposite", "opposite", p = "p37"),
+  s$row(
+    "leaf_phyllotaxis",
+    "Leaves once pinnate, opposite",
+    "opposite",
+    "opposite",
+    p = "p37"
+  ),
   s$un("rachis smooth, brown", "rachis | surface, colour", p = "p37"),
   s$un(
     "leaflets usually 3--4 pairs with one terminal leaflet",
@@ -698,7 +818,11 @@ dolichandrone_spathacea <- bind_rows(
     p = "p37",
     notes = "'ovate-oblong' has no level and is kept unmapped."
   ),
-  s$un("leaflets ... ovate-oblong", "leaflet | shape 'ovate-oblong' (no level)", p = "p37"),
+  s$un(
+    "leaflets ... ovate-oblong",
+    "leaflet | shape 'ovate-oblong' (no level)",
+    p = "p37"
+  ),
   s$rng(
     "leaflet_length",
     "leaflets ... 5.5--15 x 2.5--6 cm",
@@ -718,7 +842,14 @@ dolichandrone_spathacea <- bind_rows(
     p = "p37"
   ),
   s$un("drying dark to brown-black", "leaflet | colour on drying", p = "p37"),
-  s$row("leaf_base_shape", "base oblique", "oblique", "oblique", em = "leaflet", p = "p37"),
+  s$row(
+    "leaf_base_shape",
+    "base oblique",
+    "oblique",
+    "oblique",
+    em = "leaflet",
+    p = "p37"
+  ),
   s$row(
     "leaf_apex_shape",
     "apex acuminate pointed",
@@ -737,7 +868,13 @@ dolichandrone_spathacea <- bind_rows(
     "inflorescence | flowers per inflorescence, anthesis sequence",
     p = "p37"
   ),
-  s$row("flower_scent_production", "Flowers fragrant", "fragrant", "scent_produced", p = "p37"),
+  s$row(
+    "flower_scent_production",
+    "Flowers fragrant",
+    "fragrant",
+    "scent_produced",
+    p = "p37"
+  ),
   s$un(
     "calyx conical, closed and with hooked apex in bud, with scattered glands, splitting along one side",
     "calyx | shape, glands, splitting",
@@ -772,8 +909,22 @@ dolichandrone_spathacea <- bind_rows(
     "flower | stamens, staminode, style, anthers",
     p = "p37"
   ),
-  s$rng("fruit_length", "Fruits 20--33.5 x 1.5--3 cm", "20", "33.5", "cm", p = "p37"),
-  s$rng("fruit_width", "Fruits 20--33.5 x 1.5--3 cm", "1.5", "3", "cm", p = "p37"),
+  s$rng(
+    "fruit_length",
+    "Fruits 20--33.5 x 1.5--3 cm",
+    "20",
+    "33.5",
+    "cm",
+    p = "p37"
+  ),
+  s$rng(
+    "fruit_width",
+    "Fruits 20--33.5 x 1.5--3 cm",
+    "1.5",
+    "3",
+    "cm",
+    p = "p37"
+  ),
   s$un(
     "generally curved, hanging in clusters from the ends of the branches",
     "fruit | shape, position",
@@ -813,7 +964,11 @@ dolichandrone_spathacea <- bind_rows(
     "wings",
     p = "p37"
   ),
-  s$un("Seeds many ... in many rows ... thick corky wings", "seed | number, arrangement, wing texture", p = "p37"),
+  s$un(
+    "Seeds many ... in many rows ... thick corky wings",
+    "seed | number, arrangement, wing texture",
+    p = "p37"
+  ),
   s$un(
     "From the coasts of Malabar to tropical SE Asia and the whole of Malesia.",
     "section | text | distribution",
@@ -850,9 +1005,27 @@ dolichandrone_spathacea <- bind_rows(
 # ---- 3. Oroxylum ------------------------------------------------------------
 g <- mk("Oroxylum", "genus", "genus", sec = "Genus description")
 oroxylum_g <- bind_rows(
-  g$row("plant_growth_form", "Small to medium-sized trees", "trees", "tree", p = "p38"),
-  g$row("leaf_phyllotaxis", "Leaves opposite, 2--4-times pinnate", "opposite", "opposite", p = "p38"),
-  g$row("leaf_compoundness", "Leaves opposite, 2--4-times pinnate", "pinnate", "compound", p = "p38"),
+  g$row(
+    "plant_growth_form",
+    "Small to medium-sized trees",
+    "trees",
+    "tree",
+    p = "p38"
+  ),
+  g$row(
+    "leaf_phyllotaxis",
+    "Leaves opposite, 2--4-times pinnate",
+    "opposite",
+    "opposite",
+    p = "p38"
+  ),
+  g$row(
+    "leaf_compoundness",
+    "Leaves opposite, 2--4-times pinnate",
+    "pinnate",
+    "compound",
+    p = "p38"
+  ),
   g$row(
     "leaf_lamina_division",
     "Leaves opposite, 2--4-times pinnate",
@@ -874,13 +1047,25 @@ oroxylum_g <- bind_rows(
     p = "p38"
   ),
   g$un("erect, long", "inflorescence | posture, length", p = "p38"),
-  g$row("flower_scent_production", "Flowers fragrant, showy", "fragrant", "scent_produced", p = "p38"),
+  g$row(
+    "flower_scent_production",
+    "Flowers fragrant, showy",
+    "fragrant",
+    "scent_produced",
+    p = "p38"
+  ),
   g$un(
     "showy; calyx closed in bud, with an apical pore opening as a somewhat bell-shaped structure",
     "flower, calyx | showiness, opening",
     p = "p38"
   ),
-  g$row("flower_colour", "corolla purplish", "purplish", "blue_purple", p = "p38"),
+  g$row(
+    "flower_colour",
+    "corolla purplish",
+    "purplish",
+    "blue_purple",
+    p = "p38"
+  ),
   g$un("with 5 subequal lobes", "corolla | lobes (subequal)", p = "p38"),
   g$row(
     "flower_fertile_stamens_count",
@@ -907,7 +1092,11 @@ oroxylum_g <- bind_rows(
     "wings",
     p = "p38"
   ),
-  g$un("Seeds quite large ... in many rows", "seed | size, arrangement", p = "p38"),
+  g$un(
+    "Seeds quite large ... in many rows",
+    "seed | size, arrangement",
+    p = "p38"
+  ),
   g$un(
     "Monotypic genus distributed in India, Sri Lanka, and throughout SE Asia.",
     "section | text | distribution",
@@ -1006,7 +1195,11 @@ oroxylum_indicum <- bind_rows(
     em = "leaflet",
     p = "p38"
   ),
-  s$un("terminal one always bigger", "leaflet | terminal leaflet size", p = "p38"),
+  s$un(
+    "terminal one always bigger",
+    "leaflet | terminal leaflet size",
+    p = "p38"
+  ),
   s$row(
     "leaf_base_shape",
     "base cuneate or mostly oblique",
@@ -1034,7 +1227,14 @@ oroxylum_indicum <- bind_rows(
     "glands | 'flower surface' printed within the leaf clauses; organ unclear",
     p = "p38"
   ),
-  s$rng("inflorescence_length", "Inflorescence 25--100 cm long", "25", "100", "cm", p = "p38"),
+  s$rng(
+    "inflorescence_length",
+    "Inflorescence 25--100 cm long",
+    "25",
+    "100",
+    "cm",
+    p = "p38"
+  ),
   s$un("Flowers nocturnal", "flower | anthesis at night", p = "p38"),
   s$row(
     "flower_length",
@@ -1071,14 +1271,31 @@ oroxylum_indicum <- bind_rows(
     em = "corolla inner surface",
     p = "p41"
   ),
-  s$row("flower_shape", "fleshy, funnel-shaped", "funnel-shaped", "funnelform", p = "p41"),
-  s$un("the 5 unequal lobes with wrinkled margin", "corolla | lobes, margin", p = "p41"),
+  s$row(
+    "flower_shape",
+    "fleshy, funnel-shaped",
+    "funnel-shaped",
+    "funnelform",
+    p = "p41"
+  ),
+  s$un(
+    "the 5 unequal lobes with wrinkled margin",
+    "corolla | lobes, margin",
+    p = "p41"
+  ),
   s$un(
     "stamens all fertile, hairy at the base, included",
     "stamens | fertility, hairs, exsertion",
     p = "p41"
   ),
-  s$rng("fruit_length", "Fruit 25--100 x 5--10 cm", "25", "100", "cm", p = "p41"),
+  s$rng(
+    "fruit_length",
+    "Fruit 25--100 x 5--10 cm",
+    "25",
+    "100",
+    "cm",
+    p = "p41"
+  ),
   s$rng("fruit_width", "Fruit 25--100 x 5--10 cm", "5", "10", "cm", p = "p41"),
   s$un(
     "hanging conspicuously resembling the big flat blade of a slash-knife",
@@ -1110,8 +1327,17 @@ oroxylum_indicum <- bind_rows(
     "wings",
     p = "p41"
   ),
-  s$un("Seeds numerous ... membranous and transparent wing", "seed | number, wing texture", p = "p41"),
-  s$un("As for genus.", "section | text | distribution", sec = "Distribution", p = "p41"),
+  s$un(
+    "Seeds numerous ... membranous and transparent wing",
+    "seed | number, wing texture",
+    p = "p41"
+  ),
+  s$un(
+    "As for genus.",
+    "section | text | distribution",
+    sec = "Distribution",
+    p = "p41"
+  ),
   s$un(
     "Secondary forest, mostly below 1000 m.",
     "section | text | habitat; altitude",
@@ -1149,9 +1375,21 @@ oroxylum_indicum <- bind_rows(
 # ---- 4. Radermachera --------------------------------------------------------
 g <- mk("Radermachera", "genus", "genus", sec = "Genus description")
 radermachera_g <- bind_rows(
-  g$row("plant_growth_form", "Trees or shrubs", "trees shrubs", "tree shrub", p = "p41"),
+  g$row(
+    "plant_growth_form",
+    "Trees or shrubs",
+    "trees shrubs",
+    "tree shrub",
+    p = "p41"
+  ),
   g$un("Twigs lenticellate", "twigs | lenticels", p = "p41"),
-  g$row("leaf_compoundness", "Leaves 1--3-times pinnate, opposite", "pinnate", "compound", p = "p41"),
+  g$row(
+    "leaf_compoundness",
+    "Leaves 1--3-times pinnate, opposite",
+    "pinnate",
+    "compound",
+    p = "p41"
+  ),
   g$row(
     "leaf_lamina_division",
     "Leaves 1--3-times pinnate, opposite",
@@ -1159,7 +1397,13 @@ radermachera_g <- bind_rows(
     "pinnately_compound bipinnate tripinnate",
     p = "p41"
   ),
-  g$row("leaf_phyllotaxis", "Leaves 1--3-times pinnate, opposite", "opposite", "opposite", p = "p41"),
+  g$row(
+    "leaf_phyllotaxis",
+    "Leaves 1--3-times pinnate, opposite",
+    "opposite",
+    "opposite",
+    p = "p41"
+  ),
   g$un(
     "leaflets often with gland-fields on the lower surface",
     "leaflet | glands",
@@ -1210,7 +1454,11 @@ radermachera_g <- bind_rows(
     "capsule",
     p = "p41"
   ),
-  g$un("straight or twisted ... with a corky central placenta", "fruit | shape, placenta", p = "p41"),
+  g$un(
+    "straight or twisted ... with a corky central placenta",
+    "fruit | shape, placenta",
+    p = "p41"
+  ),
   g$row(
     "dispersal_appendage",
     "Seeds many, tiny and narrow, the ends winged",
@@ -1243,7 +1491,13 @@ radermachera_pinnata <- bind_rows(
     p = "p42",
     notes = "Stem diameter as printed; height of measurement not stated."
   ),
-  s$row("stem_base_form", "buttresses to 2 m high", "buttresses", "buttressed", p = "p42"),
+  s$row(
+    "stem_base_form",
+    "buttresses to 2 m high",
+    "buttresses",
+    "buttressed",
+    p = "p42"
+  ),
   s$un("buttresses to 2 m high", "buttress | height", p = "p42"),
   s$row(
     "bark_texture",
@@ -1261,8 +1515,18 @@ radermachera_pinnata <- bind_rows(
     "brown_light grey",
     p = "p42"
   ),
-  s$un("inner bark pale yellow. Sapwood white.", "inner bark, sapwood | colour", p = "p42"),
-  s$row("leaf_compoundness", "Leaves 1--2-times pinnate", "pinnate", "compound", p = "p42"),
+  s$un(
+    "inner bark pale yellow. Sapwood white.",
+    "inner bark, sapwood | colour",
+    p = "p42"
+  ),
+  s$row(
+    "leaf_compoundness",
+    "Leaves 1--2-times pinnate",
+    "pinnate",
+    "compound",
+    p = "p42"
+  ),
   s$row(
     "leaf_lamina_division",
     "Leaves 1--2-times pinnate",
@@ -1280,7 +1544,11 @@ radermachera_pinnata <- bind_rows(
     p = "p42",
     notes = "'obovate-elliptic' has no level and is kept unmapped."
   ),
-  s$un("obovate-elliptic", "leaflet | shape 'obovate-elliptic' (no level)", p = "p42"),
+  s$un(
+    "obovate-elliptic",
+    "leaflet | shape 'obovate-elliptic' (no level)",
+    p = "p42"
+  ),
   s$rng(
     "leaflet_length",
     "leaflets obovate to obovate-elliptic, 7--9 x 2.5--4 cm",
@@ -1300,7 +1568,14 @@ radermachera_pinnata <- bind_rows(
     p = "p42"
   ),
   s$un("coriaceous to chartaceous", "leaflet | texture", p = "p42"),
-  s$row("leaf_base_shape", "base cuneate", "cuneate", "cuneate", em = "leaflet", p = "p42"),
+  s$row(
+    "leaf_base_shape",
+    "base cuneate",
+    "cuneate",
+    "cuneate",
+    em = "leaflet",
+    p = "p42"
+  ),
   s$row(
     "leaf_apex_shape",
     "apex acute to rounded",
@@ -1359,7 +1634,14 @@ radermachera_pinnata <- bind_rows(
     p = "p42"
   ),
   s$un("ovary glabrous, style glabrous", "ovary, style | hairs", p = "p42"),
-  s$rng("flower_style_length", "style glabrous, 1.2--2 cm long", "1.2", "2", "cm", p = "p42"),
+  s$rng(
+    "flower_style_length",
+    "style glabrous, 1.2--2 cm long",
+    "1.2",
+    "2",
+    "cm",
+    p = "p42"
+  ),
   s$row(
     "fruit_type",
     "Fruit a capsule, hanging in clusters at the end of branches",
@@ -1367,7 +1649,11 @@ radermachera_pinnata <- bind_rows(
     "capsule",
     p = "p42"
   ),
-  s$un("hanging in clusters at the end of branches", "fruit | position", p = "p42"),
+  s$un(
+    "hanging in clusters at the end of branches",
+    "fruit | position",
+    p = "p42"
+  ),
   s$rng("fruit_length", "16--27.5 x 0.5--1 cm", "16", "27.5", "cm", p = "p42"),
   s$rng("fruit_width", "16--27.5 x 0.5--1 cm", "0.5", "1", "cm", p = "p42"),
   s$un("persistent calyx c. 1.8 cm long", "fruiting calyx | length", p = "p42"),
@@ -1391,7 +1677,13 @@ radermachera_pinnata <- bind_rows(
     p = "p42",
     notes = "Not stated whether the size includes the wings."
   ),
-  s$row("dispersal_appendage", "Seeds c. 2.5 x 0.5 cm, winged", "winged", "wings", p = "p42"),
+  s$row(
+    "dispersal_appendage",
+    "Seeds c. 2.5 x 0.5 cm, winged",
+    "winged",
+    "wings",
+    p = "p42"
+  ),
   s$un(
     "Peninsular Thailand, Sumatra, Peninsular Malaysia, Borneo, and the Philippines. In Sabah and Sarawak, generally uncommon but localised populations may be encountered in ultramafic and limestone areas ...",
     "section | text | distribution; abundance; substrate",
@@ -1432,7 +1724,13 @@ radermachera_pinnata <- bind_rows(
 
 s <- mk("Radermachera ramiflora", "species", region = SS)
 radermachera_ramiflora <- bind_rows(
-  s$row("plant_growth_form", "Medium-sized tree, 30--45 m tall", "tree", "tree", p = "p42"),
+  s$row(
+    "plant_growth_form",
+    "Medium-sized tree, 30--45 m tall",
+    "tree",
+    "tree",
+    p = "p42"
+  ),
   s$rng(
     "plant_height",
     "Medium-sized tree, 30--45 m tall",
@@ -1451,15 +1749,33 @@ radermachera_ramiflora <- bind_rows(
     p = "p42",
     notes = "Range dash restored (raw/source_fixes.csv). Stem diameter as printed; height of measurement not stated."
   ),
-  s$row("stem_base_form", "trunk fluted at base", "fluted", "fluted", p = "p42"),
+  s$row(
+    "stem_base_form",
+    "trunk fluted at base",
+    "fluted",
+    "fluted",
+    p = "p42"
+  ),
   s$row("bark_colour", "Bark greyish, fissured", "greyish", "grey", p = "p42"),
-  s$row("bark_texture", "Bark greyish, fissured", "fissured", "furrowed", p = "p42"),
+  s$row(
+    "bark_texture",
+    "Bark greyish, fissured",
+    "fissured",
+    "furrowed",
+    p = "p42"
+  ),
   s$un(
     "inner bark whitish, turning yellowish on exposure. Sapwood yellowish white. Twigs with corky bark.",
     "inner bark, sapwood, twigs | colour, oxidation, corky bark",
     p = "p42"
   ),
-  s$row("leaf_compoundness", "Leaves 3-times pinnate", "pinnate", "compound", p = "p42"),
+  s$row(
+    "leaf_compoundness",
+    "Leaves 3-times pinnate",
+    "pinnate",
+    "compound",
+    p = "p42"
+  ),
   s$row(
     "leaf_lamina_division",
     "Leaves 3-times pinnate",
@@ -1574,7 +1890,11 @@ radermachera_ramiflora <- bind_rows(
     "{count}",
     p = "p44"
   ),
-  s$un("exserted, didynamous, hairy at the base; ovary ribbed", "flower | stamens, ovary", p = "p44"),
+  s$un(
+    "exserted, didynamous, hairy at the base; ovary ribbed",
+    "flower | stamens, ovary",
+    p = "p44"
+  ),
   s$rng(
     "flower_style_length",
     "style to 3--3.5 cm long",
@@ -1584,7 +1904,14 @@ radermachera_ramiflora <- bind_rows(
     p = "p44",
     notes = "'to 3--3.5' recorded as a range."
   ),
-  s$rng("fruit_length", "Fruit straight or twisted, 35--70 cm long", "35", "70", "cm", p = "p44"),
+  s$rng(
+    "fruit_length",
+    "Fruit straight or twisted, 35--70 cm long",
+    "35",
+    "70",
+    "cm",
+    p = "p44"
+  ),
   s$un("Fruit straight or twisted", "fruit | shape", p = "p44"),
   s$rng(
     "seed_length",
@@ -1673,31 +2000,35 @@ higher <- bind_rows(
   radermachera_g
 )
 copy <- tribble(
-  ~from, ~trait, ~to,
-  "Bignoniaceae", "flower_structural_sex_type", "*",
-  "Bignoniaceae", "flower_ovary_position", "*",
-  "Bignoniaceae", "fruit_dehiscence", "*",
-  "Bignoniaceae", "seedling_germination_location", "*",
-  "Bignoniaceae", "dispersal_syndrome", "*",
-  "Deplanchea", "leaf_compoundness", "Deplanchea bancana",
-  "Deplanchea", "leaf_phyllotaxis", "Deplanchea bancana",
-  "Deplanchea", "flower_perianth_symmetry", "Deplanchea bancana",
-  "Deplanchea", "flower_shape", "Deplanchea bancana",
-  "Deplanchea", "fruit_type", "Deplanchea bancana",
-  "Dolichandrone", "leaf_margin", "Dolichandrone spathacea",
-  "Dolichandrone", "flower_shape", "Dolichandrone spathacea",
-  "Dolichandrone", "fruit_type", "Dolichandrone spathacea",
-  "Oroxylum", "leaf_phyllotaxis", "Oroxylum indicum",
-  "Oroxylum", "fruit_type", "Oroxylum indicum",
-  "Radermachera", "leaf_phyllotaxis", "Radermachera pinnata subsp. acuminata",
-  "Radermachera", "leaf_phyllotaxis", "Radermachera ramiflora",
-  "Radermachera", "fruit_type", "Radermachera ramiflora"
+  ~from           , ~trait                          , ~to                                     ,
+  "Bignoniaceae"  , "flower_structural_sex_type"    , "*"                                     ,
+  "Bignoniaceae"  , "flower_ovary_position"         , "*"                                     ,
+  "Bignoniaceae"  , "fruit_dehiscence"              , "*"                                     ,
+  "Bignoniaceae"  , "seedling_germination_location" , "*"                                     ,
+  "Bignoniaceae"  , "dispersal_syndrome"            , "*"                                     ,
+  "Deplanchea"    , "leaf_compoundness"             , "Deplanchea bancana"                    ,
+  "Deplanchea"    , "leaf_phyllotaxis"              , "Deplanchea bancana"                    ,
+  "Deplanchea"    , "flower_perianth_symmetry"      , "Deplanchea bancana"                    ,
+  "Deplanchea"    , "flower_shape"                  , "Deplanchea bancana"                    ,
+  "Deplanchea"    , "fruit_type"                    , "Deplanchea bancana"                    ,
+  "Dolichandrone" , "leaf_margin"                   , "Dolichandrone spathacea"               ,
+  "Dolichandrone" , "flower_shape"                  , "Dolichandrone spathacea"               ,
+  "Dolichandrone" , "fruit_type"                    , "Dolichandrone spathacea"               ,
+  "Oroxylum"      , "leaf_phyllotaxis"              , "Oroxylum indicum"                      ,
+  "Oroxylum"      , "fruit_type"                    , "Oroxylum indicum"                      ,
+  "Radermachera"  , "leaf_phyllotaxis"              , "Radermachera pinnata subsp. acuminata" ,
+  "Radermachera"  , "leaf_phyllotaxis"              , "Radermachera ramiflora"                ,
+  "Radermachera"  , "fruit_type"                    , "Radermachera ramiflora"
 ) |>
   mutate(to = map(to, \(x) if (x == "*") unique(own$taxon_name) else x)) |>
   unnest(to)
 
 copied <- copy |>
-  inner_join(higher, by = c(from = "taxon_name", "trait"), relationship = "many-to-many") |>
+  inner_join(
+    higher,
+    by = c(from = "taxon_name", "trait"),
+    relationship = "many-to-many"
+  ) |>
   mutate(
     notes = paste0("Copied from the ", from, " description."),
     taxon_rank = own$taxon_rank[match(to, own$taxon_name)]
@@ -1728,24 +2059,28 @@ d <- bind_rows(higher, own, copied, radermachera_sp_a, manual) |>
 
 stopifnot(all(d$trait[d$trait != ""] %in% names(traits)))
 write_csv(d, "data/Berhaman_1995/raw/trait_data.csv", na = "")
-write_csv(flora_unmapped_summary(d), "data/Berhaman_1995/raw/unmapped_terms.csv", na = "")
+write_csv(
+  flora_unmapped_summary(d),
+  "data/Berhaman_1995/raw/unmapped_terms.csv",
+  na = ""
+)
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Bignoniaceae", "family", "accepted", "",
-  "Deplanchea", "genus", "accepted", "",
-  "Deplanchea bancana", "species", "accepted", "",
-  "Dolichandrone", "genus", "accepted", "",
-  "Dolichandrone spathacea", "species", "accepted", "",
-  "Nyctocalos", "genus", "key annotation", "Woody climbers; annotation inside the key to genera (4 unnamed species in Sabah and Sarawak), no detailed treatment; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped.",
-  "Oroxylum", "genus", "accepted", "Monotypic genus.",
-  "Oroxylum indicum", "species", "accepted", "",
-  "Radermachera", "genus", "accepted", "",
-  "Radermachera pinnata", "species", "accepted", "Species heading only; the description belongs to its one infraspecific taxon in the region (subsp. acuminata).",
-  "Radermachera pinnata subsp. acuminata", "subspecies", "accepted", "Only infraspecific taxon in the region; its description is the local description of the species (TFSS guide).",
-  "Radermachera ramiflora", "species", "accepted", "",
-  "Radermachera sp. A", "species", "undescribed species", "Informal name as printed; no description (flower buds only), differential note kept as an unmapped record."
+  ~taxon_name                             , ~taxon_rank  , ~status               , ~flag                                                                                                                                                                                                     ,
+  "Bignoniaceae"                          , "family"     , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Deplanchea"                            , "genus"      , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Deplanchea bancana"                    , "species"    , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Dolichandrone"                         , "genus"      , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Dolichandrone spathacea"               , "species"    , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Nyctocalos"                            , "genus"      , "key annotation"      , "Woody climbers; annotation inside the key to genera (4 unnamed species in Sabah and Sarawak), no detailed treatment; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped." ,
+  "Oroxylum"                              , "genus"      , "accepted"            , "Monotypic genus."                                                                                                                                                                                        ,
+  "Oroxylum indicum"                      , "species"    , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Radermachera"                          , "genus"      , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Radermachera pinnata"                  , "species"    , "accepted"            , "Species heading only; the description belongs to its one infraspecific taxon in the region (subsp. acuminata)."                                                                                          ,
+  "Radermachera pinnata subsp. acuminata" , "subspecies" , "accepted"            , "Only infraspecific taxon in the region; its description is the local description of the species (TFSS guide)."                                                                                           ,
+  "Radermachera ramiflora"                , "species"    , "accepted"            , ""                                                                                                                                                                                                        ,
+  "Radermachera sp. A"                    , "species"    , "undescribed species" , "Informal name as printed; no description (flower buds only), differential note kept as an unmapped record."
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

@@ -291,15 +291,28 @@ flora_parse_dims <- function(s) {
 # seed_height). Each part may carry "(a–)", "c.", "to" and "(–d)". Text must
 # already use en dashes and "×". Moved from data/Hou_2000 and Beentje_2023.
 .flora_dim_part <- paste0(
-  "(?:\\(", .flora_num, "–\\)\\s?)?(?:c\\.\\s?|to\\s)?", .flora_num,
-  "(?:–", .flora_num, ")?(?:\\s?\\(–", .flora_num, "\\))?"
+  "(?:\\(",
+  .flora_num,
+  "–\\)\\s?)?(?:c\\.\\s?|to\\s)?",
+  .flora_num,
+  "(?:–",
+  .flora_num,
+  ")?(?:\\s?\\(–",
+  .flora_num,
+  "\\))?"
 )
 flora_grab_dims <- function(x) {
   p <- .flora_dim_part
   m <- str_match(
     x,
     paste0(
-      "(", p, ")\\s?×\\s?(", p, ")(?:\\s?×\\s?(", p, "))?",
+      "(",
+      p,
+      ")\\s?×\\s?(",
+      p,
+      ")(?:\\s?×\\s?(",
+      p,
+      "))?",
       "\\s?(mm|cm|m)\\b"
     )
   )
@@ -339,8 +352,12 @@ flora_load_dict <- function(file) {
     j <- i + 1
     # a chunk starting "some ..." is its own alternative ("base mostly
     # cuneate, some broadly cuneate or even rounded", Coode_2018 p. 85)
-    while (j <= n && matched[j] && is.na(own[j]) &&
-      !str_detect(chunks[j], "^(?i)some\\b")) {
+    while (
+      j <= n &&
+        matched[j] &&
+        is.na(own[j]) &&
+        !str_detect(chunks[j], "^(?i)some\\b")
+    ) {
       j <- j + 1
     }
     if (j - 1 > i && str_detect(chunks[j - 1], "\\bor\\b")) {
@@ -538,7 +555,10 @@ flora_count_rows <- function(
   if (is.null(r)) {
     return(NULL)
   }
-  lead <- str_remove(str_remove_all(str_to_lower(cq_text), "\\([^)]*\\)"), "\\d.*$")
+  lead <- str_remove(
+    str_remove_all(str_to_lower(cq_text), "\\([^)]*\\)"),
+    "\\d.*$"
+  )
   q <- str_match(lead, flora_qual_re)[, 2]
   flora_num_rows(r) |>
     mutate(cq = if_else(is.na(cq) & !is.na(q), q, cq)) |>

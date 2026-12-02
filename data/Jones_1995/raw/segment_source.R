@@ -16,10 +16,23 @@ lines <- flora_read_transcription(
   mutate(t = flora_apply_fixes(t, fixes, printed_page))
 
 genera <- c(
-  "Acronychia", "Burkillanthus", "Citrus", "Clausena", "Glycosmis",
-  "Lunasia", "Maclurodendron", "Melicope", "Merope", "Merrillia",
-  "Micromelum", "Monanthocitrus", "Murraya", "Pleiospermium", "Severinia",
-  "Tetractomia", "Zanthoxylum"
+  "Acronychia",
+  "Burkillanthus",
+  "Citrus",
+  "Clausena",
+  "Glycosmis",
+  "Lunasia",
+  "Maclurodendron",
+  "Melicope",
+  "Merope",
+  "Merrillia",
+  "Micromelum",
+  "Monanthocitrus",
+  "Murraya",
+  "Pleiospermium",
+  "Severinia",
+  "Tetractomia",
+  "Zanthoxylum"
 )
 genus_alt <- paste(genera, collapse = "|")
 sp_re <- paste0("^(\\d{1,2}\\. )?(", genus_alt, ") [a-z-]+ [A-Z(]")
@@ -41,9 +54,14 @@ headers <- list(
     paste("KEY", x)
   }),
   # a key lead ending in dot leaders (and a couplet number)
-  list(name = "keylead", re = "\\.{3,}\\s*(\\d+)?\\s*$", rank = "key", block = \(x, sp) {
-    "KEY lead"
-  }),
+  list(
+    name = "keylead",
+    re = "\\.{3,}\\s*(\\d+)?\\s*$",
+    rank = "key",
+    block = \(x, sp) {
+      "KEY lead"
+    }
+  ),
   # taxa printed only inside a key (scandent genera, cultivated species):
   # annotations, not part of the detailed treatment and not scored
   list(

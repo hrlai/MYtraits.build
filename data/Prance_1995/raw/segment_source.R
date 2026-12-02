@@ -12,7 +12,12 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Chrysobalanaceae.pdf"
 genera <- c(
-  "Atuna", "Kostermanthus", "Licania", "Maranthes", "Parastemon", "Parinari"
+  "Atuna",
+  "Kostermanthus",
+  "Licania",
+  "Maranthes",
+  "Parastemon",
+  "Parinari"
 )
 gen_re <- paste(genera, collapse = "|")
 plate_pages <- c(11, 14, 16, 18, 22, 28)
@@ -60,7 +65,9 @@ headers <- list(
     # numbered, or one of the three unnumbered headings of genera with one
     # species in the region
     re = paste0(
-      "^\\d\\. (", gen_re, ") [a-z-]+ (\\(|[A-Z])|",
+      "^\\d\\. (",
+      gen_re,
+      ") [a-z-]+ (\\(|[A-Z])|",
       "^(Kostermanthus heteropetalus|Licania splendens|Maranthes corymbosa) [(A-Z]"
     ),
     rank = "species",
@@ -104,8 +111,11 @@ paras <- flora_segment(
         }
         next
       }
-      if (!resume && l$indent[i] == 0 &&
-        str_detect(l$t[i], "^(Distribution|Ecology|Uses|Taxonomy)\\. ")) {
+      if (
+        !resume &&
+          l$indent[i] == 0 &&
+          str_detect(l$t[i], "^(Distribution|Ecology|Uses|Taxonomy)\\. ")
+      ) {
         resume <- TRUE
       }
       if (resume) {
@@ -122,7 +132,9 @@ paras <- flora_segment(
 paras <- paras |>
   mutate(
     section = if_else(
-      rank == "subspecies", "Infraspecific annotation", section
+      rank == "subspecies",
+      "Infraspecific annotation",
+      section
     )
   )
 page_at <- flora_page_at

@@ -24,11 +24,14 @@ jobs:
       contents: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+      - name: Cache R and packages
+        uses: actions/cache@v6
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
       - name: Install R, uvr and packages
         run: bash .github/agent-setup.sh
-      - name: Run flora skill tests
-        run: |
-          for f in .github/skills/extract-traits-from-floras-my/scripts/test-flora-*.R; do
-            uvr run "$f"
-          done

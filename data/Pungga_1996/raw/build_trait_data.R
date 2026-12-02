@@ -121,7 +121,13 @@ family <- bind_rows(
     p = "p119"
   ),
   f$un("Leaves in whorls of 4--18", "leaf | number per whorl", p = "p119"),
-  f$row("leaf_type", "Leaves ... tiny, scale-like", "scale-like", "scale", p = "p119"),
+  f$row(
+    "leaf_type",
+    "Leaves ... tiny, scale-like",
+    "scale-like",
+    "scale",
+    p = "p119"
+  ),
   f$row(
     "leaf_apex_shape",
     "apex rounded-acute to narrowly acute",
@@ -284,7 +290,13 @@ casuarina_g <- bind_rows(
     "dioecious monoecious",
     p = "p120"
   ),
-  g$row("plant_growth_form", "Dioecious or monoecious trees", "trees", "tree", p = "p120"),
+  g$row(
+    "plant_growth_form",
+    "Dioecious or monoecious trees",
+    "trees",
+    "tree",
+    p = "p120"
+  ),
   g$un("bole cylindrical, straight", "bole | form", p = "p120"),
   g$un(
     "crown narrow, branches ascending, with a rather untidy appearance",
@@ -321,8 +333,18 @@ casuarina_g <- bind_rows(
     em = CL,
     p = "p120"
   ),
-  g$row("leaf_type", "Scale-leaves 5--18 per node", "scale-leaves", "scale", p = "p120"),
-  g$un("Scale-leaves 5--18 per node", "scale-leaf | number per node", p = "p120"),
+  g$row(
+    "leaf_type",
+    "Scale-leaves 5--18 per node",
+    "scale-leaves",
+    "scale",
+    p = "p120"
+  ),
+  g$un(
+    "Scale-leaves 5--18 per node",
+    "scale-leaf | number per node",
+    p = "p120"
+  ),
   g$row(
     "leaf_apex_shape",
     "Scale-leaves ... narrowly acute",
@@ -602,7 +624,13 @@ ceuthostoma_g <- bind_rows(
     "needle-shaped twigs | ribs, furrows, stomata, branching",
     p = "p121"
   ),
-  g$row("leaf_type", "Leaf-scales 4 per node", "leaf-scales", "scale", p = "p121"),
+  g$row(
+    "leaf_type",
+    "Leaf-scales 4 per node",
+    "leaf-scales",
+    "scale",
+    p = "p121"
+  ),
   g$un("Leaf-scales 4 per node", "scale-leaf | number per node", p = "p121"),
   g$row(
     "inflorescence_type",
@@ -821,8 +849,18 @@ gymnostoma_g <- bind_rows(
     "whorled",
     p = "p123"
   ),
-  g$row("leaf_type", "Scale-leaves in whorls of 4", "scale-leaves", "scale", p = "p123"),
-  g$un("Scale-leaves in whorls of 4", "scale-leaf | number per whorl", p = "p123"),
+  g$row(
+    "leaf_type",
+    "Scale-leaves in whorls of 4",
+    "scale-leaves",
+    "scale",
+    p = "p123"
+  ),
+  g$un(
+    "Scale-leaves in whorls of 4",
+    "scale-leaf | number per whorl",
+    p = "p123"
+  ),
   g$row(
     "leaf_apex_shape",
     "apex rounded-acute to narrowly acute",
@@ -862,7 +900,13 @@ gymnostoma_g <- bind_rows(
     "fruit cone | shape, bracts, bracteoles",
     p = "p123"
   ),
-  g$row("fruit_type", "Samaras grey to pale brown", "samaras", "samara", p = "p123"),
+  g$row(
+    "fruit_type",
+    "Samaras grey to pale brown",
+    "samaras",
+    "samara",
+    p = "p123"
+  ),
   g$row(
     "fruit_colour",
     "Samaras grey to pale brown",
@@ -1229,29 +1273,29 @@ own <- bind_rows(
 )
 higher <- bind_rows(family, casuarina_g, ceuthostoma_g, gymnostoma_g)
 copy <- tribble(
-  ~from, ~trait, ~em, ~to,
-  "Casuarinaceae", "plant_photosynthetic_organ", "", "Casuarina equisetifolia",
-  "Casuarinaceae", "plant_photosynthetic_organ", "", "Ceuthostoma terminale",
-  "Casuarinaceae", "plant_photosynthetic_organ", "", "Gymnostoma nobile",
-  "Casuarinaceae", "plant_photosynthetic_organ", "", "Gymnostoma sumatranum",
-  "Casuarinaceae", "leaf_phyllotaxis", "", "Casuarina equisetifolia",
-  "Casuarinaceae", "leaf_phyllotaxis", "", "Ceuthostoma terminale",
-  "Casuarinaceae", "inflorescence_shape", FI, "Casuarina equisetifolia",
-  "Casuarinaceae", "flower_anther_attachment", MF, "Ceuthostoma terminale",
-  "Casuarinaceae", "flower_anther_attachment", MF, "Gymnostoma nobile",
-  "Casuarinaceae", "dispersal_appendage", "", "Casuarina equisetifolia",
-  "Casuarinaceae", "dispersal_appendage", "", "Gymnostoma nobile",
-  "Casuarinaceae", "dispersal_appendage", "", "Gymnostoma sumatranum",
-  "Casuarina", "fruit_surface_hairs", SA, "Casuarina equisetifolia",
-  "Ceuthostoma", "sex_type", "", "Ceuthostoma terminale",
-  "Ceuthostoma", "inflorescence_shape", FI, "Ceuthostoma terminale",
-  "Ceuthostoma", "fruit_colour", SA, "Ceuthostoma terminale",
-  "Gymnostoma", "leaf_phyllotaxis", "", "Gymnostoma nobile",
-  "Gymnostoma", "leaf_phyllotaxis", "", "Gymnostoma sumatranum",
-  "Gymnostoma", "inflorescence_shape", FI, "Gymnostoma nobile",
-  "Gymnostoma", "inflorescence_shape", FI, "Gymnostoma sumatranum",
-  "Gymnostoma", "fruit_type", "", "Gymnostoma nobile",
-  "Gymnostoma", "fruit_type", "", "Gymnostoma sumatranum"
+  ~from           , ~trait                       , ~em , ~to                       ,
+  "Casuarinaceae" , "plant_photosynthetic_organ" , ""  , "Casuarina equisetifolia" ,
+  "Casuarinaceae" , "plant_photosynthetic_organ" , ""  , "Ceuthostoma terminale"   ,
+  "Casuarinaceae" , "plant_photosynthetic_organ" , ""  , "Gymnostoma nobile"       ,
+  "Casuarinaceae" , "plant_photosynthetic_organ" , ""  , "Gymnostoma sumatranum"   ,
+  "Casuarinaceae" , "leaf_phyllotaxis"           , ""  , "Casuarina equisetifolia" ,
+  "Casuarinaceae" , "leaf_phyllotaxis"           , ""  , "Ceuthostoma terminale"   ,
+  "Casuarinaceae" , "inflorescence_shape"        , FI  , "Casuarina equisetifolia" ,
+  "Casuarinaceae" , "flower_anther_attachment"   , MF  , "Ceuthostoma terminale"   ,
+  "Casuarinaceae" , "flower_anther_attachment"   , MF  , "Gymnostoma nobile"       ,
+  "Casuarinaceae" , "dispersal_appendage"        , ""  , "Casuarina equisetifolia" ,
+  "Casuarinaceae" , "dispersal_appendage"        , ""  , "Gymnostoma nobile"       ,
+  "Casuarinaceae" , "dispersal_appendage"        , ""  , "Gymnostoma sumatranum"   ,
+  "Casuarina"     , "fruit_surface_hairs"        , SA  , "Casuarina equisetifolia" ,
+  "Ceuthostoma"   , "sex_type"                   , ""  , "Ceuthostoma terminale"   ,
+  "Ceuthostoma"   , "inflorescence_shape"        , FI  , "Ceuthostoma terminale"   ,
+  "Ceuthostoma"   , "fruit_colour"               , SA  , "Ceuthostoma terminale"   ,
+  "Gymnostoma"    , "leaf_phyllotaxis"           , ""  , "Gymnostoma nobile"       ,
+  "Gymnostoma"    , "leaf_phyllotaxis"           , ""  , "Gymnostoma sumatranum"   ,
+  "Gymnostoma"    , "inflorescence_shape"        , FI  , "Gymnostoma nobile"       ,
+  "Gymnostoma"    , "inflorescence_shape"        , FI  , "Gymnostoma sumatranum"   ,
+  "Gymnostoma"    , "fruit_type"                 , ""  , "Gymnostoma nobile"       ,
+  "Gymnostoma"    , "fruit_type"                 , ""  , "Gymnostoma sumatranum"
 )
 
 copied <- copy |>
@@ -1296,15 +1340,15 @@ write_csv(
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Casuarinaceae", "family", "accepted", "",
-  "Casuarina", "genus", "accepted", "About 17 species; only C. equisetifolia in Borneo.",
-  "Casuarina equisetifolia", "species", "accepted", "",
-  "Ceuthostoma", "genus", "accepted", "Two species; only C. terminale in Borneo.",
-  "Ceuthostoma terminale", "species", "accepted", "",
-  "Gymnostoma", "genus", "accepted", "",
-  "Gymnostoma nobile", "species", "accepted", "",
-  "Gymnostoma sumatranum", "species", "accepted", ""
+  ~taxon_name               , ~taxon_rank , ~status    , ~flag                                                ,
+  "Casuarinaceae"           , "family"    , "accepted" , ""                                                   ,
+  "Casuarina"               , "genus"     , "accepted" , "About 17 species; only C. equisetifolia in Borneo." ,
+  "Casuarina equisetifolia" , "species"   , "accepted" , ""                                                   ,
+  "Ceuthostoma"             , "genus"     , "accepted" , "Two species; only C. terminale in Borneo."          ,
+  "Ceuthostoma terminale"   , "species"   , "accepted" , ""                                                   ,
+  "Gymnostoma"              , "genus"     , "accepted" , ""                                                   ,
+  "Gymnostoma nobile"       , "species"   , "accepted" , ""                                                   ,
+  "Gymnostoma sumatranum"   , "species"   , "accepted" , ""
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

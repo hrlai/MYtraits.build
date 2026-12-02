@@ -1,0 +1,7 @@
+# Formatting-only commits. GitHub blame skips these; locally run
+# git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# style: format R scripts with Air
+694cddd352753bd774dcb0ef03c129ebc96e377c
+# docs: lint Markdown with rumdl at 80 columns
+539bbc7983b506b4f49594bf271ff8e5e1208eea

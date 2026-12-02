@@ -52,68 +52,158 @@ E1 <- "The flowers are wind-pollinated."
 E2 <- "The flat, light, winged fruits are wind-dispersed."
 family <- bind_rows(
   f$row(
-    "plant_growth_form", T1, "trees", "tree", p = "p87",
+    "plant_growth_form",
+    T1,
+    "trees",
+    "tree",
+    p = "p87",
     notes = "'elsewhere shrubs' refers to genera outside Peninsular Malaysia; not scored."
   ),
   f$row("sex_type", T1, "dioecious", "dioecious", q = "usually", p = "p87"),
-  f$row("sex_type", T1, "monoecious", "monoecious", q = "less commonly", p = "p87"),
-  f$un(TW, "twigs | dimorphic woody and green needle-like twigs, branching, shedding, internodes", p = "p87"),
   f$row(
-    "leaf_phyllotaxis", LV, "whorls", "whorled", p = "p87",
+    "sex_type",
+    T1,
+    "monoecious",
+    "monoecious",
+    q = "less commonly",
+    p = "p87"
+  ),
+  f$un(
+    TW,
+    "twigs | dimorphic woody and green needle-like twigs, branching, shedding, internodes",
+    p = "p87"
+  ),
+  f$row(
+    "leaf_phyllotaxis",
+    LV,
+    "whorls",
+    "whorled",
+    p = "p87",
     notes = "Scale leaves on the twig nodes."
   ),
   f$row(
-    "leaf_type", LV, "reduced_to_minute_teeth", "scale", p = "p87",
+    "leaf_type",
+    LV,
+    "reduced_to_minute_teeth",
+    "scale",
+    p = "p87",
     notes = "'reduced to minute teeth in a sheath' scored as scale leaves."
   ),
   f$un(LV, "leaves | number per whorl (4--20)", p = "p87"),
   f$un(LV, "leaves | apex rounded-acute to narrowly acute", p = "p87"),
   f$row(
-    "inflorescence_type", MI, "terminal", "terminal", q = "usually",
-    em = "male inflorescences", p = "p87"
+    "inflorescence_type",
+    MI,
+    "terminal",
+    "terminal",
+    q = "usually",
+    em = "male inflorescences",
+    p = "p87"
   ),
   f$row(
-    "inflorescence_type", MI, "spike-like", "spike", em = "male inflorescences",
-    p = "p87", notes = "'spike-like' scored as spike."
+    "inflorescence_type",
+    MI,
+    "spike-like",
+    "spike",
+    em = "male inflorescences",
+    p = "p87",
+    notes = "'spike-like' scored as spike."
   ),
-  f$un(MI, "male inflorescences | simple or compound, erect, flowers whorled, bracts", p = "p87"),
-  f$row("inflorescence_type", FI, "head", "head", em = "female inflorescences", p = "p87"),
+  f$un(
+    MI,
+    "male inflorescences | simple or compound, erect, flowers whorled, bracts",
+    p = "p87"
+  ),
+  f$row(
+    "inflorescence_type",
+    FI,
+    "head",
+    "head",
+    em = "female inflorescences",
+    p = "p87"
+  ),
   f$un(FI, "female inflorescences | shape globose or ovoid", p = "p87"),
-  f$un(FI, "female inflorescences | position terminal or subterminal on brown and green twigs", p = "p87"),
+  f$un(
+    FI,
+    "female inflorescences | position terminal or subterminal on brown and green twigs",
+    p = "p87"
+  ),
   f$un(MF, "male flowers | bracteoles 2, scale-like", p = "p87"),
   f$un(MF, "male flowers | perianth absent (negative phrase)", p = "p87"),
   f$row(
-    "flower_fertile_stamens_count", MF, "1", "1", "mean", "{count}",
-    em = "male flowers", p = "p87"
+    "flower_fertile_stamens_count",
+    MF,
+    "1",
+    "1",
+    "mean",
+    "{count}",
+    em = "male flowers",
+    p = "p87"
   ),
   f$un(MF, "male flowers | filaments long", p = "p87"),
   f$row(
-    "flower_anther_attachment", MF, "basifixed", "basifixed", em = "male flowers",
+    "flower_anther_attachment",
+    MF,
+    "basifixed",
+    "basifixed",
+    em = "male flowers",
     p = "p87"
   ),
   f$un(FF, "female flowers | bracteoles 2", p = "p87"),
   f$un(FF, "female flowers | perianth absent (negative phrase)", p = "p87"),
   f$un(FF, "female flowers | ovary small, two long stigmatic arms", p = "p87"),
-  f$un(IN, "infructescence | cone-like, globose or ellipsoid, woody bracts and bracteole-pairs", p = "p87"),
+  f$un(
+    IN,
+    "infructescence | cone-like, globose or ellipsoid, woody bracts and bracteole-pairs",
+    p = "p87"
+  ),
   f$row(
-    "fruit_type", FR, "samaroid_nut", "samara", p = "p87",
+    "fruit_type",
+    FR,
+    "samaroid_nut",
+    "samara",
+    p = "p87",
     notes = "'samaroid nut' scored as samara."
   ),
-  f$row("dispersal_appendage", FR, "pair_of_membranous_wings", "wings", p = "p87"),
+  f$row(
+    "dispersal_appendage",
+    FR,
+    "pair_of_membranous_wings",
+    "wings",
+    p = "p87"
+  ),
   f$row("seeds_per_fruit", SD, "1", "1", "mean", "{count}/{count}", p = "p87"),
   f$un(SD, "seed | endosperm absent (negative phrase)", p = "p87"),
   f$un(
     "A southern hemisphere family with 4 genera and 95 species, largely Australian, distributed to the SW Pacific and throughout Malesia to SE Asia (Mabberley, (2008). In Peninsular Malaysia, one genus, Casuarina, with one native species, C. equisetifolia. Casuarina junghuhniana Miq., Gymnostoma nobile (Whitmore) L.A.S.Johnson and G. sumatranum (Jungh. ex de Vriese) L.A.S.Johnson are planted as ornamentals (Boo et al., 1001 Gard. Pl. Sing. (2006) 545).",
-    "distribution | range and planted species", sec = "Family Distribution", p = "p87",
+    "distribution | range and planted species",
+    sec = "Family Distribution",
+    p = "p87",
     source_id = "Mabberley_2008"
   ),
-  f$row("pollination_syndrome", E1, "wind-pollinated", "wind", sec = FE, p = "p87"),
-  f$row("dispersal_syndrome", E2, "wind-dispersed", "anemochory", sec = FE, p = "p87"),
+  f$row(
+    "pollination_syndrome",
+    E1,
+    "wind-pollinated",
+    "wind",
+    sec = FE,
+    p = "p87"
+  ),
+  f$row(
+    "dispersal_syndrome",
+    E2,
+    "wind-dispersed",
+    "anemochory",
+    sec = FE,
+    p = "p87"
+  ),
   f$row("dispersers", E2, "wind-dispersed", "wind", sec = FE, p = "p87"),
   f$row("dispersal_unit", E2, "fruits", "fruit", sec = FE, p = "p87"),
   f$un(
     "At anthesis, the filaments elongate exposing the anthers, and the stigmatic arms also project out from the subtending bracteoles.",
-    "flowers | anthesis", sec = FE, p = "p87"
+    "flowers | anthesis",
+    sec = FE,
+    p = "p87"
   )
 )
 
@@ -130,65 +220,120 @@ GN <- "Samaroid nut glabrous, dull grey or pale yellow-brown."
 genus <- bind_rows(
   g$un(
     "Casuarina is confined to sandy beaches in Peninsular Malaysia.",
-    "habitat | sandy beaches", sec = FE, p = "p87", region = PM
+    "habitat | sandy beaches",
+    sec = FE,
+    p = "p87",
+    region = PM
   ),
   g$row(
-    "nitrogen_fixing", NF, "root_nodules_with_nitrogen-fixing_bacteria",
-    "nitrogen_fixer", sec = FE, p = "p87", source_id = "Corner_1988",
+    "nitrogen_fixing",
+    NF,
+    "root_nodules_with_nitrogen-fixing_bacteria",
+    "nitrogen_fixer",
+    sec = FE,
+    p = "p87",
+    source_id = "Corner_1988",
     notes = "Statement about Casuarina species, printed in the family Ecology paragraph and cited from Corner (1988)."
   ),
   g$row("plant_growth_form", GT, "trees", "tree", p = "p88"),
   g$un(GT, "bole | straight, cylindrical", p = "p88"),
   g$row(
-    "plant_canopy_form", GT, "spreading", "spreading", p = "p88",
+    "plant_canopy_form",
+    GT,
+    "spreading",
+    "spreading",
+    p = "p88",
     notes = "Crown of older trees; 'initially conical' (young trees) has no level and is not scored."
   ),
-  g$un(GW, "green twigs | branching, internode shape, length and furrows", p = "p88"),
+  g$un(
+    GW,
+    "green twigs | branching, internode shape, length and furrows",
+    p = "p88"
+  ),
   g$un(GL, "scale leaves | number per node (5--18)", p = "p88"),
   g$row(
-    "leaf_apex_shape", GL, "narrowly_acute", "acute", p = "p88",
+    "leaf_apex_shape",
+    GL,
+    "narrowly_acute",
+    "acute",
+    p = "p88",
     notes = "'narrowly acute' scored as acute."
   ),
   g$row(
-    "inflorescence_type", GM, "spikes", "spike", em = "male inflorescences",
+    "inflorescence_type",
+    GM,
+    "spikes",
+    "spike",
+    em = "male inflorescences",
     p = "p88"
   ),
-  g$un(GM, "male inflorescences | internodes very short, many flowers per node", p = "p88"),
+  g$un(
+    GM,
+    "male inflorescences | internodes very short, many flowers per node",
+    p = "p88"
+  ),
   g$un(
     "Female inflorescences lateral on persistent woody twigs.",
-    "female inflorescences | position lateral on woody twigs", p = "p88"
+    "female inflorescences | position lateral on woody twigs",
+    p = "p88"
   ),
   g$un(
     "Male flowers: at anthesis with filaments elongating and exposing the anthers.",
-    "male flowers | anthesis", p = "p88"
-  ),
-  g$row(
-    "flower_ovary_position", GFF, "superior", "superior", em = "female flowers",
+    "male flowers | anthesis",
     p = "p88"
   ),
-  g$un(GFF, "female flowers | locules 2 becoming 1, ovules 2 per locule, one developing", p = "p88"),
-  g$un(GFF, "female flowers | style short, two elongated stigmatic arms", p = "p88"),
+  g$row(
+    "flower_ovary_position",
+    GFF,
+    "superior",
+    "superior",
+    em = "female flowers",
+    p = "p88"
+  ),
+  g$un(
+    GFF,
+    "female flowers | locules 2 becoming 1, ovules 2 per locule, one developing",
+    p = "p88"
+  ),
+  g$un(
+    GFF,
+    "female flowers | style short, two elongated stigmatic arms",
+    p = "p88"
+  ),
   g$un(
     "Cone-like infructescence with thin bracts in exposed part; bracteoles protruding.",
-    "infructescence | bracts thin, bracteoles protruding", p = "p88"
+    "infructescence | bracts thin, bracteoles protruding",
+    p = "p88"
   ),
   g$row(
-    "fruit_type", GN, "samaroid_nut", "samara", p = "p88",
+    "fruit_type",
+    GN,
+    "samaroid_nut",
+    "samara",
+    p = "p88",
     notes = "'samaroid nut' scored as samara."
   ),
   g$row("fruit_surface_hairs", GN, "glabrous", "glabrous", p = "p88"),
   g$row(
-    "fruit_colour", GN, "dull_grey pale_yellow-brown", "grey brown", p = "p88",
+    "fruit_colour",
+    GN,
+    "dull_grey pale_yellow-brown",
+    "grey brown",
+    p = "p88",
     notes = "'pale yellow-brown' scored as brown."
   ),
   g$un(
     "Seventeen species in SE Asia, Malesia, Melanesia, Polynesia, New Caledonia, and Australia (Wilson & Johnson, 1989).",
-    "distribution | range", sec = "Genus Distribution", p = "p88",
+    "distribution | range",
+    sec = "Genus Distribution",
+    p = "p88",
     source_id = "Wilson_1989"
   ),
   g$un(
     "On infertile, sandy or acid soils; coastal or in mountains.",
-    "habitat | soils, coastal or montane", sec = "Genus Ecology", p = "p88"
+    "habitat | soils, coastal or montane",
+    sec = "Genus Ecology",
+    p = "p88"
   )
 )
 
@@ -212,170 +357,423 @@ sp <- bind_rows(
   s$row("plant_growth_form", H, "tree", "tree", p = "p88"),
   s$row("plant_height", H, "5", "5", "minimum", "m", "usually", p = "p88"),
   s$row("plant_height", H, "50", "50", "maximum", "m", "usually", p = "p88"),
-  s$row("plant_height", H, "70", "70", "maximum", "m", "extreme_range", p = "p88"),
   s$row(
-    "plant_diameter_breast_height", H, "27", "27", "minimum", "cm", "usually", p = "p88",
+    "plant_height",
+    H,
+    "70",
+    "70",
+    "maximum",
+    "m",
+    "extreme_range",
+    p = "p88"
+  ),
+  s$row(
+    "plant_diameter_breast_height",
+    H,
+    "27",
+    "27",
+    "minimum",
+    "cm",
+    "usually",
+    p = "p88",
     notes = "Stem 'diameter'; height of measurement not stated."
   ),
   s$row(
-    "plant_diameter_breast_height", H, "100", "100", "maximum", "cm", "usually", p = "p88",
+    "plant_diameter_breast_height",
+    H,
+    "100",
+    "100",
+    "maximum",
+    "cm",
+    "usually",
+    p = "p88",
     notes = "Stem 'diameter'; height of measurement not stated."
   ),
   s$row(
-    "plant_diameter_breast_height", H, "200", "200", "maximum", "cm", "extreme_range",
-    p = "p88", notes = "Stem 'diameter'; height of measurement not stated."
+    "plant_diameter_breast_height",
+    H,
+    "200",
+    "200",
+    "maximum",
+    "cm",
+    "extreme_range",
+    p = "p88",
+    notes = "Stem 'diameter'; height of measurement not stated."
   ),
   s$row("sex_type", H, "dioecious", "dioecious", q = "usually", p = "p88"),
   s$row("sex_type", H, "monoecious", "monoecious", q = "rarely", p = "p88"),
-  s$row("stem_base_form", BT, "buttresses", "buttressed", q = "sometimes", p = "p88"),
-  s$un(BT, "buttresses | height to 76 cm", p = "p88"),
-  s$un(CR, "crown | symmetrical, sometimes asymmetrical; height of lowest branches", p = "p88"),
   s$row(
-    "bark_colour", BK, "greyish_brown grey", "brown grey", q = "usually", p = "p88",
+    "stem_base_form",
+    BT,
+    "buttresses",
+    "buttressed",
+    q = "sometimes",
+    p = "p88"
+  ),
+  s$un(BT, "buttresses | height to 76 cm", p = "p88"),
+  s$un(
+    CR,
+    "crown | symmetrical, sometimes asymmetrical; height of lowest branches",
+    p = "p88"
+  ),
+  s$row(
+    "bark_colour",
+    BK,
+    "greyish_brown grey",
+    "brown grey",
+    q = "usually",
+    p = "p88",
     notes = "'greyish brown' scored as brown."
   ),
-  s$row("bark_colour", BK, "pale_red black", "red black", q = "sometimes", p = "p88"),
   s$row(
-    "bark_texture", BK, "scaly-fissured", "furrowed", p = "p88",
+    "bark_colour",
+    BK,
+    "pale_red black",
+    "red black",
+    q = "sometimes",
+    p = "p88"
+  ),
+  s$row(
+    "bark_texture",
+    BK,
+    "scaly-fissured",
+    "furrowed",
+    p = "p88",
     notes = "'finely scaly-fissured to irregularly coarsely scaly-fissured' scored as furrowed; scaly has no level."
   ),
   s$un(BK, "bark | easily broken", p = "p88"),
   s$row("bark_colour", BK, "brown", "brown", em = "outer bark", p = "p88"),
-  s$row("bark_colour", IB, "pinkish", "pink", q = "usually", em = "inner bark", p = "p88"),
   s$row(
-    "bark_colour", IB, "pale_brown red", "brown_light red", q = "sometimes",
-    em = "inner bark", p = "p88"
+    "bark_colour",
+    IB,
+    "pinkish",
+    "pink",
+    q = "usually",
+    em = "inner bark",
+    p = "p88"
+  ),
+  s$row(
+    "bark_colour",
+    IB,
+    "pale_brown red",
+    "brown_light red",
+    q = "sometimes",
+    em = "inner bark",
+    p = "p88"
   ),
   s$un(IB, "inner bark | fibrous, soft", p = "p88"),
   s$un(
     "Sapwood yellowish to yellow, hard.",
-    "sapwood | colour and hardness", p = "p88"
+    "sapwood | colour and hardness",
+    p = "p88"
   ),
-  s$un(WT, "woody twigs | shape, colour, hairs, thickness (2--3 mm)", p = "p88"),
-  s$un(GTW, "green twigs | branching, shape, colour, length (to 34 cm)", p = "p88"),
-  s$un(GTW, "green twigs | nodes colour, internode length (to 1.3 cm) and thickness, furrow hairs", p = "p88"),
+  s$un(
+    WT,
+    "woody twigs | shape, colour, hairs, thickness (2--3 mm)",
+    p = "p88"
+  ),
+  s$un(
+    GTW,
+    "green twigs | branching, shape, colour, length (to 34 cm)",
+    p = "p88"
+  ),
+  s$un(
+    GTW,
+    "green twigs | nodes colour, internode length (to 1.3 cm) and thickness, furrow hairs",
+    p = "p88"
+  ),
   s$row(
-    "leaf_type", SL, "scale_leaves", "scale", p = "p88",
+    "leaf_type",
+    SL,
+    "scale_leaves",
+    "scale",
+    p = "p88",
     notes = "Leaves are scale leaves at the twig nodes; the green twigs are the photosynthetic organs."
   ),
   s$un(SL, "scale leaves | number per node (6--)7(--8)", p = "p88"),
   s$row(
-    "leaf_apex_shape", SL, "narrowly_acute", "acute", p = "p90",
+    "leaf_apex_shape",
+    SL,
+    "narrowly_acute",
+    "acute",
+    p = "p90",
     notes = "'narrowly acute' scored as acute. Apex recurved on woody twigs, erect on green twigs (not scored)."
   ),
-  s$un(SL, "scale leaves | broadest at base; base hairy or glabrous; apex recurved or erect by twig type", p = "p90"),
-  s$row(
-    "leaf_length", SL, "4", "4", "maximum", "mm", em = "scale leaves on woody twigs",
+  s$un(
+    SL,
+    "scale leaves | broadest at base; base hairy or glabrous; apex recurved or erect by twig type",
     p = "p90"
   ),
   s$row(
-    "leaf_length", SL, "0.5", "0.5", "minimum", "mm", em = "scale leaves on green twigs",
+    "leaf_length",
+    SL,
+    "4",
+    "4",
+    "maximum",
+    "mm",
+    em = "scale leaves on woody twigs",
     p = "p90"
   ),
   s$row(
-    "leaf_length", SL, "1", "1", "maximum", "mm", em = "scale leaves on green twigs",
+    "leaf_length",
+    SL,
+    "0.5",
+    "0.5",
+    "minimum",
+    "mm",
+    em = "scale leaves on green twigs",
     p = "p90"
   ),
-  s$row("inflorescence_type", SMI, "spikes", "spike", em = "male inflorescences", p = "p90"),
   s$row(
-    "inflorescence_shape", SMI, "elongated", "elongated", em = "male inflorescences",
+    "leaf_length",
+    SL,
+    "1",
+    "1",
+    "maximum",
+    "mm",
+    em = "scale leaves on green twigs",
     p = "p90"
   ),
   s$row(
-    "inflorescence_length", SMI, "9", "9", "maximum", "cm", em = "male inflorescences",
+    "inflorescence_type",
+    SMI,
+    "spikes",
+    "spike",
+    em = "male inflorescences",
+    p = "p90"
+  ),
+  s$row(
+    "inflorescence_shape",
+    SMI,
+    "elongated",
+    "elongated",
+    em = "male inflorescences",
+    p = "p90"
+  ),
+  s$row(
+    "inflorescence_length",
+    SMI,
+    "9",
+    "9",
+    "maximum",
+    "cm",
+    em = "male inflorescences",
     p = "p90"
   ),
   s$un(SFI, "female inflorescences | shape ellipsoid", p = "p90"),
   s$row(
-    "inflorescence_length", SFI, "6", "6", "maximum", "mm", em = "female inflorescences",
+    "inflorescence_length",
+    SFI,
+    "6",
+    "6",
+    "maximum",
+    "mm",
+    em = "female inflorescences",
     p = "p90"
   ),
   s$row(
-    "inflorescence_diameter", SFI, "4", "4", "maximum", "mm", em = "female inflorescences",
+    "inflorescence_diameter",
+    SFI,
+    "4",
+    "4",
+    "maximum",
+    "mm",
+    em = "female inflorescences",
     p = "p90"
   ),
   s$row(
-    "flower_bract_length", SMF, "0.8", "0.8", "minimum", "mm", em = "male flowers",
+    "flower_bract_length",
+    SMF,
+    "0.8",
+    "0.8",
+    "minimum",
+    "mm",
+    em = "male flowers",
     p = "p90"
   ),
   s$row(
-    "flower_bract_length", SMF, "1", "1", "maximum", "mm", em = "male flowers",
+    "flower_bract_length",
+    SMF,
+    "1",
+    "1",
+    "maximum",
+    "mm",
+    em = "male flowers",
     p = "p90"
   ),
   s$un(SMF, "male flowers | bracts transparent with white hairs", p = "p90"),
   s$row(
-    "flower_filament_length", SMF, "1.2", "1.2", "minimum", "mm", em = "male flowers",
+    "flower_filament_length",
+    SMF,
+    "1.2",
+    "1.2",
+    "minimum",
+    "mm",
+    em = "male flowers",
     p = "p90"
   ),
   s$row(
-    "flower_filament_length", SMF, "3", "3", "maximum", "mm", em = "male flowers",
+    "flower_filament_length",
+    SMF,
+    "3",
+    "3",
+    "maximum",
+    "mm",
+    em = "male flowers",
     p = "p90"
   ),
-  s$un(SMF, "male flowers | filaments translucent in life, drying mid-brown", p = "p90"),
+  s$un(
+    SMF,
+    "male flowers | filaments translucent in life, drying mid-brown",
+    p = "p90"
+  ),
   s$un(SMF, "male flowers | anthers broadly oblong", p = "p90"),
   s$row(
-    "flower_anther_length", SMF, "0.5", "0.5", "mean", "mm", em = "male flowers",
+    "flower_anther_length",
+    SMF,
+    "0.5",
+    "0.5",
+    "mean",
+    "mm",
+    em = "male flowers",
     p = "p90"
   ),
   s$row(
-    "flower_anther_colour", SMF, "golden_brown", "brown", em = "male flowers",
-    p = "p90", notes = "Colour in life; 'golden brown' scored as brown. Dry anthers mid-brown (not scored)."
+    "flower_anther_colour",
+    SMF,
+    "golden_brown",
+    "brown",
+    em = "male flowers",
+    p = "p90",
+    notes = "Colour in life; 'golden brown' scored as brown. Dry anthers mid-brown (not scored)."
   ),
   s$row(
-    "flower_bract_length", SFF, "0.8", "0.8", "minimum", "mm", em = "female flowers",
+    "flower_bract_length",
+    SFF,
+    "0.8",
+    "0.8",
+    "minimum",
+    "mm",
+    em = "female flowers",
     p = "p90"
   ),
   s$row(
-    "flower_bract_length", SFF, "1", "1", "maximum", "mm", em = "female flowers",
+    "flower_bract_length",
+    SFF,
+    "1",
+    "1",
+    "maximum",
+    "mm",
+    em = "female flowers",
     p = "p90"
   ),
-  s$un(SFF, "female flowers | bracts creamy white, margin with white hairs", p = "p90"),
+  s$un(
+    SFF,
+    "female flowers | bracts creamy white, margin with white hairs",
+    p = "p90"
+  ),
   s$un(SFF, "female flowers | ovary white, c. 0.5--1 x 0.2 mm", p = "p90"),
   s$un(SFF, "female flowers | stigmatic arms red", p = "p90"),
   s$row(
-    "flower_stigma_length", SFF, "1.5", "1.5", "minimum", "mm", em = "female flowers",
-    p = "p90", notes = "Length of the stigmatic arms."
+    "flower_stigma_length",
+    SFF,
+    "1.5",
+    "1.5",
+    "minimum",
+    "mm",
+    em = "female flowers",
+    p = "p90",
+    notes = "Length of the stigmatic arms."
   ),
   s$row(
-    "flower_stigma_length", SFF, "5", "5", "maximum", "mm", em = "female flowers",
-    p = "p90", notes = "Length of the stigmatic arms."
+    "flower_stigma_length",
+    SFF,
+    "5",
+    "5",
+    "maximum",
+    "mm",
+    em = "female flowers",
+    p = "p90",
+    notes = "Length of the stigmatic arms."
   ),
-  s$un(SIN, "infructescence | shape globose or ovoid-cylindric, to 2 cm long, 1.5 cm diameter", p = "p90"),
-  s$row(
-    "peduncle_length", SIN, "2", "2", "minimum", "mm", em = "infructescences", p = "p90"
+  s$un(
+    SIN,
+    "infructescence | shape globose or ovoid-cylindric, to 2 cm long, 1.5 cm diameter",
+    p = "p90"
   ),
   s$row(
-    "peduncle_length", SIN, "20", "20", "maximum", "mm", em = "infructescences", p = "p90"
+    "peduncle_length",
+    SIN,
+    "2",
+    "2",
+    "minimum",
+    "mm",
+    em = "infructescences",
+    p = "p90"
   ),
-  s$un(SIN, "infructescence | bracts and bracteoles shape, size, apex and hairs", p = "p90"),
   s$row(
-    "fruit_type", SN, "samaroid_nut", "samara", p = "p90",
+    "peduncle_length",
+    SIN,
+    "20",
+    "20",
+    "maximum",
+    "mm",
+    em = "infructescences",
+    p = "p90"
+  ),
+  s$un(
+    SIN,
+    "infructescence | bracts and bracteoles shape, size, apex and hairs",
+    p = "p90"
+  ),
+  s$row(
+    "fruit_type",
+    SN,
+    "samaroid_nut",
+    "samara",
+    p = "p90",
     notes = "'samaroid nut' scored as samara."
   ),
   s$row("dispersal_appendage", SN, "wing_pair", "wings", p = "p90"),
   s$row(
-    "fruit_colour", SN, "pale_yellow-brown", "brown", p = "p90",
+    "fruit_colour",
+    SN,
+    "pale_yellow-brown",
+    "brown",
+    p = "p90",
     notes = "'pale yellow-brown' scored as brown; the clause may describe the wing ('transparent')."
   ),
   s$un(SN, "fruit | broadly elliptic, transparent, pointed at apex", p = "p90"),
   # Suspect value (TFSS vol. 2 gives the samara as 0.6--0.8 cm): not scored.
   s$un(
-    SN, "fruit | length c. 3.5 cm, suspect | candidate fruit_length, not scored (metadata question 1)",
+    SN,
+    "fruit | length c. 3.5 cm, suspect | candidate fruit_length, not scored (metadata question 1)",
     p = "p90"
   ),
   s$un(
     "Widespread from Myanmar and Vietnam, throughout Malesia to N and NE Australia, and thence to Melanesia, and Polynesia. Although commonly planted as an ornamental tree, this species is native on sandy coasts in Kedah (Langkawi), Penang (Muka Head), Perak (Teluk Batik), Selangor (Jugra FR), Negeri Sembilan (Port Dickson), Melaka (Pulau Besar) and is widespread on the East Coast from Terengganu to Johor.",
-    "distribution | range and native localities", sec = "Distribution", p = "p90"
+    "distribution | range and native localities",
+    sec = "Distribution",
+    p = "p90"
   ),
-  s$un("Least concern.", "conservation status | Least concern", sec = "Conservation status", p = "p90"),
+  s$un(
+    "Least concern.",
+    "conservation status | Least concern",
+    sec = "Conservation status",
+    p = "p90"
+  ),
   s$un(
     "Casuarina equisetifolia occurs naturally along tropical and subtropical sandy coastlines. In Peninsular Malaysia it occurs wild as a light-demanding pioneer tree on sandy coasts, on open sand above the high-water mark where it forms a strip of forest (Corner, 1988). The fallen twigs prevent self regeneration, and often seedlings of Syzygium grande (Wight) Walp. become established in the shade of the Casuarina trees, and eventually transform the vegetation into S. grande forest with a narrow strip of Casuarina on the seaward side.",
-    "habitat | sandy coasts, light-demanding pioneer, regeneration", sec = "Ecology",
-    p = "p90", source_id = "Corner_1988"
+    "habitat | sandy coasts, light-demanding pioneer, regeneration",
+    sec = "Ecology",
+    p = "p90",
+    source_id = "Corner_1988"
   ),
   s$un(
     "Mabberley (2008) reported that it produces the 'best firewood in the world'. In Peninsular Malaysia, it is commonly planted as an ornamental tree and is also used for hedges and topiary because it is easily pruned. Being a pioneer seashore tree, it is important as a windbreak for coastal resorts.",
-    "uses | firewood, ornamental, hedges, windbreak", sec = "Uses", p = "p91",
+    "uses | firewood, ornamental, hedges, windbreak",
+    sec = "Uses",
+    p = "p91",
     source_id = "Mabberley_2008"
   )
 )
@@ -388,18 +786,18 @@ sp <- bind_rows(
 # are not copied. Numbers (stamen count, seeds per fruit) are never copied.
 higher <- bind_rows(family, genus)
 copy <- tribble(
-  ~from, ~trait, ~entity_measured,
-  "Casuarinaceae", "leaf_phyllotaxis", "",
-  "Casuarinaceae", "inflorescence_type", "female inflorescences",
-  "Casuarinaceae", "flower_anther_attachment", "male flowers",
-  "Casuarinaceae", "pollination_syndrome", "",
-  "Casuarinaceae", "dispersal_syndrome", "",
-  "Casuarinaceae", "dispersers", "",
-  "Casuarinaceae", "dispersal_unit", "",
-  "Casuarina", "nitrogen_fixing", "",
-  "Casuarina", "plant_canopy_form", "",
-  "Casuarina", "flower_ovary_position", "female flowers",
-  "Casuarina", "fruit_surface_hairs", ""
+  ~from           , ~trait                     , ~entity_measured        ,
+  "Casuarinaceae" , "leaf_phyllotaxis"         , ""                      ,
+  "Casuarinaceae" , "inflorescence_type"       , "female inflorescences" ,
+  "Casuarinaceae" , "flower_anther_attachment" , "male flowers"          ,
+  "Casuarinaceae" , "pollination_syndrome"     , ""                      ,
+  "Casuarinaceae" , "dispersal_syndrome"       , ""                      ,
+  "Casuarinaceae" , "dispersers"               , ""                      ,
+  "Casuarinaceae" , "dispersal_unit"           , ""                      ,
+  "Casuarina"     , "nitrogen_fixing"          , ""                      ,
+  "Casuarina"     , "plant_canopy_form"        , ""                      ,
+  "Casuarina"     , "flower_ovary_position"    , "female flowers"        ,
+  "Casuarina"     , "fruit_surface_hairs"      , ""
 )
 copied <- copy |>
   inner_join(
@@ -407,7 +805,12 @@ copied <- copy |>
     by = c(from = "taxon_name", "trait", "entity_measured")
   ) |>
   mutate(
-    notes = str_squish(paste0("Copied from the ", from, " description. ", notes)),
+    notes = str_squish(paste0(
+      "Copied from the ",
+      from,
+      " description. ",
+      notes
+    )),
     taxon_name = "Casuarina equisetifolia",
     taxon_rank = "species"
   ) |>
@@ -437,13 +840,13 @@ write_csv(
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Casuarinaceae", "family", "accepted", "Family description; one genus and one native species in Peninsular Malaysia.",
-  "Casuarina", "genus", "accepted", "",
-  "Casuarina equisetifolia", "species", "accepted", "Only accepted species heading.",
-  "Casuarina junghuhniana", "species", "planted only", "Named in the family Distribution as planted ornamental; not treated, not scored.",
-  "Gymnostoma nobile", "species", "planted only", "Named in the family Distribution as planted ornamental; not treated, not scored.",
-  "Gymnostoma sumatranum", "species", "planted only", "Named in the family Distribution as planted ornamental; not treated, not scored."
+  ~taxon_name               , ~taxon_rank , ~status        , ~flag                                                                              ,
+  "Casuarinaceae"           , "family"    , "accepted"     , "Family description; one genus and one native species in Peninsular Malaysia."     ,
+  "Casuarina"               , "genus"     , "accepted"     , ""                                                                                 ,
+  "Casuarina equisetifolia" , "species"   , "accepted"     , "Only accepted species heading."                                                   ,
+  "Casuarina junghuhniana"  , "species"   , "planted only" , "Named in the family Distribution as planted ornamental; not treated, not scored." ,
+  "Gymnostoma nobile"       , "species"   , "planted only" , "Named in the family Distribution as planted ornamental; not treated, not scored." ,
+  "Gymnostoma sumatranum"   , "species"   , "planted only" , "Named in the family Distribution as planted ornamental; not treated, not scored."
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

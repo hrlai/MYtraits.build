@@ -17,10 +17,26 @@ lines <- flora_read_transcription(
   mutate(t = flora_apply_fixes(t, fixes, printed_page))
 
 genera <- c(
-  "Alectryon", "Allophylus", "Arytera", "Cubilia", "Dictyoneura",
-  "Dimocarpus", "Ganophyllum", "Glenniea", "Guioa", "Harpullia",
-  "Lepisanthes", "Litchi", "Mischocarpus", "Nephelium", "Paranephelium",
-  "Pometia", "Rhysotoechia", "Trigonachras", "Tristiropsis", "Xerospermum",
+  "Alectryon",
+  "Allophylus",
+  "Arytera",
+  "Cubilia",
+  "Dictyoneura",
+  "Dimocarpus",
+  "Ganophyllum",
+  "Glenniea",
+  "Guioa",
+  "Harpullia",
+  "Lepisanthes",
+  "Litchi",
+  "Mischocarpus",
+  "Nephelium",
+  "Paranephelium",
+  "Pometia",
+  "Rhysotoechia",
+  "Trigonachras",
+  "Tristiropsis",
+  "Xerospermum",
   "Zollingeria"
 )
 genus_alt <- paste(genera, collapse = "|")
@@ -46,9 +62,14 @@ headers <- list(
   }),
   # a key lead ending in dot leaders (and a couplet number) inside the
   # infraspecific keys, where each taxon's treatment follows its lead
-  list(name = "keylead", re = "\\.{3,}\\s*(\\d+)?\\s*$", rank = "key", block = \(x, sp) {
-    "KEY lead"
-  }),
+  list(
+    name = "keylead",
+    re = "\\.{3,}\\s*(\\d+)?\\s*$",
+    rank = "key",
+    block = \(x, sp) {
+      "KEY lead"
+    }
+  ),
   list(
     name = "species",
     re = sp_re,
@@ -123,7 +144,10 @@ in_key_species <- c(
 )
 paras <- paras |>
   mutate(
-    sp = str_extract(block, paste0("^(", paste(in_key_species, collapse = "|"), ")(?= )")),
+    sp = str_extract(
+      block,
+      paste0("^(", paste(in_key_species, collapse = "|"), ")(?= )")
+    ),
     move = !is.na(sp) &
       !section %in% c("Nomenclature", "Description", "Unlabelled note"),
     block = if_else(move, sp, block),

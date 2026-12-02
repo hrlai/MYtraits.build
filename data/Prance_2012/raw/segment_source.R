@@ -13,7 +13,14 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_segment.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/FPM/Chrysobalanaceae.pdf"
-genera <- c("Atuna", "Kostermanthus", "Licania", "Maranthes", "Parastemon", "Parinari")
+genera <- c(
+  "Atuna",
+  "Kostermanthus",
+  "Licania",
+  "Maranthes",
+  "Parastemon",
+  "Parinari"
+)
 gen_re <- paste(genera, collapse = "|")
 
 lines <- flora_read_pdf_lines(
@@ -47,7 +54,9 @@ headers <- list(
     # Licania, Maranthes and Parastemon have one species each, unnumbered;
     # synonym citations also start lines with a binomial, so name those three
     re = paste0(
-      "^(\\d{1,2}\\. (", gen_re, ") [a-z]+ |",
+      "^(\\d{1,2}\\. (",
+      gen_re,
+      ") [a-z]+ |",
       "Licania splendens \\(Korth|Maranthes corymbosa Blume|",
       "Parastemon urophyllus \\(Wall)"
     ),
