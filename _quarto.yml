@@ -1,0 +1,5 @@
+# Quarto project settings. Run chunks from the project root, so paths in
+# every .qmd match build.R.
+project:
+  type: default
+  execute-dir: project

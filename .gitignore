@@ -71,3 +71,6 @@ rsconnect/
 
 # Local rebuild only (uvr run build.R)
 /export/data/curr/MYtraits.rds
+
+/.quarto/
+**/*.quarto_ipynb

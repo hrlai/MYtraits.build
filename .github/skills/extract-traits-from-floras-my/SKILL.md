@@ -125,6 +125,7 @@ Coode_2018 one.
 | `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min |
 | `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer |
 | `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; rebuild with `inst/extdata/myflora/build_metadata.py` |
+| `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
 | `scripts/flora_parse.R` | normalisation, `a--b` dashes, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
@@ -1130,6 +1131,18 @@ from the other source, then check:
   that rows take a `source_id` from (for example `Yii_1995`) as an item of the
   `source:` list (Kiew_2015). `dataset_test()` fails a `source_id` with no
   `source` entry, and a `source` entry no row uses.
+- Cited works: never fill a field from memory (Prance_2012 did, for Prance
+  & White 1988). Take each field from, in order: an entry for the same key in
+  another `data/*/metadata.yml` (already checked); the treatment's own
+  citation, which gives journal, volume, year and page ("Chua (J. Trop. For.
+  Sci. 12 (2000) 377)"; copy them as printed, expanding only the journal
+  abbreviation); `assets/flora_references.csv`, the reference lists printed
+  in the local volume chapters (FPM fern Conspectus, History, Conservation;
+  TFSS vol. 1), which back the "Reference: Holttum (1963b)" lines of fern
+  genera but rarely the works family treatments cite; then an online lookup
+  (Crossref, OpenAlex, BHL). A field none of these confirms stays out; list
+  the work, the missing fields and where you looked in a `metadata.yml`
+  question and under the PR notes.
 - `dataset`: `data_is_long_format: yes`, `basis_of_record: preserved_specimen`,
   `life_stage: adult`, `entity_type: species`, and a `sampling_strategy`
   describing the extraction. For a born-digital source, state that rows came

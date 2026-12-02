@@ -19,8 +19,16 @@ repos:
     hooks:
       - id: rumdl-check
         args: [--fix]
-        # Generated from README.qmd and by make_report.R.
-        exclude: ^README\.md$|^inst/notes/(upstream_traits/requests|flora_questions/questions)\.md$
+        # Generated from README.qmd, by make_report.R and from the
+        # flora_coverage/*_summary.qmd and flora_questions/questions.qmd
+        # reports.
+        exclude: |
+          (?x)^(
+            README\.md|
+            inst/notes/upstream_traits/requests\.md|
+            inst/notes/flora_coverage/[^/]+_summary\.md|
+            inst/notes/flora_questions/questions\.md
+          )$
   - repo: local
     hooks:
       # Prettier is the YAML formatter of the redhat.vscode-yaml extension,

@@ -120,6 +120,8 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
   compare with `waldo::compare(old, new)`. Report any change in the PR.
 - Cloud agents (Copilot and Claude) set up with `.github/agent-setup.sh`.
   Change system libraries there, not in each agent's config.
+  It also installs the Quarto CLI (`quarto render README.qmd`); bump
+  `QUARTO_VERSION` there.
 - Cloud images default to the POSIX locale, under which R reads
   `config/traits.yml` only up to its first non-ASCII character. A UTF-8
   locale is set in `.github/agent-setup.sh` (Copilot), a SessionStart hook
@@ -225,6 +227,12 @@ unless requested.
   `questions.md` and `questions.csv`. Read its `README.md` first.
 - `inst/extdata/myflora/`: flora PDFs downloaded by `flora_fetch()`.
   Git-ignored. Never commit PDFs or rendered page images.
+- `inst/notes/flora_coverage/`: one-page summary of what MYtraits holds, for
+  taxonomists and botanists. Edit `flora_summary.qmd` only; render from the
+  project root with `uvr run build.R && quarto render
+  inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
+  generated. Reports for other audiences get their own `<audience>_summary`
+  file here.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference
@@ -287,8 +295,9 @@ Pre-commit (`.pre-commit-config.yaml`; run `pre-commit install` once per
 clone):
 
 - Air formats R scripts.
-- rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`
-  and `requests.md` are generated and skipped.
+- rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`,
+  `requests.md` and the `flora_coverage/*_summary.md` reports are generated
+  and skipped.
 - Prettier formats YAML, with the defaults of the `redhat.vscode-yaml`
   editor extension. `data/`, `config/` and `remake.yml` are skipped: their
   YAML is written by `traits.build` and R's `yaml` package.
