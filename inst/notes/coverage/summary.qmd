@@ -25,6 +25,7 @@ knitr:
 #| include: false
 library(dplyr)
 library(purrr)
+library(readr)
 library(stringr)
 
 # .Rprofile attaches dplyr before Rscript attaches stats, so stats::filter
@@ -33,7 +34,7 @@ filter <- dplyr::filter
 
 n_top <- 20
 
-db <- readRDS("export/data/curr/MYtraits.rds")
+db <- read_rds("export/data/curr/MYtraits.rds")
 
 traits <- db$traits |>
   mutate(
