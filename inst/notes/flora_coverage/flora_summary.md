@@ -13,7 +13,7 @@ MYtraits compiles plant trait data for Malaysia from two kinds of source. **Flor
 | Field-measured |       18 |   739 |               671 |       75 |     62 | 41,741 |
 | All            |       46 | 2,018 |             1,648 |       85 |    200 | 86,690 |
 
-Every taxon has a family.
+Every taxon has a family match.
 
 A further 12,309 values were read from the sources but excluded during the build and are not counted above: missing unit conversion (10,393); value out of allowable range (1,728); observation excluded in metadata (169); unsupported trait value (19).
 

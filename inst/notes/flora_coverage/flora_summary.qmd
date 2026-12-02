@@ -165,7 +165,7 @@ species, an infraspecific taxon, or a genus or family placeholder
 knitr::kable(overview, align = c("l", rep("r", 6)))
 ```
 
-`r if (n_unaligned > 0) paste(fmt(n_unaligned), "taxa have no family because their names are not aligned, so they are counted under their original name. Family counts and the family table understate coverage until they are.") else "Every taxon has a family."`
+`r if (n_unaligned > 0) paste(fmt(n_unaligned), "taxa have no family because their names are not aligned, so they are counted under their original name. Family counts and the family table understate coverage until they are.") else "Every taxon has a family match."`
 
 A further `r fmt(nrow(db$excluded_data))` values were read from the sources
 but excluded during the build and are not counted above: `r excluded`.
