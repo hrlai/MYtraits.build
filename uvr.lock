@@ -1,4 +1,4 @@
-manifest_fingerprint = "sha256:f7e74f49c6316284fd18fbbabadc7bc1ea46e6141c36439b1d8e0d5fec5ff357"
+manifest_fingerprint = "sha256:0de0e77134c1436e96f58807ed87daa853eae077a575e9ec31aa2b5c3f04e842"
 
 [r]
 version = "4.6.0"
@@ -436,7 +436,7 @@ checksum = "md5:196b1c5e8adafec4b5bb9123864b52b4"
 
 [[package]]
 name = "data.table"
-version = "1.18.6-4.1"
+version = "1.18.6-4.4.1"
 source = "cran"
 raw_version = "1.18.6.1"
 url = "https://cran.r-project.org/src/contrib/data.table_1.18.6.1.tar.gz"
@@ -1883,7 +1883,7 @@ requires = [
 
 [[package]]
 name = "taxonAlign.dataprep"
-version = "0.0.0-4.9000"
+version = "0.0.0-4.4.9000"
 source = "git:https://github.com/traitecoevo/taxonAlign.dataprep.git"
 checksum = "git:ffa7bc0a0081948860c0bac7b67ad2c424642613"
 requires = [
@@ -2056,7 +2056,7 @@ requires = ["xfun"]
 
 [[package]]
 name = "traits.build"
-version = "2.2.0-4.9000"
+version = "2.2.0-4.4.9000"
 source = "git:https://github.com/traitecoevo/traits.build.git"
 checksum = "git:af954d9760dcd3c946464628d737bf4de22ca2ca"
 requires = [
@@ -2080,6 +2080,27 @@ requires = [
     "stringr",
     "tidyr",
     "austraits",
+]
+
+[[package]]
+name = "traits.use"
+version = "1.0.1"
+source = "git:https://github.com/traitecoevo/traits.use.git"
+checksum = "git:c9988138e1a951b91ffa4be541813ffb89d30324"
+requires = [
+    "dplyr",
+    "tidyr",
+    "rlang",
+    "purrr",
+    "tidyselect",
+    "stringr",
+    "jsonlite",
+    "magrittr",
+    "janitor",
+    "lifecycle",
+    "tibble",
+    "cli",
+    "RefManageR",
 ]
 
 [[package]]
@@ -2117,7 +2138,7 @@ requires = [
 
 [[package]]
 name = "urltools"
-version = "1.7.3-4.1"
+version = "1.7.3-4.4.1"
 source = "cran"
 raw_version = "1.7.3.1"
 url = "https://cran.r-project.org/src/contrib/urltools_1.7.3.1.tar.gz"
