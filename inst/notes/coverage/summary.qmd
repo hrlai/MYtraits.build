@@ -23,10 +23,9 @@ knitr:
 
 ```{r}
 #| include: false
-library(dplyr)
-library(purrr)
-library(readr)
-library(stringr)
+#| message: false
+#| warning: false
+library(tidyverse)
 
 # .Rprofile attaches dplyr before Rscript attaches stats, so stats::filter
 # would win.
