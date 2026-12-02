@@ -1,0 +1,13 @@
+# rumdl (Markdown lint and format). Run by pre-commit; see
+# .pre-commit-config.yaml.
+
+[global]
+# CLAUDE.md and AGENTS.md start with an import or a pointer, not a heading.
+disable = ["MD041"]
+
+[MD013]
+line-length = 80
+code-blocks = false
+tables = false
+headings = false
+reflow = true

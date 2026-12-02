@@ -96,11 +96,11 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
   commit. Move to the latest commits with
   `uvr lock -P traits.build -P austraits` (or
   `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`.
-- A bump of `traits.build` or `austraits` can change the compiled data with
-  no error. A bump of `taxonAlign` can change name matches: rerun the
-  taxonomy rebuild in `inst/notes/taxonomy/README.md`. Copy `export/data/curr/MYtraits.rds` aside before the bump,
-  rebuild after it, then compare with `waldo::compare(old, new)`. Report any
-  change in the PR.
+- A bump of `traits.build` or `austraits` can change the compiled data with no
+  error. A bump of `taxonAlign` can change name matches: rerun the taxonomy
+  rebuild in `inst/notes/taxonomy/README.md`. Copy
+  `export/data/curr/MYtraits.rds` aside before the bump, rebuild after it, then
+  compare with `waldo::compare(old, new)`. Report any change in the PR.
 - Cloud agents (Copilot and Claude) set up with `.github/agent-setup.sh`.
   Change system libraries there, not in each agent's config.
 - Cloud images default to the POSIX locale, under which R reads

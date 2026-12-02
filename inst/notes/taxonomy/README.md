@@ -144,9 +144,16 @@ aside. Afterwards:
 
 1. Review the names in `inst/taxonomy/alignment_review.csv` (previous
    section) and fix entries in `metadata.yml`.
-2. If you fixed any, run `uvr run build.R`, then
-   `build_update_taxon_list(readRDS("export/data/curr/MYtraits.rds"), resources, replace = TRUE)`,
-   then `uvr run build.R` again.
+
+2. If you fixed any, run `uvr run build.R`, then the call below, then
+   `uvr run build.R` again.
+
+   ```r
+   build_update_taxon_list(
+     readRDS("export/data/curr/MYtraits.rds"), resources, replace = TRUE
+   )
+   ```
+
 3. Compare with `waldo::compare(old, new)` and review the `git diff` of
    `data/*/metadata.yml` and `config/taxon_list.csv`. Trait values should not
    change; only `taxon_name` and the taxonomy tables should.
