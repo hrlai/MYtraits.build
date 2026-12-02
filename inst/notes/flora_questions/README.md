@@ -1,9 +1,9 @@
-# Flora questions for botanists and curators
+# Flora questions for botanists and flora editors
 
 This folder collects the open questions that flora extraction leaves in each
 flora dataset's `metadata.yml` (`questions:`). It groups them into themes,
 ranks them, and writes a page, `questions.md`, that we send to taxonomists,
-botanists and herbarium curators. It is the companion of the coverage report
+botanists and flora editors. It is the companion of the coverage report
 (`inst/notes/flora_coverage/`): that one shows what the database holds, this
 one asks what we could not decide.
 
@@ -64,11 +64,12 @@ counts by audience and tier, then stub rows for questions not yet in
 - `theme`: blank when the question shares its decision with no other.
 - `audience`:
   - `taxonomist`: how to read the botany or the flora's wording;
-  - `curator`: the printed source (misprints, headings, page or voucher
+  - `flora_editor`: the printed source (misprints, headings, page or voucher
     citations, taxon identity); these also go with the source-file request
     (#91);
   - `apd`: needs a new trait or level;
-  - `maintainer`: our own scope or format choice; listed, no reply needed.
+  - `dataset_curator`: our own scope or format choice, as the dataset
+    curators of traits.build metadata; listed, no reply needed.
 - `status`: `open`, `sent` (needs `sent_date`), `answered` (needs `answer`)
   or `withdrawn`.
 - `answer`, `answered_by`, `answer_date` (YYYY-MM-DD), `notes`.

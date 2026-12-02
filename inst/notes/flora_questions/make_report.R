@@ -1,5 +1,5 @@
 # Rank the open questions in the flora datasets and write the page for
-# botanists, taxonomists and herbarium curators.
+# botanists, taxonomists and flora editors.
 #
 # Run from the project root after each wave of flora datasets, or after
 # answers come back:
@@ -35,7 +35,7 @@ filter <- dplyr::filter
 
 dir_out <- "inst/notes/flora_questions"
 skill_path <- ".github/skills/extract-traits-from-floras-my/SKILL.md"
-audiences <- c("taxonomist", "curator", "apd", "maintainer")
+audiences <- c("taxonomist", "flora_editor", "apd", "dataset_curator")
 statuses <- c("open", "sent", "answered", "withdrawn")
 # A single-dataset question affecting this many rows or more ranks tier 3.
 tier3_rows <- 10
@@ -213,7 +213,7 @@ stopifnot(
     decisions[c("dataset_id", "question")]
   ),
   "duplicate theme in themes.csv" = !anyDuplicated(themes$theme),
-  "audience must be taxonomist, curator, apd or maintainer" = all(
+  "audience must be taxonomist, flora_editor, apd or dataset_curator" = all(
     c(decisions$audience, themes$audience) %in% audiences
   ),
   "status must be open, sent, answered or withdrawn" = all(
@@ -441,9 +441,9 @@ summary_table <- units |>
     audience = recode(
       as.character(audience),
       taxonomist = "Taxonomists",
-      curator = "Herbarium curators",
+      flora_editor = "Flora editors",
       apd = "Trait vocabulary (APD)",
-      maintainer = "MYtraits team"
+      dataset_curator = "MYtraits team"
     )
   ) |>
   select(Audience = audience, Questions, starts_with("Tier ")) |>
@@ -512,8 +512,8 @@ report <- c(
     )
   ),
   audience_section(
-    "curator",
-    "Questions for herbarium curators",
+    "flora_editor",
+    "Questions for flora editors",
     paste(
       "About the printed source: misprints, unclear headings, page or voucher",
       "citations. These also go with the request for electronic source files."
@@ -534,7 +534,7 @@ report <- c(
   "",
   "Scope and data-format choices we make ourselves; no reply needed.",
   "",
-  collapsed_list("maintainer", "Questions for the MYtraits team"),
+  collapsed_list("dataset_curator", "Questions for the MYtraits team"),
   "",
   "## Answered",
   "",

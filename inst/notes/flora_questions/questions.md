@@ -13,7 +13,7 @@ Open questions by who can answer them. Tier columns count the items to answer: a
 | Audience | Questions | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
 |---|---:|---:|---:|---:|---:|
 | Taxonomists | 180 | 28 | 18 | 0 | 4 |
-| Herbarium curators | 41 | 1 | 7 | 0 | 1 |
+| Flora editors | 41 | 1 | 7 | 0 | 1 |
 | Trait vocabulary (APD) | 41 | 5 | 3 | 0 | 2 |
 | MYtraits team | 29 | 5 | 3 | 0 | 1 |
 
@@ -751,7 +751,7 @@ Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 
 - **Jutta_2012 q9** (Cycadaceae): Leaf arrangement. Genus "Leaves ... arranged in close whorls, forming a tufted terminal crown" is scored leaf_phyllotaxis = whorled at genus rank but not copied down, because cycad leaves are usually described as spirally arranged in flushes. Decide whether to keep whorled, copy it down, or leave it unmapped; the tufted crown is unmapped (candidate leaf_arrangement clustered).
 
-## Questions for herbarium curators
+## Questions for flora editors
 
 About the printed source: misprints, unclear headings, page or voucher citations. These also go with the request for electronic source files.
 
