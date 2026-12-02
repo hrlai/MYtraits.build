@@ -340,7 +340,13 @@ g <- mk("Barclaya", "genus", "genus", sec = "Genus description")
 GE <- "Genus Ecology"
 barclaya_g <- bind_rows(
   g$row("plant_growth_form", "Perennial herbs", "herbs", "herb", p = "p209"),
-  g$row("life_history", "Perennial herbs", "perennial", "perennial", p = "p209"),
+  g$row(
+    "life_history",
+    "Perennial herbs",
+    "perennial",
+    "perennial",
+    p = "p209"
+  ),
   g$row(
     "stem_growth_habit",
     "rhizome fleshy, creeping",
@@ -415,7 +421,13 @@ barclaya_g <- bind_rows(
     "ovary | syncarpy, carpellary appendages",
     p = "p209"
   ),
-  g$row("fruit_type", "Berry globose to ellipsoid", "berry", "berry", p = "p209"),
+  g$row(
+    "fruit_type",
+    "Berry globose to ellipsoid",
+    "berry",
+    "berry",
+    p = "p209"
+  ),
   g$row(
     "fruit_dehiscence",
     "spongy, dehiscing irregularly",
@@ -605,10 +617,34 @@ b_longifolia <- bind_rows(
     "narrowly_oblong",
     p = "p210"
   ),
-  s$rng("leaf_length", "narrowly oblong, 16--24 x 2.5--4 cm", "16", "24", "cm", p = "p210"),
-  s$rng("leaf_width", "narrowly oblong, 16--24 x 2.5--4 cm", "2.5", "4", "cm", p = "p210"),
-  s$row("leaf_base_shape", "base sagittate", "sagittate", "sagittate", p = "p210"),
-  s$un("basal lobes 0.2--0.7 cm long", "lamina | basal lobe length", p = "p210"),
+  s$rng(
+    "leaf_length",
+    "narrowly oblong, 16--24 x 2.5--4 cm",
+    "16",
+    "24",
+    "cm",
+    p = "p210"
+  ),
+  s$rng(
+    "leaf_width",
+    "narrowly oblong, 16--24 x 2.5--4 cm",
+    "2.5",
+    "4",
+    "cm",
+    p = "p210"
+  ),
+  s$row(
+    "leaf_base_shape",
+    "base sagittate",
+    "sagittate",
+    "sagittate",
+    p = "p210"
+  ),
+  s$un(
+    "basal lobes 0.2--0.7 cm long",
+    "lamina | basal lobe length",
+    p = "p210"
+  ),
   s$row(
     "leaf_margin_posture",
     "margin undulate",
@@ -751,7 +787,13 @@ b_longifolia <- bind_rows(
     p = "p211"
   ),
   s$row("seed_shape", "Seeds globose, spiny", "globose", "globoid", p = "p211"),
-  s$row("seed_surface_texture", "Seeds globose, spiny", "spiny", "spiny", p = "p211"),
+  s$row(
+    "seed_surface_texture",
+    "Seeds globose, spiny",
+    "spiny",
+    "spiny",
+    p = "p211"
+  ),
   s$un(
     "India (Andaman Is.), Myanmar (Pegu, Tenasserim), E & S Thailand, Laos, Vietnam and Peninsular Malaysia. In Peninsular Malaysia only in the extreme north in Kedah (Langkawi Is., ...) and Kelantan (Setir, ...).",
     "section | text | distribution",
@@ -1048,7 +1090,13 @@ b_motleyi <- bind_rows(
     notes = loc
   ),
   s$row("fruit_type", "Berry globose, pinkish", "berry", "berry", p = "p212"),
-  s$row("fruit_colour", "Berry globose, pinkish", "pinkish", "pink", p = "p212"),
+  s$row(
+    "fruit_colour",
+    "Berry globose, pinkish",
+    "pinkish",
+    "pink",
+    p = "p212"
+  ),
   s$rng(
     "fruit_width",
     "1.5--2.2 cm diameter",
@@ -1065,8 +1113,20 @@ b_motleyi <- bind_rows(
     "spiny",
     p = "p212"
   ),
-  s$row("seed_shape", "Seeds spiny, globose, black", "globose", "globoid", p = "p212"),
-  s$row("seed_colour", "Seeds spiny, globose, black", "black", "black", p = "p212"),
+  s$row(
+    "seed_shape",
+    "Seeds spiny, globose, black",
+    "globose",
+    "globoid",
+    p = "p212"
+  ),
+  s$row(
+    "seed_colour",
+    "Seeds spiny, globose, black",
+    "black",
+    "black",
+    p = "p212"
+  ),
   s$un(
     "Peninsular Thailand (Setul), Peninsular Malaysia (Penang, Perak, Melaka, Selangor, Terengganu, Pahang, Johor), Singapore, Borneo (Sarawak and Kalimantan, apparently absent from Sabah) and New Guinea.",
     "section | text | distribution",
@@ -1207,7 +1267,11 @@ b_rotundifolia <- bind_rows(
     p = "p214",
     notes = dry
   ),
-  s$un("petioles stout ... in life fleshy", "petiole | stoutness, fleshy", p = "p214"),
+  s$un(
+    "petioles stout ... in life fleshy",
+    "petiole | stoutness, fleshy",
+    p = "p214"
+  ),
   s$row(
     "leaf_surface_colour",
     "lamina dark green, glossy, glabrous and slightly bullate above",
@@ -1259,8 +1323,21 @@ b_rotundifolia <- bind_rows(
     unit = "cm",
     p = "p214"
   ),
-  s$rng("leaf_width", "(6--)8--10(--17) x 8--17.5 cm", "8", "17.5", "cm", p = "p214"),
-  s$row("leaf_base_shape", "base deeply cordate", "cordate", "cordate", p = "p214"),
+  s$rng(
+    "leaf_width",
+    "(6--)8--10(--17) x 8--17.5 cm",
+    "8",
+    "17.5",
+    "cm",
+    p = "p214"
+  ),
+  s$row(
+    "leaf_base_shape",
+    "base deeply cordate",
+    "cordate",
+    "cordate",
+    p = "p214"
+  ),
   s$un(
     "basal lobes rounded, to 4.5 cm long, sometimes overlapping",
     "lamina | basal lobe shape, length, overlap",
@@ -1352,15 +1429,34 @@ b_rotundifolia <- bind_rows(
     p = "p214"
   ),
   s$row("fruit_type", "Berry globose", "berry", "berry", p = "p214"),
-  s$rng("fruit_length", "Berry globose, 12--16 mm long", "12", "16", "mm", p = "p214"),
+  s$rng(
+    "fruit_length",
+    "Berry globose, 12--16 mm long",
+    "12",
+    "16",
+    "mm",
+    p = "p214"
+  ),
   s$row("fruit_colour", "light green", "light_green", "green", p = "p214"),
   s$un(
     "Berry globose ... crowned by remnant of persistent corolla tube",
     "fruit | shape, persistent corolla",
     p = "p214"
   ),
-  s$row("seed_surface_texture", "Seeds spiny, ellipsoid", "spiny", "spiny", p = "p214"),
-  s$row("seed_shape", "Seeds spiny, ellipsoid", "ellipsoid", "ellipsoid", p = "p214"),
+  s$row(
+    "seed_surface_texture",
+    "Seeds spiny, ellipsoid",
+    "spiny",
+    "spiny",
+    p = "p214"
+  ),
+  s$row(
+    "seed_shape",
+    "Seeds spiny, ellipsoid",
+    "ellipsoid",
+    "ellipsoid",
+    p = "p214"
+  ),
   s$row(
     "seed_length",
     "c. 2 mm long",
@@ -1556,7 +1652,13 @@ nymphaea_g <- bind_rows(
     "carpel | carpellary appendages; ovule number",
     p = "p216"
   ),
-  g$row("fruit_type", "Berry globular to ellipsoid", "berry", "berry", p = "p216"),
+  g$row(
+    "fruit_type",
+    "Berry globular to ellipsoid",
+    "berry",
+    "berry",
+    p = "p216"
+  ),
   g$un(
     "Berry globular to ellipsoid, disintegrating irregularly",
     "fruit | shape; dehiscence ('disintegrating irregularly')",
@@ -1646,7 +1748,14 @@ n_nouchali <- bind_rows(
     "glabrous",
     p = "p217"
   ),
-  s$rng("petiole_length", "petioles greenish brown, 17--50 cm long", "17", "50", "cm", p = "p217"),
+  s$rng(
+    "petiole_length",
+    "petioles greenish brown, 17--50 cm long",
+    "17",
+    "50",
+    "cm",
+    p = "p217"
+  ),
   s$rng(
     "petiole_width",
     "2--3 mm diameter",
@@ -1709,7 +1818,13 @@ n_nouchali <- bind_rows(
     unit = "cm",
     p = "p217"
   ),
-  s$row("leaf_base_shape", "base deeply cordate", "cordate", "cordate", p = "p217"),
+  s$row(
+    "leaf_base_shape",
+    "base deeply cordate",
+    "cordate",
+    "cordate",
+    p = "p217"
+  ),
   s$un("sinus open", "lamina | sinus", p = "p217"),
   s$row(
     "leaf_margin",
@@ -1807,7 +1922,11 @@ n_nouchali <- bind_rows(
     "mm",
     p = "p217"
   ),
-  s$un("filaments broad, yellow ... x 1.5 mm", "filaments | width, colour", p = "p217"),
+  s$un(
+    "filaments broad, yellow ... x 1.5 mm",
+    "filaments | width, colour",
+    p = "p217"
+  ),
   s$row(
     "flower_anther_colour",
     "anthers pale yellow to dirty white",
@@ -1841,8 +1960,22 @@ n_nouchali <- bind_rows(
   s$row("fruit_type", "Berry globose to ovoid", "berry", "berry", p = "p217"),
   s$un("Berry globose to ovoid", "fruit | shape", p = "p217"),
   s$rng("fruit_length", "7--17 mm long", "7", "17", "mm", p = "p217"),
-  s$rng("fruit_width", "8--25 mm diameter", "8", "25", "mm", p = "p217", notes = diam),
-  s$row("seed_colour", "Seeds green, broadly ellipsoid", "green", "green", p = "p217"),
+  s$rng(
+    "fruit_width",
+    "8--25 mm diameter",
+    "8",
+    "25",
+    "mm",
+    p = "p217",
+    notes = diam
+  ),
+  s$row(
+    "seed_colour",
+    "Seeds green, broadly ellipsoid",
+    "green",
+    "green",
+    p = "p217"
+  ),
   s$row(
     "seed_shape",
     "Seeds green, broadly ellipsoid",
@@ -1923,7 +2056,11 @@ n_nouchali <- bind_rows(
 # 2. Nymphaea pubescens
 s <- mk("Nymphaea pubescens", "species", region = PM)
 n_pubescens <- bind_rows(
-  s$un("petioles pubescent, greenish brown", "petiole | hairs, colour", p = "p219"),
+  s$un(
+    "petioles pubescent, greenish brown",
+    "petiole | hairs, colour",
+    p = "p219"
+  ),
   s$row(
     "petiole_length",
     "to 200 cm long",
@@ -1933,7 +2070,15 @@ n_pubescens <- bind_rows(
     "cm",
     p = "p219"
   ),
-  s$rng("petiole_width", "2--8 mm diameter", "2", "8", "mm", p = "p219", notes = diam),
+  s$rng(
+    "petiole_width",
+    "2--8 mm diameter",
+    "2",
+    "8",
+    "mm",
+    p = "p219",
+    notes = diam
+  ),
   s$row(
     "leaf_shape",
     "lamina elliptic to broadly elliptic to slightly peltate",
@@ -1964,7 +2109,13 @@ n_pubescens <- bind_rows(
   ),
   s$rng("leaf_length", "12--50 x 8--28 cm", "12", "50", "cm", p = "p219"),
   s$rng("leaf_width", "12--50 x 8--28 cm", "8", "28", "cm", p = "p219"),
-  s$row("leaf_base_shape", "base deeply cordate", "cordate", "cordate", p = "p219"),
+  s$row(
+    "leaf_base_shape",
+    "base deeply cordate",
+    "cordate",
+    "cordate",
+    p = "p219"
+  ),
   s$un("sinus narrow", "lamina | sinus", p = "p219"),
   s$row(
     "leaf_margin",
@@ -1988,7 +2139,14 @@ n_pubescens <- bind_rows(
     "flower | height above water",
     p = "p219"
   ),
-  s$rng("flower_diameter", "opening 5--15 cm across", "5", "15", "cm", p = "p219"),
+  s$rng(
+    "flower_diameter",
+    "opening 5--15 cm across",
+    "5",
+    "15",
+    "cm",
+    p = "p219"
+  ),
   s$rng(
     "flower_sepal_length",
     "sepals 4, green, puberulous, elliptic, 30--45 x 13--25 mm",
@@ -2019,10 +2177,28 @@ n_pubescens <- bind_rows(
     p = "p219"
   ),
   s$un("12--30, elliptic", "petals | number, shape", p = "p219"),
-  s$rng("flower_petal_length", "20--40 x 6--15 mm", "20", "40", "mm", p = "p219"),
-  s$un("petals ... x 6--15 mm, apex obtuse", "petals | width, apex", p = "p219"),
+  s$rng(
+    "flower_petal_length",
+    "20--40 x 6--15 mm",
+    "20",
+    "40",
+    "mm",
+    p = "p219"
+  ),
+  s$un(
+    "petals ... x 6--15 mm, apex obtuse",
+    "petals | width, apex",
+    p = "p219"
+  ),
   s$un("stamens yellow", "stamens | colour", p = "p219"),
-  s$rng("flower_fertile_stamens_count", "stamens yellow, 38--46", "38", "46", cnt, p = "p219"),
+  s$rng(
+    "flower_fertile_stamens_count",
+    "stamens yellow, 38--46",
+    "38",
+    "46",
+    cnt,
+    p = "p219"
+  ),
   s$un("filaments narrowly triangular", "filaments | shape", p = "p219"),
   s$rng(
     "flower_stamen_length",
@@ -2064,8 +2240,22 @@ n_pubescens <- bind_rows(
   s$row("fruit_type", "Berry depressed globose", "berry", "berry", p = "p219"),
   s$un("Berry depressed globose", "fruit | shape", p = "p219"),
   s$rng("fruit_length", "20--37 mm long", "20", "37", "mm", p = "p219"),
-  s$rng("fruit_width", "30--55 mm diameter", "30", "55", "mm", p = "p219", notes = diam),
-  s$row("seed_colour", "Seeds green, broadly ellipsoid", "green", "green", p = "p219"),
+  s$rng(
+    "fruit_width",
+    "30--55 mm diameter",
+    "30",
+    "55",
+    "mm",
+    p = "p219",
+    notes = diam
+  ),
+  s$row(
+    "seed_colour",
+    "Seeds green, broadly ellipsoid",
+    "green",
+    "green",
+    p = "p219"
+  ),
   s$row(
     "seed_shape",
     "Seeds green, broadly ellipsoid",
@@ -2073,8 +2263,24 @@ n_pubescens <- bind_rows(
     "ellipsoid",
     p = "p219"
   ),
-  s$row("seed_length", "c. 1.5 x 1.3 mm", "1.5", "1.5", "mean", "mm", p = "p219"),
-  s$row("seed_width", "c. 1.5 x 1.3 mm", "1.3", "1.3", "mean", "mm", p = "p219"),
+  s$row(
+    "seed_length",
+    "c. 1.5 x 1.3 mm",
+    "1.5",
+    "1.5",
+    "mean",
+    "mm",
+    p = "p219"
+  ),
+  s$row(
+    "seed_width",
+    "c. 1.5 x 1.3 mm",
+    "1.3",
+    "1.3",
+    "mean",
+    "mm",
+    p = "p219"
+  ),
   s$un(
     "From Pakistan and Sri Lanka to China (Yunnan) and Taiwan, throughout Malesia to tropical NE Australia. ... In Peninsular Malaysia, it has been collected in Melaka, Penang and Terengganu, where the populations could be of cultivated origin, but it was collected in Tasik Chini, Sg. Pahang, in 1913 (Burn-Murdoch 308) suggesting that it is native there.",
     "section | text | distribution; native status (hedged)",
@@ -2142,7 +2348,13 @@ n_pubescens <- bind_rows(
 #     are not copied: Barclaya petals are connate and stamens epipetalous.
 #   - genus seed_shape is not copied (Barclaya two levels; Nymphaea 'ovoid'
 #     disagrees with the species 'ellipsoid').
-own <- bind_rows(b_longifolia, b_motleyi, b_rotundifolia, n_nouchali, n_pubescens)
+own <- bind_rows(
+  b_longifolia,
+  b_motleyi,
+  b_rotundifolia,
+  n_nouchali,
+  n_pubescens
+)
 higher <- bind_rows(family, barclaya_g, nymphaea_g)
 bar <- c("Barclaya longifolia", "Barclaya motleyi", "Barclaya rotundifolia")
 nym <- c("Nymphaea nouchali", "Nymphaea pubescens")
@@ -2159,26 +2371,30 @@ copy <- bind_rows(
     to = list(c(bar, nym))
   ),
   tribble(
-    ~from, ~trait, ~to,
-    "Barclaya", "plant_growth_form", "Barclaya rotundifolia",
-    "Barclaya", "life_history", c("Barclaya longifolia", "Barclaya motleyi"),
-    "Barclaya", "leaf_arrangement", c("Barclaya longifolia", "Barclaya motleyi"),
-    "Barclaya", "fruit_dehiscence", c("Barclaya motleyi", "Barclaya rotundifolia"),
-    "Barclaya", "vegetative_reproduction_ability", bar,
-    "Nymphaea", "plant_growth_form", nym,
-    "Nymphaea", "life_history", nym,
-    "Nymphaea", "stem_growth_habit", nym,
-    "Nymphaea", "flower_style_differentiation", nym,
-    "Nymphaea", "dispersal_appendage", nym,
-    "Nymphaea", "flowering_time", nym,
-    "Nymphaea", "flower_dichogamy", nym,
-    "Nymphaea", "dispersal_syndrome", nym
+    ~from      , ~trait                            , ~to                                            ,
+    "Barclaya" , "plant_growth_form"               , "Barclaya rotundifolia"                        ,
+    "Barclaya" , "life_history"                    , c("Barclaya longifolia", "Barclaya motleyi")   ,
+    "Barclaya" , "leaf_arrangement"                , c("Barclaya longifolia", "Barclaya motleyi")   ,
+    "Barclaya" , "fruit_dehiscence"                , c("Barclaya motleyi", "Barclaya rotundifolia") ,
+    "Barclaya" , "vegetative_reproduction_ability" , bar                                            ,
+    "Nymphaea" , "plant_growth_form"               , nym                                            ,
+    "Nymphaea" , "life_history"                    , nym                                            ,
+    "Nymphaea" , "stem_growth_habit"               , nym                                            ,
+    "Nymphaea" , "flower_style_differentiation"    , nym                                            ,
+    "Nymphaea" , "dispersal_appendage"             , nym                                            ,
+    "Nymphaea" , "flowering_time"                  , nym                                            ,
+    "Nymphaea" , "flower_dichogamy"                , nym                                            ,
+    "Nymphaea" , "dispersal_syndrome"              , nym
   )
 ) |>
   unnest(to)
 
 copied <- copy |>
-  inner_join(higher, by = c(from = "taxon_name", "trait"), relationship = "many-to-many") |>
+  inner_join(
+    higher,
+    by = c(from = "taxon_name", "trait"),
+    relationship = "many-to-many"
+  ) |>
   mutate(
     notes = str_squish(paste("Copied from the", from, "description.", notes)),
     taxon_rank = "species"
@@ -2201,19 +2417,23 @@ d <- bind_rows(higher, own, copied) |>
 
 stopifnot(all(d$trait[d$trait != ""] %in% names(traits)))
 write_csv(d, "data/Kiew_2015/raw/trait_data.csv", na = "")
-write_csv(flora_unmapped_summary(d), "data/Kiew_2015/raw/unmapped_terms.csv", na = "")
+write_csv(
+  flora_unmapped_summary(d),
+  "data/Kiew_2015/raw/unmapped_terms.csv",
+  na = ""
+)
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Nymphaeaceae", "family", "accepted", "",
-  "Barclaya", "genus", "accepted", "",
-  "Barclaya longifolia", "species", "accepted", "",
-  "Barclaya motleyi", "species", "accepted", "Includes B. motleyi var. kunstleri and B. kunstleri, reduced to synonymy here.",
-  "Barclaya rotundifolia", "species", "accepted", "",
-  "Nymphaea", "genus", "accepted", "",
-  "Nymphaea nouchali", "species", "accepted", "Colour varieties (var. cyanea, var. versicolor) treated as forms without names; no form context.",
-  "Nymphaea pubescens", "species", "accepted", "Possibly of cultivated origin in Peninsular Malaysia (genus Distribution)."
+  ~taxon_name             , ~taxon_rank , ~status    , ~flag                                                                                              ,
+  "Nymphaeaceae"          , "family"    , "accepted" , ""                                                                                                 ,
+  "Barclaya"              , "genus"     , "accepted" , ""                                                                                                 ,
+  "Barclaya longifolia"   , "species"   , "accepted" , ""                                                                                                 ,
+  "Barclaya motleyi"      , "species"   , "accepted" , "Includes B. motleyi var. kunstleri and B. kunstleri, reduced to synonymy here."                   ,
+  "Barclaya rotundifolia" , "species"   , "accepted" , ""                                                                                                 ,
+  "Nymphaea"              , "genus"     , "accepted" , ""                                                                                                 ,
+  "Nymphaea nouchali"     , "species"   , "accepted" , "Colour varieties (var. cyanea, var. versicolor) treated as forms without names; no form context." ,
+  "Nymphaea pubescens"    , "species"   , "accepted" , "Possibly of cultivated origin in Peninsular Malaysia (genus Distribution)."
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

@@ -71,8 +71,11 @@ flora_layer_flags <- function(file, pages = NULL, min_chars = 500) {
       offset = printed_page - pdf_page,
       bad_glyphs = str_count(text, .flora_bad_glyph_re)
     )
-  usual <- if (all(is.na(d$offset))) NA_integer_ else
+  usual <- if (all(is.na(d$offset))) {
+    NA_integer_
+  } else {
     as.integer(names(which.max(table(d$offset))))
+  }
   d |>
     mutate(
       low_text = chars < min_chars,

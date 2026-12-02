@@ -34,7 +34,8 @@ upstream_url <- paste0(
   "develop/config/traits.yml"
 )
 repo_raw_url <- paste0(
-  "https://raw.githubusercontent.com/hrlai/MYtraits.build/main/", dir_out
+  "https://raw.githubusercontent.com/hrlai/MYtraits.build/main/",
+  dir_out
 )
 apd_input_url <- paste0(
   "https://github.com/traitecoevo/APD/blob/develop/data/APD_traits_input.yml"
@@ -116,8 +117,10 @@ local_traits <- names(local_elements)
 upstream_traits <- tryCatch(
   names(read_traits(upstream_url)),
   error = function(e) {
-    warning("Upstream traits.yml not read; using config/traits.yml: ",
-            conditionMessage(e))
+    warning(
+      "Upstream traits.yml not read; using config/traits.yml: ",
+      conditionMessage(e)
+    )
     NULL
   }
 )
@@ -126,37 +129,53 @@ upstream_source <- if (is.null(upstream_traits)) {
 } else {
   "austraits.build `develop` branch"
 }
-if (is.null(upstream_traits)) upstream_traits <- local_traits
+if (is.null(upstream_traits)) {
+  upstream_traits <- local_traits
+}
 
 # Self-checks: catch typos in the hand-edited file before they reach the page.
 stopifnot(
-  "duplicate organ + character in decisions.csv" =
-    !anyDuplicated(decisions[c("organ", "character")]),
-  "decision must be existing, propose or ignore" =
-    all(decisions$decision %in% c("existing", "propose", "ignore")),
-  "proposals need tier easy, medium or hard" =
-    all(decisions$tier[decisions$decision == "propose"] %in%
-          c("easy", "medium", "hard")),
-  "proposals need a proposed_name" =
-    all(!is.na(decisions$proposed_name[decisions$decision == "propose"])),
-  "status must be draft, sent, accepted or rejected" =
-    all(decisions$status %in% c(NA, "draft", "sent", "accepted", "rejected"))
+  "duplicate organ + character in decisions.csv" = !anyDuplicated(decisions[c(
+    "organ",
+    "character"
+  )]),
+  "decision must be existing, propose or ignore" = all(
+    decisions$decision %in% c("existing", "propose", "ignore")
+  ),
+  "proposals need tier easy, medium or hard" = all(
+    decisions$tier[decisions$decision == "propose"] %in%
+      c("easy", "medium", "hard")
+  ),
+  "proposals need a proposed_name" = all(
+    !is.na(decisions$proposed_name[decisions$decision == "propose"])
+  ),
+  "status must be draft, sent, accepted or rejected" = all(
+    decisions$status %in% c(NA, "draft", "sent", "accepted", "rejected")
+  )
 )
 bad_template <- setdiff(na.omit(decisions$template_trait), local_traits)
 if (length(bad_template) > 0) {
-  stop("template_trait not in config/traits.yml: ",
-       paste(bad_template, collapse = ", "))
+  stop(
+    "template_trait not in config/traits.yml: ",
+    paste(bad_template, collapse = ", ")
+  )
 }
 # A clone keeps its template's type: numeric stays numeric.
 type_clash <- decisions |>
-  filter(decision == "propose", !is.na(template_trait),
-         !is.na(proposed_type)) |>
-  mutate(template_kind = map_chr(template_trait,
-                                 \(t) local_elements[[t]]$type)) |>
+  filter(
+    decision == "propose",
+    !is.na(template_trait),
+    !is.na(proposed_type)
+  ) |>
+  mutate(
+    template_kind = map_chr(template_trait, \(t) local_elements[[t]]$type)
+  ) |>
   filter(word(proposed_type, 1) != template_kind)
 if (nrow(type_clash) > 0) {
-  stop("proposed_type is not the type of its template_trait: ",
-       paste(unique(type_clash$proposed_name), collapse = ", "))
+  stop(
+    "proposed_type is not the type of its template_trait: ",
+    paste(unique(type_clash$proposed_name), collapse = ", ")
+  )
 }
 
 table_all <- pooled |>
@@ -175,8 +194,12 @@ write_csv(table_all, file.path(dir_out, "unmapped_pooled.csv"), na = "")
 template_type <- function(trait) {
   map_chr(trait, \(t) {
     e <- local_elements[[t]]
-    if (is.null(e)) return(NA_character_)
-    if (e$type == "numeric") return(paste0("numeric, ", e$units))
+    if (is.null(e)) {
+      return(NA_character_)
+    }
+    if (e$type == "numeric") {
+      return(paste0("numeric, ", e$units))
+    }
     levels <- names(e$allowed_values_levels)
     if (length(levels) <= 4) {
       paste0("categorical: ", paste(levels, collapse = " / "))
@@ -191,7 +214,9 @@ template_type <- function(trait) {
 template_definition <- function(trait) {
   map_chr(trait, \(t) {
     e <- local_elements[[t]]
-    if (is.null(e)) return(NA_character_)
+    if (is.null(e)) {
+      return(NA_character_)
+    }
     str_squish(str_remove(e$description, "^.*?\\.;"))
   })
 }
@@ -217,9 +242,17 @@ requests <- proposals |>
     n_datasets = length(split_list(datasets)),
     flora_wording = paste0(organ, " | ", character, collapse = "; "),
     example = if_else(
-      is.na(first(example_text)), "",
-      paste0("\"", str_trunc(str_squish(first(example_text)), 80), "\" (",
-             first(example_dataset), ", p. ", first(example_page), ")")
+      is.na(first(example_text)),
+      "",
+      paste0(
+        "\"",
+        str_trunc(str_squish(first(example_text)), 80),
+        "\" (",
+        first(example_dataset),
+        ", p. ",
+        first(example_page),
+        ")"
+      )
     ),
     datasets = paste(split_list(datasets), collapse = "; "),
     notes = paste(na.omit(notes), collapse = " "),
@@ -239,9 +272,22 @@ requests <- proposals |>
   arrange(priority, desc(n_taxa))
 
 requests |>
-  select(priority, proposed_trait = proposed_name, template_trait,
-         template_type, proposed_type, n_taxa, n_families, n_datasets,
-         flora_wording, example, datasets, notes, status, sent_date) |>
+  select(
+    priority,
+    proposed_trait = proposed_name,
+    template_trait,
+    template_type,
+    proposed_type,
+    n_taxa,
+    n_families,
+    n_datasets,
+    flora_wording,
+    example,
+    datasets,
+    notes,
+    status,
+    sent_date
+  ) |>
   write_csv(file.path(dir_out, "requests.csv"), na = "")
 
 landed <- table_all |>
@@ -272,8 +318,10 @@ code <- function(x) if_else(is.na(x) | x == "", "", paste0("`", x, "`"))
 # Once a request has been sent, flag what the next email adds.
 any_sent <- any(proposals$status %in% "sent")
 trait_cell <- function(name, status) {
-  paste0(code(name),
-         if_else(any_sent & status %in% c(NA, "draft"), " **new**", ""))
+  paste0(
+    code(name),
+    if_else(any_sent & status %in% c(NA, "draft"), " **new**", "")
+  )
 }
 
 clones <- requests |>
@@ -289,9 +337,11 @@ asked <- bind_rows(clones, simple)
 
 summary_table <- md_table(
   tibble(
-    Priority = c("**1. Clone** an existing trait",
-                 "**2. New trait**, simple levels",
-                 "3. Later, for discussion"),
+    Priority = c(
+      "**1. Clone** an existing trait",
+      "**2. New trait**, simple levels",
+      "3. Later, for discussion"
+    ),
     `What it takes` = c(
       "Copy an APD trait to another organ: same type, units and levels",
       "New definition; levels are obvious",
@@ -309,7 +359,8 @@ clone_table <- clones |>
   transmute(
     `Copy this APD trait` = if_else(
       first_in_batch,
-      paste0(code(template_trait), "<br>", template_type), ""
+      paste0(code(template_trait), "<br>", template_type),
+      ""
     ),
     `New trait` = trait_cell(proposed_name, status),
     Taxa = n_taxa,
@@ -356,16 +407,24 @@ section <- function(title, d, body, empty = "None.") {
 report <- c(
   "# Trait requests from MYtraits to the AusTraits Plant Dictionary",
   "",
-  paste0("<!-- Generated by ", dir_out, "/make_report.R. ",
-         "Do not edit by hand. -->"),
+  paste0(
+    "<!-- Generated by ",
+    dir_out,
+    "/make_report.R. ",
+    "Do not edit by hand. -->"
+  ),
   "",
   paste0(
-    "**Updated ", format(Sys.Date()), ".** MYtraits compiles plant traits ",
+    "**Updated ",
+    format(Sys.Date()),
+    ".** MYtraits compiles plant traits ",
     "for Malaysia with `traits.build`. We score them from flora treatments ",
     "(Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). The ",
     "characters below are common in these floras but have no trait in the ",
     "APD. We summarise them into a table for you to decide if they can be ",
-    "included in [`APD_traits_input.yml`](", apd_input_url, "); we will ",
+    "included in [`APD_traits_input.yml`](",
+    apd_input_url,
+    "); we will ",
     "then copy a new `config/traits.yml` from austraits.build."
   ),
   "",
@@ -374,17 +433,27 @@ report <- c(
   summary_table,
   "",
   if (nrow(quick_wins) > 0) {
-    c(paste0(
-      "**Quick wins** (clones with most taxa): ",
-      paste0(code(quick_wins$proposed_name), " (", quick_wins$n_taxa, ")",
-             collapse = ", "),
-      "."
-    ), "")
+    c(
+      paste0(
+        "**Quick wins** (clones with most taxa): ",
+        paste0(
+          code(quick_wins$proposed_name),
+          " (",
+          quick_wins$n_taxa,
+          ")",
+          collapse = ", "
+        ),
+        "."
+      ),
+      ""
+    )
   },
   paste0(
     "*Taxa* counts taxon descriptions that state the character; a taxon ",
     "described in two floras counts twice. *Families* counts plant families. ",
-    "Counts come from ", length(files), " flora datasets.",
+    "Counts come from ",
+    length(files),
+    " flora datasets.",
     if (any_sent) " **new** marks traits added since our last request."
   ),
   "",
@@ -395,32 +464,52 @@ report <- c(
   "```",
   "",
   section(
-    "1. Clones of an existing trait (start here)", clones,
-    c(paste(
-      "Each new trait copies an APD trait for another organ. Type, units",
-      "and levels stay the same; only the organ changes. Rows are grouped",
-      "by the trait to copy, largest group first."
-    ), "", clone_table)
+    "1. Clones of an existing trait (start here)",
+    clones,
+    c(
+      paste(
+        "Each new trait copies an APD trait for another organ. Type, units",
+        "and levels stay the same; only the organ changes. Rows are grouped",
+        "by the trait to copy, largest group first."
+      ),
+      "",
+      clone_table
+    )
   ),
   section("2. New traits with simple levels", simple, simple_table),
   section(
-    "3. Not requested yet", later,
-    c(paste(
-      "These need new levels or a new vocabulary. We list them so you can",
-      "see what is coming; no action needed now."
-    ), "", later_table)
+    "3. Not requested yet",
+    later,
+    c(
+      paste(
+        "These need new levels or a new vocabulary. We list them so you can",
+        "see what is coming; no action needed now."
+      ),
+      "",
+      later_table
+    )
   ),
   section(
-    "Already in the APD", landed,
-    c(paste0("These requests are now on the ", upstream_source,
-             ". Thank you."), "", paste0("- ", code(landed$proposed_name))),
+    "Already in the APD",
+    landed,
+    c(
+      paste0("These requests are now on the ", upstream_source, ". Thank you."),
+      "",
+      paste0("- ", code(landed$proposed_name))
+    ),
     empty = paste0("None yet. Checked against the ", upstream_source, ".")
   ),
   section(
-    "Evidence", asked,
-    c("<details>",
+    "Evidence",
+    asked,
+    c(
+      "<details>",
       "<summary>Flora wording, datasets and notes for each request</summary>",
-      "", evidence_table, "", "</details>")
+      "",
+      evidence_table,
+      "",
+      "</details>"
+    )
   )
 )
 
@@ -431,12 +520,19 @@ write_lines(report, file.path(dir_out, "requests.md"))
 existing_open <- table_all |> filter(decision == "existing", n_taxa > 0)
 undecided <- table_all |> filter(is.na(decision)) |> slice_head(n = 15)
 message(
-  nrow(clones), " clone, ", nrow(simple), " new and ", nrow(later),
-  " later traits; ", nrow(landed), " now upstream. ",
-  nrow(existing_open), " existing-trait pairs still unmapped (skill fixes). ",
-  sum(is.na(table_all$decision)), " pairs undecided; top by taxa:"
+  nrow(clones),
+  " clone, ",
+  nrow(simple),
+  " new and ",
+  nrow(later),
+  " later traits; ",
+  nrow(landed),
+  " now upstream. ",
+  nrow(existing_open),
+  " existing-trait pairs still unmapped (skill fixes). ",
+  sum(is.na(table_all$decision)),
+  " pairs undecided; top by taxa:"
 )
 print(select(undecided, organ, character, n_taxa, n_datasets, example_text))
 message("Stub rows to paste into decisions.csv and fill in:")
 cat(paste0(undecided$organ, ",", undecided$character, ",,,,,,,,"), sep = "\n")
-

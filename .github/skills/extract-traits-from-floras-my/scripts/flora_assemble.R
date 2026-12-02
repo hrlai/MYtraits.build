@@ -141,9 +141,11 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   # scored from it (own_rows can hold rows the caller kept out of
   # higher_rows, such as statements naming a genus)
   list_rows <- bind_rows(
-    higher_rows |> select(block, trait, entity_measured, piece_text, trait_value_raw),
+    higher_rows |>
+      select(block, trait, entity_measured, piece_text, trait_value_raw),
     if ("piece_text" %in% names(own_rows)) {
-      own_rows |> select(block, trait, entity_measured, piece_text, trait_value_raw)
+      own_rows |>
+        select(block, trait, entity_measured, piece_text, trait_value_raw)
     }
   ) |>
     filter(
@@ -180,7 +182,11 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       ),
       !str_detect(trait_value_raw, "\\([A-Z][a-z]+\\)")
     )
-  alt <- map2_lgl(higher$trait_value_raw, higher$trait_value, .flora_names_alt) |
+  alt <- map2_lgl(
+    higher$trait_value_raw,
+    higher$trait_value,
+    .flora_names_alt
+  ) |
     higher$.in_list
   higher$.in_list <- NULL
   alt_rejected <- higher[alt, ] |>
@@ -255,7 +261,9 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   stated <- higher_rows |>
     filter(rank %in% c("family", "genus", "infrageneric_group")) |>
     distinct(from = block, rank, trait, entity_measured) |>
-    mutate(block = map2(from, rank, \(b, r) .flora_members_of(members, b, r))) |>
+    mutate(
+      block = map2(from, rank, \(b, r) .flora_members_of(members, b, r))
+    ) |>
     unnest(block) |>
     mutate(lvl = match(rank, c("infrageneric_group", "genus", "family"))) |>
     summarise(

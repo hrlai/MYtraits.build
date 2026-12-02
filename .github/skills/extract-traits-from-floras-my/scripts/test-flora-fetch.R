@@ -2,7 +2,13 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_fetch.R")
 
 # No network: every case below must stop or return before download.file().
 fails <- function(expr, pattern) {
-  msg <- tryCatch({ expr; "" }, error = conditionMessage)
+  msg <- tryCatch(
+    {
+      expr
+      ""
+    },
+    error = conditionMessage
+  )
   grepl(pattern, msg)
 }
 dest <- tempfile("flora-fetch-")

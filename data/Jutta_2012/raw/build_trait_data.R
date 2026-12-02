@@ -187,14 +187,39 @@ genus <- bind_rows(
     "pinnae | arrangement on rachis, curvature",
     p = "p150"
   ),
-  g$row("leaflet_length", "to 50 x 2.5 cm", "50", "50", "maximum", "cm", em = PN, p = "p150"),
-  g$row("leaflet_width", "to 50 x 2.5 cm", "2.5", "2.5", "maximum", "cm", em = PN, p = "p150"),
+  g$row(
+    "leaflet_length",
+    "to 50 x 2.5 cm",
+    "50",
+    "50",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p150"
+  ),
+  g$row(
+    "leaflet_width",
+    "to 50 x 2.5 cm",
+    "2.5",
+    "2.5",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p150"
+  ),
   g$un(
     "basal and terminal ones smaller than median pinnae, smooth, soft to leathery, glabrescent, base decurrent",
     "pinnae | size gradient, texture, glabrescent (not scored), decurrent base",
     p = "p150"
   ),
-  g$row("leaf_margin", "margins entire", "entire", "entire", em = PN, p = "p150"),
+  g$row(
+    "leaf_margin",
+    "margins entire",
+    "entire",
+    "entire",
+    em = PN,
+    p = "p150"
+  ),
   g$row(
     "leaf_apex_shape",
     "apex acute-acuminate",
@@ -373,10 +398,30 @@ genus <- bind_rows(
 
 # ---- Species ----------------------------------------------------------------
 # Shared unmapped wording for organs with no trait.
-cone_un <- function(s, raw, p) s$un(raw, "male cone | number, stalk, shape, size, colour (candidate pollen cone traits)", p = p)
-micro_un <- function(s, raw, p) s$un(raw, "microsporophylls | shape, size, hairs, colour, spine, fertile zone", p = p)
-mega_un <- function(s, raw, p) s$un(raw, "megasporophylls | 'cone' type, size, hairs, colour, lamina, spines, ovule number", p = p)
-cata_un <- function(s, raw, p) s$un(raw, "cataphylls | shape, size, hairs (no trait)", p = p)
+cone_un <- function(s, raw, p) {
+  s$un(
+    raw,
+    "male cone | number, stalk, shape, size, colour (candidate pollen cone traits)",
+    p = p
+  )
+}
+micro_un <- function(s, raw, p) {
+  s$un(
+    raw,
+    "microsporophylls | shape, size, hairs, colour, spine, fertile zone",
+    p = p
+  )
+}
+mega_un <- function(s, raw, p) {
+  s$un(
+    raw,
+    "megasporophylls | 'cone' type, size, hairs, colour, lamina, spines, ovule number",
+    p = p
+  )
+}
+cata_un <- function(s, raw, p) {
+  s$un(raw, "cataphylls | shape, size, hairs (no trait)", p = p)
+}
 
 # 1. Cycas cantafolia
 s <- mk("Cycas cantafolia", "species", region = PM)
@@ -463,7 +508,14 @@ c_cantafolia <- bind_rows(
     p = "p153",
     notes = flush
   ),
-  s$rng("petiole_length", "petioles 45--50 cm long", "45", "50", "cm", p = "p153"),
+  s$rng(
+    "petiole_length",
+    "petioles 45--50 cm long",
+    "45",
+    "50",
+    "cm",
+    p = "p153"
+  ),
   s$un(
     "glabrous, spinescent to 60% of length",
     "petiole | hairs, spines",
@@ -512,8 +564,25 @@ c_cantafolia <- bind_rows(
     "pinnae | widest point, curvature",
     p = "p153"
   ),
-  s$rng("leaflet_length", "220--275 x 8 mm", "220", "275", "mm", em = PN, p = "p153"),
-  s$row("leaflet_width", "220--275 x 8 mm", "8", "8", "mean", "mm", em = PN, p = "p153"),
+  s$rng(
+    "leaflet_length",
+    "220--275 x 8 mm",
+    "220",
+    "275",
+    "mm",
+    em = PN,
+    p = "p153"
+  ),
+  s$row(
+    "leaflet_width",
+    "220--275 x 8 mm",
+    "8",
+    "8",
+    "mean",
+    "mm",
+    em = PN,
+    p = "p153"
+  ),
   s$un(
     "inserted at 50--60 degrees to rachis, decurrent for 2--3 mm, narrowed to 2--3 mm at base",
     "pinnae | insertion angle, decurrent base",
@@ -528,7 +597,14 @@ c_cantafolia <- bind_rows(
     p = "p153",
     notes = rec
   ),
-  s$row("leaf_apex_shape", "apex acute, spinescent", "acute", "acute", em = PN, p = "p153"),
+  s$row(
+    "leaf_apex_shape",
+    "apex acute, spinescent",
+    "acute",
+    "acute",
+    em = PN,
+    p = "p153"
+  ),
   s$un(
     "spinescent; midrib raised above and below in dry material, light green",
     "pinnae | spinescent apex; midrib relief, colour",
@@ -554,7 +630,13 @@ c_cantafolia <- bind_rows(
     "Megasporophylls forming a closed-type 'cone', 18--22 x 6--6.5 cm, erect, concave, closely spaced with laminas overlapping each other and forming a low cabbage-like dome enclosing the apical meristem, pale grey to light-brown, tomentose, lamina elliptic, 60--65 x 40 mm, shallowly pectinate, lateral spines 25--30, soft, 10--18 mm long, 3 mm wide at base; apical spine distinct from lateral spines, 36--50 mm long, 6 mm wide at base, usually with one or two shorter lateral processes; ovules 1--4, glabrous",
     "p153"
   ),
-  s$row("seed_colour", "Seeds ripening yellow", "yellow", "yellow_orange", p = "p153"),
+  s$row(
+    "seed_colour",
+    "Seeds ripening yellow",
+    "yellow",
+    "yellow_orange",
+    p = "p153"
+  ),
   s$row(
     "seed_shape",
     "subglobose, laterally flattened",
@@ -708,7 +790,14 @@ c_clivicola_cl <- bind_rows(
     p = "p156",
     notes = flush
   ),
-  s$rng("petiole_length", "petioles 20--60 cm long", "20", "60", "cm", p = "p156"),
+  s$rng(
+    "petiole_length",
+    "petioles 20--60 cm long",
+    "20",
+    "60",
+    "cm",
+    p = "p156"
+  ),
   s$un(
     "spinescent usually only in the upper half, spines soft-tipped, to 2 mm long, base sparsely tomentose",
     "petiole | spines, hairs",
@@ -724,7 +813,11 @@ c_clivicola_cl <- bind_rows(
     p = "p156",
     notes = ldim
   ),
-  s$un("but usually much shorter", "leaf | typical length (not quantified)", p = "p156"),
+  s$un(
+    "but usually much shorter",
+    "leaf | typical length (not quantified)",
+    p = "p156"
+  ),
   s$un(
     "rachis 40--140 cm long; pinnae 30--100 pairs",
     "rachis, pinnae | rachis length (no trait); number of pinna pairs (candidate leaflet_count)",
@@ -766,7 +859,11 @@ c_clivicola_cl <- bind_rows(
     "lamina | shiny or glaucous (alternatives on one surface, age-dependent); paler beneath",
     p = "p156"
   ),
-  s$un("base abruptly tapering", "pinnae | base (candidate leaf_base_shape attenuate)", p = "p156"),
+  s$un(
+    "base abruptly tapering",
+    "pinnae | base (candidate leaf_base_shape attenuate)",
+    p = "p156"
+  ),
   s$row(
     "leaf_margin_posture",
     "margins flat to slightly recurved",
@@ -776,13 +873,24 @@ c_clivicola_cl <- bind_rows(
     p = "p156",
     notes = rec
   ),
-  s$row("leaf_apex_shape", "apex acute, sharp", "acute", "acute", em = PN, p = "p156"),
+  s$row(
+    "leaf_apex_shape",
+    "apex acute, sharp",
+    "acute",
+    "acute",
+    em = PN,
+    p = "p156"
+  ),
   s$un(
     "sharp; midrib prominent above and below in live material, in dry material only prominent below, light green",
     "pinnae | sharp apex; midrib relief, colour",
     p = "p156"
   ),
-  cata_un(s, "Cataphylls narrowly triangular, pilose, margins entire, to 105 x 15 mm, widest at base", "p156"),
+  cata_un(
+    s,
+    "Cataphylls narrowly triangular, pilose, margins entire, to 105 x 15 mm, widest at base",
+    "p156"
+  ),
   cone_un(
     s,
     "Male cones often in pairs; sub-sessile to shortly stalked, cone narrowly ellipsoid, at anthesis to 65 cm long, 17.5 cm diameter, pale yellow",
@@ -798,7 +906,13 @@ c_clivicola_cl <- bind_rows(
     "Megasporophylls forming a closed-type 'cone', to 15 x 5--6 cm, erect, concave, overlapping and forming a cabbage-like head, soft yellow-brown silky throughout, each bearing 1--4 ovules; lamina broadly rhomboid to orbicular, margins deeply pectinate with 30--40 lateral spines, to 30 mm long including the glabrous tips; terminal spine to 7 cm long, attenuate, with 2--4 similarly shaped lateral processes; ovules glabrous",
     "p156"
   ),
-  s$row("seed_colour", "Seeds ripening yellow", "yellow", "yellow_orange", p = "p156"),
+  s$row(
+    "seed_colour",
+    "Seeds ripening yellow",
+    "yellow",
+    "yellow_orange",
+    p = "p156"
+  ),
   s$row(
     "seed_shape",
     "ovoid, laterally flattened",
@@ -921,7 +1035,11 @@ c_edentata <- bind_rows(
     q = "occasionally",
     p = "p157"
   ),
-  s$un("not conspicuously swollen at base", "stem | base not swollen", p = "p157"),
+  s$un(
+    "not conspicuously swollen at base",
+    "stem | base not swollen",
+    p = "p157"
+  ),
   s$row("bark_texture", "Bark smooth", "smooth", "smooth", p = "p157"),
   s$row(
     "bark_colour",
@@ -948,8 +1066,23 @@ c_edentata <- bind_rows(
     p = "p157",
     notes = flush
   ),
-  s$row("leaf_length", "to 250 cm long", "250", "250", "maximum", "cm", p = "p157"),
-  s$rng("petiole_length", "petioles 20--75 cm long", "20", "75", "cm", p = "p157"),
+  s$row(
+    "leaf_length",
+    "to 250 cm long",
+    "250",
+    "250",
+    "maximum",
+    "cm",
+    p = "p157"
+  ),
+  s$rng(
+    "petiole_length",
+    "petioles 20--75 cm long",
+    "20",
+    "75",
+    "cm",
+    p = "p157"
+  ),
   s$un(
     "base sparsely tomentose, margin in the upper part or throughout with spines, spines to 3 mm long, soft-tipped",
     "petiole | hairs, spines",
@@ -969,8 +1102,26 @@ c_edentata <- bind_rows(
     p = "p157"
   ),
   s$un("widest below the middle", "pinnae | widest point", p = "p157"),
-  s$row("leaflet_length", "to 37 x 2.5 cm", "37", "37", "maximum", "cm", em = PN, p = "p157"),
-  s$row("leaflet_width", "to 37 x 2.5 cm", "2.5", "2.5", "maximum", "cm", em = PN, p = "p157"),
+  s$row(
+    "leaflet_length",
+    "to 37 x 2.5 cm",
+    "37",
+    "37",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p157"
+  ),
+  s$row(
+    "leaflet_width",
+    "to 37 x 2.5 cm",
+    "2.5",
+    "2.5",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p157"
+  ),
   s$un(
     "in sub-opposite pairs, inserted on the rachis at c. 50--70 degrees, coriaceous",
     "pinnae | arrangement, insertion angle, texture",
@@ -1002,7 +1153,11 @@ c_edentata <- bind_rows(
     notes = "Not glossy scored as dull."
   ),
   s$un("paler ... beneath", "lamina | lower surface paler", p = "p157"),
-  s$un("base tapering", "pinnae | base (candidate leaf_base_shape attenuate)", p = "p157"),
+  s$un(
+    "base tapering",
+    "pinnae | base (candidate leaf_base_shape attenuate)",
+    p = "p157"
+  ),
   s$row(
     "leaf_margin_posture",
     "margins distinctly, but shallowly inrolled",
@@ -1017,7 +1172,14 @@ c_edentata <- bind_rows(
     "pinnae | seedling margin posture",
     p = "p157"
   ),
-  s$row("leaf_apex_shape", "apex acute, soft", "acute", "acute", em = PN, p = "p157"),
+  s$row(
+    "leaf_apex_shape",
+    "apex acute, soft",
+    "acute",
+    "acute",
+    em = PN,
+    p = "p157"
+  ),
   s$un(
     "soft; midrib prominent on both upper and lower surfaces in live material, in dry material only on upper surface as a broad, low, centrally depressed keel, often yellowish",
     "pinnae | soft apex; midrib relief, colour",
@@ -1053,7 +1215,11 @@ c_edentata <- bind_rows(
     "globoid ovoid",
     p = "p157"
   ),
-  s$un("slightly laterally flattened", "seed | slight lateral flattening", p = "p157"),
+  s$un(
+    "slightly laterally flattened",
+    "seed | slight lateral flattening",
+    p = "p157"
+  ),
   s$rng(
     "seed_length",
     "including the sarcotesta to 60--80 mm long, 50 mm diameter",
@@ -1093,7 +1259,12 @@ c_edentata <- bind_rows(
     sec = "Distribution",
     p = "p157"
   ),
-  s$un("Near Threatened.", "section | text | conservation status", sec = "Conservation status", p = "p158"),
+  s$un(
+    "Near Threatened.",
+    "section | text | conservation status",
+    sec = "Conservation status",
+    p = "p158"
+  ),
   s$un(
     "Restricted to coastal areas, usually on shallow, poor substrates such as sandy beaches or on bare granite rock, in moderate shade to full sun.",
     "section | text | habitat; substrate; light",
@@ -1156,7 +1327,14 @@ c_macrocarpa <- bind_rows(
     p = "p159"
   ),
   s$un("Bark glaucous", "bark | glaucous", p = "p159"),
-  s$row("bark_texture", "smooth, rarely fissured", "smooth", "smooth", q = "usually", p = "p159"),
+  s$row(
+    "bark_texture",
+    "smooth, rarely fissured",
+    "smooth",
+    "smooth",
+    q = "usually",
+    p = "p159"
+  ),
   s$row(
     "bark_texture",
     "smooth, rarely fissured",
@@ -1188,7 +1366,14 @@ c_macrocarpa <- bind_rows(
     "cm",
     p = "p159"
   ),
-  s$rng("petiole_length", "petioles 25--100 cm long", "25", "100", "cm", p = "p159"),
+  s$rng(
+    "petiole_length",
+    "petioles 25--100 cm long",
+    "25",
+    "100",
+    "cm",
+    p = "p159"
+  ),
   s$un(
     "base thickened, sparsely tomentose, always spinescent to base, spines sharp-tipped, to 3 mm long",
     "petiole | base, hairs, spines",
@@ -1208,8 +1393,26 @@ c_macrocarpa <- bind_rows(
     em = PN,
     p = "p159"
   ),
-  s$row("leaflet_length", "to 50 x 2.2 cm", "50", "50", "maximum", "cm", em = PN, p = "p159"),
-  s$row("leaflet_width", "to 50 x 2.2 cm", "2.2", "2.2", "maximum", "cm", em = PN, p = "p159"),
+  s$row(
+    "leaflet_length",
+    "to 50 x 2.2 cm",
+    "50",
+    "50",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p159"
+  ),
+  s$row(
+    "leaflet_width",
+    "to 50 x 2.2 cm",
+    "2.2",
+    "2.2",
+    "maximum",
+    "cm",
+    em = PN,
+    p = "p159"
+  ),
   s$un(
     "in sub-opposite pairs, inserted on the rachis at 60--80 degrees, membranous, soft (in exposed locations less so)",
     "pinnae | arrangement, insertion angle, texture",
@@ -1296,7 +1499,14 @@ c_macrocarpa <- bind_rows(
     "seed | shape obovoid (no seed_shape level; dictionary blocks it), flattening, stalk",
     p = "p159"
   ),
-  s$rng("seed_length", "50--60 mm long, 40 mm diameter", "50", "60", "mm", p = "p159"),
+  s$rng(
+    "seed_length",
+    "50--60 mm long, 40 mm diameter",
+    "50",
+    "60",
+    "mm",
+    p = "p159"
+  ),
   s$row(
     "seed_width",
     "50--60 mm long, 40 mm diameter",
@@ -1318,7 +1528,12 @@ c_macrocarpa <- bind_rows(
     sec = "Distribution",
     p = "p159"
   ),
-  s$un("Vulnerable B1b(iii)+c(iv).", "section | text | conservation status", sec = "Conservation status", p = "p159"),
+  s$un(
+    "Vulnerable B1b(iii)+c(iv).",
+    "section | text | conservation status",
+    sec = "Conservation status",
+    p = "p159"
+  ),
   s$un(
     "In primary lowland forest, on well-drained, sandy clay loam soils, usually on ridges over granite at 300--600 m altitude or occasionally on limestone hills where soil accumulates or directly on rock. Interestingly this species has been observed both as widely scattered populations of few individuals and as high density populations of many closely spaced individuals.",
     "section | text | habitat; soil; altitude; population density",
@@ -1370,7 +1585,11 @@ copy <- tibble(
   unnest(to)
 
 copied <- copy |>
-  inner_join(genus, by = c(from = "taxon_name", "trait"), relationship = "many-to-many") |>
+  inner_join(
+    genus,
+    by = c(from = "taxon_name", "trait"),
+    relationship = "many-to-many"
+  ) |>
   mutate(
     notes = str_squish(paste("Copied from the", from, "description.", notes)),
     taxon_rank = if_else(str_detect(to, "subsp[.]"), "subspecies", "species")
@@ -1393,18 +1612,22 @@ d <- bind_rows(family, genus, c_clivicola, own, copied) |>
 
 stopifnot(all(d$trait[d$trait != ""] %in% names(traits)))
 write_csv(d, "data/Jutta_2012/raw/trait_data.csv", na = "")
-write_csv(flora_unmapped_summary(d), "data/Jutta_2012/raw/unmapped_terms.csv", na = "")
+write_csv(
+  flora_unmapped_summary(d),
+  "data/Jutta_2012/raw/unmapped_terms.csv",
+  na = ""
+)
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Cycadaceae", "family", "accepted", "Monogeneric; no family description (Taxonomy paragraph only).",
-  "Cycas", "genus", "accepted", "",
-  "Cycas cantafolia", "species", "accepted", "Described by the author in 2010; known only from the type locality.",
-  "Cycas clivicola", "species", "accepted", "Species heading with Distribution and Taxonomy only; described locally by subsp. clivicola. Author doubts Hill's subspecies.",
-  "Cycas clivicola subsp. clivicola", "subspecies", "accepted", "Only infraspecific taxon in the region; its description is scored at subspecies rank.",
-  "Cycas edentata", "species", "accepted", "Includes C. litoralis K.D.Hill as a synonym; separation from C. rumphii questioned in Taxonomy.",
-  "Cycas macrocarpa", "species", "accepted", ""
+  ~taxon_name                        , ~taxon_rank  , ~status    , ~flag                                                                                                                          ,
+  "Cycadaceae"                       , "family"     , "accepted" , "Monogeneric; no family description (Taxonomy paragraph only)."                                                                ,
+  "Cycas"                            , "genus"      , "accepted" , ""                                                                                                                             ,
+  "Cycas cantafolia"                 , "species"    , "accepted" , "Described by the author in 2010; known only from the type locality."                                                          ,
+  "Cycas clivicola"                  , "species"    , "accepted" , "Species heading with Distribution and Taxonomy only; described locally by subsp. clivicola. Author doubts Hill's subspecies." ,
+  "Cycas clivicola subsp. clivicola" , "subspecies" , "accepted" , "Only infraspecific taxon in the region; its description is scored at subspecies rank."                                        ,
+  "Cycas edentata"                   , "species"    , "accepted" , "Includes C. litoralis K.D.Hill as a synonym; separation from C. rumphii questioned in Taxonomy."                              ,
+  "Cycas macrocarpa"                 , "species"    , "accepted" , ""
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

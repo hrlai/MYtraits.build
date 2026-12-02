@@ -196,7 +196,11 @@ family <- bind_rows(
     p = "p67",
     notes = "Not copied down: every species description says 'Fruits and Seeds unknown'."
   ),
-  f$un("Fruits minute, 1-seeded achenes", "fruit | size; seed number", p = "p67"),
+  f$un(
+    "Fruits minute, 1-seeded achenes",
+    "fruit | size; seed number",
+    p = "p67"
+  ),
   f$un(
     "About 45 species in 17 genera worldwide in the tropics and subtropics. In Peninsular Malaysia, 2 genera, Balanophora represented by 6 species, one endemic (B. hansenii), and Helosis by a single endemic species, H. ruficeps.",
     "section | text | distribution",
@@ -247,7 +251,11 @@ balanophora_g <- bind_rows(
     sl,
     p = "p68"
   ),
-  g$un("Flowers pedicellate or sessile", "flowers | pedicel presence", p = "p68"),
+  g$un(
+    "Flowers pedicellate or sessile",
+    "flowers | pedicel presence",
+    p = "p68"
+  ),
   g$row(
     "inflorescence_type",
     "Male inflorescences spicate (elsewhere racemose) ... Female inflorescences spicate",
@@ -256,7 +264,15 @@ balanophora_g <- bind_rows(
     p = "p68",
     notes = "The '(elsewhere racemose)' aside is outside the flora region and not scored."
   ),
-  g$rng("inflorescence_length", "Male inflorescences ... 1–18 cm long", 1, 18, "cm", em = mi, p = "p68"),
+  g$rng(
+    "inflorescence_length",
+    "Male inflorescences ... 1–18 cm long",
+    1,
+    18,
+    "cm",
+    em = mi,
+    p = "p68"
+  ),
   g$rng(
     "inflorescence_diameter",
     "Male inflorescences ... 0.5–7 cm diameter at anthesis",
@@ -266,7 +282,11 @@ balanophora_g <- bind_rows(
     em = mi,
     p = "p68"
   ),
-  g$un("bracts non-peltate, usually short and truncate", "male inflorescence bracts | shape", p = "p68"),
+  g$un(
+    "bracts non-peltate, usually short and truncate",
+    "male inflorescence bracts | shape",
+    p = "p68"
+  ),
   g$row(
     "flower_perianth_symmetry",
     "Male flowers: perianth actinomorphic or zygomorphic",
@@ -313,7 +333,15 @@ balanophora_g <- bind_rows(
     "female inflorescence | shape",
     p = "p68"
   ),
-  g$rng("inflorescence_length", "Female inflorescences ... 0.5–7 cm long", 0.5, 7, "cm", em = fi, p = "p68"),
+  g$rng(
+    "inflorescence_length",
+    "Female inflorescences ... 0.5–7 cm long",
+    0.5,
+    7,
+    "cm",
+    em = fi,
+    p = "p68"
+  ),
   g$rng(
     "inflorescence_diameter",
     "Female inflorescences ... 0.5–8.5 cm diameter",
@@ -480,8 +508,20 @@ b_abbreviata <- bind_rows(
     tb,
     p = "p70"
   ),
-  s$un("Inflorescences bisexual", "inflorescence | sex (see sex_type)", p = "p70"),
-  s$row("peduncle_length", "peduncle c. 1.2 cm long", 1.2, 1.2, "mean", "cm", p = "p70"),
+  s$un(
+    "Inflorescences bisexual",
+    "inflorescence | sex (see sex_type)",
+    p = "p70"
+  ),
+  s$row(
+    "peduncle_length",
+    "peduncle c. 1.2 cm long",
+    1.2,
+    1.2,
+    "mean",
+    "cm",
+    p = "p70"
+  ),
   s$un(
     "Scale leaves light yellow, 3–7, distichous, evenly spaced, slightly imbricate, cucullate, 1–2 × 0.75–1.5 cm, ovate, obtuse or emarginate",
     sl,
@@ -533,7 +573,16 @@ b_abbreviata <- bind_rows(
     em = mf,
     p = "p70"
   ),
-  s$row("flower_perianth_parts_count", "tepals 4", 4, 4, "mean", cnt, em = mf, p = "p70"),
+  s$row(
+    "flower_perianth_parts_count",
+    "tepals 4",
+    4,
+    4,
+    "mean",
+    cnt,
+    em = mf,
+    p = "p70"
+  ),
   s$un(
     "median tepals two, broadly truncate, almost square 1.5–2 mm wide; lateral tepals two, narrow, ovate and acute",
     "tepals | shape, width",
@@ -554,7 +603,16 @@ b_abbreviata <- bind_rows(
     "female flowers | position; ovary shape and size",
     p = "p70"
   ),
-  s$row("flower_style_length", "styles c. 1 mm long", 1, 1, "mean", "mm", em = ff, p = "p70"),
+  s$row(
+    "flower_style_length",
+    "styles c. 1 mm long",
+    1,
+    1,
+    "mean",
+    "mm",
+    em = ff,
+    p = "p70"
+  ),
   s$un("Fruits and Seeds unknown", "fruit, seed | unknown", p = "p70"),
   s$un(
     "Tropical Africa (Congo), Comoros and Madagascar, India ... In Peninsular Malaysia, recorded only three times from N Perak (Lenggong), Pahang (Pulau Tioman) and Johor (Pulau Aur).",
@@ -640,7 +698,11 @@ b_fungosa <- bind_rows(
     unit = "cm",
     p = "p72"
   ),
-  s$un("Male inflorescences ovoid to ellipsoid", "male inflorescence | shape", p = "p72"),
+  s$un(
+    "Male inflorescences ovoid to ellipsoid",
+    "male inflorescence | shape",
+    p = "p72"
+  ),
   s$tri(
     "inflorescence_length",
     "Male inflorescences ... (0.75–) 2.5(–5) cm long",
@@ -662,8 +724,20 @@ b_fungosa <- bind_rows(
     p = "p72",
     notes = brct
   ),
-  s$un("bracts truncate, c. 5 × 4 mm", "male inflorescence bracts | shape, width", p = "p72"),
-  s$rng("pedicel_length", "Male flowers: pedicels 7–10 mm", 7, 10, "mm", em = mf, p = "p72"),
+  s$un(
+    "bracts truncate, c. 5 × 4 mm",
+    "male inflorescence bracts | shape, width",
+    p = "p72"
+  ),
+  s$rng(
+    "pedicel_length",
+    "Male flowers: pedicels 7–10 mm",
+    7,
+    10,
+    "mm",
+    em = mf,
+    p = "p72"
+  ),
   s$ext(
     "flower_perianth_merism",
     "(3–)4–5(–6)-merous",
@@ -736,7 +810,15 @@ b_fungosa <- bind_rows(
     "female flowers | position; spadicles; ovary length",
     p = "p72"
   ),
-  s$rng("flower_style_length", "style c. 1–1.5 mm long", 1, 1.5, "mm", em = ff, p = "p72"),
+  s$rng(
+    "flower_style_length",
+    "style c. 1–1.5 mm long",
+    1,
+    1.5,
+    "mm",
+    em = ff,
+    p = "p72"
+  ),
   s$un("Fruits and Seeds unknown", "fruit, seed | unknown", p = "p72"),
   s$un(
     "As for the subspecies, except absent from Java. In Peninsular Malaysia, on west coast mountains from Perak to Selangor, also in Kelantan (G. Stong area), Terengganu (G. Lawit), Pahang (G. Benom, G. Tahan and G. Tapis) and Johor (G. Ledang and G. Panti).",
@@ -744,7 +826,12 @@ b_fungosa <- bind_rows(
     sec = "Distribution",
     p = "p72"
   ),
-  s$un("Least concern.", "section | text | conservation status", sec = "Conservation status", p = "p72"),
+  s$un(
+    "Least concern.",
+    "section | text | conservation status",
+    sec = "Conservation status",
+    p = "p72"
+  ),
   s$un(
     "Lower and upper montane forest in deeply shaded, humus-rich places usually above 1200 m altitude, occasionally as low as 600 m (G. Tapis).",
     "section | text | habitat; altitude",
@@ -822,14 +909,30 @@ b_hansenii <- bind_rows(
     tb,
     p = "p74"
   ),
-  s$row("peduncle_length", "Inflorescences with peduncles to 1 cm long", 1, 1, "maximum", "cm", p = "p74"),
+  s$row(
+    "peduncle_length",
+    "Inflorescences with peduncles to 1 cm long",
+    1,
+    1,
+    "maximum",
+    "cm",
+    p = "p74"
+  ),
   s$un(
     "Scale leaves light red or orange, 9–13, arranged in a tight spiral and appearing whorled, ovate with a broad base, apex acute, slightly cucullate, thin, faintly striate with 5–8 longitudinal veins, lower three to six scale leaves 1.25–3.75 × 1–2 cm, upper scale leaves longer, 3.25–4.5 × 1.75–2.75 cm and completely enclosing the inflorescences during and after anthesis and forming a compact ovoid pointed head, not reflexing after anthesis",
     sl,
     p = "p74"
   ),
   s$un("Male inflorescences yellow or pale yellow", icol, p = "p74"),
-  s$rng("inflorescence_length", "Male inflorescences ... 2–2.7 cm long", 2, 2.7, "cm", em = mi, p = "p74"),
+  s$rng(
+    "inflorescence_length",
+    "Male inflorescences ... 2–2.7 cm long",
+    2,
+    2.7,
+    "cm",
+    em = mi,
+    p = "p74"
+  ),
   s$rng(
     "inflorescence_diameter",
     "Male inflorescences ... 1.2–1.8 cm diameter",
@@ -863,8 +966,24 @@ b_hansenii <- bind_rows(
     "male inflorescence bracts | colour, texture, width, shape",
     p = "p74"
   ),
-  s$row("flower_colour", "Male flowers pink", "pink", "pink", em = mf, p = "p74"),
-  s$tri("flower_perianth_merism", "(3–)4(–5)-merous", 3, 4, 5, cnt, em = mf, p = "p74"),
+  s$row(
+    "flower_colour",
+    "Male flowers pink",
+    "pink",
+    "pink",
+    em = mf,
+    p = "p74"
+  ),
+  s$tri(
+    "flower_perianth_merism",
+    "(3–)4(–5)-merous",
+    3,
+    4,
+    5,
+    cnt,
+    em = mf,
+    p = "p74"
+  ),
   s$row(
     "flower_perianth_symmetry",
     "zygomorphic",
@@ -878,7 +997,15 @@ b_hansenii <- bind_rows(
     "male flowers | orientation at anthesis",
     p = "p74"
   ),
-  s$rng("pedicel_length", "pedicels 2–10 mm long", 2, 10, "mm", em = mf, p = "p74"),
+  s$rng(
+    "pedicel_length",
+    "pedicels 2–10 mm long",
+    2,
+    10,
+    "mm",
+    em = mf,
+    p = "p74"
+  ),
   s$un(
     "median tepals broad, truncate, 2.5–4 × 2–3.5 cm",
     "median tepals | size printed in cm (probable source typo for mm; question 4), shape",
@@ -917,7 +1044,15 @@ b_hansenii <- bind_rows(
     "female inflorescence | shape",
     p = "p74"
   ),
-  s$rng("inflorescence_length", "Female inflorescences ellipsoid, 1.25–3.5 cm long", 1.25, 3.5, "cm", em = fi, p = "p74"),
+  s$rng(
+    "inflorescence_length",
+    "Female inflorescences ellipsoid, 1.25–3.5 cm long",
+    1.25,
+    3.5,
+    "cm",
+    em = fi,
+    p = "p74"
+  ),
   s$rng(
     "inflorescence_diameter",
     "Female inflorescences ... 0.75–1.5 cm diameter",
@@ -1018,14 +1153,33 @@ b_latisepala <- bind_rows(
     tb,
     p = "p75"
   ),
-  s$rng("peduncle_length", "Inflorescences with peduncle 2.3–6.5 cm long", 2.3, 6.5, "cm", p = "p75"),
+  s$rng(
+    "peduncle_length",
+    "Inflorescences with peduncle 2.3–6.5 cm long",
+    2.3,
+    6.5,
+    "cm",
+    p = "p75"
+  ),
   s$un(
     "Scale leaves 3–4(–6), ellipsoid, 2–2.3(–3.5) × 0.75–1.2(–2) cm, well-spaced, distichous, pale brown or fawn, patent",
     sl,
     p = "p75"
   ),
-  s$un("Male inflorescences long-ellipsoid", "male inflorescence | shape", p = "p75"),
-  s$rng("inflorescence_length", "Male inflorescences long-ellipsoid, 5–9 cm long", 5, 9, "cm", em = mi, p = "p75"),
+  s$un(
+    "Male inflorescences long-ellipsoid",
+    "male inflorescence | shape",
+    p = "p75"
+  ),
+  s$rng(
+    "inflorescence_length",
+    "Male inflorescences long-ellipsoid, 5–9 cm long",
+    5,
+    9,
+    "cm",
+    em = mi,
+    p = "p75"
+  ),
   s$rng(
     "inflorescence_diameter",
     "Male inflorescences ... 1.5–2.5 cm diameter",
@@ -1153,7 +1307,15 @@ b_latisepala <- bind_rows(
     "spadicles | shape, length; ovary shape, length",
     p = "p75"
   ),
-  s$rng("flower_style_length", "style c. 0.5–1 mm long", 0.5, 1, "mm", em = ff, p = "p75"),
+  s$rng(
+    "flower_style_length",
+    "style c. 0.5–1 mm long",
+    0.5,
+    1,
+    "mm",
+    em = ff,
+    p = "p75"
+  ),
   s$un("Fruits and Seeds unknown", "fruit, seed | unknown", p = "p75"),
   s$un(
     "Thailand, Indo-China, N Sumatra, Peninsular Malaysia and Borneo (Kuching Division, Sarawak). In Peninsular Malaysia recorded from Perlis (Bt. Lagi) and on west coast mountains—Taiping Hill and the Main Range from Perak (G. Korbu) to Selangor (G. Nuang).",
@@ -1212,14 +1374,30 @@ b_papuana <- bind_rows(
     tb,
     p = "p76"
   ),
-  s$row("peduncle_length", "Inflorescences with peduncles c. 1.5 cm long", 1.5, 1.5, "mean", "cm", p = "p76"),
+  s$row(
+    "peduncle_length",
+    "Inflorescences with peduncles c. 1.5 cm long",
+    1.5,
+    1.5,
+    "mean",
+    "cm",
+    p = "p76"
+  ),
   s$un(
     "Scale leaves deep red, opposite or decussate in 2–4(–5) pairs, spaced on the branch, in the upper part sometimes appearing whorled, but not covering the inflorescence at anthesis, obovate, equal-sized, 1.5–3 × 0.75–1.5 cm, cucullate",
     sl,
     p = "p76",
     notes = "Sentence runs onto p. 77."
   ),
-  s$rng("inflorescence_length", "Male inflorescences 1.5–3.5 cm long", 1.5, 3.5, "cm", em = mi, p = "p77"),
+  s$rng(
+    "inflorescence_length",
+    "Male inflorescences 1.5–3.5 cm long",
+    1.5,
+    3.5,
+    "cm",
+    em = mi,
+    p = "p77"
+  ),
   s$rng(
     "inflorescence_diameter",
     "Male inflorescences ... 1.5–3 cm diameter",
@@ -1240,13 +1418,25 @@ b_papuana <- bind_rows(
     p = "p77",
     notes = brct
   ),
-  s$un("bracts rudimentary", "male inflorescence bracts | rudimentary", p = "p77"),
+  s$un(
+    "bracts rudimentary",
+    "male inflorescence bracts | rudimentary",
+    p = "p77"
+  ),
   s$un(
     "Male flowers often in conspicuous vertical rows",
     "male flowers | arrangement",
     p = "p77"
   ),
-  s$rng("pedicel_length", "pedicels 2–7 mm long", 2, 7, "mm", em = mf, p = "p77"),
+  s$rng(
+    "pedicel_length",
+    "pedicels 2–7 mm long",
+    2,
+    7,
+    "mm",
+    em = mf,
+    p = "p77"
+  ),
   s$row(
     "flower_perianth_symmetry",
     "zygomorphic",
@@ -1255,7 +1445,17 @@ b_papuana <- bind_rows(
     em = mf,
     p = "p77"
   ),
-  s$row("flower_perianth_merism", "4(–5)-merous", 4, 4, "mean", cnt, "usually", em = mf, p = "p77"),
+  s$row(
+    "flower_perianth_merism",
+    "4(–5)-merous",
+    4,
+    4,
+    "mean",
+    cnt,
+    "usually",
+    em = mf,
+    p = "p77"
+  ),
   s$row(
     "flower_perianth_merism",
     "4(–5)-merous",
@@ -1335,7 +1535,16 @@ b_papuana <- bind_rows(
     "spadicles | length, shape; ovary length",
     p = "p77"
   ),
-  s$row("flower_style_length", "style up to 1 mm long", 1, 1, "maximum", "mm", em = ff, p = "p77"),
+  s$row(
+    "flower_style_length",
+    "style up to 1 mm long",
+    1,
+    1,
+    "maximum",
+    "mm",
+    em = ff,
+    p = "p77"
+  ),
   s$un("Fruits and Seeds unknown", "fruit, seed | unknown", p = "p77"),
   s$un(
     "Peninsular Malaysia, Borneo (G. Murud, Sarawak, and G. Kinabalu, Sabah), the Philippines (Luzon, Mindoro and Mindanao), Sulawesi and New Guinea. In Peninsular Malaysia, it is recorded from Kelantan (G. Stong); Perak (Taiping Hills), Main Range from Perak (Ulu Batang Padang) to Selangor (Ulu Ampang), and south to Negeri Sembilan (G. Angsi) and Johor (G. Ledang, G. Panti and G. Belumut).",
@@ -1343,7 +1552,12 @@ b_papuana <- bind_rows(
     sec = "Distribution",
     p = "p77"
   ),
-  s$un("Least concern.", "section | text | conservation status", sec = "Conservation status", p = "p77"),
+  s$un(
+    "Least concern.",
+    "section | text | conservation status",
+    sec = "Conservation status",
+    p = "p77"
+  ),
   s$un(
     "Montane forest at 1000–2000 m, rarely as low as 300 m in the Gombak valley, Selangor.",
     "section | text | habitat; altitude",
@@ -1408,13 +1622,28 @@ b_reflexa <- bind_rows(
     tb,
     p = "p78"
   ),
-  s$rng("peduncle_length", "Inflorescences with peduncles 2–5 cm long", 2, 5, "cm", p = "p78"),
+  s$rng(
+    "peduncle_length",
+    "Inflorescences with peduncles 2–5 cm long",
+    2,
+    5,
+    "cm",
+    p = "p78"
+  ),
   s$un(
     "Scale leaves 3–8, spirally arranged, not covering the inflorescence at anthesis, broadly elliptic, cucullate, crimson, 2–3.5 × 1.5–2.25 cm",
     sl,
     p = "p78"
   ),
-  s$rng("inflorescence_length", "Male inflorescences 1.5–5 cm long", 1.5, 5, "cm", em = mi, p = "p78"),
+  s$rng(
+    "inflorescence_length",
+    "Male inflorescences 1.5–5 cm long",
+    1.5,
+    5,
+    "cm",
+    em = mi,
+    p = "p78"
+  ),
   s$rng(
     "flower_bract_length",
     "upper bracts entire, truncate, 3–4 mm long",
@@ -1446,7 +1675,16 @@ b_reflexa <- bind_rows(
     em = "male flowers, lowermost",
     p = "p78"
   ),
-  s$row("flower_perianth_merism", "4-merous", 4, 4, "mean", cnt, em = mf, p = "p78"),
+  s$row(
+    "flower_perianth_merism",
+    "4-merous",
+    4,
+    4,
+    "mean",
+    cnt,
+    em = mf,
+    p = "p78"
+  ),
   s$row(
     "flower_perianth_symmetry",
     "zygomorphic",
@@ -1527,7 +1765,16 @@ b_reflexa <- bind_rows(
     "spadicles | length, shape; ovary length",
     p = "p78"
   ),
-  s$row("flower_style_length", "style c. 0.9 mm long", 0.9, 0.9, "mean", "mm", em = ff, p = "p78"),
+  s$row(
+    "flower_style_length",
+    "style c. 0.9 mm long",
+    0.9,
+    0.9,
+    "mean",
+    "mm",
+    em = ff,
+    p = "p78"
+  ),
   s$un("Fruits and Seeds unknown", "fruit, seed | unknown", p = "p78"),
   s$un(
     "Peninsular Malaysia, Borneo (Sarawak, Sabah (G. Kinabalu) and Kalimantan). In Peninsular Malaysia, known only from Bt. Bintang, Perak and Jengka Triangle, Pahang.",
@@ -1558,8 +1805,18 @@ b_reflexa <- bind_rows(
 # ---- Helosis (genus) ----------------------------------------------------------
 g <- mk("Helosis", "genus", "genus", sec = "Genus description")
 helosis_g <- bind_rows(
-  g$row("sex_type", "Monoecious plants, without scale leaves", "monoecious", "monoecious", p = "p79"),
-  g$un("without scale leaves", "scale leaves | absent (negative phrase)", p = "p79"),
+  g$row(
+    "sex_type",
+    "Monoecious plants, without scale leaves",
+    "monoecious",
+    "monoecious",
+    p = "p79"
+  ),
+  g$un(
+    "without scale leaves",
+    "scale leaves | absent (negative phrase)",
+    p = "p79"
+  ),
   g$un(
     "Flowering tuber-branches produced from elongated, horizontal rhizome-like tubers",
     "tuber | shape, orientation (rhizome-like)",
@@ -1570,7 +1827,11 @@ helosis_g <- bind_rows(
     "inflorescence | spadix-like (family 'spicate' copied as spike); sex; peltate bracts",
     p = "p79"
   ),
-  g$un("Flowers densely mixed with numerous hairs", "inflorescence | hairs among flowers", p = "p79"),
+  g$un(
+    "Flowers densely mixed with numerous hairs",
+    "inflorescence | hairs among flowers",
+    p = "p79"
+  ),
   g$row(
     "flower_perianth_merism",
     "Male flowers minute, predominately trimerous",
@@ -1677,14 +1938,31 @@ h_ruficeps <- bind_rows(
     em = mf,
     p = "p81"
   ),
-  s$tri("flower_perianth_merism", "lobes (2–) 3(–4) oblong, truncate", 2, 3, 4, cnt, em = mf, p = "p81"),
+  s$tri(
+    "flower_perianth_merism",
+    "lobes (2–) 3(–4) oblong, truncate",
+    2,
+    3,
+    4,
+    cnt,
+    em = mf,
+    p = "p81"
+  ),
   s$un("lobes ... oblong, truncate", "perianth lobes | shape", p = "p81"),
   s$un(
     "stamens the same number as the tepal lobes, filaments free, anthers joined to form a globose synandrium, in 3-merous flowers with 10–16 locules arranged in more than one layer; pistillode absent",
     "stamens | number (relative), filaments free; synandrium shape; locules; pistillode absent",
     p = "p81"
   ),
-  s$rng("flower_length", "Female flowers 2–3 mm long", 2, 3, "mm", em = ff, p = "p81"),
+  s$rng(
+    "flower_length",
+    "Female flowers 2–3 mm long",
+    2,
+    3,
+    "mm",
+    em = ff,
+    p = "p81"
+  ),
   s$un(
     "perianth absent; ovary ellipsoid with 2 styles, stigma minute, capitate; upper third of inflorescence with single-styled and sterile female flowers",
     "female flowers | perianth absent; ovary shape; style number; stigma; sterile flowers",
@@ -1768,25 +2046,16 @@ copy <- bind_rows(
     to = list(allm)
   ),
   tribble(
-    ~from, ~trait, ~to,
-    "Balanophoraceae", "parasitic", setdiff(allm, "Balanophora hansenii"),
-    "Balanophoraceae", "inflorescence_type", "Helosis ruficeps",
-    "Balanophora", "inflorescence_type", bal,
-    "Balanophora", "pollination_syndrome", bal,
-    "Balanophora", "flower_anther_dehiscence",
-    c(
-      "Balanophora abbreviata",
-      "Balanophora fungosa subsp. indica var. indica",
-      "Balanophora reflexa"
-    ),
-    "Balanophora", "flower_nectar_production",
-    c(
-      "Balanophora abbreviata",
-      "Balanophora hansenii",
-      "Balanophora latisepala",
-      "Balanophora reflexa"
-    ),
-    "Helosis", "sex_type", "Helosis ruficeps"
+    ~from                                                                                                , ~trait                     , ~to                                   ,
+    "Balanophoraceae"                                                                                    , "parasitic"                , setdiff(allm, "Balanophora hansenii") ,
+    "Balanophoraceae"                                                                                    , "inflorescence_type"       , "Helosis ruficeps"                    ,
+    "Balanophora"                                                                                        , "inflorescence_type"       , bal                                   ,
+    "Balanophora"                                                                                        , "pollination_syndrome"     , bal                                   ,
+    "Balanophora"                                                                                        , "flower_anther_dehiscence" ,
+    c("Balanophora abbreviata", "Balanophora fungosa subsp. indica var. indica", "Balanophora reflexa")  ,
+    "Balanophora"                                                                                        , "flower_nectar_production" ,
+    c("Balanophora abbreviata", "Balanophora hansenii", "Balanophora latisepala", "Balanophora reflexa") ,
+    "Helosis"                                                                                            , "sex_type"                 , "Helosis ruficeps"
   )
 ) |>
   unnest(to)
@@ -1815,7 +2084,12 @@ stopifnot(
   nrow(copied) == nrow(copy),
   all(copied$commonness_qualifier == ""),
   !any(str_detect(copied$trait_value_clean, " ")),
-  nrow(semi_join(copied, own, by = c("taxon_name", "trait", "entity_measured"))) == 0
+  nrow(semi_join(
+    copied,
+    own,
+    by = c("taxon_name", "trait", "entity_measured")
+  )) ==
+    0
 )
 
 d <- bind_rows(higher, own, copied) |>
@@ -1824,23 +2098,27 @@ d <- bind_rows(higher, own, copied) |>
 
 stopifnot(all(d$trait[d$trait != ""] %in% names(traits)))
 write_csv(d, "data/Kiew_2010/raw/trait_data.csv", na = "")
-write_csv(flora_unmapped_summary(d), "data/Kiew_2010/raw/unmapped_terms.csv", na = "")
+write_csv(
+  flora_unmapped_summary(d),
+  "data/Kiew_2010/raw/unmapped_terms.csv",
+  na = ""
+)
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Balanophoraceae", "family", "accepted", "",
-  "Balanophora", "genus", "accepted", "",
-  "Balanophora abbreviata", "species", "accepted", "Not recorded in Peninsular Malaysia for fifty years.",
-  "Balanophora fungosa", "species", "accepted", "Species heading with Distribution and Taxonomy only; described at variety rank.",
-  "Balanophora fungosa subsp. indica", "subspecies", "accepted", "Subspecies heading with Distribution, Ecology and Taxonomy only.",
-  "Balanophora fungosa subsp. indica var. indica", "variety", "accepted", "Only infraspecific taxon in the region; its description is scored at variety rank.",
-  "Balanophora hansenii", "species", "accepted", "Endemic; female plants first described here (FRI 21959).",
-  "Balanophora latisepala", "species", "accepted", "",
-  "Balanophora papuana", "species", "accepted", "",
-  "Balanophora reflexa", "species", "accepted", "Possibly extinct in Peninsular Malaysia (Ecology).",
-  "Helosis", "genus", "accepted", "",
-  "Helosis ruficeps", "species", "accepted", "Endemic."
+  ~taxon_name                                     , ~taxon_rank  , ~status    , ~flag                                                                                ,
+  "Balanophoraceae"                               , "family"     , "accepted" , ""                                                                                   ,
+  "Balanophora"                                   , "genus"      , "accepted" , ""                                                                                   ,
+  "Balanophora abbreviata"                        , "species"    , "accepted" , "Not recorded in Peninsular Malaysia for fifty years."                               ,
+  "Balanophora fungosa"                           , "species"    , "accepted" , "Species heading with Distribution and Taxonomy only; described at variety rank."    ,
+  "Balanophora fungosa subsp. indica"             , "subspecies" , "accepted" , "Subspecies heading with Distribution, Ecology and Taxonomy only."                   ,
+  "Balanophora fungosa subsp. indica var. indica" , "variety"    , "accepted" , "Only infraspecific taxon in the region; its description is scored at variety rank." ,
+  "Balanophora hansenii"                          , "species"    , "accepted" , "Endemic; female plants first described here (FRI 21959)."                           ,
+  "Balanophora latisepala"                        , "species"    , "accepted" , ""                                                                                   ,
+  "Balanophora papuana"                           , "species"    , "accepted" , ""                                                                                   ,
+  "Balanophora reflexa"                           , "species"    , "accepted" , "Possibly extinct in Peninsular Malaysia (Ecology)."                                 ,
+  "Helosis"                                       , "genus"      , "accepted" , ""                                                                                   ,
+  "Helosis ruficeps"                              , "species"    , "accepted" , "Endemic."
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

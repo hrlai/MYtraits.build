@@ -17,7 +17,10 @@ stopifnot(
   !ok(" | colour")
 )
 stopifnot(
-  identical(h$un("x", "leaf | colour", p = "p1")$notes, "UNMAPPED: leaf | colour"),
+  identical(
+    h$un("x", "leaf | colour", p = "p1")$notes,
+    "UNMAPPED: leaf | colour"
+  ),
   identical(
     flora_unmapped_note(
       "flowering tuber-branch",
@@ -45,8 +48,11 @@ stopifnot(
   ),
   identical(
     flora_unmapped_character(c(
-      "domatia presence", "lateral vein count / prominence",
-      "height at first flowering", "veins", "length, lobes"
+      "domatia presence",
+      "lateral vein count / prominence",
+      "height at first flowering",
+      "veins",
+      "length, lobes"
     )),
     c("presence", "count", "size", "venation", "description")
   ),
@@ -61,13 +67,20 @@ stopifnot(
 stopifnot(
   !str_detect(
     flora_strip_specimens(c(
-      "Label on Stone 5623 records", "(Corner SFN 29996)", "(fide Ng FRI 5646)",
-      "in Beentje et al. 75761", "Corner (1978) yellow"
+      "Label on Stone 5623 records",
+      "(Corner SFN 29996)",
+      "(fide Ng FRI 5646)",
+      "in Beentje et al. 75761",
+      "Corner (1978) yellow"
     )),
     "\\d"
   ),
   identical(
-    flora_strip_specimens(c("Leaves 13--27 per crown", "Syncarps 1--2", "spikes 7")),
+    flora_strip_specimens(c(
+      "Leaves 13--27 per crown",
+      "Syncarps 1--2",
+      "spikes 7"
+    )),
     c("Leaves 13--27 per crown", "Syncarps 1--2", "spikes 7")
   ),
   # the known limit (shortcut in flora_assemble.R)

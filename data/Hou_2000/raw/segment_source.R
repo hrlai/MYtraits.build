@@ -18,16 +18,30 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/LeguminosaeCaesalpinioideae.pdf"
 genera <- c(
-  "Afzelia", "Cassia", "Copaifera", "Crudia", "Cynometra", "Dialium",
-  "Intsia", "Koompassia", "Leucostegane", "Peltophorum", "Saraca", "Sindora",
-  "Sympetalandra", "Uittienia"
+  "Afzelia",
+  "Cassia",
+  "Copaifera",
+  "Crudia",
+  "Cynometra",
+  "Dialium",
+  "Intsia",
+  "Koompassia",
+  "Leucostegane",
+  "Peltophorum",
+  "Saraca",
+  "Sindora",
+  "Sympetalandra",
+  "Uittienia"
 )
 gen_re <- paste(genera, collapse = "|")
 plate_pages <- c(13, 15, 18, 23, 31, 36, 39, 43, 45, 49, 52, 62, 65, 67, 69)
 # the one species of a genus in the region is unnumbered
 unnumbered <- c(
-  "Afzelia rhomboidea", "Cassia javanica", "Copaifera palustris",
-  "Leucostegane grandis", "Uittienia modesta"
+  "Afzelia rhomboidea",
+  "Cassia javanica",
+  "Copaifera palustris",
+  "Leucostegane grandis",
+  "Uittienia modesta"
 )
 
 lines <- flora_read_pdf_lines(
@@ -66,8 +80,12 @@ headers <- list(
     name = "species",
     # authors may start lower case ("de Wit")
     re = paste0(
-      "^\\d{1,2}\\. (", gen_re, ") [a-z-]+ ([A-Z(]|de )|",
-      "^(", paste(unnumbered, collapse = "|"), ") [A-Z(]"
+      "^\\d{1,2}\\. (",
+      gen_re,
+      ") [a-z-]+ ([A-Z(]|de )|",
+      "^(",
+      paste(unnumbered, collapse = "|"),
+      ") [A-Z(]"
     ),
     rank = "species",
     block = \(x, sp) str_extract(x, paste0("(", gen_re, ") [a-z-]+")),
@@ -100,8 +118,11 @@ paras <- flora_segment(
         annot <- l$hdr[i] == "infra" && l$indent[i] >= 3
         next
       }
-      if (annot && l$t[i] != "" &&
-        (l$indent[i] == 0 || str_detect(l$t[i], "…|\\.{4,}"))) {
+      if (
+        annot &&
+          l$t[i] != "" &&
+          (l$indent[i] == 0 || str_detect(l$t[i], "…|\\.{4,}"))
+      ) {
         l$rank[i] <- "drop"
       }
     }
