@@ -226,8 +226,9 @@ unless requested.
   `metadata.yml`, ranked for botanists and flora editors. Edit `themes.csv`
   and `decisions.csv` only, then run
   `quarto render inst/notes/flora_questions/questions.qmd --to gfm` to
-  regenerate `questions.md`. The Word files sent to reviewers are rendered
-  from the same `.qmd` and git-ignored. Read its `README.md` first.
+  regenerate `questions.md`. The Word file sent to reviewers,
+  `questions.docx`, is rendered from the same `.qmd` (plain `quarto render`
+  writes both) and git-ignored. Read its `README.md` first.
 - `inst/extdata/myflora/`: flora PDFs downloaded by `flora_fetch()`.
   Git-ignored. Never commit PDFs or rendered page images.
 - `inst/notes/flora_coverage/`: one-page summary of what MYtraits holds, for

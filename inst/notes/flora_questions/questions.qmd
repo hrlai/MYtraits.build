@@ -2,15 +2,9 @@
 # Rank the open questions in the flora datasets and write them for
 # botanists, taxonomists and flora editors. Render from the project root
 # after each wave of flora datasets, or after answers come back:
-#   quarto render inst/notes/flora_questions/questions.qmd --to gfm
-# and one Word file per reviewer audience (git-ignored, sent by email):
-#   quarto render inst/notes/flora_questions/questions.qmd --to docx \
-#     -P audience:taxonomist -M output-file:questions_taxonomist.docx
-#   quarto render inst/notes/flora_questions/questions.qmd --to docx \
-#     -P audience:flora_editor -M output-file:questions_flora_editor.docx
-# (-M output-file keeps the file next to this one; --output would put it in
-# the project root.) The counts and any stub rows for decisions.csv are
-# printed to the render log.
+#   quarto render inst/notes/flora_questions/questions.qmd
+# The counts and any stub rows for decisions.csv are printed to the render
+# log.
 #
 # Inputs:
 #   data/*/metadata.yml   flora datasets (basis_of_record preserved_specimen)
@@ -26,13 +20,10 @@
 #     answer_date, notes
 #
 # Outputs (regenerated, never edit by hand):
-#   questions.md   all audiences, the record on GitHub
-#   questions_<audience>.docx   one audience, with an answer box per item
+#   questions.md     the record on GitHub, committed
+#   questions.docx   the same content with an answer box under each item,
+#     git-ignored and sent to reviewers by email
 title: "Open questions from the MYtraits flora extraction"
-params:
-  # Blank: every audience (the GitHub page). taxonomist or flora_editor: that
-  # audience only, for a reviewer's Word file.
-  audience: ""
 format:
   gfm:
     wrap: none
@@ -63,18 +54,9 @@ audiences <- c("taxonomist", "flora_editor", "apd", "dataset_curator")
 statuses <- c("open", "sent", "answered", "withdrawn")
 # A single-dataset question affecting this many rows or more ranks tier 3.
 tier3_rows <- 10
-coverage_url <- paste0(
-  "https://github.com/hrlai/MYtraits.build/blob/main/",
-  "inst/notes/flora_coverage/flora_summary.md"
-)
-
-audience <- params$audience
-stopifnot(
-  "audience must be blank, taxonomist or flora_editor" = audience %in%
-    c("", "taxonomist", "flora_editor")
-)
+# Absolute links, so they also work from the Word file.
+notes_url <- "https://github.com/hrlai/MYtraits.build/blob/main/inst/notes/"
 is_docx <- identical(knitr::pandoc_to(), "docx")
-show_audience <- function(a) audience %in% c("", a)
 
 # Questions --------------------------------------------------------------------
 
@@ -347,8 +329,11 @@ md_table <- function(d, align) {
 }
 
 # A collapsed block on GitHub. Raw HTML, so pandoc passes the tags through
-# instead of rewrapping them.
+# instead of rewrapping them. Word has no collapsing: a label, then the body.
 details <- function(summary, body) {
+  if (is_docx) {
+    return(c(paste0("*", summary, ":*"), "", body))
+  }
   c(
     "```{=html}",
     "<details>",
@@ -420,12 +405,10 @@ unit_block <- function(u) {
     if_else(u$sent, paste0(" Sent ", u$sent_date, ", awaiting reply."), "")
   )
   bullets <- question_bullets(u$unit)
-  body <- if (!u$themed) {
-    bullets
-  } else if (is_docx) {
-    c(paste0("*", length(bullets), " question(s) as written:*"), "", bullets)
-  } else {
+  body <- if (u$themed) {
     details(paste(length(bullets), "question(s) as written"), bullets)
+  } else {
+    bullets
   }
   answer <- if (is_docx) {
     c("", paste0("**Your answer to `", u$unit, "`:**"), "", answer_box(), "")
@@ -434,9 +417,6 @@ unit_block <- function(u) {
 }
 
 audience_section <- function(aud, title, intro) {
-  if (!show_audience(aud)) {
-    return(NULL)
-  }
   d <- filter(units, audience == aud)
   if (nrow(d) == 0) {
     return(c(paste("##", title), "", "None open.", ""))
@@ -459,16 +439,22 @@ collapsed_list <- function(aud, summary) {
   if (nrow(d) == 0) {
     return("None.")
   }
-  details(
-    paste0(summary, " (", nrow(d), ")"),
-    paste0(
-      "- **",
-      d$id,
-      "**",
-      if_else(is.na(d$theme), "", paste0(" [`", d$theme, "`]")),
-      ": ",
-      d$text
-    )
+  c(
+    details(
+      paste0(summary, " (", nrow(d), ")"),
+      paste0(
+        "- **",
+        d$id,
+        "**",
+        if_else(is.na(d$theme), "", paste0(" [`", d$theme, "`]")),
+        ": ",
+        d$text
+      )
+    ),
+    # No reply is asked here, but a reviewer may still comment.
+    if (is_docx) {
+      c("", "**Comments, if any (give the ID):**", "", answer_box(900))
+    }
   )
 }
 
@@ -508,8 +494,33 @@ intro <- paste0(
 )
 coverage <- paste0(
   "What the database holds is summarised in the companion [coverage report](",
-  coverage_url,
-  ")."
+  notes_url,
+  "flora_coverage/flora_summary.md)."
+)
+# Anchors are the heading slugs, which GitHub and pandoc both generate.
+where_to_start <- c(
+  "**Where to start:** go to the section that best fits your role.",
+  "",
+  paste(
+    "- [Questions for taxonomists and botanists]",
+    "(#questions-for-taxonomists-and-botanists): how to read the botany.",
+    sep = ""
+  ),
+  paste(
+    "- [Questions for flora editors](#questions-for-flora-editors): the",
+    "printed source, such as misprints, headings and citations."
+  ),
+  "",
+  paste0(
+    "The other sections stay open to you: read anything there, and answer ",
+    "any item you have a view on.",
+    if (is_docx) {
+      paste(
+        " In Word, View > Navigation Pane lists every section so you can",
+        "jump between them."
+      )
+    }
+  )
 )
 how_to_reply <- if (is_docx) {
   c(
@@ -552,15 +563,16 @@ tiers_legend <- c(
   )
 )
 
-# The GitHub page also lists what needs no reply from reviewers.
+# Listed for completeness: these need no reply from reviewers.
 record <- c(
   "## Trait vocabulary questions",
   "",
-  paste(
-    "These need a new trait or level in the AusTraits Plant Dictionary. They",
-    "go to its maintainers with the",
-    "[upstream trait requests](../upstream_traits/requests.md); listed here",
-    "for completeness, no reply needed."
+  paste0(
+    "These need a new trait or level in the AusTraits Plant Dictionary. They ",
+    "go to its maintainers with the [upstream trait requests](",
+    notes_url,
+    "upstream_traits/requests.md); listed here for completeness, no reply ",
+    "needed."
   ),
   "",
   collapsed_list("apd", "Questions waiting on the trait vocabulary"),
@@ -615,21 +627,19 @@ report <- c(
   "",
   how_to_reply,
   "",
+  where_to_start,
+  "",
   coverage,
   "",
-  if (!is_docx) {
-    c(
-      "## Summary",
-      "",
-      paste(
-        "Open questions by who can answer them. Tier columns count the items",
-        "to answer: a theme counts once however many questions it groups."
-      ),
-      "",
-      summary_table,
-      ""
-    )
-  },
+  "## Summary",
+  "",
+  paste(
+    "Open questions by who can answer them. Tier columns count the items",
+    "to answer: a theme counts once however many questions it groups."
+  ),
+  "",
+  summary_table,
+  "",
   tiers_legend,
   "",
   audience_section(
@@ -648,7 +658,7 @@ report <- c(
       "citations. These also go with the request for electronic source files."
     )
   ),
-  if (!is_docx && audience == "") record
+  record
 )
 
 cat(report, sep = "\n")
