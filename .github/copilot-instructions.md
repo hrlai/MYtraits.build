@@ -290,8 +290,9 @@ Pre-commit (`.pre-commit-config.yaml`; run `pre-commit install` once per
 clone):
 
 - Air formats R scripts.
-- rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`
-  and `requests.md` are generated and skipped.
+- rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`,
+  `requests.md` and the `flora_coverage/*_summary.md` reports are generated
+  and skipped.
 - Prettier formats YAML, with the defaults of the `redhat.vscode-yaml`
   editor extension. `data/`, `config/` and `remake.yml` are skipped: their
   YAML is written by `traits.build` and R's `yaml` package.
