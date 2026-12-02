@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Burslem_2022
     bibtype: Misc
     year: "2022"
@@ -19,7 +19,7 @@ source:
     language: en
     copyright: Open Government Licence v3.0
   secondary:
-    key: Bartholomew_2024
+  - key: Bartholomew_2024
     bibtype: Article
     year: "2024"
     author:
@@ -48,6 +48,7 @@ dataset:
   data_is_long_format: no
   custom_R_code: .na
   collection_date: Date
+  collection_date_format: dmy
   taxon_name: Species
   location_name: Seedling.Plot
   individual_id: uid

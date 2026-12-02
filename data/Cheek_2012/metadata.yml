@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Cheek_2012
     bibtype: InBook
     year: 2012
@@ -13,8 +13,8 @@ source:
     pages: 249--275
     isbn: 978-967-5221-73-6
     doi: 10.26525/FPM23008
-  secondary:
-    key: Chua_2000
+  source:
+  - key: Chua_2000
     bibtype: Article
     year: 2000
     author: L. S. L. Chua
@@ -23,8 +23,7 @@ source:
     volume: 12
     number: 2
     pages: 377--387
-  secondary_2:
-    key: Lim_1973
+  - key: Lim_1973
     bibtype: Article
     year: 1973
     author: A. L. Lim and N. Prakash
@@ -32,16 +31,14 @@ source:
     journal: Malaysian Journal of Science
     volume: 2
     pages: 45--53
-  secondary_3:
-    key: Clarke_2001
+  - key: Clarke_2001
     bibtype: Book
     year: 2001
     author: C. M. Clarke
     title: Nepenthes of Sumatra and Peninsular Malaysia
     publisher: Natural History Publications (Borneo)
     place: Kota Kinabalu, Malaysia
-  secondary_4:
-    key: Cheek_2001
+  - key: Cheek_2001
     bibtype: InBook
     year: 2001
     author: M. Cheek and M. Jebb

@@ -1,6 +1,6 @@
 source:
-  primary:
-    key: Wright_2024
+  dataset:
+    key: Wright_2024_2
     bibtype: Misc
     year: "2024"
     author: Joseph S. Wright and Tze Leong Yao
@@ -12,7 +12,7 @@ source:
     language: en
     copyright: Creative Commons Zero v1.0 Universal
   secondary:
-    key: Kambach_2025
+  - key: Kambach_2025
     bibtype: Article
     year: "2025"
     author:

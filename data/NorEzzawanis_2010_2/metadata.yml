@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: NorEzzawanis_2010_2
     bibtype: InBook
     year: 2010
@@ -14,8 +14,8 @@ source:
     pages: 87--91
     isbn: 978-967-5221-32-3
     doi: 10.26525/FPM21005
-  secondary:
-    key: Corner_1988
+  source:
+  - key: Corner_1988
     bibtype: Book
     year: 1988
     author: E. J. H. Corner
@@ -345,7 +345,7 @@ traits:
       Family Ecology paragraph citing Corner (1988): root nodules containing symbiotic nitrogen-fixing bacteria (Casuarina species).
   - var_in: peduncle_length
     unit_in: unit
-    trait_name: peduncle_length
+    trait_name: inflorescence_peduncle_length
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
