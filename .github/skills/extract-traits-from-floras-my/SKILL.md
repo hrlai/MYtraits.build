@@ -1121,16 +1121,15 @@ above; it already follows house style), or start from
 from the other source, then check:
 
 - `source.dataset` (keyed by the dataset ID): `bibtype: InBook`, the actual
-  treatment author, `booktitle` (FPM Series I: Ferns and Lycophytes vol. N,
-  FPM Series II: Seed Plants vol. N, or TFSS vol. N), editors, series, publisher, pages. Check the series
-  in `assets/myflora_metadata.csv`: "vol. 1 (2010)" exists in both FPM series
-  (NorEzzawanis_2010 is Series I, Malayan Forest Records No. 48; Lim_2010 is
-  Series II, No. 49).
-  Keep FPM and TFSS primary citations in separate datasets even for the same
-  family. Add every cited work that rows take a `source_id` from (for example
-  `Yii_1995`) as an item of the `source:` list (Kiew_2015). `dataset_test()`
-  fails a `source_id` with no `source` entry, and a `source` entry no row
-  uses.
+  treatment author, `booktitle` (FPM Series I: Ferns and Lycophytes vol. N, FPM
+  Series II: Seed Plants vol. N, or TFSS vol. N), editors, series, publisher,
+  pages. Check the series in `assets/myflora_metadata.csv`: "vol. 1 (2010)"
+  exists in both FPM series (NorEzzawanis_2010 is Series I, Malayan Forest
+  Records No. 48; Lim_2010 is Series II, No. 49). Keep FPM and TFSS primary
+  citations in separate datasets even for the same family. Add every cited work
+  that rows take a `source_id` from (for example `Yii_1995`) as an item of the
+  `source:` list (Kiew_2015). `dataset_test()` fails a `source_id` with no
+  `source` entry, and a `source` entry no row uses.
 - `dataset`: `data_is_long_format: yes`, `basis_of_record: preserved_specimen`,
   `life_stage: adult`, `entity_type: species`, and a `sampling_strategy`
   describing the extraction. For a born-digital source, state that rows came
