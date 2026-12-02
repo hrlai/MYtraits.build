@@ -80,7 +80,9 @@ score <- function(txt, tr) {
       unmapped_terms = map2_chr(terms, lv, \(t, l) {
         paste(str_replace_all(t[l %in% ""], "_", " "), collapse = ", ")
       }),
-      trait_value = map2_chr(terms, lv, \(t, l) paste(t[!l %in% ""], collapse = " "))
+      trait_value = map2_chr(terms, lv, \(t, l) {
+        paste(t[!l %in% ""], collapse = " ")
+      })
     ) |>
     filter(trait_value != "") |>
     select(-terms, -lv)
@@ -184,17 +186,40 @@ piece_char <- function(org, p) {
   case_when(
     str_detect(pl, infra_re) ~ "infraspecific variation",
     org == "leaves" & str_detect(pl, "pairs") ~ "leaflet pair count",
-    org %in% c("blade", "leaves") &
+    org %in%
+      c("blade", "leaves") &
       str_detect(pl, "leathery|coriaceous|chartaceous|papery|membranous") ~
       "leaflet texture",
-    org %in% c("blade") & str_detect(pl, "dry|dried") ~ "leaflet colour on drying",
-    org %in% c("blade") & str_detect(pl, "sessile|stalked") ~ "leaflet sessility",
-    org %in% c("blade") & str_detect(pl, "asymmetric|unequal") ~ "leaflet symmetry",
-    org %in% c("blade") & str_detect(pl, "galls|domatia") ~ "leaflet galls / domatia",
-    org %in% c("blade") & str_detect(pl, "bullate|concave|rugose") ~ "leaflet surface relief",
-    org == "lamina_parts" & str_detect(pl, "^apex") ~ "leaflet apex shape (pointed, cuspidate)",
-    org == "lamina_parts" & str_detect(pl, "^base") ~ "leaflet base shape (other)",
-    org %in% c("flowers", "inflorescence", "fruits", "petals", "calyx", "blade", "twigs", "leaves") &
+    org %in%
+      c("blade") &
+      str_detect(pl, "dry|dried") ~ "leaflet colour on drying",
+    org %in%
+      c("blade") &
+      str_detect(pl, "sessile|stalked") ~ "leaflet sessility",
+    org %in%
+      c("blade") &
+      str_detect(pl, "asymmetric|unequal") ~ "leaflet symmetry",
+    org %in%
+      c("blade") &
+      str_detect(pl, "galls|domatia") ~ "leaflet galls / domatia",
+    org %in%
+      c("blade") &
+      str_detect(pl, "bullate|concave|rugose") ~ "leaflet surface relief",
+    org == "lamina_parts" &
+      str_detect(pl, "^apex") ~ "leaflet apex shape (pointed, cuspidate)",
+    org == "lamina_parts" &
+      str_detect(pl, "^base") ~ "leaflet base shape (other)",
+    org %in%
+      c(
+        "flowers",
+        "inflorescence",
+        "fruits",
+        "petals",
+        "calyx",
+        "blade",
+        "twigs",
+        "leaves"
+      ) &
       str_detect(pl, hair_re) ~
       paste(org, "indumentum"),
     org == "fruits" &
@@ -205,7 +230,8 @@ piece_char <- function(org, p) {
       "fruit shape",
     org == "fruits" & str_detect(pl, "calyx") ~ "fruiting calyx",
     org == "fruits" & str_detect(pl, "stigma") ~ "fruit stigma position",
-    org == "fruits" & str_detect(pl, "wrinkled|rugose|surface|warty|smooth") ~ "fruit surface",
+    org == "fruits" &
+      str_detect(pl, "wrinkled|rugose|surface|warty|smooth") ~ "fruit surface",
     TRUE ~ unname(unmapped_char[org])
   )
 }
@@ -253,7 +279,13 @@ parse_description <- function(par_row) {
   un <- list()
   cur_pos <- 1
 
-  emit <- function(trait, df, raw, entity = NA_character_, note = NA_character_) {
+  emit <- function(
+    trait,
+    df,
+    raw,
+    entity = NA_character_,
+    note = NA_character_
+  ) {
     if (is.null(df) || !nrow(df)) {
       return(invisible(FALSE))
     }
@@ -306,7 +338,15 @@ parse_description <- function(par_row) {
     )
     TRUE
   }
-  num_rows <- function(trait, nr, raw, unit = NULL, entity = NA_character_, note = NA_character_, cq = NULL) {
+  num_rows <- function(
+    trait,
+    nr,
+    raw,
+    unit = NULL,
+    entity = NA_character_,
+    note = NA_character_,
+    cq = NULL
+  ) {
     if (is.null(nr) || !nrow(nr)) {
       return(FALSE)
     }
@@ -356,7 +396,9 @@ parse_description <- function(par_row) {
       }
       ok <- cat_rows(trait, paste(pieces[idx], collapse = ", "), raw, entity)
       if (ok) {
-        for (i in idx) if (!is.null(score(pieces[i], trait))) use(i)
+        for (i in idx) {
+          if (!is.null(score(pieces[i], trait))) use(i)
+        }
       }
       ok
     }
@@ -364,23 +406,43 @@ parse_description <- function(par_row) {
     # labelled runs: "base rounded, margin entire, apex pointed, tip c. 1 cm"
     cat_on_base <- function(ps, idx) {
       ps2 <- str_remove_all(ps, "(on |with )?one half [a-z]+|\\bat base\\b")
-      ok <- cat_rows("leaf_base_shape", paste(ps2, collapse = ", "), raw, "leaflet")
-      if (ok) for (i in idx) if (!is.null(score(pieces[i], "leaf_base_shape"))) use(i)
+      ok <- cat_rows(
+        "leaf_base_shape",
+        paste(ps2, collapse = ", "),
+        raw,
+        "leaflet"
+      )
+      if (ok) {
+        for (i in idx) {
+          if (!is.null(score(pieces[i], "leaf_base_shape"))) use(i)
+        }
+      }
     }
 
     if (org != "leaves" && str_detect(cl, "pairs of leaflets")) {
       emit(
         "leaf_compoundness",
-        tibble(cq = NA_character_, trait_value = "compound", trait_value_clean = "compound", value_type = "mode", unit = NA_character_),
+        tibble(
+          cq = NA_character_,
+          trait_value = "compound",
+          trait_value_clean = "compound",
+          value_type = "mode",
+          unit = NA_character_
+        ),
         raw
       )
     }
 
     if (org == "habit") {
       # "tree rarely more than 30 m tall": the qualifier belongs to the height
-      gf <- str_remove_all(pieces, "((very )?rarely )?(more than |to |reaching )?[\\d.\u2013()]+ ?m (tall|high).*$")
+      gf <- str_remove_all(
+        pieces,
+        "((very )?rarely )?(more than |to |reaching )?[\\d.\u2013()]+ ?m (tall|high).*$"
+      )
       if (cat_rows("plant_growth_form", paste(gf, collapse = ", "), raw)) {
-        for (i in all_idx) if (!is.null(score(gf[i], "plant_growth_form"))) use(i)
+        for (i in all_idx) {
+          if (!is.null(score(gf[i], "plant_growth_form"))) use(i)
+        }
       }
       for (i in which(str_detect(pl, "more than \\d+ m"))) {
         unmapped(org, "plant height (rarely more than)", pieces[i])
@@ -409,7 +471,12 @@ parse_description <- function(par_row) {
           v <- str_extract(d, num)
           num_rows(
             "plant_diameter_breast_height",
-            tibble(value = as.numeric(v), value_type = "maximum", cq = q, unit = "cm"),
+            tibble(
+              value = as.numeric(v),
+              value_type = "maximum",
+              cq = q,
+              unit = "cm"
+            ),
             raw,
             note = "Stem diameter as printed; height of measurement not stated."
           )
@@ -418,16 +485,22 @@ parse_description <- function(par_row) {
       }
       # "Medium-sized tree 30 m tall, very rarely to 50 m tall": the
       # unqualified height becomes the usual value
-      hrows <- keep(rows, \(r) r$trait[1] == "plant_height" & identical(r$trait_value_raw[1], raw))
+      hrows <- keep(rows, \(r) {
+        r$trait[1] == "plant_height" & identical(r$trait_value_raw[1], raw)
+      })
       if (length(hrows) > 1 && any(map_lgl(hrows, \(r) any(!is.na(r$cq))))) {
         rows <<- map(rows, \(r) {
-          if (r$trait[1] == "plant_height" && identical(r$trait_value_raw[1], raw)) {
+          if (
+            r$trait[1] == "plant_height" && identical(r$trait_value_raw[1], raw)
+          ) {
             r$cq <- coalesce(r$cq, "usually")
           }
           r
         })
       }
-      for (i in which(str_detect(pl, "^(small|medium|large|very|emergent|tree|shrub)") & !used)) {
+      for (i in which(
+        str_detect(pl, "^(small|medium|large|very|emergent|tree|shrub)") & !used
+      )) {
         # size words only ("Small to medium-sized tree")
         if (str_detect(pl[i], "\\btrees?\\b|treelet|shrub")) use(i)
       }
@@ -438,7 +511,9 @@ parse_description <- function(par_row) {
       b2 <- cat_on("root_system_type", all_idx)
       if (b1 || b2) {
         rest <- str_detect(pl, "\\d|short|steep|tall|small|spreading")
-        if (any(rest)) unmapped(org, "buttress height / shape", raw)
+        if (any(rest)) {
+          unmapped(org, "buttress height / shape", raw)
+        }
         used[] <- TRUE
       }
     }
@@ -458,10 +533,21 @@ parse_description <- function(par_row) {
 
     if (org == "leaves") {
       for (i in all_idx) {
-        if (str_detect(pl[i], "pairs|leaflets? [\\d(]|trifoliolate|pinnate|compound")) {
+        if (
+          str_detect(
+            pl[i],
+            "pairs|leaflets? [\\d(]|trifoliolate|pinnate|compound"
+          )
+        ) {
           emit(
             "leaf_compoundness",
-            tibble(cq = NA_character_, trait_value = "compound", trait_value_clean = "compound", value_type = "mode", unit = NA_character_),
+            tibble(
+              cq = NA_character_,
+              trait_value = "compound",
+              trait_value_clean = "compound",
+              value_type = "mode",
+              unit = NA_character_
+            ),
             raw
           )
           break
@@ -471,7 +557,13 @@ parse_description <- function(par_row) {
         q <- str_match(pl[i], flora_qual_re)[, 2]
         emit(
           "leaf_compoundness",
-          tibble(cq = q, trait_value = "simple", trait_value_clean = "simple", value_type = "mode", unit = NA_character_),
+          tibble(
+            cq = q,
+            trait_value = "simple",
+            trait_value_clean = "simple",
+            value_type = "mode",
+            unit = NA_character_
+          ),
           raw
         )
         rows[[length(rows) - 1]]$cq <<- "usually"
@@ -480,7 +572,11 @@ parse_description <- function(par_row) {
       cat_on("leaf_lamina_division", all_idx)
       cat_on("leaf_arrangement", which(str_detect(pl, "spiral|crowded")))
       if (!has_infra) {
-        cat_on("leaf_hairs_adult_leaves", which(str_detect(pl, hair_re)), "leaf")
+        cat_on(
+          "leaf_hairs_adult_leaves",
+          which(str_detect(pl, hair_re)),
+          "leaf"
+        )
       }
       for (i in all_idx) {
         l <- len_of(pieces[i], "long", "m|cm")
@@ -504,12 +600,21 @@ parse_description <- function(par_row) {
         if (
           is.na(lab[i]) &&
             !is.na(lab[i - 1]) &&
-            str_detect(pl[i], "^(or |and )?(entire|dentate|serrate|serrulate|toothed|crenate|rounded|cuneate|unequal)\\b")
+            str_detect(
+              pl[i],
+              "^(or |and )?(entire|dentate|serrate|serrulate|toothed|crenate|rounded|cuneate|unequal)\\b"
+            )
         ) {
           lab[i] <- lab[i - 1]
         }
       }
-      shape_i <- which(str_detect(pl, "elliptic|ovate|obovate|oblong|lanceolate|rhomboid|falcate|orbicular") & is.na(lab))
+      shape_i <- which(
+        str_detect(
+          pl,
+          "elliptic|ovate|obovate|oblong|lanceolate|rhomboid|falcate|orbicular"
+        ) &
+          is.na(lab)
+      )
       cat_on("leaf_shape", shape_i, "leaflet")
       dims <- NULL
       for (i in which(str_detect(pieces, "×"))) {
@@ -523,15 +628,32 @@ parse_description <- function(par_row) {
       if (!has_infra) {
         hi <- which(str_detect(pl, hair_re) & is.na(lab))
         surf <- case_when(
-          str_detect(pl[hi], "below|beneath|lower|under") ~ "leaflet abaxial surface",
+          str_detect(
+            pl[hi],
+            "below|beneath|lower|under"
+          ) ~ "leaflet abaxial surface",
           str_detect(pl[hi], "above|upper") ~ "leaflet adaxial surface",
           TRUE ~ "leaflet"
         )
-        for (s in unique(surf)) cat_on("leaf_hairs_adult_leaves", hi[surf == s], s)
+        for (s in unique(surf)) {
+          cat_on("leaf_hairs_adult_leaves", hi[surf == s], s)
+        }
       }
-      cat_on("leaf_surface_reflectivity", which(str_detect(pl, "shiny|glossy|dull")), "leaflet adaxial surface")
+      cat_on(
+        "leaf_surface_reflectivity",
+        which(str_detect(pl, "shiny|glossy|dull")),
+        "leaflet adaxial surface"
+      )
       gi <- which(str_detect(pl, "glaucous|white waxy|whitish (below|beneath)"))
-      cat_on("leaf_glaucousness", gi, if (any(str_detect(pl[gi], "below|beneath"))) "leaflet abaxial surface" else "leaflet")
+      cat_on(
+        "leaf_glaucousness",
+        gi,
+        if (any(str_detect(pl[gi], "below|beneath"))) {
+          "leaflet abaxial surface"
+        } else {
+          "leaflet"
+        }
+      )
       bi <- which(lab %in% "base")
       if (length(bi)) {
         cat_on_base(pieces[bi], bi)
@@ -551,30 +673,45 @@ parse_description <- function(par_row) {
         lab[i] <- cur
       }
       bi <- which(lab %in% "base")
-      if (length(bi)) cat_on_base(pieces[bi], bi)
+      if (length(bi)) {
+        cat_on_base(pieces[bi], bi)
+      }
       mi <- which(lab %in% "margin")
       cat_on("leaf_margin", mi, "leaflet")
       cat_on("leaf_margin_posture", mi, "leaflet")
       cat_on("leaf_apex_shape", which(lab %in% "apex"), "leaflet")
-      for (i in which(lab %in% "tip")) unmapped("tip", unmapped_char[["tip"]], pieces[i])
+      for (i in which(lab %in% "tip")) {
+        unmapped("tip", unmapped_char[["tip"]], pieces[i])
+      }
       used[lab %in% "tip"] <- TRUE
     }
 
     if (org == "petiole") {
       w <- str_extract(work, paste0(rng_re, "\\s?(mm|cm) (thick|wide)"))
       if (!is.na(w)) {
-        num_rows("petiole_width", flora_num_rows(flora_parse_range(str_remove(w, " (thick|wide)"))), raw)
+        num_rows(
+          "petiole_width",
+          flora_num_rows(flora_parse_range(str_remove(w, " (thick|wide)"))),
+          raw
+        )
       }
       l <- len_of(work)
       if (!is.null(l)) num_rows("petiole_length", l, raw)
     }
 
     if (org %in% c("inflorescence", "flowers")) {
-      ent_inf <- if (!is.na(sex)) paste(sex, "inflorescences") else NA_character_
+      ent_inf <- if (!is.na(sex)) {
+        paste(sex, "inflorescences")
+      } else {
+        NA_character_
+      }
       # "male thyrsoid, female racemose to spicate"
       sx <- str_match(pl, "^(male|female)\\b")[, 2]
       inf_i <- which(
-        str_detect(pl, "panicle|paniculate|raceme|racemose|spike|spicate|thyrs|axillary|terminal|inflorescence|lateral") &
+        str_detect(
+          pl,
+          "panicle|paniculate|raceme|racemose|spike|spicate|thyrs|axillary|terminal|inflorescence|lateral"
+        ) &
           !str_detect(pl, "\\bbuds?\\b")
       )
       for (s in unique(sx[inf_i])) {
@@ -585,11 +722,28 @@ parse_description <- function(par_row) {
       for (i in inf_i) {
         l <- len_of(pieces[i], "long", "cm")
         if (is.null(l)) {
-          l2 <- str_match(pieces[i], paste0("(", rng_re, ") cm long|\\(c\\. (", num, ") cm\\)"))
-          if (!is.na(l2[1, 1])) l <- flora_num_rows(flora_parse_range(paste(coalesce(l2[1, 2], paste("c.", l2[1, 3])), "cm")))
+          l2 <- str_match(
+            pieces[i],
+            paste0("(", rng_re, ") cm long|\\(c\\. (", num, ") cm\\)")
+          )
+          if (!is.na(l2[1, 1])) {
+            l <- flora_num_rows(flora_parse_range(paste(
+              coalesce(l2[1, 2], paste("c.", l2[1, 3])),
+              "cm"
+            )))
+          }
         }
         if (!is.null(l) && !str_detect(pl[i], "branches")) {
-          num_rows("inflorescence_length", l, raw, entity = if (is.na(sx[i])) ent_inf else paste(sx[i], "inflorescences"))
+          num_rows(
+            "inflorescence_length",
+            l,
+            raw,
+            entity = if (is.na(sx[i])) {
+              ent_inf
+            } else {
+              paste(sx[i], "inflorescences")
+            }
+          )
           use(i)
         }
       }
@@ -597,7 +751,16 @@ parse_description <- function(par_row) {
         for (i in setdiff(all_idx, inf_i)) {
           l <- len_of(pieces[i], "long", "cm")
           if (!is.null(l) && !str_detect(pl[i], "branches")) {
-            num_rows("inflorescence_length", l, raw, entity = if (is.na(sx[i])) ent_inf else paste(sx[i], "inflorescences"))
+            num_rows(
+              "inflorescence_length",
+              l,
+              raw,
+              entity = if (is.na(sx[i])) {
+                ent_inf
+              } else {
+                paste(sx[i], "inflorescences")
+              }
+            )
             use(i)
           }
         }
@@ -605,7 +768,10 @@ parse_description <- function(par_row) {
       if (org == "flowers") {
         # sex type and merism, unless only functional ("functionally unisexual")
         ok <- !str_detect(pl, "functionally|structurally")
-        cat_on("flower_structural_sex_type", which(ok & str_detect(pl, "sexual")))
+        cat_on(
+          "flower_structural_sex_type",
+          which(ok & str_detect(pl, "sexual"))
+        )
         cat_on("sex_type", which(str_detect(pl, "male and female")))
         for (i in which(str_detect(pl, "-merous"))) {
           m <- as.numeric(str_extract_all(pieces[i], "\\d")[[1]])
@@ -613,7 +779,11 @@ parse_description <- function(par_row) {
             "flower_perianth_merism",
             tibble(
               value = if (length(m) > 1) range(m) else m,
-              value_type = if (length(m) > 1) c("minimum", "maximum") else "mean",
+              value_type = if (length(m) > 1) {
+                c("minimum", "maximum")
+              } else {
+                "mean"
+              },
               cq = NA_character_,
               unit = "{count}"
             ),
@@ -624,23 +794,49 @@ parse_description <- function(par_row) {
         }
         col_i <- which(
           !str_detect(pl, "hair|tomentose|pubescent") &
-          (!str_detect(pl, "calyx") | str_detect(pl, "petals")) &
+            (!str_detect(pl, "calyx") | str_detect(pl, "petals")) &
             !(seq_along(pl) %in% inf_i)
         )
         col_text <- str_remove(pieces[col_i], "(?i).*with [a-z]+ calyx and ")
         if (length(col_i)) {
-          ok <- cat_rows("flower_colour", paste(col_text, collapse = ", "), raw, ent_sex)
-          if (ok) for (i in col_i) if (!is.null(score(str_remove(pieces[i], "(?i).*with [a-z]+ calyx and "), "flower_colour"))) use(i)
+          ok <- cat_rows(
+            "flower_colour",
+            paste(col_text, collapse = ", "),
+            raw,
+            ent_sex
+          )
+          if (ok) {
+            for (i in col_i) {
+              if (
+                !is.null(score(
+                  str_remove(pieces[i], "(?i).*with [a-z]+ calyx and "),
+                  "flower_colour"
+                ))
+              ) {
+                use(i)
+              }
+            }
+          }
         }
         for (i in all_idx) {
           l <- len_of(pieces[i], "long", "mm|cm")
-          if (!is.null(l) && str_detect(pl[i], "^(flowers? )?(\\(\\w+\\) )?(c\\. )?[\\d(]")) {
+          if (
+            !is.null(l) &&
+              str_detect(pl[i], "^(flowers? )?(\\(\\w+\\) )?(c\\. )?[\\d(]")
+          ) {
             num_rows("flower_length", l, raw, entity = ent_sex)
             use(i)
           }
-          st <- str_match(pieces[i], paste0("^stalk (", rng_re, " mm) long"))[, 2]
+          st <- str_match(pieces[i], paste0("^stalk (", rng_re, " mm) long"))[,
+            2
+          ]
           if (!is.na(st)) {
-            num_rows("pedicel_length", flora_num_rows(flora_parse_range(st)), raw, entity = ent_sex)
+            num_rows(
+              "pedicel_length",
+              flora_num_rows(flora_parse_range(st)),
+              raw,
+              entity = ent_sex
+            )
             use(i)
           }
         }
@@ -666,7 +862,13 @@ parse_description <- function(par_row) {
       if (str_detect(str_to_lower(work), "^sepals and petals free")) {
         emit(
           "flower_perianth_fusion_categorical",
-          tibble(cq = NA_character_, trait_value = "sepals_and_petals_free", trait_value_clean = "perianth_parts_unfused", value_type = "mode", unit = NA_character_),
+          tibble(
+            cq = NA_character_,
+            trait_value = "sepals_and_petals_free",
+            trait_value_clean = "perianth_parts_unfused",
+            value_type = "mode",
+            unit = NA_character_
+          ),
           raw
         )
         used[1] <- TRUE
@@ -689,7 +891,10 @@ parse_description <- function(par_row) {
       # "stamens 3 in male flowers and 6 in female flowers": female ones sterile
       p1 <- str_remove(pieces[1], " and \\d+ in female flowers.*$")
       e <- if (str_detect(p1, "in male flowers")) "male flowers" else ent_sex
-      sc <- str_match(p1, paste0("^stamens? (", num, ")(?:(?:–| or )(", num, "))?\\b"))
+      sc <- str_match(
+        p1,
+        paste0("^stamens? (", num, ")(?:(?:–| or )(", num, "))?\\b")
+      )
       if (!is.na(sc[1, 1]) && !identical(e, "female flowers")) {
         v <- as.numeric(na.omit(sc[1, 2:3]))
         rare <- str_match(work, "(rarely|occasionally) only (\\d+)")
@@ -700,7 +905,15 @@ parse_description <- function(par_row) {
           unit = "{count}"
         )
         if (!is.na(rare[1, 1])) {
-          nr <- bind_rows(nr, tibble(value = as.numeric(rare[1, 3]), value_type = "mean", cq = rare[1, 2], unit = "{count}"))
+          nr <- bind_rows(
+            nr,
+            tibble(
+              value = as.numeric(rare[1, 3]),
+              value_type = "mean",
+              cq = rare[1, 2],
+              unit = "{count}"
+            )
+          )
           used[str_detect(pl, "only \\d")] <- TRUE
         }
         num_rows("flower_fertile_stamens_count", nr, raw, entity = e)
@@ -741,7 +954,15 @@ parse_description <- function(par_row) {
             unit = "{count}"
           )
           if (!is.na(cc[1, 4])) {
-            nr <- bind_rows(nr, tibble(value = as.numeric(cc[1, 4]), value_type = "minimum", cq = "extreme_range", unit = "{count}"))
+            nr <- bind_rows(
+              nr,
+              tibble(
+                value = as.numeric(cc[1, 4]),
+                value_type = "minimum",
+                cq = "extreme_range",
+                unit = "{count}"
+              )
+            )
           }
           num_rows(
             "flower_structural_carpels_count",
@@ -755,7 +976,12 @@ parse_description <- function(par_row) {
         if (!is.na(ov[1, 1])) {
           num_rows(
             "flower_ovules_per_functional_carpel_count",
-            tibble(value = as.numeric(ov[1, 2]), value_type = "mean", cq = NA_character_, unit = "{count}"),
+            tibble(
+              value = as.numeric(ov[1, 2]),
+              value_type = "mean",
+              cq = NA_character_,
+              unit = "{count}"
+            ),
             raw
           )
           use(i)
@@ -771,7 +997,9 @@ parse_description <- function(par_row) {
       dry_i <- which(!str_detect(pl, "when dry|drying|dried"))
       cat_on("fruit_fleshiness", dry_i)
       cat_on("fruit_dehiscence", all_idx)
-      hi <- which(str_detect(pl, hair_re) & !str_detect(pl, "calyx|young|inside"))
+      hi <- which(
+        str_detect(pl, hair_re) & !str_detect(pl, "calyx|young|inside")
+      )
       cat_on("fruit_surface_hairs", hi, e)
       if (!immature) {
         # fresh colour only: "light yellow when fresh drying black" -> light
@@ -779,13 +1007,21 @@ parse_description <- function(par_row) {
         fresh <- pieces |>
           str_remove("\\s*\\b(drying|dried)\\b.*$")
         fresh[str_detect(pl, "on drying|when dry")] <- ""
-        ci <- which(!str_detect(pl, "hair|tomentose|calyx|inside|stigma|bloom|wax|\\bsap\\b|latex") & fresh != "")
+        ci <- which(
+          !str_detect(
+            pl,
+            "hair|tomentose|calyx|inside|stigma|bloom|wax|\\bsap\\b|latex"
+          ) &
+            fresh != ""
+        )
         ct <- paste(fresh[ci], collapse = ", ") |>
           str_remove_all("when (fresh|ripe)") |>
           str_replace("(?i).*\\bripen(ing|s)?( to)?\\s", "") |>
           str_replace("(?i).*\\band then\\s", "")
         if (length(ci) && cat_rows("fruit_colour", ct, raw)) {
-          for (i in ci) if (!is.null(score(fresh[i], "fruit_colour"))) use(i)
+          for (i in ci) {
+            if (!is.null(score(fresh[i], "fruit_colour"))) use(i)
+          }
         }
       }
       if (org == "fruits") {
@@ -858,7 +1094,12 @@ parse_description <- function(par_row) {
       sen_organ <- coalesce(detect_organ(sen), sen_organ)
       sex <- str_match(sen, "^[A-Z][a-z]+ \\((male|female)\\)")[, 2]
     }
-    if (str_detect(sen, "^(Inflorescences? and flowers?|Fruits?) unknown|unknown$")) {
+    if (
+      str_detect(
+        sen,
+        "^(Inflorescences? and flowers?|Fruits?) unknown|unknown$"
+      )
+    ) {
       next
     }
     clauses <- str_split(sen, ";\\s*")[[1]]
@@ -875,7 +1116,11 @@ parse_description <- function(par_row) {
       # a genus clause about named species ("germination in S. laevigata
       # ... epigeal") is not a genus value; those go in manual_rows.csv
       if (rank == "genus" && str_detect(cl, "\\b[A-Z]\\. [a-z]{3,}")) {
-        unmapped(coalesce(org, "description"), "statement about named species", cl)
+        unmapped(
+          coalesce(org, "description"),
+          "statement about named species",
+          cl
+        )
         next
       }
       if (is.na(org)) {
@@ -942,7 +1187,8 @@ pheno <- map_dfr(seq_len(nrow(eco)), \(i) {
 # no mapped trait applies, so each is kept whole as an unmapped record.
 sec_unm <- paras |>
   filter(
-    section %in% c("Ecology", "Distribution", "Uses", "Timber", "Infraspecific annotation")
+    section %in%
+      c("Ecology", "Distribution", "Uses", "Timber", "Infraspecific annotation")
   ) |>
   transmute(
     block,
@@ -986,7 +1232,11 @@ members <- described |>
 own_rows <- own |>
   mutate(
     partial = coalesce(partial, FALSE),
-    source_section = if_else(rank == "genus", "Genus description", "Description")
+    source_section = if_else(
+      rank == "genus",
+      "Genus description",
+      "Description"
+    )
   )
 manual_rows <- manual |>
   transmute(
@@ -1043,7 +1293,13 @@ except_rows <- manual_rows |>
         unit = NA_character_,
         trait_value_raw = r$trait_value_raw,
         entity_measured = r$entity_measured,
-        notes = paste0("Copied from the Burseraceae ", str_to_lower(r$source_section), " (all genera except ", excl, ")."),
+        notes = paste0(
+          "Copied from the Burseraceae ",
+          str_to_lower(r$source_section),
+          " (all genera except ",
+          excl,
+          ")."
+        ),
         pdf_page = r$pdf_page,
         printed_page = r$printed_page,
         rank_scored_from = "family",
@@ -1069,7 +1325,14 @@ rank_of_block <- bind_rows(
   distinct(block, .keep_all = TRUE)
 
 unmapped_rows <- bind_rows(
-  unm |> mutate(source_section = if_else(rank == "genus", "Genus description", "Description")),
+  unm |>
+    mutate(
+      source_section = if_else(
+        rank == "genus",
+        "Genus description",
+        "Description"
+      )
+    ),
   sec_unm
 ) |>
   transmute(
@@ -1118,9 +1381,14 @@ td <- bind_rows(
   flora_merge_duplicate_keys() |>
   flora_finalise(traits) |>
   # month ranges and other text ranges: a--b, like numeric ranges
-  mutate(across(c(trait_value_raw, notes), \(x) str_replace_all(x, "\\s?\u2013\\s?", "--"))) |>
+  mutate(across(c(trait_value_raw, notes), \(x) {
+    str_replace_all(x, "\\s?\u2013\\s?", "--")
+  })) |>
   arrange(
-    factor(taxon_rank, c("family", "genus", "species", "subspecies", "variety", "forma")),
+    factor(
+      taxon_rank,
+      c("family", "genus", "species", "subspecies", "variety", "forma")
+    ),
     taxon_name,
     is.na(trait),
     trait,
@@ -1135,7 +1403,10 @@ flora_unmapped_summary(td) |>
 flags <- paras |>
   filter(!rank %in% c("family", "genus")) |>
   distinct(block, rank) |>
-  left_join(td |> count(taxon_name, name = "n_rows"), by = c("block" = "taxon_name")) |>
+  left_join(
+    td |> count(taxon_name, name = "n_rows"),
+    by = c("block" = "taxon_name")
+  ) |>
   transmute(
     taxon_name = block,
     taxon_rank = rank,

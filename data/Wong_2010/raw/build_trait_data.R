@@ -125,8 +125,16 @@ score <- function(p, piece, trait_set, em, notes = NA_character_) {
   }
   rows |>
     pmap(\(cq, trait_value, trait_value_clean, trait) {
-      mk(p, trait, piece, trait_value, trait_value_clean, em = em, cq = cq,
-         notes = notes)
+      mk(
+        p,
+        trait,
+        piece,
+        trait_value,
+        trait_value_clean,
+        em = em,
+        cq = cq,
+        notes = notes
+      )
     }) |>
     bind_rows()
 }
@@ -167,9 +175,17 @@ height_rows <- function(p, piece) {
   flora_num_rows(r, "cm") |>
     rename(cq_range = cq) |>
     pmap(\(value, value_type, cq_range, unit) {
-      mk(p, "plant_height", piece, value, value, value_type, unit,
-         cq = coalesce(cq_range, cq),
-         notes = if (length(note)) paste(note, collapse = " ") else NA)
+      mk(
+        p,
+        "plant_height",
+        piece,
+        value,
+        value,
+        value_type,
+        unit,
+        cq = coalesce(cq_range, cq),
+        notes = if (length(note)) paste(note, collapse = " ") else NA
+      )
     }) |>
     bind_rows()
 }
@@ -203,16 +219,25 @@ plant_piece <- function(p, piece, nxt, prv = "") {
     )
   }
   if (str_detect(lw, "scrambling over")) {
-    out$climb <- mk(p, "plant_climbing_mechanism", piece, "scrambling",
-                    cq = cq)
+    out$climb <- mk(p, "plant_climbing_mechanism", piece, "scrambling", cq = cq)
   }
   if (str_detect(lw, "much branched")) {
-    out$br <- mk(p, "stem_branching_form", piece, "much_branched",
-                 "much-branched")
+    out$br <- mk(
+      p,
+      "stem_branching_form",
+      piece,
+      "much_branched",
+      "much-branched"
+    )
   }
   if (str_detect(lw, "sparsely branched|very little branched")) {
-    out$br <- mk(p, "stem_branching_form", piece, "sparsely_branched",
-                 "sparsely-branched")
+    out$br <- mk(
+      p,
+      "stem_branching_form",
+      piece,
+      "sparsely_branched",
+      "sparsely-branched"
+    )
   }
   out$h <- height_rows(p, piece)
   # "stems glabrous", "stems hairy", "stems short-hairy on ..."; cuprea
@@ -275,7 +300,10 @@ character_of <- function(piece) {
     str_detect(piece, "arista") ~ "arista length",
     str_detect(piece, "sporophyll|symmetry|tetragonous|cylindric") ~
       "strobilus and sporophyll form",
-    str_detect(piece, "lateral axis|lateral axes|fork|pseudopinnate|flabellate|dichotom|branch") ~
+    str_detect(
+      piece,
+      "lateral axis|lateral axes|fork|pseudopinnate|flabellate|dichotom|branch"
+    ) ~
       "branch system construction",
     str_detect(piece, "margin") ~ "upper margin form",
     str_detect(piece, "appressed|patent|ascending|inserted|recurved") ~
@@ -283,7 +311,10 @@ character_of <- function(piece) {
     str_detect(piece, "arranged|rows|spaced") ~ "arrangement",
     str_detect(piece, "ciliat|ciliol|ciliate") ~ "ciliate margin",
     str_detect(piece, "high|tall|long|thick|across|mm|cm") ~ "size",
-    str_detect(piece, "colour|tint|green|red|maroon|purple|coppery|iridescen|pink") ~
+    str_detect(
+      piece,
+      "colour|tint|green|red|maroon|purple|coppery|iridescen|pink"
+    ) ~
       "colour",
     str_detect(piece, "glabrous|hairy") ~ "hairs",
     .default = "other"
@@ -319,20 +350,32 @@ parse_description <- function(p) {
       lat <- str_match(cl, "([a-z-]+) lateral leaves")[, 2]
       med <- str_match(cl, "([a-z-]+) (?:ciliolate )?median leaves")[, 2]
       if (!is.na(lat) && !str_detect(lat, "into")) {
-        out[[length(out) + 1]] <- score(pc, lat, "leaf_shape",
-                                        "stem lateral leaves")
+        out[[length(out) + 1]] <- score(
+          pc,
+          lat,
+          "leaf_shape",
+          "stem lateral leaves"
+        )
       }
       if (!is.na(med) && !str_detect(med, "and")) {
-        out[[length(out) + 1]] <- score(pc, med, "leaf_shape",
-                                        "stem median leaves")
+        out[[length(out) + 1]] <- score(
+          pc,
+          med,
+          "leaf_shape",
+          "stem median leaves"
+        )
       }
       if (str_detect(cl, "monomorphic")) {
         pieces <- flora_split_pieces(cl, ",")
         for (pz in pieces[-1]) {
           # "with ciliate usually incurved auricles": "usually" qualifies
           # incurved, not the auricles.
-          r <- score(pc, str_remove(pz, "usually (?=incurved)"), leaf_traits,
-                     "basal stem leaves")
+          r <- score(
+            pc,
+            str_remove(pz, "usually (?=incurved)"),
+            leaf_traits,
+            "basal stem leaves"
+          )
           out[[length(out) + 1]] <- r %||%
             un(pc, pz, paste("basal stem leaves |", character_of(pz)))
         }
@@ -345,7 +388,11 @@ parse_description <- function(p) {
       next
     }
     # Keep the adjective run "slender, pale, tough rhizophores" in one piece.
-    pieces <- str_replace_all(cl, "slender, pale, tough", "slender\u00a7 pale\u00a7 tough") |>
+    pieces <- str_replace_all(
+      cl,
+      "slender, pale, tough",
+      "slender\u00a7 pale\u00a7 tough"
+    ) |>
       flora_split_pieces(",") |>
       str_replace_all("\u00a7", ",")
     for (k in seq_along(pieces)) {
@@ -355,7 +402,10 @@ parse_description <- function(p) {
         r <- plant_piece(pc, pz, c(pieces, "")[k + 1], c("", pieces)[k])
       } else if (str_detect(organ, "leaves")) {
         pz0 <- if (k == 1) {
-          str_remove(pz, "^(branch system lateral |axillary |median |all )?leaves( along (the )?main stem)? ?")
+          str_remove(
+            pz,
+            "^(branch system lateral |axillary |median |all )?leaves( along (the )?main stem)? ?"
+          )
         } else {
           pz
         }
@@ -368,17 +418,30 @@ parse_description <- function(p) {
           a <- flora_parse_range(str_remove(pz0, "about "))
           r <- flora_num_rows(a, "mm") |>
             pmap(\(value, value_type, cq, unit) {
-              mk(pc, "leaf_width", pz, value, value, value_type, unit,
-                 em = "axillary leaves (main stem)",
-                 notes = "Width 'across' of a near-orbicular axillary leaf scored as leaf_width (Wong_2010 question 6).")
+              mk(
+                pc,
+                "leaf_width",
+                pz,
+                value,
+                value,
+                value_type,
+                unit,
+                em = "axillary leaves (main stem)",
+                notes = "Width 'across' of a near-orbicular axillary leaf scored as leaf_width (Wong_2010 question 6)."
+              )
             }) |>
             bind_rows()
         } else if (
           str_detect(pz, "below|surfaces below") &&
             str_detect(pz, "green|silvery")
         ) {
-          r <- score(pc, pz0, "leaf_surface_colour", em,
-                     "Lower (ventral) surface (Wong_2010 question 5).")
+          r <- score(
+            pc,
+            pz0,
+            "leaf_surface_colour",
+            em,
+            "Lower (ventral) surface (Wong_2010 question 5)."
+          )
         } else if (!str_detect(pz, "drying|iridescence|inserted")) {
           # Trailing "with ... distended upper margin" or "with arista ..."
           # carries its own commonness words ("arista often 2/3"); score
@@ -403,8 +466,13 @@ parse_description <- function(p) {
           }
         }
       } else if (organ == "branch systems" && str_detect(pz, "green|silvery")) {
-        r <- score(pc, pz, "leaf_surface_colour", "leafy branch systems",
-                   "Lower (ventral) side of the leafy branch systems (Wong_2010 question 5).")
+        r <- score(
+          pc,
+          pz,
+          "leaf_surface_colour",
+          "leafy branch systems",
+          "Lower (ventral) side of the leafy branch systems (Wong_2010 question 5)."
+        )
       }
       out[[length(out) + 1]] <- if (!is.null(r) && nrow(r)) {
         r
@@ -416,25 +484,39 @@ parse_description <- function(p) {
   bind_rows(out)
 }
 
-desc <- paras |> filter(section == "Description", rank %in% c("species", "variety"))
+desc <- paras |>
+  filter(section == "Description", rank %in% c("species", "variety"))
 # Two varieties give only a differential sentence; handled by hand below.
 differential <- c(
   "Selaginella roxburghii var. strigosa",
   "Selaginella selangorensis var. ciliata"
 )
 desc_parsed <- desc |> filter(!block %in% differential)
-own <- map(seq_len(nrow(desc_parsed)), \(i) parse_description(desc_parsed[i, ])) |>
+own <- map(seq_len(nrow(desc_parsed)), \(i) {
+  parse_description(desc_parsed[i, ])
+}) |>
   bind_rows()
 
 d_str <- desc |> filter(block == differential[1])
 d_cil <- desc |> filter(block == differential[2])
 own <- bind_rows(
   own,
-  mk(d_str, "leaf_hairs_adult_leaves", d_str$text, "short-hairy", "hairy",
-     em = "lateral leaves",
-     notes = "Upper surface. Differential description; other values of the typical variety not inherited (Wong_2010 question 7)."),
-  mk(d_cil, "stem_growth_habit", d_cil$text, "stoloniferous",
-     notes = "Differential description; other values of the typical variety not inherited (Wong_2010 question 7)."),
+  mk(
+    d_str,
+    "leaf_hairs_adult_leaves",
+    d_str$text,
+    "short-hairy",
+    "hairy",
+    em = "lateral leaves",
+    notes = "Upper surface. Differential description; other values of the typical variety not inherited (Wong_2010 question 7)."
+  ),
+  mk(
+    d_cil,
+    "stem_growth_habit",
+    d_cil$text,
+    "stoloniferous",
+    notes = "Differential description; other values of the typical variety not inherited (Wong_2010 question 7)."
+  ),
   un(d_cil, "basally ciliate lateral leaves", "lateral leaves | ciliate margin")
 )
 
@@ -443,20 +525,38 @@ own <- bind_rows(
 gp <- paras |> filter(block == "Selaginella", section == "Description")
 gp_tax <- paras |> filter(block == "Selaginella", section == "Taxonomy")
 genus_scored <- bind_rows(
-  mk(gp, "woodiness", "Plants herbaceous, ... with only primary growth (no vascular cambium)",
-     "herbaceous"),
-  mk(gp, "leaf_type", "Leaves scale-like, microphyllous", "scale-like", "scale",
-     notes = "Microphylls described as scale-like (Wong_2010 question 4)."),
+  mk(
+    gp,
+    "woodiness",
+    "Plants herbaceous, ... with only primary growth (no vascular cambium)",
+    "herbaceous"
+  ),
+  mk(
+    gp,
+    "leaf_type",
+    "Leaves scale-like, microphyllous",
+    "scale-like",
+    "scale",
+    notes = "Microphylls described as scale-like (Wong_2010 question 4)."
+  ),
   mk(gp, "leaf_compoundness", "simple (undivided)", "simple"),
-  mk(gp, "plant_growth_substrate",
-     "creeping to (sub) erect terrestrial plants several centimetres high, epiphytes and scrambling-climbing forms",
-     "terrestrial epiphytes", "terrestrial epiphyte",
-     notes = "Genus worldwide; no Peninsular Malaysian species is described as an epiphyte."),
+  mk(
+    gp,
+    "plant_growth_substrate",
+    "creeping to (sub) erect terrestrial plants several centimetres high, epiphytes and scrambling-climbing forms",
+    "terrestrial epiphytes",
+    "terrestrial epiphyte",
+    notes = "Genus worldwide; no Peninsular Malaysian species is described as an epiphyte."
+  ),
   at_page(gp_tax, "Among the extant Lycopsida") |>
-    mk("plant_growth_form",
-       "Among the extant Lycopsida, the Selaginellaceae are distinguished from the Lycopodiaceae by ligulate microphylls and the heterosporous condition",
-       "Lycopsida", "lycophyte", section = "Taxonomy",
-       notes = "Growth form from the taxonomic placement in the Taxonomy paragraph (Wong_2010 question 1).")
+    mk(
+      "plant_growth_form",
+      "Among the extant Lycopsida, the Selaginellaceae are distinguished from the Lycopodiaceae by ligulate microphylls and the heterosporous condition",
+      "Lycopsida",
+      "lycophyte",
+      section = "Taxonomy",
+      notes = "Growth form from the taxonomic placement in the Taxonomy paragraph (Wong_2010 question 1)."
+    )
 )
 genus_desc_unmapped <- flora_split_sentences(flora_norm(gp$text)) |>
   map(\(s) flora_split_pieces(s, ";")) |>
@@ -468,18 +568,31 @@ genus_desc_unmapped <- flora_split_sentences(flora_norm(gp$text)) |>
 
 sec_paras <- paras |>
   filter(
-    section %in% c("Distribution", "Ecology", "Uses", "Taxonomy", "Notes",
-                   "Conservation status", "Chromosome numbers"),
+    section %in%
+      c(
+        "Distribution",
+        "Ecology",
+        "Uses",
+        "Taxonomy",
+        "Notes",
+        "Conservation status",
+        "Chromosome numbers"
+      ),
     rank %in% c("genus", "species", "variety")
   )
 sec_unmapped <- map(seq_len(nrow(sec_paras)), \(i) {
-    p <- sec_paras[i, ]
-    flora_split_sentences(flora_norm(p$text)) |>
-      map(\(s) un(at_page(p, s), s,
-                  paste("section | text |", str_to_lower(p$section)),
-                  section = p$section)) |>
-      bind_rows()
-  }) |>
+  p <- sec_paras[i, ]
+  flora_split_sentences(flora_norm(p$text)) |>
+    map(\(s) {
+      un(
+        at_page(p, s),
+        s,
+        paste("section | text |", str_to_lower(p$section)),
+        section = p$section
+      )
+    }) |>
+    bind_rows()
+}) |>
   bind_rows()
 
 # Manual rows from reviewed Ecology / Notes paragraphs (same columns as
@@ -500,7 +613,9 @@ copied <- flora_copy_down(
   members = members
 )
 rejected <- attr(copied, "rejected")
-if (nrow(rejected)) print(rejected)
+if (nrow(rejected)) {
+  print(rejected)
+}
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
@@ -511,8 +626,11 @@ out <- bind_rows(
 ) |>
   transmute(
     taxon_name = block,
-    taxon_rank = if_else(block == "Selaginella", "genus",
-                         taxa$rank[match(block, taxa$block)]),
+    taxon_rank = if_else(
+      block == "Selaginella",
+      "genus",
+      taxa$rank[match(block, taxa$block)]
+    ),
     rank_scored_from,
     commonness_qualifier = cq,
     population_region = "Peninsular Malaysia",

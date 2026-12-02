@@ -22,7 +22,9 @@ pg <- list(
 
 h <- flora_hand(tx, pg)
 # Keep this file's short argument names: rank = rank scored from, p defaults to sp1.
-fix <- function(f) function(..., rank = "", p = "sp1") f(..., rank_from = rank, p = p)
+fix <- function(f) {
+  function(..., rank = "", p = "sp1") f(..., rank_from = rank, p = p)
+}
 row <- fix(h$row)
 un <- fix(h$un)
 tri <- fix(h$tri)
@@ -662,7 +664,11 @@ d <- bind_rows(
     "bract | shape, keel, hairs, margin",
     p = "sp1"
   ),
-  un("buds light green to green, globular", "bud | colour and shape", p = "sp1"),
+  un(
+    "buds light green to green, globular",
+    "bud | colour and shape",
+    p = "sp1"
+  ),
   un(
     "sepals deltoid, ... c. 1 mm, unequal, outside minutely pubescent, inside keeled, glabrous, margin ciliate",
     "sepal | shape, width, inequality, hairs, keel, margin",
@@ -739,7 +745,11 @@ d <- bind_rows(
 
 stopifnot(all(d$trait[d$trait != ""] %in% names(traits)))
 write_csv(d, "data/Yao_2010/raw/trait_data.csv", na = "")
-write_csv(flora_unmapped_summary(d), "data/Yao_2010/raw/unmapped_terms.csv", na = "")
+write_csv(
+  flora_unmapped_summary(d),
+  "data/Yao_2010/raw/unmapped_terms.csv",
+  na = ""
+)
 
 tibble(
   taxon_name = tx,

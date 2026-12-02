@@ -100,8 +100,12 @@ flora_hand <- function(taxon, pages, rank = "species") {
   ext <- function(trait, raw, a = NA, b, c, d = NA, unit, ...) {
     bind_rows(
       rng(trait, raw, b, c, unit, q = "usually", ...),
-      if (!is.na(a)) row(trait, raw, a, a, "minimum", unit, "extreme_range", ...),
-      if (!is.na(d)) row(trait, raw, d, d, "maximum", unit, "extreme_range", ...)
+      if (!is.na(a)) {
+        row(trait, raw, a, a, "minimum", unit, "extreme_range", ...)
+      },
+      if (!is.na(d)) {
+        row(trait, raw, d, d, "maximum", unit, "extreme_range", ...)
+      }
     )
   }
   list(row = row, un = un, tri = tri, rng = rng, ext = ext)

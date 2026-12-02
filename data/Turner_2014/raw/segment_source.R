@@ -15,18 +15,42 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Annonaceae.pdf"
 genera <- c(
-  "Alphonsea", "Anaxagorea", "Cananga", "Cyathocalyx", "Dasymaschalon",
-  "Disepalum", "Drepananthus", "Goniothalamus", "Hubera", "Maasia",
-  "Marsypopetalum", "Meiogyne", "Mezzettia", "Miliusa", "Mitrephora",
-  "Monocarpia", "Monoon", "Neo-uvaria", "Orophea", "Phaeanthus",
-  "Polyalthia", "Popowia", "Pseuduvaria", "Sageraea", "Stelechocarpus",
-  "Trivalvaria", "Xylopia"
+  "Alphonsea",
+  "Anaxagorea",
+  "Cananga",
+  "Cyathocalyx",
+  "Dasymaschalon",
+  "Disepalum",
+  "Drepananthus",
+  "Goniothalamus",
+  "Hubera",
+  "Maasia",
+  "Marsypopetalum",
+  "Meiogyne",
+  "Mezzettia",
+  "Miliusa",
+  "Mitrephora",
+  "Monocarpia",
+  "Monoon",
+  "Neo-uvaria",
+  "Orophea",
+  "Phaeanthus",
+  "Polyalthia",
+  "Popowia",
+  "Pseuduvaria",
+  "Sageraea",
+  "Stelechocarpus",
+  "Trivalvaria",
+  "Xylopia"
 )
 gen_re <- paste(genera, collapse = "|")
 # the one species of its genus in Sabah and Sarawak: heading unnumbered
 sole_species <- c(
-  "Cananga odorata", "Cyathocalyx magnifructus", "Marsypopetalum pallidum",
-  "Miliusa macropoda", "Trivalvaria macrophylla"
+  "Cananga odorata",
+  "Cyathocalyx magnifructus",
+  "Marsypopetalum pallidum",
+  "Miliusa macropoda",
+  "Trivalvaria macrophylla"
 )
 
 lines <- flora_read_pdf_lines(
@@ -43,9 +67,13 @@ lines <- flora_read_pdf_lines(
   mutate(
     # author block and the footnote to it (p. 1)
     drop = drop |
-      (pdf_page == 12 & !str_detect(t, "^ANNONACEAE$") &
+      (pdf_page == 12 &
+        !str_detect(t, "^ANNONACEAE$") &
         line < min(line[str_detect(t, "^Juss\\., Gen\\. Pl\\.")])) |
-      str_detect(t, "^Current address: 103, Waller|^Hathorn Road, University|^1$")
+      str_detect(
+        t,
+        "^Current address: 103, Waller|^Hathorn Road, University|^1$"
+      )
   )
 
 headers <- list(
@@ -69,8 +97,12 @@ headers <- list(
     name = "species",
     re = paste0(
       # authorities may start "van der Heijden", "van Heusden"
-      "^\\d{1,3}\\. (", gen_re, ") [a-z-]+ (\\(|[A-Z]|van )|",
-      "^(", paste(sole_species, collapse = "|"), ") (\\(|[A-Z])"
+      "^\\d{1,3}\\. (",
+      gen_re,
+      ") [a-z-]+ (\\(|[A-Z]|van )|",
+      "^(",
+      paste(sole_species, collapse = "|"),
+      ") (\\(|[A-Z])"
     ),
     rank = "species",
     block = \(x, sp) str_extract(x, paste0("(", gen_re, ") [a-z-]+")),

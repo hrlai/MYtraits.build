@@ -16,9 +16,33 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_source.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_segment.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Moraceae.pdf"
-genera <- c("Antiaris", "Artocarpus", "Ficus", "Parartocarpus", "Prainea", "Streblus")
+genera <- c(
+  "Antiaris",
+  "Artocarpus",
+  "Ficus",
+  "Parartocarpus",
+  "Prainea",
+  "Streblus"
+)
 gen_re <- paste(genera, collapse = "|")
-plate_pages <- c(12, 19, 21, 32, 35, 91, 93, 97, 101, 105, 129, 141, 148, 150, 154, 158)
+plate_pages <- c(
+  12,
+  19,
+  21,
+  32,
+  35,
+  91,
+  93,
+  97,
+  101,
+  105,
+  129,
+  141,
+  148,
+  150,
+  154,
+  158
+)
 
 lines <- flora_read_pdf_lines(
   pdf_file,
@@ -63,9 +87,14 @@ headers <- list(
     rank = "genus",
     block = \(x, sp) str_to_title(str_extract(x, "[A-Z]{5,}"))
   ),
-  list(name = "key", re = "^(Key|Forest key) to ", rank = "key", block = \(x, sp) {
-    paste("KEY", x, sp)
-  }),
+  list(
+    name = "key",
+    re = "^(Key|Forest key) to ",
+    rank = "key",
+    block = \(x, sp) {
+      paste("KEY", x, sp)
+    }
+  ),
   # Artocarpus sp. 'A' (pdf 38) is not scored
   list(
     name = "incomplete",
@@ -82,7 +111,11 @@ headers <- list(
   list(
     name = "species",
     # numbered, or Antiaris toxicaria, the one species of its genus
-    re = paste0("^(\\d{1,2}\\. (", gen_re, ") [a-z-]+ [A-Z(]|Antiaris toxicaria Lesch\\.)"),
+    re = paste0(
+      "^(\\d{1,2}\\. (",
+      gen_re,
+      ") [a-z-]+ [A-Z(]|Antiaris toxicaria Lesch\\.)"
+    ),
     rank = "species",
     block = \(x, sp) str_extract(x, paste0("(", gen_re, ") [a-z-]+")),
     sets_species = TRUE
@@ -115,8 +148,10 @@ paras <- flora_segment(
       if_else(is.na(l$hdr) | l$hdr == "infra", NA_character_, l$t),
       direction = "down"
     )
-    l$hdr %in% "infra" &
-      (l$indent < 3 | !str_detect(coalesce(last_hdr, ""), "^Key to (varieties|subspecies)"))
+    l$hdr %in%
+      "infra" &
+      (l$indent < 3 |
+        !str_detect(coalesce(last_hdr, ""), "^Key to (varieties|subspecies)"))
   },
   post_blocks = \(l) {
     # As in data/Kochummen_1995: inside an annotation block, lines indented at
@@ -139,7 +174,11 @@ paras <- flora_segment(
         }
         next
       }
-      if (!resume && l$indent[i] == 0 && str_detect(l$t[i], "^(Distribution|Ecology|Uses?|Notes)\\. ")) {
+      if (
+        !resume &&
+          l$indent[i] == 0 &&
+          str_detect(l$t[i], "^(Distribution|Ecology|Uses?|Notes)\\. ")
+      ) {
         resume <- TRUE
       }
       if (head_ind < 0) {

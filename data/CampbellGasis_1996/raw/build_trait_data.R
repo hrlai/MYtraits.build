@@ -67,7 +67,13 @@ family <- bind_rows(
 # ---- Scyphostegia (genus description) ---------------------------------------
 g <- mk("Scyphostegia", "genus", "genus", sec = "Genus description")
 genus <- bind_rows(
-  g$row("sex_type", "Dioecious shrubs or trees", "dioecious", "dioecious", p = "p375"),
+  g$row(
+    "sex_type",
+    "Dioecious shrubs or trees",
+    "dioecious",
+    "dioecious",
+    p = "p375"
+  ),
   g$row(
     "plant_growth_form",
     "Dioecious shrubs or trees",
@@ -133,7 +139,11 @@ genus <- bind_rows(
     "flower | anthesis sequence",
     p = "p375"
   ),
-  g$un("pedicel flattened, persistent", "pedicel | shape, persistence", p = "p375"),
+  g$un(
+    "pedicel flattened, persistent",
+    "pedicel | shape, persistence",
+    p = "p375"
+  ),
   g$row(
     "flower_perianth_parts_count",
     "perianth 6-lobed (3 outer and 3 inner tepals)",
@@ -199,7 +209,12 @@ genus <- bind_rows(
     em = "male flower",
     p = "p375"
   ),
-  g$un("anthers 4-locular", "anther | locule number", em = "male flower", p = "p375"),
+  g$un(
+    "anthers 4-locular",
+    "anther | locule number",
+    em = "male flower",
+    p = "p375"
+  ),
   g$row(
     "flower_anther_orientation",
     "anthers 4-locular, extrorse, dehiscing lengthwise",
@@ -323,7 +338,15 @@ sp <- bind_rows(
     "shrub tree",
     p = "p376"
   ),
-  s$row("plant_height", "Shrub or tree to 20 m tall", "20", "20", "maximum", "m", p = "p376"),
+  s$row(
+    "plant_height",
+    "Shrub or tree to 20 m tall",
+    "20",
+    "20",
+    "maximum",
+    "m",
+    p = "p376"
+  ),
   s$row(
     "plant_diameter_breast_height",
     "Shrub or tree to 20 m tall, 40 cm diameter",
@@ -334,7 +357,11 @@ sp <- bind_rows(
     p = "p376",
     notes = "'to' read as governing both height and diameter; height of measurement not stated."
   ),
-  s$un("low branching; crown spreading", "stem, crown | branching height, crown shape", p = "p376"),
+  s$un(
+    "low branching; crown spreading",
+    "stem, crown | branching height, crown shape",
+    p = "p376"
+  ),
   s$row(
     "bark_colour",
     "Bark dark green to dark brown or blackish, smooth, thin",
@@ -382,9 +409,31 @@ sp <- bind_rows(
     p = "p376",
     notes = "'obovate-oblong' has no level and is kept unmapped."
   ),
-  s$un("obovate-oblong", "leaf | shape 'obovate-oblong' (no level)", p = "p376"),
-  rng_x(s, "leaf_length", "7--18(--24) x 2.5--6.8 (--8.5) cm", "7", "18", "24", "cm", p = "p376"),
-  rng_x(s, "leaf_width", "7--18(--24) x 2.5--6.8 (--8.5) cm", "2.5", "6.8", "8.5", "cm", p = "p376"),
+  s$un(
+    "obovate-oblong",
+    "leaf | shape 'obovate-oblong' (no level)",
+    p = "p376"
+  ),
+  rng_x(
+    s,
+    "leaf_length",
+    "7--18(--24) x 2.5--6.8 (--8.5) cm",
+    "7",
+    "18",
+    "24",
+    "cm",
+    p = "p376"
+  ),
+  rng_x(
+    s,
+    "leaf_width",
+    "7--18(--24) x 2.5--6.8 (--8.5) cm",
+    "2.5",
+    "6.8",
+    "8.5",
+    "cm",
+    p = "p376"
+  ),
   s$row(
     "leaf_base_shape",
     "base rounded, often decurrent down the petiole",
@@ -422,7 +471,16 @@ sp <- bind_rows(
     "veins | number, angle, looping, relief; intercostal veins pattern (hedged)",
     p = "p376"
   ),
-  rng_x(s, "petiole_length", "petioles 2--5(--6) mm long", "2", "5", "6", "mm", p = "p376"),
+  rng_x(
+    s,
+    "petiole_length",
+    "petioles 2--5(--6) mm long",
+    "2",
+    "5",
+    "6",
+    "mm",
+    p = "p376"
+  ),
   s$row(
     "petiole_width",
     "petioles 2--5(--6) mm long, 1(--3) mm thick",
@@ -482,7 +540,12 @@ sp <- bind_rows(
     p = "p376",
     notes = "Each tubular bract subtends a single flower (genus description)."
   ),
-  s$un("bracts ... 2--3 mm wide", "bract | width (candidate)", em = "male flower", p = "p376"),
+  s$un(
+    "bracts ... 2--3 mm wide",
+    "bract | width (candidate)",
+    em = "male flower",
+    p = "p376"
+  ),
   s$rng(
     "pedicel_length",
     "pedicels 4--6 mm long, c. 1 mm thick",
@@ -492,7 +555,12 @@ sp <- bind_rows(
     em = "male flower",
     p = "p376"
   ),
-  s$un("pedicels ... c. 1 mm thick", "pedicel | thickness", em = "male flower", p = "p376"),
+  s$un(
+    "pedicels ... c. 1 mm thick",
+    "pedicel | thickness",
+    em = "male flower",
+    p = "p376"
+  ),
   # Female inflorescence
   s$rng(
     "inflorescence_length",
@@ -529,7 +597,12 @@ sp <- bind_rows(
     p = "p376",
     notes = "Each tubular bract subtends a single flower (genus description). First dimension read as length."
   ),
-  s$un("bracts 1--4 x 2--3 mm", "bract | width (candidate)", em = "female flower", p = "p376"),
+  s$un(
+    "bracts 1--4 x 2--3 mm",
+    "bract | width (candidate)",
+    em = "female flower",
+    p = "p376"
+  ),
   s$un(
     "pedicels shorter than in the males",
     "pedicel | length relative to male",
@@ -593,9 +666,30 @@ sp <- bind_rows(
     em = "female flower",
     p = "p376"
   ),
-  s$un("ovary c. 4 mm", "ovary | size (dimension not stated)", em = "female flower", p = "p376"),
-  s$row("fruit_length", "Fruits c. 18 x 15 mm", "18", "18", "mean", "mm", p = "p376"),
-  s$row("fruit_width", "Fruits c. 18 x 15 mm", "15", "15", "mean", "mm", p = "p376"),
+  s$un(
+    "ovary c. 4 mm",
+    "ovary | size (dimension not stated)",
+    em = "female flower",
+    p = "p376"
+  ),
+  s$row(
+    "fruit_length",
+    "Fruits c. 18 x 15 mm",
+    "18",
+    "18",
+    "mean",
+    "mm",
+    p = "p376"
+  ),
+  s$row(
+    "fruit_width",
+    "Fruits c. 18 x 15 mm",
+    "15",
+    "15",
+    "mean",
+    "mm",
+    p = "p376"
+  ),
   s$rng("seed_length", "Seeds 5--6 x 0.8--1 mm", "5", "6", "mm", p = "p376"),
   s$rng("seed_width", "Seeds 5--6 x 0.8--1 mm", "0.8", "1", "mm", p = "p376"),
   s$un("funicle c. 3 mm long", "funicle | length", p = "p376"),
@@ -667,7 +761,10 @@ copied <- genus |>
   mutate(
     taxon_name = "Scyphostegia borneensis",
     taxon_rank = "species",
-    notes = str_squish(paste("Copied from the Scyphostegia description.", notes))
+    notes = str_squish(paste(
+      "Copied from the Scyphostegia description.",
+      notes
+    ))
   )
 
 stopifnot(
@@ -692,10 +789,10 @@ write_csv(
 
 n_rows <- count(d, taxon_name)
 tribble(
-  ~taxon_name, ~taxon_rank, ~status, ~flag,
-  "Scyphostegiaceae", "family", "accepted", "Monogeneric family: no family description (TFSS guide); family statement and Taxonomy kept unmapped.",
-  "Scyphostegia", "genus", "accepted", "Monotypic genus; its description is copied down to the species.",
-  "Scyphostegia borneensis", "species", "accepted", "Endemic to Borneo; also known in Kalimantan."
+  ~taxon_name               , ~taxon_rank , ~status    , ~flag                                                                                                  ,
+  "Scyphostegiaceae"        , "family"    , "accepted" , "Monogeneric family: no family description (TFSS guide); family statement and Taxonomy kept unmapped." ,
+  "Scyphostegia"            , "genus"     , "accepted" , "Monotypic genus; its description is copied down to the species."                                      ,
+  "Scyphostegia borneensis" , "species"   , "accepted" , "Endemic to Borneo; also known in Kalimantan."
 ) |>
   left_join(n_rows, by = "taxon_name") |>
   mutate(n_rows = coalesce(n, 0L), .before = flag) |>

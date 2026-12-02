@@ -1,0 +1,110 @@
+name: Bump traits.build and austraits
+
+# Moves traits.build and austraits to their latest commits, rebuilds the
+# database before and after, and opens (or updates) a PR with uvr.lock and the
+# waldo::compare() of the two builds. Only uvr.lock is committed; the built
+# databases stay on the runner.
+#
+# GitHub cron has no "every 14 days", so this runs on the 1st and 15th of each
+# month. taxonAlign is not bumped here: a bump needs the taxonomy rebuild in
+# inst/notes/taxonomy/README.md.
+#
+# Needs Settings > Actions > General > "Allow GitHub Actions to create and
+# approve pull requests". PRs opened with GITHUB_TOKEN do not trigger other
+# workflows, so check-pr.yml does not run on them; this workflow builds instead.
+on:
+  schedule:
+    - cron: "17 3 1,15 * *"
+  workflow_dispatch:
+
+concurrency:
+  group: bump-deps
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      BRANCH: deps/bump-traits-build
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Cache R and packages
+        uses: actions/cache@v4
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
+      - name: Install R, uvr and packages
+        run: bash .github/agent-setup.sh
+      - name: Build with the current lockfile
+        run: |
+          uvr run build.R
+          cp export/data/curr/MYtraits.rds "$RUNNER_TEMP/old.rds"
+      - name: Bump traits.build and austraits
+        id: lock
+        run: |
+          uvr lock -P traits.build -P austraits
+          if git diff --quiet -- uvr.lock; then
+            echo "uvr.lock unchanged; nothing to do."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build with the new lockfile
+        if: steps.lock.outputs.changed == 'true'
+        # A failed build still opens the PR, with the log, so a breaking
+        # release (such as traits.build 3.0.0) is reported, not hidden.
+        run: |
+          if {
+            UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps &&
+              uvr run build.R
+          } > "$RUNNER_TEMP/build.log" 2>&1; then
+            uvr run .github/scripts/compare_databases.R -- \
+              "$RUNNER_TEMP/old.rds" export/data/curr/MYtraits.rds \
+              "$RUNNER_TEMP/compare.md"
+          else
+            cat "$RUNNER_TEMP/build.log"
+            {
+              echo "**The build failed with the new lockfile.** Last 60 lines:"
+              echo
+              echo '```text'
+              tail -n 60 "$RUNNER_TEMP/build.log"
+              echo '```'
+            } > "$RUNNER_TEMP/compare.md"
+          fi
+      - name: Open or update PR
+        if: steps.lock.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "Automated bump of \`traits.build\` and \`austraits\` (\`uvr lock -P traits.build -P austraits\`)."
+            echo
+            echo "## Lockfile changes"
+            echo
+            echo '```diff'
+            git diff -U2 -- uvr.lock | grep -E '^[-+ ](name|version|checksum) = ' || true
+            echo '```'
+            echo
+            echo "## Database changes"
+            echo
+            cat "$RUNNER_TEMP/compare.md"
+          } > "$RUNNER_TEMP/body.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add uvr.lock
+          git commit -m "Bump traits.build and austraits"
+          git push --force origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head "$BRANCH" \
+              --title "Bump traits.build and austraits" \
+              --body-file "$RUNNER_TEMP/body.md"
+          fi

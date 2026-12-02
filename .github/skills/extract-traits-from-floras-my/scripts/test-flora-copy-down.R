@@ -1,19 +1,37 @@
 # Run from the repository root: uvr run .github/skills/extract-traits-from-floras-my/scripts/test-flora-copy-down.R
 # flora_copy_down() keeps entity_measured (male / female) values apart.
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
-h <- tibble(block = "G", rank = "genus", value_type = "mode", cq = NA_character_,
-  trait = "inflorescence_position", trait_value = c("axillary", "terminal"),
-  trait_value_clean = c("axillary", "terminal"), trait_value_raw = trait_value,
+h <- tibble(
+  block = "G",
+  rank = "genus",
+  value_type = "mode",
+  cq = NA_character_,
+  trait = "inflorescence_position",
+  trait_value = c("axillary", "terminal"),
+  trait_value_clean = c("axillary", "terminal"),
+  trait_value_raw = trait_value,
   entity_measured = c("male inflorescence", "female inflorescence"),
-  pdf_page = 1, printed_page = 1)
-own <- tibble(block = c("s1", "s2"), trait = "inflorescence_position",
-  trait_value_clean = "axillary", entity_measured = "male inflorescence")
+  pdf_page = 1,
+  printed_page = 1
+)
+own <- tibble(
+  block = c("s1", "s2"),
+  trait = "inflorescence_position",
+  trait_value_clean = "axillary",
+  entity_measured = "male inflorescence"
+)
 mem <- tibble(block = c("s1", "s2", "s3"), genus = "G", group = NA)
 out <- flora_copy_down(h, own, mem)
 stopifnot(
   nrow(out) == 4,
-  all(out$trait_value_clean[out$entity_measured == "male inflorescence"] == "axillary"),
-  all(out$trait_value_clean[out$entity_measured == "female inflorescence"] == "terminal"),
+  all(
+    out$trait_value_clean[out$entity_measured == "male inflorescence"] ==
+      "axillary"
+  ),
+  all(
+    out$trait_value_clean[out$entity_measured == "female inflorescence"] ==
+      "terminal"
+  ),
   setequal(out$block[out$entity_measured == "male inflorescence"], "s3")
 )
 # no entity_measured anywhere: same as before
@@ -27,49 +45,113 @@ o3 <- flora_copy_down(h3, own2, mem)
 stopifnot(nrow(o3) == 0, attr(o3, "rejected")$reason == "alternative")
 stopifnot(
   .flora_names_alt("introrse or latero-introrse", "introrse"),
-  !.flora_names_alt("Leaves imparipinnate or paripinnate", "imparipinnate paripinnate"),
-  !.flora_names_alt("Leaves pari- or imparipinnate", "paripinnate imparipinnate"),
+  !.flora_names_alt(
+    "Leaves imparipinnate or paripinnate",
+    "imparipinnate paripinnate"
+  ),
+  !.flora_names_alt(
+    "Leaves pari- or imparipinnate",
+    "paripinnate imparipinnate"
+  ),
   !.flora_names_alt("Dioecious shrubs or trees", "dioecious"),
   !.flora_names_alt("Fruit a straight or twisted capsule", "capsule"),
   .flora_names_alt("thyrsoid or corymbose", "corymb"),
   !.flora_names_alt("base slightly to strongly asymmetric", "asymmetric")
 )
-o4 <- flora_copy_down(mutate(h2, trait_value_raw = "axillary (Hydrocleys)"), own2, mem)
+o4 <- flora_copy_down(
+  mutate(h2, trait_value_raw = "axillary (Hydrocleys)"),
+  own2,
+  mem
+)
 stopifnot(nrow(o4) == 0)
 # "many" scopes a statement, but not as a count ("1(-many)-seeded nuts",
 # Ashton_2004)
 stopifnot(
-  nrow(flora_copy_down(mutate(h2, trait_value_raw = "axillary in many species"), own2, mem)) == 0,
-  nrow(flora_copy_down(mutate(h2, trait_value_raw = "axillary, 1(–many)-flowered"), own2, mem)) == 1,
-  nrow(flora_copy_down(mutate(h2, trait_value_raw = "axillary, 1-many-flowered"), own2, mem)) == 1,
-  nrow(flora_copy_down(mutate(h2, trait_value_raw = "axillary in most species"), own2, mem)) == 0,
-  nrow(flora_copy_down(mutate(h2, trait_value_raw = "axillary, at most 2 cm"), own2, mem)) == 1
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary in many species"),
+    own2,
+    mem
+  )) ==
+    0,
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary, 1(–many)-flowered"),
+    own2,
+    mem
+  )) ==
+    1,
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary, 1-many-flowered"),
+    own2,
+    mem
+  )) ==
+    1,
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary in most species"),
+    own2,
+    mem
+  )) ==
+    0,
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary, at most 2 cm"),
+    own2,
+    mem
+  )) ==
+    1
 )
 # one printed term mapped to two levels: copied only with single_term
 # (Jaman_2020 "Scaly tree ferns"), and only when members agree on all levels
-h5 <- mutate(h2, trait = "plant_growth_form", trait_value = "tree_ferns",
-  trait_value_clean = "fern palmoid", trait_value_raw = "Scaly tree ferns")
-own5 <- tibble(block = "s1", trait = "plant_growth_form",
-  trait_value_clean = "fern palmoid", entity_measured = NA_character_)
+h5 <- mutate(
+  h2,
+  trait = "plant_growth_form",
+  trait_value = "tree_ferns",
+  trait_value_clean = "fern palmoid",
+  trait_value_raw = "Scaly tree ferns"
+)
+own5 <- tibble(
+  block = "s1",
+  trait = "plant_growth_form",
+  trait_value_clean = "fern palmoid",
+  entity_measured = NA_character_
+)
 stopifnot(
   nrow(flora_copy_down(h5, own5, mem)) == 0,
-  setequal(flora_copy_down(mutate(h5, single_term = TRUE), own5, mem)$block,
-    c("s2", "s3")),
-  nrow(flora_copy_down(mutate(h5, single_term = TRUE),
-    mutate(own5, trait_value_clean = "fern"), mem)) == 0
+  setequal(
+    flora_copy_down(mutate(h5, single_term = TRUE), own5, mem)$block,
+    c("s2", "s3")
+  ),
+  nrow(flora_copy_down(
+    mutate(h5, single_term = TRUE),
+    mutate(own5, trait_value_clean = "fern"),
+    mem
+  )) ==
+    0
 )
 # a more specific rank that states the trait blocks a less specific one, even
 # when its own row is rejected (Castanopsis, Soepadmo_2000)
-h6 <- tibble(block = c("F", "G"), rank = c("family", "genus"),
-  value_type = "mode", cq = NA_character_, trait = "leaf_arrangement",
+h6 <- tibble(
+  block = c("F", "G"),
+  rank = c("family", "genus"),
+  value_type = "mode",
+  cq = NA_character_,
+  trait = "leaf_arrangement",
   trait_value = c("spiral", "spiral distichous"),
   trait_value_clean = trait_value,
   trait_value_raw = c("spirally arranged", "spirally arranged or distichous"),
-  entity_measured = NA_character_, pdf_page = 1, printed_page = 1)
-own6 <- tibble(block = "s1", trait = "leaf_arrangement",
-  trait_value_clean = "spiral distichous", entity_measured = NA_character_)
-mem6 <- tibble(block = c("s1", "s2", "x1"), genus = c("G", "G", "H"),
-  group = NA)
+  entity_measured = NA_character_,
+  pdf_page = 1,
+  printed_page = 1
+)
+own6 <- tibble(
+  block = "s1",
+  trait = "leaf_arrangement",
+  trait_value_clean = "spiral distichous",
+  entity_measured = NA_character_
+)
+mem6 <- tibble(
+  block = c("s1", "s2", "x1"),
+  genus = c("G", "G", "H"),
+  group = NA
+)
 o6 <- flora_copy_down(h6, own6, mem6)
 stopifnot(nrow(o6) == 1, o6$block == "x1", o6$rank_scored_from == "family")
 # a comma list ending in "or" with two rows of the trait is alternatives
@@ -78,10 +160,18 @@ stopifnot(nrow(o6) == 1, o6$block == "x1", o6$rank_scored_from == "family")
 pt <- "Leaves spirally arranged, distichous (a few species) or crowded"
 h7 <- mutate(h6[1, ], piece_text = pt)
 own7 <- bind_rows(
-  mutate(h7, trait_value = "distichous", trait_value_clean = "distichous",
-    trait_value_raw = "distichous (a few species)"),
-  tibble(block = "s1", trait = "leaf_arrangement",
-    trait_value_clean = "spiral", entity_measured = NA_character_)
+  mutate(
+    h7,
+    trait_value = "distichous",
+    trait_value_clean = "distichous",
+    trait_value_raw = "distichous (a few species)"
+  ),
+  tibble(
+    block = "s1",
+    trait = "leaf_arrangement",
+    trait_value_clean = "spiral",
+    entity_measured = NA_character_
+  )
 )
 mem7 <- tibble(block = c("s1", "s2"), genus = "G", group = NA)
 o7 <- flora_copy_down(h7, own7, mem7)
@@ -90,27 +180,48 @@ stopifnot(nrow(o7) == 0, "alternative" %in% attr(o7, "rejected")$reason)
 # alternate or opposite" for leaf_compoundness)
 stopifnot(
   nrow(flora_copy_down(h7, own7[2, ], mem7)) == 1,
-  nrow(flora_copy_down(mutate(h7, piece_text = "Leaves spiral, distichous"),
-    own7, mem7)) == 1
+  nrow(flora_copy_down(
+    mutate(h7, piece_text = "Leaves spiral, distichous"),
+    own7,
+    mem7
+  )) ==
+    1
 )
 # piece_qualified bars a row, which still states the trait for its rank
 # (Kochummen_2000 "Bark generally greyish, smooth")
-h8 <- bind_rows(mutate(h6[1, ], block = "F"),
-  mutate(h6[1, ], block = "G", rank = "genus", piece_qualified = TRUE))
+h8 <- bind_rows(
+  mutate(h6[1, ], block = "F"),
+  mutate(h6[1, ], block = "G", rank = "genus", piece_qualified = TRUE)
+)
 o8 <- flora_copy_down(h8, own6[0, ], mem6)
 stopifnot(identical(sort(o8$block), "x1"))
 # flora_inherit_infraspecific() passes on mapped rows only (Ashton_2004)
-sp <- tibble(block = "S", rank = "species", trait = c("leaf_shape", NA),
-  trait_value = c("ovate", "Leaves odd"), notes = NA_character_)
-inh <- flora_inherit_infraspecific(sp,
-  tibble(block = c("S", "S var. b"), species = "S",
-    rank = c("species", "variety")))
+sp <- tibble(
+  block = "S",
+  rank = "species",
+  trait = c("leaf_shape", NA),
+  trait_value = c("ovate", "Leaves odd"),
+  notes = NA_character_
+)
+inh <- flora_inherit_infraspecific(
+  sp,
+  tibble(
+    block = c("S", "S var. b"),
+    species = "S",
+    rank = c("species", "variety")
+  )
+)
 stopifnot(nrow(inh) == 1, inh$trait == "leaf_shape", inh$block == "S var. b")
 # flora_merge_duplicate_keys(): shared keys merge words; a single row keeps a
 # repeated word (Jutta_2012).
-m <- tibble(taxon_name = c("A", "A", "B"), trait = "t", value_type = "mode",
+m <- tibble(
+  taxon_name = c("A", "A", "B"),
+  trait = "t",
+  value_type = "mode",
   trait_value = c("yellow", "orange", "cracks in the rock in"),
-  trait_value_clean = trait_value, trait_value_raw = trait_value)
+  trait_value_clean = trait_value,
+  trait_value_raw = trait_value
+)
 mm <- flora_merge_duplicate_keys(m)
 stopifnot(
   mm$trait_value[mm$taxon_name == "A"] == "yellow orange",

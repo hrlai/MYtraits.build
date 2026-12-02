@@ -30,8 +30,14 @@ build_mytraits_reference <- function(
 
   arrow::write_parquet(reference, output_path)
   message(
-    "Wrote ", nrow(reference), " records (WCVP v", wcvp_version, "; ",
-    paste(countries, collapse = ", "), ") to ", output_path
+    "Wrote ",
+    nrow(reference),
+    " records (WCVP v",
+    wcvp_version,
+    "; ",
+    paste(countries, collapse = ", "),
+    ") to ",
+    output_path
   )
   invisible(reference)
 }
@@ -64,8 +70,11 @@ load_mytraits_resources <- function(
   }
   regional <- arrow::read_parquet(path) |> dplyr::as_tibble()
   if (!identical(unique(regional$taxonomic_dataset), "WCVP")) {
-    stop("Expected `taxonomic_dataset` 'WCVP' in ", path,
-         ". Rebuild it with build_mytraits_reference().")
+    stop(
+      "Expected `taxonomic_dataset` 'WCVP' in ",
+      path,
+      ". Rebuild it with build_mytraits_reference()."
+    )
   }
   global <- taxonAlign.dataprep::load_WCVP(wcvp_version) |>
     dplyr::mutate(taxonomic_dataset = "WCVP")
@@ -75,8 +84,11 @@ load_mytraits_resources <- function(
     combined = taxonAlign::prepare_taxonomic_resources(
       list(regional = regional, global = global)
     ),
-    reference = dplyr::bind_rows(regional = regional, global = global,
-                                 .id = "source"),
+    reference = dplyr::bind_rows(
+      regional = regional,
+      global = global,
+      .id = "source"
+    ),
     canonical_names = unique(c(regional$canonical_name, global$canonical_name))
   )
 }

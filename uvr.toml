@@ -25,3 +25,6 @@ git = "git::https://github.com/traitecoevo/taxonAlign.git"
 
 [dependencies."taxonAlign.dataprep"]
 git = "git::https://github.com/traitecoevo/taxonAlign.dataprep.git"
+
+[dependencies."traits.use"]
+git = "git::https://github.com/traitecoevo/traits.use.git"

@@ -1,13 +1,15 @@
 name: Claude Code
 
-# Runs Claude Code when @claude is mentioned in an issue, issue/PR comment or
-# PR review comment. Auth is the CLAUDE_CODE_OAUTH_TOKEN secret; no
+# Runs Claude Code when @claude is mentioned in an issue, issue/PR comment, PR
+# review or review comment. Auth is the CLAUDE_CODE_OAUTH_TOKEN secret; no
 # github_token is set, so the action acts as the Claude GitHub App.
 on:
   issue_comment:
     types: [created]
   pull_request_review_comment:
     types: [created]
+  pull_request_review:
+    types: [submitted]
   issues:
     types: [opened]
 
@@ -16,6 +18,7 @@ jobs:
     if: |
       (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
       (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
+      (github.event_name == 'pull_request_review' && contains(github.event.review.body, '@claude')) ||
       (github.event_name == 'issues' && (contains(github.event.issue.body, '@claude') || contains(github.event.issue.title, '@claude')))
     runs-on: ubuntu-latest
     permissions:
@@ -28,10 +31,21 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          # Full history: the Git rules compare HEAD with origin/main.
+          fetch-depth: 0
+      - name: Cache R and packages
+        uses: actions/cache@v4
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
+      - name: Install R, uvr and packages
+        run: bash .github/agent-setup.sh
       - name: Run Claude Code
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           claude_args: |
-            --allowedTools "Bash(gh issue view:*),Bash(gh issue create:*)"
+            --allowedTools "Bash(gh issue view:*),Bash(gh issue create:*),Bash(uvr run:*)"

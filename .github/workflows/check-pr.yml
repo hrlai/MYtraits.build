@@ -1,0 +1,56 @@
+name: Check PR
+
+# Checks a PR: pre-commit hooks on the changed files, skill tests, generated
+# files up to date, and a full database build. The built database stays on the
+# runner; nothing is committed or uploaded.
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-pr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Cache R and packages
+        uses: actions/cache@v4
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
+      - name: Install R, uvr and packages
+        run: bash .github/agent-setup.sh
+      - name: Pre-commit hooks on changed files
+        if: github.event_name == 'pull_request'
+        env:
+          # The PR branch is checked out, not main.
+          SKIP: no-commit-to-branch
+        run: >
+          pipx run pre-commit run --show-diff-on-failure
+          --from-ref origin/${{ github.base_ref }} --to-ref HEAD
+      - name: Skill tests
+        run: |
+          for f in .github/skills/extract-traits-from-floras-my/scripts/test-flora-*.R; do
+            uvr run "$f"
+          done
+      - name: build.R and remake.yml up to date
+        run: |
+          uvr run .github/scripts/setup_pipeline.R
+          git diff --exit-code -- build.R remake.yml
+      - name: Upstream trait report up to date
+        run: |
+          uvr run inst/notes/upstream_traits/make_report.R
+          git diff --exit-code -- inst/notes/upstream_traits/
+      - name: Build database
+        run: uvr run build.R

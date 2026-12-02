@@ -17,9 +17,7 @@ flora_review_relpath <- function(path) {
   path <- strsplit(normalizePath(path, winslash = "/"), "/")[[1]]
   root <- strsplit(normalizePath(".", winslash = "/"), "/")[[1]]
   n <- 0L
-  while (
-    n < min(length(path), length(root)) && path[n + 1L] == root[n + 1L]
-  ) {
+  while (n < min(length(path), length(root)) && path[n + 1L] == root[n + 1L]) {
     n <- n + 1L
   }
   if (!n) {

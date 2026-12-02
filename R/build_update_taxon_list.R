@@ -22,8 +22,12 @@
 #' @param path Path of the taxon list.
 #'
 #' @return The new taxon list, invisibly.
-build_update_taxon_list <- function(database, resources, replace = FALSE,
-                                    path = "config/taxon_list.csv") {
+build_update_taxon_list <- function(
+  database,
+  resources,
+  replace = FALSE,
+  path = "config/taxon_list.csv"
+) {
   higher_ranks <- c("family", "genus")
   infraspecific <- c("subspecies", "variety", "form")
 
@@ -54,7 +58,8 @@ build_update_taxon_list <- function(database, resources, replace = FALSE,
   reference <- resources$reference |>
     dplyr::bind_rows(families) |>
     dplyr::arrange(
-      .data$canonical_name, .data$source != "regional",
+      .data$canonical_name,
+      .data$source != "regional",
       .data$taxonomic_status != "accepted"
     )
   matched <- all_taxa |>
@@ -62,9 +67,14 @@ build_update_taxon_list <- function(database, resources, replace = FALSE,
       reference |>
         dplyr::distinct(.data$canonical_name, .keep_all = TRUE) |>
         dplyr::select(dplyr::all_of(c(
-          name_to_match_to = "canonical_name", "taxon_rank",
-          "taxonomic_status", "taxonomic_dataset", "genus", "family",
-          "taxon_ID", "accepted_name_usage_ID"
+          name_to_match_to = "canonical_name",
+          "taxon_rank",
+          "taxonomic_status",
+          "taxonomic_dataset",
+          "genus",
+          "family",
+          "taxon_ID",
+          "accepted_name_usage_ID"
         ))),
       by = "name_to_match_to"
     )
@@ -75,21 +85,32 @@ build_update_taxon_list <- function(database, resources, replace = FALSE,
   # update_taxa() returns the accepted record's `taxon_ID` and keeps the
   # matched record's (joined above) as `aligned_taxon_ID`
   updated <- matched |>
-    dplyr::rename(match_name = "aligned_name", aligned_name = "name_to_match_to") |>
+    dplyr::rename(
+      match_name = "aligned_name",
+      aligned_name = "name_to_match_to"
+    ) |>
     taxonAlign::update_taxa(resources = resources$combined) |>
-    dplyr::rename(name_to_match_to = "aligned_name", aligned_name = "match_name")
+    dplyr::rename(
+      name_to_match_to = "aligned_name",
+      aligned_name = "match_name"
+    )
 
   taxon_list_new <- updated |>
     dplyr::mutate(
       is_higher = .data$taxonomic_resolution %in% higher_ranks,
       taxon_name = ifelse(
-        .data$is_higher, .data$aligned_name,
+        .data$is_higher,
+        .data$aligned_name,
         stringr::str_trim(stringr::str_remove(
-          .data$suggested_name, " \\[alternative possible names:.*\\]$"
+          .data$suggested_name,
+          " \\[alternative possible names:.*\\]$"
         ))
       ),
-      taxon_rank = ifelse(.data$is_higher, .data$taxonomic_resolution,
-                          .data$taxon_rank),
+      taxon_rank = ifelse(
+        .data$is_higher,
+        .data$taxonomic_resolution,
+        .data$taxon_rank
+      ),
       # family records have no `family` of their own
       family = ifelse(
         .data$taxon_rank == "family",
@@ -97,47 +118,75 @@ build_update_taxon_list <- function(database, resources, replace = FALSE,
         .data$family
       ),
       taxon_name_alternatives = .data$alternative_possible_names,
-      genus = ifelse(.data$taxon_rank == "family", NA_character_,
-                     stringr::word(.data$taxon_name, 1)),
+      genus = ifelse(
+        .data$taxon_rank == "family",
+        NA_character_,
+        stringr::word(.data$taxon_name, 1)
+      ),
       binomial = dplyr::case_when(
         taxon_rank == "species" ~ taxon_name,
         taxon_rank %in% infraspecific ~ stringr::word(taxon_name, 1, 2)
       ),
-      trinomial = ifelse(.data$taxon_rank %in% infraspecific,
-                         .data$taxon_name, NA_character_),
+      trinomial = ifelse(
+        .data$taxon_rank %in% infraspecific,
+        .data$taxon_name,
+        NA_character_
+      ),
       # shortcut: load_WCVP() does not read WCVP's distributions, so
       # update_taxa() returns NA; fill these if needed
       taxon_distribution = .data$taxon_distribution,
       establishment_means = NA_character_,
       # A `Genus sp. [...]` name is not the genus itself: only the genus and
       # family identifiers apply
-      scientific_name = ifelse(.data$is_higher, NA_character_,
-                               .data$scientific_name),
+      scientific_name = ifelse(
+        .data$is_higher,
+        NA_character_,
+        .data$scientific_name
+      ),
       taxon_id = ifelse(.data$is_higher, NA_character_, .data$taxon_ID),
       taxon_id_genus = .data$taxon_ID_genus,
       taxon_id_family = accepted_families$taxon_ID[
         match(.data$family, accepted_families$canonical_name)
       ],
-      scientific_name_id = ifelse(.data$is_higher, NA_character_,
-                                  .data$scientific_name_ID),
+      scientific_name_id = ifelse(
+        .data$is_higher,
+        NA_character_,
+        .data$scientific_name_ID
+      ),
       aligned_name_taxon_id = .data$aligned_taxon_ID,
       aligned_name_taxonomic_status = .data$taxonomic_status_aligned
     ) |>
     dplyr::select(dplyr::all_of(c(
-      "aligned_name", "taxon_name", "taxon_rank", "taxonomic_status",
-      "taxonomic_dataset", "taxon_name_alternatives", "genus", "family",
-      "binomial", "trinomial", "taxon_distribution", "establishment_means",
-      "scientific_name", "taxon_id", "taxon_id_genus", "taxon_id_family",
-      "scientific_name_id", "aligned_name_taxon_id",
+      "aligned_name",
+      "taxon_name",
+      "taxon_rank",
+      "taxonomic_status",
+      "taxonomic_dataset",
+      "taxon_name_alternatives",
+      "genus",
+      "family",
+      "binomial",
+      "trinomial",
+      "taxon_distribution",
+      "establishment_means",
+      "scientific_name",
+      "taxon_id",
+      "taxon_id_genus",
+      "taxon_id_family",
+      "scientific_name_id",
+      "aligned_name_taxon_id",
       "aligned_name_taxonomic_status"
     )))
 
   if (replace) {
     taxon_list <- taxon_list_new
   } else {
-    taxon_list <- readr::read_csv(path, col_types = readr::cols(
-      .default = "c"
-    ))
+    taxon_list <- readr::read_csv(
+      path,
+      col_types = readr::cols(
+        .default = "c"
+      )
+    )
     taxon_list <- taxon_list |>
       dplyr::bind_rows(
         taxon_list_new |>

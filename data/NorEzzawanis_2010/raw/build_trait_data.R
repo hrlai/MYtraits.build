@@ -94,7 +94,9 @@ k <- function(piece, trait, value, clean = value, em = NA, notes = NA) {
 num <- function(piece, trait, txt = piece, em = NA, unit = NA, notes = NA) {
   r <- flora_num_rows(flora_parse_range(txt))
   stopifnot(!is.null(r), nrow(r) > 0)
-  if (!is.na(unit)) r$unit <- unit
+  if (!is.na(unit)) {
+    r$unit <- unit
+  }
   stopifnot(!anyNA(r$unit))
   tibble(
     piece = list(piece),
@@ -122,8 +124,13 @@ n_hair <- "Hairs (not scales) on the costa, costules, costulets or veins scored 
 n_tri <- "'tripinnatifid' (bipinnate with pinnatifid pinnules) has no level; scored as bipinnate, the nearest level, since the description gives pinnae and stalked or sessile pinnules (NorEzzawanis_2010 question 1)."
 tri_rows <- function(piece, notes = n_tri) {
   bind_rows(
-    k(piece, "leaf_lamina_division", "tripinnatifid", "bipinnate",
-      notes = notes),
+    k(
+      piece,
+      "leaf_lamina_division",
+      "tripinnatifid",
+      "bipinnate",
+      notes = notes
+    ),
     k(piece, "leaf_compoundness", "tripinnatifid", "compound")
   )
 }
@@ -132,44 +139,100 @@ n_else <- "The '(elsewhere ...)' aside is outside the region (Regions rule) and 
 scored <- list(
   "Cibotium" = bind_rows(
     k("Large to very large terrestrial ferns", "plant_growth_form", "fern"),
-    k("Large to very large terrestrial ferns", "plant_growth_substrate",
-      "terrestrial"),
-    k("bearing spirally arranged fronds", "leaf_arrangement",
-      "spirally arranged", "spiral"),
-    tri_rows("deeply tripinnatifid (elsewhere from bipinnatifid, bipinnate, tripinnatifid to tripinnate)",
-             notes = paste(n_tri, n_else))
+    k(
+      "Large to very large terrestrial ferns",
+      "plant_growth_substrate",
+      "terrestrial"
+    ),
+    k(
+      "bearing spirally arranged fronds",
+      "leaf_arrangement",
+      "spirally arranged",
+      "spiral"
+    ),
+    tri_rows(
+      "deeply tripinnatifid (elsewhere from bipinnatifid, bipinnate, tripinnatifid to tripinnate)",
+      notes = paste(n_tri, n_else)
+    )
   ),
   "Cibotium barometz" = bind_rows(
-    k("Large terrestrial fern", "plant_growth_form", "fern",
-      notes = "Not a tree fern: no trunk (see Notes), so fern, not fern palmoid (SKILL.md step 4, Ferns)."),
+    k(
+      "Large terrestrial fern",
+      "plant_growth_form",
+      "fern",
+      notes = "Not a tree fern: no trunk (see Notes), so fern, not fern palmoid (SKILL.md step 4, Ferns)."
+    ),
     k("Large terrestrial fern", "plant_growth_substrate", "terrestrial"),
     num("80–225 cm long", "petiole_length", em = "stipe", notes = n_st),
-    k("Laminae mid-green above", "leaf_surface_colour", "mid-green", "green",
-      em = "lamina", notes = "Upper surface."),
-    k("glaucous beneath", "leaf_glaucousness", "glaucous", em = "lamina",
-      notes = "Lower surface."),
-    k("lower surface of veins and veinlets of mature plants more or less densely covered with pale brown appressed hairs",
-      "leaf_hairs_adult_leaves", "hairs", "hairy",
+    k(
+      "Laminae mid-green above",
+      "leaf_surface_colour",
+      "mid-green",
+      "green",
+      em = "lamina",
+      notes = "Upper surface."
+    ),
+    k(
+      "glaucous beneath",
+      "leaf_glaucousness",
+      "glaucous",
+      em = "lamina",
+      notes = "Lower surface."
+    ),
+    k(
+      "lower surface of veins and veinlets of mature plants more or less densely covered with pale brown appressed hairs",
+      "leaf_hairs_adult_leaves",
+      "hairs",
+      "hairy",
       em = "pinna axes and veins",
-      notes = paste(n_hair, "'more or less' qualifies the density, not the presence of hairs.")),
+      notes = paste(
+        n_hair,
+        "'more or less' qualifies the density, not the presence of hairs."
+      )
+    ),
     k("ovate (in outline)@1", "leaf_shape", "ovate", em = "lamina"),
-    lw("110–220 × 120–170 cm", "110–220 cm", "120–170 cm", em = "lamina",
-       notes = n_la) |>
+    lw(
+      "110–220 × 120–170 cm",
+      "110–220 cm",
+      "120–170 cm",
+      em = "lamina",
+      notes = n_la
+    ) |>
       mutate(trait = str_replace(trait, "^leaflet", "leaf")),
     tri_rows("deeply tripinnatifid"),
-    num("pinnae pairs 12–22", "leaflet_count", txt = "12–22 mm",
-        unit = "pairs", em = "pinnae",
-        notes = "Pinna pairs (unit pairs, doubled by config/unit_conversions.csv; SKILL.md step 4, Ferns)."),
+    num(
+      "pinnae pairs 12–22",
+      "leaflet_count",
+      txt = "12–22 mm",
+      unit = "pairs",
+      em = "pinnae",
+      notes = "Pinna pairs (unit pairs, doubled by config/unit_conversions.csv; SKILL.md step 4, Ferns)."
+    ),
     k("ovate (in outline)@2", "leaf_shape", "ovate", em = "pinnae"),
-    lw("largest pinnae at or near base to c. 94 × 33 cm", "to 94 cm",
-       "to 33 cm", em = "largest pinnae",
-       notes = "Printed 'to c.': scored as a maximum."),
-    lw("the largest pinnules 5–20 × 3–4 mm", "5–20 mm", "3–4 mm",
-       em = "largest pinnules",
-       notes = "Values as printed; see NorEzzawanis_2010 question 3."),
-    k("margin shallowly toothed and more deeply so towards apex",
-      "leaf_margin", "toothed", em = "pinnule lobes",
-      notes = paste(n_lobe, "The margin follows 'lobes' in the same clause (NorEzzawanis_2010 question 2)."))
+    lw(
+      "largest pinnae at or near base to c. 94 × 33 cm",
+      "to 94 cm",
+      "to 33 cm",
+      em = "largest pinnae",
+      notes = "Printed 'to c.': scored as a maximum."
+    ),
+    lw(
+      "the largest pinnules 5–20 × 3–4 mm",
+      "5–20 mm",
+      "3–4 mm",
+      em = "largest pinnules",
+      notes = "Values as printed; see NorEzzawanis_2010 question 3."
+    ),
+    k(
+      "margin shallowly toothed and more deeply so towards apex",
+      "leaf_margin",
+      "toothed",
+      em = "pinnule lobes",
+      notes = paste(
+        n_lobe,
+        "The margin follows 'lobes' in the same clause (NorEzzawanis_2010 question 2)."
+      )
+    )
   )
 )
 
@@ -178,18 +241,22 @@ scored <- list(
 scored_rows <- imap(scored, \(rows, b) {
   pb <- pieces |> filter(block == b)
   rows |>
-    mutate(pid = map(piece, \(ps) {
-      map_int(ps, \(x) {
-        occ <- as.integer(str_match(x, "@(\\d)$")[, 2])
-        x <- str_remove(x, "@\\d$")
-        hit <- pb$pid[pb$piece == x]
-        if (!is.na(occ)) hit <- hit[occ]
-        if (length(hit) != 1) {
-          stop(b, ": piece '", x, "' matched ", length(hit), " pieces")
-        }
-        hit
+    mutate(
+      pid = map(piece, \(ps) {
+        map_int(ps, \(x) {
+          occ <- as.integer(str_match(x, "@(\\d)$")[, 2])
+          x <- str_remove(x, "@\\d$")
+          hit <- pb$pid[pb$piece == x]
+          if (!is.na(occ)) {
+            hit <- hit[occ]
+          }
+          if (length(hit) != 1) {
+            stop(b, ": piece '", x, "' matched ", length(hit), " pieces")
+          }
+          hit
+        })
       })
-    }))
+    )
 }) |>
   bind_rows()
 
@@ -252,8 +319,15 @@ desc_unmapped <- pieces |>
     notes = flora_unmapped_note(organ, "description"),
     source_section = "Description"
   ) |>
-  select(block, rank, trait_value_raw, pdf_page, printed_page, notes,
-         source_section)
+  select(
+    block,
+    rank,
+    trait_value_raw,
+    pdf_page,
+    printed_page,
+    notes,
+    source_section
+  )
 
 # The "(elsewhere ...)" aside of a scored genus piece is kept as its own
 # unmapped row (SKILL.md step 4, Parentheses).
@@ -285,8 +359,8 @@ cited <- c(
 sec_paras <- paras |>
   filter(
     status == "accepted",
-    !section %in% c("Nomenclature", "Description", "Vernacular names",
-                    "English name")
+    !section %in%
+      c("Nomenclature", "Description", "Vernacular names", "English name")
   )
 sec_unmapped <- map(seq_len(nrow(sec_paras)), \(r) {
   p <- sec_paras[r, ]
@@ -325,7 +399,9 @@ members <- tibble(
 # higher rank (SKILL.md step 5).
 copied <- flora_copy_down(higher, own, members)
 rejected <- attr(copied, "rejected")
-if (nrow(rejected)) print(rejected)
+if (nrow(rejected)) {
+  print(rejected)
+}
 
 out <- bind_rows(
   own_desc |> mutate(rank_scored_from = NA_character_),

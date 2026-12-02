@@ -13,8 +13,14 @@
 - `data/` — per-dataset source folders
 - `inst/figures/` — image assets
 - `export/data/curr/` — generated compiled output
-- `.github/hooks/` — checks run by agent and pre-commit hooks; `.claude/settings.json`
-  wires them into Claude Code
+- `.github/hooks/` — R checks run by Claude Code and pre-commit hooks;
+  `.claude/settings.json` wires them into Claude Code
+- `.github/scripts/` — R scripts run by CI workflows
+- `.github/workflows/` — PR checks (`check-pr.yml`), dependency bump
+  (`bump-deps.yml`) and agent workflows
+- `.github/dependabot.yml` — monthly version bumps for GitHub Actions
+- `.pre-commit-config.yaml`, `air.toml`, `.rumdl.toml` — pre-commit hooks and
+  formatter settings
 
 ## `data/` conventions
 

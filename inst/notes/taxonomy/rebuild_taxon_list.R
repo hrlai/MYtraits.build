@@ -15,7 +15,9 @@ wcvp_version <- 16
 build_mytraits_reference(wcvp_version, countries = c("MY", "BN", "SG"))
 resources <- load_mytraits_resources(wcvp_version = wcvp_version)
 
-if (!file.exists(database_path)) source("build.R", local = new.env())
+if (!file.exists(database_path)) {
+  source("build.R", local = new.env())
+}
 database <- readRDS(database_path)
 
 # Align every dataset and write its taxonomic_updates

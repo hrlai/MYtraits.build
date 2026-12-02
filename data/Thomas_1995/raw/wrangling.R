@@ -5,7 +5,11 @@ library(tidyverse)
 # then clean up
 dat <-
   read_csv("data/Thomas_1995/raw/data_llm_extract.csv") %>%
-  separate(area_sapling, c("area_sapling_mean", "area_sapling_sd"), sep = " ± ") %>%
+  separate(
+    area_sapling,
+    c("area_sapling_mean", "area_sapling_sd"),
+    sep = " ± "
+  ) %>%
   separate(area_adult, c("area_adult_mean", "area_adult_sd"), sep = " ± ")
 
 # save cleaned data

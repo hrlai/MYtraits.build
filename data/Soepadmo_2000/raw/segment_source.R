@@ -13,7 +13,25 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Fagaceae.pdf"
 genera <- c("Castanopsis", "Lithocarpus", "Quercus", "Trigonobalanus")
 gen_re <- paste(genera, collapse = "|")
-plate_pages <- c(15, 17, 22, 24, 27, 31, 35, 48, 59, 71, 73, 77, 95, 97, 113, 117, 123)
+plate_pages <- c(
+  15,
+  17,
+  22,
+  24,
+  27,
+  31,
+  35,
+  48,
+  59,
+  71,
+  73,
+  77,
+  95,
+  97,
+  113,
+  117,
+  123
+)
 
 lines <- flora_read_pdf_lines(
   pdf_file,
@@ -51,7 +69,11 @@ headers <- list(
   list(
     name = "species",
     # Trigonobalanus verticillata, the one species of its genus, is unnumbered
-    re = paste0("^(\\d{1,2}\\. (", gen_re, ") [a-z-]+ [A-Z(]|Trigonobalanus verticillata Forman)"),
+    re = paste0(
+      "^(\\d{1,2}\\. (",
+      gen_re,
+      ") [a-z-]+ [A-Z(]|Trigonobalanus verticillata Forman)"
+    ),
     rank = "species",
     block = \(x, sp) str_extract(x, paste0("(", gen_re, ") [a-z-]+")),
     sets_species = TRUE

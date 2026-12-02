@@ -26,9 +26,9 @@ Before starting, check these fields against the PDF's row in
 `assets/myflora_metadata.csv`. If a field is still a `<...>` placeholder or
 disagrees with that row, stop and ask me.
 
-Get the PDF with `flora_fetch("<Family>", "<Flora>")`
-(`scripts/flora_fetch.R`). It returns `inst/extdata/myflora/<Filename>` and
-downloads only if the file is missing. If it fails, stop and report to me. Do not retry or fetch any other
+Get the PDF with `flora_fetch("<Family>", "<Flora>")` (`scripts/flora_fetch.R`).
+It returns `inst/extdata/myflora/<Filename>` and downloads only if the file is
+missing. If it fails, stop and report to me. Do not retry or fetch any other
 family. Confirm the text layer in `assets/myflora_metadata.csv` and with
 `flora_layer_flags()`.
 
