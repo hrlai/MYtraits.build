@@ -63,8 +63,11 @@ function's arguments or an upstream trait definition.
 - `traits.build`: the backend R package. It supplies the schema and the
   `dataset_*()` and `build_*()` functions that `build.R` calls. MYtraits only
   uses it; do not patch it from here.
-- `austraits`: R package for working with `traits.build` databases. The build
-  uses `austraits::bind_databases()`.
+- `traits.use`: generic reader for `traits.build` databases (data model 1.4.0
+  and later). The build uses `traits.use::bind_databases()`. Read the built
+  database with `traits.use` or `austraits` 4.x, not `austraits` 3.x.
+- `austraits`: the AusTraits-specific layer over `traits.use`, which it
+  re-exports. The build does not call it.
 - `austraits.build`: the AusTraits compilation, the counterpart of this repo.
   `config/traits.yml` is a manual copy of its `config/traits.yml` (built
   there from the AusTraits Plant Dictionary). Some descriptions still say
@@ -170,7 +173,7 @@ existing flow:
    - `dataset_configure()`
    - `dataset_process()`
    - `dataset_update_taxonomy()`
-3. Combine datasets with `austraits::bind_databases(...)`.
+3. Combine datasets with `traits.use::bind_databases(...)`.
 4. Add version metadata with `build_add_version(...)` using
    `util_get_version()` and `util_get_SHA()`.
 5. Save output with `saveRDS()` to `export/data/curr/`.
