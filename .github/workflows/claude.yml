@@ -29,12 +29,12 @@ jobs:
       actions: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Full history: the Git rules compare HEAD with origin/main.
           fetch-depth: 0
       - name: Cache R and packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
           # system libraries (apt), and packages then fail to load.

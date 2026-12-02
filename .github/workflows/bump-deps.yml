@@ -30,9 +30,9 @@ jobs:
       BRANCH: deps/bump-traits-build
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Cache R and packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
           # system libraries (apt), and packages then fail to load.
