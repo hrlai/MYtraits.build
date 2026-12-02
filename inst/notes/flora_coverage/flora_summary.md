@@ -1,4 +1,4 @@
-# What MYtraits holds: a coverage summary
+# MYtraits coverage for taxonomists and botanists
 
 
 Generated 2026-12-01 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit 4e66081). Do not edit by hand.

@@ -5,11 +5,12 @@
 #   uvr run build.R
 #   quarto render inst/notes/flora_coverage/flora_summary.qmd
 # Input:  export/data/curr/MYtraits.rds
-# Output: inst/notes/flora_coverage/flora_summary.md (regenerated, never edit by hand)
+# Output: inst/notes/flora_coverage/flora_summary.md
+#         (regenerated, never edit by hand)
 # Rows are split by basis_of_record: "preserved_specimen" rows come from
 # flora treatments; all other rows (field, captive_cultivated) are
 # field-measured.
-title: "What MYtraits holds: a coverage summary"
+title: "MYtraits coverage for taxonomists and botanists"
 format:
   gfm:
     wrap: none
@@ -144,7 +145,8 @@ top_field <- trait_coverage |>
   select(Trait, `Field taxa`, `Flora taxa`, Datasets)
 ```
 
-Generated `r format(Sys.Date())` by `inst/notes/flora_coverage/flora_summary.qmd` from
+Generated `r format(Sys.Date())` by
+`inst/notes/flora_coverage/flora_summary.qmd` from
 `export/data/curr/MYtraits.rds` (version `r version`, commit `r sha`). Do
 not edit by hand.
 
