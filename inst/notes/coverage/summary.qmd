@@ -111,7 +111,7 @@ overlap_families <- traits |>
 
 # Coverage by family ------------------------------------------------------
 
-family_cov <- traits |>
+family_coverage <- traits |>
   group_by(Family = coalesce(family, no_family)) |>
   summarise(
     Taxa = n_distinct(taxon_name),
@@ -129,7 +129,7 @@ family_cov <- traits |>
 
 # Traits with most taxa ---------------------------------------------------
 
-trait_cov <- traits |>
+trait_coverage <- traits |>
   group_by(Trait = trait_name) |>
   summarise(
     Taxa = n_distinct(taxon_name),
@@ -142,7 +142,7 @@ trait_cov <- traits |>
   arrange(desc(Taxa)) |>
   mutate(Trait = paste0("`", Trait, "`"))
 
-top_field <- trait_cov |>
+top_field <- trait_coverage |>
   filter(`Field taxa` > 0) |>
   arrange(desc(`Field taxa`)) |>
   slice_head(n = 10) |>
@@ -203,18 +203,18 @@ count as a share of taxa × traits recorded for the family.
 
 ```{r}
 knitr::kable(
-  slice_head(family_cov, n = n_top),
+  slice_head(family_coverage, n = n_top),
   align = c("l", rep("r", 7))
 )
 ```
 
 ## Traits with the most taxa
 
-The `r n_top` traits with the most taxa, of `r fmt(nrow(trait_cov))`.
+The `r n_top` traits with the most taxa, of `r fmt(nrow(trait_coverage))`.
 
 ```{r}
 knitr::kable(
-  slice_head(trait_cov, n = n_top),
+  slice_head(trait_coverage, n = n_top),
   align = c("l", rep("r", 5))
 )
 ```
