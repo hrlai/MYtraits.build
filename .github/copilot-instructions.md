@@ -107,12 +107,12 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
   `uvr.lock` still fixes the commit. `traits.use` is a dependency of newer
   `traits.build` and `austraits`; uvr does not read `Remotes:`, so it is
   listed in `uvr.toml`. Move to the latest commits with
-  `uvr lock -P traits.build -P austraits` (or
+  `uvr lock -P traits.build -P austraits -P traits.use` (or
   `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`. Plain
   `uvr lock` upgrades every package.
-- `.github/workflows/bump-deps.yml` runs the `traits.build` and `austraits`
-  bump on the 1st and 15th of each month (or on demand) and opens a PR with
-  the lockfile diff and the `waldo::compare()` of the two builds.
+- `.github/workflows/bump-deps.yml` runs the `traits.build`, `austraits` and
+  `traits.use` bump on the 1st and 15th of each month (or on demand) and opens
+  a PR with the lockfile diff and the `waldo::compare()` of the two builds.
 - A bump of `traits.build` or `austraits` can change the compiled data with no
   error. A bump of `taxonAlign` can change name matches: rerun the taxonomy
   rebuild in `inst/notes/taxonomy/README.md`. Copy
