@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Numata_2000
     bibtype: Article
     year: "2000"
@@ -26,7 +26,7 @@ contributors:
 dataset:
   data_is_long_format: no
   custom_R_code: .na
-  collection_date: 09-1996
+  collection_date: 1996-09
   taxon_name: species
   location_name: unknown
   description:

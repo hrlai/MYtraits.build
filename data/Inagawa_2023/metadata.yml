@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Inagawa_2023
     bibtype: Article
     year: "2023"
@@ -16,7 +16,7 @@ source:
     doi: 10.1111/btp.13250
     issn: 1744-7429
   secondary:
-    key: Inagawa_2023_2
+  - key: Inagawa_2023_2
     bibtype: Misc
     year: "2023"
     author:
@@ -63,7 +63,7 @@ contributors:
 dataset:
   data_is_long_format: no
   custom_R_code: .na
-  collection_date: 01-08-2014/30-11-2015
+  collection_date: 2014-08-01/2015-11-30
   taxon_name: Species
   location_name: location
   individual_id: TreeNumber

@@ -19,7 +19,7 @@ It performs these stages:
    `metadata.yml`.
 3. Process each cleaned `data.csv` through `traits.build`.
 4. Update taxonomy using the shared taxon list.
-5. Combine all processed datasets with `austraits::bind_databases(...)`.
+5. Combine all processed datasets with `traits.use::bind_databases(...)`.
 6. Add repository version and Git SHA metadata.
 7. Save the compiled artifact to `export/data/curr/MYtraits.rds`.
 

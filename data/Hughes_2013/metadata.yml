@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Hughes_2013
     bibtype: InBook
     year: 2013
@@ -132,14 +132,6 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Directly stated lamina apex shape.'
-  - var_in: leaf_hairs_adult_leaves
-    unit_in: .na
-    trait_name: leaf_hairs_adult_leaves
-    entity_type: species
-    value_type: value_type
-    basis_of_value: expert_score
-    replicates: .na
-    methods: 'Directly stated adult leaf indumentum.'
   - var_in: leaf_phyllotaxis
     unit_in: .na
     trait_name: leaf_phyllotaxis

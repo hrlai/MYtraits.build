@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Both_2019
     bibtype: Misc
     year: "2019"
@@ -16,7 +16,7 @@ source:
       selectively logged forest
     copyright: Creative Commons Attribution 4.0 International
   secondary:
-    key: Both_2018
+  - key: Both_2018
     bibtype: Article
     year: "2018"
     author:

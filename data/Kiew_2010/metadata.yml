@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Kiew_2010
     bibtype: InBook
     year: 2010
@@ -13,8 +13,8 @@ source:
     pages: 67--81
     isbn: 978-967-5221-32-3
     doi: 10.26525/FPM21003
-  secondary:
-    key: Hambali_1980
+  source:
+  - key: Hambali_1980
     bibtype: Article
     year: 1980
     author: G. G. Hambali
@@ -23,8 +23,7 @@ source:
     volume: 9
     number: 4
     pages: 425--427
-  secondary_2:
-    key: Kiew_1998
+  - key: Kiew_1998
     bibtype: Book
     year: 1998
     author: R. Kiew
@@ -376,7 +375,7 @@ traits:
       Pedicel length of male flowers; a "sessile" alternative is not scored.
   - var_in: peduncle_length
     unit_in: unit
-    trait_name: peduncle_length
+    trait_name: inflorescence_peduncle_length
     entity_type: species
     value_type: value_type
     basis_of_value: measurement

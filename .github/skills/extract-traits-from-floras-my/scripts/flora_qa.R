@@ -323,15 +323,11 @@ flora_qa <- function(
       unique(dd$trait),
       map_chr(m$traits, \(t) t$trait_name)
     )
+    # traits.build 3.0: source_id must name `dataset` or a `source` entry.
     known <- c(
-      m$source$primary$key,
-      map_chr(m$source[setdiff(names(m$source), "primary")] %||% list(), \(s) {
-        s$key %||% NA_character_
-      })
+      m$source$dataset$key,
+      map_chr(m$source$source %||% list(), \(s) s$key %||% NA_character_)
     )
-    if (!is.null(m$source$secondary)) {
-      known <- c(known, m$source$secondary$key)
-    }
     out$source_ids_missing_in_metadata <- setdiff(unique(dd$source_id), known)
     out$yaml_parse_ok <- TRUE
     out$n_questions <- length(m$questions %||% list())

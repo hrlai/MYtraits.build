@@ -1,5 +1,5 @@
 source:
-  primary:
+  dataset:
     key: Wong_2010
     bibtype: InBook
     year: 2010
@@ -123,7 +123,7 @@ traits:
     methods: 'Hairs on the leaf surfaces of lateral, median or basal stem leaves (entity_measured). Ciliate margins are unmapped.'
   - var_in: leaf_heterogeneity
     unit_in: .na
-    trait_name: leaf_heterogeneity
+    trait_name: leaf_heterophylly
     entity_type: species
     value_type: value_type
     basis_of_value: expert_score
@@ -255,10 +255,10 @@ substitutions:
   - trait_name: leaf_hairs_adult_leaves
     find: short-hairy
     replace: hairy
-  - trait_name: leaf_heterogeneity
+  - trait_name: leaf_heterophylly
     find: dimorphic
     replace: anisophyllous
-  - trait_name: leaf_heterogeneity
+  - trait_name: leaf_heterophylly
     find: monomorphic basal and dimorphic lateral and median leaves
     replace: anisophyllous
   - trait_name: leaf_margin
