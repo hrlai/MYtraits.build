@@ -22,10 +22,18 @@ Do not hand-edit generated files.
 - `remake.yml` is generated from the same template source.
 - `config/traits.yml` is copied by hand from AusTraits (see
   [Related Projects](#related-projects)).
+- `README.md` is rendered from `README.qmd`.
+- `inst/notes/upstream_traits/requests.md`, `requests.csv` and
+  `unmapped_pooled.csv` are written by `make_report.R` (see [inst/](#inst)).
+- `export/` holds build output (git-ignored).
 
-Regenerate pipeline files with:
+Regenerate pipeline files with `uvr run .github/scripts/setup_pipeline.R`,
+which calls:
 
 `traits.build::build_setup_pipeline(method = "base", database_name = "MYtraits")`
+
+A Claude Code hook blocks edits to these files; CI fails if `build.R`,
+`remake.yml` or the upstream trait report is out of date.
 
 Do not change trait definitions in `config/traits.yml`. Raise the change
 upstream, then copy the updated file in.
@@ -91,11 +99,17 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
 - Add a package: add it to `uvr.toml`, run `uvr lock`, and commit `uvr.toml`
   and `uvr.lock` together. Cloud agents install with `uvr sync --frozen`,
   which fails on a stale lockfile.
-- `traits.build`, `austraits`, `taxonAlign` and `taxonAlign.dataprep` track
-  their default branch (no `rev` in `uvr.toml`). `uvr.lock` still fixes the
-  commit. Move to the latest commits with
+- `traits.build`, `austraits`, `traits.use`, `taxonAlign` and
+  `taxonAlign.dataprep` track their default branch (no `rev` in `uvr.toml`).
+  `uvr.lock` still fixes the commit. `traits.use` is a dependency of newer
+  `traits.build` and `austraits`; uvr does not read `Remotes:`, so it is
+  listed in `uvr.toml`. Move to the latest commits with
   `uvr lock -P traits.build -P austraits` (or
-  `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`.
+  `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`. Plain
+  `uvr lock` upgrades every package.
+- `.github/workflows/bump-deps.yml` runs the `traits.build` and `austraits`
+  bump on the 1st and 15th of each month (or on demand) and opens a PR with
+  the lockfile diff and the `waldo::compare()` of the two builds.
 - A bump of `traits.build` or `austraits` can change the compiled data with no
   error. A bump of `taxonAlign` can change name matches: rerun the taxonomy
   rebuild in `inst/notes/taxonomy/README.md`. Copy
@@ -106,7 +120,8 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
 - Cloud images default to the POSIX locale, under which R reads
   `config/traits.yml` only up to its first non-ASCII character. A UTF-8
   locale is set in `.github/agent-setup.sh` (Copilot), a SessionStart hook
-  in `.claude/settings.json` (Claude) and `.Rprofile` (any R session).
+  in `.claude/settings.json` (Claude) and `.Rprofile` (any R session). The
+  metadata.yml hook skips `.Rprofile` and sets it itself.
 
 ## Commands
 
@@ -120,6 +135,8 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
 ## R Code Style
 
 Match local style in the file being edited.
+[Air](https://posit-dev.github.io/air/) formats R code (`air.toml`; `build.R` is
+excluded); pre-commit runs it.
 
 - Keep existing pipe style (`%>%` or `|>`) within that file.
 - `library(...)` at file top is acceptable where already used.
@@ -217,6 +234,7 @@ before starting a task it covers, and follow it over the general guidance here.
   Sarawak) into a `data/<id>/` dataset (single taxon-description papers are a
   rare side case).
   Before editing the skill, read its "Changing this skill" section.
+  `.github/prompts/extract-flora.md` is the issue template for one family.
 
 Only skills listed here are maintained. Ignore other folders in
 `.github/skills/`.
@@ -233,26 +251,52 @@ Only skills listed here are maintained. Ignore other folders in
 - Do not commit PDFs, page images, or files with machine-specific paths.
 - Open a PR to `main` and do not merge it.
 
-## Validation and CI Assumptions
+In Claude Code, `.github/hooks/check_bash_command.R` enforces the staging and
+`main` rules and blocks opening a PR (`gh pr create`, or a `gh api` POST to
+`/pulls`) while the branch is behind `origin/main`. Other agents follow these
+rules by hand.
 
-There is no CI test workflow. `.github/workflows/copilot-setup-steps.yml` only
-prepares the Copilot cloud agent. `.github/workflows/claude.yml` runs Claude
-Code on `@claude` mentions in issues and PRs. Do not assume full test-framework
-requirements by default. If checks are requested, prefer local validation
-close to the transformation/build step and preserve `traits.build` schema
-expectations.
+## Validation and CI
 
-`.github/hooks/check_metadata_yml.py` flags `data/<id>/metadata.yml` mistakes
-that build without error: bare `y`/`n`/`yes`/`no` read as booleans,
-`custom_R_code:` not directly followed by `collection_date:`, and species-only
-traits next to real `locations:`. It runs as a Claude Code hook
+`.github/workflows/check.yml` runs on every PR. After setting up R with
+`.github/agent-setup.sh` it runs, in order:
+
+1. the pre-commit hooks on the files the PR changes;
+2. the skill tests (`scripts/test-flora-*.R`);
+3. `.github/scripts/setup_pipeline.R` and the upstream trait report, failing
+   if either changes a tracked file;
+4. `uvr run build.R`. The database stays on the runner: it is never
+   committed or uploaded.
+
+Run the same steps locally before opening a PR when a change touches them.
+Other workflows: `copilot-setup-steps.yml` prepares the Copilot cloud agent,
+`claude.yml` runs Claude Code on `@claude` mentions, and `bump-deps.yml` bumps
+dependencies (see [Environment](#environment)). There is no test framework
+beyond these; prefer local validation close to the transformation or build
+step, and preserve `traits.build` schema expectations.
+
+Pre-commit (`.pre-commit-config.yaml`; run `pre-commit install` once per
+clone):
+
+- Air formats R scripts.
+- rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`
+  and `requests.md` are generated and skipped.
+- Prettier formats YAML, with the defaults of the `redhat.vscode-yaml`
+  editor extension. `data/`, `config/` and `remake.yml` are skipped: their
+  YAML is written by `traits.build` and R's `yaml` package.
+- `check_metadata_yml.R` checks `data/<id>/metadata.yml` (below).
+- Commits to `main`, large files, PDFs and page images, and machine-specific
+  paths are refused.
+
+`.github/hooks/check_metadata_yml.R` flags `data/<id>/metadata.yml` mistakes
+that build without error: bare `y`/`n`/`yes`/`no` read as logicals,
+`custom_R_code:` not directly followed by `collection_date:`, and
+species-only traits next to real `locations:`. It runs as a Claude Code hook
 (`.claude/settings.json`) and a pre-commit hook. Other agents: run
-`python3 .github/hooks/check_metadata_yml.py data/<id>/metadata.yml` after
-editing a `metadata.yml`, and fix what it reports. It needs PyYAML
-(`pip install pyyaml`); without it, it prints a message and skips the check.
-`.github/hooks/check_main_up_to_date.py` blocks `gh pr create` while the
-branch is behind `origin/main`. It is a Claude Code hook only; other agents
-follow the [Git](#git) rules by hand.
+`uvr run .github/hooks/check_metadata_yml.R -- data/<id>/metadata.yml` after
+editing a `metadata.yml`, and fix what it reports.
+
+Hooks and CI scripts are R, run with `uvr run`. Do not add Python scripts.
 
 ## Ambiguity Resolution
 
