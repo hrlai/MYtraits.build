@@ -25,10 +25,12 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Cache R and packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.uvr
+            .uvr/library
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock') }}
       - name: Install R, uvr and packages
         run: bash .github/agent-setup.sh
-      - name: Run flora skill tests
-        run: |
-          for f in .github/skills/extract-traits-from-floras-my/scripts/test-flora-*.R; do
-            uvr run "$f"
-          done
