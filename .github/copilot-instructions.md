@@ -218,6 +218,11 @@ unless requested.
   `uvr run inst/notes/upstream_traits/make_report.R` to regenerate
   `requests.md`, `requests.csv` and `unmapped_pooled.csv`. Read its
   `README.md` first.
+- `inst/notes/flora_questions/`: open questions from flora datasets'
+  `metadata.yml`, ranked for botanists and curators. Edit `themes.csv` and
+  `decisions.csv` only, then run
+  `uvr run inst/notes/flora_questions/make_report.R` to regenerate
+  `questions.md` and `questions.csv`. Read its `README.md` first.
 - `inst/extdata/myflora/`: flora PDFs downloaded by `flora_fetch()`.
   Git-ignored. Never commit PDFs or rendered page images.
 - `inst/notes/taxonomy/`: how to align names and rebuild
