@@ -94,7 +94,7 @@ leaf midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft
 bracteoles,persistence,propose,medium,,bract_persistence,categorical,draft,,
 pedicels,size,existing,,pedicel_length,,,,,Flower pedicels; check why these stayed unmapped.
 male flower pedicel,size,existing,,pedicel_length,,,,,Sex-specific; check how to record.
-peduncle,size,existing,,peduncle_length,,,,,
+peduncle,size,existing,,inflorescence_peduncle_length,,,,,
 bracts,size,existing,,flower_bract_length,,,,,
 bracteoles,size,existing,,flower_bract_length,,,,,Check entity_measured.
 inflorescences,size,existing,,inflorescence_length,,,,,Some rows are shapes; check.
