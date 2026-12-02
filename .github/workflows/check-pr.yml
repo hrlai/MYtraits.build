@@ -1,4 +1,4 @@
-name: Check
+name: Check PR
 
 # Checks a PR: pre-commit hooks on the changed files, skill tests, generated
 # files up to date, and a full database build. The built database stays on the
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: check-${{ github.ref }}
+  group: check-pr-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:

@@ -11,7 +11,7 @@ name: Bump traits.build and austraits
 #
 # Needs Settings > Actions > General > "Allow GitHub Actions to create and
 # approve pull requests". PRs opened with GITHUB_TOKEN do not trigger other
-# workflows, so check.yml does not run on them; this workflow builds instead.
+# workflows, so check-pr.yml does not run on them; this workflow builds instead.
 on:
   schedule:
     - cron: "17 3 1,15 * *"
@@ -56,12 +56,26 @@ jobs:
           fi
       - name: Build with the new lockfile
         if: steps.lock.outputs.changed == 'true'
+        # A failed build still opens the PR, with the log, so a breaking
+        # release (such as traits.build 3.0.0) is reported, not hidden.
         run: |
-          UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps
-          uvr run build.R
-          uvr run .github/scripts/compare_databases.R -- \
-            "$RUNNER_TEMP/old.rds" export/data/curr/MYtraits.rds \
-            "$RUNNER_TEMP/compare.md"
+          if {
+            UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps &&
+              uvr run build.R
+          } > "$RUNNER_TEMP/build.log" 2>&1; then
+            uvr run .github/scripts/compare_databases.R -- \
+              "$RUNNER_TEMP/old.rds" export/data/curr/MYtraits.rds \
+              "$RUNNER_TEMP/compare.md"
+          else
+            cat "$RUNNER_TEMP/build.log"
+            {
+              echo "**The build failed with the new lockfile.** Last 60 lines:"
+              echo
+              echo '```text'
+              tail -n 60 "$RUNNER_TEMP/build.log"
+              echo '```'
+            } > "$RUNNER_TEMP/compare.md"
+          fi
       - name: Open or update PR
         if: steps.lock.outputs.changed == 'true'
         env:

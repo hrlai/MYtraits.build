@@ -16,8 +16,9 @@
 - `.github/hooks/` — R checks run by Claude Code and pre-commit hooks;
   `.claude/settings.json` wires them into Claude Code
 - `.github/scripts/` — R scripts run by CI workflows
-- `.github/workflows/` — CI (`check.yml`), dependency bump (`bump-deps.yml`)
-  and agent workflows
+- `.github/workflows/` — PR checks (`check-pr.yml`), dependency bump
+  (`bump-deps.yml`) and agent workflows
+- `.github/dependabot.yml` — monthly version bumps for GitHub Actions
 - `.pre-commit-config.yaml`, `air.toml`, `.rumdl.toml` — pre-commit hooks and
   formatter settings
 

@@ -1,0 +1,11 @@
+# Version bumps for the actions used in .github/workflows/. R packages are
+# bumped by bump-deps.yml: Dependabot cannot read uvr.toml or uvr.lock.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

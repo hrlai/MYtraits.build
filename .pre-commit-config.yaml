@@ -1,5 +1,5 @@
 # Run `pre-commit install` once per clone (or use prek, a drop-in runner).
-# CI (.github/workflows/check.yml) runs these hooks on the files a PR changes.
+# CI (.github/workflows/check-pr.yml) runs these hooks on the files a PR changes.
 # The metadata.yml check needs uvr and the project library (`uvr sync`).
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks

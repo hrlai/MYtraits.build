@@ -258,7 +258,7 @@ rules by hand.
 
 ## Validation and CI
 
-`.github/workflows/check.yml` runs on every PR. After setting up R with
+`.github/workflows/check-pr.yml` runs on every PR. After setting up R with
 `.github/agent-setup.sh` it runs, in order:
 
 1. the pre-commit hooks on the files the PR changes;
