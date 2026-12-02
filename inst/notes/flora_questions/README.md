@@ -11,6 +11,24 @@ Questions that need a new trait or level go to the AusTraits Plant Dictionary
 through `inst/notes/upstream_traits/`; this page lists them only for
 completeness.
 
+## For reviewers
+
+A reviewer (taxonomist, botanist or flora editor) needs one file:
+`questions.md`, opened from the permalink we send. The repository is public,
+so GitHub shows the page without an account.
+
+- Read the section for your audience. Start at Tier 1; each item names the
+  ID to reply by and opens to show the questions it groups.
+- Reply to whoever sent the link, by email or any other channel. Give the ID
+  (a theme such as `compound_fruit_size`, or a question such as
+  `Kochummen_2000 q2`) and your view in a sentence. "Not sure" is an answer.
+- `questions.csv` holds the same questions as a table, for reviewers who
+  prefer a spreadsheet. It is optional.
+
+Reviewers do not edit any file, need no GitHub account and never see
+`themes.csv`, `decisions.csv` or `metadata.yml`. The dataset curators copy
+each answer into `decisions.csv` (see [Update cycle](#update-cycle)).
+
 ## Files
 
 | File | Edited by | Purpose |

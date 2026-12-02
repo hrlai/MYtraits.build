@@ -4,7 +4,7 @@
 
 **Updated 2026-12-02.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Below are those questions, grouped so that one answer settles many, and ranked so the most consequential come first.
 
-**How to reply:** quote the ID in backticks (for example `compound_fruit_size` or `Kochummen_2000 q2`) and give your view in a sentence. "Not sure" is a useful answer too. What the database holds is summarised in the companion [coverage report](../flora_coverage/flora_summary.md).
+**How to reply:** write to whoever sent you this page, by email or any other channel. Give the ID (for example `compound_fruit_size` or `Kochummen_2000 q2`) and your view in a sentence. You do not need a GitHub account or to edit any file. "Not sure" is a useful answer too. What the database holds is summarised in the companion [coverage report](../flora_coverage/flora_summary.md).
 
 ## Summary
 
