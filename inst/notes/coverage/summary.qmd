@@ -15,10 +15,6 @@ format:
     wrap: none
 execute:
   echo: false
-knitr:
-  opts_knit:
-    # Run chunks from the project root, so paths match build.R.
-    root.dir: "../../.."
 ---
 
 ```{r}
