@@ -1163,6 +1163,12 @@ from the other source, then check:
   mapping, accepted hedge, unresolved unmapped term, or out-of-range value only
   when it needs review. Keep a factual unmapped summary in `notes` or
   `raw/unmapped_terms.csv` instead.
+- Never renumber or delete a question once merged: reviewers cite it as
+  `<ID> qN` in `inst/notes/flora_questions/`. When the user answers one,
+  keep it in `metadata.yml` and set its row in that folder's
+  `decisions.csv` (`status = answered`, `answer`, `answered_by`,
+  `answer_date`). Cite a question in a row's `notes` as `<ID> question N`,
+  one question per citation, so the report can count the rows it affects.
 - Use unquoted `.na` for absent optional metadata fields, not the literal string
   `'.na'`. The latter is data, not YAML null, and can make
   `process_flag_excluded_observations()` fail with an unnamed-column error.
