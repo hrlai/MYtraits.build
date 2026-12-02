@@ -24,9 +24,9 @@ jobs:
       - name: Cache R and packages
         uses: actions/cache@v4
         with:
-          path: |
-            ~/.uvr
-            .uvr/library
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
           key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock') }}
       - name: Install R, uvr and packages
         run: bash .github/agent-setup.sh
