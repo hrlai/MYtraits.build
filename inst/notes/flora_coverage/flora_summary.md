@@ -1,7 +1,7 @@
 # What MYtraits holds: a coverage summary
 
 
-Generated 2026-12-01 by `inst/notes/coverage/summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit 4e66081). Do not edit by hand.
+Generated 2026-12-01 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit 4e66081). Do not edit by hand.
 
 MYtraits compiles plant trait data for Malaysia from two kinds of source. **Flora** data are characters transcribed from family treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak) and taxon descriptions, so each value describes a species from herbarium specimens. **Field-measured** data come from studies that measured plants in plots, gardens or nurseries. Taxon names are aligned with taxonAlign to the World Checklist of Vascular Plants (WCVP), restricted to taxa with GBIF records in Malaysia, Brunei and Singapore; a taxon is one aligned name, which may be a species, an infraspecific taxon, or a genus or family placeholder (`Genus sp. [...]`).
 

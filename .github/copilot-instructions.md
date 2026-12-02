@@ -222,6 +222,12 @@ unless requested.
   `README.md` first.
 - `inst/extdata/myflora/`: flora PDFs downloaded by `flora_fetch()`.
   Git-ignored. Never commit PDFs or rendered page images.
+- `inst/notes/flora_coverage/`: one-page summary of what MYtraits holds, for
+  taxonomists and botanists. Edit `flora_summary.qmd` only; render from the
+  project root with `uvr run build.R && quarto render
+  inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
+  generated. Reports for other audiences get their own `<audience>_summary`
+  file here.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference
