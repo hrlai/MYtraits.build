@@ -24,9 +24,24 @@ $SUDO ln -sf "$HOME/.local/bin/uvr" /usr/local/bin/uvr
 uvr r install "$(cat .r-version)"
 # Packages come as P3M Linux binaries; uvr installs the system libraries they
 # link against (from uvr.lock) instead of a hand-kept apt list.
+# uvr 0.4.8 checks system libraries only for packages it downloads, so with a
+# warm ~/.uvr (CI cache hit) it installs none. Keep the apt list uvr chose on
+# a cold run in ~/.uvr, so it is cached with the packages, and replay it.
+sysdeps="$HOME/.uvr/apt-packages.txt"
+if [ -s "$sysdeps" ]; then
+  $SUDO apt-get update -qq
+  xargs $SUDO apt-get install -y -qq < "$sysdeps"
+fi
+sync_log=$(mktemp)
 # Retry: CRAN downloads sometimes fail with a transient 503.
 for attempt in 1 2 3; do
-  UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps && break
+  UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps 2>&1 |
+    tee -a "$sync_log" && break
   [ "$attempt" -lt 3 ] || exit 1
   sleep $((attempt * 15))
 done
+pkgs=$(sed -e 's/\x1b\[[0-9;]*m//g' -n -e 's/.*apt-get install -y //p' \
+  "$sync_log" | tail -n 1)
+if [ -n "$pkgs" ]; then
+  echo "$pkgs" > "$sysdeps"
+fi
