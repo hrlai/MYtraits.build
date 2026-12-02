@@ -1,12 +1,11 @@
-# Flora questions for botanists and flora editors
+# Flora questions for taxonomists and botanists
 
 This folder collects the open questions that flora extraction leaves in each
 flora dataset's `metadata.yml` (`questions:`). It groups them into themes and
 ranks them. `questions.qmd` renders the same content twice: as a page on
 GitHub, `questions.md`, which keeps the record, and as a Word file,
-`questions.docx`, which we email to taxonomists, botanists and flora
-editors. It is
-the companion of the coverage report (`inst/notes/flora_coverage/`): that one
+`questions.docx`, which we email to taxonomists and botanists. It is the
+companion of the coverage report (`inst/notes/flora_coverage/`): that one
 shows what the database holds, this one asks what we could not decide.
 
 Questions that need a new trait or level go to the AusTraits Plant Dictionary
@@ -17,17 +16,19 @@ completeness.
 
 Most reviewers do not use GitHub, so they work in Word only:
 
-1. We email every reviewer the same `questions.docx`.
-2. Its "Where to start" note sends each reviewer to the section that best
-   fits their role: "Questions for taxonomists and botanists" (how to read
-   the botany) or "Questions for flora editors" (the printed source). The
-   other sections stay open, so they can read or answer anything else.
-3. The reviewer starts at Tier 1 of their section and types a sentence or
-   two in the shaded box under each item. "Not sure" is an answer; an empty
-   box skips the item. The trait vocabulary and MYtraits team lists need no
-   reply and have one comment box each.
-4. The reviewer adds their name in the box at the top, saves the file with
-   their name in the file name, and emails it back.
+1. We email every reviewer the same `questions.docx`. It opens with a
+   thank-you, the MYtraits logo and the maintainer's contact.
+2. Its "Where to start" note sends the reviewer to "Questions for
+   taxonomists and botanists", ranked most important first. The trait
+   vocabulary and MYtraits team lists after it need no reply and have one
+   comment box each.
+3. Each item shows its question in bold, then a shaded box. The reviewer
+   types a sentence or two there. "Not sure" is an answer; an empty box
+   skips the item. A theme's questions as each flora wrote them sit under
+   the box in a heading that starts collapsed (Word 2013 or later); the
+   reviewer opens it with the triangle beside it.
+4. The reviewer adds their name and email in the boxes at the top, saves
+   the file with their name in the file name, and emails it back.
 
 Reviewers edit only the answer boxes. They need no GitHub account and never
 see `themes.csv`, `decisions.csv` or `metadata.yml`. Anyone who prefers
@@ -58,7 +59,9 @@ quarto render inst/notes/flora_questions/questions.qmd
 
 This writes `questions.md` and `questions.docx` next to the `.qmd`. Add
 `--to gfm` to write only `questions.md`. The two differ only where the
-formats do: the Word file has answer boxes instead of collapsed blocks.
+formats do: the Word file has the name, email and answer boxes, and folds
+the questions as written under collapsed headings where GitHub uses
+collapsed blocks.
 
 Inputs:
 
@@ -73,8 +76,8 @@ Inputs:
 The render stops on a typo in the hand files: a question that no longer
 exists, an unknown theme, audience or status, an answered row without an
 answer, or a question whose audience differs from its theme's. The render
-log shows the counts, then stub rows for questions not yet in
-`decisions.csv`.
+log shows the counts, the asks by audience and tier, then stub rows for
+questions not yet in `decisions.csv`.
 
 ## The hand files
 
@@ -90,9 +93,9 @@ log shows the counts, then stub rows for questions not yet in
 
 - `theme`: blank when the question shares its decision with no other.
 - `audience`:
-  - `taxonomist`: how to read the botany or the flora's wording;
-  - `flora_editor`: the printed source (misprints, headings, page or voucher
-    citations, taxon identity); these also go with the source-file request
+  - `taxonomist`: how to read the botany, the flora's wording or the
+    printed source (misprints, headings, page or voucher citations, taxon
+    identity); the printed-source ones also go with the source-file request
     (#91);
   - `apd`: needs a new trait or level;
   - `dataset_curator`: our own scope or format choice, as the dataset
@@ -121,6 +124,8 @@ it cannot say which one it depends on. Floras that do not cite questions in
 row notes count only what the text states, so treat the number as a lower
 bound.
 
+Reviewers see only the rank order, not the tiers.
+
 ## Update cycle
 
 Run this after each wave of flora datasets has merged, or when answers come
@@ -144,11 +149,12 @@ parallel branches would conflict on the generated files.
    (the name at the top) and `answer_date` (the day it came back) in
    `decisions.csv`, and leaves empty boxes open. When several reviewers
    answer the same item, it keeps every answer, each prefixed with its
-   reviewer's name, and lists all names in `answered_by`.
+   reviewer's name, and lists all names in `answered_by`. The reviewer's
+   email is for following up only: never commit it.
 7. Act on the answers: change the skill rule (drop its `provisional` marker
    or rewrite it), and rebuild the affected datasets as the skill describes.
    Keep the question in `metadata.yml`; it is the record of what was asked.
-   Render again so `questions.md` moves the question to "Answered".
+   Render again: the answered question drops off the page.
 
 Related: the accuracy audit of extracted values (#151) goes to the same
 reviewers; its review sheet is a guide, and the same Word format can serve

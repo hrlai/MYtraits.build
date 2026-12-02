@@ -223,7 +223,7 @@ unless requested.
   `requests.md`, `requests.csv` and `unmapped_pooled.csv`. Read its
   `README.md` first.
 - `inst/notes/flora_questions/`: open questions from flora datasets'
-  `metadata.yml`, ranked for botanists and flora editors. Edit `themes.csv`
+  `metadata.yml`, ranked for taxonomists and botanists. Edit `themes.csv`
   and `decisions.csv` only, then run
   `quarto render inst/notes/flora_questions/questions.qmd --to gfm` to
   regenerate `questions.md`. The Word file sent to reviewers,
