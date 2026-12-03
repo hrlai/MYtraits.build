@@ -165,7 +165,7 @@ paras <- paras |>
     section = case_when(
       rank == "family" & str_detect(text, "^A family") ~ "Note",
       label_len == 0 &
-        !section %in% c("Description", "Nomenclature", "Unlabelled note") ~
+        section %notin% c("Description", "Nomenclature", "Unlabelled note") ~
         "Note",
       TRUE ~ section
     )

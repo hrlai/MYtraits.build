@@ -158,7 +158,7 @@ split_clauses <- function(text, first_par = TRUE) {
         part_organs
       } else {
         part_organs[
-          !part_organs$organ %in%
+          part_organs$organ %notin%
             c(
               "base",
               "margin",
@@ -635,7 +635,7 @@ parse_description <- function(p, score = TRUE) {
           )
         )
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -703,7 +703,7 @@ parse_description <- function(p, score = TRUE) {
   # only the first size of a trait in a piece is scored, unless it is a rarer
   # alternative ("Tree to 20 m, rarely to 30 m tall")
   dup_size <- mapped |>
-    filter(unit %in% c("mm", "cm", "m"), !cq %in% rare_q) |>
+    filter(unit %in% c("mm", "cm", "m"), cq %notin% rare_q) |>
     arrange(id) |>
     group_by(sentence, piece, trait, entity_measured) |>
     filter(id != first(id)) |>
@@ -711,7 +711,7 @@ parse_description <- function(p, score = TRUE) {
   mapped <- mapped |>
     filter(!(id %in% dup_size & unit %in% c("mm", "cm", "m"))) |>
     select(-sentence, -piece)
-  scored[cl$id %in% dup_size & !cl$id %in% mapped$id] <- FALSE
+  scored[cl$id %in% dup_size & cl$id %notin% mapped$id] <- FALSE
   unmapped <- cl |>
     filter(!scored, !hair_done) |>
     transmute(
@@ -933,7 +933,7 @@ own <- bind_rows(own_sp, genus_rows, genus_un)
 
 later <- paras |>
   filter(
-    !section %in% c("Description", "Nomenclature"),
+    section %notin% c("Description", "Nomenclature"),
     rank %in% c("family", "genus", "species", "variety")
   ) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
