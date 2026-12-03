@@ -92,6 +92,7 @@ check_file <- function(path) {
   data <- tryCatch(
     yaml::yaml.load(paste(lines, collapse = "\n")),
     error = function(e) {
+      # jarl-ignore undesirable_operator: record the parse error in check_file().
       notes <<- c(
         notes,
         paste("File does not parse as YAML:", conditionMessage(e))

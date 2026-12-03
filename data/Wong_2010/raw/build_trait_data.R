@@ -195,7 +195,7 @@ plant_piece <- function(p, piece, nxt, prv = "") {
   lw <- str_to_lower(piece)
   cq <- str_match(lw, flora_qual_re)[, 2]
   hab <- c(
-    if (str_detect(lw, "\\bcreeping\\b") & !str_detect(lw, "connections")) {
+    if (str_detect(lw, "\\bcreeping\\b") && !str_detect(lw, "connections")) {
       "creeping"
     },
     if (str_detect(lw, "stiffly erect")) "erect",
@@ -243,7 +243,7 @@ plant_piece <- function(p, piece, nxt, prv = "") {
   # "stems glabrous", "stems hairy", "stems short-hairy on ..."; cuprea
   # "with glabrous, ascending stems" splits at the comma.
   if (
-    str_detect(lw, "^stems ") |
+    str_detect(lw, "^stems ") ||
       (lw == "with glabrous" && str_detect(nxt, "^ascending stems"))
   ) {
     out$st <- score(p, piece, "stem_hairs", NA_character_)
@@ -253,7 +253,7 @@ plant_piece <- function(p, piece, nxt, prv = "") {
   # A colour list can run past a comma: "living leafy parts variously dark
   # green to purple-green, deep pink or even coppery".
   if (
-    str_detect(lw, "leafy parts|whole plant|living parts") |
+    str_detect(lw, "leafy parts|whole plant|living parts") ||
       (str_detect(prv, "leafy parts|whole plant|living parts") &&
         str_detect(lw, "^[a-z ]*(pink|coppery|purple|green)$"))
   ) {

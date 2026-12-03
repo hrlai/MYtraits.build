@@ -483,7 +483,7 @@ score_chunk <- function(cl) {
       }
     },
     tepals = if (
-      so %in% c("tepals", "flowers") | str_detect(so, "^(male|female)")
+      so %in% c("tepals", "flowers") || str_detect(so, "^(male|female)")
     ) {
       em <- flower_em(so)
       m <- str_match(
