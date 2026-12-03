@@ -730,22 +730,21 @@ Bespoke checklist (decisions that changed per family):
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
   corolla (or corolla tube) length -> `flower_length` with
   `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30; `corolla tube` when only the tube is measured).
-  Provisional (DeKok_2023 question 4): the lobes of a gamopetalous corolla
-  measured apart from its tube ("tube c. 4 mm long, lobes 4, elliptic,
-  2--2.5 x 0.8--1.2 mm") -> lobe length as `flower_petal_length` with
-  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`), as calyx
-  lobes are sepals; `actinomorphic` -> `actinomorphic_general`; ovary locules
-  -> carpels (one locule per carpel) only when placentation is axile or not
-  stated. A 1-locular ovary with parietal placentation has several fused
-  carpels: count stigma lobes, placentas or fruit valves when the text gives
-  them, otherwise leave carpels unscored (CampbellGasis_1996). Provisional
-  (Cheek_2012 question 4): tepal length of a flower with one perianth whorl and
-  no petals -> `flower_sepal_length`; capsule valve length ("Fruits: valves
-  25--29 x 2.2--2 mm") -> `fruit_length`; tepal colour -> `flower_colour`.
-  Soepadmo_2000 applies the tepal rule to perianth lobes and asks again
-  (question 1). Provisional (Prance_2012 questions 2, 3 and 7): receptacle tube
-  (hypanthium) length -> `flower_tube_length` with
+  (user, 2026-10-30; `corolla tube` when only the tube is measured). Provisional
+  (DeKok_2023 question 4): the lobes of a gamopetalous corolla measured apart
+  from its tube ("tube c. 4 mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm")
+  -> lobe length as `flower_petal_length` with `entity_measured = corolla lobe`
+  (`<sex> flower corolla lobe`), as calyx lobes are sepals; `actinomorphic` ->
+  `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
+  when placentation is axile or not stated. A 1-locular ovary with parietal
+  placentation has several fused carpels: count stigma lobes, placentas or fruit
+  valves when the text gives them, otherwise leave carpels unscored
+  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
+  flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
+  valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
+  colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
+  lobes and asks again (question 1). Provisional (Prance_2012 questions 2, 3 and
+  7): receptacle tube (hypanthium) length -> `flower_tube_length` with
   `entity_measured = receptacle tube`; mesocarp thickness ->
   `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
   a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
@@ -768,32 +767,32 @@ Bespoke checklist (decisions that changed per family):
   with 2--6 completely fused anthers", "anthers 7--11") ->
   `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
   stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional
-  (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or female
-  flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
-  `entity_measured = male flower` or `female flower`; a corolla length "in
-  bud" is not `flower_length`. `leaf_intramarginal_vein` follows the
-  treatment's own key where it defines the term: lateral veins "joining to
-  form an intramarginal vein" -> present (with
-  `leaf_intramarginal_vein_position` from "close to" or "at a distance from"
-  the margin), "(arching and) diminishing toward the margin" -> absent;
-  "intramarginal vein-loops" and hedged statements stay unmapped. "not
-  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
-  unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
-  `bud_length` / `bud_width` with `entity_measured = male flower bud` or
-  `female flower bud`, as for Ashton_2004. Any stated aril ->
+  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
+  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
+  divided into 4 lobes") -> `flower_perianth_merism` with
+  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
+  is not `flower_length`. `leaf_intramarginal_vein` follows the treatment's own
+  key where it defines the term: lateral veins "joining to form an intramarginal
+  vein" -> present (with `leaf_intramarginal_vein_position` from "close to" or
+  "at a distance from" the margin), "(arching and) diminishing toward the
+  margin" -> absent; "intramarginal vein-loops" and hedged statements stay
+  unmapped. "not subglaucous below" -> `leaf_glaucousness = not_glaucous`. The
+  closed bud of a unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm
+  long") -> `bud_length` / `bud_width` with `entity_measured = male flower bud`
+  or `female flower bud`, as for Ashton_2004. Any stated aril ->
   `dispersal_appendage = aril`; aril colour has no trait. Pericarp thickness ->
   `fruit_wall_thickness`. A perianth colour after an "inside" clause ("inside
-  glabrous, greenish creamy") stays unmapped: its surface is unclear.
-  A calyx printed as a whole and by its lobes ("calyx glabrous, 1.5--2.5 mm
-  long, lobes 1--1.5 mm long", or by tube and lobes) -> calyx lobe length as
-  `flower_sepal_length` with `entity_measured = calyx lobe` (`<sex> flower
-  calyx lobe` in unisexual flowers); the whole calyx or tube length stays
-  unmapped (Nooteboom_2010 question 2; confirmed by DeKok_2023, 164 rows).
-  Provisional (Nooteboom_2010 question 8): the hypanthium enclosing an inferior ovary ("hypanthium ... 1--1.5 mm high,
-  completely covering the fruit", Symplocaceae) stays unmapped; it is not the
-  free receptacle tube of Prance_2012. Provisional (Turner_2014 questions 4, 6
-  and 7): petal whorls described apart ("outer petals ...; inner petals ...") ->
+  glabrous, greenish creamy") stays unmapped: its surface is unclear. A calyx
+  printed as a whole and by its lobes ("calyx glabrous, 1.5--2.5 mm long, lobes
+  1--1.5 mm long", or by tube and lobes) -> calyx lobe length as
+  `flower_sepal_length` with `entity_measured = calyx lobe`
+  (`<sex> flower calyx lobe` in unisexual flowers); the whole calyx or tube
+  length stays unmapped (Nooteboom_2010 question 2; confirmed by DeKok_2023, 164
+  rows). Provisional (Nooteboom_2010 question 8): the hypanthium enclosing an
+  inferior ovary ("hypanthium ... 1--1.5 mm high, completely covering the
+  fruit", Symplocaceae) stays unmapped; it is not the free receptacle tube of
+  Prance_2012. Provisional (Turner_2014 questions 4, 6 and 7): petal whorls
+  described apart ("outer petals ...; inner petals ...") ->
   `flower_petal_length` and `flower_colour` with
   `entity_measured = outer petals` or `inner petals`; fruiting pedicels stay
   unmapped (flower pedicels -> `pedicel_length`); seed "c. 4 mm thick" ->
