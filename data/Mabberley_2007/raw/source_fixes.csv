@@ -1,0 +1,5 @@
+pattern,replacement,page,reason
+"stylehead subdiscoid, yellow, Fruits","stylehead subdiscoid, yellow. Fruits",,"punctuation (Dysoxylum cauliflorum): comma for full stop before the fruit sentence; no value change"
+"disc c\. 0\. 4 mm tall","disc c. 0.4 mm tall",,"split decimal in the text layer (Walsura dehiscens disc): 0. 4 read as 0.4"
+"disc torus-shaped, c\. 0\. 5 mm tall","disc torus-shaped, c. 0.5 mm tall",,"split decimal in the text layer (Walsura grandifolia disc): 0. 5 read as 0.5"
+"stylehead c\. 0\. 4 × 0\.7–1 mm","stylehead c. 0.4 × 0.7–1 mm",,"split decimal in the text layer (Walsura pinnata stylehead): 0. 4 read as 0.4"

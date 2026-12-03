@@ -53,6 +53,7 @@ Worked examples, all in this repository:
 | `data/Turner_2014` | Annonaceae, TFSS vol. 8 | born-digital PDF, scripted clause parser after Ashton_2004, 160 species | monocarp is the fruit; colours on drying not scored; outer and inner petals by `entity_measured`; climbing genera annotated in the key to genera not scored; male and female flower sentences |
 | `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
+| `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
 Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
@@ -563,10 +564,12 @@ had 60 species-level headings, and contained infraspecific headings.
   varieties or subspecies under a species description are a separate case,
   treated three ways so far: unmapped (Kochummen_1995, Kochummen_2000),
   scored at variety rank (Jones_1995) and inherited (Ashton_2004);
-  Kochummen_2000 question 3 asks for one rule. Ng_2002 follows Jones_1995:
-  couplet lines dropped, the description after each variety name scored at
-  variety rank, silent traits inherited from the species (provisional,
-  Ng_2002 question 1).
+  Kochummen_2000 question 3 asks for one rule. Ng_2002 and Mabberley_2007
+  follow Jones_1995: couplet lines dropped, the description after each
+  variety or subspecies name scored at that rank, silent traits inherited
+  from the species (provisional, Ng_2002 question 1, Mabberley_2007
+  question 4). The unlabelled distribution and ecology lines of these taxa
+  get a label in `post_blocks` (`dist_start`, `eco_start` in the segmenters).
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
@@ -779,15 +782,20 @@ Bespoke checklist (decisions that changed per family):
   questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
   divided into 4 lobes") -> `flower_perianth_merism` with
   `entity_measured = male flower` or `female flower`; a corolla length "in bud"
-  is not `flower_length`. `leaf_intramarginal_vein` follows the treatment's own
-  key where it defines the term: lateral veins "joining to form an intramarginal
-  vein" -> present (with `leaf_intramarginal_vein_position` from "close to" or
-  "at a distance from" the margin), "(arching and) diminishing toward the
-  margin" -> absent; "intramarginal vein-loops" and hedged statements stay
-  unmapped. "not subglaucous below" -> `leaf_glaucousness = not_glaucous`. The
-  closed bud of a unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm
-  long") -> `bud_length` / `bud_width` with `entity_measured = male flower bud`
-  or `female flower bud`, as for Ashton_2004. Any stated aril ->
+  is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
+  or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
+  5", "corolla ... divided into 5 lobes") -> `flower_perianth_merism`, calyx
+  lobe number then unmapped; anthers of a staminal tube ("anthers 8--10") ->
+  `flower_fertile_stamens_count`, one stamen per anther, antherodes not counted.
+  `leaf_intramarginal_vein` follows the treatment's own key where it defines the
+  term: lateral veins "joining to form an intramarginal vein" -> present (with
+  `leaf_intramarginal_vein_position` from "close to" or "at a distance from" the
+  margin), "(arching and) diminishing toward the margin" -> absent;
+  "intramarginal vein-loops" and hedged statements stay unmapped. "not
+  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
+  unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
+  `bud_length` / `bud_width` with `entity_measured = male flower bud` or
+  `female flower bud`, as for Ashton_2004. Any stated aril ->
   `dispersal_appendage = aril`; aril colour has no trait. Pericarp thickness ->
   `fruit_wall_thickness`. A perianth colour after an "inside" clause ("inside
   glabrous, greenish creamy") stays unmapped: its surface is unclear. A calyx
@@ -813,14 +821,18 @@ Bespoke checklist (decisions that changed per family):
   pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count` with
   `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..." sentence
   is the leaflet: shape, base, apex and hairs on the leaf traits with
-  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`.
-  "petiole and rachis" together is not `petiole_length`. A size "including the
-  wing" is scored with a note (Hou_2000 question 4). A Leguminosae subfamily
-  treatment is the family rank: `taxon_rank = subfamily`, scored
-  `inferred_from_family` (Hou_2000 question 7). Provisional (Prance_1995
-  question 2): leaves "with stomatal crypts" ->
-  `leaf_stomatal_position = encrypted`; "without stomatal crypts" has no level
-  and stays unmapped.
+  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`. The
+  same holds for a "blades" piece inside the leaf sentence of a compound leaf.
+  Lateral leaflets "on each side of rachis" ("lateral leaflets 9--12(--17) on
+  each side of rachis") -> `leaflet_count` with `unit = pairs` and
+  `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
+  leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
+  rachis" together is not `petiole_length`. A size "including the wing" is
+  scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
+  the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
+  (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
+  stomatal crypts" -> `leaf_stomatal_position = encrypted`; "without stomatal
+  crypts" has no level and stays unmapped.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
   Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
   `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;

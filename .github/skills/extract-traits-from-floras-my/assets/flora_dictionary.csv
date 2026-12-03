@@ -104,6 +104,7 @@
 "inflorescence_type","panicle|paniculate","panicle","Coode_2018;Lim_2010",""
 "inflorescence_type","fascicle|fasciculate","","Coode_2018;Lim_2010",""
 "inflorescence_type","solitary","solitary","Coode_2018;Lim_2010;Adema_1996",""
+"inflorescence_type","supra-?axillary|extra-?axillary|infra-?axillary","","Mabberley_2007","beside or above the axil, not in it; no level; must precede 'axillary'"
 "inflorescence_type","axillary","axillary","Coode_2018;Lim_2010;Adema_1996",""
 "inflorescence_type","\bterminal\b","terminal","Coode_2018;Lim_2010;Adema_1996",""
 "inflorescence_type","thyrs[a-z]*","panicle","Kochummen_1995",""

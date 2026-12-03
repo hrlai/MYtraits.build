@@ -1,0 +1,517 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aglaia angustifolia,lectotype,U,39273,Teijsmann,HB 689,,Loeboe-Aloeng,Sumatra,Indonesia,"Type, p.37",type of basionym Hartighsea angustifolia; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia angustifolia,isolectotype,L,9081321277,Teijsmann,HB 689,,Loeboe-Aloeng,Sumatra,Indonesia,"Type, p.37",type of basionym Hartighsea angustifolia; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia argentea,lectotype,L,9108162,Blume,s.n.,,Mt. Salak,Java,Indonesia,"Type, p.38",lectotype designated by Pannell 1992; country inferred (Java)
+Aglaia beccarii,holotype,G,,Beccari,PB 3297,,,Sarawak,Malaysia,"Type, p.39",holotype and isotype both cited at G as printed; Borneo
+Aglaia beccarii,isotype,G,,Beccari,PB 3297,,,Sarawak,Malaysia,"Type, p.39",holotype and isotype both cited at G as printed; Borneo
+Aglaia beccarii,figure specimen,,,Beaman,7262,,,,,"Fig. 1, p.40",Fig. 1A-D (fruiting leafy twig of small tree; detail of midrib and lateral vein on lower leaflet surface; stellate hair; peltate scale)
+Aglaia beccarii,figure specimen,,,Beaman et al.,10613,,,,,"Fig. 1, p.40",Fig. 1E-F (part of male inflorescence; longitudinal section of male flower)
+Aglaia beccarii,figure specimen,,,Pennington,7925,,,,,"Fig. 1, p.40",Fig. 1G-J (fruiting leafy twig of large tree; detail of midrib and lateral vein; peltate scale; stellate hair)
+Aglaia beccarii,figure specimen,,,Pennington,7943,,,,,"Fig. 1, p.40",Fig. 1K-M (part of female inflorescence; longitudinal section of female flower; detail of aperture of staminal tube)
+Aglaia bullata,holotype,FHO,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia bullata,isotype,K,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia bullata,isotype,KEP,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia bullata,isotype,L,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia bullata,isotype,MO,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia bullata,isotype,SAR,,Ilias,S 36269,,"Kapit district, Bt. Goram, right bank of Ulu Sg. Apah",Sarawak,Malaysia,"Type, p.41",Borneo
+Aglaia coriacea,lectotype,U,39257,Korthals,s.n.,,G. Bahay,Kalimantan,Indonesia,"Type, p.42",lectotype designated by Pannell 1992; country inferred (Kalimantan); Borneo
+Aglaia coriacea,isolectotype,L,9081321382,Korthals,s.n.,,G. Bahay,Kalimantan,Indonesia,"Type, p.42",lectotype designated by Pannell 1992; country inferred (Kalimantan); Borneo
+Aglaia crassinervia,lectotype,K,,Helfer,1609,,Tenasserim,Tenasserim,Myanmar,"Type, p.43",= Kew Distr. 1038; lectotype designated by Pannell 1992
+Aglaia crassinervia,isolectotype,L,,Helfer,1609,,Tenasserim,Tenasserim,Myanmar,"Type, p.43",= Kew Distr. 1038; lectotype designated by Pannell 1992
+Aglaia crassinervia,isolectotype,W,,Helfer,1609,,Tenasserim,Tenasserim,Myanmar,"Type, p.43",= Kew Distr. 1038; lectotype designated by Pannell 1992
+Aglaia crassinervia,figure specimen,,,Pennington,7855,,,,,"Fig. 2, p.45","Fig. 2A-B (leafy twig with male inflorescences; longitudinal section of male flower); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 215, f. 58"
+Aglaia crassinervia,figure specimen,,,Mabberley,1703,,,,,"Fig. 2, p.45","Fig. 2C-D (twig with female inflorescence; longitudinal section of female flower); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 215, f. 58"
+Aglaia crassinervia,figure specimen,,,Sangkachand,1602,,,,,"Fig. 2, p.45","Fig. 2E-F (infructescence; peltate scale); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 215, f. 58"
+Aglaia cucullata,lectotype,BM,,Roxburgh,1238,,,,India,"Type, p.44",type of basionym Amoora cucullata; number printed in quotes (‘1238’); lectotype designated by Pannell 1992
+Aglaia cumingiana,lectotype,K,,Cuming,1008,,Prov. Albay,Luzon,Philippines,"Type, p.46",lectotype designated by Pannell 1992
+Aglaia cumingiana,isolectotype,BO,,Cuming,1008,,Prov. Albay,Luzon,Philippines,"Type, p.46",lectotype designated by Pannell 1992
+Aglaia cumingiana,isolectotype,OXF,,Cuming,1008,,Prov. Albay,Luzon,Philippines,"Type, p.46",lectotype designated by Pannell 1992
+Aglaia cumingiana,isolectotype,W,,Cuming,1008,,Prov. Albay,Luzon,Philippines,"Type, p.46",lectotype designated by Pannell 1992
+Aglaia densisquama,holotype,FHO,,Banyeng & Benang,S 25209,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.47",Borneo
+Aglaia densisquama,isotype,L,,Banyeng & Benang,S 25209,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.47",Borneo
+Aglaia densisquama,isotype,SAR,,Banyeng & Benang,S 25209,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.47",Borneo
+Aglaia edulis,lectotype,K-W,,Wallich,Cat. 1279 C,,Silhet,Silhet,India,"Type, p.48",type of basionym Milnea edulis; printed Wall. Cat. 1279 C; lectotype designated by Pannell 1992; country inferred (Silhet)
+Aglaia elaeagnoidea,lectotype,P,,Baudin,s.n.,,,,Australia,"Type, p.49",type of basionym Nemedra elaeagnoidea; lectotype designated by Mabberley in Fl. Nouv.-Calédon. Dépend. 15 (1988) 75
+Aglaia elaeagnoidea,isolectotype,BM,,Baudin,s.n.,,,,Australia,"Type, p.49",type of basionym Nemedra elaeagnoidea; lectotype designated by Mabberley in Fl. Nouv.-Calédon. Dépend. 15 (1988) 75
+Aglaia elaeagnoidea,isolectotype,G,,Baudin,s.n.,,,,Australia,"Type, p.49",type of basionym Nemedra elaeagnoidea; lectotype designated by Mabberley in Fl. Nouv.-Calédon. Dépend. 15 (1988) 75
+Aglaia elaeagnoidea,isolectotype,K,,Baudin,s.n.,,,,Australia,"Type, p.49",type of basionym Nemedra elaeagnoidea; lectotype designated by Mabberley in Fl. Nouv.-Calédon. Dépend. 15 (1988) 75
+Aglaia elliptica subsp. elliptica,figure specimen,,,Pennington,7890,,,,,"Fig. 3, p.50","Fig. 3A-D (leafy twig with male inflorescence; detail of midrib and lateral vein on lower leaflet surface; stellate hair; longitudinal section of male flower); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia elliptica subsp. elliptica,figure specimen,,,Pannell,1242,,,,,"Fig. 3, p.50","Fig. 3E (longitudinal section of female flower); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia elliptica subsp. elliptica,figure specimen,,,Pennington,8005,,,,,"Fig. 3, p.50","Fig. 3F (part of infructescence); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia elliptica subsp. clementis,figure specimen,,,Pennington,7922,,,,,"Fig. 3, p.50","Fig. 3G-N (leaflet; detail of midrib and lateral vein; stellate hair; fruit; inside of fruit showing seeds; seed with aril; aril; seed without aril); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia lancifolia,figure specimen,,,Pennington,7998,,,,,"Fig. 3, p.50","Fig. 3O-Q (large leaflet; detail of midrib and lateral vein; stellate hair); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia lancifolia,figure specimen,,,,SAN 78181,,,,,"Fig. 3, p.50","Fig. 3R-S (small leaflet; stellate scale); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia lancifolia,figure specimen,,,,SAN 78297,,,,,"Fig. 3, p.50","Fig. 3T (longitudinal section of male flower); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia lancifolia,figure specimen,,,,S 27297,,,,,"Fig. 3, p.50","Fig. 3U (infructescence); caption heading Aglaia elliptica, subsp. elliptica (A-F), subsp. clementis (G-N); A. lancifolia (O-U)"
+Aglaia elliptica,lectotype,L,908133141,Blume,s.n. (1367),,"Mt. Parang, Tjianjur",Java,Indonesia,"Type, p.51","type of species, applies to subsp. elliptica; lectotype here designated; country inferred (Java)"
+Aglaia elliptica subsp. clementis,lectotype,PNH,,M.S. Clemens,10484,,"Mt. Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.53",type of basionym Aglaia clementis; lectotype designated by Pannell 1992; destroyed (†); Borneo
+Aglaia elliptica subsp. clementis,isolectotype,A,,M.S. Clemens,10484,,"Mt. Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.53",type of basionym Aglaia clementis; lectotype designated by Pannell 1992; Borneo
+Aglaia elliptica subsp. clementis,isolectotype,BM,,M.S. Clemens,10484,,"Mt. Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.53",type of basionym Aglaia clementis; lectotype designated by Pannell 1992; Borneo
+Aglaia elliptica subsp. clementis,isolectotype,UC,,M.S. Clemens,10484,,"Mt. Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.53",type of basionym Aglaia clementis; lectotype designated by Pannell 1992; Borneo
+Aglaia erythrosperma,holotype,FHO,,Pannell,1175,,"Negri Sembilan, Pasoh FR",Negri Sembilan,Malaysia,"Type, p.53",Peninsular Malaysia
+Aglaia exstipulata,lectotype,K,,Griffith,985,,Mergui,Mergui,Myanmar,"Type, p.54",= Kew Distr. 1040; type of basionym Euphoria exstipulata; lectotype designated by Pannell 1992
+Aglaia exstipulata subsp. brunneostellata,holotype,FHO,,E. Wright,S 23972,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.54",Borneo
+Aglaia exstipulata subsp. brunneostellata,isotype,KEP,,E. Wright,S 23972,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.54",Borneo
+Aglaia exstipulata subsp. brunneostellata,isotype,SAN,,E. Wright,S 23972,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.54",Borneo
+Aglaia exstipulata subsp. brunneostellata,isotype,SAR,,E. Wright,S 23972,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.54",Borneo
+Aglaia forbesii,syntype,BM,,King's collectors,10787,,Ulu Kali,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,G,,King's collectors,10787,,Ulu Kali,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,K,,King's collectors,10787,,Ulu Kali,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,L,,King's collectors,10787,,Ulu Kali,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,BM,,King's collector,4762,,Larut,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,CGE,,King's collector,4762,,Larut,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,G,,King's collector,4762,,Larut,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,SING,,Curtis,1631,,"Pangkor, Sg. Bruas",Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,SING,,Wray Jr.,3265,,Larut,Perak,Malaysia,"Type, p.56",Peninsular Malaysia
+Aglaia forbesii,syntype,BM,,Forbes,3179,,Mt. Napalhitju,Sumatra,Indonesia,"Type, p.56",country inferred (Sumatra)
+Aglaia forbesii,syntype,K,,Forbes,3179,,Mt. Napalhitju,Sumatra,Indonesia,"Type, p.56",country inferred (Sumatra)
+Aglaia forbesii,syntype,L,,Forbes,3179,,Mt. Napalhitju,Sumatra,Indonesia,"Type, p.56",country inferred (Sumatra)
+Aglaia foveolata,holotype,K,,Kochummen,FRI 2112,,Jerangau FR,Terengganu,Malaysia,"Type, p.57",Peninsular Malaysia
+Aglaia foveolata,isotype,KEP,,Kochummen,FRI 2112,,Jerangau FR,Terengganu,Malaysia,"Type, p.57",Peninsular Malaysia
+Aglaia glabrata,holotype,BO,,,Cult. Hort. Bogor III-B-60,,Bangka,Sumatra,Indonesia,"Type, p.58","cultivated at Bogor, origin Sumatra, Bangka; vernacular name bawang; country inferred (Sumatra)"
+Aglaia glabriflora,lectotype,K,,Griffith,1042,,Mt. Ophir,Johor,Malaysia,"Type, p.59",lectotype designated by Pannell 1992; Peninsular Malaysia
+Aglaia glabriflora,figure specimen,,,,S 28012,,,,,"Fig. 5, p.60",Fig. 5A-D (leafy twig with male inflorescence; detail of midrib and lateral vein on lower leaflet surface; peltate scale; longitudinal section of male flower)
+Aglaia glabriflora,figure specimen,,,,S 39029,,,,,"Fig. 5, p.60",Fig. 5E-F (stellate scale; infructescence)
+Aglaia leptantha,figure specimen,,,,S 26993,,,,,"Fig. 5, p.60",Fig. 5G-I (fruiting leafy twig; detail of midrib and lateral vein on leaflet lower surface; peltate scale)
+Aglaia leptantha,figure specimen,,,,SAN 76454,,,,,"Fig. 5, p.60",Fig. 5J-K (male inflorescence; longitudinal section of male flower)
+Aglaia stellatopilosa,figure specimen,,,,S 36491,,,,,"Fig. 5, p.60",Fig. 5L (fruiting leafy twig)
+Aglaia stellatopilosa,figure specimen,,,,SAN 537572,,,,,"Fig. 5, p.60","Fig. 5M-N (detail of midrib and lateral vein on lower surface showing indumentum; stellate hair); SAN number as printed, possibly a misprint (SAN numbers elsewhere are 5-6 digits)"
+Aglaia stellatopilosa,figure specimen,,,,S 47672,,,,,"Fig. 5, p.60",Fig. 5O-P (part of male inflorescence; longitudinal section of male flower)
+Aglaia grandis,lectotype,U,39243,Korthals,s.n.,,G. Sakoembang,Kalimantan,Indonesia,"Type, p.61","lectotype designated by Pannell 1992; L accession printed as ""9081321502 & 9081321533"" (bracket not closed in source); country inferred (Kalimantan); Borneo"
+Aglaia grandis,isolectotype,BO,,Korthals,s.n.,,G. Sakoembang,Kalimantan,Indonesia,"Type, p.61","lectotype designated by Pannell 1992; L accession printed as ""9081321502 & 9081321533"" (bracket not closed in source); country inferred (Kalimantan); Borneo"
+Aglaia grandis,isolectotype,K,,Korthals,s.n.,,G. Sakoembang,Kalimantan,Indonesia,"Type, p.61","lectotype designated by Pannell 1992; L accession printed as ""9081321502 & 9081321533"" (bracket not closed in source); country inferred (Kalimantan); Borneo"
+Aglaia grandis,isolectotype,L,9081321502 & 9081321533,Korthals,s.n.,,G. Sakoembang,Kalimantan,Indonesia,"Type, p.61","lectotype designated by Pannell 1992; L accession printed as ""9081321502 & 9081321533"" (bracket not closed in source); country inferred (Kalimantan); Borneo"
+Aglaia hiernii,syntype,K,,Maingay,2493,,Malacca,Malacca,Malaysia,"Type, p.62",= Kew Distr. 335; Peninsular Malaysia
+Aglaia hiernii,syntype,K,,King's collectors,5976,,Gopeng,Perak,Malaysia,"Type, p.62",Peninsular Malaysia
+Aglaia hiernii,syntype,CGE,,King's collectors,6706,,Larut,Perak,Malaysia,"Type, p.62",Peninsular Malaysia
+Aglaia hiernii,syntype,SING,,King's collectors,6706,,Larut,Perak,Malaysia,"Type, p.62",Peninsular Malaysia
+Aglaia hiernii,syntype,U,,King's collectors,6706,,Larut,Perak,Malaysia,"Type, p.62",Peninsular Malaysia
+Aglaia hiernii,syntype,SING,,King's collectors,10877,,Larut,Perak,Malaysia,"Type, p.62",Peninsular Malaysia
+Aglaia korthalsii,lectotype,L,9081321517,Korthals,899a,,Doekoe,Sumatra,Indonesia,"Type, p.63",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia korthalsii,isolectotype,L,95254125,Korthals,899a,,Doekoe,Sumatra,Indonesia,"Type, p.63",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia korthalsii,figure specimen,,,de Wilde,19198,,,,,"Fig. 6, p.65","Fig. 6E (male inflorescence); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 171, f. 41"
+Aglaia korthalsii,figure specimen,,,de Wilde,14823,,,,,"Fig. 6, p.65","Fig. 6F (longitudinal section of male flower); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 171, f. 41"
+Aglaia korthalsii,figure specimen,,,Pannell,1972,,,,,"Fig. 6, p.65","Fig. 6A-D (leaf; peltate scale; part of infructescence; opened fruit showing seeds); figure redrawn after Pannell, Kew Bull. Add. Series 16 (1992) 171, f. 41"
+Aglaia lancifolia,lectotype,K,,Lowe,s.n.,,,Sabah,Malaysia,"Type, p.64",type of basionym Milnea lancifolia; lectotype designated by Pannell 1992; Borneo
+Aglaia lancilimba,lectotype,US,,De Mesa & Magistrado,FB 26509,,Camarines Province,Luzon,Philippines,"Type, p.66",lectotype designated by Pannell 1992
+Aglaia lancilimba,isolectotype,K,,De Mesa & Magistrado,FB 26509,,Camarines Province,Luzon,Philippines,"Type, p.66",lectotype designated by Pannell 1992
+Aglaia lancilimba,isolectotype,P,,De Mesa & Magistrado,FB 26509,,Camarines Province,Luzon,Philippines,"Type, p.66",lectotype designated by Pannell 1992
+Aglaia lancilimba,isolectotype,PNH,,De Mesa & Magistrado,FB 26509,,Camarines Province,Luzon,Philippines,"Type, p.66",lectotype designated by Pannell 1992
+Aglaia lawii,neotype,K,,Law,s.n.,,Bombay,Bombay,India,"Type, p.67",type of basionym Nimmonia lawii; neotype designated by Pannell 1992
+Aglaia lawii,isoneotype,CGE,,Law,s.n.,,Bombay,Bombay,India,"Type, p.67",type of basionym Nimmonia lawii; neotype designated by Pannell 1992
+Aglaia lawii subsp. oligocarpa,lectotype,L,9081321568,Junghuhn,41,,Angkola Province,Sumatra,Indonesia,"Type, p.67",type of basionym Aglaia oligocarpa; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia lawii subsp. oligocarpa,isolectotype,L,908329629,Junghuhn,41,,Angkola Province,Sumatra,Indonesia,"Type, p.67",type of basionym Aglaia oligocarpa; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia laxiflora,lectotype,L,9081321677,Korthals,s.n.,,Doesoen,Kalimantan,Indonesia,"Type, p.68",lectotype designated by Pannell 1992; country inferred (Kalimantan); Borneo
+Aglaia laxiflora,isolectotype,BO,,Korthals,s.n.,,Doesoen,Kalimantan,Indonesia,"Type, p.68",lectotype designated by Pannell 1992; country inferred (Kalimantan); Borneo
+Aglaia leptantha,lectotype,L,9081321697,Korthals,s.n.,,,Sumatra,Indonesia,"Type, p.69",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia leptantha,isolectotype,BO,,Korthals,s.n.,,,Sumatra,Indonesia,"Type, p.69",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia leptantha,isolectotype,K,,Korthals,s.n.,,,Sumatra,Indonesia,"Type, p.69",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia leucophylla,syntype,,,King's collectors,1874,,Larut,Perak,Malaysia,"Type, p.70","n.v. (not seen), no herbarium given; Peninsular Malaysia"
+Aglaia leucophylla,syntype,K,,King's collectors,2998,,Larut,Perak,Malaysia,"Type, p.70",Peninsular Malaysia
+Aglaia leucophylla,syntype,K,,King's collectors,6494,,,,Malaysia,"Type, p.70",no locality given
+Aglaia leucophylla,syntype,SING,,Wray Jr.,2935,,Asam Kumbong,Perak,Malaysia,"Type, p.70",Peninsular Malaysia
+Aglaia leucophylla,syntype,W,,Wray Jr.,2935,,Asam Kumbong,Perak,Malaysia,"Type, p.70",Peninsular Malaysia
+Aglaia luzoniensis,lectotype,A,,Vidal,169,,"Tayabas, Province Quezon",,Philippines,"Type, p.72",type of basionym Beddomea luzoniensis; lectotype designated by Pannell 1992
+Aglaia luzoniensis,isolectotype,K,,Vidal,169,,"Tayabas, Province Quezon",,Philippines,"Type, p.72",type of basionym Beddomea luzoniensis; lectotype designated by Pannell 1992
+Aglaia luzoniensis,isolectotype,L,,Vidal,169,,"Tayabas, Province Quezon",,Philippines,"Type, p.72",type of basionym Beddomea luzoniensis; lectotype designated by Pannell 1992
+Aglaia macrocarpa,lectotype,U,,Diepenhorst,3090,,Priaman,Sumatra,Indonesia,"Type, p.72",type of basionym Epicharis macrocarpa; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia macrocarpa,isolectotype,BO,,Diepenhorst,3090,,Priaman,Sumatra,Indonesia,"Type, p.72",type of basionym Epicharis macrocarpa; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia macrocarpa,isolectotype,L,,Diepenhorst,3090,,Priaman,Sumatra,Indonesia,"Type, p.72",type of basionym Epicharis macrocarpa; lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia malaccensis,lectotype,K,,Ridley,1797,,Ayer Panas,Malacca,Malaysia,"Type, p.75",type of basionym Amoora malaccensis; lectotype designated by Pannell 1982; Peninsular Malaysia
+Aglaia meliosmoides,lectotype,K,,Kerr,2369,,Rawng Kwang,,Thailand,"Type, p.75",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype
+Aglaia meliosmoides,isolectotype,BM,,Kerr,2369,,Rawng Kwang,,Thailand,"Type, p.75",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype
+Aglaia meliosmoides,isolectotype,E,,Kerr,2369,,Rawng Kwang,,Thailand,"Type, p.75",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype
+Aglaia meliosmoides,isolectotype,K,,Kerr,2369,,Rawng Kwang,,Thailand,"Type, p.75",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype
+Aglaia meliosmoides,figure specimen,,,,SAN 64604,,,,,"Fig. 7, p.74",Fig. 7A-C (leafy shoot with female inflorescence; longitudinal section of female flower; stellate hair)
+Aglaia meliosmoides,figure specimen,,,,SAN 53434,,,,,"Fig. 7, p.74",Fig. 7D-F (leafy shoot with male inflorescence; longitudinal section of male flower; stellate hair)
+Aglaia meliosmoides,figure specimen,,,,SAN 91695,,,,,"Fig. 7, p.74",Fig. 7G (leafy shoot with fruit)
+Aglaia neotenica,figure specimen,,,,S 27851,,,,,"Fig. 7, p.74",Fig. 7H-I (leafy shoot with fruit; stellate hair); caption heading Aglaia meliosmoides (A-G); A. neotenica (H-I); A. sterculioides (J-N)
+Aglaia sterculioides,figure specimen,,,,S 21330,,,,,"Fig. 7, p.74",Fig. 7J-L (leafy shoot with male inflorescence; longitudinal section of male flower; stellate hair); caption heading Aglaia meliosmoides (A-G); A. neotenica (H-I); A. sterculioides (J-N)
+Aglaia sterculioides,figure specimen,,,,S 39858,,,,,"Fig. 7, p.74",Fig. 7M (leafy shoot with mature fruit)
+Aglaia sterculioides,figure specimen,,,,S 51427,,,,,"Fig. 7, p.74",Fig. 7N (leafy shoot with young fruit)
+Aglaia monozyga,lectotype,K,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia monozyga,isolectotype,B,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia monozyga,isolectotype,BO,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia monozyga,isolectotype,G,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia monozyga,isolectotype,K,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia monozyga,isolectotype,L,,Clemens,28192,,"Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.77",lectotype designated by Pannell 1992; K cited as both lectotype and isolectotype; Borneo
+Aglaia multinervis,lectotype,K,,Maingay,1610,,Malacca,Malacca,Malaysia,"Type, p.77",= Kew Distr. 343; lectotype designated by Pannell 1992; Peninsular Malaysia
+Aglaia neotenica,holotype,BO,,Hallier,2810,,Lianggagang,Kalimantan,Indonesia,"Type, p.78",country inferred (Kalimantan); Borneo
+Aglaia neotenica,isotype,K,,Hallier,2810,,Lianggagang,Kalimantan,Indonesia,"Type, p.78",country inferred (Kalimantan); Borneo
+Aglaia neotenica,isotype,L,,Hallier,2810,,Lianggagang,Kalimantan,Indonesia,"Type, p.78",country inferred (Kalimantan); Borneo
+Aglaia odoratissima,lectotype,L,9081321428,Blume,s.n.,,Mt. Salak,Java,Indonesia,"Type, p.79","lectotype designated by Pannell 1992; second L accession given as three numbers: 9081321458, 9081321495 & 9081321499; country inferred (Java)"
+Aglaia odoratissima,isolectotype,BO,,Blume,s.n.,,Mt. Salak,Java,Indonesia,"Type, p.79","lectotype designated by Pannell 1992; second L accession given as three numbers: 9081321458, 9081321495 & 9081321499; country inferred (Java)"
+Aglaia odoratissima,isolectotype,L,"9081321458, 9081321495 & 9081321499",Blume,s.n.,,Mt. Salak,Java,Indonesia,"Type, p.79","lectotype designated by Pannell 1992; second L accession given as three numbers: 9081321458, 9081321495 & 9081321499; country inferred (Java)"
+Aglaia oligophylla,lectotype,U,39229,Diepenhorst,s.n.,,Priaman,Sumatra,Indonesia,"Type, p.80",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia oligophylla,isolectotype,U,39230,Diepenhorst,s.n.,,Priaman,Sumatra,Indonesia,"Type, p.80",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia pachyphylla,lectotype,U,39214,Korthals,s.n.,,W Sumatra,Sumatra,Indonesia,"Type, p.81",lectotype designated by Pannell 1992; L accession given as 9081321571 & 9081321650; country inferred (Sumatra)
+Aglaia pachyphylla,isolectotype,L,9081321571 & 9081321650,Korthals,s.n.,,W Sumatra,Sumatra,Indonesia,"Type, p.81",lectotype designated by Pannell 1992; L accession given as 9081321571 & 9081321650; country inferred (Sumatra)
+Aglaia palembanica,lectotype,U,39222,Teysmann,HB 3527,,"Palembang, Batu Radja",Sumatra,Indonesia,"Type, p.82",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia palembanica,isolectotype,K,,Teysmann,HB 3527,,"Palembang, Batu Radja",Sumatra,Indonesia,"Type, p.82",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia palembanica,isolectotype,L,9081321647,Teysmann,HB 3527,,"Palembang, Batu Radja",Sumatra,Indonesia,"Type, p.82",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia ramotricha,holotype,FHO,,Beaman,9308,,Kota Belud district,Sabah,Malaysia,"Type, p.83",Borneo
+Aglaia ramotricha,isotype,K,,Beaman,9308,,Kota Belud district,Sabah,Malaysia,"Type, p.83",Borneo
+Aglaia rivularis,lectotype,UC,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,A,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,BM,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,G,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,GH,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,L,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,MICH,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,SING,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rivularis,isolectotype,U,,Elmer,21789,,Tawau,Sabah,Malaysia,"Type, p.84",lectotype designated by Pannell 1992; Borneo
+Aglaia rubiginosa,lectotype,K,,Griffith,1050,,Malacca,Malacca,Malaysia,"Type, p.85",type of basionym Amoora rubiginosa; lectotype designated by Pannell 1982; Peninsular Malaysia
+Aglaia rufibarbis,holotype,K,,Cantley,25,,Mt. Ophir,Johor,Malaysia,"Type, p.86",Peninsular Malaysia
+Aglaia rufinervis,lectotype,L,91043340,Sin. coll.,,,Mt. Gede and Pangrango,Java,Indonesia,"Type, p.87","type of basionym Trichilia rufinervis; ""Sin. coll."" as printed (collector not given); no collector number; lectotype designated by Pannell 1992; country inferred (Java)"
+Aglaia rugulosa,holotype,K,,Whitmore,FRI 15226,,"Taman Negara, Ulu Sat",Pahang,Malaysia,"Type, p.88",Peninsular Malaysia
+Aglaia rugulosa,isotype,KEP,,Whitmore,FRI 15226,,"Taman Negara, Ulu Sat",Pahang,Malaysia,"Type, p.88",Peninsular Malaysia
+Aglaia rugulosa,isotype,L,,Whitmore,FRI 15226,,"Taman Negara, Ulu Sat",Pahang,Malaysia,"Type, p.88",Peninsular Malaysia
+Aglaia scortechinii,,G,,Scortechini,722,,,Perak,Malaysia,"Type, p.88","status not given (herbaria G, L, SING cited without type status); Peninsular Malaysia"
+Aglaia scortechinii,,L,,Scortechini,722,,,Perak,Malaysia,"Type, p.88","status not given (herbaria G, L, SING cited without type status); Peninsular Malaysia"
+Aglaia scortechinii,,SING,,Scortechini,722,,,Perak,Malaysia,"Type, p.88","status not given (herbaria G, L, SING cited without type status); Peninsular Malaysia"
+Aglaia sessilifolia,holotype,K,,George et al.,SAN 117676,,"Kinabatangan district, Bt. Goram",Sabah,Malaysia,"Type, p.89",Borneo
+Aglaia sessilifolia,isotype,KEP,,George et al.,SAN 117676,,"Kinabatangan district, Bt. Goram",Sabah,Malaysia,"Type, p.89",Borneo
+Aglaia sessilifolia,isotype,SAN,,George et al.,SAN 117676,,"Kinabatangan district, Bt. Goram",Sabah,Malaysia,"Type, p.89",Borneo
+Aglaia sexipetala,holotype,K,,Griffith,1036,,"Ching, Nhinghuk",,Myanmar,"Type, p.90",printed as Burma (= Myanmar)
+Aglaia silvestris,neotype,PNH,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,BM,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,BO,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,K,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,L,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,NY,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia silvestris,isoneotype,P,,C.B. Robinson,Herbarium Amboinense 490,,Ambon,Maluku,Indonesia,"Type, p.91",type of basionym Lansium silvestre; neotype designated by Pannell 1992; country inferred (Maluku)
+Aglaia simplicifolia,lectotype,BM,,Beddome,1165,,Tinnevelly hills,,India,"Type, p.92",type of basionym Beddomea simplicifolia; number printed in quotes (‘1165’); lectotype designated by Pannell 1992
+Aglaia soepadmoi,holotype,SAR,,Othman et al.,S 59970,,"Lundu district, Sg. Sebuloh",Sarawak,Malaysia,"Type, p.93",Borneo
+Aglaia soepadmoi,isotype,KEP,,Othman et al.,S 59970,,"Lundu district, Sg. Sebuloh",Sarawak,Malaysia,"Type, p.93",Borneo
+Aglaia soepadmoi,figure specimen,,,,S 41873,,,,,"Fig. 8, p.95",Fig. 8A-D and G (leafy twig with young male inflorescences; detail of lower leaflet surface showing indumentum; stellate hairs; stellate scales; longitudinal section of young male flower)
+Aglaia soepadmoi,figure specimen,,,,S 59970,,,,,"Fig. 8, p.95",Fig. 8E-F (female flower; longitudinal section of female flower); same collection as the holotype
+Aglaia soepadmoi,figure specimen,,,,S 54426,,,,,"Fig. 8, p.95",Fig. 8H (young infructescence)
+Aglaia soepadmoi,figure specimen,,,Jacobs,8190,,,,,"Fig. 8, p.95",Fig. 8I (young fruit)
+Aglaia speciosa,lectotype,L,9081321091,Anon.,627,,Mt. Salak,Java,Indonesia,"Type, p.94",collector given as Anon.; lectotype designated by Pannell 1992; country inferred (Java)
+Aglaia spectabilis,syntype,K,,Anon.,Herb. E.I.C. 1278,,Hortus Calcuttensis,,India,"Type, p.94",type of basionym Amoora spectabilis; cultivated in Hortus Calcuttensis; country inferred (Hortus Calcuttensis)
+Aglaia spectabilis,syntype,K-W,,Anon.,Herb. E.I.C. 1278.1,,Hortus Calcuttensis,,India,"Type, p.94",type of basionym Amoora spectabilis; cultivated in Hortus Calcuttensis; country inferred (Hortus Calcuttensis)
+Aglaia spectabilis,figure specimen,,,Putz,FRI23647,,,,,"Fig. 9, p.96","Fig. 9A-B (leaf; stellate hair); figure redrawn after Pannell, Kew Bull. Add. Ser. 16 (1992) 82, f. 13 and Flora Malesiana ser. 1, 12(1) (1995) 220, f. 33"
+Aglaia spectabilis,figure specimen,,,Wray,2107,,,,,"Fig. 9, p.96","Fig. 9C-D (inflorescence; longitudinal section of male flower); figure redrawn after Pannell, Kew Bull. Add. Ser. 16 (1992) 82, f. 13 and Flora Malesiana ser. 1, 12(1) (1995) 220, f. 33"
+Aglaia spectabilis,figure specimen,,,Ridley,5027,,,,,"Fig. 9, p.96","Fig. 9E (infructescence); figure redrawn after Pannell, Kew Bull. Add. Ser. 16 (1992) 82, f. 13 and Flora Malesiana ser. 1, 12(1) (1995) 220, f. 33"
+Aglaia squamulosa,syntype,K,,King's collectors,8805,,near Ulu Kerling,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,SING,,King's collectors,8805,,near Ulu Kerling,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,BM,,King's collectors,11013,,Ulu Bubong,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,K,,King's collectors,11013,,Ulu Bubong,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,BM,,King's collectors,10145,,Ulu Bubong,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,K,,King's collectors,10145,,Ulu Bubong,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia squamulosa,syntype,SING,,King's collectors,10145,,Ulu Bubong,Perak,Malaysia,"Type, p.97",Peninsular Malaysia
+Aglaia stellatopilosa,holotype,FHO,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia stellatopilosa,isotype,K,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia stellatopilosa,isotype,KEP,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia stellatopilosa,isotype,L,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia stellatopilosa,isotype,SAN,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia stellatopilosa,isotype,SAR,,Awa & Lee,S 47672,,"Limbang district, G. Pagon, Ulu Sg. Sipayan",Sarawak,Malaysia,"Type, p.98",Borneo
+Aglaia sterculioides,holotype,BO,,Hallier,3114,,Amai Ambit,Kalimantan,Indonesia,"Type, p.99",country inferred (Kalimantan); Borneo
+Aglaia sterculioides,isotype,K,,Hallier,3114,,Amai Ambit,Kalimantan,Indonesia,"Type, p.99",country inferred (Kalimantan); Borneo
+Aglaia sterculioides,isotype,L,,Hallier,3114,,Amai Ambit,Kalimantan,Indonesia,"Type, p.99",country inferred (Kalimantan); Borneo
+Aglaia subsessilis,holotype,FHO,,Dewol,SAN 93651,,"Kinabatangan district, Pinangah, Kg. Saguan",Sabah,Malaysia,"Type, p.100",Borneo
+Aglaia subsessilis,isotype,KEP,,Dewol,SAN 93651,,"Kinabatangan district, Pinangah, Kg. Saguan",Sabah,Malaysia,"Type, p.100",Borneo
+Aglaia subsessilis,isotype,SAN,,Dewol,SAN 93651,,"Kinabatangan district, Pinangah, Kg. Saguan",Sabah,Malaysia,"Type, p.100",Borneo
+Aglaia tenuicaulis,lectotype,K,,Maingay,Kew Dist. 335/3,,? Penang,? Penang,Malaysia,"Type, p.101","state printed as ""? Penang"" (uncertain); lectotype designated by Pannell 1992; Peninsular Malaysia"
+Aglaia tenuicaulis subsp. semengohensis,holotype,FHO,,Pennington,7952,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.102",Borneo
+Aglaia tenuicaulis subsp. semengohensis,isotype,KEP,,Pennington,7952,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.102",Borneo
+Aglaia teysmanniana,lectotype,U,39203,Teysmann,HB 4423,,"S Lampong, Tarabangi River",Sumatra,Indonesia,"Type, p.102",type of basionym Amoora teysmanniana; lectotype designated by Pannell 1992; L accession given as 9081321044 & 9081321064; country inferred (Sumatra)
+Aglaia teysmanniana,isolectotype,BO,,Teysmann,HB 4423,,"S Lampong, Tarabangi River",Sumatra,Indonesia,"Type, p.102",type of basionym Amoora teysmanniana; lectotype designated by Pannell 1992; L accession given as 9081321044 & 9081321064; country inferred (Sumatra)
+Aglaia teysmanniana,isolectotype,L,9081321044 & 9081321064,Teysmann,HB 4423,,"S Lampong, Tarabangi River",Sumatra,Indonesia,"Type, p.102",type of basionym Amoora teysmanniana; lectotype designated by Pannell 1992; L accession given as 9081321044 & 9081321064; country inferred (Sumatra)
+Aglaia tomentosa,lectotype,BO,,Teysmann,s.n.,,"Bangka Island, Plangas Djeboes",Sumatra,Indonesia,"Type, p.103",lectotype designated by Pannell 1992; country inferred (Sumatra)
+Aglaia tomentosa subsp. kabaensis,lectotype,BM,,Forbes,s.n.,,"Palembang, foot of Kaba volcano",Sumatra,Indonesia,"Type, p.105","type of basionym Aglaia kabaensis; lectotype designated by Pannell 1992; L accessions given as ""Acc. Nos. 9081411382 and 908143169""; country inferred (Sumatra)"
+Aglaia tomentosa subsp. kabaensis,isolectotype,K,,Forbes,s.n.,,"Palembang, foot of Kaba volcano",Sumatra,Indonesia,"Type, p.105","type of basionym Aglaia kabaensis; lectotype designated by Pannell 1992; L accessions given as ""Acc. Nos. 9081411382 and 908143169""; country inferred (Sumatra)"
+Aglaia tomentosa subsp. kabaensis,isolectotype,L,9081411382 and 908143169,Forbes,s.n.,,"Palembang, foot of Kaba volcano",Sumatra,Indonesia,"Type, p.105","type of basionym Aglaia kabaensis; lectotype designated by Pannell 1992; L accessions given as ""Acc. Nos. 9081411382 and 908143169""; country inferred (Sumatra)"
+Aglaia tomentosa subsp. cordata,lectotype,K,,Maingay,2969,,Malacca,Malacca,Malaysia,"Type, p.106",= Kew Dist. 335/2; type of basionym Aglaia cordata; lectotype designated by Pannell 1992; Peninsular Malaysia
+Aglaia tomentosa subsp. cordata,figure specimen,,,,S 42630,,,,,"Fig. 10, p.104",Fig. 10A-D (leafy twig with female inflorescences; detail of midrib and lateral vein on lower leaflet surface; stellate hair; longitudinal section of female flower)
+Aglaia tomentosa subsp. cordata,figure specimen,,,,SAN 79063,,,,,"Fig. 10, p.104",Fig. 10E-F (male inflorescence; longitudinal section of male flower)
+Aglaia tomentosa subsp. cordata,figure specimen,,,,SAN 64755,,,,,"Fig. 10, p.104",Fig. 10G (fruit)
+Aglaia tomentosa subsp. kabaensis,figure specimen,,,,SAN 94273,,,,,"Fig. 10, p.104",Fig. 10H-J and N (distal part of leaf; detail of midrib and lateral vein; stellate hair; mature fruit)
+Aglaia tomentosa subsp. kabaensis,figure specimen,,,Pennington,7947,,,,,"Fig. 10, p.104",Fig. 10K-M (young fruit; longitudinal section of young fruit; cross-section of young fruit)
+Aglaia tomentosa subsp. tomentosa,figure specimen,,,,SAN 90238,,,,,"Fig. 10, p.104",Fig. 10O-Q (distal portion of leaf; detail of midrib and lateral vein; stellate hair)
+Aglaia tomentosa subsp. tomentosa,figure specimen,,,,S 32216,,,,,"Fig. 10, p.104",Fig. 10R (longitudinal section of female flower)
+Aglaia tomentosa subsp. tomentosa,figure specimen,,,,SAN 94577,,,,,"Fig. 10, p.104",Fig. 10S (longitudinal section of male flower)
+Aglaia tomentosa subsp. tomentosa,figure specimen,,,,SAN 81143,,,,,"Fig. 10, p.104",Fig. 10T (fruit)
+Aglaia variisquama,holotype,FHO,,Tong,S 34271,,Sabal Tapang FR,Sarawak,Malaysia,"Type, p.106",Borneo
+Aglaia variisquama,isotype,KEP,,Tong,S 34271,,Sabal Tapang FR,Sarawak,Malaysia,"Type, p.106",Borneo
+Aglaia variisquama,isotype,L,,Tong,S 34271,,Sabal Tapang FR,Sarawak,Malaysia,"Type, p.106",Borneo
+Aglaia variisquama,isotype,SAR,,Tong,S 34271,,Sabal Tapang FR,Sarawak,Malaysia,"Type, p.106",Borneo
+Azadirachta excelsa,holotype,,,Jack,s.n.,,Penang,Penang,Malaysia,"Type, p.113",type of basionym Melia excelsa; destroyed (†); herbarium of holotype not stated; Peninsular Malaysia
+Azadirachta excelsa,isotype,E,,Jack,s.n.,,Penang,Penang,Malaysia,"Type, p.113",type of basionym Melia excelsa; ‘178’ in EIC 1253b; Peninsular Malaysia
+Azadirachta excelsa,isotype,K-W,,Jack,s.n.,,Penang,Penang,Malaysia,"Type, p.113",type of basionym Melia excelsa; ‘178’ in EIC 1253b; Peninsular Malaysia
+Azadirachta excelsa,figure specimen,,,,FD FMS 48757,,,,,"Fig. 12, p.114",Fig. 12A (flowering leafy twig)
+Azadirachta excelsa,figure specimen,,,,SAN A 904,,,,,"Fig. 12, p.114",Fig. 12B-C (flower; longitudinal section of flower)
+Azadirachta excelsa,figure specimen,,,,SAN A 790,,,,,"Fig. 12, p.114",Fig. 12D (part of infructescence)
+Chisocheton amabilis,holotype,U,,Korthals,s.n.,1836,Barito River,Kalimantan,Indonesia,"Type, p.119",type of basionym Schizochiton amabile; country inferred (Kalimantan); Borneo
+Chisocheton amabilis,isotype,L,,Korthals,s.n.,1836,Barito River,Kalimantan,Indonesia,"Type, p.119",type of basionym Schizochiton amabile; country inferred (Kalimantan); Borneo
+Chisocheton ceramicus,holotype,U,0004298,Teijsmann & de Vriese,s.n. [HB 5027],,Seram,Maluku,Indonesia,"Type, p.120","type of basionym Schizochiton ceramicum; ""& de Vriese"" in square brackets as printed; country inferred (Maluku)"
+Chisocheton crustularii,holotype,K,,Ilias,S 22921,,"Marudi district, Tinjar, Ulu Sg. Dapoi",Sarawak,Malaysia,"Type, p.121",Borneo
+Chisocheton crustularii,isotype,FHO,,Ilias,S 22921,,"Marudi district, Tinjar, Ulu Sg. Dapoi",Sarawak,Malaysia,"Type, p.121",Borneo
+Chisocheton crustularii,isotype,SAR,,Ilias,S 22921,,"Marudi district, Tinjar, Ulu Sg. Dapoi",Sarawak,Malaysia,"Type, p.121",Borneo
+Chisocheton cumingianus,holotype,G,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus,isotype,A,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus,isotype,BM,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus,isotype,K,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus,isotype,L,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus,isotype,LE,,Cuming,842,,Albay,Luzon,Philippines,"Type, p.122",type of basionym Dasycoleum cumingianum
+Chisocheton cumingianus subsp. kinabaluensis,holotype,PNH,,Clemens,10116,,"Mt Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.122",type of basionym Chisocheton kinabaluensis; destroyed (†); Borneo
+Chisocheton cumingianus subsp. kinabaluensis,isotype,A,,Clemens,10116,,"Mt Kinabalu, Minitindok Gorge",Sabah,Malaysia,"Type, p.122",type of basionym Chisocheton kinabaluensis; Borneo
+Chisocheton erythrocarpus,holotype,K,,Maingay,322,,Malacca,Malacca,Malaysia,"Type, p.123",number printed in quotes (‘322’); Peninsular Malaysia
+Chisocheton granatum,holotype,K,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton granatum,isotype,A,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton granatum,isotype,B,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton granatum,isotype,BM,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton granatum,isotype,G,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton granatum,isotype,L,,Clemens,27299,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.124",Borneo
+Chisocheton koordersii,lectotype,L,,Koorders,17978β,,"Minahasa, Menado",Sulawesi,Indonesia,"Type, p.124",lectotype designated here; isolectotype at BO n.v. (not seen); country inferred (Sulawesi)
+Chisocheton koordersii,isolectotype,BO,,Koorders,17978β,,"Minahasa, Menado",Sulawesi,Indonesia,"Type, p.124",lectotype designated here; isolectotype at BO n.v. (not seen); country inferred (Sulawesi)
+Chisocheton lansiifolius,holotype,K,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,A,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,FHO,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,KEP,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,L,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,SAN,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,SAR,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,isotype,SING,,Ashton,S 12141,,"Kapit district, Balleh, Ulu Mujong, Nanga Temiai",Sarawak,Malaysia,"Type, p.125",Borneo
+Chisocheton lansiifolius,figure specimen,,,,SAN 79773,,,,,"Fig. 13, p.127",Fig. 13A-C (flowering leafy twig; male flower; longitudinal section of male flower)
+Chisocheton lansiifolius,figure specimen,,,,SAN 34971,,,,,"Fig. 13, p.127",Fig. 13D (fruit)
+Chisocheton macranthus,syntype,PNH,,Clemens,725,,"Lake Lanao, Camp Keithley",Mindanao,Philippines,"Type, p.126",type of basionym Clemensia macrantha; syntype destroyed (†); destroyed (†)
+Chisocheton macranthus,syntype,PNH,,Clemens,s.n.,,"Lake Lanao, Camp Keithley",Mindanao,Philippines,"Type, p.126",type of basionym Clemensia macrantha; syntype destroyed (†); destroyed (†)
+Chisocheton macranthus,possible syntype,G,,Clemens,725 or s.n.,,"Lake Lanao, Camp Keithley",Mindanao,Philippines,"Type, p.126",type of basionym Clemensia macrantha; probable isosyntype at G (see Mabberley 1979: 320); which of the two syntype numbers is not specified
+Chisocheton maxilla-pisticis,holotype,SAN,,Sawan,SAN 136830,,"Telupid district, Pinangah FR",Sabah,Malaysia,"Type, p.128",Borneo
+Chisocheton maxilla-pisticis,isotype,KEP,,Sawan,SAN 136830,,"Telupid district, Pinangah FR",Sabah,Malaysia,"Type, p.128",Borneo
+Chisocheton maxilla-pisticis,isotype,SAR,,Sawan,SAN 136830,,"Telupid district, Pinangah FR",Sabah,Malaysia,"Type, p.128",Borneo
+Chisocheton maxilla-pisticis,figure specimen,,,,SAN 31087,,,,,"Fig. 14, p.129",Fig. 14A-E (flowering leafy twig; female flower bud; longitudinal section of female flower bud; abaxial view of distal part of staminal tube; adaxial view of distal part of staminal tube)
+Chisocheton maxilla-pisticis,figure specimen,,,,SAN 136830,,,,,"Fig. 14, p.129",Fig. 14F (young leafy shoot); same collection as the holotype
+Chisocheton maxilla-pisticis,figure specimen,,,Pennington,7915,,,,,"Fig. 14, p.129",Fig. 14G (older leaflet)
+Chisocheton maxilla-pisticis,figure specimen,,,,SAN A 4769,,,,,"Fig. 14, p.129",Fig. 14H (fruit)
+Chisocheton medusae,holotype,K,,Richards,2631,,"Marudi district, Mt Dulit (Ulu Tinjar), near Long Kapa",Sarawak,Malaysia,"Type, p.130",Borneo
+Chisocheton medusae,isotype,SING,,Richards,2631,,"Marudi district, Mt Dulit (Ulu Tinjar), near Long Kapa",Sarawak,Malaysia,"Type, p.130",Borneo
+Chisocheton medusae,figure specimen,,,,S 23304,,,,,"Fig. 15, p.131",Fig. 15A-C (leaf; details of lower leaf surface showing indumentum; longitudinal section of flower bud)
+Chisocheton medusae,figure specimen,,,,S 64629,,,,,"Fig. 15, p.131",Fig. 15D (distal part of young shoot showing developing leaf bud)
+Chisocheton medusae,figure specimen,,,,S 21788,,,,,"Fig. 15, p.131",Fig. 15E (inflorescence with young flowers)
+Chisocheton medusae,figure specimen,,,,SAN 16501,,,,,"Fig. 15, p.131",Fig. 15F (flower bud)
+Chisocheton medusae,figure specimen,,,,SAN 83437,,,,,"Fig. 15, p.131",Fig. 15G (fruit)
+Chisocheton patens,holotype,L,9081321993,Blume,s.n.,,,Java,Indonesia,"Type, p.132",country inferred (Java)
+Chisocheton patens,isotype,G,,Blume,s.n.,,,Java,Indonesia,"Type, p.132",country inferred (Java)
+Chisocheton patens,isotype,U,0004305,Blume,s.n.,,,Java,Indonesia,"Type, p.132",country inferred (Java)
+Chisocheton pentandrus,neotype,BM,,,Species Blancoanae 6,1912-11,"Mt Maquiling, Luzon",Luzon,Philippines,"Type, p.133",type of basionym Trichilia pentandra; neotype designated by Mabberley 1979; flowering Nov 1912 and fruiting Mar 1913 material mounted on same sheet; collector not given
+Chisocheton pentandrus subsp. paucijugus,syntype,U,39425,Korthals,s.n.,,Mt. Singgalang,Sumatra,Indonesia,"Type, p.134",type of basionym Schizochiton paucijugum; U accession 39425 is given for both Korthals syntypes (possible repetition); country inferred (Sumatra)
+Chisocheton pentandrus subsp. paucijugus,syntype,U,39425,Korthals,s.n.,,Mt Sakumbang and near R. Punay,Kalimantan,Indonesia,"Type, p.134",type of basionym Schizochiton paucijugum; U accession 39425 is given for both Korthals syntypes (possible repetition); country inferred (Kalimantan); Borneo
+Chisocheton pentandrus subsp. paucijugus,syntype,L,9081321114,Korthals,s.n.,,Mt Sakumbang and near R. Punay,Kalimantan,Indonesia,"Type, p.134",type of basionym Schizochiton paucijugum; U accession 39425 is given for both Korthals syntypes (possible repetition); country inferred (Kalimantan); Borneo
+Chisocheton pentandrus subsp. medius,holotype,FHO,,Mabberley,1676,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",Borneo
+Chisocheton pentandrus subsp. medius,isotype,K,,Mabberley,1676,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",Borneo
+Chisocheton pentandrus subsp. medius,isotype,L,,Mabberley,1676,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",Borneo
+Chisocheton pentandrus subsp. medius,isotype,SAN,,Mabberley,1676,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",Borneo
+Chisocheton pentandrus subsp. medius,isotype,SAR,,Mabberley,1676,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",Borneo
+Chisocheton polyandrus,syntype,PNH,,Wood,657,,"Sandakan, Labuk",Sabah,Malaysia,"Type, p.135",syntype destroyed (†) at PNH; destroyed (†); Borneo
+Chisocheton polyandrus,syntype,A,,Wood,657,,"Sandakan, Labuk",Sabah,Malaysia,"Type, p.135",isosyntype (duplicate of PNH syntype); Borneo
+Chisocheton polyandrus,syntype,K,,Wood,657,,"Sandakan, Labuk",Sabah,Malaysia,"Type, p.135",isosyntype (duplicate of PNH syntype); Borneo
+Chisocheton polyandrus,syntype,PNH,,Ramos,BS 1217,,Batu Lima,Sabah,Malaysia,"Type, p.135","syntype destroyed (†) at PNH; state not stated for this locality, inferred from Wood 657 citation; destroyed (†); Borneo"
+Chisocheton polyandrus,syntype,A,,Ramos,BS 1217,,Batu Lima,Sabah,Malaysia,"Type, p.135",isosyntype (duplicate of PNH syntype); Borneo
+Chisocheton ruber,holotype,K,,Haviland,594,,"Kuching district, Padawan, G. Braang",Sarawak,Malaysia,"Type, p.136",Borneo
+Chisocheton ruber,isotype,SAR,,Haviland,594,,"Kuching district, Padawan, G. Braang",Sarawak,Malaysia,"Type, p.136",Borneo
+Chisocheton sarasinorum,holotype,B,,K.F. & P.B. Sarasin,2137,,near Bada,Sulawesi,Indonesia,"Type, p.137",holotype destroyed (†); isotype not located; destroyed (†); country inferred (Sulawesi)
+Chisocheton sarawakanus,holotype,K,,Beccari,3186,,,Sarawak,Malaysia,"Type, p.138",type of basionym Dasycoleum sarawakanum; Borneo
+Chisocheton sarawakanus,figure specimen,,,,SAN 21476,,,,,"Fig. 16, p.139",Fig. 16A-E (flowering (male) leafy twig; detail of leaflet lower surface showing venation and indumentum; fascicle of male flowers; longitudinal section of male flower; distal adaxial side of staminal tube)
+Chisocheton sarawakanus,figure specimen,,,,SAN 85475,,,,,"Fig. 16, p.139",Fig. 16F-G (infructescence; fruit)
+Chisocheton setosus,holotype,K,,Haviland,598,,Limbang district,Sarawak,Malaysia,"Type, p.141",photo of K holotype at FHO; Borneo
+Chisocheton setosus,possible isotype,BM,,Haviland,598,,Limbang district,Sarawak,Malaysia,"Type, p.141",Borneo
+Chisocheton setosus,isotype,SAR,,Haviland,598,,Limbang district,Sarawak,Malaysia,"Type, p.141",Borneo
+Chisocheton velutinus,holotype,SAN,,Wong,WKM 1536,,"Temburong district, Bt. Belalong",Brunei,Brunei,"Type, p.141",Borneo
+Chisocheton velutinus,isotype,KEP,,Wong,WKM 1536,,"Temburong district, Bt. Belalong",Brunei,Brunei,"Type, p.141",Borneo
+Chisocheton velutinus,isotype,SAR,,Wong,WKM 1536,,"Temburong district, Bt. Belalong",Brunei,Brunei,"Type, p.141",Borneo
+Chisocheton velutinus,figure specimen,,,Wong,WKM 1536,,,,,"Fig. 17, p.140",Fig. 17A-E (flowering (female) leafy twig; distal fascicle of female flowers; longitudinal section of female flower; abaxial side of staminal tube; adaxial side of staminal tube); same collection as the holotype
+Chisocheton velutinus,figure specimen,,,Kirkup et al.,DK 940,,,,,"Fig. 17, p.140",Fig. 17F-H (apical young shoot with developing leaflets; older leaflet; fruit)
+Chukrasia tabularis,holotype,P,,Roxburgh,s.n.,,,,India,"Type, p.145",holotype at P n.v. (not seen)
+Chukrasia tabularis,isotype,BM,,Roxburgh,s.n.,,,,India,"Type, p.145",holotype at P n.v. (not seen)
+Chukrasia tabularis,figure specimen,,,Mabberley,1633,,,,,"Fig. 18, p.144",Fig. 18A (flowering leafy twig)
+Chukrasia tabularis,figure specimen,,,,S 20274,,,,,"Fig. 18, p.144",Fig. 18B (longitudinal section of flower)
+Chukrasia tabularis,figure specimen,,,,S 22093,,,,,"Fig. 18, p.144",Fig. 18C-E (fruit; dehiscing fruit; seed)
+Dysoxylum acutangulum,holotype,U,39415,Teijsmann,s.n. [HB 3218],,"near Jebus, Banka",Sumatra,Indonesia,"Type, p.149","isotypes printed as ""BO, K L [Acc. No. 9032951]"" (comma missing between K and L); country inferred (Sumatra)"
+Dysoxylum acutangulum,isotype,BO,,Teijsmann,s.n. [HB 3218],,"near Jebus, Banka",Sumatra,Indonesia,"Type, p.149","isotypes printed as ""BO, K L [Acc. No. 9032951]"" (comma missing between K and L); country inferred (Sumatra)"
+Dysoxylum acutangulum,isotype,K,,Teijsmann,s.n. [HB 3218],,"near Jebus, Banka",Sumatra,Indonesia,"Type, p.149","isotypes printed as ""BO, K L [Acc. No. 9032951]"" (comma missing between K and L); country inferred (Sumatra)"
+Dysoxylum acutangulum,isotype,L,9032951,Teijsmann,s.n. [HB 3218],,"near Jebus, Banka",Sumatra,Indonesia,"Type, p.149","isotypes printed as ""BO, K L [Acc. No. 9032951]"" (comma missing between K and L); country inferred (Sumatra)"
+Dysoxylum alliaceum,holotype,L,903257765,Blume,196,,G. Salak,Java,Indonesia,"Type, p.151",type of basionym Guarea alliacea; number printed in quotes (‘196’); second L accession given as 903257762 & 90325776; country inferred (Java)
+Dysoxylum alliaceum,isotype,L,903257762 & 90325776,Blume,196,,G. Salak,Java,Indonesia,"Type, p.151",type of basionym Guarea alliacea; number printed in quotes (‘196’); second L accession given as 903257762 & 90325776; country inferred (Java)
+Dysoxylum arborescens,holotype,L,90329565,Blume,s.n. [‘905’],1824,foot of G. ‘Salak et Seribu’,Java,Indonesia,"Type, p.152",type of basionym Goniocheton arborescens; country inferred (Java)
+Dysoxylum arborescens,isotype,L,90329566,Blume,s.n. [‘905’],1824,foot of G. ‘Salak et Seribu’,Java,Indonesia,"Type, p.152",type of basionym Goniocheton arborescens; country inferred (Java)
+Dysoxylum alliaceum,figure specimen,,,,SAN A 4034,,,,,"Fig. 19, p.153",Fig. 19A (flowering leafy twig)
+Dysoxylum alliaceum,figure specimen,,,,SAN A 2578,,,,,"Fig. 19, p.153",Fig. 19B-D (male inflorescence; male flower bud; longitudinal section of male flower)
+Dysoxylum alliaceum,figure specimen,,,,SAN 44502,,,,,"Fig. 19, p.153",Fig. 19E (infructescence)
+Dysoxylum alliaceum,figure specimen,,,,SAN A 4808,,,,,"Fig. 19, p.153",Fig. 19F (fruit)
+Dysoxylum brachybotrys,holotype,PNH,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†); destroyed (†)
+Dysoxylum brachybotrys,isotype,A,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†)
+Dysoxylum brachybotrys,isotype,K,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†)
+Dysoxylum brachybotrys,isotype,L,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†)
+Dysoxylum brachybotrys,isotype,P,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†)
+Dysoxylum brachybotrys,isotype,US,,,BS 37012,,"Zamboanga, Malangas",Mindanao,Philippines,"Type, p.154",collector not given (BS = Bureau of Science number); holotype destroyed (†)
+Dysoxylum carolinae,holotype,KEP,,Symington,FD 49827,,Kemasul FR,Pahang,Malaysia,"Type, p.155","holotype at KEP seen 1994, not found 2003; Peninsular Malaysia"
+Dysoxylum cauliflorum,holotype,K,,Maingay,1612,1865/1866,‘Malacca’,Malacca,Malaysia,"Type, p.156",= Kew Distr. 327; date printed as 1865-6; Peninsular Malaysia
+Dysoxylum cauliflorum,isotype,L,,Maingay,1612,1865/1866,‘Malacca’,Malacca,Malaysia,"Type, p.156",= Kew Distr. 327; date printed as 1865-6; Peninsular Malaysia
+Dysoxylum cauliflorum,figure specimen,,,,S 54515,,,,,"Fig. 20, p.157",Fig. 20A-B (leafy twig; detail of lower leaflet surface showing indumentum)
+Dysoxylum cauliflorum,figure specimen,,,,S 67556,,,,,"Fig. 20, p.157",Fig. 20C (distal part of young shoot showing developing young leaves)
+Dysoxylum cauliflorum,figure specimen,,,,S 24818,,,,,"Fig. 20, p.157",Fig. 20D (inflorescences)
+Dysoxylum cauliflorum,figure specimen,,,,SAN 16866,,,,,"Fig. 20, p.157",Fig. 20E-F (flower bud; longitudinal section of flower bud)
+Dysoxylum cauliflorum,figure specimen,,,,SAN 87626,,,,,"Fig. 20, p.157",Fig. 20G (infructescences)
+Dysoxylum crassum,holotype,FHO,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,BO,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,K,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,KEP,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,L,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,SAN,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,SAR,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,isotype,SING,,Murthy,S 22671,,"Marudi district, Dapoi, Long Nyalau",Sarawak,Malaysia,"Type, p.158",Borneo
+Dysoxylum crassum,figure specimen,,,,S 32877,,,,,"Fig. 21, p.159",Fig. 21A (flowering leafy twig)
+Dysoxylum crassum,figure specimen,,,,S 22671,,,,,"Fig. 21, p.159",Fig. 21B-C (detail of indumentum on lower surface of midrib; expanding apical bud); same collection as the holotype
+Dysoxylum crassum,figure specimen,,,,S 19970,,,,,"Fig. 21, p.159",Fig. 21D-E (female flower bud; longitudinal section of female flower bud)
+Dysoxylum crassum,figure specimen,,,Nooteboom,2115,,,,,"Fig. 21, p.159",Fig. 21F (fruit)
+Dysoxylum cyrtobotryum,holotype,U,39403,Teijsmann,s.n. [HB 578],,near Panti,Sumatra,Indonesia,"Type, p.160","printed as ""Borneo, Sumatra, near Panti"" (Borneo and Sumatra both named; Sumatra used as state); country inferred (Sumatra)"
+Dysoxylum cyrtobotryum,isotype,L,903295118,Teijsmann,s.n. [HB 578],,near Panti,Sumatra,Indonesia,"Type, p.160","printed as ""Borneo, Sumatra, near Panti"" (Borneo and Sumatra both named; Sumatra used as state); country inferred (Sumatra)"
+Dysoxylum cyrtobotryum,figure specimen,,,McDonald & Ismail,4915,,,,,"Fig. 22, p.161",Fig. 22A-C (flowering (female) leafy twig; female flower bud; longitudinal section of female flower bud)
+Dysoxylum cyrtobotryum,figure specimen,,,,S 48331,,,,,"Fig. 22, p.161",Fig. 22D (unlobed fruit)
+Dysoxylum cyrtobotryum,figure specimen,,,Kostermans,212,,,,,"Fig. 22, p.161",Fig. 22E (3-lobed fruit)
+Dysoxylum cyrtobotryum,figure specimen,,,Jacobs,8355,,,,,"Fig. 22, p.161",Fig. 22F (dehiscing fruit showing arilate seeds)
+Dysoxylum densiflorum,holotype,L,903257823,Blume,s.n.,,G. Salak,Java,Indonesia,"Type, p.162",type of basionym Epicharis densiflora; country inferred (Java)
+Dysoxylum excelsum,holotype,L,903295149,Blume,s.n.,1824,"Bogor, Tjiandjur",Java,Indonesia,"Type, p.163",country inferred (Java)
+Dysoxylum excelsum,possible isotype,BO,,Blume,s.n.,1824,"Bogor, Tjiandjur",Java,Indonesia,"Type, p.163",country inferred (Java)
+Dysoxylum excelsum,possible isotype,NY,,Blume,s.n.,1824,"Bogor, Tjiandjur",Java,Indonesia,"Type, p.163",country inferred (Java)
+Dysoxylum excelsum,possible isotype,P,,Blume,s.n.,1824,"Bogor, Tjiandjur",Java,Indonesia,"Type, p.163",country inferred (Java)
+Dysoxylum excelsum,isotype,L,903295141 & 903295152,Blume,s.n.,1824,"Bogor, Tjiandjur",Java,Indonesia,"Type, p.163",L accessions printed as 903295141 & 903295152; country inferred (Java)
+Dysoxylum flavescens,holotype,K,,Maingay,3341,,Malacca,Malacca,Malaysia,"Type, p.165",= Kew Distr. 321; Peninsular Malaysia
+Dysoxylum grande,holotype,K-W,,Bruce,in EIC 4883,,Sylhet,Assam,India,"Type, p.166",
+Dysoxylum grande,isotype,BM,,Bruce,in EIC 4883,,Sylhet,Assam,India,"Type, p.166",
+Dysoxylum grande,isotype,P,,Bruce,in EIC 4883,,Sylhet,Assam,India,"Type, p.166",
+Dysoxylum macrocarpum,lectotype,L,903295229,Blume,s.n. [‘572’],,G. Salak,Java,Indonesia,"Type, p.167",lectotype designated here; country inferred (Java)
+Dysoxylum macrocarpum,isolectotype,L,903295217,Blume,s.n. [‘572’],,G. Salak,Java,Indonesia,"Type, p.167",lectotype designated here; country inferred (Java)
+Dysoxylum magnificum,holotype,FHO,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum magnificum,isotype,K,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum magnificum,isotype,L,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum magnificum,isotype,SAN,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum magnificum,isotype,SAR,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum magnificum,isotype,SING,,Sibat,S 24337,,Kuching district,Sarawak,Malaysia,"Type, p.167",Borneo
+Dysoxylum mollissimum,lectotype,L,903295276,Blume,s.n. [‘602’],,G. Salak,Java,Indonesia,"Type, p.168",lectotype selected here; second L accession printed as 903295281 & 903295282; country inferred (Java)
+Dysoxylum mollissimum,isolectotype,L,903295281 & 903295282,Blume,s.n. [‘602’],,G. Salak,Java,Indonesia,"Type, p.168",lectotype selected here; second L accession printed as 903295281 & 903295282; country inferred (Java)
+Dysoxylum oppositifolium,holotype,MEL,,Dallachy,s.n.,,Rockingham Bay,Queensland,Australia,"Type, p.171","isotype herbaria printed in square brackets with query ([?] BRI, E, K, NSW)"
+Dysoxylum oppositifolium,possible isotype,BRI,,Dallachy,s.n.,,Rockingham Bay,Queensland,Australia,"Type, p.171","isotype herbaria printed in square brackets with query ([?] BRI, E, K, NSW)"
+Dysoxylum oppositifolium,possible isotype,E,,Dallachy,s.n.,,Rockingham Bay,Queensland,Australia,"Type, p.171","isotype herbaria printed in square brackets with query ([?] BRI, E, K, NSW)"
+Dysoxylum oppositifolium,possible isotype,K,,Dallachy,s.n.,,Rockingham Bay,Queensland,Australia,"Type, p.171","isotype herbaria printed in square brackets with query ([?] BRI, E, K, NSW)"
+Dysoxylum oppositifolium,possible isotype,NSW,,Dallachy,s.n.,,Rockingham Bay,Queensland,Australia,"Type, p.171","isotype herbaria printed in square brackets with query ([?] BRI, E, K, NSW)"
+Dysoxylum pachyrhache,holotype,UC,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,A,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,BM,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,BO,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,BP,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,DS,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,G,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,GH,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,K,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,L,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,M,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,MO,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,NY,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,P,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,SING,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,U,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,isotype,Z,,Elmer,21692,,Tawau,Sabah,Malaysia,"Type, p.171",Borneo
+Dysoxylum pachyrhache,figure specimen,,,,S 14609,,,,,"Fig. 23, p.170","Fig. 23A-B (flowering leafy twig; detail of leaflet lower surface showing indumentum); caption spells the species ""Dysoxylum pachyrache"" (heading: pachyrhache)"
+Dysoxylum pachyrhache,figure specimen,,,,S 36905,,,,,"Fig. 23, p.170","Fig. 23C-E (inflorescences; flower bud; longitudinal section of flower bud); caption spells the species ""Dysoxylum pachyrache"" (heading: pachyrhache)"
+Dysoxylum pachyrhache,figure specimen,,,,S 37751,,,,,"Fig. 23, p.170","Fig. 23F (fruits); caption spells the species ""Dysoxylum pachyrache"" (heading: pachyrhache)"
+Dysoxylum pachyrhache,figure specimen,,,,S 40422,,,,,"Fig. 23, p.170","Fig. 23G-H (cross-section of fruit; seed); caption spells the species ""Dysoxylum pachyrache"" (heading: pachyrhache)"
+Dysoxylum papillosum,holotype,CALC,,King's collector,10755,,,Perak,Malaysia,"Type, p.172",holotype at CALC n.v. (not seen); Peninsular Malaysia
+Dysoxylum papillosum,isotype,BM,,King's collector,10755,,,Perak,Malaysia,"Type, p.172",holotype at CALC n.v. (not seen); Peninsular Malaysia
+Dysoxylum papillosum,isotype,G,,King's collector,10755,,,Perak,Malaysia,"Type, p.172",holotype at CALC n.v. (not seen); Peninsular Malaysia
+Dysoxylum papillosum,isotype,K,,King's collector,10755,,,Perak,Malaysia,"Type, p.172",holotype at CALC n.v. (not seen); Peninsular Malaysia
+Dysoxylum parasiticum,holotype,S,,Osbeck,s.n.,1752-01-20,P. Peutjang,Java,Indonesia,"Type, p.173","type of basionym Melia parasitica; holotype at S n.v. (not seen), photo at FHO and K; fragment at BO n.v.; country inferred (Java)"
+Dysoxylum parasiticum,isotype,LINN,,Osbeck,s.n.,1752-01-20,P. Peutjang,Java,Indonesia,"Type, p.173",type of basionym Melia parasitica; country inferred (Java)
+Dysoxylum rigidum,lectotype,K,,Hamid,KEP 10880,,"Temerloh, Kemasul FR",Pahang,Malaysia,"Type, p.174",type of basionym Chisocheton rigidus; lectotype designated by Mabberley 1982; Peninsular Malaysia
+Dysoxylum rigidum,isolectotype,E,,Hamid,KEP 10880,,"Temerloh, Kemasul FR",Pahang,Malaysia,"Type, p.174",type of basionym Chisocheton rigidus; lectotype designated by Mabberley 1982; Peninsular Malaysia
+Dysoxylum rigidum,isolectotype,SING,,Hamid,KEP 10880,,"Temerloh, Kemasul FR",Pahang,Malaysia,"Type, p.174",type of basionym Chisocheton rigidus; lectotype designated by Mabberley 1982; Peninsular Malaysia
+Dysoxylum rugulosum,lectotype,SING,,King's collector,3158,,Larut,Perak,Malaysia,"Type, p.175",lectotype selected here; Peninsular Malaysia
+Dysoxylum rugulosum,isolectotype,BM,,King's collector,3158,,Larut,Perak,Malaysia,"Type, p.175",lectotype selected here; Peninsular Malaysia
+Dysoxylum rugulosum,isolectotype,K,,King's collector,3158,,Larut,Perak,Malaysia,"Type, p.175",lectotype selected here; Peninsular Malaysia
+Dysoxylum rugulosum,isolectotype,UC,,King's collector,3158,,Larut,Perak,Malaysia,"Type, p.175",lectotype selected here; Peninsular Malaysia
+Dysoxylum rugulosum,isolectotype,Z,,King's collector,3158,,Larut,Perak,Malaysia,"Type, p.175",lectotype selected here; Peninsular Malaysia
+Heynea trijuga,lectotype,K,,Buchanan-Hamilton,Icones Roxburghianae 1843,,"HEIC Garden, Calcutta",,India,"Type, p.177","lectotype selected here; cultivated plant (from seeds collected by Buchanan-Hamilton, Nepal 1802), c. 1808/9; Buchanan-Hamilton is the seed collector, not the collector of the type specimen"
+Heynea trijuga,figure specimen,,,Forman,2700,,,,,"Fig. 24, p.179",Fig. 24A-C (flowering leafy twig; distal part of inflorescence; longitudinal section of flower)
+Heynea trijuga,figure specimen,,,,S 38399,,,,,"Fig. 24, p.179",Fig. 24D (infructescence)
+Lansium domesticum,neotype,BO,,Kostermans,s.n.,,cult.,Java,Indonesia,"Type, p.180",neotype designated by Kostermans 1966; cultivated; country inferred (Java)
+Lansium domesticum,figure specimen,,,,S 49293,,,,,"Fig. 25, p.181",Fig. 25A (leafy twig)
+Lansium domesticum,figure specimen,,,,S 25711,,,,,"Fig. 25, p.181",Fig. 25B-D (inflorescences; longitudinal section of male flower; longitudinal section of bisexual flower)
+Lansium domesticum,figure specimen,,,,SAN 21541,,,,,"Fig. 25, p.181",Fig. 25E (infructescence)
+Pseudoclausena chrysogyne,holotype,L,9082021006,Teijsmann,s.n. [= HB 3805],,Palembang,Sumatra,Indonesia,"Type, p.183",type of basionym Clausena chrysogyne; country inferred (Sumatra)
+Pseudoclausena chrysogyne,isotype,U,43005,Teijsmann,s.n. [= HB 3805],,Palembang,Sumatra,Indonesia,"Type, p.183",type of basionym Clausena chrysogyne; country inferred (Sumatra)
+Aphanamixis borneensis,figure specimen,,,Bianchi,35,,,,,"Fig. 11, p.108","Fig. 11A (leafy apical shoot); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,figure specimen,,,,SAN 61233,,,,,"Fig. 11, p.108","Fig. 11B (male inflorescence); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,figure specimen,,,,SAN 26412,,,,,"Fig. 11, p.108","Fig. 11C (female inflorescence); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,figure specimen,,,Mabberley,1706,,,,,"Fig. 11, p.108","Fig. 11D (longitudinal section of male flower); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,figure specimen,,,Clemens,30483,,,,,"Fig. 11, p.108","Fig. 11E (longitudinal section of female flower); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,figure specimen,,,,S 13657,,,,,"Fig. 11, p.108","Fig. 11F-H (part of infructescence; dehiscing fruit; seeds); figure reproduced with permission and minor modification from Flora Malesiana ser. I, 12 (1995): fig. 29, p. 192"
+Aphanamixis borneensis,lectotype,U,,Korthals,s.n.,,Mt. Prarawin,Kalimantan,Indonesia,"Type, p.109",type of basionym Amoora borneensis; lectotype here designated; country inferred (Kalimantan); Borneo
+Aphanamixis borneensis,possible isolectotype,L,9081321611,Korthals,s.n.,,Mt. Prarawin,Kalimantan,Indonesia,"Type, p.109",type of basionym Amoora borneensis; isolectotype queried in source (?isolectotype); country inferred (Kalimantan); Borneo
+Aphanamixis polystachya,holotype,K-W,,de Silva,in EIC 1277,,,,India,"Type, p.110",type of basionym Aglaia ?polystachya; country inferred (type context)
+Aphanamixis polystachya,isotype,G-DC,,de Silva,in EIC 1277,,,,India,"Type, p.110",type of basionym Aglaia ?polystachya; country inferred (type context)
+Aphanamixis polystachya,isotype,K,,de Silva,in EIC 1277,,,,India,"Type, p.110",type of basionym Aglaia ?polystachya; country inferred (type context)
+Pseudoclausena chrysogyne,figure specimen,,,,SAN 119062,,,,,"Fig. 26, p.185",Fig. 26A-E (flowering leafy twig; detail of part of lower leaf surface showing fine venation and indumentum; longitudinal section of male flower; longitudinal section of female flower; adaxial view of stamens)
+Pseudoclausena chrysogyne,figure specimen,,,,ITTO/BA 1055,,,,,"Fig. 26, p.185",Fig. 26F (infructescence)
+Reinwardtiodendron cinereum,holotype,K,,Maingay,1908,,Malacca,Malacca,Malaysia,"Type, p.186",= Kew Distr. 339; type of basionym Lansium cinereum; Peninsular Malaysia
+Reinwardtiodendron humile,lectotype,K,,,Hort. Bogor. III-B-47 (‘417’),,"Bogor, cultivated [ex Sumatra]",Java,Indonesia,"Type, p.187",type of basionym Lansium humile; cultivated at Bogor (ex Sumatra); lectotype designated by Mabberley 1982; country inferred (Java)
+Reinwardtiodendron kinabaluense,holotype,BO,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,CANB,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,K,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,L,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,SAN,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,SAR,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Reinwardtiodendron kinabaluense,isotype,SING,,Chew et al.,RSNB 122,,"Mt. Kinabalu, eastern shoulder",Sabah,Malaysia,"Type, p.188",type of basionym Aglaia kinabaluensis; Borneo
+Sandoricum beccarianum,holotype,P,,Beccari,3111,,,Sarawak,Malaysia,"Type, p.191",Borneo
+Sandoricum beccarianum,isotype,FI,,Beccari,3111,,,Sarawak,Malaysia,"Type, p.191",Borneo
+Sandoricum beccarianum,isotype,G-DC,,Beccari,3111,,,Sarawak,Malaysia,"Type, p.191",Borneo
+Sandoricum beccarianum,isotype,K,,Beccari,3111,,,Sarawak,Malaysia,"Type, p.191",Borneo
+Sandoricum beccarianum,figure specimen,,,Kostermans,8149,,,,,"Fig. 28, p.193",Fig. 28A-B (flowering leafy twig; longitudinal section of flower)
+Sandoricum beccarianum,figure specimen,,,,S 12418,,,,,"Fig. 28, p.193",Fig. 28C-D (infructescence; longitudinal section of fruit)
+Sandoricum borneense,holotype,L,908133605,Korthals,s.n.,1836-09,Sg. Tewe,Kalimantan,Indonesia,"Type, p.192",country inferred (Kalimantan); Borneo
+Sandoricum caudatum,holotype,K,,Haviland,2851,,Kuching district,Sarawak,Malaysia,"Type, p.194",Borneo
+Sandoricum caudatum,isotype,SAR,,Haviland,2851,,Kuching district,Sarawak,Malaysia,"Type, p.194",Borneo
+Sandoricum dasyneuron,holotype,P,,Beccari,299,,,Sarawak,Malaysia,"Type, p.196",Borneo
+Sandoricum dasyneuron,isotype,BP,,Beccari,299,,,Sarawak,Malaysia,"Type, p.196",Borneo
+Sandoricum dasyneuron,isotype,G-DC,,Beccari,299,,,Sarawak,Malaysia,"Type, p.196",Borneo
+Sandoricum dasyneuron,isotype,M,,Beccari,299,,,Sarawak,Malaysia,"Type, p.196",Borneo
+Sandoricum koetjape,holotype,G,,Anon.,s.n. in Herb. Burman,,,Java,Indonesia,"Type, p.196",type of basionym Melia koetjape; country inferred (Java)
+Toona ciliata,holotype,B-WILLD,,Klein,s.n. in Herb. Willd. 48281,1799,Madras,,India,"Type, p.200",LIV isotype: microfiche seen
+Toona ciliata,isotype,K,,Klein,s.n. in Herb. Willd. 48281,1799,Madras,,India,"Type, p.200",LIV isotype: microfiche seen
+Toona ciliata,isotype,LIV,,Klein,s.n. in Herb. Willd. 48281,1799,Madras,,India,"Type, p.200",LIV isotype: microfiche seen
+Toona ciliata,figure specimen,,,,SAN 58856,,,,,"Fig. 30, p.201",Fig. 30A-D (flowering leafy twig; longitudinal section of male flower; female flower with sepals and petals removed; longitudinal section of female flower)
+Toona ciliata,figure specimen,,,,SAN 20212,,,,,"Fig. 30, p.201",Fig. 30E-H (infructescence; fruit; columella; seeds)
+Toona sureni,lectotype,L,903257725,Reinwardt,s.n.,,,Java,Indonesia,"Type, p.202",type of basionym Swietenia sureni; lectotype selected here; country inferred (Java)
+Vavaea amicorum,holotype,K,,Barclay,s.n.,1840-05,Vava’u,,Tonga,"Type, p.204",
+Vavaea amicorum,figure specimen,,,Keith,6212,,,,,"Fig. 31, p.205",Fig. 31A-C (fruiting leafy twig; detail of part of lower leaf surface showing fine venation and indumentum; fruit)
+Vavaea amicorum,figure specimen,,,,FD FMS 41260,,,,,"Fig. 31, p.205",Fig. 31D-F (flowering leafy twig; flower with sepals and petals removed; longitudinal section of flower); printed as FD FMS 41260 = [Orolfo 7125]
+Walsura decipiens,holotype,SAN,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,isotype,K,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,isotype,KEP,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,isotype,L,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,isotype,SAR,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,isotype,SING,,Meijer,SAN 36201,,Labuk Rd. mile 25.5,Sabah,Malaysia,"Type, p.208",Borneo
+Walsura decipiens,figure specimen,,,,SAN 31560,,,,,"Fig. 32, p.209",Fig. 32A (leafy twig)
+Walsura decipiens,figure specimen,,,,SAN 36201,,,,,"Fig. 32, p.209",Fig. 32B-F (flowering leafy twig; flower bud; open flower; open flower with some sepals and petals removed; adaxial view of stamens); same collection as the holotype
+Walsura decipiens,figure specimen,,,,S 35017,,,,,"Fig. 32, p.209",Fig. 32G-J (fruiting twig; cross section of fruit; indumentum on fruit wall; indumentum on lower leaf surface)
+Walsura dehiscens,holotype,L,,Clark,78,,"Simunjan district, Sabal FR",Sarawak,Malaysia,"Type, p.208",Borneo
+Walsura dehiscens,isotype,FHO,,Clark,78,,"Simunjan district, Sabal FR",Sarawak,Malaysia,"Type, p.208",printed as [not found]; Borneo
+Walsura dehiscens,isotype,SAR,,Clark,78,,"Simunjan district, Sabal FR",Sarawak,Malaysia,"Type, p.208",printed as [not found]; Borneo
+Walsura grandifolia,holotype,K,,Haviland,1635,1892-10-05,near Kuching,Sarawak,Malaysia,"Type, p.210",Borneo
+Walsura grandifolia,isotype,SAR,,Haviland,1635,1892-10-05,near Kuching,Sarawak,Malaysia,"Type, p.210",Borneo
+Walsura pachycaulon,holotype,L,,Meijer,SAN 53580,,"Sandakan district, Lungmanis FR",Sabah,Malaysia,"Type, p.211",Borneo
+Walsura pachycaulon,isotype,K,,Meijer,SAN 53580,,"Sandakan district, Lungmanis FR",Sabah,Malaysia,"Type, p.211",Borneo
+Walsura pachycaulon,isotype,SAN,,Meijer,SAN 53580,,"Sandakan district, Lungmanis FR",Sabah,Malaysia,"Type, p.211",Borneo
+Walsura pachycaulon,isotype,SAR,,Meijer,SAN 53580,,"Sandakan district, Lungmanis FR",Sabah,Malaysia,"Type, p.211",Borneo
+Walsura pachycaulon,isotype,SING,,Meijer,SAN 53580,,"Sandakan district, Lungmanis FR",Sabah,Malaysia,"Type, p.211",Borneo
+Walsura pachycaulon,figure specimen,,,,SAN 69355,,,,,"Fig. 33, p.213",Fig. 33A-C (fruiting leafy twig; fruit; longitudinal section of fruit)
+Walsura pachycaulon,figure specimen,,,,SAN A 4050,,,,,"Fig. 33, p.213",Fig. 33D-E (distal part of inflorescence; longitudinal section of flower)
+Walsura pinnata,neotype,BO,,Koorders,971,1892-06-26,"Bogor, tree no. III b 20",Java,Indonesia,"Type, p.212","neotype designated by Clark 1994; grown from material collected by Hasskarl, Java, south Bantam, 1841; country inferred (Java)"
+Walsura pinnata,isoneotype,L,926258685,Anon.,s.n.,1892-06-26,"Bogor, tree no. III b 20",Java,Indonesia,"Type, p.212","printed as ‘clonotype’ (idem as Koorders 971); status mapped to isoneotype; L accession printed as ""Acc. 926258685""; country inferred (Java)"
+Walsura sarawakensis,holotype,SING,,Purseglove,P 5204,,Bt. Mayeng,Sarawak,Malaysia,"Type, p.214",Borneo
+Walsura sarawakensis,isotype,L,,Purseglove,P 5204,,Bt. Mayeng,Sarawak,Malaysia,"Type, p.214",Borneo
+Xylocarpus granatum,,,,,,,,,,"Type, p.217",Type: not traced
+Xylocarpus moluccensis,,,,Rumphius,,,,,,"Type, p.218","type of basionym Carapa moluccensis; icon type: Rumphius, Herb. Amboin. 3 (1743) t. 61; no herbarium specimen cited"
+Xylocarpus moluccensis,figure specimen,,,,SAN 84119,,,,,"Fig. 34, p.216",Fig. 34A (fruiting leafy twig)
+Xylocarpus moluccensis,figure specimen,,,,S 36068,,,,,"Fig. 34, p.216",Fig. 34B-D (part of inflorescence; longitudinal section of male flower; longitudinal section of female flower)
