@@ -554,10 +554,12 @@ had 60 species-level headings, and contained infraspecific headings.
   varieties or subspecies under a species description are a separate case,
   treated three ways so far: unmapped (Kochummen_1995, Kochummen_2000),
   scored at variety rank (Jones_1995) and inherited (Ashton_2004);
-  Kochummen_2000 question 3 asks for one rule. Ng_2002 follows Jones_1995:
-  couplet lines dropped, the description after each variety name scored at
-  variety rank, silent traits inherited from the species (provisional,
-  Ng_2002 question 1).
+  Kochummen_2000 question 3 asks for one rule. Ng_2002 and Mabberley_2007
+  follow Jones_1995: couplet lines dropped, the description after each
+  variety or subspecies name scored at that rank, silent traits inherited
+  from the species (provisional, Ng_2002 question 1, Mabberley_2007
+  question 4). The unlabelled distribution and ecology lines of these taxa
+  get a label in `post_blocks` (`dist_start`, `eco_start` in the segmenters).
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
