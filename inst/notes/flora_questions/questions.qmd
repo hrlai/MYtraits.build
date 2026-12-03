@@ -318,7 +318,7 @@ units <- all_q |>
 # A collapsed block on GitHub. Raw HTML, so pandoc passes the tags through
 # instead of rewrapping them. Word has no collapsible block, but a heading can
 # start collapsed (Word 2013 or later): it hides everything up to the next
-# heading, so callers put any answer box before it.
+# heading of its level, so an answer box after it needs its own heading.
 details <- function(summary, body) {
   if (is_docx) {
     return(c(collapsed_heading(summary), "", body))
@@ -372,6 +372,12 @@ collapsed_heading <- function(text) {
   )
 }
 
+# In Word, a labelled answer box. The label is a Heading 4, like the collapsed
+# heading before it, so it ends that fold and the box stays visible.
+answer_section <- function(label, height_twips = 1400) {
+  if (is_docx) c(paste("####", label), "", answer_box(height_twips), "")
+}
+
 question_bullets <- function(u) {
   all_q |>
     filter(active, unit == u) |>
@@ -387,9 +393,9 @@ question_bullets <- function(u) {
     pull()
 }
 
-# One item: its ID, the general ask (themes only), the facts, then in Word an
-# answer box. A theme's questions as written come last, collapsed, so the
-# reviewer reads the ask and goes straight to the box.
+# One item: its ID, the general ask (themes only), the facts, a theme's
+# questions (collapsed, so the reviewer reads the ask and goes straight on),
+# then in Word an answer box.
 unit_block <- function(u) {
   facts <- paste0(
     "Floras: ",
@@ -401,8 +407,10 @@ unit_block <- function(u) {
     if_else(u$sent, paste0(" Sent ", u$sent_date, ", awaiting reply."), "")
   )
   bullets <- question_bullets(u$unit)
-  box <- if (is_docx) {
-    c(paste0("**Your answer to `", u$unit, "`:**"), "", answer_box(), "")
+  covers <- if (length(bullets) == 1) {
+    "The question this item covers"
+  } else {
+    paste("The", length(bullets), "questions this item covers")
   }
   c(
     paste0("### `", u$unit, "`"),
@@ -410,22 +418,9 @@ unit_block <- function(u) {
     if (u$themed) c(paste0("**", u$ask, "**"), ""),
     facts,
     "",
-    if (u$themed) {
-      c(
-        box,
-        details(
-          paste(
-            length(bullets),
-            if (length(bullets) == 1) "question" else "questions",
-            "as written"
-          ),
-          bullets
-        )
-      )
-    } else {
-      c(bullets, "", box)
-    },
-    ""
+    if (u$themed) details(covers, bullets) else bullets,
+    "",
+    answer_section(paste0("Your answer to `", u$unit, "`"))
   )
 }
 
@@ -446,9 +441,6 @@ collapsed_list <- function(aud, summary) {
     return("None.")
   }
   c(
-    if (is_docx) {
-      c("**Comments, if any (give the ID):**", "", answer_box(900), "")
-    },
     details(
       paste0(summary, " (", nrow(d), ")"),
       paste0(
@@ -459,7 +451,9 @@ collapsed_list <- function(aud, summary) {
         ": ",
         d$text
       )
-    )
+    ),
+    "",
+    answer_section("Comments, if any (give the ID)", 900)
   )
 }
 ```
@@ -477,7 +471,7 @@ collapsed_list <- function(aud, summary) {
 Below are those questions, grouped so that one answer settles many and ranked by importance. The most important come first, so even a few answers help.
 
 ::: {.content-visible when-format="docx"}
-**How to reply:** each item starts with its question in bold. Type your view in the shaded box under it, in a sentence or two. "Not sure" is a useful answer too; leave a box empty to skip an item. The questions as each flora wrote them are folded under the box: click the small triangle beside "questions as written" to open them.
+**How to reply:** each item starts with its question in bold. Below it, "The N questions this item covers" is folded: click the small triangle beside it to read each question in full as we noted it for each flora, or skip it. Then type your view in the shaded box under "Your answer". Leave a box empty to skip an item.
 
 When you are done, add your name and email below, save this file with your name in the file name, and email it back.
 
@@ -499,8 +493,12 @@ cat(answer_box(500), sep = "\n")
 :::
 
 ::: {.content-hidden when-format="docx"}
-**How to reply:** email your view in a sentence or two, with the item's ID (for example `compound_fruit_size` or `Kochummen_2000 q2`). You do not need a GitHub account or to edit any file. "Not sure" is a useful answer too.
+**How to reply:** email your view with the item's ID (for example `compound_fruit_size` or `Kochummen_2000 q2`). You do not need a GitHub account or to edit any file.
 :::
+
+**Short answers are fine.** Where a question can be answered yes or no, that is enough; "not sure" helps too. Add a sentence if you want to explain.
+
+**If none of the options fits, say what would.** That may be a trait the database lacks. For example, rather than recording leaf buds as bud size or flower buds as flower size, you might suggest a separate trait for leaf buds. We will ask the trait dictionary's maintainers to add it.
 
 **Contact:** send your answers, and any question about this document, to Lai Hao Ran, MYtraits maintainer (<hrlai.ecology@gmail.com>).
 
@@ -516,7 +514,17 @@ What the database holds is summarised in the companion [coverage report](https:/
 
 How to read the botany and the printed text: what a term means, whether a structure counts as a given organ, whether hedged wording should be scored, and misprints, unclear headings or citations. Most important first.
 
-Under each item, *Rows affected* is the number of trait records known to depend on the answer; there may be more.
+**Terms we use:**
+
+- *Trait*: a standard character in the database, such as fruit length. Names in code style, such as `fruit_length` or `entity_measured`, are our trait, field or file names; the words say what they hold.
+- *Level*: one allowed value of a trait with set categories, such as `toothed_serrate` for leaf margin.
+- *Score* or *record*: enter a value for a trait. *Map*: match a flora's term to the nearest trait or level.
+- *Row*: one value of one trait for one taxon. *Rows affected* is the number of rows known to depend on the answer; there may be more.
+- *Entity measured*: the part a value was taken from, such as leaf bud or male flower bud.
+- *Copy down*: apply a statement made for a family or genus to each species in it.
+- *Qualifier*: a word that limits a statement, such as "usually", "mostly", "sometimes" or "except in ...". An *unqualified* statement has none.
+- *Provisional*: how we score the case for now, until you answer.
+- *OCR*: text read by software from scanned page images; it can drop or misread characters.
 
 ```{r}
 #| label: taxonomist-items

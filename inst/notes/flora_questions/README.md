@@ -22,12 +22,16 @@ Most reviewers do not use GitHub, so they work in Word only:
    taxonomists and botanists", ranked most important first. The trait
    vocabulary and MYtraits team lists after it need no reply and have one
    comment box each.
-3. Each item shows its question in bold, then a shaded box. The reviewer
-   types a sentence or two there. "Not sure" is an answer; an empty box
-   skips the item. A theme's questions as each flora wrote them sit under
-   the box in a heading that starts collapsed (Word 2013 or later); the
-   reviewer opens it with the triangle beside it.
-4. The reviewer adds their name and email in the boxes at the top, saves
+3. Each item shows its question in bold. A theme's questions follow under
+   "The N questions this item covers", a heading that starts collapsed
+   (Word 2013 or later); the reviewer opens it with the triangle beside it.
+   Then comes a "Your answer" heading and a shaded box. Yes, no or "not
+   sure" is an answer; an empty box skips the item. A reviewer may also
+   propose a trait the database lacks.
+4. A "Terms we use" list at the start of the section defines our words
+   (trait, level, row, copy down, qualifier and so on). Add to it when a
+   new ask uses another.
+5. The reviewer adds their name and email in the boxes at the top, saves
    the file with their name in the file name, and emails it back.
 
 Reviewers edit only the answer boxes. They need no GitHub account and never
@@ -60,8 +64,9 @@ quarto render inst/notes/flora_questions/questions.qmd
 This writes `questions.md` and `questions.docx` next to the `.qmd`. Add
 `--to gfm` to write only `questions.md`. The two differ only where the
 formats do: the Word file has the name, email and answer boxes, and folds
-the questions as written under collapsed headings where GitHub uses
-collapsed blocks.
+each theme's questions under collapsed headings where GitHub uses
+collapsed blocks. Each Word answer box sits under its own Heading 4, which
+ends the fold above it.
 
 Inputs:
 
@@ -140,17 +145,17 @@ parallel branches would conflict on the generated files.
 4. Commit the folder (`questions.docx` stays untracked) and open a PR.
 5. After the merge, render `questions.docx` from `main` and email it to
    every reviewer. Set `status = sent` and `sent_date` on what you sent.
-6. When a Word file comes back, save it outside the repository and ask an
-   agent to ingest it. The agent reads it with
-   `quarto pandoc <file>.docx -t gfm`, where each answer box follows its
-   item's ID heading; comment boxes under the no-reply lists name their own
-   IDs. A theme's answer goes to every question in that theme. For each
-   answered question it sets `status = answered`, `answer`, `answered_by`
-   (the name at the top) and `answer_date` (the day it came back) in
-   `decisions.csv`, and leaves empty boxes open. When several reviewers
-   answer the same item, it keeps every answer, each prefixed with its
-   reviewer's name, and lists all names in `answered_by`. The reviewer's
-   email is for following up only: never commit it.
+6. When a Word file comes back, save it outside the repository and ask an agent
+   to ingest it. The agent reads it with `quarto pandoc <file>.docx -t gfm`,
+   where each answer box follows a "Your answer to `<ID>`" heading; comment
+   boxes under the no-reply lists name their own IDs. A theme's answer goes to
+   every question in that theme. For each answered question it sets
+   `status = answered`, `answer`, `answered_by` (the name at the top) and
+   `answer_date` (the day it came back) in `decisions.csv`, and leaves empty
+   boxes open. When several reviewers answer the same item, it keeps every
+   answer, each prefixed with its reviewer's name, and lists all names in
+   `answered_by`. The reviewer's email is for following up only: never commit
+   it.
 7. Act on the answers: change the skill rule (drop its `provisional` marker
    or rewrite it), and rebuild the affected datasets as the skill describes.
    Keep the question in `metadata.yml`; it is the record of what was asked.
