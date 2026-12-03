@@ -77,7 +77,7 @@ questions <- flora_ids |>
   mutate(q_num = as.integer(str_extract(question, "[0-9]+$")))
 
 stopifnot(
-  "flora question keys must be question<N>" = all(!is.na(questions$q_num))
+  "flora question keys must be question<N>" = !anyNA(questions$q_num)
 )
 ```
 
@@ -234,16 +234,16 @@ stopifnot(
   "status must be open, sent, answered or withdrawn" = all(
     decisions$status %in% statuses
   ),
-  "answered questions need an answer" = all(
-    !is.na(decisions$answer[decisions$status == "answered"])
+  "answered questions need an answer" = !anyNA(
+    decisions$answer[decisions$status == "answered"]
   ),
-  "sent questions need a sent_date" = all(
-    !is.na(decisions$sent_date[decisions$status == "sent"])
+  "sent questions need a sent_date" = !anyNA(
+    decisions$sent_date[decisions$status == "sent"]
   ),
-  "every theme needs an ask" = all(!is.na(themes$ask)),
+  "every theme needs an ask" = !anyNA(themes$ask),
   # Each reviewer item opens with its theme's ask in bold.
-  "taxonomist questions need a theme" = all(
-    !is.na(decisions$theme[decisions$audience == "taxonomist"])
+  "taxonomist questions need a theme" = !anyNA(
+    decisions$theme[decisions$audience == "taxonomist"]
   )
 )
 bad_theme <- setdiff(na.omit(decisions$theme), themes$theme)
@@ -278,6 +278,7 @@ n_unsorted <- sum(!all_q$sorted)
 #| include: false
 # A unit is one item to answer: a theme, or a question that shares its
 # decision with no other.
+# jarl-ignore duplicated_arguments: summarise() redefines datasets in order.
 units <- all_q |>
   filter(active) |>
   group_by(unit) |>
