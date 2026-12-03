@@ -1036,6 +1036,9 @@ substitutions:
     find: 'paniculate'
     replace: 'panicle'
   - trait_name: inflorescence_type
+    find: 'paniculate spicate'
+    replace: 'panicle spike'
+  - trait_name: inflorescence_type
     find: 'paniculate spicate axillary'
     replace: 'panicle spike axillary'
   - trait_name: inflorescence_type
@@ -1084,8 +1087,8 @@ substitutions:
     find: 'thyrsoid racemose spicate axillary'
     replace: 'panicle raceme spike axillary'
   - trait_name: inflorescence_type
-    find: 'thyrsoid spicate axillary'
-    replace: 'panicle spike axillary'
+    find: 'thyrsoid spicate'
+    replace: 'panicle spike'
   - trait_name: leaf_apex_shape
     find: 'acuminate acumen'
     replace: 'acuminate'
