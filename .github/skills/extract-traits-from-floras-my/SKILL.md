@@ -1253,8 +1253,9 @@ note (`flora_unmapped_note()`), so it reaches the ranking.
 
 After a wave of families merges, on one branch from `origin/main`:
 
-1. `uvr run inst/notes/upstream_traits/make_report.R`.
-2. Paste the stub rows it prints into `decisions.csv` and fill them in.
+1. `quarto render inst/notes/upstream_traits/requests.qmd`.
+2. Paste the stub rows from the render log into `decisions.csv` and fill
+   them in.
 3. Rerun, commit the folder, and open a PR. The PR body lists new
    proposals and the count of `existing` pairs still unmapped.
 
