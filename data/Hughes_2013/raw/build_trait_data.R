@@ -37,7 +37,7 @@ desc <- paras |>
 add_rows <- function(p) {
   text <- flora_norm(p$text)
   low <- str_to_lower(text)
-  out <- list()
+  acc <- flora_collector()
   add <- function(
     trait,
     raw,
@@ -49,7 +49,7 @@ add_rows <- function(p) {
     note = "",
     cq = NA_character_
   ) {
-    out[[length(out) + 1]] <<- tibble(
+    acc$add(tibble(
       block = p$block,
       rank = p$rank,
       trait,
@@ -64,7 +64,7 @@ add_rows <- function(p) {
       pdf_page = p$pdf_page,
       printed_page = p$printed_page,
       source_section = "Description"
-    )
+    ))
   }
   add_num <- function(trait, raw, entity = "", note = "") {
     parsed <- flora_parse_range(raw)
@@ -277,7 +277,7 @@ add_rows <- function(p) {
   if (!is.na(ripe[1, 2])) {
     add_cat("fruit_colour", ripe[1, 2], ripe[1, 2])
   }
-  bind_rows(out)
+  bind_rows(acc$rows())
 }
 
 desc <- paras |>

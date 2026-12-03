@@ -177,7 +177,8 @@ split_clauses <- function(text) {
     # position hold for the rest of the sentence
     sex <- NA_character_
     pos <- NA_character_
-    map_dfr(seq_along(pieces), \(pi) {
+    piece_rows <- vector("list", length(pieces))
+    for (pi in seq_along(pieces)) {
       p_org <- organ_of(pieces[pi])
       p_org <- coalesce(p_org, s_org)
       chunks <- flora_split_pieces(pieces[pi], ",")
@@ -185,19 +186,20 @@ split_clauses <- function(text) {
       # the structure a base / margin / apex label belongs to; a piece that
       # opens with a label ("; base acute, apex ...") belongs to the sentence organ
       parent <- if (p_org %in% leaf_labels) s_org else p_org
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         lc <- str_to_lower(chunks[ci])
         c_org <- organ_of(chunks[ci])
         if (!is.na(c_org)) {
-          cur <<- c_org
+          cur <- c_org
           if (c_org %notin% leaf_labels) {
-            parent <<- c_org
-            pos <<- NA_character_
+            parent <- c_org
+            pos <- NA_character_
           }
         }
         x <- str_extract(lc, "^(fe)?male\\b")
         if (!is.na(x)) {
-          sex <<- x
+          sex <- x
         }
         # "terminal leaflets ...", "leaflets of unifoliolate leaves ..."
         p <- str_extract(
@@ -205,14 +207,14 @@ split_clauses <- function(text) {
           "^(the )?(lowest|lowermost|lower|upper|uppermost|basal|apical|terminal|lateral) (pair of )?leaflets?|^leaflets of (trifoliolate|unifoliolate) leaves|^the (lowest|lateral and terminal) ones|^larger laterals"
         )
         if (!is.na(p)) {
-          pos <<- p |>
+          pos <- p |>
             str_remove("^the ") |>
             str_replace("^leaflets of (\\w+) leaves", "leaflet of \\1 leaf") |>
             str_replace(" ones$", " leaflet") |>
             str_replace("^larger laterals$", "larger lateral leaflet") |>
             str_replace("leaflets$", "leaflet")
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -227,8 +229,10 @@ split_clauses <- function(text) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
-    })
+      }
+      piece_rows[[pi]] <- bind_rows(chunk_rows)
+    }
+    bind_rows(piece_rows)
   })
 }
 
@@ -542,10 +546,8 @@ score_chunk <- function(
   if (hedged(lx)) {
     return(NULL)
   }
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   # unifoliolate and simple blades are leaves; leaflets of a compound leaf
   # carry their position ("terminal leaflet") where stated
   em_leaf <- coalesce(
@@ -951,7 +953,7 @@ score_chunk <- function(
     }
   )
   # the verbatim clause, not the matched fragment
-  bind_rows(out) |> mutate(trait_value_raw = x)
+  bind_rows(acc$rows()) |> mutate(trait_value_raw = x)
 }
 
 # rough label for an unmapped chunk

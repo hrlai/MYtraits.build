@@ -182,7 +182,8 @@ split_clauses <- function(text) {
       }
       cur <- p_org
       cur_text <- chunks[1]
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         # "3 mm broad at base" of a stipule is not the leaf base
         if (c_org %in% c("base", "apex") && !identical(s_org, "leaves")) {
@@ -194,14 +195,14 @@ split_clauses <- function(text) {
           c_org %in% c("base", "apex") &&
           str_detect(str_to_lower(chunks[ci]), "at (base|apex)$")
         if (!is.na(c_org) && !own_only) {
-          cur <<- c_org
-          cur_text <<- chunks[ci]
+          cur <- c_org
+          cur_text <- chunks[ci]
         }
         if (!is.na(tail_org[ci]) && identical(s_org, "leaves")) {
           own_only <- TRUE
           c_org <- tail_org[ci]
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -214,7 +215,8 @@ split_clauses <- function(text) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -257,10 +259,8 @@ score_chunk <- function(cl) {
   if (hedged(lx) || is.na(organ)) {
     return(NULL)
   }
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   switch(
     organ,
     habit = {
@@ -538,7 +538,7 @@ score_chunk <- function(cl) {
       }
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }
