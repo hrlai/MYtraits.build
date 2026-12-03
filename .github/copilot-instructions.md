@@ -144,12 +144,12 @@ Match local style in the file being edited.
 excluded); pre-commit runs it.
 [Jarl](https://jarl.etiennebacher.com) lints it (`jarl.toml`); pre-commit runs
 it with `--min-r-version 4.6.0`. By hand:
-`jarl check . --min-r-version "$(cat .r-version)"`.
+`jarl check . .github --min-r-version "$(cat .r-version)"` (`jarl check .`
+alone skips `.github/`).
 
 - Use base R's `%notin%` (R 4.6.0 and later), not `!x %in% y`.
 - Silence a lint only with a reason:
   `# jarl-ignore <rule>: <reason>` above the code it covers.
-
 - Keep existing pipe style (`%>%` or `|>`) within that file.
 - `library(...)` at file top is acceptable where already used.
 - Use `lower_snake_case` for new objects/functions.
