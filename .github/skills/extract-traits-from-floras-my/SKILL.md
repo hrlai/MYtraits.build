@@ -756,15 +756,19 @@ Bespoke checklist (decisions that changed per family):
   with 2--6 completely fused anthers", "anthers 7--11") ->
   `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
   stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional
-  (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or female
-  flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
-  `entity_measured = male flower` or `female flower`; a corolla length "in
-  bud" is not `flower_length`. `leaf_intramarginal_vein` follows the
-  treatment's own key where it defines the term: lateral veins "joining to
-  form an intramarginal vein" -> present (with
-  `leaf_intramarginal_vein_position` from "close to" or "at a distance from"
-  the margin), "(arching and) diminishing toward the margin" -> absent;
+  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
+  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
+  divided into 4 lobes") -> `flower_perianth_merism` with
+  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
+  is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
+  or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
+  5", "corolla ... divided into 5 lobes") -> `flower_perianth_merism`, calyx
+  lobe number then unmapped; anthers of a staminal tube ("anthers 8--10") ->
+  `flower_fertile_stamens_count`, one stamen per anther, antherodes not counted.
+  `leaf_intramarginal_vein` follows the treatment's own key where it defines the
+  term: lateral veins "joining to form an intramarginal vein" -> present (with
+  `leaf_intramarginal_vein_position` from "close to" or "at a distance from" the
+  margin), "(arching and) diminishing toward the margin" -> absent;
   "intramarginal vein-loops" and hedged statements stay unmapped. "not
   subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
   unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
