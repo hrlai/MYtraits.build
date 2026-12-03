@@ -34,27 +34,41 @@ flora_unmapped_find <- function(pattern, ids = flora_ids()) {
     list_rbind()
 }
 
-# Rebuild raw/trait_data.csv and data.csv for each dataset, one at a time.
-# A failure (most often a missing local PDF) is reported, not fatal. Check
-# `git diff --stat data/` afterwards: only intended changes may remain.
-flora_rebuild <- function(ids = flora_ids()) {
-  res <- map(ids, \(id) {
-    # A fresh R process per build: scripts may edit helper globals
-    # (flora_qual_words, flora_qual_re), which a local environment
-    # hides from the helpers and a shared session leaks to the next script.
-    # The project .Rprofile links the uvr library in the child process.
-    status <- system2(
-      file.path(R.home("bin"), "Rscript"),
+# Rebuild raw/trait_data.csv and data.csv for each dataset, `workers` builds
+# at a time. A failure (most often a missing local PDF) is reported, not
+# fatal. Check `git diff --stat data/` afterwards: only intended changes may
+# remain.
+flora_rebuild <- function(
+  ids = flora_ids(),
+  workers = max(1L, parallel::detectCores() - 1L, na.rm = TRUE)
+) {
+  # A fresh R process per build: scripts may edit helper globals
+  # (flora_qual_words, flora_qual_re), which a local environment
+  # hides from the helpers and a shared session leaks to the next script.
+  # The project .Rprofile links the uvr library in the child process.
+  # The pool workers only start those processes, so they skip .Rprofile.
+  cl <- parallel::makePSOCKcluster(
+    min(workers, length(ids)),
+    rscript_args = "--no-init-file"
+  )
+  on.exit(parallel::stopCluster(cl))
+  rscript <- file.path(R.home("bin"), "Rscript")
+  status <- parallel::parLapplyLB(cl, ids, \(id) {
+    system2(
+      rscript,
       file.path("data", id, "raw", "build_trait_data.R"),
       stdout = FALSE,
       stderr = FALSE
     )
+  })
+  traits <- yaml::read_yaml("config/traits.yml")$traits$elements
+  map2(ids, status, \(id, status) {
     msg <- if (status != 0) {
       paste("build_trait_data.R exited with status", status)
     } else {
       tryCatch(
         {
-          flora_make_data(id)
+          flora_make_data(id, traits)
           "ok"
         },
         error = \(e) conditionMessage(e)
@@ -62,6 +76,6 @@ flora_rebuild <- function(ids = flora_ids()) {
     }
     message(id, ": ", msg)
     tibble(dataset_id = id, result = msg)
-  })
-  list_rbind(res)
+  }) |>
+    list_rbind()
 }
