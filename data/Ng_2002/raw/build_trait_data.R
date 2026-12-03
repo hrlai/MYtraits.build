@@ -169,16 +169,17 @@ split_clauses <- function(text, first_par = TRUE) {
             ),
         ]
       }
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], parts)
         named <- !is.na(c_org) || ci == 1
         # a stalk chunk ("on 0.5–1 cm long stalks") does not carry on
         if (identical(c_org, "stalks")) {
-          cur <<- p_org
+          cur <- p_org
         } else if (!is.na(c_org)) {
-          cur <<- c_org
+          cur <- c_org
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -190,7 +191,8 @@ split_clauses <- function(text, first_par = TRUE) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -367,10 +369,8 @@ score_chunk <- function(cl) {
     "^(male and female|male|female) (flowers?|inflorescences?)"
   )[, 2]
   sex_em <- \(what) if (is.na(sex)) what else paste(sex, what)
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   switch(
     organ,
     habit = if (cl$piece == 1) {
@@ -538,7 +538,7 @@ score_chunk <- function(cl) {
       }
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }
