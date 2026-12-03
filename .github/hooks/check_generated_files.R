@@ -25,7 +25,8 @@ generated <- list(
   # Rendered by Quarto; the next render overwrites it.
   "^README\\.md$" = "Generated from README.qmd. Edit README.qmd instead.",
   # The upstream trait report. decisions.csv is the only hand-kept input; CI
-  # renders requests.qmd and fails on any difference.
+  # renders requests.qmd on every PR and, for PRs that touch the folder, fails
+  # on any difference.
   "^inst/notes/upstream_traits/(requests\\.md|requests\\.csv|unmapped_pooled\\.csv)$" = paste0(
     "Rendered from requests.qmd. Edit decisions.csv, then run ",
     "`quarto render inst/notes/upstream_traits/requests.qmd`."

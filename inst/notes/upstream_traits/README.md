@@ -67,7 +67,9 @@ section. Once any row has `status = sent`, unsent requests are marked
 
 Run this after each wave of new flora datasets has merged, on a branch from
 `origin/main`. Do not run it on a family branch: parallel branches would
-conflict on the generated files.
+conflict on the generated files. CI renders the report on every PR but
+checks that it is up to date only when the PR touches this folder, so the
+copy on `main` lags behind new datasets until the next wave.
 
 1. Render `requests.qmd`.
 2. Paste the stub rows from the render log into `decisions.csv` and fill
