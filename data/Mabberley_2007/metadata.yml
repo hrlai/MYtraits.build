@@ -92,10 +92,10 @@ dataset:
     and one comma printed for a full stop (raw/source_fixes.csv). Two
     misprinted sizes are left unscored (Walsura dehiscens fruit
     "1.7--1.5 cm", p. 210; Aglaia subsessilis seed "0.6--10 mm", p. 100).
-    Of 13,093 rows in raw/trait_data.csv, 5,608 are mapped (5,069 from the
+    Of 13,096 rows in raw/trait_data.csv, 5,605 are mapped (5,066 from the
     taxa's own descriptions or key annotations, 219 copied from the genus,
-    320 inherited from the species by subspecies) and 7,485 are unmapped:
-    6,375 description clauses and 1,110 sentences of the later sections.
+    320 inherited from the species by subspecies) and 7,491 are unmapped:
+    6,381 description clauses and 1,110 sentences of the later sections.
     The most frequent unmapped characters are lateral vein number, inner
     bark and sapwood colour, petiolule length, the staminal tube, anther and
     stigma shape, calyx lobe number and indumentum, inflorescence and twig
