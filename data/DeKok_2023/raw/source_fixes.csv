@@ -1,0 +1,7 @@
+pattern,replacement,page,reason
+(?<=\d)\. (?=\d),.,57,"decimal split by a space in the layer ('3. 5', D. holttumii lamina)"
+(?<=glabrous): (?=lamina),; ,22,"colon printed for the ';' before 'lamina' (D. adenophora)"
+3–20 tall,3–20 m tall,90,"unit missing from the height (D. scortechinii); trees, so metres"
+"Fruits globose, 1.5–2 mm diameter","Fruits globose, 1.5–2 cm diameter",108,"source typo: a fruit of up to 8 seeds cannot be 1.5-2 mm across (D. undulata); cm assumed, DeKok_2023 question 1"
+stamens 28–\s?20,stamens 20–28,28,"range printed high to low across a line break ('stamens 28– / 20', D. argentea); same values, ascending order"
+"4–10 × 1.3–2.4 m,","4–10 × 1.3–2.4 mm,",68,"unit 'm' for 'mm' in the male corolla lobes (D. longipilosa); the corolla tube is 7–8.5 mm"
