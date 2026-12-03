@@ -708,7 +708,9 @@ Bespoke checklist (decisions that changed per family):
   sees it. Insert the specific row **above** the general one; do not append it.
   If a specific term has no level, give it a blank `level` so it only blocks
   the general row. Use `\b` or a lookbehind such as `(?<!sub)` in new general
-  rows.
+  rows. The same holds for word lists a build script tests itself: an
+  unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
+  textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
 - **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
   "to X" is a maximum, "to a--b" is minimum a + maximum b
   (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10
