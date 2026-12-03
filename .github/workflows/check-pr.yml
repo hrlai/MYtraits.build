@@ -50,7 +50,7 @@ jobs:
           git diff --exit-code -- build.R remake.yml
       - name: Upstream trait report up to date
         run: |
-          uvr run inst/notes/upstream_traits/make_report.R
+          quarto render inst/notes/upstream_traits/requests.qmd
           # The report stamps today's date; ignore that line.
           git diff --exit-code -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/
       - name: Build database

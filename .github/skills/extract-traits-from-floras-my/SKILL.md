@@ -130,7 +130,7 @@ Coode_2018 one.
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
 | `scripts/flora_parse.R` | normalisation, `a--b` dashes, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
-| `scripts/flora_assemble.R` | copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
+| `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
 | `scripts/flora_qa.R` | `flora_qa(id)` tables; `flora_dataset_test(id)` |
 | `scripts/flora_rerun.R` | `flora_unmapped_find(pattern)` across datasets; `flora_rebuild(ids)` reruns builds |
@@ -575,7 +575,9 @@ step 2. A one-species family does not require hand transcription when its PDF
 text layer is reliable. Larger family: write `raw/build_trait_data.R` using
 `flora_parse.R` and the dictionary CSV. The parser itself (organ detection,
 clause rules) is bespoke because families differ; keep it short by reusing the
-helpers.
+helpers. Do not assign with `<<-` (Jarl flags it): collect a scorer's rows
+with `flora_collector()`, walk chunks whose organ carries over in a `for`
+loop, and keep other shared state in an environment made with `new.env()`.
 
 **Survey the phrasing before writing rules.** Split the segmented text into
 sentences tagged with taxon and section, grep keyword families into a scratch
@@ -1267,8 +1269,9 @@ note (`flora_unmapped_note()`), so it reaches the ranking.
 
 After a wave of families merges, on one branch from `origin/main`:
 
-1. `uvr run inst/notes/upstream_traits/make_report.R`.
-2. Paste the stub rows it prints into `decisions.csv` and fill them in.
+1. `quarto render inst/notes/upstream_traits/requests.qmd`.
+2. Paste the stub rows from the render log into `decisions.csv` and fill
+   them in.
 3. Rerun, commit the folder, and open a PR. The PR body lists new
    proposals and the count of `existing` pairs still unmapped.
 

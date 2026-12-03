@@ -234,7 +234,8 @@ split_clauses <- function(text, first_para) {
       }
       chunks <- flora_split_pieces(pieces[pi], ",")
       cur <- p_org
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         # "in 2–3-locular phalanges of drupes 7.5–9.5 × 3–4.5 cm"
         if (str_detect(chunks[ci], "phalanges of drupes,? [\\d(]")) {
@@ -251,9 +252,9 @@ split_clauses <- function(text, first_para) {
         }
         named <- !is.na(c_org) || ci == 1
         if (!is.na(c_org)) {
-          cur <<- c_org
+          cur <- c_org
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -265,7 +266,8 @@ split_clauses <- function(text, first_para) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -329,10 +331,8 @@ score_chunk <- function(cl) {
   }
   is_state <- str_detect(lx, "\\b(harvested|pruned|cultivated plants)\\b") &&
     !str_detect(lx, "\\b(unpruned|not pruned)\\b")
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   climber <- str_detect(str_to_lower(cl$sent_text), "\\bclimb")
   epiphyte <- str_detect(str_to_lower(cl$sent_text), "\\bepiphyt")
   switch(
@@ -640,7 +640,7 @@ score_chunk <- function(cl) {
   ) {
     add(cat_rows("fruit_type", lx, weak_re = weak))
   }
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }

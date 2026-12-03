@@ -91,16 +91,15 @@ check_file <- function(path) {
 
   data <- tryCatch(
     yaml::yaml.load(paste(lines, collapse = "\n")),
-    error = function(e) {
-      # jarl-ignore undesirable_operator: record the parse error in check_file().
-      notes <<- c(
-        notes,
-        paste("File does not parse as YAML:", conditionMessage(e))
-      )
-      NULL
-    }
+    error = identity
   )
-  if (!is.null(data)) {
+  if (inherits(data, "error")) {
+    notes <- c(
+      notes,
+      paste("File does not parse as YAML:", conditionMessage(data))
+    )
+    data <- NULL
+  } else {
     notes <- c(notes, find_booleans(data))
   }
   notes <- c(notes, check_custom_r_code_adjacency(lines))
