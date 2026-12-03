@@ -52,6 +52,7 @@ Worked examples, all in this repository:
 | `data/Nooteboom_2010` | Symplocaceae, FPM vol. 1 | scanned PDF, OCR draft cleaned by script and every page image-checked, scripted clause parser after Prance_2012, 22 species and 18 infraspecific taxa | single-variety species carry the description at variety rank; varieties with no description inherit; calyx lobes as sepals; comma lists of alternatives not scored; a Singapore-only species flagged |
 | `data/Turner_2014` | Annonaceae, TFSS vol. 8 | born-digital PDF, scripted clause parser after Ashton_2004, 160 species | monocarp is the fruit; colours on drying not scored; outer and inner petals by `entity_measured`; climbing genera annotated in the key to genera not scored; male and female flower sentences |
 | `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
+| `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
 Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
@@ -639,7 +640,13 @@ Bespoke checklist (decisions that changed per family):
   label or measurement (Lim_2010). TFSS often puts the label last ("rounded,
   subcordate or subcuneate at base, acuminate at apex"): the unlabelled
   alternatives before an "at base" or "at apex" chunk belong to it
-  (Prance_1995).
+  (Prance_1995). Carry a label only over alternatives of its own
+  character. In fruit, calyx and corolla pieces "apex" names one chunk:
+  "Fruits globose, ..., apex depressed, smooth, glabrous" puts smooth and
+  glabrous on the fruit, not its apex, while a "tube" or "lobes" label
+  carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
+  hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
+  fruit colours unmapped (DeKok_2023).
 - **Comma lists of alternatives.** "Twigs glabrous, pubescent or
   tomentose" lists three states of one character; the first chunk is not a
   state of its own. A chunk parser scores it as glabrous unless it checks
@@ -709,7 +716,9 @@ Bespoke checklist (decisions that changed per family):
   sees it. Insert the specific row **above** the general one; do not append it.
   If a specific term has no level, give it a blank `level` so it only blocks
   the general row. Use `\b` or a lookbehind such as `(?<!sub)` in new general
-  rows.
+  rows. The same holds for word lists a build script tests itself: an
+  unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
+  textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
 - **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
   "to X" is a maximum, "to a--b" is minimum a + maximum b
   (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10
@@ -729,17 +738,21 @@ Bespoke checklist (decisions that changed per family):
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
   corolla (or corolla tube) length -> `flower_length` with
   `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30); `actinomorphic` -> `actinomorphic_general`; ovary locules
-  -> carpels (one locule per carpel) only when placentation is axile or not
-  stated. A 1-locular ovary with parietal placentation has several fused
-  carpels: count stigma lobes, placentas or fruit valves when the text gives
-  them, otherwise leave carpels unscored (CampbellGasis_1996). Provisional
-  (Cheek_2012 question 4): tepal length of a flower with one perianth whorl and
-  no petals -> `flower_sepal_length`; capsule valve length ("Fruits: valves
-  25--29 x 2.2--2 mm") -> `fruit_length`; tepal colour -> `flower_colour`.
-  Soepadmo_2000 applies the tepal rule to perianth lobes and asks again
-  (question 1). Provisional (Prance_2012 questions 2, 3 and 7): receptacle tube
-  (hypanthium) length -> `flower_tube_length` with
+  (user, 2026-10-30; `corolla tube` when only the tube is measured). Provisional
+  (DeKok_2023 question 4): the lobes of a gamopetalous corolla measured apart
+  from its tube ("tube c. 4 mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm")
+  -> lobe length as `flower_petal_length` with `entity_measured = corolla lobe`
+  (`<sex> flower corolla lobe`), as calyx lobes are sepals; `actinomorphic` ->
+  `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
+  when placentation is axile or not stated. A 1-locular ovary with parietal
+  placentation has several fused carpels: count stigma lobes, placentas or fruit
+  valves when the text gives them, otherwise leave carpels unscored
+  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
+  flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
+  valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
+  colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
+  lobes and asks again (question 1). Provisional (Prance_2012 questions 2, 3 and
+  7): receptacle tube (hypanthium) length -> `flower_tube_length` with
   `entity_measured = receptacle tube`; mesocarp thickness ->
   `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
   a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
@@ -762,31 +775,32 @@ Bespoke checklist (decisions that changed per family):
   with 2--6 completely fused anthers", "anthers 7--11") ->
   `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
   stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional
-  (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or female
-  flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
-  `entity_measured = male flower` or `female flower`; a corolla length "in
-  bud" is not `flower_length`. `leaf_intramarginal_vein` follows the
-  treatment's own key where it defines the term: lateral veins "joining to
-  form an intramarginal vein" -> present (with
-  `leaf_intramarginal_vein_position` from "close to" or "at a distance from"
-  the margin), "(arching and) diminishing toward the margin" -> absent;
-  "intramarginal vein-loops" and hedged statements stay unmapped. "not
-  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
-  unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
-  `bud_length` / `bud_width` with `entity_measured = male flower bud` or
-  `female flower bud`, as for Ashton_2004. Any stated aril ->
+  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
+  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
+  divided into 4 lobes") -> `flower_perianth_merism` with
+  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
+  is not `flower_length`. `leaf_intramarginal_vein` follows the treatment's own
+  key where it defines the term: lateral veins "joining to form an intramarginal
+  vein" -> present (with `leaf_intramarginal_vein_position` from "close to" or
+  "at a distance from" the margin), "(arching and) diminishing toward the
+  margin" -> absent; "intramarginal vein-loops" and hedged statements stay
+  unmapped. "not subglaucous below" -> `leaf_glaucousness = not_glaucous`. The
+  closed bud of a unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm
+  long") -> `bud_length` / `bud_width` with `entity_measured = male flower bud`
+  or `female flower bud`, as for Ashton_2004. Any stated aril ->
   `dispersal_appendage = aril`; aril colour has no trait. Pericarp thickness ->
   `fruit_wall_thickness`. A perianth colour after an "inside" clause ("inside
-  glabrous, greenish creamy") stays unmapped: its surface is unclear.
-  Provisional (Nooteboom_2010 questions 2 and 8): a calyx printed as a whole and
-  by its lobes ("calyx glabrous, 1.5--2.5 mm long, lobes 1--1.5 mm long") ->
-  calyx lobe length as `flower_sepal_length` with
-  `entity_measured = calyx lobe`; the whole calyx length stays unmapped. The
-  hypanthium enclosing an inferior ovary ("hypanthium ... 1--1.5 mm high,
-  completely covering the fruit", Symplocaceae) stays unmapped; it is not the
-  free receptacle tube of Prance_2012. Provisional (Turner_2014 questions 4, 6
-  and 7): petal whorls described apart ("outer petals ...; inner petals ...") ->
+  glabrous, greenish creamy") stays unmapped: its surface is unclear. A calyx
+  printed as a whole and by its lobes ("calyx glabrous, 1.5--2.5 mm long, lobes
+  1--1.5 mm long", or by tube and lobes) -> calyx lobe length as
+  `flower_sepal_length` with `entity_measured = calyx lobe`
+  (`<sex> flower calyx lobe` in unisexual flowers); the whole calyx or tube
+  length stays unmapped (Nooteboom_2010 question 2; confirmed by DeKok_2023, 164
+  rows). Provisional (Nooteboom_2010 question 8): the hypanthium enclosing an
+  inferior ovary ("hypanthium ... 1--1.5 mm high, completely covering the
+  fruit", Symplocaceae) stays unmapped; it is not the free receptacle tube of
+  Prance_2012. Provisional (Turner_2014 questions 4, 6 and 7): petal whorls
+  described apart ("outer petals ...; inner petals ...") ->
   `flower_petal_length` and `flower_colour` with
   `entity_measured = outer petals` or `inner petals`; fruiting pedicels stay
   unmapped (flower pedicels -> `pedicel_length`); seed "c. 4 mm thick" ->
@@ -857,7 +871,19 @@ Bespoke checklist (decisions that changed per family):
   work as `source_id` and a blank `population_region` unless a place is stated
   (user, 2026-11-02, after Cheek_2012 question 9 and Prance_2012). A cited
   observation printed in both the FPM and the TFSS treatment is scored in both
-  datasets, each with the cited `source_id`.
+  datasets, each with the cited `source_id`. When the cited work is the
+  counterpart treatment itself, the passage is borrowed (standing rule
+  "Regional counterparts") even if it names other species: DeKok_2023's
+  Reproductive biology cites "Ng, 2002: 32" and restates Ng's D. ismailii
+  and D. kaki as D. insidiosa and D. discolor; it stays unmapped
+  (provisional, DeKok_2023 question 7).
+- **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
+  species Ecology ends "Collected in flower from March to July and fruit
+  from July to April" (also "in May", "between December and August"). Score
+  the months as printed in `flowering_time` and `fruiting_time`, a range
+  across the year end wrapping round, with a note that they are months of
+  collections (Kiew_2015 did the same). "Fruiting all year round" is every
+  month (standing rule "Tropical, aseasonal").
 - **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
   goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
   of climbing stems is not `stem_diameter` (measured at the plant base):
@@ -887,6 +913,11 @@ Bespoke checklist (decisions that changed per family):
   "clump-forming", "forming thickets" stay unmapped unless the text names a
   spreading organ (stolons, suckers, a spreading rhizome); then score
   `vegetative_reproduction_ability` and `clonal_spread_mechanism`.
+- **Unarmed twigs** (provisional, DeKok_2023 question 3). "Twigs ...,
+  without spines" -> `plant_physical_defence_structures = absent` with
+  `entity_measured = twigs`; "unarmed" plants -> `absent` as in Hou_2000. A
+  qualified higher-rank statement ("Twigs rarely with spines") is not
+  scored.
 - **Rosette** scores both `stem_growth_habit = rosette` and
   `leaf_arrangement = rosette` wherever either is described (user,
   2026-10-30).

@@ -375,4 +375,4 @@
 "fruit_surface_texture","\bwrinkled\b|\brugose\b|\brugulose\b","wrinkled","Ng_2002",""
 "fruit_surface_texture","\blenticellate\b","lenticellate","Ng_2002",""
 "fruit_surface_texture","\bsmooth\b","smooth","Ng_2002",""
-"flower_shape","\bsalverform\b|\bsalver-shaped\b|\bhypocrateriform\b","salverform","Ng_2002","corolla shape"
+"flower_shape","\bsalverform\b|\bsalver-shaped\b|\bsalver-form\b|\bhypocrateriform\b","salverform","Ng_2002;DeKok_2023","corolla shape; 'salver-form' added for DeKok_2023 (42 corollas)"
