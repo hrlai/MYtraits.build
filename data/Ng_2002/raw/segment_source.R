@@ -32,7 +32,10 @@ lines <- flora_read_pdf_lines(
   mutate(
     # author address under the family heading (p. 29)
     drop = drop |
-      str_detect(t, "^(Francis S\\.P\\. Ng|Forest Research Institute Malaysia,|Kepong, Malaysia)$")
+      str_detect(
+        t,
+        "^(Francis S\\.P\\. Ng|Forest Research Institute Malaysia,|Kepong, Malaysia)$"
+      )
   )
 
 # Key couplets inside the keys to varieties: a line with a dot leader and the
@@ -123,14 +126,18 @@ paras <- flora_segment(
   skip_ranks = c("key", "section", "drop"),
   status_ranks = character(),
   # "var. mirandae (Merr.) Bakh. in the Philippines; ..." in a Notes paragraph
-  cancel_header = \(l) str_detect(l$t, "^var\\. [a-z]+ .*\\bin the Philippines"),
+  cancel_header = \(l) {
+    str_detect(l$t, "^var\\. [a-z]+ .*\\bin the Philippines")
+  },
   post_blocks = \(l) {
     l |>
       group_by(block) |>
       mutate(
         prev = lag(t, default = ""),
         t = if_else(
-          rank == "variety" & str_detect(t, dist_start) & str_detect(prev, "[.)]$|^var\\. "),
+          rank == "variety" &
+            str_detect(t, dist_start) &
+            str_detect(prev, "[.)]$|^var\\. "),
           paste("Distribution.", t),
           t
         )
