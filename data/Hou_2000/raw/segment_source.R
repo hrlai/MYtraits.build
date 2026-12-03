@@ -140,10 +140,10 @@ single_infra <- paras |>
 paras <- paras |>
   mutate(
     section = case_when(
-      rank %in% c("subspecies", "variety") & !block %in% single_infra ~
+      rank %in% c("subspecies", "variety") & block %notin% single_infra ~
         "Infraspecific annotation",
       label_len == 0 &
-        !section %in% c("Description", "Nomenclature", "Unlabelled note") ~
+        section %notin% c("Description", "Nomenclature", "Unlabelled note") ~
         "Note",
       TRUE ~ section
     )

@@ -242,7 +242,7 @@ split_clauses <- function(text) {
         c_org <- organ_of(chunks[ci])
         if (!is.na(c_org)) {
           cur <<- c_org
-          if (!c_org %in% leaf_labels) {
+          if (c_org %notin% leaf_labels) {
             parent <<- c_org
             side <<- NA_character_
             # "filaments ..., in female flowers c. 1.5 mm; anthers": a new organ
@@ -1016,7 +1016,7 @@ parse_description <- function(p) {
           !named &&
           !str_detect(str_to_lower(text), lead_num_re)
       ) {
-        r <- r |> filter(!value_type %in% c("minimum", "maximum", "mean"))
+        r <- r |> filter(value_type %notin% c("minimum", "maximum", "mean"))
       }
       r
     }
@@ -1104,7 +1104,7 @@ parse_description <- function(p) {
     ) |>
     filter(
       map_lgl(rows, \(r) is.null(r) || !nrow(r)) |
-        (dup_of != "" & !id %in% mapped$id)
+        (dup_of != "" & id %notin% mapped$id)
     ) |>
     transmute(
       trait = NA_character_,
@@ -1500,7 +1500,7 @@ write_csv(flags, "data/Adema_1996/raw/taxon_flags.csv", na = "")
 # Source value -> levels pairs for metadata.yml `substitutions:` (pasted by
 # hand). The build matches whole values, so each distinct value gets an entry.
 subs <- out |>
-  filter(!is.na(trait), !trait %in% c("flowering_time", "fruiting_time")) |>
+  filter(!is.na(trait), trait %notin% c("flowering_time", "fruiting_time")) |>
   filter(map_lgl(trait, \(t) identical(traits[[t]]$type, "categorical"))) |>
   distinct(trait, find = trait_value, replace = trait_value_clean) |>
   filter(find != replace) |>

@@ -648,7 +648,7 @@ parse_description <- function(p) {
         !cl$named[i] &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?)?[\\d(]")
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })

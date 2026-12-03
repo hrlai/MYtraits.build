@@ -491,7 +491,7 @@ differential <- c(
   "Selaginella roxburghii var. strigosa",
   "Selaginella selangorensis var. ciliata"
 )
-desc_parsed <- desc |> filter(!block %in% differential)
+desc_parsed <- desc |> filter(block %notin% differential)
 own <- map(seq_len(nrow(desc_parsed)), \(i) {
   parse_description(desc_parsed[i, ])
 }) |>

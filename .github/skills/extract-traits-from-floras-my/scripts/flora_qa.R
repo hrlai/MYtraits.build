@@ -32,7 +32,7 @@ flora_qa <- function(
 
   # 1. traits that are not in config/traits.yml (the user's rule: never invent)
   out$unknown_traits <- mapped |>
-    filter(!trait %in% names(traits)) |>
+    filter(trait %notin% names(traits)) |>
     count(trait)
 
   # 2. duplicate keys: these fail dataset_test() with "cannot pivot wider"
@@ -160,7 +160,7 @@ flora_qa <- function(
   cat_rows <- mapped |>
     filter(
       map_lgl(trait, \(t) identical(traits[[t]]$type, "categorical")),
-      !trait %in% c("flowering_time", "fruiting_time")
+      trait %notin% c("flowering_time", "fruiting_time")
     )
   out$categorical_map <- cat_rows |>
     count(trait, trait_value, trait_value_clean, sort = FALSE) |>
@@ -275,7 +275,7 @@ flora_qa <- function(
       !str_detect(coalesce(notes, ""), "^UNMAPPED: ") |
         is.na(organ) |
         organ == "" |
-        !character %in% names(flora_unmapped_characters)
+        character %notin% names(flora_unmapped_characters)
     ) |>
     count(notes)
 
@@ -317,7 +317,7 @@ flora_qa <- function(
       c("commonness_qualifier", "population_region", "form", "entity_measured"),
       names(dd)
     )
-    ctx_used <- ctx_used[map_lgl(ctx_used, \(c) any(!is.na(dd[[c]])))]
+    ctx_used <- ctx_used[map_lgl(ctx_used, \(c) !all(is.na(dd[[c]])))]
     out$contexts_missing_in_metadata <- setdiff(ctx_used, ctx)
     out$traits_missing_in_metadata <- setdiff(
       unique(dd$trait),

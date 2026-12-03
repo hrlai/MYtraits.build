@@ -40,7 +40,7 @@ build_align_taxon_names <- function(
 ) {
   names_to_align <- database$taxonomic_updates |>
     dplyr::filter(.data$dataset_id == .env$dataset_id) |>
-    dplyr::filter(!.data$aligned_name %in% resources$canonical_names) |>
+    dplyr::filter(.data$aligned_name %notin% resources$canonical_names) |>
     dplyr::filter(is.na(.data$taxonomic_resolution)) |>
     dplyr::distinct(.data$original_name)
 
@@ -62,7 +62,7 @@ build_align_taxon_names <- function(
 
   retry <- is.na(pass_1$aligned_name) |
     pass_1$chars_changed %in% 1:1000 |
-    !pass_1$taxon_rank %in% c("species", "subspecies", "variety", "form")
+    pass_1$taxon_rank %notin% c("species", "subspecies", "variety", "form")
   exact <- pass_1[0, ]
   if (any(retry)) {
     # With fuzzy matching off, any match differs only in formatting
@@ -79,7 +79,7 @@ build_align_taxon_names <- function(
   }
 
   names_aligned <- pass_1 |>
-    dplyr::filter(!.data$original_name %in% exact$original_name) |>
+    dplyr::filter(.data$original_name %notin% exact$original_name) |>
     dplyr::bind_rows(exact) |>
     dplyr::select(dplyr::all_of(c(
       find = "original_name",
@@ -133,7 +133,7 @@ write_taxonomic_updates <- function(updates, dataset_id, path_data = "data") {
   if (is.list(existing)) {
     existing <- dplyr::bind_rows(lapply(existing, dplyr::as_tibble))
     updates <- existing |>
-      dplyr::filter(!.data$find %in% updates$find) |>
+      dplyr::filter(.data$find %notin% updates$find) |>
       dplyr::bind_rows(updates)
   }
 

@@ -946,7 +946,7 @@ parse_description <- function(p) {
         !cl$named[i] &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?)?[\\d(]")
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -1010,7 +1010,7 @@ parse_description <- function(p) {
     filter(id != first(id)) |>
     pull(id)
   mapped <- mapped |> filter(!(id %in% dup_size & unit %in% c("mm", "cm", "m")))
-  scored[cl$id %in% dup_size & !cl$id %in% mapped$id] <- FALSE
+  scored[cl$id %in% dup_size & cl$id %notin% mapped$id] <- FALSE
   unmapped <- cl |>
     filter(!scored, !hair_done) |>
     transmute(
@@ -1083,7 +1083,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 
 later <- paras |>
   filter(
-    !section %in% c("Description", "Nomenclature"),
+    section %notin% c("Description", "Nomenclature"),
     rank %in% c("family", "genus", "species", "subspecies", "variety")
   ) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
@@ -1271,7 +1271,7 @@ rejected <- attr(copied, "rejected")
 
 inherited <- flora_inherit_infraspecific(
   own,
-  members |> filter(!block %in% desc_paras$block)
+  members |> filter(block %notin% desc_paras$block)
 )
 
 out <- bind_rows(

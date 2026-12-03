@@ -128,13 +128,13 @@ flora_trait_data_cols <- c(
 # the agreement test (reason "agreement") or name an alternative term
 # (reason "alternative"), to be read in the QA step.
 flora_copy_down <- function(higher_rows, own_rows, members) {
-  if (!"single_term" %in% names(higher_rows)) {
+  if ("single_term" %notin% names(higher_rows)) {
     higher_rows$single_term <- FALSE
   }
-  if (!"piece_qualified" %in% names(higher_rows)) {
+  if ("piece_qualified" %notin% names(higher_rows)) {
     higher_rows$piece_qualified <- FALSE
   }
-  if (!"piece_text" %in% names(higher_rows)) {
+  if ("piece_text" %notin% names(higher_rows)) {
     higher_rows$piece_text <- NA_character_
   }
   # rows of one trait from one comma-list piece, counted over every row
@@ -485,7 +485,7 @@ flora_make_data <- function(
   numeric_trait <- map_lgl(td$trait, \(t) {
     identical(traits[[t]]$type, "numeric")
   })
-  if (!"source_id" %in% names(td)) {
+  if ("source_id" %notin% names(td)) {
     td$source_id <- NA_character_
   }
   data <- td |>

@@ -324,7 +324,7 @@ score_chunk <- function(cl) {
     "not seen in peninsular malaysia"
   ) ||
     str_detect(lx, "\\belsewhere\\b")
-  if (is_away && !cl$status %in% c("cultivated", "not accepted as native")) {
+  if (is_away && cl$status %notin% c("cultivated", "not accepted as native")) {
     return(NULL)
   }
   is_state <- str_detect(lx, "\\b(harvested|pruned|cultivated plants)\\b") &&
@@ -721,7 +721,7 @@ parse_description <- function(p) {
           "^(elsewhere( in [a-z]+ state)? )?((up )?to |c\\. ?)?[\\d(]"
         )
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -835,7 +835,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 
 later <- paras |>
   filter(
-    !section %in% c("Description", "Nomenclature"),
+    section %notin% c("Description", "Nomenclature"),
     rank %in% c("family", "genus", "species")
   ) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
@@ -925,7 +925,7 @@ out <- bind_rows(
         is.na(rank_scored_from) &
         !is.na(trait) &
         !coalesce(away, FALSE) &
-        !taxon_name %in% not_native,
+        taxon_name %notin% not_native,
       "Peninsular Malaysia",
       NA_character_
     ),

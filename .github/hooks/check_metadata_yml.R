@@ -42,7 +42,7 @@ find_booleans <- function(node, path = character()) {
   }
   if (is.logical(node) && length(node) == 1 && !is.na(node)) {
     p <- paste(path, collapse = ".")
-    if (!p %in% bool_whitelist) {
+    if (p %notin% bool_whitelist) {
       return(sprintf(
         paste0(
           "`%s` read as the logical `%s`, not a string. Bare y/n/yes/no ",

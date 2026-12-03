@@ -419,7 +419,7 @@ flora_score_cat <- function(txt, trait, dict) {
     arrange(ci, pos) |>
     mutate(
       term = str_replace_all(str_to_lower(term), " ", "_"),
-      cq = if (any(!is.na(cq))) coalesce(cq, "usually") else cq
+      cq = if (!all(is.na(cq))) coalesce(cq, "usually") else cq
     )
   res <- out |>
     group_by(cq) |>

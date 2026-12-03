@@ -728,7 +728,7 @@ parse_description <- function(p) {
           "^((up )?to |c\\. ?|rarely up to )?[\\d(]"
         )
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })

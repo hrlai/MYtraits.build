@@ -71,7 +71,7 @@ families <- files |>
   list_rbind(names_to = "dataset_id")
 
 pooled <- unmapped |>
-  filter(!character %in% catch_all) |>
+  filter(character %notin% catch_all) |>
   left_join(families, by = "dataset_id", relationship = "many-to-many") |>
   group_by(organ, character) |>
   summarise(
@@ -85,7 +85,7 @@ pooled <- unmapped |>
     # n_taxa summed per dataset before the family join duplicated rows;
     # the example comes from the dataset with most taxa.
     unmapped |>
-      filter(!character %in% catch_all) |>
+      filter(character %notin% catch_all) |>
       arrange(desc(n_taxa), dataset_id) |>
       group_by(organ, character) |>
       summarise(
@@ -146,9 +146,9 @@ stopifnot(
     decisions$tier[decisions$decision == "propose"] %in%
       c("easy", "medium", "hard")
   ),
-  "proposals need a proposed_name" = all(
-    !is.na(decisions$proposed_name[decisions$decision == "propose"])
-  ),
+  "proposals need a proposed_name" = !anyNA(decisions$proposed_name[
+    decisions$decision == "propose"
+  ]),
   "status must be draft, sent, accepted or rejected" = all(
     decisions$status %in% c(NA, "draft", "sent", "accepted", "rejected")
   )
@@ -226,7 +226,7 @@ split_list <- function(x) {
 }
 
 proposals <- table_all |>
-  filter(decision == "propose", !status %in% c("accepted", "rejected"))
+  filter(decision == "propose", status %notin% c("accepted", "rejected"))
 
 # Several flora wordings can feed one trait. Rows are sorted by taxa, so
 # first() takes the example of the most frequent wording.

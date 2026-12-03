@@ -678,7 +678,7 @@ parse_description <- function(p) {
         !cl$named[i] &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?)?[\\d(]")
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -788,7 +788,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 # ---- later sections ----------------------------------------------------------------
 
 later <- paras |>
-  filter(!section %in% c("Description", "Nomenclature")) |>
+  filter(section %notin% c("Description", "Nomenclature")) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
   select(block, rank, section, pdf_page, printed_page, sentence) |>
   unnest(sentence) |>
@@ -835,7 +835,7 @@ copied <- flora_copy_down(
 )
 rejected <- attr(copied, "rejected")
 inherited <- flora_inherit_infraspecific(
-  own_rows = own |> filter(!rank %in% c("genus", "family")),
+  own_rows = own |> filter(rank %notin% c("genus", "family")),
   members = members
 ) |>
   select(-rank)

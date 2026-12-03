@@ -134,11 +134,11 @@ flora_review_next <- function(id) {
   }
   if (
     anyNA(batches$status) ||
-      any(
-        !batches$status %in%
+      !all(
+        batches$status %in%
           c("not_started", "in_review", "blocked", "verified")
       ) ||
-      !"boundary_checked" %in% names(batches) ||
+      "boundary_checked" %notin% names(batches) ||
       anyNA(batches$boundary_checked) ||
       !is.logical(batches$boundary_checked)
   ) {
@@ -168,7 +168,7 @@ flora_review_next <- function(id) {
       anyNA(pages$full_image) ||
       anyNA(pages$top_image) ||
       anyNA(pages$bottom_image) ||
-      any(!pages$batch_id %in% batches$batch_id) ||
+      !all(pages$batch_id %in% batches$batch_id) ||
       anyNA(pages$pdf_md5) ||
       anyNA(pages$pdf)
   ) {
@@ -192,7 +192,10 @@ flora_review_next <- function(id) {
   )
   for (col in checks) {
     if (
-      !col %in% names(pages) || anyNA(pages[[col]]) || !is.logical(pages[[col]])
+      col %notin%
+        names(pages) ||
+        anyNA(pages[[col]]) ||
+        !is.logical(pages[[col]])
     ) {
       stop("Invalid review flag: ", col)
     }
@@ -213,16 +216,16 @@ flora_review_next <- function(id) {
     if (!file.exists(transcription)) {
       stop("Checked transcription file missing")
     }
-    markers <- grep(
+    markers <- grepv(
       "^@page [0-9]+ [0-9]+$",
-      readLines(transcription, warn = FALSE),
-      value = TRUE
+      readLines(transcription, warn = FALSE)
     )
     marked <- sub("^@page ([0-9]+) .*$", "\\1", markers)
     for (i in which(pages$transcription_checked)) {
       marker <- paste("@page", pages$pdf_page[i], pages$printed_page[i])
       if (
-        !marker %in% markers ||
+        marker %notin%
+          markers ||
           sum(as.integer(marked) == pages$pdf_page[i]) != 1L
       ) {
         stop(
@@ -332,7 +335,7 @@ flora_review_update <- function(
   if (!is.list(flags) || !all(names(flags) %in% page_flags)) {
     stop("flags must be a named list of page review flags")
   }
-  if (length(flags) && any(!vapply(flags, is.logical, logical(1)))) {
+  if (length(flags) && !all(vapply(flags, is.logical, logical(1)))) {
     stop("Review flags must be logical")
   }
   if (!is.null(pages)) {
@@ -371,7 +374,7 @@ flora_review_update <- function(
     if (!is.null(status)) {
       if (
         length(status) != 1L ||
-          !status %in%
+          status %notin%
             c(
               "not_started",
               "in_review",
