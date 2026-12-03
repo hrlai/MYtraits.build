@@ -25,10 +25,10 @@ generated <- list(
   # Rendered by Quarto; the next render overwrites it.
   "^README\\.md$" = "Generated from README.qmd. Edit README.qmd instead.",
   # The upstream trait report. decisions.csv is the only hand-kept input; CI
-  # reruns make_report.R and fails on any difference.
+  # renders requests.qmd and fails on any difference.
   "^inst/notes/upstream_traits/(requests\\.md|requests\\.csv|unmapped_pooled\\.csv)$" = paste0(
-    "Written by make_report.R. Edit decisions.csv, then run ",
-    "`uvr run inst/notes/upstream_traits/make_report.R`."
+    "Rendered from requests.qmd. Edit decisions.csv, then run ",
+    "`quarto render inst/notes/upstream_traits/requests.qmd`."
   ),
   # The flora questions page. themes.csv and decisions.csv are the hand-kept
   # inputs.

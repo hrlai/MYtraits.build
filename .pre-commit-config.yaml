@@ -27,8 +27,8 @@ repos:
     hooks:
       - id: rumdl-check
         args: [--fix]
-        # Generated from README.qmd, by upstream_traits/make_report.R and
-        # from the flora_coverage/*_summary.qmd and
+        # Generated from README.qmd and from the
+        # upstream_traits/requests.qmd, flora_coverage/*_summary.qmd and
         # flora_questions/questions.qmd reports.
         exclude: |
           (?x)^(

@@ -11,21 +11,22 @@ the file in. Never edit `config/traits.yml` here.
 | File | Edited by | Purpose |
 |---|---|---|
 | `decisions.csv` | hand | One row per organ + character: what to do with it. |
-| `make_report.R` | hand (rarely) | Pools the unmapped terms, joins decisions, writes the three outputs. |
-| `unmapped_pooled.csv` | script | Every pooled organ + character with counts, example and decision. |
-| `requests.md` | script | The page sent to APD colleagues. |
-| `requests.csv` | script | The same requests, one row per proposed trait, for filtering in R. |
+| `requests.qmd` | hand (rarely) | Pools the unmapped terms, joins decisions, renders the three outputs. |
+| `unmapped_pooled.csv` | Quarto | Every pooled organ + character with counts, example and decision. |
+| `requests.md` | Quarto | The page sent to APD colleagues. |
+| `requests.csv` | Quarto | The same requests, one row per proposed trait, for filtering in R. |
 | `README.md` | hand | This file. |
 
 Never edit `unmapped_pooled.csv`, `requests.md` or `requests.csv` by hand.
-The script overwrites them.
+Quarto overwrites them.
 
-## Regenerate
+## Render
 
-Run from the project root:
+Run from the project root. Quarto comes with Positron and RStudio; cloud
+agents and CI get it from `.github/agent-setup.sh`.
 
 ```bash
-uvr run inst/notes/upstream_traits/make_report.R
+quarto render inst/notes/upstream_traits/requests.qmd
 ```
 
 Inputs:
@@ -37,12 +38,13 @@ Inputs:
 - `config/traits.yml`, to check each `template_trait` and to show its type,
   units, levels and definition.
 - `config/traits.yml` on the austraits.build `develop` branch, to spot
-  proposals that now exist upstream. If the download fails, the script warns
-  and uses the local file. `requests.md` states which list it used.
+  proposals that now exist upstream. If the download fails, the render log
+  warns and the local file is used. `requests.md` states which list it used.
 
-The script prints how many traits are requested, how many `existing` pairs
-are still unmapped (skill fixes), and the top 15 undecided pairs by taxa,
-then the same 15 pairs as stub rows to paste into `decisions.csv`.
+The render log shows how many traits are requested, how many `existing`
+pairs are still unmapped (skill fixes), and the top 15 undecided pairs by
+taxa, then the same 15 pairs as stub rows to paste into `decisions.csv`.
+None of this reaches the page.
 
 ## What colleagues see
 
@@ -67,11 +69,11 @@ Run this after each wave of new flora datasets has merged, on a branch from
 `origin/main`. Do not run it on a family branch: parallel branches would
 conflict on the generated files.
 
-1. Run the script.
-2. Paste the stub rows it prints into `decisions.csv` and fill them in (see
-   below). For the full list, filter `unmapped_pooled.csv` for a blank
-   `decision`, sorted by `n_taxa`.
-3. Run the script again. Fix any error it stops on.
+1. Render `requests.qmd`.
+2. Paste the stub rows from the render log into `decisions.csv` and fill
+   them in (see below). For the full list, filter `unmapped_pooled.csv` for
+   a blank `decision`, sorted by `n_taxa`.
+3. Render again. Fix any error it stops on.
 4. Commit the whole folder together and open a PR.
 5. After the merge, send colleagues a permalink to `requests.md`. On GitHub,
    press `y` on the file page to get it.
@@ -129,7 +131,7 @@ Pick the closest template for the organ type: `fruit_surface_hairs` for
 flower parts and bracts, `stem_hairs` for axes (petiole, pedicel,
 inflorescence), `petiole_length` or `pedicel_length` for stalk lengths.
 
-## Checks the script runs
+## Checks the render runs
 
 It stops when:
 
@@ -154,14 +156,12 @@ It stops when:
 
 ## Notes for agents
 
-- Edit `decisions.csv` and this README only. Regenerate the rest with the
-  script.
+- Edit `decisions.csv` and this README only. Regenerate the rest with
+  `quarto render`.
 - Do not edit `config/traits.yml`; proposals go upstream.
-- `make_report.R` sets `filter <- dplyr::filter` because `stats::filter`
-  masks it under `uvr run`. Keep that line.
+- `requests.qmd` sets `filter <- dplyr::filter` because `stats::filter`
+  masks it when `.Rprofile` loads. Keep that line.
 - It reads YAML with `readr::read_file()` then `yaml::yaml.load()`.
   `yaml::read_yaml()` stops at the first non-ASCII character under a POSIX
   locale and silently drops most traits.
-- In R run with `uvr run`, call `dplyr::filter()` explicitly or set
-  `filter <- dplyr::filter`.
 - Stage files by path when committing.

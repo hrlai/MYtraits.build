@@ -24,7 +24,7 @@ Do not hand-edit generated files.
   [Related Projects](#related-projects)).
 - `README.md` is rendered from `README.qmd`.
 - `inst/notes/upstream_traits/requests.md`, `requests.csv` and
-  `unmapped_pooled.csv` are written by `make_report.R` (see [inst/](#inst)).
+  `unmapped_pooled.csv` are rendered from `requests.qmd` (see [inst/](#inst)).
 - `inst/notes/flora_questions/questions.md` is rendered from
   `questions.qmd` (see [inst/](#inst)).
 - `export/` holds build output (git-ignored).
@@ -231,7 +231,7 @@ unless requested.
 - `inst/notes/flora_extraction_notes.md`: notes on Malaysian flora extraction.
 - `inst/notes/upstream_traits/`: trait requests to the AusTraits Plant
   Dictionary. Edit `decisions.csv` only, then run
-  `uvr run inst/notes/upstream_traits/make_report.R` to regenerate
+  `quarto render inst/notes/upstream_traits/requests.qmd` to regenerate
   `requests.md`, `requests.csv` and `unmapped_pooled.csv`. Read its
   `README.md` first.
 - `inst/notes/flora_questions/`: open questions from flora datasets'
