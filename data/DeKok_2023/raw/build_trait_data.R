@@ -66,7 +66,10 @@ prep <- function(x) {
     str_replace_all("\\babout (?=\\d)", "c. ") |>
     # "Leaves: petiole ..." and "Male flowers: calyx ...": the label is the
     # sentence organ, the first piece is the organ after it
-    str_replace_all("(?<=^|\\. )(Leaves|Male flowers?|Female flowers?): ", "\\1; ") |>
+    str_replace_all(
+      "(?<=^|\\. )(Leaves|Male flowers?|Female flowers?): ",
+      "\\1; "
+    ) |>
     flora_norm()
 }
 
@@ -90,7 +93,12 @@ grab <- function(x, keyword) {
 }
 # a size chunk with no keyword ("7–25 mm"): the whole chunk is the size
 bare_size <- function(x) {
-  if (str_detect(x, paste0("^(c\\.\\s?|(up )?to\\s)?", rng, "\\s?", unit_re, "( long)?$"))) {
+  if (
+    str_detect(
+      x,
+      paste0("^(c\\.\\s?|(up )?to\\s)?", rng, "\\s?", unit_re, "( long)?$")
+    )
+  ) {
     str_remove(x, " long$")
   } else {
     NA_character_
@@ -127,37 +135,37 @@ colour_only <- paste0(
 # ---- organs ---------------------------------------------------------------------
 
 sent_organs <- tribble(
-  ~organ           , ~re                                                     ,
-  "bark"           , "^(outer |inner )?bark\\b"                              ,
-  "twigs"          , "^(twigs?|shoots?)\\b"                                  ,
-  "leaves"         , "^leaves|^leaf\\b|^stipules"                            ,
-  "infructescence" , "^infructescences?\\b"                                  ,
-  "inflorescences" , "^((male and female|male|female) )?inflorescences?\\b"  ,
-  "flowers"        , "^((male and female|male|female) )?flowers?\\b"         ,
-  "fruit calyx"    , "^fruit(ing)? calyx"                                    ,
-  "fruits"         , "^fruits?\\b"                                           ,
+  ~organ           , ~re                                                    ,
+  "bark"           , "^(outer |inner )?bark\\b"                             ,
+  "twigs"          , "^(twigs?|shoots?)\\b"                                 ,
+  "leaves"         , "^leaves|^leaf\\b|^stipules"                           ,
+  "infructescence" , "^infructescences?\\b"                                 ,
+  "inflorescences" , "^((male and female|male|female) )?inflorescences?\\b" ,
+  "flowers"        , "^((male and female|male|female) )?flowers?\\b"        ,
+  "fruit calyx"    , "^fruit(ing)? calyx"                                   ,
+  "fruits"         , "^fruits?\\b"                                          ,
   "seeds"          , "^seeds?\\b"
 )
 piece_organs <- tribble(
-  ~organ                 , ~re                                                    ,
-  "bole"                 , "^bole\\b|^dbh\\b"                                     ,
-  "inner bark"           , "^inner bark\\b"                                       ,
-  "sapwood"              , "^sapwood\\b|^heartwood\\b|^wood\\b"                   ,
-  "buds"                 , "^(resting |terminal )?buds?\\b"                       ,
-  "hairs"                , "^hairs?\\b"                                           ,
-  "petiole"              , "^petioles?\\b"                                        ,
-  "lamina"               , "^lamina\\b"                                           ,
-  "midrib"               , "^midribs?\\b"                                         ,
-  "lateral veins"        , "^(lateral|main lateral|major) veins?\\b|^veins?\\b"   ,
-  "intercostal venation" , "^(intercostal|tertiary|higher order)"                 ,
-  "bracts"               , "^bract(s|eoles?)?\\b"                                 ,
-  "calyx"                , "^(with )?calyx\\b"                                    ,
-  "corolla"              , "^corolla\\b"                                          ,
-  "stamens"              , "^stamens?\\b"                                         ,
-  "filaments"            , "^(filaments?|anthers?)\\b"                            ,
+  ~organ                 , ~re                                                       ,
+  "bole"                 , "^bole\\b|^dbh\\b"                                        ,
+  "inner bark"           , "^inner bark\\b"                                          ,
+  "sapwood"              , "^sapwood\\b|^heartwood\\b|^wood\\b"                      ,
+  "buds"                 , "^(resting |terminal )?buds?\\b"                          ,
+  "hairs"                , "^hairs?\\b"                                              ,
+  "petiole"              , "^petioles?\\b"                                           ,
+  "lamina"               , "^lamina\\b"                                              ,
+  "midrib"               , "^midribs?\\b"                                            ,
+  "lateral veins"        , "^(lateral|main lateral|major) veins?\\b|^veins?\\b"      ,
+  "intercostal venation" , "^(intercostal|tertiary|higher order)"                    ,
+  "bracts"               , "^bract(s|eoles?)?\\b"                                    ,
+  "calyx"                , "^(with )?calyx\\b"                                       ,
+  "corolla"              , "^corolla\\b"                                             ,
+  "stamens"              , "^stamens?\\b"                                            ,
+  "filaments"            , "^(filaments?|anthers?)\\b"                               ,
   "pistil"               , "^(ovary|ovaries|styles?|stigmas?|pistillode|ovules?)\\b" ,
-  "staminodes"           , "^staminodes?\\b"                                      ,
-  "stalks"               , "^(fruit )?stalks?\\b|^peduncles?\\b|^pedicels?\\b"    ,
+  "staminodes"           , "^staminodes?\\b"                                         ,
+  "stalks"               , "^(fruit )?stalks?\\b|^peduncles?\\b|^pedicels?\\b"       ,
   "seeds"                , "^seeds?\\b"
 )
 # parts inside a piece, carried to the chunks after them
@@ -252,7 +260,11 @@ split_clauses <- function(text, first_par = TRUE) {
         } else if (ci > 1 && part_own[ci - 1] && leaf_alt) {
           part_own[ci] <- TRUE
         }
-        if (identical(pt, "apex") || identical(pt, "base") || identical(pt, "margin")) {
+        if (
+          identical(pt, "apex") ||
+            identical(pt, "base") ||
+            identical(pt, "margin")
+        ) {
           part_before <- part
           part_own[ci] <- TRUE
         }
@@ -305,7 +317,12 @@ split_clauses <- function(text, first_par = TRUE) {
 row <- flora_row
 num_rows <- flora_value_rows
 count_rows <- flora_count_rows
-dim_rows <- function(traits2, raw_text, em = NA_character_, cq_text = raw_text) {
+dim_rows <- function(
+  traits2,
+  raw_text,
+  em = NA_character_,
+  cq_text = raw_text
+) {
   flora_dim_rows(traits2, raw_text, grab_dims, em, cq_text)
 }
 cat_rows <- function(trait, x, em = NA_character_) {
@@ -342,7 +359,10 @@ leaf_shape_stop <- paste0(
 # glabrescent, the hairs are confined to the veins or base, or the chunk gives
 # alternatives.
 leaf_hairs <- function(piece) {
-  ch <- str_remove(str_to_lower(flora_split_pieces(piece, ",")), "^(lamina|leaves) ")
+  ch <- str_remove(
+    str_to_lower(flora_split_pieces(piece, ",")),
+    "^(lamina|leaves) "
+  )
   h <- ch[str_detect(ch, paste0("glabr|", hair_re))]
   if (!length(h) || hedged(piece)) {
     return(NULL)
@@ -373,8 +393,12 @@ leaf_hairs <- function(piece) {
   }
   if (
     all(str_detect(h, glab_re)) &&
-      (any(str_detect(h, "^glabrous( on both (sides|surfaces)| above and (beneath|below)| above to beneath)?$")) ||
-        (any(str_detect(h, "above$")) && any(str_detect(h, "(beneath|below)$"))))
+      (any(str_detect(
+        h,
+        "^glabrous( on both (sides|surfaces)| above and (beneath|below)| above to beneath)?$"
+      )) ||
+        (any(str_detect(h, "above$")) &&
+          any(str_detect(h, "(beneath|below)$"))))
   ) {
     return(row("leaf_hairs_adult_leaves", "glabrous", raw = piece))
   }
@@ -386,7 +410,11 @@ leaf_hairs <- function(piece) {
 merous_rows <- function(x, em, calyx = FALSE) {
   lx <- str_to_lower(x)
   re <- if (calyx) {
-    paste0("(?:^calyx |^lobes |^calyx lobes )(", cnt, ")(?:-lobed)?(?!\\s?(×|mm|cm|–?\\s?\\d))")
+    paste0(
+      "(?:^calyx |^lobes |^calyx lobes )(",
+      cnt,
+      ")(?:-lobed)?(?!\\s?(×|mm|cm|–?\\s?\\d))"
+    )
   } else {
     paste0("(", cnt, ")-merous")
   }
@@ -432,7 +460,13 @@ score_chunk <- function(cl) {
         str_extract(lx, "^[^0-9]*"),
         "\\s*\\b(up to|to|c\\.)\\s*$"
       )
-      if (cl$chunk == 1 || str_detect(lx, "^(small |medium|big |large )?(trees?|shrubs?|treelets?)\\b")) {
+      if (
+        cl$chunk == 1 ||
+          str_detect(
+            lx,
+            "^(small |medium|big |large )?(trees?|shrubs?|treelets?)\\b"
+          )
+      ) {
         add(cat_rows("plant_growth_form", pre))
       }
       h <- grab(x, "(tall|high)\\b")
@@ -440,7 +474,11 @@ score_chunk <- function(cl) {
     },
     bole = {
       d <- str_extract(x, paste0(rng, "\\s?", unit_re))
-      if (str_detect(lx, "\\bdbh\\b") && !is.na(d) && cl$chunk == 1 + (part != "bole") * 0) {
+      if (
+        str_detect(lx, "\\bdbh\\b") &&
+          !is.na(d) &&
+          cl$chunk == 1 + (part != "bole") * 0
+      ) {
         add(num_rows("plant_diameter_breast_height", d, cq_text = x))
       }
     },
@@ -478,7 +516,9 @@ score_chunk <- function(cl) {
     },
     petiole = if (so == "leaves") {
       l <- grab(x, "long")
-      if (is.na(l)) l <- bare_size(x)
+      if (is.na(l)) {
+        l <- bare_size(x)
+      }
       if (!is.na(l)) add(num_rows("petiole_length", l, cq_text = x))
     },
     lamina = if (so == "leaves" && !dried) {
@@ -496,7 +536,9 @@ score_chunk <- function(cl) {
           add(dim_rows(c("leaf_length", "leaf_width"), x))
         } else if (str_detect(core, texture_only)) {
           add(cat_rows("leaf_constitution", core))
-        } else if (str_detect(core, "\\bnot (sub)?glaucous( (below|beneath))?$")) {
+        } else if (
+          str_detect(core, "\\bnot (sub)?glaucous( (below|beneath))?$")
+        ) {
           add(row("leaf_glaucousness", "not glaucous", "not_glaucous", raw = x))
         } else if (str_detect(core, "^(sub)?glaucous( (below|beneath))?$")) {
           add(cat_rows("leaf_glaucousness", core))
@@ -509,13 +551,22 @@ score_chunk <- function(cl) {
       em <- sex_em("inflorescence")
       if (cl$piece == 1 && part == "") {
         l <- grab(x, "long")
-        if (is.na(l)) l <- bare_size(x)
-        if (!is.na(l) && !str_detect(lx, "stalk|pedicel|peduncle|shoot|twig|branch")) {
+        if (is.na(l)) {
+          l <- bare_size(x)
+        }
+        if (
+          !is.na(l) &&
+            !str_detect(lx, "stalk|pedicel|peduncle|shoot|twig|branch")
+        ) {
           add(num_rows("inflorescence_length", l, em = em, cq_text = x))
         }
         m <- str_match(
           lx,
-          paste0("^(?:with )?((?:c\\. |up to |to )?", cnt, ")(?:[- ]flowered| flowers?)$")
+          paste0(
+            "^(?:with )?((?:c\\. |up to |to )?",
+            cnt,
+            ")(?:[- ]flowered| flowers?)$"
+          )
         )
         if (!is.na(m[1, 1])) {
           add(count_rows(
@@ -525,7 +576,12 @@ score_chunk <- function(cl) {
             em = em,
             unit = "{count}/{count}"
           ))
-        } else if (str_detect(lx, "^(single|1)-flowered$|^(flowers? )?solitary$|^one flower$")) {
+        } else if (
+          str_detect(
+            lx,
+            "^(single|1)-flowered$|^(flowers? )?solitary$|^one flower$"
+          )
+        ) {
           add(row(
             "flowers_per_inflorescence",
             "1-flowered",
@@ -539,21 +595,37 @@ score_chunk <- function(cl) {
         if (
           cl$chunk == 1 &&
             str_detect(lx, "\\baxillary\\b|\\bin (the )?leaf axils\\b") &&
-            !str_detect(lx, "\\bor\\b|above|below|cauli|ramiflor|leafless|older|scars")
+            !str_detect(
+              lx,
+              "\\bor\\b|above|below|cauli|ramiflor|leafless|older|scars"
+            )
         ) {
-          add(row("inflorescence_type", "axillary", "axillary", em = em, raw = x))
+          add(row(
+            "inflorescence_type",
+            "axillary",
+            "axillary",
+            em = em,
+            raw = x
+          ))
         }
       }
     },
     flowers = if (so == "flowers" && po == "flowers") {
       em <- sex_em("flower")
-      if (cl$chunk == 1 && cl$piece == 1) add(merous_rows(x, em))
+      if (cl$chunk == 1 && cl$piece == 1) {
+        add(merous_rows(x, em))
+      }
       core <- str_remove(lx, "^((male|female) )?flowers? ")
       core <- str_remove(core, "^corolla ")
       if (str_detect(core, colour_only) && !str_detect(lp, "in bud")) {
         add(cat_rows("flower_colour", core, em = em))
       }
-      if (str_detect(core, "^((unpleasantly|strongly|sweetly|faintly) )?(fragrant|scented)$")) {
+      if (
+        str_detect(
+          core,
+          "^((unpleasantly|strongly|sweetly|faintly) )?(fragrant|scented)$"
+        )
+      ) {
         add(cat_rows("flower_scent_production", core, em = em))
       }
     },
@@ -561,8 +633,14 @@ score_chunk <- function(cl) {
       em <- sex_em("flower")
       add(merous_rows(x, em, calyx = TRUE))
       if (part == "lobes" && !is.null(grab_dims(x))) {
-        add(dim_rows(c("flower_sepal_length", NA), x, em = sex_em("flower calyx lobe")))
-      } else if (part == "lobes" && !is.na(grab(x, "long")) && !str_detect(lx, "tube")) {
+        add(dim_rows(
+          c("flower_sepal_length", NA),
+          x,
+          em = sex_em("flower calyx lobe")
+        ))
+      } else if (
+        part == "lobes" && !is.na(grab(x, "long")) && !str_detect(lx, "tube")
+      ) {
         add(num_rows(
           "flower_sepal_length",
           grab(x, "long"),
@@ -580,28 +658,48 @@ score_chunk <- function(cl) {
           add(cat_rows("flower_colour", core, em = em))
         }
         if (!is.null(grab_dims(x))) {
-          add(dim_rows(c("flower_length", NA), x, em = sex_em("flower corolla")))
+          add(dim_rows(
+            c("flower_length", NA),
+            x,
+            em = sex_em("flower corolla")
+          ))
         } else {
           l <- grab(x, "long")
-          if (is.na(l)) l <- bare_size(core)
+          if (is.na(l)) {
+            l <- bare_size(core)
+          }
           if (!is.na(l)) {
-            add(num_rows("flower_length", l, em = sex_em("flower corolla"), cq_text = x))
+            add(num_rows(
+              "flower_length",
+              l,
+              em = sex_em("flower corolla"),
+              cq_text = x
+            ))
           }
         }
       } else if (part == "tube") {
         l <- grab(x, "long")
-        if (is.na(l)) l <- bare_size(str_remove(lx, "^(corolla )?tubes?,? "))
+        if (is.na(l)) {
+          l <- bare_size(str_remove(lx, "^(corolla )?tubes?,? "))
+        }
         if (!is.na(l) && is.null(grab_dims(x))) {
-          add(num_rows("flower_length", l, em = sex_em("flower corolla tube"), cq_text = x))
+          add(num_rows(
+            "flower_length",
+            l,
+            em = sex_em("flower corolla tube"),
+            cq_text = x
+          ))
         }
       } else if (part == "lobes") {
         if (!is.null(grab_dims(x))) {
-          add(dim_rows(
-            c("flower_petal_length", NA),
-            x,
-            em = sex_em("flower corolla lobe")
-          ) |>
-            mutate(notes = paste(notes, "DeKok_2023 question 4")))
+          add(
+            dim_rows(
+              c("flower_petal_length", NA),
+              x,
+              em = sex_em("flower corolla lobe")
+            ) |>
+              mutate(notes = paste(notes, "DeKok_2023 question 4"))
+          )
         }
       }
     },
@@ -624,7 +722,16 @@ score_chunk <- function(cl) {
       sx <- str_remove(lx, "^fruits? ")
       if (
         part == "" &&
-          !str_detect(sx, paste0("\\d|", hair_re, "|glabr|smooth|apex|^(solitary|subsessile|large|minute|single)$|", colour_re, "|symmetric|woody|fleshy"))
+          !str_detect(
+            sx,
+            paste0(
+              "\\d|",
+              hair_re,
+              "|glabr|smooth|apex|^(solitary|subsessile|large|minute|single)$|",
+              colour_re,
+              "|symmetric|woody|fleshy"
+            )
+          )
       ) {
         add(cat_rows("fruit_shape", sx))
       }
@@ -633,9 +740,13 @@ score_chunk <- function(cl) {
           add(dim_rows(c("fruit_length", "fruit_width"), x))
         } else {
           l <- grab(x, "long")
-          if (!is.na(l)) add(num_rows("fruit_length", l, cq_text = x))
+          if (!is.na(l)) {
+            add(num_rows("fruit_length", l, cq_text = x))
+          }
           w <- grab(x, "wide")
-          if (!is.na(w)) add(num_rows("fruit_width", str_remove(w, "\\s?wide"), cq_text = x))
+          if (!is.na(w)) {
+            add(num_rows("fruit_width", str_remove(w, "\\s?wide"), cq_text = x))
+          }
           d <- grab(x, "(diam(eter|\\.)?|across)")
           if (!is.na(d)) {
             add(num_rows(
@@ -646,7 +757,9 @@ score_chunk <- function(cl) {
             ))
           }
         }
-        if (str_detect(hair_core(sx), hairs_only) && !str_detect(lp, change_re)) {
+        if (
+          str_detect(hair_core(sx), hairs_only) && !str_detect(lp, change_re)
+        ) {
           add(cat_rows("fruit_surface_hairs", hair_core(sx)))
         }
         if (str_detect(sx, fruit_texture_re) && !str_detect(sx, hair_re)) {
@@ -712,7 +825,8 @@ unmapped_organ <- function(organ, part, sent_organ, sent_text, sex) {
   sx <- if_else(is.na(sex), "", paste0(sex, " "))
   case_when(
     sent_organ == "leaves" &
-      organ %in% c("lamina", "midrib", "lateral veins", "intercostal venation") ~
+      organ %in%
+        c("lamina", "midrib", "lateral veins", "intercostal venation") ~
       case_when(
         organ == "lamina" & part %in% c("base", "apex", "margin") ~ paste(
           "leaf",
@@ -778,9 +892,7 @@ parse_description <- function(p, score = TRUE) {
   cl$hair_done <- FALSE
   if (score) {
     for (i in cl$id[
-      cl$sent_organ %in% "leaves" &
-        cl$piece_organ %in% "lamina" &
-        cl$chunk == 1
+      cl$sent_organ %in% "leaves" & cl$piece_organ %in% "lamina" & cl$chunk == 1
     ]) {
       h <- leaf_hairs(cl$piece_text[i])
       if (!is.null(h)) {
@@ -918,7 +1030,17 @@ own_sp <- map_dfr(which(desc_paras$rank %in% c("species", "variety")), \(i) {
 higher_un <- map_dfr(which(desc_paras$rank %in% c("family", "genus")), \(i) {
   parse_description(desc_paras[i, ], score = FALSE)
 })
-h <- function(trait, clause, level, rank, page, cq = NA_character_, em = NA_character_, raw = clause, notes = NA_character_) {
+h <- function(
+  trait,
+  clause,
+  level,
+  rank,
+  page,
+  cq = NA_character_,
+  em = NA_character_,
+  raw = clause,
+  notes = NA_character_
+) {
   row(trait, clause, level, cq = cq, em = em, raw = raw, notes = notes) |>
     mutate(
       block = if (rank == "family") "Ebenaceae" else "Diospyros",
@@ -929,28 +1051,161 @@ h <- function(trait, clause, level, rank, page, cq = NA_character_, em = NA_char
     )
 }
 higher_rows <- bind_rows(
-  h("plant_growth_form", "trees shrubs", "tree shrub", "family", 7L, raw = "Trees or shrubs"),
-  h("sex_type", "dioecious polygamous", "dioecious polygamous", "family", 7L, raw = "dioecious, or polygamous"),
-  h("leaf_stipule_presence", "stipules absent", "stipule_absent", "family", 7L, raw = "Stipules absent"),
-  h("leaf_phyllotaxis", "alternate", "alternate", "family", 7L, raw = "Leaves alternate"),
+  h(
+    "plant_growth_form",
+    "trees shrubs",
+    "tree shrub",
+    "family",
+    7L,
+    raw = "Trees or shrubs"
+  ),
+  h(
+    "sex_type",
+    "dioecious polygamous",
+    "dioecious polygamous",
+    "family",
+    7L,
+    raw = "dioecious, or polygamous"
+  ),
+  h(
+    "leaf_stipule_presence",
+    "stipules absent",
+    "stipule_absent",
+    "family",
+    7L,
+    raw = "Stipules absent"
+  ),
+  h(
+    "leaf_phyllotaxis",
+    "alternate",
+    "alternate",
+    "family",
+    7L,
+    raw = "Leaves alternate"
+  ),
   h("leaf_margin", "entire", "entire", "family", 7L, raw = "margin entire"),
-  h("flower_perianth_symmetry", "actinomorphic", "actinomorphic_general", "family", 7L),
-  h("fruit_type", "berry", "berry", "family", 7L, raw = "a few- to several-seeded berry"),
-  h("plant_growth_form", "trees shrubs", "tree shrub", "genus", 8L, raw = "Trees or shrubs"),
-  h("sex_type", "dioecious", "dioecious", "genus", 8L, cq = "usually", raw = "dioecious (rarely bisexual, very rarely monoecious)"),
-  h("sex_type", "bisexual", "hermaphrodite", "genus", 8L, cq = "rarely", raw = "dioecious (rarely bisexual, very rarely monoecious)", notes = "Bisexual plants scored as hermaphrodite (DeKok_2023 question 5)."),
-  h("sex_type", "monoecious", "monoecious", "genus", 8L, cq = "very rarely", raw = "dioecious (rarely bisexual, very rarely monoecious)"),
-  h("leaf_compoundness", "simple", "simple", "genus", 8L, raw = "Leaves simple"),
+  h(
+    "flower_perianth_symmetry",
+    "actinomorphic",
+    "actinomorphic_general",
+    "family",
+    7L
+  ),
+  h(
+    "fruit_type",
+    "berry",
+    "berry",
+    "family",
+    7L,
+    raw = "a few- to several-seeded berry"
+  ),
+  h(
+    "plant_growth_form",
+    "trees shrubs",
+    "tree shrub",
+    "genus",
+    8L,
+    raw = "Trees or shrubs"
+  ),
+  h(
+    "sex_type",
+    "dioecious",
+    "dioecious",
+    "genus",
+    8L,
+    cq = "usually",
+    raw = "dioecious (rarely bisexual, very rarely monoecious)"
+  ),
+  h(
+    "sex_type",
+    "bisexual",
+    "hermaphrodite",
+    "genus",
+    8L,
+    cq = "rarely",
+    raw = "dioecious (rarely bisexual, very rarely monoecious)",
+    notes = "Bisexual plants scored as hermaphrodite (DeKok_2023 question 5)."
+  ),
+  h(
+    "sex_type",
+    "monoecious",
+    "monoecious",
+    "genus",
+    8L,
+    cq = "very rarely",
+    raw = "dioecious (rarely bisexual, very rarely monoecious)"
+  ),
+  h(
+    "leaf_compoundness",
+    "simple",
+    "simple",
+    "genus",
+    8L,
+    raw = "Leaves simple"
+  ),
   h("leaf_phyllotaxis", "alternate", "alternate", "genus", 8L),
   h("leaf_petiole_presence", "petiolate", "petiole_present", "genus", 8L),
   h("leaf_margin", "entire", "entire", "genus", 8L, raw = "margin entire"),
-  h("inflorescence_type", "cymose", "cyme", "genus", 8L, raw = "Inflorescences cymose (with basic cymose unit of 3, 5 or 7 flowers, sometimes reduced to one flower, sometimes branching to carry multiple units)"),
-  h("flower_structural_sex_type", "unisexual", "unisexual", "genus", 8L, cq = "usually", raw = "Flowers unisexual (sporadically bisexual)"),
-  h("flower_structural_sex_type", "bisexual", "bisexual", "genus", 8L, cq = "sporadically", raw = "Flowers unisexual (sporadically bisexual)"),
-  h("flower_perianth_symmetry", "radially symmetrical", "actinomorphic_general", "genus", 8L),
-  h("flower_anther_attachment", "basifixed", "basifixed", "genus", 9L, em = "male flower", raw = "anthers basifixed"),
-  h("flower_anther_dehiscence", "longitudinal slits", "longitudinal_slit", "genus", 9L, em = "male flower", raw = "dehiscing by longitudinal slits"),
-  h("flower_ovary_position", "superior", "superior", "genus", 9L, em = "female flower", raw = "ovary superior"),
+  h(
+    "inflorescence_type",
+    "cymose",
+    "cyme",
+    "genus",
+    8L,
+    raw = "Inflorescences cymose (with basic cymose unit of 3, 5 or 7 flowers, sometimes reduced to one flower, sometimes branching to carry multiple units)"
+  ),
+  h(
+    "flower_structural_sex_type",
+    "unisexual",
+    "unisexual",
+    "genus",
+    8L,
+    cq = "usually",
+    raw = "Flowers unisexual (sporadically bisexual)"
+  ),
+  h(
+    "flower_structural_sex_type",
+    "bisexual",
+    "bisexual",
+    "genus",
+    8L,
+    cq = "sporadically",
+    raw = "Flowers unisexual (sporadically bisexual)"
+  ),
+  h(
+    "flower_perianth_symmetry",
+    "radially symmetrical",
+    "actinomorphic_general",
+    "genus",
+    8L
+  ),
+  h(
+    "flower_anther_attachment",
+    "basifixed",
+    "basifixed",
+    "genus",
+    9L,
+    em = "male flower",
+    raw = "anthers basifixed"
+  ),
+  h(
+    "flower_anther_dehiscence",
+    "longitudinal slits",
+    "longitudinal_slit",
+    "genus",
+    9L,
+    em = "male flower",
+    raw = "dehiscing by longitudinal slits"
+  ),
+  h(
+    "flower_ovary_position",
+    "superior",
+    "superior",
+    "genus",
+    9L,
+    em = "female flower",
+    raw = "ovary superior"
+  ),
   h("fruit_type", "berry", "berry", "genus", 9L, raw = "Fruit a berry")
 ) |>
   mutate(
@@ -1179,7 +1434,10 @@ out <- bind_rows(
   left_join(
     bind_rows(
       taxa |> select(block, taxon_rank = rank),
-      tibble(block = c("Ebenaceae", "Diospyros"), taxon_rank = c("family", "genus"))
+      tibble(
+        block = c("Ebenaceae", "Diospyros"),
+        taxon_rank = c("family", "genus")
+      )
     ),
     by = "block"
   ) |>
@@ -1238,13 +1496,21 @@ flags <- taxa |>
     n_mapped_rows = coalesce(n_mapped_rows, 0L),
     flag = case_when(
       block %in%
-        c("Diospyros ferrea", "Diospyros lanceifolia") ~ "One variety in Peninsular Malaysia: the description is under that variety (variety rank).",
-      block == "Diospyros undulata" ~ "Only var. cratericalyx occurs in Peninsular Malaysia; the description is printed under the species and scored at species rank.",
-      block == "Diospyros undulata var. cratericalyx" ~ "Single local variety with no description of its own; species values inherited.",
-      rank == "variety" ~ "Variety with its own description; silent traits inherited from the species.",
+        c(
+          "Diospyros ferrea",
+          "Diospyros lanceifolia"
+        ) ~ "One variety in Peninsular Malaysia: the description is under that variety (variety rank).",
+      block ==
+        "Diospyros undulata" ~ "Only var. cratericalyx occurs in Peninsular Malaysia; the description is printed under the species and scored at species rank.",
+      block ==
+        "Diospyros undulata var. cratericalyx" ~ "Single local variety with no description of its own; species values inherited.",
+      rank ==
+        "variety" ~ "Variety with its own description; silent traits inherited from the species.",
       block %in% unknown$block ~ paste0(
         "Some organs unknown (",
-        map_chr(block, \(b) paste(unique(unknown$what[unknown$block == b]), collapse = ", ")),
+        map_chr(block, \(b) {
+          paste(unique(unknown$what[unknown$block == b]), collapse = ", ")
+        }),
         "): no values for them copied down or inherited."
       ),
       TRUE ~ ""
@@ -1262,7 +1528,11 @@ flags <- taxa |>
       ),
       taxon_rank = c(rep("species", nrow(excluded)), rep("species", 5)),
       status = c(
-        if_else(excluded$taxon_name == "Diospyros hirsuta", "dubious", "excluded"),
+        if_else(
+          excluded$taxon_name == "Diospyros hirsuta",
+          "dubious",
+          "excluded"
+        ),
         "key only",
         rep("not treated", 4)
       ),
