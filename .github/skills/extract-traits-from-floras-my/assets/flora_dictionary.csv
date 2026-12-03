@@ -192,7 +192,7 @@
 "seed_shape","oblong","","Lim_2010",""
 "seed_shape","oblique","","Lim_2010",""
 "dispersal_appendage","\bwing(s|ed)?\b","wings","Lim_2010",""
-"leaf_glaucousness","\b(not|never|without)\b[^,;]*\bglaucous\b","","Turner_2014","negation blocks the glaucous rows (""not white or glaucous beneath"")"
+"leaf_glaucousness","\b(not|never|without)\b[^,;]*\b(sub)?glaucous\b","","Turner_2014;Ng_2002","negation blocks the glaucous rows (""not white or glaucous beneath""; ""not subglaucous below"", Ng_2002)"
 "leaf_glaucousness","\bsubglaucous\b|\bslightly glaucous\b","subglaucous","Beentje_2023","above the glaucous row, which would claim subglaucous"
 "leaf_glaucousness","glaucous|white waxy|whitish","glaucous","Kochummen_1995",""
 "leaf_lamina_division","tripinnate|\b3-pinnate","tripinnate","Jaman_2020","fern laminae (C. tripinnata); above the pinnate rows, which claim the pinnate inside tripinnate as pinnately_compound"
