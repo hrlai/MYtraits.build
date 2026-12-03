@@ -40,6 +40,11 @@ A Claude Code hook blocks edits to these files; CI fails if `build.R`,
 Do not change trait definitions in `config/traits.yml`. Raise the change
 upstream, then copy the updated file in.
 
+When an upstream copy renames a trait, leave `data.csv` alone. In each
+`metadata.yml`, keep `var_in` as the old name and set `trait_name` to the
+new one; also rename it in `substitutions` and the question text. Example:
+`var_in: peduncle_length`, `trait_name: inflorescence_peduncle_length`.
+
 ## Repository Profile
 
 This is a monolithic, file-oriented trait-data build pipeline centered on

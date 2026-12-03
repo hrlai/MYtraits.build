@@ -567,7 +567,7 @@ questions:
   question12: |
     Infructescence ("cone-like", globose or ovoid-cylindric, to 2 cm long,
     1.5 cm diameter) is a multiple structure, not a fruit, so its size is
-    unmapped; only peduncle_length (2--20 mm) is scored, with entity
+    unmapped; only inflorescence_peduncle_length (2--20 mm) is scored, with entity
     "infructescences". Lim_2010 put conifer seed cones under fruit traits.
     Decide: map infructescence size to fruit_length and fruit_width with an
     entity label, or keep unmapped (candidate infructescence traits).
