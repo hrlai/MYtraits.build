@@ -677,7 +677,9 @@ score_chunk <- function(
     },
     peduncles = {
       l <- grab(x, "long")
-      if (!is.na(l)) add(num_rows("peduncle_length", l, cq_text = x))
+      if (!is.na(l)) {
+        add(num_rows("inflorescence_peduncle_length", l, cq_text = x))
+      }
     },
     bracts = {
       em <- if (str_detect(lx, "^bracteoles")) "bracteole" else "bract"

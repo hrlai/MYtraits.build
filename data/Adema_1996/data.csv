@@ -413,8 +413,8 @@ Alectryon glaber,species,species,,,,,leaflet,leaflet_length,x,c. 4--14 x 1--5.5 
 Alectryon glaber,species,species,,,,,leaflet,leaflet_width,x,c. 4--14 x 1--5.5 cm,1,1,minimum,cm,"Description, p.273",17,273,Dimension 2 of 'c. 4--14 × 1--5.5 cm' interpreted as width.,Adema_1996,1,inferred_from_species
 Alectryon glaber,species,species,,,,,leaflet,leaflet_width,x,c. 4--14 x 1--5.5 cm,5.5,5.5,maximum,cm,"Description, p.273",17,273,Dimension 2 of 'c. 4--14 × 1--5.5 cm' interpreted as width.,Adema_1996,5.5,inferred_from_species
 Alectryon glaber,species,species,,,,,,inflorescence_length,x,Inflorescences to 9 cm long,9,9,maximum,cm,"Description, p.273",17,273,,Adema_1996,9,inferred_from_species
-Alectryon glaber,species,species,,,,,,peduncle_length,x,peduncles 0.75--2.5 cm long,0.75,0.75,minimum,cm,"Description, p.273",17,273,,Adema_1996,0.75,inferred_from_species
-Alectryon glaber,species,species,,,,,,peduncle_length,x,peduncles 0.75--2.5 cm long,2.5,2.5,maximum,cm,"Description, p.273",17,273,,Adema_1996,2.5,inferred_from_species
+Alectryon glaber,species,species,,,,,,inflorescence_peduncle_length,x,peduncles 0.75--2.5 cm long,0.75,0.75,minimum,cm,"Description, p.273",17,273,,Adema_1996,0.75,inferred_from_species
+Alectryon glaber,species,species,,,,,,inflorescence_peduncle_length,x,peduncles 0.75--2.5 cm long,2.5,2.5,maximum,cm,"Description, p.273",17,273,,Adema_1996,2.5,inferred_from_species
 Alectryon glaber,species,species,,,,,,pedicel_length,x,pedicels 1--1.5 mm long,1,1,minimum,mm,"Description, p.273",17,273,,Adema_1996,1,inferred_from_species
 Alectryon glaber,species,species,,,,,,pedicel_length,x,pedicels 1--1.5 mm long,1.5,1.5,maximum,mm,"Description, p.273",17,273,,Adema_1996,1.5,inferred_from_species
 Alectryon glaber,species,species,,,,,,flower_anther_length,x,anthers c. 1.2 mm long,1.2,1.2,mean,mm,"Description, p.273",17,273,,Adema_1996,1.2,inferred_from_species
@@ -551,7 +551,7 @@ Cubilia cubili,species,species,,usually,,,leaflet,leaflet_width,x,(5--)10--15(--
 Cubilia cubili,species,species,,extreme_range,,,leaflet,leaflet_width,x,(5--)10--15(--40) x (2.5--)3--5(--10) cm,2.5,2.5,minimum,cm,"Description, p.279",23,279,Dimension 2 of '(5--)10--15(--40) × (2.5--)3--5(--10) cm' interpreted as width.,Adema_1996,2.5,inferred_from_species
 Cubilia cubili,species,species,,extreme_range,,,leaflet,leaflet_width,x,(5--)10--15(--40) x (2.5--)3--5(--10) cm,10,10,maximum,cm,"Description, p.279",23,279,Dimension 2 of '(5--)10--15(--40) × (2.5--)3--5(--10) cm' interpreted as width.,Adema_1996,10,inferred_from_species
 Cubilia cubili,species,species,,,,,,inflorescence_length,x,Inflorescences to 30 cm long,30,30,maximum,cm,"Description, p.279",23,279,,Adema_1996,30,inferred_from_species
-Cubilia cubili,species,species,,,,,,peduncle_length,x,peduncles to 1 cm long,1,1,maximum,cm,"Description, p.279",23,279,,Adema_1996,1,inferred_from_species
+Cubilia cubili,species,species,,,,,,inflorescence_peduncle_length,x,peduncles to 1 cm long,1,1,maximum,cm,"Description, p.279",23,279,,Adema_1996,1,inferred_from_species
 Cubilia cubili,species,species,,,,,,pedicel_length,x,3--4 mm long,3,3,minimum,mm,"Description, p.279",23,279,,Adema_1996,3,inferred_from_species
 Cubilia cubili,species,species,,,,,,pedicel_length,x,3--4 mm long,4,4,maximum,mm,"Description, p.279",23,279,,Adema_1996,4,inferred_from_species
 Cubilia cubili,species,species,,,,,bract,flower_bract_length,x,bracts triangular and hardly 0.5 mm long to subulate and 3 mm long,0.5,0.5,mean,mm,"Description, p.279",23,279,,Adema_1996,0.5,inferred_from_species
@@ -2557,8 +2557,8 @@ Tristiropsis ferruginea,species,species,,,,,leaflet,leaflet_length,x,5--10 x 1.8
 Tristiropsis ferruginea,species,species,,,,,leaflet,leaflet_width,x,5--10 x 1.8--3 cm,1.8,1.8,minimum,cm,"Description, p.366",110,366,Dimension 2 of '5--10 × 1.8--3 cm' interpreted as width.,Adema_1996,1.8,inferred_from_species
 Tristiropsis ferruginea,species,species,,,,,leaflet,leaflet_width,x,5--10 x 1.8--3 cm,3,3,maximum,cm,"Description, p.366",110,366,Dimension 2 of '5--10 × 1.8--3 cm' interpreted as width.,Adema_1996,3,inferred_from_species
 Tristiropsis ferruginea,species,species,,,,,,inflorescence_length,x,to 17 cm long,17,17,maximum,cm,"Description, p.366",110,366,,Adema_1996,17,inferred_from_species
-Tristiropsis ferruginea,species,species,,,,,,peduncle_length,x,peduncles 2--5 cm long,2,2,minimum,cm,"Description, p.366",110,366,,Adema_1996,2,inferred_from_species
-Tristiropsis ferruginea,species,species,,,,,,peduncle_length,x,peduncles 2--5 cm long,5,5,maximum,cm,"Description, p.366",110,366,,Adema_1996,5,inferred_from_species
+Tristiropsis ferruginea,species,species,,,,,,inflorescence_peduncle_length,x,peduncles 2--5 cm long,2,2,minimum,cm,"Description, p.366",110,366,,Adema_1996,2,inferred_from_species
+Tristiropsis ferruginea,species,species,,,,,,inflorescence_peduncle_length,x,peduncles 2--5 cm long,5,5,maximum,cm,"Description, p.366",110,366,,Adema_1996,5,inferred_from_species
 Tristiropsis ferruginea,species,species,,,,,,pedicel_length,x,pedicels 1--2 mm long.,1,1,minimum,mm,"Description, p.366",110,366,,Adema_1996,1,inferred_from_species
 Tristiropsis ferruginea,species,species,,,,,,pedicel_length,x,pedicels 1--2 mm long.,2,2,maximum,mm,"Description, p.366",110,366,,Adema_1996,2,inferred_from_species
 Tristiropsis ferruginea,species,species,,,,,,flowering_time,x,"Flowering in May, July; fruiting in August, October.","May, July",nnnnynynnnnn,mode,,"Ecology, p.368",112,368,Months as printed; from herbarium collections.,Adema_1996,nnnnynynnnnn,inferred_from_species
