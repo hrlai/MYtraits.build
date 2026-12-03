@@ -906,6 +906,11 @@ Bespoke checklist (decisions that changed per family):
   "clump-forming", "forming thickets" stay unmapped unless the text names a
   spreading organ (stolons, suckers, a spreading rhizome); then score
   `vegetative_reproduction_ability` and `clonal_spread_mechanism`.
+- **Unarmed twigs** (provisional, DeKok_2023 question 3). "Twigs ...,
+  without spines" -> `plant_physical_defence_structures = absent` with
+  `entity_measured = twigs`; "unarmed" plants -> `absent` as in Hou_2000. A
+  qualified higher-rank statement ("Twigs rarely with spines") is not
+  scored.
 - **Rosette** scores both `stem_growth_habit = rosette` and
   `leaf_arrangement = rosette` wherever either is described (user,
   2026-10-30).
