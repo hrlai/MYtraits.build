@@ -950,7 +950,7 @@ parse_description <- function(p, score = TRUE) {
     filter(
       !(trait == "flower_perianth_merism" &
         str_detect(coalesce(notes, ""), "^Calyx lobe number") &
-        any(!str_detect(coalesce(notes, ""), "^Calyx lobe number")))
+        !all(str_detect(coalesce(notes, ""), "^Calyx lobe number")))
     ) |>
     ungroup()
   # only the first size of a trait in a piece is scored, unless it is a rarer
