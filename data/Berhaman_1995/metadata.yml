@@ -445,7 +445,7 @@ traits:
     replicates: .na
     methods: |
       Leaflet width.
-  - var_in: peduncle_length
+  - var_in: inflorescence_peduncle_length
     unit_in: unit
     trait_name: inflorescence_peduncle_length
     entity_type: species

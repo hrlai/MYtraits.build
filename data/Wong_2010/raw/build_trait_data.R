@@ -332,12 +332,12 @@ parse_description <- function(p) {
     organ <- organ_of(cl, organ)
     pc <- at_page(p, cl)
     if (organ == "stem leaves") {
-      # leaf_heterogeneity: "stem leaves dimorphic, distinguishable as larger
+      # leaf_heterophylly: "stem leaves dimorphic, distinguishable as larger
       # ... lateral leaves and smaller ... median leaves" or, for the erect
       # species, monomorphic basal leaves below dimorphic branch leaves.
       out[[length(out) + 1]] <- mk(
         pc,
-        "leaf_heterogeneity",
+        "leaf_heterophylly",
         cl,
         if (str_detect(cl, "monomorphic")) {
           "monomorphic basal and dimorphic lateral and median leaves"

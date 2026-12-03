@@ -121,7 +121,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Hairs on the leaf surfaces of lateral, median or basal stem leaves (entity_measured). Ciliate margins are unmapped.'
-  - var_in: leaf_heterogeneity
+  - var_in: leaf_heterophylly
     unit_in: .na
     trait_name: leaf_heterophylly
     entity_type: species
