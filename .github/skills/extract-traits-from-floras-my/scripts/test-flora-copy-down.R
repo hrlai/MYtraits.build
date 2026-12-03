@@ -227,4 +227,12 @@ stopifnot(
   mm$trait_value[mm$taxon_name == "A"] == "yellow orange",
   mm$trait_value[mm$taxon_name == "B"] == "cracks in the rock in"
 )
+
+# flora_collector() keeps rows in order and skips NULL and empty tables.
+acc <- flora_collector()
+acc$add(tibble(x = 1))
+acc$add(NULL)
+acc$add(tibble(x = numeric()))
+(\() acc$add(tibble(x = 2)))()
+stopifnot(identical(bind_rows(acc$rows())$x, c(1, 2)))
 cat("ok\n")

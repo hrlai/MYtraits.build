@@ -20,6 +20,23 @@ filter <- dplyr::filter
 lag <- dplyr::lag
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
+# Row collector for a scorer whose nested helpers add rows: `acc$add(r)` keeps
+# `r` when it has rows, and `acc$rows()` returns them in order. The list lives
+# in an environment made here, so no helper needs `<<-`.
+flora_collector <- function() {
+  acc <- new.env(parent = emptyenv())
+  acc$rows <- list()
+  list(
+    add = function(r) {
+      if (!is.null(r) && nrow(r)) {
+        acc$rows[[length(acc$rows) + 1]] <- r
+      }
+      invisible(NULL)
+    },
+    rows = function() acc$rows
+  )
+}
+
 # Standard order of columns in raw/trait_data.csv (all three FPM datasets).
 flora_trait_data_cols <- c(
   "taxon_name",
