@@ -124,7 +124,7 @@ Coode_2018 one.
 | Script | Does |
 | --- | --- |
 | `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min |
-| `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer |
+| `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer; `flora_read_pdf_lines()` caches the layer in `inst/extdata/myflora/text/` by PDF checksum (`flora_pdf_text()`) |
 | `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; rebuild with `inst/extdata/myflora/build_metadata.py` |
 | `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
@@ -133,7 +133,7 @@ Coode_2018 one.
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
 | `scripts/flora_qa.R` | `flora_qa(id)` tables; `flora_dataset_test(id)` |
-| `scripts/flora_rerun.R` | `flora_unmapped_find(pattern)` across datasets; `flora_rebuild(ids)` reruns builds |
+| `scripts/flora_rerun.R` | `flora_unmapped_find(pattern)` across datasets; `flora_rebuild(ids, workers)` reruns builds in parallel |
 | `assets/flora_dictionary.csv` | shared term regex to level rows, loaded by every dictionary-based family parser; `source` names the datasets that added each row; grow it, do not fork it |
 
 **Running R.** `Rscript` is not on the shell `PATH`. From the repository root,
@@ -1345,9 +1345,14 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
 - Commit each logical change separately from data commits, with the prefix
   `skill:`. The commit body states the problem, the evidence (taxon and page)
   and the change. Dictionary additions get their own commit.
-- After changing a script, run `scripts/test-flora-*.R`, then rerun
-  `raw/build_trait_data.R` and `flora_make_data(id)` for every other
-  `data/<id>/` built with these scripts (`flora_rebuild()`, next section).
+- After changing `scripts/` or `assets/`, run `scripts/test-flora-*.R`, then
+  rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
+  `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning
+  processed datasets for a new trait"). It runs `workers` builds at once
+  (default: cores minus one; lower it if memory runs short). A change to
+  `SKILL.md` alone needs no rebuild. For a dictionary-only change, first
+  rebuild the datasets where `flora_unmapped_find()` matches the new terms,
+  as a quick check; the full rebuild is still required before the PR.
   `git diff --stat data/` must show no changes outside the current family;
   explain any intended change in the commit, otherwise revert. Report datasets
   that could not be rebuilt (for example a missing local PDF).

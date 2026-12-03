@@ -141,6 +141,23 @@ flora_read_transcription <- function(file) {
     mutate(line = row_number(), indent = 0L, drop = FALSE)
 }
 
+# pdftools::pdf_text(file), cached in `cache_dir` (git-ignored) under the
+# PDF's MD5 checksum, so a changed PDF is read again, never served stale text.
+# The cache is written by rename, so parallel builds never read a half file.
+flora_pdf_text <- function(file, cache_dir = "inst/extdata/myflora/text") {
+  stopifnot(file.exists(file))
+  cache <- file.path(cache_dir, paste0(unname(tools::md5sum(file)), ".rds"))
+  if (file.exists(cache)) {
+    return(readRDS(cache))
+  }
+  txt <- pdftools::pdf_text(file)
+  dir.create(cache_dir, showWarnings = FALSE, recursive = TRUE)
+  tmp <- tempfile(tmpdir = cache_dir)
+  saveRDS(txt, tmp)
+  file.rename(tmp, cache)
+  txt
+}
+
 # Born-digital PDFs only. Returns one row per text line with pdf page, printed
 # page (last stand-alone number on the page) and a `drop` flag for running
 # heads, bare page numbers, map / figure captions (to the next blank line) and
@@ -163,7 +180,7 @@ flora_read_pdf_lines <- function(
   drop_pages = NULL,
   soft_hyphen = NULL
 ) {
-  pg <- pdftools::pdf_text(file) |>
+  pg <- flora_pdf_text(file) |>
     str_replace_all("\\x{037E}", ";")
   if (!is.null(soft_hyphen)) {
     pg <- str_replace_all(pg, "\\x{00AD}", soft_hyphen)
