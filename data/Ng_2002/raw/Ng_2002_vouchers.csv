@@ -1,0 +1,197 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Diospyros alatella,holotype,L,,Ashton,S 18083,,"Bintulu district, Ulu Saran, Labang",Sarawak,Malaysia,"Type, p.39",Borneo
+Diospyros alatella,isotype,FHO,,Ashton,S 18083,,"Bintulu district, Ulu Saran, Labang",Sarawak,Malaysia,"Type, p.39",Borneo
+Diospyros alatella,isotype,K,,Ashton,S 18083,,"Bintulu district, Ulu Saran, Labang",Sarawak,Malaysia,"Type, p.39",Borneo
+Diospyros alatella,isotype,SAR,,Ashton,S 18083,,"Bintulu district, Ulu Saran, Labang",Sarawak,Malaysia,"Type, p.39",Borneo
+Diospyros alatella,isotype,SING,,Ashton,S 18083,,"Bintulu district, Ulu Saran, Labang",Sarawak,Malaysia,"Type, p.39",Borneo
+Diospyros andamanica,syntype,,,,Novara 148,,Andamans,Andamans,India,"Type, p.40","type of basionym Macreightia andamanica; n.v. (not seen); Novara is an expedition name, collector not given; country inferred (Andaman Islands)"
+Diospyros andamanica,syntype,,,Jelinek,105,,Andamans,Andamans,India,"Type, p.40","type of basionym Macreightia andamanica; n.v. (not seen); country inferred (Andaman Islands)"
+Diospyros areolata,syntype,K,,King's Collector,5813,,,Perak,Malaysia,"Type, p.41",Peninsular Malaysia
+Diospyros areolata,syntype,SING,,King's Collector,5813,,,Perak,Malaysia,"Type, p.41",Peninsular Malaysia
+Diospyros areolata,syntype,K,,Scortechini,476,,,Perak,Malaysia,"Type, p.41",Peninsular Malaysia
+Diospyros beccarioides,holotype,KEP,,Yii et al.,S 50325,,,Sarawak,Malaysia,"Type, p.42",Borneo
+Diospyros beccarioides,isotype,SAR,,Yii et al.,S 50325,,,Sarawak,Malaysia,"Type, p.42",Borneo
+Diospyros borneensis,,K,,Motley,7,,,Sarawak,Malaysia,"Type, p.44",Borneo; status not given
+Diospyros brainiana,holotype,SAR,,Brain anak Tada,S 15932,,,Sarawak,Malaysia,"Type, p.45",Borneo
+Diospyros brainiana,isotype,SAN,,Brain anak Tada,S 15932,,,Sarawak,Malaysia,"Type, p.45",Borneo
+Diospyros brainiana,isotype,SING,,Brain anak Tada,S 15932,,,Sarawak,Malaysia,"Type, p.45",Borneo
+Diospyros britanno-borneensis,holotype,BO,,Clemens,31934,,,Sabah,Malaysia,"Type, p.47",Borneo
+Diospyros britanno-borneensis,isotype,KEP,,Clemens,31934,,,Sabah,Malaysia,"Type, p.47",Borneo
+Diospyros britanno-borneensis,isotype,L,,Clemens,31934,,,Sabah,Malaysia,"Type, p.47",Borneo
+Diospyros buxifolia,holotype,L,,Blume,s.n.,,,Java,Indonesia,"Type, p.47",type of basionym Leucoxylum buxifolium
+Diospyros cauliflora,holotype,L,,Blume,s.n.,,G. Parang,Java,Indonesia,"Type, p.48",
+Diospyros cauliflora,isotype,BO,,Blume,s.n.,,G. Parang,Java,Indonesia,"Type, p.48",
+Diospyros clementium,holotype,BO,,Clemens,20098,,G. Pueh,Sarawak,Malaysia,"Type, p.49",Borneo
+Diospyros clementium,isotype,SAR,,Clemens,20098,,G. Pueh,Sarawak,Malaysia,"Type, p.49",Borneo
+Diospyros confertiflora,,K,,Motley,205,,Labuan,Sabah,Malaysia,"Type, p.49","Borneo; status not given; type of basionym Maba confertiflora; flora prints 'Sabah, Labuan'"
+Diospyros cordata,,K,,Beccari,PB 1837,,,Sarawak,Malaysia,"Type, p.50","Borneo; status not given; printed '(K, photo)' so K may hold only a photo; type of basionym Maba cordata"
+Diospyros coriacea,holotype,K,,Beccari,PB 3455,,,Sarawak,Malaysia,"Type, p.51",Borneo
+Diospyros crockerensis,holotype,SAN,,Dewol & Karim,SAN 78389,,Crocker Range,Sabah,Malaysia,"Type, p.51",Borneo
+Diospyros crockerensis,isotype,SING,,Dewol & Karim,SAN 78389,,Crocker Range,Sabah,Malaysia,"Type, p.51",Borneo
+Diospyros curranii var. curranii,,L,,Elmer,12090,,"Sibuyan, Capiz Prov., Mt. Giting-Giting",Capiz Prov.,Philippines,"Type, p.52","status not given; type cited under species heading D. curranii (var. curranii is the typical variety)"
+Diospyros daemona,holotype,SING,,Henderson,SFN 25030,,,Pahang,Malaysia,"Type, p.54",Peninsular Malaysia
+Diospyros daemona,isotype,FHO,,Henderson,SFN 25030,,,Pahang,Malaysia,"Type, p.54",Peninsular Malaysia
+Diospyros daemona,isotype,KEP,,Henderson,SFN 25030,,,Pahang,Malaysia,"Type, p.54",Peninsular Malaysia
+Diospyros densa,holotype,BO,,,bb. 11018,,,Kalimantan,Indonesia,"Type, p.54",Borneo
+Diospyros beccarioides,figure specimen,,,Chew,CWL 1100,,,,,"Fig. 1, p.43","Fig. 1A-B (leafy twig and fruit)"
+Diospyros coriacea,figure specimen,,,Hallier,1318,,,,,"Fig. 1, p.43","Fig. 1C (fruit)"
+Diospyros dictyoneura,figure specimen,,,,S 38428,,,,,"Fig. 1, p.43","Fig. 1D (fruit)"
+Diospyros elliptifolia,figure specimen,,,,SAN 64571,,,,,"Fig. 1, p.43","Fig. 1E (fruit)"
+Diospyros neurosepala,figure specimen,,,Church & Mahyar,1654,,,,,"Fig. 1, p.43","Fig. 1F (fruit)"
+Diospyros pilosanthera var. elmeri,figure specimen,,,,SAN 77815,,,,,"Fig. 1, p.43","Fig. 1G (fruit); caption name 'D. pilosanthera var. elmeri'"
+Diospyros piscicarpa,figure specimen,,,Chin,2694,,,,,"Fig. 1, p.43","Fig. 1H (fruit)"
+Diospyros rigida,figure specimen,,,,FRI 19275,,,,,"Fig. 1, p.43","Fig. 1I (fruit)"
+Diospyros tuberculata,figure specimen,,,,SAN 84954,,,,,"Fig. 1, p.43","Fig. 1J (fruit)"
+Diospyros brainiana,figure specimen,,,,S 15932,,,,,"Fig. 2, p.46","Fig. 2A-B (leafy twig and fruit); same number as the holotype"
+Diospyros alatella,figure specimen,,,,S 13968,,,,,"Fig. 2, p.46","Fig. 2C (fruit)"
+Diospyros foxworthyi,figure specimen,,,,S 43584,,,,,"Fig. 2, p.46","Fig. 2D (fruit)"
+Diospyros hallieri,figure specimen,,,,SAN 69454,,,,,"Fig. 2, p.46","Fig. 2E (fruit)"
+Diospyros macrophylla,figure specimen,,,,S 32171,,,,,"Fig. 2, p.46","Fig. 2F (fruit)"
+Diospyros ridleyi,figure specimen,,,,S 28024,,,,,"Fig. 2, p.46","Fig. 2G (fruit)"
+Diospyros siamang,figure specimen,,,,FRI 2069,,,,,"Fig. 2, p.46","Fig. 2H (fruit)"
+Diospyros styraciformis,figure specimen,,,,S 54204,,,,,"Fig. 2, p.46","Fig. 2I (fruit)"
+Diospyros wallichii,figure specimen,,,,S 49198,,,,,"Fig. 2, p.46","Fig. 2J (fruit)"
+Diospyros crockerensis,figure specimen,,,,SAN 78389,,,,,"Fig. 3, p.53","Fig. 3A-C (leafy twig, fruiting twig, female flowers); same number as the holotype"
+Diospyros crockerensis,figure specimen,,,,S 25273,,,,,"Fig. 3, p.53","Fig. 3D-E (male flower bud)"
+Diospyros eriantha,figure specimen,,,,SAN 26695,,,,,"Fig. 3, p.53","Fig. 3F (fruit)"
+Diospyros euphlebia,figure specimen,,,,SAN 51537,,,,,"Fig. 3, p.53","Fig. 3G (fruit)"
+Diospyros ferox,figure specimen,,,,SAN 30746,,,,,"Fig. 3, p.53","Fig. 3H (fruit)"
+Diospyros fusiformis,figure specimen,,,,SAN 73678,,,,,"Fig. 3, p.53","Fig. 3I (fruit)"
+Diospyros dictyoneura,syntype,K,,Beccari,PB 2542,,,,,"Type, p.55",Borneo
+Diospyros dictyoneura,syntype,K,,Beccari,PB 2615,,,,,"Type, p.55",Borneo
+Diospyros diepenhorstii,,L,,Diepenhorst,HB 2176,,Priaman,W Sumatra,Indonesia,"Type, p.55",status not given
+Diospyros diepenhorstii,,U,,Diepenhorst,HB 2176,,Priaman,W Sumatra,Indonesia,"Type, p.55",status not given
+Diospyros discocalyx,,L,,Elmer,21898,,Tawau,Sabah,Malaysia,"Type, p.56",Borneo; status not given
+Diospyros discocalyx,,SING,,Elmer,21898,,Tawau,Sabah,Malaysia,"Type, p.56",Borneo; status not given
+Diospyros elliptifolia,,SING,,Ramos & Edano,44020,,Tawi-tawi,Sulu Archipelago,Philippines,"Type, p.57",status not given
+Diospyros eriantha,holotype,K,,Cunningham,s.n.,,,Hong Kong,China,"Type, p.58",country inferred
+Diospyros eucalyptifolia,holotype,BO,,Amdjah,255,,Sedalir,Kalimantan,Indonesia,"Type, p.58",Borneo
+Diospyros eucalyptifolia,isotype,L,,Amdjah,255,,Sedalir,Kalimantan,Indonesia,"Type, p.58",Borneo
+Diospyros euphlebia,,BO,,Elmer,20756,,Tawau,Sabah,Malaysia,"Type, p.59",Borneo; status not given
+Diospyros euphlebia,,L,,Elmer,20756,,Tawau,Sabah,Malaysia,"Type, p.59",Borneo; status not given
+Diospyros euphlebia,,SING,,Elmer,20756,,Tawau,Sabah,Malaysia,"Type, p.59",Borneo; status not given
+Diospyros evena,syntype,SAR,,Haviland & Hose,3348,,,Sarawak,Malaysia,"Type, p.59",Borneo
+Diospyros evena,syntype,BO,,,bb. 7264,,,Kalimantan,Indonesia,"Type, p.59",Borneo
+Diospyros evena,syntype,BO,,,bb. 7789,,,Kalimantan,Indonesia,"Type, p.59",Borneo
+Diospyros evena,syntype,BO,,,bb. 12643,,,Kalimantan,Indonesia,"Type, p.59",Borneo
+Diospyros everettii,,,,Everett,7261,,,,Philippines,"Type, p.60","status not given; n.v. (not seen); institution not given"
+Diospyros ferox,holotype,BO,,Native Collector,137,,,Sarawak,Malaysia,"Type, p.61",Borneo
+Diospyros ferox,isotype,L,,Native Collector,137,,,Sarawak,Malaysia,"Type, p.61",Borneo
+Diospyros ferruginescens,syntype,BO; L,,,bb. 26182,,Nunukan,Kalimantan,Indonesia,"Type, p.62","Borneo; flora gives '(BO, L)' for the four syntypes together, so which sheet is where is not stated"
+Diospyros ferruginescens,syntype,BO; L,,,bb. 29294,,Nunukan,Kalimantan,Indonesia,"Type, p.62","Borneo; flora gives '(BO, L)' for the four syntypes together, so which sheet is where is not stated"
+Diospyros ferruginescens,syntype,BO; L,,,bb. 29305,,Nunukan,Kalimantan,Indonesia,"Type, p.62","Borneo; flora gives '(BO, L)' for the four syntypes together, so which sheet is where is not stated"
+Diospyros ferruginescens,syntype,BO; L,,,bb. 29375,,Nunukan,Kalimantan,Indonesia,"Type, p.62","Borneo; flora gives '(BO, L)' for the four syntypes together, so which sheet is where is not stated"
+Diospyros ferruginescens var. rufotomentosa,holotype,SAN,,Maikin et al.,SAN 132942,,Lumaku FR,Sabah,Malaysia,"Type, p.63",Borneo
+Diospyros foxworthyi,,KEP,,Foxworthy,FMS 10447,,,Perak,Malaysia,"Type, p.63",Peninsular Malaysia; status not given
+Diospyros frutescens,holotype,L,,Blume,s.n.,,,Java,Indonesia,"Type, p.63",
+Diospyros fusiformis,holotype,L,,,SAN 21228,,Sepilok FR,Sabah,Malaysia,"Type, p.64",Borneo
+Diospyros fusiformis,isotype,SAN,,,SAN 21228,,Sepilok FR,Sabah,Malaysia,"Type, p.64",Borneo
+Diospyros graciliflora,,K,,Beccari,PB 1560,,,,,"Type, p.65","Borneo; status not given; printed '(K, photo)' so K may hold only a photo"
+Diospyros hallieri,holotype,BO,,Hallier f.,2854,,Liang Gagang,Kalimantan,Indonesia,"Type, p.65",Borneo
+Diospyros hallieri,isotype,L,,Hallier f.,2854,,Liang Gagang,Kalimantan,Indonesia,"Type, p.65",Borneo
+Diospyros havilandii,holotype,BO,,Haviland,2315,,Kuching,Sarawak,Malaysia,"Type, p.66",Borneo
+Diospyros havilandii,isotype,L,,Haviland,2315,,Kuching,Sarawak,Malaysia,"Type, p.66",Borneo
+Diospyros havilandii,isotype,SAR,,Haviland,2315,,Kuching,Sarawak,Malaysia,"Type, p.66",Borneo
+Diospyros havilandii,isotype,SING,,Haviland,2315,,Kuching,Sarawak,Malaysia,"Type, p.66",Borneo
+Diospyros keningauensis,holotype,SING,,Leopold & Saikeh,SAN 74495,,,Sabah,Malaysia,"Type, p.67",Borneo
+Diospyros keningauensis,isotype,KEP,,Leopold & Saikeh,SAN 74495,,,Sabah,Malaysia,"Type, p.67",Borneo
+Diospyros keningauensis,isotype,SAN,,Leopold & Saikeh,SAN 74495,,,Sabah,Malaysia,"Type, p.67",Borneo
+Diospyros korthalsiana,holotype,L,,Korthals,s.n.,,,Kalimantan,Indonesia,"Type, p.67",Borneo
+Diospyros korthalsiana,isotype,BO,,Korthals,s.n.,,,Kalimantan,Indonesia,"Type, p.67",Borneo
+Diospyros kurzii,,K,,Kurz,s.n.,,,Andamans,India,"Type, p.69",status not given; country inferred (Andaman Islands)
+Diospyros lanceifolia var. saliciformis,holotype,KEP,,Coode,7826,,,Brunei,Brunei,"Type, p.70",Borneo
+Diospyros lanceifolia var. saliciformis,isotype,SING,,Coode,7826,,,Brunei,Brunei,"Type, p.70",Borneo
+Diospyros lanceifolia var. renageorgei,holotype,KEP,,Rena George,S 43068,,Limbang,Sarawak,Malaysia,"Type, p.71",Borneo
+Diospyros lanceifolia var. consanguinea,,SING,,Elmer,20626,,Tawau,Sabah,Malaysia,"Type, p.72","Borneo; status not given; type of basionym D. consanguinea"
+Diospyros lanceifolia var. iliaspaiei,holotype,SAR,,Ilias,S 50180,,,Sarawak,Malaysia,"Type, p.72",Borneo
+Diospyros lateralis,,K,,Beccari,PB 1600,,,Sarawak,Malaysia,"Type, p.72",Borneo; status not given
+Diospyros lateralis,,,,Beccari,PB 2041,,,Sarawak,Malaysia,"Distribution, p.73","Borneo; type of synonym D. crassipes; stated in the Distribution paragraph, not in a Type: citation; status and institution not given"
+Diospyros lunduensis,holotype,KEP,,Othman,S 49996,,"Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.73",Borneo
+Diospyros lunduensis,isotype,SAR,,Othman,S 49996,,"Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.73",Borneo
+Diospyros macrophylla,holotype,L,,Blume,s.n.,,G. Parang,Java,Indonesia,"Type, p.73",
+Diospyros maingayi,holotype,K,,Maingay,976,,,Malacca,Malaysia,"Type, p.75","Peninsular Malaysia; type of basionym Maba maingayi"
+Diospyros maritima,,,,Blume,s.n.,,,Java,Indonesia,"Type, p.76",status not given; n.v. (not seen); institution not given
+Diospyros mindanaensis,syntype,,,Whitford,FB 9019,,,,Philippines,"Type, p.76",n.v. (not seen); institution not given
+Diospyros mindanaensis,syntype,,,Hutchinson,FB 4811,,,,Philippines,"Type, p.76",n.v. (not seen); institution not given
+Diospyros muricata,syntype,BO,,Jaheri,644,,,Kalimantan,Indonesia,"Type, p.77",Borneo
+Diospyros muricata,syntype,SAR,,Haviland & Hose,3483,,,Sarawak,Malaysia,"Type, p.77",Borneo
+Diospyros neurosepala,,K,,Beccari,PB 541,,,Sarawak,Malaysia,"Type, p.78","Borneo; status not given; printed '(K, photo)' so K may hold only a photo"
+Diospyros oligantha,,BO,,Elmer,21419,,Tawau,Sabah,Malaysia,"Type, p.78",Borneo; status not given
+Diospyros oligantha,,L,,Elmer,21419,,Tawau,Sabah,Malaysia,"Type, p.78",Borneo; status not given
+Diospyros oligantha,,SING,,Elmer,21419,,Tawau,Sabah,Malaysia,"Type, p.78",Borneo; status not given
+Diospyros parabuxifolia,holotype,KEP,,Ilias,S 33017,,"Lawas, Bt. Batanga",Sarawak,Malaysia,"Type, p.79",Borneo
+Diospyros parabuxifolia,isotype,SAR,,Ilias,S 33017,,"Lawas, Bt. Batanga",Sarawak,Malaysia,"Type, p.79",Borneo
+Diospyros keningauensis,figure specimen,,,,SAN 26704,,,,,"Fig. 4, p.68","Fig. 4A-F (leafy twig, female inflorescence and flower, ovary)"
+Diospyros keningauensis,figure specimen,,,,SFN 27136,,,,,"Fig. 4, p.68","Fig. 4G-I (male inflorescence and flower bud); text cites this as Carr SFN 27136 (collector not in caption)"
+Diospyros keningauensis,figure specimen,,,,SAN 74495,,,,,"Fig. 4, p.68","Fig. 4J (fruit); same number as the holotype"
+Diospyros areolata,figure specimen,,,Coode,9644,,,,,"Fig. 4, p.68","Fig. 4K (fruit)"
+Diospyros lunduensis,figure specimen,,,,S 25482,,,,,"Fig. 5, p.74","Fig. 5A-E (flowering twig, female flower bud, ovary)"
+Diospyros lunduensis,figure specimen,,,,S 49996,,,,,"Fig. 5, p.74","Fig. 5F (fruit); same number as the holotype"
+Diospyros daemona,figure specimen,,,,SAN 85013,,,,,"Fig. 5, p.74","Fig. 5G (fruit)"
+Diospyros korthalsiana,figure specimen,,,,SAN 43100,,,,,"Fig. 5, p.74","Fig. 5H (fruit)"
+Diospyros lateralis,figure specimen,,,,S 5367,,,,,"Fig. 5, p.74","Fig. 5I (fruit)"
+Diospyros parabuxifolia,figure specimen,,,,S 33017,,,,,"Fig. 6, p.80","Fig. 6A-B (leafy twig and fruit); same number as the holotype"
+Diospyros buxifolia,figure specimen,,,,SAN 94300,,,,,"Fig. 6, p.80","Fig. 6C (fruiting twig)"
+Diospyros evena,figure specimen,,,,SAN 84289,,,,,"Fig. 6, p.80","Fig. 6D (fruit)"
+Diospyros graciliflora,figure specimen,,,,S 27527,,,,,"Fig. 6, p.80","Fig. 6E (fruit)"
+Diospyros havilandii,figure specimen,,,,S 27803,,,,,"Fig. 6, p.80","Fig. 6F (fruit)"
+Diospyros muricata,figure specimen,,,,SAN 93111,,,,,"Fig. 6, p.80","Fig. 6G (fruit)"
+Diospyros oligantha,figure specimen,,,,SAN 61533,,,,,"Fig. 6, p.80","Fig. 6H (fruit)"
+Diospyros plectosepala,figure specimen,,,,S 44205,,,,,"Fig. 6, p.80","Fig. 6I (fruit)"
+Diospyros puncticulosa,figure specimen,,,,S 48377,,,,,"Fig. 6, p.80","Fig. 6J (fruit)"
+Diospyros simaloerensis,figure specimen,,,,S 23775,,,,,"Fig. 6, p.80","Fig. 6K (fruit)"
+Diospyros squamaefolia,figure specimen,,,,SAN 93630,,,,,"Fig. 6, p.80","Fig. 6L (fruit)"
+Diospyros subrhomboidea,figure specimen,,,,S 41141,,,,,"Fig. 6, p.80","Fig. 6M (fruit)"
+Diospyros penibukanensis var. penibukanensis,,BO,,Clemens,50214,,Penibukan,Sabah,Malaysia,"Type, p.81","Borneo; status not given; type cited under the species heading D. penibukanensis (var. penibukanensis is the typical variety)"
+Diospyros penibukanensis var. scalarinervis,holotype,KEP,,,S 56607,,,Sarawak,Malaysia,"Type, p.82",Borneo
+Diospyros penibukanensis var. scalarinervis,isotype,SAR,,,S 56607,,,Sarawak,Malaysia,"Type, p.82",Borneo
+Diospyros perfida,syntype,BO,,,bb. 2327,,,Kalimantan,Indonesia,"Type, p.82",Borneo
+Diospyros perfida,syntype,BO,,,bb. 13221,,,Kalimantan,Indonesia,"Type, p.82",Borneo
+Diospyros perfida,syntype,BO,,Endert,2705,,,Kalimantan,Indonesia,"Type, p.82",Borneo
+Diospyros pilosanthera var. pilosanthera,neotype,,,Merrill,Spec. Blanc. 820,,Luzon,Batangas Prov.,Philippines,"Type, p.83","neotype of the species D. pilosanthera, cited under the species heading (var. pilosanthera is the typical variety); n.v. (not seen); institution not given"
+Diospyros pilosanthera var. pilosanthera,,,,Beccari,PB 830,,,Sarawak,Malaysia,"Notes, p.84","Borneo; type of synonym D. cubica; mentioned in Notes as the type seen as a photograph from Kew, not in a Type: citation; status and institution not given"
+Diospyros pilosanthera var. elmeri,,BO,,Elmer,20070,,,Sabah,Malaysia,"Type, p.84","Borneo; status not given; type of basionym D. elmeri"
+Diospyros pilosanthera var. elmeri,,K,,Elmer,20070,,,Sabah,Malaysia,"Type, p.84","Borneo; status not given; type of basionym D. elmeri"
+Diospyros pilosanthera var. elmeri,,L,,Elmer,20070,,,Sabah,Malaysia,"Type, p.84","Borneo; status not given; type of basionym D. elmeri"
+Diospyros pilosanthera var. elmeri,,SING,,Elmer,20070,,,Sabah,Malaysia,"Type, p.84","Borneo; status not given; type of basionym D. elmeri"
+Diospyros piscicarpa,,K,,Beccari,PB 1957,,,Sarawak,Malaysia,"Type, p.85","Borneo; status not given; printed '(K, photo)' so K may hold only a photo"
+Diospyros plectosepala,,K,,Beccari,PB 3225,,,Sarawak,Malaysia,"Type, p.86",Borneo; status not given
+Diospyros plectosepala,,,,Clemens,20304,,,Sarawak,Malaysia,"Distribution, p.86","Borneo; type of synonym D. poiensis; stated in the Distribution paragraph, not in a Type: citation; status and institution not given"
+Diospyros plectosepala,,,,Haviland,2324,,,Sarawak,Malaysia,"Distribution, p.86","Borneo; type of synonym D. setosa; stated in the Distribution paragraph, not in a Type: citation; status and institution not given"
+Diospyros puncticulosa,,K,,Beccari,PB 1948,,,Sarawak,Malaysia,"Type, p.86","Borneo; status not given; printed '(K, photo)' so K may hold only a photo"
+Diospyros pyrrhocarpa,holotype,U,,Diepenhorst,HB 2351,,Priaman,Sumatra,Indonesia,"Type, p.87",n.v. (not seen)
+Diospyros ridleyi,holotype,SING,Herb. Sing. No. 40455,Ridley,s.n.,,,Johore,Malaysia,"Type, p.87",Peninsular Malaysia
+Diospyros rigida,,K,,Beccari,PB 2285,,,Sarawak,Malaysia,"Type, p.88",Borneo; status not given
+Diospyros rufa,syntype,SING,,King's Collector,3330,,,Perak,Malaysia,"Type, p.89",Peninsular Malaysia
+Diospyros rufa,syntype,SING,,King's Collector,5409,,,Perak,Malaysia,"Type, p.89",Peninsular Malaysia
+Diospyros rufa,syntype,SING,,King's Collector,6712,,,Perak,Malaysia,"Type, p.89",Peninsular Malaysia
+Diospyros siamang,,L,,,Boschpr. F. 198,,"Palembang, Banjuasin, Bajung Lintjir",Sumatra,Indonesia,"Type, p.89","status not given; Boschpr. is a forest research station series, collector not given"
+Diospyros simaloerensis,syntype,BO,,Achmad,580,,Simaloer,Sumatra,Indonesia,"Type, p.90",
+Diospyros simaloerensis,syntype,BO,,Achmad,1343,,Simaloer,Sumatra,Indonesia,"Type, p.90",
+Diospyros simaloerensis,syntype,BO,,Achmad,1391,,Simaloer,Sumatra,Indonesia,"Type, p.90",
+Diospyros simaloerensis,,,,,bb. 10162,,,Kalimantan,Indonesia,"Distribution, p.90","Borneo; type of synonym D. paraoesi; stated in the Distribution paragraph, not in a Type: citation; status and institution not given"
+Diospyros singaporensis,holotype,SING,,Md. Nur,14,,"Cult. Bot. Gard.",,Singapore,"Type, p.91",cultivated in the Botanic Gardens (locality printed as “Cult. Bot. Gard.” Singapore)
+Diospyros squamaefolia,holotype,L,,Wood,SAN 15475,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.91",Borneo
+Diospyros squamaefolia,isotype,A,,Wood,SAN 15475,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.91",Borneo
+Diospyros squamaefolia,isotype,K,,Wood,SAN 15475,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.91",Borneo
+Diospyros squamaefolia,isotype,KEP,,Wood,SAN 15475,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.91",Borneo
+Diospyros squamaefolia,isotype,SING,,Wood,SAN 15475,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.91",Borneo
+Diospyros styraciformis,syntype,K,,Maingay,969,,,Malacca,Malaysia,"Type, p.92",Peninsular Malaysia
+Diospyros styraciformis,syntype,SING,,Ridley,3787,,,,Singapore,"Type, p.92",
+Diospyros styraciformis,,,,Teijsmann,11397,,,Kalimantan,Indonesia,"Distribution, p.92","Borneo; type of synonym D. clavipes; stated in the Distribution paragraph, not in a Type: citation; status and institution not given"
+Diospyros subrhomboidea,,SING,,King's Collector,7302,,Larut,Perak,Malaysia,"Type, p.93",Peninsular Malaysia; status not given
+Diospyros subtruncata,syntype,BO,,Teijsmann,962,,"Cult. Hort. Bot." Bogor,,Indonesia,"Type, p.93",cultivated in the Botanic Garden; country inferred (Bogor)
+Diospyros subtruncata,syntype,BO,,Teijsmann,5646,,"Cult. Hort. Bot." Bogor,,Indonesia,"Type, p.93",cultivated in the Botanic Garden; country inferred (Bogor)
+Diospyros sulcata,holotype,L,,Meijer,SAN 39320,,"Sandakan district, Tawai Plateau",Sabah,Malaysia,"Type, p.94",Borneo
+Diospyros sulcata,isotype,SAN,,Meijer,SAN 39320,,"Sandakan district, Tawai Plateau",Sabah,Malaysia,"Type, p.94",Borneo
+Diospyros sumatrana,holotype,U,,Junghuhu,s.n.,,Angkola,Sumatra,Indonesia,"Type, p.94","n.v. (not seen); collector printed as 'Junghuhu' (probably Junghuhn)"
+Diospyros toposia var. toposia,,K-W,,Wallich,4122E,,Gongachora,,India,"Type, p.95","status not given; type cited under the species heading D. toposia (var. toposia is the typical variety); K-W is the Wallich herbarium at Kew"
+Diospyros toposia var. toposioides,syntype,SING,,Ridley,10302,,Lumut,Perak,Malaysia,"Type, p.95","Peninsular Malaysia; type of basionym D. toposioides"
+Diospyros toposia var. toposioides,syntype,SING,,King's Collector,4106,,Larut,Perak,Malaysia,"Type, p.95","Peninsular Malaysia; type of basionym D. toposioides"
+Diospyros tuberculata,syntype,K,,Castro & Melegrito,1409,,,Sabah,Malaysia,"Type, p.96","Borneo; printed '(K, photo)' so K may hold only a photo"
+Diospyros tuberculata,syntype,,,Amdjah,498,,Sebuku,Kalimantan,Indonesia,"Type, p.96",Borneo; n.v. (not seen); institution not given
+Diospyros ulo,,,,Barros,23243,,"Luzon, Cagayan Prov.",,Philippines,"Type, p.97",status not given; n.v. (not seen); institution not given
+Diospyros venosa var. venosa,,K-W,,Wallich,4126,,,Penang,Malaysia,"Type, p.98","status not given; type cited under the species heading D. venosa (var. venosa is the typical variety); K-W is the Wallich herbarium at Kew"
+Diospyros venosa var. olivacea,,K,,King's Collector,7877,,,Perak,Malaysia,"Type, p.99","Peninsular Malaysia; status not given; type of basionym Maba olivacea"
+Diospyros venosa var. olivacea,,SING,,King's Collector,7877,,,Perak,Malaysia,"Type, p.99","Peninsular Malaysia; status not given; type of basionym Maba olivacea"
+Diospyros wallichii,,SING,,Curtis,2594,,Langkawi,Kedah,Malaysia,"Type, p.99",Peninsular Malaysia; status not given

@@ -1,35 +1,36 @@
 organ,character,n_taxa,n_datasets,n_families,datasets,families,example_text,example_dataset,example_page,decision,tier,template_trait,proposed_name,proposed_type,status,sent_date,notes,now_upstream
 leaves,texture,554,8,8,Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae,Leaves coriaceous,Ashton_2004,127,propose,medium,,leaf_texture,categorical,draft,,"Needs levels, e.g. membranous / chartaceous / coriaceous.",FALSE
-twigs,size,441,6,6,Adema_1996; Ashton_2004; DeWilde_2018; Kochummen_2000; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Moraceae; Myristicaceae; Sapindaceae; Symplocaceae,Twigs c. 3 mm diameter apically,Ashton_2004,92,propose,easy,branch_terminal_twig_length,branch_terminal_twig_diameter,numeric (mm),draft,,"Twig diameter, often near the apex. stem_diameter is at the plant base.",FALSE
-leaves,colour,427,9,9,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,Leaves drying mauve-grey,Ashton_2004,184,existing,,leaf_surface_colour,,,,,,FALSE
+leaf lateral veins,count,467,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,lateral veins 8--22 pairs,Ashton_2004,73,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,,FALSE
+leaves,colour,464,10,10,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,Leaves drying mauve-grey,Ashton_2004,184,existing,,leaf_surface_colour,,,,,,FALSE
+twigs,size,444,7,7,Adema_1996; Ashton_2004; DeWilde_2018; Kochummen_2000; Ng_2002; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae; Moraceae; Myristicaceae; Sapindaceae; Symplocaceae,Twigs c. 3 mm diameter apically,Ashton_2004,92,propose,easy,branch_terminal_twig_length,branch_terminal_twig_diameter,numeric (mm),draft,,"Twig diameter, often near the apex. stem_diameter is at the plant base.",FALSE
+twigs,indumentum,425,13,11,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,medullary rays widening outwards generally obvious to the naked-eye as a stellate pattern in cross-section,Turner_2014,1,existing,,stem_hairs,,,,,Skill already maps stem_hairs; check why these rows stayed unmapped.,FALSE
 stipules,size,400,7,5,Ashton_2004; CampbellGasis_1996; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Scyphostegiaceae,Stipules to 5 x 0.8 cm,Ashton_2004,92,propose,easy,petiole_length,stipule_length,numeric (mm),draft,,Width often given too.,FALSE
-leaf lateral veins,count,392,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,lateral veins 8--22 pairs,Ashton_2004,73,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,,FALSE
 lateral veins,count,389,8,7,Adema_1996; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,lateral veins 7--12 pairs,Kochummen_2000,185,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,Pairs of secondary veins.,FALSE
-twigs,indumentum,389,12,10,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,medullary rays widening outwards generally obvious to the naked-eye as a stellate pattern in cross-section,Turner_2014,1,existing,,stem_hairs,,,,,Skill already maps stem_hairs; check why these rows stayed unmapped.,FALSE
-petiole,indumentum,293,12,10,Adema_1996; Ashton_2004; Berhaman_1995; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Bignoniaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,sparsely pale hairy,Turner_2014,12,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,Includes the rachis of compound leaves.,FALSE
-leaf intercostal venation,venation,291,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,intercostal venation scalariform or reticulate,Ashton_2004,63,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,,FALSE
-fruit calyx,size,254,1,1,Ashton_2004,Dipterocarpaceae,calyx tube to 1.2 cm diameter,Ashton_2004,73,propose,easy,fruit_length,fruit_wing_length,numeric (cm),draft,,"Dipterocarp fruit wings (enlarged calyx lobes); main dispersal character (Ashton_2004 q1, #171).",FALSE
+leaf intercostal venation,venation,373,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,intercostal venation scalariform or reticulate,Ashton_2004,63,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,,FALSE
+fruit calyx,size,337,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,calyx tube to 1.2 cm diameter,Ashton_2004,73,propose,easy,fruit_length,fruit_wing_length,numeric (cm),draft,,"Dipterocarp fruit wings (enlarged calyx lobes); main dispersal character (Ashton_2004 q1, #171).",FALSE
+petiole,indumentum,295,13,11,Adema_1996; Ashton_2004; Berhaman_1995; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Bignoniaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,sparsely pale hairy,Turner_2014,12,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,Includes the rachis of compound leaves.,FALSE
+twigs,colour,275,11,11,Adema_1996; Ashton_2004; CampbellGasis_1996; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Scyphostegiaceae; Symplocaceae,Twigs often blackish,Turner_2014,1,ignore,,,,,,,Mostly dried-specimen colour; revisit with a dried-colour context (Turner_2014 question 2).,FALSE
+fruits,count,244,9,8,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Ng_2002; Nooteboom_2010; Prance_1995; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,Fruits solitary,Ng_2002,40,ignore,,,,,,,"Wording is lobes per fruit, not fruit count.",FALSE
 ovary,indumentum,243,10,8,Adema_1996; Ashton_2004; Coode_2018; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Elaeocarpaceae; Fagaceae; Moraceae; Rutaceae; Sapindaceae; Symplocaceae,pubescent around base,Ashton_2004,79,propose,easy,fruit_surface_hairs,flower_ovary_hairs,categorical (glabrous / hairy),draft,,,FALSE
-twigs,colour,243,10,10,Adema_1996; Ashton_2004; CampbellGasis_1996; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Scyphostegiaceae; Symplocaceae,Twigs often blackish,Turner_2014,1,ignore,,,,,,,Mostly dried-specimen colour; revisit with a dried-colour context (Turner_2014 question 2).,FALSE
 inner bark,colour,239,7,5,Adema_1996; Ashton_2004; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Sapindaceae,inner bark homogeneous pale brown,Ashton_2004,79,propose,easy,bark_colour,bark_inner_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.,FALSE
-lateral veins,venation,228,9,9,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,lateral veins thin,Soepadmo_2000,37,ignore,,,,,,,"Venation pattern, spacing and relief; pair counts are now under count. Not worth requesting yet.",FALSE
+lateral veins,venation,238,10,10,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,lateral veins thin,Soepadmo_2000,37,ignore,,,,,,,"Venation pattern, spacing and relief; pair counts are now under count. Not worth requesting yet.",FALSE
 sapwood,colour,222,10,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000; Yao_2010,Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Sapindaceae,Sapwood yellowish,Soepadmo_2000,7,propose,easy,bark_colour,sapwood_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.,FALSE
 pedicels,size,217,6,5,Adema_1996; Ashton_2004; Jones_1995; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Rutaceae; Sapindaceae,pedicels to 7 mm long,Ashton_2004,100,existing,,pedicel_length,,,,,Flower pedicels; check why these stayed unmapped.,FALSE
 sepals,indumentum,212,6,6,Adema_1996; Ashton_2004; Coode_2018; Jones_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Elaeocarpaceae; Rutaceae; Sapindaceae,hairy outside,Turner_2014,80,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,,FALSE
 intercostal venation,venation,205,3,3,Kochummen_2000; Prance_1995; Soepadmo_2000,Chrysobalanaceae; Fagaceae; Moraceae,intercostal venation reticulate,Kochummen_2000,185,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,"Needs a vocabulary, e.g. scalariform / reticulate.",FALSE
+leaves,indumentum,201,10,10,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,glabrous to sparsely pubescent,Turner_2014,26,existing,,leaf_hairs_adult_leaves,,,,,,FALSE
 leaf acumen,size,199,5,5,Ashton_2004; Kochummen_2000; Nooteboom_2010; Prance_1995; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Symplocaceae,acumen c. 10 mm long,Soepadmo_2000,8,propose,easy,petiole_length,leaf_acumen_length,numeric (mm),draft,,Length of the drip tip.,FALSE
 indumentum,indumentum,187,6,6,Adema_1996; Ashton_2004; Coode_2018; Kochummen_2000; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Elaeocarpaceae; Fagaceae; Moraceae; Sapindaceae,Indumentum comprising fascicled hairs,Ashton_2004,63,ignore,,,,,,,Hair type with no organ.,FALSE
 petiole,size,187,7,7,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae,0.5--1 mm thick,Turner_2014,12,propose,easy,petiole_length,petiole_thickness,numeric (mm),draft,,"Unmapped petiole sizes are mostly thickness (Turner_2014, 115 taxa; #183); check for lengths missed.",FALSE
-leaves,indumentum,175,9,9,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,glabrous to sparsely pubescent,Turner_2014,26,existing,,leaf_hairs_adult_leaves,,,,,,FALSE
+fruit calyx,count,185,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,5-merous,Ashton_2004,63,propose,easy,flower_perianth_parts_count,fruit_wing_count,numeric ({count}),draft,,Number of wing-like calyx lobes (#171).,FALSE
+leaf lateral veins,venation,175,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,lateral veins looping clearly within margin,Turner_2014,11,ignore,,,,,,,Same as lateral veins | venation.,FALSE
 petals,indumentum,173,9,7,Adema_1996; Ashton_2004; Coode_2018; Hou_2000; Jones_1995; Kochummen_1995; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Elaeocarpaceae; Rutaceae; Sapindaceae,"petals often thick, with few divisions at apex, the sides often incurved (‘flanged’) and with 2 basal pits, nearly all species have dense indumentum inside but with glabrous areas between keel and ...",Coode_2018,36,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,FALSE
 stipules,persistence,173,4,2,Ashton_2004; Hou_2000; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae,generally caducous leaving distinct scars,Ashton_2004,63,propose,medium,,stipule_persistence,categorical,draft,,Caducous / persistent.,FALSE
 fruits,shape,168,3,3,Coode_2018; DeWilde_2018; Kochummen_1995,Burseraceae; Elaeocarpaceae; Myristicaceae,Fruits subglobose to oblong,DeWilde_2018,127,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.,TRUE
-fruit calyx,count,167,1,1,Ashton_2004,Dipterocarpaceae,5-merous,Ashton_2004,63,propose,easy,flower_perianth_parts_count,fruit_wing_count,numeric ({count}),draft,,Number of wing-like calyx lobes (#171).,FALSE
-fruits,count,167,8,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Nooteboom_2010; Prance_1995; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,Fruits 2--8 per infructescence,DeWilde_2018,138,ignore,,,,,,,"Wording is lobes per fruit, not fruit count.",FALSE
 intercostal veins,venation,152,5,5,Adema_1996; DeWilde_2018; Jones_1995; Nooteboom_2010; Prance_2012,Chrysobalanaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,intercostal venation sometimes faint,DeWilde_2018,127,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,,FALSE
 style,indumentum,151,7,5,Adema_1996; Ashton_2004; Hou_2000; Jones_1995; Nooteboom_2010; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Rutaceae; Sapindaceae; Symplocaceae,glabrous,Ashton_2004,75,propose,easy,fruit_surface_hairs,flower_style_hairs,categorical (glabrous / hairy),draft,,,FALSE
+fruits,indumentum,148,9,8,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1995; Ng_2002; Nooteboom_2010; Soepadmo_2000,Burseraceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,glabrous and shining or densely tomentose,Soepadmo_2000,95,existing,,fruit_surface_hairs,,,,,,FALSE
 inflorescences,indumentum,138,11,9,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,often brown scurfy,DeWilde_2018,184,propose,easy,stem_hairs,inflorescence_hairs,categorical (glabrous / hairy),draft,,,FALSE
-leaf lateral veins,venation,132,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,lateral veins looping clearly within margin,Turner_2014,11,ignore,,,,,,,Same as lateral veins | venation.,FALSE
 bracts,size,131,7,6,Adema_1996; Beentje_2023; DeWilde_2018; Hou_2000; Nooteboom_2010; Soepadmo_2000; Turner_2014,Annonaceae; Fagaceae; Myristicaceae; Pandanaceae; Sapindaceae; Symplocaceae,c. 1.5 x 2 mm,Turner_2014,12,existing,,flower_bract_length,,,,,,FALSE
 fruiting pedicels,size,131,1,1,Turner_2014,Annonaceae,Fruiting pedicels short (rarely more than 1 cm long),Turner_2014,184,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,The skill keeps fruiting pedicels apart from flower pedicels (Turner_2014).,FALSE
 midrib,venation,131,7,6,Ashton_2004; Coode_2018; DeWilde_2018; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Elaeocarpaceae; Moraceae; Myristicaceae; Symplocaceae,above flat or slightly raised,DeWilde_2018,133,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,,FALSE
@@ -38,10 +39,11 @@ branchlets,count,127,1,1,Ashton_2004,Dipterocarpaceae,branches with to 9 dense s
 bracts,persistence,122,6,4,DeWilde_2018; Hou_2000; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Myristicaceae; Symplocaceae,bracts caducous,DeWilde_2018,127,propose,medium,,bract_persistence,categorical,draft,,Caducous / persistent.,FALSE
 pedicels,indumentum,122,4,4,Adema_1996; Ashton_2004; Jones_1995; Turner_2014,Annonaceae; Dipterocarpaceae; Rutaceae; Sapindaceae,pedicels glabrous or pubescent,Turner_2014,177,propose,easy,stem_hairs,pedicel_hairs,categorical (glabrous / hairy),draft,,,FALSE
 petals,count,122,8,6,Adema_1996; Ashton_2004; Hou_2000; Jones_1995; Kiew_2015; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Nymphaeaceae; Rutaceae; Sapindaceae,petals absent or 2--6,Adema_1996,263,propose,easy,flower_perianth_parts_count,flower_petal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.,FALSE
-fruits,indumentum,121,8,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1995; Nooteboom_2010; Soepadmo_2000,Burseraceae; Dipterocarpaceae; Fagaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,glabrous and shining or densely tomentose,Soepadmo_2000,95,existing,,fruit_surface_hairs,,,,,,FALSE
+fruit stalk,size,121,3,3,Adema_1996; Coode_2018; Ng_2002,Ebenaceae; Elaeocarpaceae; Sapindaceae,on c. 0.3 cm stalks,Ng_2002,40,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,,FALSE
 bracts,indumentum,113,8,6,Adema_1996; DeWilde_2018; Hou_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Fagaceae; Myristicaceae; Sapindaceae; Symplocaceae,bracteoles hairy outside,Nooteboom_2010,225,propose,easy,fruit_surface_hairs,flower_bract_hairs,categorical (glabrous / hairy),draft,,Includes bracteoles.,FALSE
 monocarp stipe,size,111,1,1,Turner_2014,Annonaceae,stipes 3--10 mm long,Turner_2014,12,propose,easy,pedicel_length,fruit_monocarp_stipe_length,numeric (mm),draft,,Stipe of each monocarp (Turner_2014 q1; #183).,FALSE
-fruits,size,101,7,6,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Soepadmo_2000,Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae,tube to 1.3 cm diameter,Ashton_2004,74,existing,,fruit_width,,,,,Example is a diameter; lengths go to fruit_length.,FALSE
+fruits,size,107,8,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Ng_2002; Soepadmo_2000,Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae,tube to 1.3 cm diameter,Ashton_2004,74,existing,,fruit_width,,,,,Example is a diameter; lengths go to fruit_length.,FALSE
+leaves,venation,105,9,9,Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae,Leaf venation below,Ashton_2004,74,ignore,,,,,,,Vein relief and visibility; see leaf_midrib_upper_surface and leaf_tertiary_venation_pattern.,FALSE
 petiolules,size,101,3,2,Adema_1996; Hou_2000; Jones_1995,Rutaceae; Sapindaceae,petiolules 1--8 mm long,Adema_1996,273,propose,easy,petiole_length,petiolule_length,numeric (mm),draft,,,FALSE
 filaments,indumentum,98,8,6,Adema_1996; Ashton_2004; Hou_2000; Jones_1995; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Rutaceae; Sapindaceae,filaments glabrous or hairy,Adema_1996,263,propose,easy,fruit_surface_hairs,flower_filament_hairs,categorical (glabrous / hairy),draft,,,FALSE
 stipules,indumentum,97,6,4,Ashton_2004; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae,hispid with brown hairs,Kochummen_2000,185,propose,easy,stem_hairs,stipule_hairs,categorical (glabrous / hairy),draft,,,FALSE
@@ -51,22 +53,23 @@ cupules,size,92,1,1,Soepadmo_2000,Fagaceae,1.5--3 x 1--2.5 cm,Soepadmo_2000,8,ig
 staminodes,count,92,5,4,Jones_1995; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Fagaceae; Rutaceae,staminodes 6--12 or absent,Soepadmo_2000,1,propose,easy,flower_fertile_stamens_count,flower_staminodes_count,numeric ({count}),draft,,,FALSE
 bracteoles,persistence,87,1,1,Ashton_2004,Dipterocarpaceae,caducous,Ashton_2004,72,propose,medium,,bract_persistence,categorical,draft,,,FALSE
 leaflets,indumentum,87,3,2,Adema_1996; Hou_2000; Jones_1995,Rutaceae; Sapindaceae,Leaflets variably hairy to glabrous,Adema_1996,271,existing,,leaf_hairs_adult_leaves,,,,,,FALSE
+fruit calyx,indumentum,86,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,puberulent,Ashton_2004,74,ignore,,,,,,,Dipterocarp wing hairs; one family.,FALSE
 disc,indumentum,85,3,3,Adema_1996; Jones_1995; Nooteboom_2010,Rutaceae; Sapindaceae; Symplocaceae,glabrous,Adema_1996,271,ignore,,,,,,,Too fine-grained.,FALSE
 leaflets,texture,84,3,2,Adema_1996; Hou_2000; Jones_1995,Rutaceae; Sapindaceae,Leaflets herbaceous to stiffly parchment-like,Adema_1996,289,propose,medium,,leaf_texture,categorical,draft,,,FALSE
-leaves,venation,83,8,8,Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Prance_1995; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae,Leaf venation below,Ashton_2004,74,ignore,,,,,,,Vein relief and visibility; see leaf_midrib_upper_surface and leaf_tertiary_venation_pattern.,FALSE
 inflorescences,size,82,9,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,simple or 2-branched wart-like or worm-like densely scar-covered short shoot 1--17 mm long,DeWilde_2018,184,existing,,inflorescence_length,,,,,Some rows are shapes; check.,FALSE
 cupules,indumentum,80,1,1,Soepadmo_2000,Fagaceae,densely pubescent,Soepadmo_2000,7,ignore,,,,,,,Fagaceae only.,FALSE
+male inflorescences,count,80,5,5,Beentje_2023; DeWilde_2018; Kochummen_2000; Ng_2002; NorEzzawanis_2010_2,Casuarinaceae; Ebenaceae; Moraceae; Myristicaceae; Pandanaceae,male inflorescences 3--4 times branched,DeWilde_2018,151,ignore,,,,,,,Branching order of the inflorescence.,FALSE
 pistillode,size,79,2,2,Adema_1996; Soepadmo_2000,Fagaceae; Sapindaceae,pistillode 1--1.5 mm diameter,Soepadmo_2000,7,ignore,,,,,,,Too fine-grained.,FALSE
-fruit calyx,indumentum,78,1,1,Ashton_2004,Dipterocarpaceae,puberulent,Ashton_2004,74,ignore,,,,,,,Dipterocarp wing hairs; one family.,FALSE
 leaves,count,78,7,6,Adema_1996; Beentje_2023; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_2000; NorEzzawanis_2010_2,Burseraceae; Casuarinaceae; Moraceae; Myristicaceae; Pandanaceae; Sapindaceae,Leaves with 3--4 pairs of leaflets,Kochummen_1995,50,existing,,leaflet_count,,,,,"Example is leaflet pairs: ""3--4 pairs of leaflets"".",FALSE
+fruit calyx,texture,76,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,thinly chartaceous,Ashton_2004,348,,,,,,,,,FALSE
 rachis,indumentum,75,7,5,Adema_1996; Ashton_2004; Hou_2000; Jaman_2020; Jones_1995; Prance_1995; Prance_2012,Chrysobalanaceae; Cyatheaceae; Dipterocarpaceae; Rutaceae; Sapindaceae,hairy when young,Adema_1996,277,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,,FALSE
 syncarps,size,75,2,2,Beentje_2023; Kochummen_2000,Moraceae; Pandanaceae,in flower 1.8--2 x 1--1.4 cm,Beentje_2023,131,ignore,,,,,,,Annonaceae and Pandanaceae only.,FALSE
+female inflorescences,count,74,5,5,Beentje_2023; DeWilde_2018; Kochummen_2000; Ng_2002; Soepadmo_2000,Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Pandanaceae,2(--3) times branched,DeWilde_2018,161,ignore,,,,,,,Branching order of the inflorescence.,FALSE
 monocarps,colour,74,1,1,Turner_2014,Annonaceae,drying black or dark brown,Turner_2014,136,ignore,,,,,,,Mostly dried-specimen colour.,FALSE
-bark,colour,71,9,7,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Sapindaceae,chocolate-brown mottled,Ashton_2004,139,existing,,bark_colour,,,,,,FALSE
-inflorescences,count,71,11,9,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,1- to many-flowered,Turner_2014,108,existing,,flowers_per_inflorescence,,,,,Some rows count branches.,FALSE
+bark,colour,73,10,8,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Kochummen_2000; Ng_2002; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Sapindaceae,chocolate-brown mottled,Ashton_2004,139,existing,,bark_colour,,,,,,FALSE
+inflorescences,count,72,12,10,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,1- to many-flowered,Turner_2014,108,existing,,flowers_per_inflorescence,,,,,Some rows count branches.,FALSE
+leaf blade,venation,70,6,6,Ashton_2004; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_1995; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Moraceae; Symplocaceae,main lateral veins distinctly raised below,Ashton_2004,71,ignore,,,,,,,Same as leaves | venation.,FALSE
 stalk,size,70,2,2,DeWilde_2018; Kochummen_1995,Burseraceae; Myristicaceae,stalk 15--20 mm long,DeWilde_2018,133,,,,,,,,,FALSE
-leaf blade,venation,69,5,5,Ashton_2004; Kochummen_2000; Nooteboom_2010; Prance_1995; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Moraceae; Symplocaceae,main lateral veins distinctly raised below,Ashton_2004,71,ignore,,,,,,,Same as leaves | venation.,FALSE
-female inflorescences,count,68,4,4,Beentje_2023; DeWilde_2018; Kochummen_2000; Soepadmo_2000,Fagaceae; Moraceae; Myristicaceae; Pandanaceae,2(--3) times branched,DeWilde_2018,161,ignore,,,,,,,Branching order of the inflorescence.,FALSE
 midrib,indumentum,68,9,8,Adema_1996; Ashton_2004; DeWilde_2018; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,midrib above and venation below sparsely pubescent with persistent pale greyish brown bristle-like hairs,Ashton_2004,102,existing,,leaf_hairs_adult_leaves,,,,,Hairs on the midrib only; decide whether they count as leaf hairs.,FALSE
 peduncle,size,68,3,2,DeWilde_2018; Hou_2000; Turner_2014,Annonaceae; Myristicaceae,peduncle 0.5--6 cm long,DeWilde_2018,133,existing,,inflorescence_peduncle_length,,,,,,FALSE
 syconia,size,68,1,1,Kochummen_2000,Moraceae,1--1.5 cm across,Kochummen_2000,257,ignore,,,,,,,Ficus only; as syncarps.,FALSE
@@ -75,11 +78,10 @@ flowers apex,indumentum,66,1,1,Turner_2014,Annonaceae,sparsely covered with shor
 nuts,size,66,1,1,Ashton_2004,Dipterocarpaceae,c. 0.6 cm across,Ashton_2004,83,existing,,fruit_width,,,,,The dipterocarp nut is the fruit (Ashton_2004).,FALSE
 seeds,count,66,7,6,Adema_1996; Beentje_2023; Coode_2018; Hou_2000; Jones_1995; Nooteboom_2010; Turner_2014,Annonaceae; Elaeocarpaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,Seeds 2 or more in each monocarp,Turner_2014,18,existing,,seeds_per_fruit,,,,,Some counts are per carpel.,FALSE
 leaf midrib,venation,64,3,3,Ashton_2004; Beentje_2023; Turner_2014,Annonaceae; Dipterocarpaceae; Pandanaceae,midrib and lateral veins furrowed or flush above,Turner_2014,136,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,,FALSE
-male inflorescences,count,64,4,4,Beentje_2023; DeWilde_2018; Kochummen_2000; NorEzzawanis_2010_2,Casuarinaceae; Moraceae; Myristicaceae; Pandanaceae,male inflorescences 3--4 times branched,DeWilde_2018,151,ignore,,,,,,,Branching order of the inflorescence.,FALSE
+petiole,colour,64,8,8,Adema_1996; Ashton_2004; DeWilde_2018; Kiew_2015; Kochummen_2000; Ng_2002; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Nymphaeaceae; Sapindaceae,drying black,Ashton_2004,79,ignore,,,,,,,Mostly dried-specimen colour.,FALSE
 male flower pedicel,size,63,1,1,DeWilde_2018,Myristicaceae,pedicel 1.5--2.5 mm long,DeWilde_2018,133,existing,,pedicel_length,,,,,Sex-specific; check how to record.,FALSE
 male flower bud,shape,62,1,1,DeWilde_2018,Myristicaceae,ellipsoid,DeWilde_2018,131,ignore,,,,,,,Too fine-grained.,FALSE
 outer petals,indumentum,62,1,1,Turner_2014,Annonaceae,densely adpressed brown hairy outside,Turner_2014,12,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,FALSE
-petiole,colour,62,7,7,Adema_1996; Ashton_2004; DeWilde_2018; Kiew_2015; Kochummen_2000; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae; Nymphaeaceae; Sapindaceae,drying black,Ashton_2004,79,ignore,,,,,,,Mostly dried-specimen colour.,FALSE
 inner petals,indumentum,61,1,1,Turner_2014,Annonaceae,generally hairy (short-tomentose to densely villose) except for the grooved and warty (verrucose) lower part inside,Turner_2014,80,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,FALSE
 petals,colour,60,4,4,Adema_1996; Ashton_2004; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Sapindaceae,cream generally with a pink median stripe,Ashton_2004,85,existing,,flower_colour,,,,,,FALSE
 petals,size,60,7,5,Adema_1996; Coode_2018; Hou_2000; Kiew_2015; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Elaeocarpaceae; Nymphaeaceae; Sapindaceae,"petals obovate, clawed or at least narrowed in lower third, 5--6 mm long, 2.5--3 mm wide at widest point of limb, rounded at apex, with 23--29 linear apical divisions 2--3 mm long, unequal and grou...",Coode_2018,52,existing,,flower_petal_length,,,,,,FALSE
@@ -88,11 +90,11 @@ cupules wall,texture,59,1,1,Soepadmo_2000,Fagaceae,wall woody,Soepadmo_2000,37,i
 dots,glands,59,1,1,DeWilde_2018,Myristicaceae,dots absent,DeWilde_2018,131,ignore,,,,,,,Too family-specific.,FALSE
 sepals,count,59,5,5,Adema_1996; Ashton_2004; Jones_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Rutaceae; Sapindaceae,sepals (2--)3(--4),Turner_2014,1,propose,easy,flower_perianth_parts_count,flower_sepal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.,FALSE
 male flower lobes,size,58,1,1,DeWilde_2018,Myristicaceae,lobes 0.2--0.3 mm thick,DeWilde_2018,152,ignore,,,,,,,Myristicaceae perianth lobe thickness.,FALSE
+male flowers,count,58,4,4,Kiew_2010; Kochummen_2000; Ng_2002; Soepadmo_2000,Balanophoraceae; Ebenaceae; Fagaceae; Moraceae,Male flowers solitary or in dichasial clusters of 3--7(--30) along the rachis,Soepadmo_2000,1,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,FALSE
 flowers,indumentum,57,8,6,Adema_1996; DeWilde_2018; Hou_2000; Kochummen_1995; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Myristicaceae; Sapindaceae; Symplocaceae,Flowers hairy,Kochummen_1995,52,ignore,,,,,,,Organ too vague; organ-specific hair traits are requested instead.,FALSE
 leaf blade,indumentum,57,6,5,Ashton_2004; DeWilde_2018; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae; Myristicaceae; Symplocaceae,lamina glabrous beneath or rarely finely appressed hairy when young,Nooteboom_2010,225,existing,,leaf_hairs_adult_leaves,,,,,,FALSE
 male flower androphore,size,57,1,1,DeWilde_2018,Myristicaceae,androphore 0.3--0.4 mm long,DeWilde_2018,133,ignore,,,,,,,Myristicaceae only.,FALSE
 midrib,surface,57,1,1,Kochummen_1995,Burseraceae,midrib flattened above,Kochummen_1995,50,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,Raised / flat / sunken above.,FALSE
-male flowers,count,56,3,3,Kiew_2010; Kochummen_2000; Soepadmo_2000,Balanophoraceae; Fagaceae; Moraceae,Male flowers solitary or in dichasial clusters of 3--7(--30) along the rachis,Soepadmo_2000,1,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,FALSE
 calyx,indumentum,55,6,5,Adema_1996; Hou_2000; Jones_1995; Kochummen_1995; Nooteboom_2010; Prance_1995,Burseraceae; Chrysobalanaceae; Rutaceae; Sapindaceae; Symplocaceae,calyx appressed pubescent,Nooteboom_2010,225,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,,FALSE
 connective,indumentum,55,3,2,Ashton_2004; Hou_2000; Turner_2014,Annonaceae; Dipterocarpaceae,glabrous or minutely tuberculate,Ashton_2004,139,ignore,,,,,,,Too fine-grained.,FALSE
 lamina parts,shape,54,1,1,Kochummen_1995,Burseraceae,apex pointed,Kochummen_1995,51,existing,,leaf_apex_shape,,,,,Also leaf_base_shape.,FALSE
@@ -101,13 +103,14 @@ fruit wall,texture,53,2,2,Adema_1996; Jones_1995,Rutaceae; Sapindaceae,fruit wal
 leaf lower surface,indumentum,52,2,2,DeWilde_2018; Prance_2012,Chrysobalanaceae; Myristicaceae,lower surface early glabrescent,DeWilde_2018,133,,,,,,,,,FALSE
 carpels,indumentum,51,2,2,Jones_1995; Turner_2014,Annonaceae; Rutaceae,hairy,Turner_2014,121,,,,,,,,,FALSE
 female flower ovary,size,51,1,1,DeWilde_2018,Myristicaceae,c. 1 mm diameter,DeWilde_2018,140,,,,,,,,,FALSE
-fruit stalk,size,51,2,2,Adema_1996; Coode_2018,Elaeocarpaceae; Sapindaceae,stalk 9--14 mm long,Coode_2018,52,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,,FALSE
 stamens,fusion,51,6,5,CampbellGasis_1996; Hou_2000; Kiew_2010; Kiew_2015; Kochummen_1995; Nooteboom_2010,Balanophoraceae; Burseraceae; Nymphaeaceae; Scyphostegiaceae; Symplocaceae,joined in a long monadelphous tube in subgen. Cordyloblaste,Nooteboom_2010,220,,,,,,,,,FALSE
 female flower ovary,shape,50,1,1,DeWilde_2018,Myristicaceae,ovary ovoid,DeWilde_2018,132,,,,,,,,,FALSE
 female flower pedicel,size,50,1,1,DeWilde_2018,Myristicaceae,pedicel c. 1 mm long,DeWilde_2018,138,,,,,,,,,FALSE
+fruits,texture,50,6,4,Ashton_2004; Hou_2000; Kochummen_2000; Ng_2002; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Moraceae,pericarp fibrous or fleshy,Ng_2002,30,,,,,,,,,FALSE
 fruits scar,size,50,1,1,Soepadmo_2000,Fagaceae,0.8--1.3 cm diameter,Soepadmo_2000,37,ignore,,,,,,,Fagaceae only.,FALSE
 style,count,50,6,5,Adema_1996; Ashton_2004; Jones_1995; Nooteboom_2010; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Rutaceae; Sapindaceae; Symplocaceae,to 3x the length of ovary,Ashton_2004,127,,,,,,,,,FALSE
 lateral veins,size,49,2,2,Adema_1996; DeWilde_2018,Myristicaceae; Sapindaceae,lateral veins 0.5--2 cm apart,Adema_1996,273,ignore,,,,,,,Vein spacing; rarely given.,FALSE
+male inflorescences,size,49,4,4,Beentje_2023; DeWilde_2018; Kochummen_2000; Ng_2002,Ebenaceae; Moraceae; Myristicaceae; Pandanaceae,to 6 cm wide,DeWilde_2018,138,,,,,,,,,FALSE
 mesocarp,texture,49,4,3,Beentje_2023; Nooteboom_2010; Prance_1995; Prance_2012,Chrysobalanaceae; Pandanaceae; Symplocaceae,mesocarp fibrous with spongy pith,Beentje_2023,117,propose,hard,,fruit_mesocarp_texture,categorical,draft,,,FALSE
 ovary,size,49,5,4,Adema_1996; CampbellGasis_1996; Hou_2000; Jones_1995; Soepadmo_2000,Fagaceae; Rutaceae; Sapindaceae; Scyphostegiaceae,ovary c. 3 mm long,Hou_2000,133,,,,,,,,,FALSE
 cupules,count,47,1,1,Soepadmo_2000,Fagaceae,at maturity indehiscent or splitting into 2--8 (or more) equal or unequal segments,Soepadmo_2000,2,ignore,,,,,,,Fagaceae only.,FALSE
@@ -115,50 +118,50 @@ inflorescence,arrangement,47,2,2,Coode_2018; Kiew_2010,Balanophoraceae; Elaeocar
 monocarps,indumentum,47,1,1,Turner_2014,Annonaceae,covered with very short brown or golden brown hairs,Turner_2014,13,,,,,,,,,FALSE
 indumentum,persistence,46,1,1,Ashton_2004,Dipterocarpaceae,Young parts caducous,Ashton_2004,348,,,,,,,,,FALSE
 anthers,indumentum,45,5,3,Adema_1996; Ashton_2004; Hou_2000; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Sapindaceae,anthers pilose or glabrous,Adema_1996,276,,,,,,,,,FALSE
-male inflorescences,size,44,3,3,Beentje_2023; DeWilde_2018; Kochummen_2000,Moraceae; Myristicaceae; Pandanaceae,to 6 cm wide,DeWilde_2018,138,,,,,,,,,FALSE
-fruit calyx,texture,43,1,1,Ashton_2004,Dipterocarpaceae,thinly chartaceous,Ashton_2004,348,,,,,,,,,FALSE
+habit,size,43,11,10,Adema_1996; Ashton_2004; Beentje_2023; Coode_2018; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_2000; Ng_2002; Prance_2012; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Ebenaceae; Elaeocarpaceae; Moraceae; Myristicaceae; Pandanaceae; Sapindaceae,with tall columnar bole and prominent buttresses to 3.5 m tall,Ashton_2004,98,,,,,,,,,FALSE
 nuts,indumentum,43,1,1,Ashton_2004,Dipterocarpaceae,generally glabrous,Ashton_2004,139,,,,,,,,,FALSE
 receptacle,indumentum,43,2,1,Prance_1995; Prance_2012,Chrysobalanaceae,hairy inside throughout,Prance_2012,15,ignore,,,,,,,Too family-specific.,FALSE
 tepals,indumentum,43,1,1,Kochummen_2000,Moraceae,minutely hairy,Kochummen_2000,191,,,,,,,,,FALSE
-habit,size,42,10,9,Adema_1996; Ashton_2004; Beentje_2023; Coode_2018; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_2000; Prance_2012; Turner_2014,Annonaceae; Burseraceae; Chrysobalanaceae; Dipterocarpaceae; Elaeocarpaceae; Moraceae; Myristicaceae; Pandanaceae; Sapindaceae,with tall columnar bole and prominent buttresses to 3.5 m tall,Ashton_2004,98,,,,,,,,,FALSE
 inflorescence,count,42,1,1,Coode_2018,Elaeocarpaceae,"Racemes borne among current leaves or just behind them, 6--7 cm long, axis 0.9--1.2 mm thick at halfway and glabrous or variously more-or-less adpressed-hairy, 12--15-flowered",Coode_2018,52,,,,,,,,,FALSE
 endocarp,texture,41,3,2,Beentje_2023; Prance_1995; Prance_2012,Chrysobalanaceae; Pandanaceae,fibrous or bony,Prance_1995,155,propose,hard,,fruit_endocarp_texture,categorical,draft,,,FALSE
 inner bark,texture,41,3,2,Ashton_2004; Hou_2000; Prance_1995,Chrysobalanaceae; Dipterocarpaceae,inner bark prominently tangentially laminated,Ashton_2004,71,,,,,,,,,FALSE
 female flower stigma,count,40,1,1,DeWilde_2018,Myristicaceae,2‑lobed,DeWilde_2018,132,,,,,,,,,FALSE
+female inflorescences,size,40,4,4,Beentje_2023; DeWilde_2018; Ng_2002; Soepadmo_2000,Ebenaceae; Fagaceae; Myristicaceae; Pandanaceae,2 cm wide,DeWilde_2018,140,,,,,,,,,FALSE
 inflorescences,colour,40,9,8,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae; Symplocaceae,usually few-flowered,Adema_1996,295,,,,,,,,,FALSE
 lamina,texture,40,2,2,Coode_2018; Lim_2010,Araucariaceae; Elaeocarpaceae,"lamina coriaceous, ovate to elliptic, 2--2.8 times as long as wide, 8--19 x 3--9 cm, base narrowly cuneate to broadly cuneate, margin entire to more-or-less entire, apex narrowly acute to acute, ti...",Coode_2018,52,propose,medium,,leaf_texture,categorical,draft,,,FALSE
 leaf upper surface,colour,40,1,1,DeWilde_2018,Myristicaceae,upper surface dark brown,DeWilde_2018,133,,,,,,,,,FALSE
 buttresses,size,39,7,5,Ashton_2004; Hou_2000; Kochummen_2000; NorEzzawanis_2010_2; Prance_2012; Pungga_1996; Soepadmo_2000,Casuarinaceae; Chrysobalanaceae; Dipterocarpaceae; Fagaceae; Moraceae,to 4 m tall and continuing as ribs up bole to 10 m,Ashton_2004,73,propose,easy,plant_height,buttress_height,numeric (m),draft,,Buttress height (#171).,FALSE
 leaf lower surface,colour,39,1,1,DeWilde_2018,Myristicaceae,lower surface grey-brown,DeWilde_2018,138,,,,,,,,,FALSE
+leaf midrib,indumentum,39,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,prominent and with fine brown tomentum beneath,Turner_2014,27,,,,,,,,,FALSE
 sepals,persistence,39,3,3,Ashton_2004; Coode_2018; Turner_2014,Annonaceae; Dipterocarpaceae; Elaeocarpaceae,"sepals persistent after petals and stamens, 5--6 mm long, glabrous to sparsely hairy outside, glabrous inside, verrucose outside at anthesis",Coode_2018,52,,,,,,,,,FALSE
 syconia bracts,count,39,1,1,Kochummen_2000,Moraceae,basal bracts 3,Kochummen_2000,257,,,,,,,,,FALSE
 syconia peduncle,size,39,1,1,Kochummen_2000,Moraceae,peduncle up to 0.8 cm long,Kochummen_2000,257,,,,,,,,,FALSE
 syconia bracts,size,38,1,1,Kochummen_2000,Moraceae,1--1.5 mm long,Kochummen_2000,257,,,,,,,,,FALSE
-female inflorescences,size,37,3,3,Beentje_2023; DeWilde_2018; Soepadmo_2000,Fagaceae; Myristicaceae; Pandanaceae,2 cm wide,DeWilde_2018,140,,,,,,,,,FALSE
 leaf margin,size,37,1,1,Beentje_2023,Pandanaceae,margin from above base with ascending prickles 1.6--2 mm long and 2--5 mm apart,Beentje_2023,131,,,,,,,,,FALSE
 male flower bracteole,persistence,37,1,1,DeWilde_2018,Myristicaceae,bracteole caducous,DeWilde_2018,192,,,,,,,,,FALSE
 syncarps,colour,37,2,2,Beentje_2023; Kochummen_2000,Moraceae; Pandanaceae,almost black,Beentje_2023,135,,,,,,,,,FALSE
 flowers,size,36,7,6,Adema_1996; Ashton_2004; DeWilde_2018; Hou_2000; Jones_1995; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Myristicaceae; Rutaceae; Sapindaceae; Symplocaceae,sessile to subsessile (pedicel to 8 mm long),Turner_2014,184,,,,,,,,,FALSE
+fruits,colour,36,8,7,Adema_1996; DeWilde_2018; Hou_2000; Kochummen_2000; Ng_2002; Nooteboom_2010; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae; Sapindaceae; Symplocaceae,drying black,Ng_2002,45,,,,,,,,,FALSE
 hypanthium,indumentum,36,2,1,Hou_2000; Nooteboom_2010,Symplocaceae,tomentose to pubescent,Nooteboom_2010,225,,,,,,,,,FALSE
 petals,texture,36,5,3,Adema_1996; Hou_2000; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Sapindaceae,petals fleshy,Turner_2014,18,,,,,,,,,FALSE
 stems,size,36,1,1,Beentje_2023,Pandanaceae,Trunk to 14--45 cm diameter,Beentje_2023,134,existing,,stem_diameter,,,,,Trunk diameter may fit plant_diameter_breast_height.,FALSE
 calyx,size,35,4,3,Adema_1996; Hou_2000; Jones_1995; Nooteboom_2010,Rutaceae; Sapindaceae; Symplocaceae,1--2.5 mm long,Nooteboom_2010,225,,,,,,,,,FALSE
 male flower anther locules,count,35,1,1,DeWilde_2018,Myristicaceae,anther locules 12--20,DeWilde_2018,151,propose,easy,flower_fertile_stamens_count,flower_anther_locule_count,numeric ({count}),draft,,Myristicaceae anther locules (DeWilde_2018 q3; #177).,FALSE
 edge,count,34,1,1,Soepadmo_2000,Fagaceae,set in 5--6 regular lines,Soepadmo_2000,37,ignore,,,,,,,Fagaceae cupule scales.,FALSE
+female flowers,count,34,4,4,Kochummen_2000; Ng_2002; NorEzzawanis_2010_2; Soepadmo_2000,Casuarinaceae; Ebenaceae; Fagaceae; Moraceae,solitary or in dichasial clusters of 3--15 along the rachis,Soepadmo_2000,1,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,FALSE
 lamina,indumentum,34,3,3,Ashton_2004; Kiew_2015; Turner_2014,Annonaceae; Dipterocarpaceae; Nymphaeaceae,blade margin setose,Ashton_2004,121,,,,,,,,,FALSE
 leaf bud,size,34,1,1,DeWilde_2018,Myristicaceae,with densebrown hairs 0.1--0.2 mm long or less,DeWilde_2018,133,,,,,,,,,FALSE
 leaf lower surface,size,34,1,1,DeWilde_2018,Myristicaceae,0.5--1 mm long,DeWilde_2018,138,,,,,,,,,FALSE
+seeds,colour,34,5,5,Adema_1996; Beentje_2023; Jones_1995; Ng_2002; Turner_2014,Annonaceae; Ebenaceae; Pandanaceae; Rutaceae; Sapindaceae,drying brown,Turner_2014,22,,,,,,,,,FALSE
 domatia,presence,33,1,1,Coode_2018,Elaeocarpaceae,without domatia,Coode_2018,52,propose,easy,,leaf_domatia,categorical (absent / present),draft,,,FALSE
-female flowers,count,33,3,3,Kochummen_2000; NorEzzawanis_2010_2; Soepadmo_2000,Casuarinaceae; Fagaceae; Moraceae,solitary or in dichasial clusters of 3--15 along the rachis,Soepadmo_2000,1,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,FALSE
+leaf blade,colour,33,5,5,Ashton_2004; DeWilde_2018; Ng_2002; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae; Myristicaceae; Symplocaceae,in many species drying yellowish green,Nooteboom_2010,219,,,,,,,,,FALSE
 leaf pleats,armature,33,1,1,Beentje_2023,Pandanaceae,"apical pleats with a few remote toothlets (in both sexes, unlike what Stone reports!)",Beentje_2023,132,ignore,,,,,,,Pandanaceae only.,FALSE
 perianth,size,33,2,2,DeWilde_2018; Soepadmo_2000,Fagaceae; Myristicaceae,c. 1.5 mm across,Soepadmo_2000,10,,,,,,,,,FALSE
 petiole,glands,33,3,2,Nooteboom_2010; Prance_1995; Prance_2012,Chrysobalanaceae; Symplocaceae,petioles eglandular,Prance_1995,157,,,,,,,,,FALSE
-seeds,colour,33,4,4,Adema_1996; Beentje_2023; Jones_1995; Turner_2014,Annonaceae; Pandanaceae; Rutaceae; Sapindaceae,drying brown,Turner_2014,22,,,,,,,,,FALSE
 syconia,indumentum,33,1,1,Kochummen_2000,Moraceae,densely to sparsely whitish hairy,Kochummen_2000,257,,,,,,,,,FALSE
 veins,count,33,3,3,Berhaman_1995; Coode_2018; Lim_2010,Araucariaceae; Bignoniaceae; Elaeocarpaceae,lateral veins 5--7 on either side of the midrib less prominent (sometimes not easy to tell lateral veins from lesser),Coode_2018,54,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,,FALSE
 female flower ovary,indumentum,32,1,1,DeWilde_2018,Myristicaceae,glabrous,DeWilde_2018,132,,,,,,,,,FALSE
 interarching veins,venation,32,1,1,DeWilde_2018,Myristicaceae,interarching veins at the margins,DeWilde_2018,127,,,,,,,,,FALSE
-leaf blade,colour,32,4,4,Ashton_2004; DeWilde_2018; Nooteboom_2010; Turner_2014,Annonaceae; Dipterocarpaceae; Myristicaceae; Symplocaceae,in many species drying yellowish green,Nooteboom_2010,219,,,,,,,,,FALSE
 male flower anthers,size,32,1,1,DeWilde_2018,Myristicaceae,0.2--0.3 mm long,DeWilde_2018,138,,,,,,,,,FALSE
 petals,persistence,32,4,3,Ashton_2004; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Dipterocarpaceae,not persistent in fruit,Turner_2014,11,,,,,,,,,FALSE
 syncarps,count,32,2,2,Beentje_2023; Kochummen_2000,Moraceae; Pandanaceae,with about 800 drupes,Beentje_2023,132,,,,,,,,,FALSE
@@ -194,6 +197,7 @@ leaflet lateral veins,count,26,1,0,Hou_2000,,usually more than 20 per side,Hou_2
 ovules,count,26,4,4,Adema_1996; Ashton_2004; Kochummen_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Moraceae; Sapindaceae,ovules 1 or 2 per locule,Adema_1996,263,,,,,,,,,FALSE
 short shoot,size,26,1,1,DeWilde_2018,Myristicaceae,to 10 mm long,DeWilde_2018,192,,,,,,,,,FALSE
 bracts,count,25,4,3,Adema_1996; DeWilde_2018; Hou_2000; Turner_2014,Annonaceae; Myristicaceae; Sapindaceae,bracts 1--3,Turner_2014,26,,,,,,,,,FALSE
+leaves,size,25,7,7,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000; Ng_2002,Dipterocarpaceae; Ebenaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae,to 136 x 2.1 cm in rosette stage,Beentje_2023,142,,,,,,,,,FALSE
 male inflorescence spikes,size,25,1,1,Beentje_2023,Pandanaceae,spikes to 11 x 2 cm,Beentje_2023,131,,,,,,,,,FALSE
 ovary,count,25,6,5,Adema_1996; Hou_2000; Jones_1995; Kochummen_2000; Nooteboom_2010; Prance_2012,Chrysobalanaceae; Moraceae; Rutaceae; Sapindaceae; Symplocaceae,ovary deeply 2(--3)-lobed,Adema_1996,273,,,,,,,,,FALSE
 petal blade,size,25,1,1,Adema_1996,Sapindaceae,claw 0.1--0.4 mm long,Adema_1996,277,,,,,,,,,FALSE
@@ -202,11 +206,8 @@ styles,count,25,3,3,Beentje_2023; Kochummen_2000; Soepadmo_2000,Fagaceae; Morace
 syncarps peduncle,size,25,1,1,Kochummen_2000,Moraceae,peduncle 6--13 cm long,Kochummen_2000,192,,,,,,,,,FALSE
 axillary leaves,arrangement,24,1,0,Wong_2010,,overlapping branches slightly,Wong_2010,55,,,,,,,,,FALSE
 axis,indumentum,24,1,1,Nooteboom_2010,Symplocaceae,pubescent or tomentose,Nooteboom_2010,225,,,,,,,,,FALSE
-fruits,colour,24,7,6,Adema_1996; DeWilde_2018; Hou_2000; Kochummen_2000; Nooteboom_2010; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Fagaceae; Moraceae; Myristicaceae; Sapindaceae; Symplocaceae,with rusty brown or reddish-yellow,DeWilde_2018,138,,,,,,,,,FALSE
-fruits,texture,24,5,3,Ashton_2004; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012,Chrysobalanaceae; Dipterocarpaceae; Moraceae,hard,Hou_2000,159,,,,,,,,,FALSE
 inner petals,size,24,1,1,Turner_2014,Annonaceae,inner petals c. 1 mm wide,Turner_2014,37,,,,,,,,,FALSE
 lateral leaves,presence,24,1,0,Wong_2010,,exauriculate,Wong_2010,55,,,,,,,,,FALSE
-leaves,size,24,6,6,Adema_1996; Ashton_2004; Beentje_2023; DeWilde_2018; Jones_1995; Kochummen_2000,Dipterocarpaceae; Moraceae; Myristicaceae; Pandanaceae; Rutaceae; Sapindaceae,to 136 x 2.1 cm in rosette stage,Beentje_2023,142,,,,,,,,,FALSE
 male flower androecium,shape,24,1,1,DeWilde_2018,Myristicaceae,synandriumellipsoid,DeWilde_2018,137,,,,,,,,,FALSE
 seeds,indumentum,24,4,3,Adema_1996; Hou_2000; Jones_1995; Turner_2014,Annonaceae; Rutaceae; Sapindaceae,often hairy,Turner_2014,42,,,,,,,,,FALSE
 sepals,texture,24,4,4,Adema_1996; Jones_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Rutaceae; Sapindaceae,sepals chartaceous,Turner_2014,31,,,,,,,,,FALSE
@@ -215,7 +216,6 @@ appendages,indumentum,23,2,2,Adema_1996; Soepadmo_2000,Fagaceae; Sapindaceae,gla
 blade,texture,23,2,2,Jones_1995; Kochummen_1995,Burseraceae; Rutaceae,thickly leathery,Kochummen_1995,56,,,,,,,,,FALSE
 female flower lobes,size,23,1,1,DeWilde_2018,Myristicaceae,lobes 0.6--1 mm thick,DeWilde_2018,154,,,,,,,,,FALSE
 leaf midrib,armature,23,1,1,Beentje_2023,Pandanaceae,midrib unarmed until well above mid-leaf,Beentje_2023,132,,,,,,,,,FALSE
-leaf midrib,indumentum,23,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,prominent and with fine brown tomentum beneath,Turner_2014,27,,,,,,,,,FALSE
 leaf veins,venation,23,1,1,Beentje_2023,Pandanaceae,not tessellate,Beentje_2023,131,,,,,,,,,FALSE
 lobes,size,23,4,4,Adema_1996; DeWilde_2018; Nooteboom_2010; Soepadmo_2000,Fagaceae; Myristicaceae; Sapindaceae; Symplocaceae,0.9--1.0 x 0.75--0.9 cm,Adema_1996,273,,,,,,,,,FALSE
 monocarps apex,indumentum,23,1,1,Turner_2014,Annonaceae,glabrous or sometimes with very short brown hairs (visible under magnification),Turner_2014,12,,,,,,,,,FALSE
@@ -242,6 +242,7 @@ leaflets,count,19,3,2,Berhaman_1995; Hou_2000; Jones_1995,Bignoniaceae; Rutaceae
 mesocarp,size,19,2,2,Beentje_2023; Prance_1995,Chrysobalanaceae; Pandanaceae,mesocarp cavity 2 mm long,Beentje_2023,131,,,,,,,,,FALSE
 petal scales,indumentum,19,1,1,Adema_1996,Sapindaceae,sometimes only represented by a hairy rim or a pair of small auricles,Adema_1996,309,,,,,,,,,FALSE
 apex,size,18,3,3,Adema_1996; Beentje_2023; DeWilde_2018,Myristicaceae; Pandanaceae; Sapindaceae,apex subacute or bluntly 2--3 mm beaked,DeWilde_2018,133,,,,,,,,,FALSE
+female inflorescences,indumentum,18,4,4,DeWilde_2018; Kochummen_2000; Ng_2002; Soepadmo_2000,Ebenaceae; Fagaceae; Moraceae; Myristicaceae,densely hairy,Soepadmo_2000,99,,,,,,,,,FALSE
 fruiting pedicels,indumentum,18,1,1,Turner_2014,Annonaceae,glabrous,Turner_2014,75,,,,,,,,,FALSE
 inflorescences peduncle,size,18,1,1,Kochummen_2000,Moraceae,peduncle 5--6.5 cm long,Kochummen_2000,191,,,,,,,,,FALSE
 leaf buds,indumentum,18,1,1,Ashton_2004,Dipterocarpaceae,buff-pubescent but occasionally glabrous and drying black,Ashton_2004,92,,,,,,,,,FALSE
@@ -254,7 +255,7 @@ terminal buds,indumentum,18,1,1,Nooteboom_2010,Symplocaceae,terminal buds finely
 calyx,count,17,5,4,Adema_1996; Hou_2000; Jones_1995; Nooteboom_2010; Prance_1995,Chrysobalanaceae; Rutaceae; Sapindaceae; Symplocaceae,calyx-lobes 5,Prance_1995,155,,,,,,,,,FALSE
 cupules wall,indumentum,17,1,1,Soepadmo_2000,Fagaceae,densely hairy,Soepadmo_2000,39,,,,,,,,,FALSE
 cymules,count,17,1,1,Adema_1996,Sapindaceae,cymules 1–few-flowered,Adema_1996,281,,,,,,,,,FALSE
-female inflorescences,indumentum,17,3,3,DeWilde_2018; Kochummen_2000; Soepadmo_2000,Fagaceae; Moraceae; Myristicaceae,densely hairy,Soepadmo_2000,99,,,,,,,,,FALSE
+fruit calyx,venation,17,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,unveined,Ng_2002,47,,,,,,,,,FALSE
 lamellae,count,17,1,1,Soepadmo_2000,Fagaceae,set in 6--10 regular lines,Soepadmo_2000,66,,,,,,,,,FALSE
 male inflorescences,colour,17,3,3,Beentje_2023; Kochummen_2000; Soepadmo_2000,Fagaceae; Moraceae; Pandanaceae,pollen white,Beentje_2023,145,,,,,,,,,FALSE
 pedicel,indumentum,17,2,1,DeWilde_2018; Hou_2000,Myristicaceae,puberulous,Hou_2000,133,,,,,,,,,FALSE
@@ -299,6 +300,7 @@ anthers,glands,13,1,1,Jones_1995,Rutaceae,often gland-tipped,Jones_1995,351,,,,,
 cupules base,indumentum,13,1,1,Soepadmo_2000,Fagaceae,pubescent on both surfaces,Soepadmo_2000,100,,,,,,,,,FALSE
 inner petals,colour,13,1,1,Turner_2014,Annonaceae,sometimes marked with or entirely red,Turner_2014,92,,,,,,,,,FALSE
 leaf blade,size,13,5,5,Ashton_2004; DeWilde_2018; Kochummen_2000; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae,at c. 2 mm from margin,Ashton_2004,83,,,,,,,,,FALSE
+leaf midrib,colour,13,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,not drying black,Ashton_2004,153,,,,,,,,,FALSE
 leaf pleats,venation,13,1,1,Beentje_2023,Pandanaceae,2-pleated,Beentje_2023,132,,,,,,,,,FALSE
 leaflets,colour,13,2,2,Adema_1996; Jones_1995,Rutaceae; Sapindaceae,white,Adema_1996,295,,,,,,,,,FALSE
 peduncle,count,13,1,1,DeWilde_2018,Myristicaceae,the flowers in loose clusters of 3--6,DeWilde_2018,151,,,,,,,,,FALSE
@@ -306,6 +308,7 @@ petiole,persistence,13,1,1,Ashton_2004,Dipterocarpaceae,persistently hispid on t
 petiole and rachis,indumentum,13,2,1,Adema_1996; Hou_2000,Sapindaceae,petiole and rachis densely hairy,Adema_1996,284,,,,,,,,,FALSE
 pistillode,indumentum,13,2,2,Adema_1996; Soepadmo_2000,Fagaceae; Sapindaceae,if present densely hairy,Soepadmo_2000,1,,,,,,,,,FALSE
 seeds,size,13,5,4,Adema_1996; Beentje_2023; DeWilde_2018; Hou_2000; Turner_2014,Annonaceae; Myristicaceae; Pandanaceae; Sapindaceae,walls c. 0.3 mm thick,Beentje_2023,131,,,,,,,,,FALSE
+seeds,texture,13,6,6,Adema_1996; Beentje_2023; Jones_1995; Kochummen_2000; Ng_2002; Turner_2014,Annonaceae; Ebenaceae; Moraceae; Pandanaceae; Rutaceae; Sapindaceae,testa membranous,Beentje_2023,117,,,,,,,,,FALSE
 stamens,colour,13,8,6,Beentje_2023; Hou_2000; Kiew_2015; Kochummen_2000; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014,Annonaceae; Chrysobalanaceae; Moraceae; Nymphaeaceae; Pandanaceae; Symplocaceae,chocolate brown,Nooteboom_2010,232,,,,,,,,,FALSE
 stigmas,colour,13,1,1,Beentje_2023,Pandanaceae,stigmatic groove brown,Beentje_2023,138,,,,,,,,,FALSE
 stipules,colour,13,2,2,Ashton_2004; Kochummen_2000,Dipterocarpaceae; Moraceae,Stipules paired,Kochummen_2000,326,,,,,,,,,FALSE
@@ -322,7 +325,6 @@ male inflorescence spikes,count,12,1,1,Beentje_2023,Pandanaceae,spikes 4--5,Been
 median leaves,size,12,1,0,Wong_2010,,with arista often 1/2 to 2/3 lamina length,Wong_2010,55,,,,,,,,,FALSE
 pinnules,division,12,1,1,Jaman_2020,Cyatheaceae,"pinnules sessile, rather easily detached when dry",Jaman_2020,81,,,,,,,,,FALSE
 receptacle,size,12,1,1,Prance_1995,Chrysobalanaceae,Flowers with receptacles 5--7 mm long,Prance_1995,158,,,,,,,,,FALSE
-seeds,texture,12,5,5,Adema_1996; Beentje_2023; Jones_1995; Kochummen_2000; Turner_2014,Annonaceae; Moraceae; Pandanaceae; Rutaceae; Sapindaceae,testa membranous,Beentje_2023,117,,,,,,,,,FALSE
 base,indumentum,11,3,3,Adema_1996; DeWilde_2018; Jones_1995,Myristicaceae; Rutaceae; Sapindaceae,glabrous,DeWilde_2018,133,,,,,,,,,FALSE
 bole,size,11,3,3,Adema_1996; DeWilde_2018; Jones_1995,Myristicaceae; Rutaceae; Sapindaceae,bole to 23 m tall,Jones_1995,358,,,,,,,,,FALSE
 bracteoles,indumentum,11,1,1,Ashton_2004,Dipterocarpaceae,stipule and petiole densely persistently yellowish buff-puberulent,Ashton_2004,226,,,,,,,,,FALSE
@@ -330,7 +332,6 @@ cymules,colour,11,1,1,Adema_1996,Sapindaceae,cymules many-flowered,Adema_1996,27
 funiculus,size,11,1,1,Jones_1995,Rutaceae,funiculus 0.3--1.5 mm long.,Jones_1995,386,,,,,,,,,FALSE
 lamina,size,11,2,2,Kiew_2015; Turner_2014,Annonaceae; Nymphaeaceae,blades of petals 2--3.5 x 0.2 mm,Turner_2014,35,,,,,,,,,FALSE
 leaf base,size,11,2,2,Ashton_2004; Beentje_2023,Dipterocarpaceae; Pandanaceae,base to 5 cm,Beentje_2023,131,,,,,,,,,FALSE
-leaf midrib,colour,11,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,not drying black,Ashton_2004,153,,,,,,,,,FALSE
 lobes,indumentum,11,3,3,Adema_1996; Nooteboom_2010; Soepadmo_2000,Fagaceae; Sapindaceae; Symplocaceae,glabrous,Adema_1996,321,,,,,,,,,FALSE
 pericarp,texture,11,3,3,Ashton_2004; DeWilde_2018; Kochummen_1995,Burseraceae; Dipterocarpaceae; Myristicaceae,pericarp leathery,DeWilde_2018,127,,,,,,,,,FALSE
 petal scales,size,11,1,1,Adema_1996,Sapindaceae,scales 0.2--1.2 mm long,Adema_1996,277,,,,,,,,,FALSE
@@ -338,9 +339,12 @@ seeds,shape,11,1,1,Coode_2018,Elaeocarpaceae,Seeds endospermous,Coode_2018,33,,,
 cupules wall,size,10,1,1,Soepadmo_2000,Fagaceae,completely enclosing the acorn except for an apical opening c. 0.5 cm diameter,Soepadmo_2000,48,,,,,,,,,FALSE
 disc,colour,10,2,2,Adema_1996; Jones_1995,Rutaceae; Sapindaceae,purplish black when dry,Adema_1996,292,,,,,,,,,FALSE
 disc,count,10,3,3,Adema_1996; Jones_1995; Nooteboom_2010,Rutaceae; Sapindaceae; Symplocaceae,5-lobed,Adema_1996,284,,,,,,,,,FALSE
+female inflorescences and flowers,presence,10,1,1,Ng_2002,Ebenaceae,Female inflorescences and flowers unknown,Ng_2002,51,,,,,,,,,FALSE
 fruits,persistence,10,2,2,DeWilde_2018; Nooteboom_2010,Myristicaceae; Symplocaceae,often crowned by the persistent calyx lobes rarely the lobes caducous,Nooteboom_2010,220,,,,,,,,,FALSE
+habit,colour,10,5,5,Ashton_2004; Beentje_2023; DeWilde_2018; Kochummen_2000; Ng_2002,Dipterocarpaceae; Ebenaceae; Moraceae; Myristicaceae; Pandanaceae,with sea-green diffuse hemispherical crown,Ashton_2004,255,,,,,,,,,FALSE
 inflorescences,persistence,10,3,3,Ashton_2004; DeWilde_2018; Nooteboom_2010,Dipterocarpaceae; Myristicaceae; Symplocaceae,with small deltoid subpersistent bracts,Ashton_2004,167,,,,,,,,,FALSE
 leaf base,colour,10,2,2,Ashton_2004; Beentje_2023,Dipterocarpaceae; Pandanaceae,base amplexicaul and partly dark purple,Beentje_2023,142,,,,,,,,,FALSE
+leaf lateral veins,size,10,3,3,Ashton_2004; Ng_2002; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae,to 3 cm apart,Turner_2014,37,,,,,,,,,FALSE
 leaf upper surface,indumentum,10,1,1,DeWilde_2018,Myristicaceae,glabrous,DeWilde_2018,133,,,,,,,,,FALSE
 male inflorescences,indumentum,10,3,3,DeWilde_2018; Kochummen_2000; Soepadmo_2000,Fagaceae; Moraceae; Myristicaceae,densely woolly pubescent with golden-brown hairs,Soepadmo_2000,100,,,,,,,,,FALSE
 male inflorescences peduncle,size,10,1,1,Kochummen_2000,Moraceae,c. 1.5 x 0.1 cm,Kochummen_2000,185,,,,,,,,,FALSE
@@ -353,18 +357,18 @@ endocarp,count,9,3,2,Beentje_2023; Prance_1995; Prance_2012,Chrysobalanaceae; Pa
 epicarp,surface,9,1,1,Prance_1995,Chrysobalanaceae,not lenticellate,Prance_1995,165,,,,,,,,,FALSE
 flowers apex,size,9,1,1,Turner_2014,Annonaceae,to 2 mm long,Turner_2014,52,,,,,,,,,FALSE
 fruits,surface,9,1,1,Kochummen_1995,Burseraceae,strongly wrinkled,Kochummen_1995,56,,,,,,,,,FALSE
-habit,colour,9,4,4,Ashton_2004; Beentje_2023; DeWilde_2018; Kochummen_2000,Dipterocarpaceae; Moraceae; Myristicaceae; Pandanaceae,with sea-green diffuse hemispherical crown,Ashton_2004,255,,,,,,,,,FALSE
 leaf apex,colour,9,3,3,Beentje_2023; DeWilde_2018; Turner_2014,Annonaceae; Myristicaceae; Pandanaceae,olivaceous or brown,DeWilde_2018,140,,,,,,,,,FALSE
 leaf buds,colour,9,1,1,Ashton_2004,Dipterocarpaceae,occasionally drying black,Ashton_2004,98,,,,,,,,,FALSE
-leaf lateral veins,size,9,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,to 3 cm apart,Turner_2014,37,,,,,,,,,FALSE
 leaflet intercostal venation,venation,9,1,0,Hou_2000,,intercostal venation often faintly,Hou_2000,131,,,,,,,,,FALSE
 leaves,glands,9,4,3,DeWilde_2018; Jones_1995; Prance_1995; Prance_2012,Chrysobalanaceae; Myristicaceae; Rutaceae,with a pair of glands on midrib at or near base of lower surface,Prance_1995,157,,,,,,,,,FALSE
+male flower corolla,size,9,1,1,Ng_2002,Ebenaceae,corolla less than 0.2 cm long,Ng_2002,48,,,,,,,,,FALSE
 petals,fusion,9,1,1,Nooteboom_2010,Symplocaceae,petals connate at the very base,Nooteboom_2010,246,,,,,,,,,FALSE
 petiole,venation,9,1,1,Ashton_2004,Dipterocarpaceae,petiole and leaf venation below sparsely more or less caducously so,Ashton_2004,105,,,,,,,,,FALSE
 pinnae,division,9,1,1,Jaman_2020,Cyatheaceae,"pinnae normally pinnate-bipinnatifid, in a few cases simple, fully bipinnate or tripinnate, sometimes dimorphic",Jaman_2020,78,,,,,,,,,FALSE
 stems,armature,9,1,1,Beentje_2023,Pandanaceae,thorny,Beentje_2023,134,,,,,,,,,FALSE
 styles,texture,9,1,1,Beentje_2023,Pandanaceae,bony,Beentje_2023,142,,,,,,,,,FALSE
 twigs,persistence,9,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,Twigs drying brown to dark brown with quite persistent,Turner_2014,36,,,,,,,,,FALSE
+twigs,texture,9,3,3,Ng_2002; Nooteboom_2010; Turner_2014,Annonaceae; Ebenaceae; Symplocaceae,with fibrous bark,Turner_2014,1,,,,,,,,,FALSE
 acumen,size,8,2,2,Adema_1996; Jones_1995,Rutaceae; Sapindaceae,acumen to 5 cm long,Adema_1996,324,,,,,,,,,FALSE
 bark,texture,8,5,4,Berhaman_1995; DeWilde_2018; Hou_2000; Prance_1995; Turner_2014,Annonaceae; Bignoniaceae; Chrysobalanaceae; Myristicaceae,brittle,DeWilde_2018,236,,,,,,,,,FALSE
 corolla,fusion,8,1,1,Nooteboom_2010,Symplocaceae,only connate at the very base,Nooteboom_2010,228,,,,,,,,,FALSE
@@ -374,10 +378,12 @@ flower,shape,8,1,0,Cheek_2012,,ovate,Cheek_2012,259,,,,,,,,,FALSE
 fruit,shape,8,2,2,Berhaman_1995; Kiew_2015,Bignoniaceae; Nymphaeaceae,subcylindric,Berhaman_1995,37,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.,TRUE
 inner petals,texture,8,1,1,Turner_2014,Annonaceae,fleshy,Turner_2014,136,,,,,,,,,FALSE
 leaf acumen,count,8,2,2,Prance_1995; Soepadmo_2000,Chrysobalanaceae; Fagaceae,acumen 10--20(--25) mm long,Soepadmo_2000,7,,,,,,,,,FALSE
+leaf blade,count,8,6,6,Ashton_2004; DeWilde_2018; Kochummen_2000; Ng_2002; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Ebenaceae; Fagaceae; Moraceae; Myristicaceae,4--6(--10) x 2--3.5(--4. 5) cm,Ashton_2004,104,,,,,,,,,FALSE
 leaf bud,indumentum,8,1,1,DeWilde_2018,Myristicaceae,leaf bud hairy,DeWilde_2018,156,,,,,,,,,FALSE
 locules,count,8,1,1,Nooteboom_2010,Symplocaceae,locules 1--3,Nooteboom_2010,225,,,,,,,,,FALSE
 male flower,shape,8,1,1,DeWilde_2018,Myristicaceae,budglobose,DeWilde_2018,145,,,,,,,,,FALSE
 male flower androphore,indumentum,8,1,1,DeWilde_2018,Myristicaceae,rarely with few hairs,DeWilde_2018,184,,,,,,,,,FALSE
+male flower calyx,count,8,1,1,Ng_2002,Ebenaceae,mouth fringed by 4--5 small valvate teeth,Ng_2002,51,,,,,,,,,FALSE
 male flower column,size,8,1,1,DeWilde_2018,Myristicaceae,at base continuing into the 0.2--0.3 mm long androphore,DeWilde_2018,151,,,,,,,,,FALSE
 male flower lobes,count,8,1,1,DeWilde_2018,Myristicaceae,0.2(--0.3) mm thick,DeWilde_2018,133,,,,,,,,,FALSE
 male flower synandrium,shape,8,1,1,DeWilde_2018,Myristicaceae,globose or short-ellipsoid,DeWilde_2018,132,,,,,,,,,FALSE
@@ -390,7 +396,6 @@ sepals,size,8,3,3,Adema_1996; Jones_1995; Turner_2014,Annonaceae; Rutaceae; Sapi
 stalk,count,8,1,1,DeWilde_2018,Myristicaceae,stalk 2--5(--7) mm long,DeWilde_2018,154,,,,,,,,,FALSE
 stipules,texture,8,3,2,Prance_1995; Prance_2012; Soepadmo_2000,Chrysobalanaceae; Fagaceae,foliaceous,Prance_1995,163,,,,,,,,,FALSE
 styles,colour,8,1,1,Beentje_2023,Pandanaceae,style yellowish brown,Beentje_2023,147,,,,,,,,,FALSE
-twigs,texture,8,2,2,Nooteboom_2010; Turner_2014,Annonaceae; Symplocaceae,with fibrous bark,Turner_2014,1,,,,,,,,,FALSE
 valves,texture,8,1,0,Hou_2000,,valves chartaceous,Hou_2000,119,propose,medium,,fruit_valve_texture,categorical,draft,,Pod valve texture; twisting during dehiscence (Hou_2000; #188).,FALSE
 apex,venation,7,1,1,Adema_1996,Sapindaceae,pinnately veined,Adema_1996,311,,,,,,,,,FALSE
 basal stem leaves,arrangement,7,1,0,Wong_2010,,ascending and appressed to the stem surface,Wong_2010,56,,,,,,,,,FALSE
@@ -410,11 +415,12 @@ infructescences,size,7,2,2,Ashton_2004; DeWilde_2018,Dipterocarpaceae; Myristica
 leaf,arrangement,7,3,3,Berhaman_1995; Jutta_2012; Kiew_2015,Bignoniaceae; Cycadaceae; Nymphaeaceae,"floating, submerged or rarely emergent (B. rotundifolia)",Kiew_2015,207,,,,,,,,,FALSE
 leaf,shape,7,2,1,CampbellGasis_1996; Cheek_2012,Scyphostegiaceae,"chartaceous or coriaceous, petiolate or sessile, midrib extended into an unbranched tendril, the distal part expanded into an elaborate, animal-trapping receptacle (pitcher) containing digestive fluid",Cheek_2012,249,,,,,,,,,FALSE
 leaf apex,indumentum,7,2,2,DeWilde_2018; Turner_2014,Annonaceae; Myristicaceae,covered with brown hairs on both surface,Turner_2014,68,,,,,,,,,FALSE
-leaf blade,count,7,5,5,Ashton_2004; DeWilde_2018; Kochummen_2000; Soepadmo_2000; Turner_2014,Annonaceae; Dipterocarpaceae; Fagaceae; Moraceae; Myristicaceae,4--6(--10) x 2--3.5(--4. 5) cm,Ashton_2004,104,,,,,,,,,FALSE
 leaf blade,glands,7,2,1,Prance_1995; Prance_2012,Chrysobalanaceae,lamina with a pair of glands on the midrib at or near its base on lower surface,Prance_2012,15,,,,,,,,,FALSE
 leaflet lower surface,indumentum,7,1,0,Hou_2000,,rather densely puberulous (when young),Hou_2000,138,,,,,,,,,FALSE
+male and female inflorescences and flowers,presence,7,1,1,Ng_2002,Ebenaceae,Male and female inflorescences and flowers unknown,Ng_2002,45,,,,,,,,,FALSE
 male flower androecium,count,7,1,1,DeWilde_2018,Myristicaceae,1.2--1.5(--2) mm long,DeWilde_2018,156,,,,,,,,,FALSE
 male flower androphore,count,7,1,1,DeWilde_2018,Myristicaceae,androphore 0.2(--0.3) mm long,DeWilde_2018,154,,,,,,,,,FALSE
+male flower calyx,size,7,1,1,Ng_2002,Ebenaceae,c. 0.7 cm long,Ng_2002,45,,,,,,,,,FALSE
 nuts,persistence,7,1,1,Ashton_2004,Dipterocarpaceae,with broad discoid (in A. laevis) or cylindrical stylopodium and persistent columnar (in A. laevis) or short style,Ashton_2004,72,,,,,,,,,FALSE
 ovary,colour,7,1,1,Adema_1996,Sapindaceae,yellow-green,Adema_1996,291,,,,,,,,,FALSE
 paraphyses,colour,7,1,1,Jaman_2020,Cyatheaceae,"paraphyses numerous, translucent to dark brown, hardly exceeding the sporangia",Jaman_2020,82,,,,,,,,,FALSE
@@ -445,6 +451,7 @@ lobes,colour,6,3,3,Adema_1996; DeWilde_2018; Nooteboom_2010,Myristicaceae; Sapin
 male flower,size,6,1,1,DeWilde_2018,Myristicaceae,1--1.5 mm long,DeWilde_2018,151,,,,,,,,,FALSE
 male flower apex,size,6,1,1,DeWilde_2018,Myristicaceae,2--3 mm long,DeWilde_2018,158,,,,,,,,,FALSE
 male flower pedicel,count,6,1,1,DeWilde_2018,Myristicaceae,0.8--1.5(--2) mm long,DeWilde_2018,167,,,,,,,,,FALSE
+male inflorescences and flowers,presence,6,1,1,Ng_2002,Ebenaceae,Male inflorescences and flowers unknown,Ng_2002,40,,,,,,,,,FALSE
 ovary,persistence,6,1,1,Ashton_2004,Dipterocarpaceae,and inflorescence persistently so,Ashton_2004,114,,,,,,,,,FALSE
 pedicel,size,6,4,3,Berhaman_1995; CampbellGasis_1996; DeWilde_2018; Yao_2010,Bignoniaceae; Myristicaceae; Scyphostegiaceae,hairs 0.1--0.2 mm long,DeWilde_2018,151,,,,,,,,,FALSE
 peduncle,indumentum,6,1,1,Turner_2014,Annonaceae,pubescent,Turner_2014,86,,,,,,,,,FALSE
@@ -461,6 +468,8 @@ branchlets,size,5,1,1,Ashton_2004,Dipterocarpaceae,branchlets to 5 cm long,Ashto
 carpel,count,5,3,2,Kiew_2015; Prance_1995; Prance_2012,Chrysobalanaceae; Nymphaeaceae,carpel bilocular with 1 ovule in each loculus,Prance_1995,157,,,,,,,,,FALSE
 carpels,size,5,1,1,Turner_2014,Annonaceae,c. 3 mm long,Turner_2014,50,,,,,,,,,FALSE
 cotyledons,texture,5,4,2,Hou_2000; Kochummen_2000; Prance_1995; Prance_2012,Chrysobalanaceae; Moraceae,fleshy,Prance_1995,155,,,,,,,,,FALSE
+female flower calyx,indumentum,5,1,1,Ng_2002,Ebenaceae,Female flowers with calyx densely velvety,Ng_2002,41,,,,,,,,,FALSE
+female flower calyx,size,5,1,1,Ng_2002,Ebenaceae,Female flowers with calyx in the form of a truncate cup of c. 1 x 1 cm,Ng_2002,45,,,,,,,,,FALSE
 female flower lobes,count,5,1,1,DeWilde_2018,Myristicaceae,or broad and 2--5‑lobulate,DeWilde_2018,132,,,,,,,,,FALSE
 female inflorescence,arrangement,5,1,1,Pungga_1996,Casuarinaceae,terminal or subterminal on woody persistent twigs or on green needle-shaped twigs,Pungga_1996,119,,,,,,,,,FALSE
 fruits,armature,5,2,1,Coode_2018; Hou_2000,Elaeocarpaceae,or spiny,Hou_2000,119,propose,medium,,fruit_spines,categorical (absent / present),draft,,Sindora pods (Hou_2000; #188).,FALSE
@@ -499,17 +508,18 @@ crown,shape,4,1,1,Pungga_1996,Casuarinaceae,"crown narrow, branches ascending, w
 distribution,count,4,1,1,Pungga_1996,Casuarinaceae,Four genera with about 100 species; from SE Asia to Australia and Polynesia. Three genera with 4 species in Sabah and Sarawak.,Pungga_1996,119,,,,,,,,,FALSE
 endosperm,texture,4,1,1,Jones_1995,Rutaceae,endosperm fleshy,Jones_1995,358,,,,,,,,,FALSE
 female flower style,size,4,1,1,DeWilde_2018,Myristicaceae,c. 0.1 mm long,DeWilde_2018,181,,,,,,,,,FALSE
+female flowers,indumentum,4,3,3,Ng_2002; NorEzzawanis_2010_2; Soepadmo_2000,Casuarinaceae; Ebenaceae; Fagaceae,ovary covered with long bristly hairs,Ng_2002,49,,,,,,,,,FALSE
 female inflorescence pedicels,size,4,1,1,Beentje_2023,Pandanaceae,pedicels 9--11 x 1.5--2 mm,Beentje_2023,157,,,,,,,,,FALSE
 female inflorescences,colour,4,3,3,Beentje_2023; DeWilde_2018; Soepadmo_2000,Fagaceae; Myristicaceae; Pandanaceae,flowers with short dense yellow-brown,DeWilde_2018,221,,,,,,,,,FALSE
 filaments,size,4,2,2,Adema_1996; Beentje_2023,Pandanaceae; Sapindaceae,filaments conic and very short (c. 0.3 mm),Beentje_2023,134,,,,,,,,,FALSE
 flowers,colour,4,3,2,Adema_1996; Hou_2000; Turner_2014,Annonaceae; Sapindaceae,Flowers copper-coloured,Adema_1996,279,,,,,,,,,FALSE
-fruit calyx,venation,4,1,1,Ashton_2004,Dipterocarpaceae,with 2 long narrowly spatulate untwisted 3-veined lobes and 3 short lobes,Ashton_2004,72,,,,,,,,,FALSE
 fruit lobes,size,4,1,1,Adema_1996,Sapindaceae,c. 16 x 15 mm,Adema_1996,286,,,,,,,,,FALSE
 inflorescences bracts,size,4,1,1,Kochummen_2000,Moraceae,up to 0.4 mm across,Kochummen_2000,207,,,,,,,,,FALSE
 lamina,count,4,1,1,Turner_2014,Annonaceae,glands 2,Turner_2014,127,,,,,,,,,FALSE
 lamina segments,division,4,1,1,Jaman_2020,Cyatheaceae,"the larger ones lobed halfway to costulet, veins in such lobes pinnate",Jaman_2020,81,,,,,,,,,FALSE
 lamina segments,shape,4,1,1,Jaman_2020,Cyatheaceae,edges more-or-less crenate-serrate,Jaman_2020,86,,,,,,,,,FALSE
 lateral veins,colour,4,2,2,DeWilde_2018; Kochummen_2000,Moraceae; Myristicaceae,reddish to yellowish brown,DeWilde_2018,204,,,,,,,,,FALSE
+leaf lateral veins,colour,4,2,2,Ashton_2004; Ng_2002,Dipterocarpaceae; Ebenaceae,with prominent pored,Ashton_2004,148,,,,,,,,,FALSE
 leaf lower surface,glands,4,2,2,DeWilde_2018; Prance_2012,Chrysobalanaceae; Myristicaceae,and scattered dots and dashes,DeWilde_2018,152,,,,,,,,,FALSE
 leaf lower surface,persistence,4,1,1,DeWilde_2018,Myristicaceae,lower surface more-or-less covered with subpersistent,DeWilde_2018,152,,,,,,,,,FALSE
 leaflet glands,glands,4,1,0,Hou_2000,,slightly depressed glands towards the basal part of the margin,Hou_2000,129,propose,medium,,leaflet_glands,categorical (absent / present),draft,,Leguminosae (Hou_2000; #188).,FALSE
@@ -577,7 +587,6 @@ lamina,division,3,3,3,Coode_2018; Jaman_2020; NorEzzawanis_2010,Cibotiaceae; Cya
 lamina,venation,3,1,1,Ashton_2004,Dipterocarpaceae,and venation below,Ashton_2004,270,,,,,,,,,FALSE
 leaf,venation,3,3,2,CampbellGasis_1996; Kiew_2015; Yao_2010,Nymphaeaceae; Scyphostegiaceae,pinnately veined,CampbellGasis_1996,375,,,,,,,,,FALSE
 leaf base,indumentum,3,2,2,Ashton_2004; Prance_1995,Chrysobalanaceae; Dipterocarpaceae,glabrous,Prance_1995,171,,,,,,,,,FALSE
-leaf lateral veins,colour,3,1,1,Ashton_2004,Dipterocarpaceae,with prominent pored,Ashton_2004,148,,,,,,,,,FALSE
 leaf margin,colour,3,1,1,Beentje_2023,Pandanaceae,glaucous beneath,Beentje_2023,211,,,,,,,,,FALSE
 living,indumentum,3,1,1,Ashton_2004,Dipterocarpaceae,Living exposed parts and ovary more or less densely rufous scabrid-tomentose,Ashton_2004,108,,,,,,,,,FALSE
 male flower apex,shape,3,1,1,DeWilde_2018,Myristicaceae,subcylindrical to more-or-less triangular,DeWilde_2018,158,,,,,,,,,FALSE
@@ -588,6 +597,7 @@ male flower lobes,shape,3,1,1,DeWilde_2018,Myristicaceae,lobes triangular,DeWild
 male flower synandrium,count,3,1,1,DeWilde_2018,Myristicaceae,with 2--6 completely fused,DeWilde_2018,132,,,,,,,,,FALSE
 male flower tube,size,3,1,1,DeWilde_2018,Myristicaceae,tube 2.5--3.5 mm long,DeWilde_2018,138,,,,,,,,,FALSE
 male flowers,arrangement,3,1,1,Kiew_2010,Balanophoraceae,not becoming reflexed at anthesis,Kiew_2010,74,,,,,,,,,FALSE
+male flowers,size,3,3,3,Kochummen_2000; Ng_2002; NorEzzawanis_2010_2,Casuarinaceae; Ebenaceae; Moraceae,in hairy receptacle cavities 4--5 x 3--4 mm,Kochummen_2000,321,,,,,,,,,FALSE
 male inflorescence bracts,armature,3,1,1,Beentje_2023,Pandanaceae,unarmed except for apex,Beentje_2023,147,,,,,,,,,FALSE
 median leaves,indumentum,3,1,0,Wong_2010,,median leaves ciliolate at least at the base,Wong_2010,55,,,,,,,,,FALSE
 mesocarp,colour,3,2,2,Beentje_2023; Nooteboom_2010,Pandanaceae; Symplocaceae,shrunken when dry,Nooteboom_2010,243,,,,,,,,,FALSE
@@ -657,16 +667,18 @@ female flower lobes,texture,2,1,1,DeWilde_2018,Myristicaceae,lobes rather coriac
 female flower ovary,count,2,1,1,DeWilde_2018,Myristicaceae,ovary 3(--4) mm long,DeWilde_2018,238,,,,,,,,,FALSE
 female flower pedicel,count,2,1,1,DeWilde_2018,Myristicaceae,pedicel 1--2(--4) mm long,DeWilde_2018,246,,,,,,,,,FALSE
 female flower tube,size,2,1,1,DeWilde_2018,Myristicaceae,0.7--1.5 mm long,DeWilde_2018,140,,,,,,,,,FALSE
-female flowers,indumentum,2,2,2,NorEzzawanis_2010_2; Soepadmo_2000,Casuarinaceae; Fagaceae,"Female flowers with bracts 0.8--1 mm long, creamy white, with white hairs on margin; ovary white, c. 0.5--1 x 0.2 mm, stigmatic arms red, 1.5--5 mm long.",NorEzzawanis_2010_2,90,,,,,,,,,FALSE
+female flowers,colour,2,2,2,Kochummen_2000; Ng_2002,Ebenaceae; Moraceae,Female flowers solitary or paired,Kochummen_2000,330,,,,,,,,,FALSE
 female flowers,presence,2,2,2,Kiew_2010; NorEzzawanis_2010_2,Balanophoraceae; Casuarinaceae,Female flowers without a perianth or distinct carpel,Kiew_2010,68,,,,,,,,,FALSE
 female flowers,size,2,2,2,Kiew_2010; NorEzzawanis_2010_2,Balanophoraceae; Casuarinaceae,0.2--0.7 x 0.15--0.4 mm,Kiew_2010,68,,,,,,,,,FALSE
 flower,colour,2,2,2,Berhaman_1995; Kiew_2015,Bignoniaceae; Nymphaeaceae,O. indicum has flowers with lurid colour,Berhaman_1995,33,,,,,,,,,FALSE
 flowers,fusion,2,2,1,Hou_2000; Nooteboom_2010,Symplocaceae,pistil stipitate and often partly adnate to the hypanthium,Hou_2000,119,,,,,,,,,FALSE
+flowers,presence,2,2,2,Kiew_2010; Ng_2002,Balanophoraceae; Ebenaceae,Flowers pedicellate or sessile,Kiew_2010,68,,,,,,,,,FALSE
 flowers,texture,2,2,2,Adema_1996; Turner_2014,Annonaceae; Sapindaceae,fleshy or the inner ones partly petaloid,Adema_1996,371,,,,,,,,,FALSE
 flowers base,persistence,2,1,1,Turner_2014,Annonaceae,not persistent in fruit,Turner_2014,70,,,,,,,,,FALSE
 flowers margin,texture,2,1,1,Turner_2014,Annonaceae,fleshy,Turner_2014,177,,,,,,,,,FALSE
 fruit,count,2,2,2,Berhaman_1995; Kiew_2015,Bignoniaceae; Nymphaeaceae,Fruit a 2-valved capsule,Berhaman_1995,36,,,,,,,,,FALSE
 fruit,persistence,2,2,2,CampbellGasis_1996; Kiew_2015,Nymphaeaceae; Scyphostegiaceae,"crowned by persistent styles and stigmas, 9--12-ribbed, at maturity breaking up at the mouth into 9--12 segments",CampbellGasis_1996,376,,,,,,,,,FALSE
+fruit stalk,count,2,2,2,Adema_1996; Ng_2002,Ebenaceae; Sapindaceae,stalks to 4.5(--7) mm long,Adema_1996,307,,,,,,,,,FALSE
 fruiting pedicels,colour,2,1,1,Turner_2014,Annonaceae,drying brown,Turner_2014,117,,,,,,,,,FALSE
 fruiting pedicels,texture,2,1,1,Turner_2014,Annonaceae,Fruiting pedicels woody,Turner_2014,115,,,,,,,,,FALSE
 fruits,glands,2,1,1,Jones_1995,Rutaceae,with or without oil-droplets,Jones_1995,351,,,,,,,,,FALSE
@@ -690,6 +702,7 @@ leaf base,texture,2,1,1,Beentje_2023,Pandanaceae,the base with a rigid lobe (som
 leaf base,venation,2,2,2,Beentje_2023; DeWilde_2018,Myristicaceae; Pandanaceae,keeled and pleated once on each side of the midrib,Beentje_2023,117,,,,,,,,,FALSE
 leaf blade,persistence,2,2,2,Ashton_2004; Turner_2014,Annonaceae; Dipterocarpaceae,persistent except on fruit calyx,Ashton_2004,328,,,,,,,,,FALSE
 leaf buds,size,2,1,1,Ashton_2004,Dipterocarpaceae,c. 1.5 mm diameter,Ashton_2004,274,,,,,,,,,FALSE
+leaf intercostal venation,size,2,1,1,Ng_2002,Ebenaceae,spaced 0.1--0.2 cm apart,Ng_2002,58,,,,,,,,,FALSE
 leaf lower surface,count,2,1,1,DeWilde_2018,Myristicaceae,with scattered emergents 0.5(--2) mm long,DeWilde_2018,246,,,,,,,,,FALSE
 leaf margin,indumentum,2,2,1,Nooteboom_2010; Yao_2010,Symplocaceae,long ciliate,Nooteboom_2010,228,,,,,,,,,FALSE
 leaflet,glands,2,1,1,Berhaman_1995,Bignoniaceae,often with glands on the lower surface of the leaflets; domatia sometimes present,Berhaman_1995,33,propose,medium,,leaflet_glands,categorical (absent / present),draft,,,FALSE
@@ -701,12 +714,12 @@ male flower anther locules,indumentum,2,1,1,DeWilde_2018,Myristicaceae,minutely 
 male flower base,count,2,1,1,DeWilde_2018,Myristicaceae,often faintly 4-angular in cross section,DeWilde_2018,156,,,,,,,,,FALSE
 male flower bud,indumentum,2,1,1,DeWilde_2018,Myristicaceae,partially tending to become glabrescent,DeWilde_2018,198,,,,,,,,,FALSE
 male flower bud,texture,2,1,1,DeWilde_2018,Myristicaceae,bud coriaceous,DeWilde_2018,226,,,,,,,,,FALSE
+male flower calyx,indumentum,2,1,1,Ng_2002,Ebenaceae,Male flowers with calyx densely velvety,Ng_2002,41,,,,,,,,,FALSE
 male flower lobes,texture,2,1,1,DeWilde_2018,Myristicaceae,lobes membranous,DeWilde_2018,245,,,,,,,,,FALSE
 male flower staminal disc,count,2,1,1,DeWilde_2018,Myristicaceae,0.5--1(--1.5) mm diameter,DeWilde_2018,216,,,,,,,,,FALSE
 male flower staminal disc,venation,2,1,1,DeWilde_2018,Myristicaceae,finely papillose,DeWilde_2018,232,,,,,,,,,FALSE
 male flower stigma,count,2,1,1,DeWilde_2018,Myristicaceae,stigma 6--8-lobulate,DeWilde_2018,196,,,,,,,,,FALSE
 male flowers,indumentum,2,2,2,NorEzzawanis_2010_2; Soepadmo_2000,Casuarinaceae; Fagaceae,"Male flowers: bracts 0.8--1 mm long, transparent with white hairs; stamens with filaments 1.2--3 mm long, translucent in life, drying mid-brown, anthers broadly oblong, c. 0.5 mm long, golden brown...",NorEzzawanis_2010_2,90,,,,,,,,,FALSE
-male flowers,size,2,2,2,Kochummen_2000; NorEzzawanis_2010_2,Casuarinaceae; Moraceae,in hairy receptacle cavities 4--5 x 3--4 mm,Kochummen_2000,321,,,,,,,,,FALSE
 male inflorescence,shape,2,1,1,Kiew_2010,Balanophoraceae,Male inflorescences ovoid to ellipsoid,Kiew_2010,72,,,,,,,,,FALSE
 male inflorescence bracts,texture,2,1,1,Beentje_2023,Pandanaceae,somewhat fleshy,Beentje_2023,149,,,,,,,,,FALSE
 male inflorescences bracts,size,2,1,1,Kochummen_2000,Moraceae,2--3 mm wide,Kochummen_2000,333,,,,,,,,,FALSE
@@ -810,7 +823,6 @@ female flower bud,texture,1,1,1,DeWilde_2018,Myristicaceae,bud coriaceous,DeWild
 female flower lobes,shape,1,1,1,DeWilde_2018,Myristicaceae,long-triangular,DeWilde_2018,140,,,,,,,,,FALSE
 female flower margin,persistence,1,1,1,DeWilde_2018,Myristicaceae,persistent,DeWilde_2018,251,,,,,,,,,FALSE
 female flower pedicel,indumentum,1,1,1,DeWilde_2018,Myristicaceae,minutely pubescent,DeWilde_2018,167,,,,,,,,,FALSE
-female flowers,colour,1,1,1,Kochummen_2000,Moraceae,Female flowers solitary or paired,Kochummen_2000,330,,,,,,,,,FALSE
 female inflorescence,count,1,1,1,Kiew_2010,Balanophoraceae,"Among flowering plants, the female flowers and fruits of Balanophora are the smallest. Hansen (1972) estimated there are between 10^5--10^7 flowers in a single female inflorescence and the fruits w...",Kiew_2010,69,,,,,,,,,FALSE
 female inflorescence pedicels,colour,1,1,1,Beentje_2023,Pandanaceae,pedicels reddish pink,Beentje_2023,159,,,,,,,,,FALSE
 female inflorescence peduncle,texture,1,1,1,Beentje_2023,Pandanaceae,peduncle woody,Beentje_2023,135,,,,,,,,,FALSE
@@ -827,7 +839,6 @@ fleshy,venation,1,1,1,Ashton_2004,Dipterocarpaceae,caducous on leaf venation bel
 flower,arrangement,1,1,1,Kiew_2015,Nymphaeaceae,The flowers of all species are held and open above the water surface,Kiew_2015,209,,,,,,,,,FALSE
 flowers,glands,1,1,1,Nooteboom_2010,Symplocaceae,intrastaminal disc glandular,Nooteboom_2010,220,,,,,,,,,FALSE
 flowers,phenology,1,1,1,NorEzzawanis_2010_2,Casuarinaceae,"At anthesis, the filaments elongate exposing the anthers, and the stigmatic arms also project out from the subtending bracteoles.",NorEzzawanis_2010_2,87,,,,,,,,,FALSE
-flowers,presence,1,1,1,Kiew_2010,Balanophoraceae,Flowers pedicellate or sessile,Kiew_2010,68,,,,,,,,,FALSE
 flowers apex,persistence,1,1,1,Turner_2014,Annonaceae,not persistent in fruit,Turner_2014,26,,,,,,,,,FALSE
 flowers apex,venation,1,1,1,Turner_2014,Annonaceae,venation distinct,Turner_2014,55,,,,,,,,,FALSE
 flowers base,count,1,1,1,Turner_2014,Annonaceae,base truncate with 3 longitudinal ridges,Turner_2014,122,,,,,,,,,FALSE
@@ -842,7 +853,6 @@ fruit cone,size,1,1,1,Pungga_1996,Casuarinaceae,"Fruit cones c. 1 cm across, wit
 fruit lobes,colour,1,1,1,Adema_1996,Sapindaceae,red or dark brown,Adema_1996,372,,,,,,,,,FALSE
 fruit lobes,indumentum,1,1,1,Adema_1996,Sapindaceae,glabrous,Adema_1996,286,,,,,,,,,FALSE
 fruit parts,size,1,1,1,Adema_1996,Sapindaceae,Fruit parts 3--4(--5) x 2--2.5 cm,Adema_1996,281,,,,,,,,,FALSE
-fruit stalk,count,1,1,1,Adema_1996,Sapindaceae,stalks to 4.5(--7) mm long,Adema_1996,307,,,,,,,,,FALSE
 fruit wall,count,1,1,1,Jones_1995,Rutaceae,5-chambered,Jones_1995,396,,,,,,,,,FALSE
 fruit wall,venation,1,1,1,Adema_1996,Sapindaceae,prominently veined to smooth,Adema_1996,307,,,,,,,,,FALSE
 fruiting,size,1,1,1,Turner_2014,Annonaceae,Fruiting (immature fruits) pedicels 7--12 mm long,Turner_2014,173,,,,,,,,,FALSE
@@ -865,6 +875,7 @@ gynoecium,arrangement,1,1,1,Kiew_2015,Nymphaeaceae,gynoecium inferior (Barclaya)
 gynoecium,count,1,1,1,Prance_2012,Chrysobalanaceae,usually with only 1 carpel fully developed,Prance_2012,13,,,,,,,,,FALSE
 gynoecium,indumentum,1,1,1,Prance_2012,Chrysobalanaceae,pubescent or villous,Prance_2012,13,,,,,,,,,FALSE
 habit,glands,1,1,1,Jones_1995,Rutaceae,tissues usually dotted with lysigenous oil-glands containing volatile essential oils,Jones_1995,351,,,,,,,,,FALSE
+habit,presence,1,1,1,Ng_2002,Ebenaceae,without latex,Ng_2002,29,,,,,,,,,FALSE
 immature fruits,size,1,1,1,Prance_2012,Chrysobalanaceae,2--3.5 cm long,Prance_2012,18,,,,,,,,,FALSE
 indumentum base,indumentum,1,1,1,Ashton_2004,Dipterocarpaceae,and base of fruit calyx outside cream-buff puberulent,Ashton_2004,290,,,,,,,,,FALSE
 indumentum peduncle,indumentum,1,1,1,Kochummen_2000,Moraceae,peduncles and undersurface of leaves rough-hairy,Kochummen_2000,269,,,,,,,,,FALSE
@@ -1019,6 +1030,7 @@ spikes,count,1,1,1,Beentje_2023,Pandanaceae,spikes 3,Beentje_2023,162,,,,,,,,,FA
 spikes,size,1,1,1,Beentje_2023,Pandanaceae,(0.7--)3--3.7 x 0.4 cm,Beentje_2023,162,,,,,,,,,FALSE
 sporangia,division,1,1,1,Jaman_2020,Cyatheaceae,"Sporangia many, always short-stalked",Jaman_2020,78,,,,,,,,,FALSE
 sporophylls,presence,1,1,1,Lim_2010,Araucariaceae,"megasporophylls laterally flattened, without an apical appendage",Lim_2010,62,,,,,,,,,FALSE
+stalks,size,1,1,1,Ng_2002,Ebenaceae,Female inflorescences consisting of a solitary flower on a c. 0.2 cm stalk,Ng_2002,49,,,,,,,,,FALSE
 stamens,texture,1,1,1,Turner_2014,Annonaceae,fleshy,Turner_2014,177,,,,,,,,,FALSE
 "stamens, disc",shape,1,1,1,Berhaman_1995,Bignoniaceae,stamens strongly exserted ... didynamous; disc annular to lobed,Berhaman_1995,36,,,,,,,,,FALSE
 staminal column,size,1,1,1,CampbellGasis_1996,Scyphostegiaceae,staminal column 2--3 mm long,CampbellGasis_1996,376,,,,,,,,,FALSE
