@@ -1,0 +1,198 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,115,Anacardiaceae,"About 70 genera with c. 600 species, distributed mainly in the tropics and subtropics with its highest diversity in the Malesian region",2
+leaf intercostal venation,venation,80,Androtium astylum,intercostal veins reticulate,5
+leaf lateral veins,count,79,Androtium astylum,lateral veins 5--13 pairs,5
+leaf lateral veins,description,76,Androtium astylum,visible on both surfaces,5
+fruits,description,74,Campnosperma,solid or hollow septum,13
+leaf intercostal venation,description,73,Buchanania insignis,visible on both surfaces,12
+leaf midrib,description,65,Mangifera,midrib raised above,32
+petals,description,58,Anacardiaceae,imbricate or valvate,1
+inner bark,colour,52,Anacardiaceae,inner bark reddish,1
+twigs,description,50,Anacardiaceae,Twigs slender to stout,1
+leaf petiole,description,49,Anacardiaceae,petioles or petiolules often swollen near the base,1
+leaves,description,48,Anacardiaceae,rarely in pseudowhorls (Semecarpus in part),1
+disc,description,43,Anacardiaceae,disc usually present and distinct (obscure or absent in Gluta spp.),1
+ovary,description,43,Anacardiaceae,superior,1
+twigs,colour,41,Buchanania arborescens,Twigs dark brown to blackish,10
+inflorescences,indumentum,40,Androtium,hairy,5
+petals,indumentum,40,Androtium,margin sparsely hairy,5
+calyx lobes,description,39,Buchanania insignis,calyx lobes broadly ovate with obtuse apices,12
+inflorescences,description,38,Mangifera,often crowded at apex of twigs,32
+style,description,37,Anacardiaceae,distinct or obscure,2
+flowers,description,35,Anacardiaceae,floral axis between calyx and stamens (torus) often obscure,1
+twigs,size,35,Buchanania insignis,8--12 mm thick,12
+fruits,colour,32,Mangifera,yellow with shades of red,32
+leaf papillae,glands,31,Melanochyla angustifolia,papillae obscure,49
+anthers,description,30,Anacardiaceae,anthers dorsifixed or basifixed,1
+stamens,count,29,Dracontomelon,stamens 10,17
+ovary,indumentum,27,Androtium,pilose,5
+calyx,description,26,Anacardiaceae,sometimes calyptriform (hood-like) or splitting irregularly (Gluta spp.),1
+petals,count,26,Anacardiaceae,petals 5 or 4,1
+disc,count,25,Drimycarpus,5 or 4-notched,20
+stigma,description,25,Anacardiaceae,distinct or obscure,2
+leaf blade,indumentum,24,Dracontomelon,often with hairy domatia in the axils of lateral veins,17
+bracts,description,23,Mangifera khoonmengiana,bracteoles lanceolate,40
+leaf base,description,23,Dracontomelon,symmetric,17
+leaf margin,description,23,Drimycarpus,margins thickened,20
+leaves,colour,21,Gluta oba,drying chocolate-brown,27
+pedicels,description,21,Anacardiaceae,pedicels distinct,1
+sapwood,description,21,Anacardiaceae,Sapwood whitish,1
+sapwood,colour,20,Gluta,Sapwood white,22
+bracts,size,19,Melanochyla axillaris,1.5--2 mm long,50
+calyx,indumentum,19,Melanochyla,hairy outside,47
+filaments,fusion,19,Anacardiaceae,filaments free or basally connate,1
+stamens,description,19,Anacardiaceae,stamens equal or twice the number of calyx lobes or petals,1
+fruits,indumentum,18,Gluta,glabrous or hairy,22
+seeds,description,18,Anacardiaceae,Seeds without or with little endosperm,2
+calyx,count,17,Anacardiaceae,calyx 5- or 4-lobed,1
+leaf blade,description,17,Anacardiaceae,leaf or leaflet margins entire,1
+fruits,count,16,Bouea,Fruits 1-locular,7
+leaf petiole,indumentum,16,Campnosperma coriaceum,densely yellowish short-hairy,16
+pistillodes,description,16,Anacardiaceae,pistillodes small,2
+hypocarp,description,15,Semecarpus angustifolius,funnel-shaped,75
+leaf blade,count,15,Mangifera torquenda,12.5--23(--32) x 4--8(--11),46
+ovary,count,15,Anacardiaceae,1-carpellate and 1-locular,1
+seeds,fusion,15,Anacardiaceae,sometimes adnate to the endocarp,2
+bark,description,14,Anacardiaceae,cracked,1
+pulp,description,14,Anacardiaceae,epicarp thin,2
+leaflet lateral veins,count,13,Dracontomelon costatum,lateral veins 7--11 pairs,18
+leaflet petiolules,size,13,Dracontomelon costatum,petiolules to 0.5 cm long,18
+stamens,fusion,13,Melanochyla angustifolia,stamen filaments free,49
+bracts,indumentum,12,Melanochyla condensata,hairy,54
+leaf lateral veins,venation,12,Buchanania insignis,shorter intermediate lateral veins absent,12
+leaf midrib,colour,12,Mangifera griffithii,midrib not pinkish on drying beneath,39
+leaflet intercostal venation,venation,12,Dracontomelon costatum,intercostal veins scalariform-reticulate,18
+leaflet lateral veins,description,12,Dracontomelon costatum,raised below,18
+pistillodes,indumentum,12,Semecarpus,pistillodes minute or absent or replaced by a tuft of hairs,72
+twigs,indumentum,12,Anacardiaceae,glabrous or hairy,1
+disc,indumentum,11,Bouea,glabrous,7
+filaments,indumentum,11,Anacardiaceae,glabrous,1
+flowers,indumentum,11,Buchanania arborescens,glabrous,10
+inner bark,texture,11,Anacardiaceae,granular or laminated,1
+leaf surface,description,11,Mangifera pajang,upper surface flattened and concave at base,43
+pulp,colour,11,Mangifera,white to pale to dark yellow,32
+buds,description,10,Bouea,Terminal and axillary buds prominent,5
+habit,description,10,Anacardiaceae,usually with acrid,1
+leaves,glands,10,Melanochyla,usually papillose beneath,47
+leaves,indumentum,10,Campnosperma,usually with minute peltate scales on both surfaces,13
+disc,size,9,Parishia insignis,2--2.7 mm diameter,61
+leaf petiole,colour,9,Gluta sabahana,grey-brown and cracked,28
+leaflet intercostal venation,description,9,Dracontomelon costatum,visible on both surfaces,18
+leaflet midrib,description,9,Dracontomelon costatum,midrib sunken above,18
+stigma,count,9,Anacardiaceae,stigmas 1--5(--12),2
+style,count,9,Anacardiaceae,styles 1--5(--12),2
+calyx,size,8,Melanochyla axillaris,hypanthium 3--4 mm long,50
+filaments,description,8,Bouea,filaments subulate,5
+fruit wing,size,8,Gluta beccarii,wings 5--6 cm long,26
+fruits,size,8,Mangifera blommesteinii,c. 2 x 1.2 cm,37
+inflorescences,size,8,Melanochyla condensata,Infructescences 4.5--6 cm long,54
+leaf apex,description,8,Buchanania sessifolia,apex cuspidate,12
+petals,venation,8,Semecarpus angulatus,with a number of black veins inside,74
+staminodes,description,8,Mangifera,staminodes if present very much smaller,32
+axes,description,7,Melanochyla auriculata,axes strongly angular,50
+calyx,persistence,7,Anacardiaceae,caducous or persistent and enlarged in fruit (Parishia spp.),1
+calyx lobes,indumentum,7,Melanochyla condensata,hairy,54
+fruit wing,description,7,Anacardiaceae,or enlarged petals (Gluta and Swintonia spp.),2
+leaf acumen,size,7,Buchanania sessifolia,acumen c. 1 cm long,12
+leaf rachis,indumentum,7,Dracontomelon dao,rachis densely brown short-hairy or glabrous,18
+leaflets,description,7,Koordersiodendron,Leaflets opposite or subopposite,30
+pulp,texture,7,Anacardiaceae,mesocarp usually fleshy and resinous,2
+bud,indumentum,6,Buchanania arborescens,Bud scales inconspicuous,10
+calyx lobes,size,6,Parishia dinghouiana,calyx lobes c. 5.5 x 1.5 cm,60
+fruit stalk,size,6,Bouea oppositifolia,stipe c. 3 mm long,7
+fruits,persistence,6,Anacardiaceae,sometimes subtended by persistent enlarged calyx lobes (Parishia),2
+habit,armature,6,Semecarpus,often spiny when young with irritant creamy or black sap,72
+leaf papillae,description,6,Melanochyla castaneifolia,very faint to obscure,54
+leaf rachis,description,6,Koordersiodendron pinnatum,rachis not swollen at base,32
+leaflets,indumentum,6,Dracontomelon dao,Leaflets glabrous or sparsely hairy below,18
+ovary,size,6,Parishia insignis,c. 1.5 mm diameter,61
+flowers,count,5,Mangifera,4-or 5-merous,32
+leaf petiole,size,5,Buchanania sessifolia,petioles absent or 1.5--3 cm long,12
+leaf surface,indumentum,5,Melanochyla elmeri,upper surface glabrous,55
+anthers,count,4,Anacardiaceae,2-locular with 4 pollen sacs,1
+calyx lobes,colour,4,Mangifera magnifica,sepals yellowish white or with red tinge when fresh,42
+fruit stalk,description,4,Gluta laxiflora,stalks obscure,26
+fruit wing,colour,4,Gluta wallichii,with enlarged bright red wings,30
+hypocarp,size,4,Semecarpus angustifolius,c. 3 mm long,75
+leaf blade,colour,4,Melanochyla castaneifolia,drying to yellowish green,54
+leaflet petiolules,description,4,Parishia insignis,petiolules very short,61
+petals,persistence,4,Anacardiaceae,"caducous or persistent and enlarged in fruit (Gluta in part, Swintonia)",1
+seeds,count,4,Campnosperma,Seeds 1 per fruit,13
+seeds,texture,4,Anacardiaceae,testa membranous or chartaceous,2
+staminodes,size,4,Parishia insignis,staminodes c. 1.5 mm long,61
+bud,description,3,Buchanania arborescens,lanceolate,10
+carpels,count,3,Androtium,carpels 5,5
+carpels,fusion,3,Androtium,free,5
+disc,glands,3,Anacardiaceae,cup-like or with 5 gland-like lobes (Swintonia),1
+disc,texture,3,Anacardiaceae,often fleshy,1
+inner bark,description,3,Mangifera,often with resinous smell,32
+leaflet base,description,3,Parishia maingayi,symmetrical,61
+leaflet surface,indumentum,3,Pentaspadon motleyi,lower surfaces often with hairy domatia in the axils of lateral veins,67
+leaves,texture,3,Mangifera,thick- or thin-coriaceous,32
+pedicels,indumentum,3,Gluta aptera,glabrous,24
+petals,colour,3,Mangifera odorata,petals pale pinkish inside towards apex,35
+stamens,glands,3,Buchanania arborescens,not papillose,10
+stamens,indumentum,3,Buchanania arborescens,stamen filaments glabrous,10
+anthers,size,2,Pleiogynium timorense,anthers 0.5--0.6 mm across,69
+axes,indumentum,2,Semecarpus cupularis,glabrous,77
+axes,size,2,Parishia dinghouiana,1--1.5 cm thick,60
+bracts,persistence,2,Anacardiaceae,bracts and bracteoles caducous,1
+buds,indumentum,2,Androtium astylum,hairy,5
+calyx,colour,2,Mangifera foetida,calyx red,38
+carpels,description,2,Androtium,only one fertile,5
+hypocarp,indumentum,2,Semecarpus angustifolius,hypocarp glabrous or sparsely scaly,75
+leaf surface,glands,2,Melanochyla minutiflora,lower surface not papillose,56
+leaflet lateral veins,venation,2,Parishia dinghouiana,with short intermediate veins,60
+leaflet petiolules,indumentum,2,Parishia dinghouiana,densely hairy,60
+ovary,fusion,2,Anacardiaceae,ovary free or basally adnate to the disc or receptacle,1
+peduncle,colour,2,Mangifera foetida,peduncles brick-red,38
+petals,fusion,2,Anacardiaceae,free,1
+style,indumentum,2,Semecarpus,often hairy near the base,72
+bark,colour,1,Anacardiaceae,sometimes with blotches of black exudate,1
+bud,size,1,Buchanania insignis,10--15 mm long,12
+calyx lobes,count,1,Mangifera khoonmengiana,sepals 4,40
+calyx lobes,texture,1,Mangifera khoonmengiana,fleshy,40
+calyx lobes,venation,1,Parishia dinghouiana,with distinct reticulate veins,60
+filaments,glands,1,Anacardiaceae,or papillose,1
+flowers,colour,1,Pegia,Flowers cream,4
+flowers,fusion,1,Melanochyla axillaris,lower parts of stamen filaments united with the petals,50
+flowers,glands,1,Mangifera torquenda,the central ridges with 3 upright branches ending in tiny globose glands,46
+flowers,size,1,Semecarpus minutipetalus,Flowers (only immature male flowers seen): calyx lobes c. 2 mm long,82
+fruit wing,count,1,Anacardiaceae,1--5(--12)-locular,2
+fruit wing,indumentum,1,Parishia maingayi,enlarged calyx lobes hairy on both surfaces,63
+fruit wing,persistence,1,Buchanania sessifolia,with persistent calyx,12
+fruit wing,texture,1,Anacardiaceae,or enlarged fleshy pedicel and receptacle (in Anacardium and Semecarpus),2
+fruits,texture,1,Semecarpus,seated on a distinct fleshy hypocarp (formed by calyx and floral axis),72
+habit,size,1,Rhus borneensis,Shrub or small tree to 3 m high,70
+habit,texture,1,Pegia,Woody climbers,4
+in,description,1,Pegia,In Borneo,4
+infructescens,description,1,Drimycarpus maximus,Infructescens axillary,22
+infructescens,size,1,Drimycarpus maximus,2--3 cm long,22
+leaf,size,1,Gluta macrocarpa,7.5--2 cm,27
+leaf blade,glands,1,Melanochyla caesia,faintly glaucous and with uniformly distributed papillae beneath,53
+leaf blade,size,1,Gluta macrocarpa,rarely larger to 25 cm x 9.5 cm,27
+leaf blade,venation,1,Swintonia acuta,often with dome-like domatia in the axils of lateral veins 'or small circular pustules all over the lower surface,88
+leaf domatia,indumentum,1,Pentaspadon,with hairy domatia in the axils of lateral veins,65
+leaf lateral veins,texture,1,Campnosperma squamatum,hardly distinct from the equally prominent reticulate intercostal veins,16
+leaf margin,colour,1,Semecarpus impressicostatus,pale white on drying,80
+leaf midrib,size,1,Semecarpus impressicostatus,to 8 mm broad,80
+leaf rachis,size,1,Rhus nodosa,rachis 4--10 cm long,70
+leaflet acumen,size,1,Koordersiodendron pinnatum,acumen c. 1 cm long,32
+leaflet blade,description,1,Pentaspadon motleyi,leaflets of seedlings with dentate margins,67
+leaflet domatia,indumentum,1,Dracontomelon dao,with hairy domatia in the axils of lateral veins,18
+leaflet domatia,venation,1,Rhus nodosa,domatia present in the axils of lateral veins,70
+leaflet intercostal venation,texture,1,Parishia maingayi,very faint and hardly distinguishable from the lateral veins,61
+leaflets,colour,1,Parishia trifoliolata,drying to yellowish green,65
+leaflets,count,1,Koordersiodendron,10--16 pairs,30
+leaflets,venation,1,Koordersiodendron,without domatia in the axils of lateral veins,30
+lowland,size,1,Pegia,Lowland to 1500 m,4
+pedicels,colour,1,Semecarpus impressicostatus,pale yellow in bud,81
+petals,glands,1,Mangifera khoonmengiana,petals with circular brown gland-dots,40
+petals,size,1,Semecarpus minutipetalus,c. 0.2 mm long,82
+petals,texture,1,Mangifera khoonmengiana,membranous,40
+pistillodes,size,1,Pleiogynium timorense,pistillodes 0.6--1 mm across,69
+pulp,fusion,1,Solenocarpus,endocarp smooth and free from fibers,85
+pulp,venation,1,Solenocarpus philippinensis,smooth with faintly raised reticulation at the apical end,87
+stigma,fusion,1,Rhus,free or united,70
+style,fusion,1,Dracontomelon,connate at the apical part,17
+twigs,persistence,1,Mangifera parvifolia,persistent,43
