@@ -793,14 +793,18 @@ Bespoke checklist (decisions that changed per family):
   pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count` with
   `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..." sentence
   is the leaflet: shape, base, apex and hairs on the leaf traits with
-  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`.
-  "petiole and rachis" together is not `petiole_length`. A size "including the
-  wing" is scored with a note (Hou_2000 question 4). A Leguminosae subfamily
-  treatment is the family rank: `taxon_rank = subfamily`, scored
-  `inferred_from_family` (Hou_2000 question 7). Provisional (Prance_1995
-  question 2): leaves "with stomatal crypts" ->
-  `leaf_stomatal_position = encrypted`; "without stomatal crypts" has no level
-  and stays unmapped.
+  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`. The
+  same holds for a "blades" piece inside the leaf sentence of a compound leaf.
+  Lateral leaflets "on each side of rachis" ("lateral leaflets 9--12(--17) on
+  each side of rachis") -> `leaflet_count` with `unit = pairs` and
+  `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
+  leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
+  rachis" together is not `petiole_length`. A size "including the wing" is
+  scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
+  the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
+  (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
+  stomatal crypts" -> `leaf_stomatal_position = encrypted`; "without stomatal
+  crypts" has no level and stays unmapped.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
   Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
   `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;
