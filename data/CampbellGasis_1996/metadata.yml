@@ -583,7 +583,7 @@ questions:
   question10: |
     Inflorescence parts (p. 376): the male and female "peduncles" (2.5--20
     mm; 12--35 mm) are read as those of the raceme units and scored as
-    peduncle_length with entity_measured male or female raceme unit. The
+    inflorescence_peduncle_length with entity_measured male or female raceme unit. The
     bracts each subtend one flower, so their lengths are scored as
     flower_bract_length (male 5--10 mm; female 1--4 mm, first dimension of
     "1--4 x 2--3 mm" read as length although the bract may be wider than

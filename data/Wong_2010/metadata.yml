@@ -362,7 +362,7 @@ questions:
   question3:
     'Heterophylly: lateral and median leaves in four rows ("stem leaves
     dimorphic, distinguishable as larger ... lateral leaves and smaller ...
-    median leaves") are scored as leaf_heterogeneity = anisophyllous for all
+    median leaves") are scored as leaf_heterophylly = anisophyllous for all
     30 described taxa, including the erect species whose basal stem leaves
     are "generally monomorphic" below dimorphic branch leaves. Confirm.'
   question4:
