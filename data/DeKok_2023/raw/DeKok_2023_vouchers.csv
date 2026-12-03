@@ -1,0 +1,284 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Diospyros adenophora,lectotype,BO,BO-1358027,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia; printed 'sheet BO-1358027'
+Diospyros adenophora,isolectotype,K,K000792574,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia
+Diospyros adenophora,isolectotype,K,K000792575,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia
+Diospyros adenophora,isolectotype,MICH,MICH1218172,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia
+Diospyros adenophora,isolectotype,SING,SING0052853,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia
+Diospyros adenophora,isolectotype,US,US00344756,Henderson,SFN 22468,1929-08-05,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 22",Peninsular Malaysia
+Diospyros andamanica,lectotype,W,W0043143,Jelinek,105,,Tillangchong,Nicobar Is.,India,"Nomenclature, p. 23",type of basionym Macreightia andamanica (nom. nud.) / homotypic synonym Maba andamanica; printed 'Jelinek 105 [Expedition Novara 148]'; country inferred (Nicobar Islands)
+Diospyros andamanica,lectotype,KEP,10616,Mohd. Nur,SFN 11806,1923-12-01,Bukit Tangga,Negeri Sembilan,Malaysia,"Nomenclature, p. 23",Peninsular Malaysia; type of synonym Maba racemosa; printed '(lectotype KEP [10616]) designated by ... 306); isolectotypes' so parentheses are unbalanced
+Diospyros andamanica,isolectotype,BM,,Mohd. Nur,SFN 11806,1923-12-01,Bukit Tangga,Negeri Sembilan,Malaysia,"Nomenclature, p. 23",Peninsular Malaysia; type of synonym Maba racemosa; BM printed without catalogue number
+Diospyros andamanica,isolectotype,K,K000792374,Mohd. Nur,SFN 11806,1923-12-01,Bukit Tangga,Negeri Sembilan,Malaysia,"Nomenclature, p. 23",Peninsular Malaysia; type of synonym Maba racemosa
+Diospyros andamanica,isolectotype,SING,SING0053632,Mohd. Nur,SFN 11806,1923-12-01,Bukit Tangga,Negeri Sembilan,Malaysia,"Nomenclature, p. 23",Peninsular Malaysia; type of synonym Maba racemosa
+Diospyros andamanica,lectotype,KEP,10615,Henderson,SFN 22434,1929-08-04,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 24","Peninsular Malaysia; type of a synonym; the Type: citation follows the list 'Diospyros malayana, Maba punctata, D. malayana var. aequabilis' with no name attributed to it (probably var. aequabilis); printed 'lectotype: KEP [10615]'"
+Diospyros andamanica,isolectotype,K,,Henderson,SFN 22434,1929-08-04,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 24","Peninsular Malaysia; type of a synonym (see KEP row); printed 'K [2 sheets, no barcode]'"
+Diospyros andamanica,isolectotype,SING,SING0246704,Henderson,SFN 22434,1929-08-04,Kota Gelanggi,Pahang,Malaysia,"Nomenclature, p. 24",Peninsular Malaysia; type of a synonym (see KEP row)
+Diospyros apiculata,lectotype,K,K000792352,Maingay,s.n.,,Penang Hill,,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; printed 'Maingay s.n. [Kew Distr. 1514]'; locality printed 'Penang Hill' with no separate state
+Diospyros apiculata,isolectotype,BM,,Maingay,s.n.,,Penang Hill,,Malaysia,"Nomenclature, p. 25","Peninsular Malaysia; printed 'isolectotypes BM, K'; no catalogue number"
+Diospyros apiculata,isolectotype,K,,Maingay,s.n.,,Penang Hill,,Malaysia,"Nomenclature, p. 25","Peninsular Malaysia; printed 'isolectotypes BM, K'; no catalogue number; the lectotype sheet is K000792352"
+Diospyros apiculata,lectotype,BO,1351180,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis; printed 'sheet 1351180'
+Diospyros apiculata,isolectotype,A,A00015422,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,BM,BM00099762,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,BO,1363725,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis; printed 'sheet 1363725'
+Diospyros apiculata,isolectotype,CAS,CAS0033387,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,K,,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25","Peninsular Malaysia; type of synonym D. pahangensis; printed 'K [3 sheets, no barcode]'"
+Diospyros apiculata,isolectotype,KEP,10590,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,NY,NY00335050,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,MICH,MICH1192217,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,P,P00721700,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros apiculata,isolectotype,SING,SING0052340,Henderson,SFN 22296,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 25",Peninsular Malaysia; type of synonym D. pahangensis
+Diospyros areolata,lectotype,SING,SING0052908,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 26-27",Peninsular Malaysia
+Diospyros areolata,isolectotype,BM,,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia; BM printed without catalogue number
+Diospyros areolata,isolectotype,K,K000792561,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 27","Peninsular Malaysia; printed 'K [K000792561, SING [...' so the bracket after K000792561 is not closed"
+Diospyros areolata,isolectotype,SING,SING0052909,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia
+Diospyros areolata,isolectotype,SING,SING0052910,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia
+Diospyros areolata,isolectotype,SING,SING0246334,King's Coll.,5813,1884-04,Larut,Perak,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia
+Diospyros areolata,lectotype,KEP,10627,Foston,12865,1927-07-01,Raub,Pahang,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia; type of synonym D. pseudomalabarica
+Diospyros areolata,isolectotype,SING,SING0052424,Foston,12865,1927-07-01,Raub,Pahang,Malaysia,"Nomenclature, p. 27",Peninsular Malaysia; type of synonym D. pseudomalabarica
+Diospyros argentea,lectotype,K,K000792356,Griffith,3625,1845-01-27,,Melaka,Malaysia,"Nomenclature, p. 28",Peninsular Malaysia
+Diospyros argentea,isolectotype,P,P00721423,Griffith,3625,1845-01-27,,Melaka,Malaysia,"Nomenclature, p. 28",Peninsular Malaysia
+Diospyros bejaudii,lectotype,P,P00721441,Béjaud,23,1930-04-18,,,Cambodia,"Nomenclature, p. 29",
+Diospyros bejaudii,isolectotype,P,P02141496,Béjaud,23,1930-04-18,,,Cambodia,"Nomenclature, p. 29",closing parenthesis after the isolectotype missing in print
+Diospyros bejaudii,lectotype,BO,,Mohd. Haniff & Mohd. Nur,SFN 3984,1918-12-07,Pungah,,Thailand,"Nomenclature, p. 29","type of synonym D. retrofracta; printed 'Lower Siam [Thailand], Pungah'; BO printed without catalogue number"
+Diospyros bejaudii,isolectotype,K,K000792535,Mohd. Haniff & Mohd. Nur,SFN 3984,1918-12-07,Pungah,,Thailand,"Nomenclature, p. 29",type of synonym D. retrofracta
+Diospyros bibracteata,lectotype,BO,1358035,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia; printed 'sheet number 1358035'
+Diospyros bibracteata,isolectotype,BO,1360671,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia; printed 'sheet number 1360671'
+Diospyros bibracteata,isolectotype,K,K000792566,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia
+Diospyros bibracteata,isolectotype,K,K000792567,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia
+Diospyros bibracteata,isolectotype,MICH,MICH1218175,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia
+Diospyros bibracteata,isolectotype,SING,SING0246184,Henderson,SFN 24512,1931-05-25,Tembeling,Pahang,Malaysia,"Nomenclature, p. 31",Peninsular Malaysia
+Diospyros blumutensis,holotype,KEP,10718,Whitmore,FRI 8793,1968-05-15,"Kluang FR, G. Belumut",Johor,Malaysia,"Nomenclature, p. 33",Peninsular Malaysia
+Diospyros blumutensis,isotype,A,A00062574,Whitmore,FRI 8793,1968-05-15,"Kluang FR, G. Belumut",Johor,Malaysia,"Nomenclature, p. 33",Peninsular Malaysia
+Diospyros blumutensis,isotype,K,,Whitmore,FRI 8793,1968-05-15,"Kluang FR, G. Belumut",Johor,Malaysia,"Nomenclature, p. 33",Peninsular Malaysia; K printed without catalogue number
+Diospyros blumutensis,isotype,SING,SING0249770,Whitmore,FRI 8793,1968-05-15,"Kluang FR, G. Belumut",Johor,Malaysia,"Nomenclature, p. 33",Peninsular Malaysia
+Diospyros borneensis,lectotype,K,K000792665,Motley,7,,Tamgong Vinbong,Labuan,Malaysia,"Nomenclature, p. 35","Borneo; printed 'Borneo, Labuan, Tamgong Vinbong'; country inferred (Labuan)"
+Diospyros brandisiana,lectotype,HBG,HBG507427,Brandis,951,1862-03,Domdamee Forests,,Myanmar,"Nomenclature, p. 36",
+Diospyros buxifolia,lectotype,L,L0005887,Blume,s.n.,,,Java,Indonesia,"Nomenclature, p. 36-37",type of basionym Leucoxylum buxifolium; country inferred (Java)
+Diospyros buxifolia,isolectotype,L,L00055886,Blume,s.n.,,,Java,Indonesia,"Nomenclature, p. 37","type of basionym Leucoxylum buxifolium; printed 'L [L00055886, female plants only]'; barcode has one more digit than the lectotype L0005887 (possible typo)"
+Diospyros buxifolia,lectotype,SING,SING0052304,Ridley,16349,1911-07,"G. Tahan, Kuala Teku",Pahang,Malaysia,"Nomenclature, p. 37",Peninsular Malaysia; type of synonym Maba elegans / D. elegantissima (Type: follows both names)
+Diospyros cauliflora,lectotype,L,L0005903,Blume,s.n.,,G. Parang,Java,Indonesia,"Nomenclature, p. 38",country inferred (Java)
+Diospyros cauliflora,lectotype,SING,SING0052303,Ridley,2268,1891-08-12,Kuala Tembeling,Pahang,Malaysia,"Nomenclature, p. 38",Peninsular Malaysia; type of synonym D. caliginosa
+Diospyros cauliflora,lectotype,SING,SING0053634,Ridley,14579,1904-08,Lenggong,Perak,Malaysia,"Nomenclature, p. 38",Peninsular Malaysia; type of synonym D. trunciflora
+Diospyros clavigera,lectotype,K,K000792595,Griffith,s.n.,1845,,Melaka,Malaysia,"Nomenclature, p. 40",Peninsular Malaysia; printed 'Griffith s.n. [Kew Distrib. 3635]'
+Diospyros clavigera,lectotype,SING,SING0053018,Hamid,2322,1918-12-24,"Dindings, Pangkor, Sg. Pinang",Perak,Malaysia,"Nomenclature, p. 40",Peninsular Malaysia; type of synonym D. malaccensis
+Diospyros clavigera,isolectotype,SING,SING0053020,Hamid,2322,1918-12-24,"Dindings, Pangkor, Sg. Pinang",Perak,Malaysia,"Nomenclature, p. 40",Peninsular Malaysia; type of synonym D. malaccensis; printed 'isolectotype [SING0053020]' without herbarium code (SING taken from barcode prefix)
+Diospyros confertiflora,lectotype,K,K000792510,Motley,205,,Labuan,,Malaysia,"Nomenclature, p. 41","Borneo; type of basionym Maba confertiflora; printed 'Borneo, Labuan'; country inferred (Labuan); state not separately printed"
+Diospyros confertiflora,neotype,K,,Burkill & Holttum,7855,1922-09,Fraser's Hill,Selangor,Malaysia,"Nomenclature, p. 41",Peninsular Malaysia; type of synonym Maba perakensis; K printed without catalogue number
+Diospyros conformis,lectotype,KEP,10814,Hamid,SFN 10384,1925-08-05,Ulu Sg. Bing,Perak,Malaysia,"Nomenclature, p. 43",Peninsular Malaysia
+Diospyros conformis,isolectotype,KEP,181353,Hamid,SFN 10384,1925-08-05,Ulu Sg. Bing,Perak,Malaysia,"Nomenclature, p. 43",Peninsular Malaysia
+Diospyros daemona,lectotype,BO,1353451,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia; printed 'sheet 1353451'
+Diospyros daemona,isolectotype,BO,1353450,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44","Peninsular Malaysia; printed 'sheets 1353450, 1354043'"
+Diospyros daemona,isolectotype,BO,1354043,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44","Peninsular Malaysia; printed 'sheets 1353450, 1354043'"
+Diospyros daemona,isolectotype,K,,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia; K printed without catalogue number
+Diospyros daemona,isolectotype,KEP,10807,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia
+Diospyros daemona,isolectotype,MICH,MICH1218178,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia
+Diospyros daemona,isolectotype,NY,NY00335011,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia
+Diospyros daemona,isolectotype,SING,SING0247221,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia
+Diospyros daemona,isolectotype,US,US00344755,Henderson,SFN 25030,1931-10-03,Bt. Chintamanis,Pahang,Malaysia,"Nomenclature, p. 44",Peninsular Malaysia
+Diospyros dictyoneura,lectotype,K,K000792679,Beccari,PB 2615,1866-09,"Mt. Matang, near Kuching",Sarawak,Malaysia,"Nomenclature, p. 45",Borneo
+Diospyros dictyoneura,isolectotype,FI,FI008993,Beccari,PB 2615,1866-09,"Mt. Matang, near Kuching",Sarawak,Malaysia,"Nomenclature, p. 45",Borneo
+Diospyros dictyoneura,isolectotype,P,P00721798,Beccari,PB 2615,1866-09,"Mt. Matang, near Kuching",Sarawak,Malaysia,"Nomenclature, p. 45",Borneo
+Diospyros dictyoneura,lectotype,SING,SING00052423,Wray,501,1889,Larut,Perak,Malaysia,"Nomenclature, p. 45",Peninsular Malaysia; type of synonym D. perakensis; barcode printed with 8 digits (SING00052423) unlike most SING barcodes
+Diospyros dictyoneura,isolectotype,SING,SING00052421,Wray,501,1889,Larut,Perak,Malaysia,"Nomenclature, p. 45","Peninsular Malaysia; type of synonym D. perakensis; printed 'SING [SING00052421, SING00052422]'"
+Diospyros dictyoneura,isolectotype,SING,SING00052422,Wray,501,1889,Larut,Perak,Malaysia,"Nomenclature, p. 45","Peninsular Malaysia; type of synonym D. perakensis; printed 'SING [SING00052421, SING00052422]'"
+Diospyros diepenhorstii,lectotype,L,L0005929,Diepenhorst,HB.2176,,Priaman,W Sumatra,Indonesia,"Nomenclature, p. 46",country inferred (Sumatra)
+Diospyros diepenhorstii,isolectotype,BO,BO-1891444,Diepenhorst,HB.2176,,Priaman,W Sumatra,Indonesia,"Nomenclature, p. 46",country inferred (Sumatra)
+Diospyros diepenhorstii,isolectotype,U,U0001642,Diepenhorst,HB.2176,,Priaman,W Sumatra,Indonesia,"Nomenclature, p. 46",country inferred (Sumatra)
+Diospyros diepenhorstii,lectotype,SING,SING0012222,Ridley,8101,1896-10,Bt. Timah,,Singapore,"Nomenclature, p. 46","type of synonym D. pyrifera; printed 'Singapore, Bt. Timah'"
+Diospyros diepenhorstii,isolectotype,K,,Ridley,8101,1896-10,Bt. Timah,,Singapore,"Nomenclature, p. 46",type of synonym D. pyrifera; K printed without catalogue number
+Diospyros ellipsoidea,lectotype,K,K000792361,King's Coll.,7689,1885-05,Larut,Perak,Malaysia,"Nomenclature, p. 48",Peninsular Malaysia
+Diospyros ellipsoidea,isolectotype,K,,King's Coll.,7689,1885-05,Larut,Perak,Malaysia,"Nomenclature, p. 48",Peninsular Malaysia; K printed without catalogue number; the lectotype is also at K
+Diospyros ferrea,lectotype,C,C10010827,Koenig,s.n.,,Malabar,,India,"Nomenclature, p. 49",type of basionym Ehretia ferrea
+Diospyros ferrea,isolectotype,C,C10010826,Koenig,s.n.,,Malabar,,India,"Nomenclature, p. 49",type of basionym Ehretia ferrea
+Diospyros ferrea,isolectotype,C,C10010825,Koenig,s.n.,,Malabar,,India,"Nomenclature, p. 49",type of basionym Ehretia ferrea
+Diospyros ferrea,isolectotype,C,C10010828,Koenig,s.n.,,Malabar,,India,"Nomenclature, p. 49",type of basionym Ehretia ferrea
+Diospyros ferrea var. ferrea,lectotype,SING,SING0246487,Curtis,s.n.,1890-06,Kubang Ulu,Seberang Prai [Province Wellesley],Malaysia,"Nomenclature, p. 49","Peninsular Malaysia; the Type: citation follows a list of synonyms (Pisonia buxifolia, Ferreola buxifolia, ..., Maba buxifolia var. rhomboidea, D. ferrea var. buxifolia) without saying which name it belongs to"
+Diospyros foxworthyi,lectotype,KEP,10743,Foxworthy,10447,1925-07-22,Ulu Ibul,Perak,Malaysia,"Nomenclature, p. 51",Peninsular Malaysia
+Diospyros foxworthyi,isolectotype,K,K000792576,Foxworthy,10447,1925-07-22,Ulu Ibul,Perak,Malaysia,"Nomenclature, p. 51",Peninsular Malaysia
+Diospyros foxworthyi,isolectotype,SING,SING0052937,Foxworthy,10447,1925-07-22,Ulu Ibul,Perak,Malaysia,"Nomenclature, p. 51",Peninsular Malaysia
+Diospyros frutescens,lectotype,L,L0005950,Blume,s.n.,,,Java,Indonesia,"Nomenclature, p. 52",country inferred (Java); closing parenthesis after the isolectotypes missing in print
+Diospyros frutescens,isolectotype,L,L0005948,Blume,s.n.,,,Java,Indonesia,"Nomenclature, p. 52",country inferred (Java)
+Diospyros frutescens,isolectotype,L,L0005949,Blume,s.n.,,,Java,Indonesia,"Nomenclature, p. 52",country inferred (Java)
+Diospyros frutescens,lectotype,K,K000792587,King's Coll.,8229,1883-09,,Perak,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. kunstleri
+Diospyros frutescens,isolectotype,E,,King's Coll.,8229,1883-09,,Perak,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. kunstleri; E printed without catalogue number
+Diospyros frutescens,isolectotype,P,P00721599,King's Coll.,8229,1883-09,,Perak,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. kunstleri
+Diospyros frutescens,holotype,K,K001361315,Curtis,2942,1893-07,Pungah [=Phangnga],,Thailand,"Nomenclature, p. 52","type of synonym D. curtisii; printed 'Lower Siam [Peninsular Thailand], Pungah [=Phangnga]'"
+Diospyros frutescens,lectotype,KEP,10917,Yeop with Foxworthy,864,1920-03-23,"Kuantan, Teluk Sesih",Pahang,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. cymosa; printed 'Yeop 864 with Foxworthy'
+Diospyros frutescens,isolectotype,K,K000792588,Yeop with Foxworthy,864,1920-03-23,"Kuantan, Teluk Sesih",Pahang,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. cymosa
+Diospyros frutescens,isolectotype,SING,SING0052911,Yeop with Foxworthy,864,1920-03-23,"Kuantan, Teluk Sesih",Pahang,Malaysia,"Nomenclature, p. 52",Peninsular Malaysia; type of synonym D. cymosa
+Diospyros gambleana,holotype,SING,SING0052938,Ridley,s.n.,1898-10,G. Keledang,Perak,Malaysia,"Nomenclature, p. 54",Peninsular Malaysia
+Diospyros graciliflora,lectotype,K,K000792494,Beccari,PB 1560,1866-05,Mt Matang,Sarawak,Malaysia,"Nomenclature, p. 55",Borneo
+Diospyros graciliflora,isolectotype,FI,FI008992,Beccari,PB 1560,1866-05,Mt Matang,Sarawak,Malaysia,"Nomenclature, p. 55",Borneo
+Diospyros graciliflora,isolectotype,L,L0005960,Beccari,PB 1560,1866-05,Mt Matang,Sarawak,Malaysia,"Nomenclature, p. 55",Borneo
+Diospyros hasseltii,,,,Kuhl & van Hasselt,Pl. 2b,,,,Indonesia,"Nomenclature, p. 55","type is a plate (Pl. 2b, 'Plate at Bogor, n.v.'), not a herbarium specimen; status and institution not given; country inferred (Bogor)"
+Diospyros hasseltii,lectotype,K,K000792680,Horsfield,1182,,,Java,Indonesia,"Nomenclature, p. 55",type of synonym D. horsfieldii; country inferred (Java)
+Diospyros hasseltii,lectotype,K,K000792583,Curtis,1453,1888,Waterfall valley,Penang,Malaysia,"Nomenclature, p. 56",Peninsular Malaysia; type of synonym D. brachiata
+Diospyros hasseltii,isolectotype,SING,SING0052913,Curtis,1453,1888,Waterfall valley,Penang,Malaysia,"Nomenclature, p. 56",Peninsular Malaysia; type of synonym D. brachiata
+Diospyros holttumii,lectotype,BO,1354011,Holttum,15122,1925-08-23,"P. Dayang Bunting, Langkawi",Kedah,Malaysia,"Nomenclature, p. 57",Peninsular Malaysia; printed 'sheet 1354011'
+Diospyros holttumii,isolectotype,K,K000792559,Holttum,15122,1925-08-23,"P. Dayang Bunting, Langkawi",Kedah,Malaysia,"Nomenclature, p. 57",Peninsular Malaysia
+Diospyros holttumii,isolectotype,SING,SING0053010,Holttum,15122,1925-08-23,"P. Dayang Bunting, Langkawi",Kedah,Malaysia,"Nomenclature, p. 57",Peninsular Malaysia
+Diospyros insidiosa,lectotype,KEP,KEP10914,Henderson,21730,1929-04-20,"P. Tioman, above Teluk Raya",Pahang,Malaysia,"Nomenclature, p. 58",Peninsular Malaysia
+Diospyros insidiosa,isolectotype,K,K000792359,Henderson,21730,1929-04-20,"P. Tioman, above Teluk Raya",Pahang,Malaysia,"Nomenclature, p. 58",Peninsular Malaysia
+Diospyros insidiosa,isolectotype,SING,SING0052939,Henderson,21730,1929-04-20,"P. Tioman, above Teluk Raya",Pahang,Malaysia,"Nomenclature, p. 58",Peninsular Malaysia
+Diospyros insidiosa,isolectotype,SING,SING0052940,Henderson,21730,1929-04-20,"P. Tioman, above Teluk Raya",Pahang,Malaysia,"Nomenclature, p. 58",Peninsular Malaysia
+Diospyros insidiosa,holotype,KEP,KEP10865,Cockburn,FRI 10915,1968-09-07,G. Tapis,Pahang,Malaysia,"Nomenclature, p. 58","Peninsular Malaysia; type of synonym D. ismailii (syn. nov.); printed 'Cockburn FRI 10915 Peninsular Malaysia, Pahang, G. Tapis, 7 Sept 1968'"
+Diospyros insidiosa,isotype,SING,SING0249407,Cockburn,FRI 10915,1968-09-07,G. Tapis,Pahang,Malaysia,"Nomenclature, p. 58",Peninsular Malaysia; type of synonym D. ismailii (syn. nov.)
+Diospyros johorensis,holotype,KEP,10938,Suppiah,KEP 98984,1966-11-19,"Kota Tinggi, Panti FR",Johor,Malaysia,"Nomenclature, p. 60",Peninsular Malaysia
+Diospyros johorensis,isotype,K,,Suppiah,KEP 98984,1966-11-19,"Kota Tinggi, Panti FR",Johor,Malaysia,"Nomenclature, p. 60",Peninsular Malaysia; K printed without catalogue number
+Diospyros johorensis,isotype,SING,SING0250225,Suppiah,KEP 98984,1966-11-19,"Kota Tinggi, Panti FR",Johor,Malaysia,"Nomenclature, p. 60",Peninsular Malaysia
+Diospyros kingii,lectotype,SING,SING0053013,King's Coll.,3072,1882-06,Larut,Perak,Malaysia,"Nomenclature, p. 62",Peninsular Malaysia
+Diospyros kingii,isolectotype,SING,SING0053014,King's Coll.,3072,1882-06,Larut,Perak,Malaysia,"Nomenclature, p. 62",Peninsular Malaysia
+Diospyros kurzii,lectotype,K,K000792478,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,isolectotype,K,K000792477,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,isolectotype,K,K000792479,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,isolectotype,M,M0173842,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,isolectotype,M,M0173843,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,isolectotype,M,M0173844,Kurz,s.n.,,,Andaman Is.,India,"Nomenclature, p. 63",country inferred (Andaman Islands)
+Diospyros kurzii,lectotype,K,K000792600,King's Coll.,2993,1882-04,Larut,Perak,Malaysia,"Nomenclature, p. 63",Peninsular Malaysia; type of synonym D. wrayi
+Diospyros kurzii,isolectotype,P,P00721775,King's Coll.,2993,1882-04,Larut,Perak,Malaysia,"Nomenclature, p. 63",Peninsular Malaysia; type of synonym D. wrayi
+Diospyros kurzii,lectotype,KEP,KEP10937,Ahwad with Foxworthy,5093,1920-01-06,"Bentong, Jemampang",Pahang,Malaysia,"Nomenclature, p. 63",Peninsular Malaysia; type of synonym D. pubicarpa; printed 'Ahwad 5093 with Foxworthy'
+Diospyros kurzii,isolectotype,K,K000792599,Ahwad with Foxworthy,5093,1920-01-06,"Bentong, Jemampang",Pahang,Malaysia,"Nomenclature, p. 63",Peninsular Malaysia; type of synonym D. pubicarpa
+Diospyros kurzii,isolectotype,SING,SING0248148,Ahwad with Foxworthy,5093,1920-01-06,"Bentong, Jemampang",Pahang,Malaysia,"Nomenclature, p. 63",Peninsular Malaysia; type of synonym D. pubicarpa
+Diospyros lanceifolia,lectotype,K,,Roxburgh,Pl. no: 2508,,Sylhet,,Bangladesh,"Nomenclature, p. 64","printed 'Roxburgh, Pl. no: 2508'; K printed without catalogue number; designated by Singh 2005"
+Diospyros lanceifolia var. lanceifolia,lectotype,G,G0014201,Wallich,EIC 4127,1822,,,Singapore,"Nomenclature, p. 65","type of synonym D. lucida; printed 'Wallich [EIC 4127], 1822, Singapore'"
+Diospyros lanceifolia var. lanceifolia,isolectotype,K-W,K001038208,Wallich,EIC 4127,1822,,,Singapore,"Nomenclature, p. 65",type of synonym D. lucida
+Diospyros lanceifolia var. lanceifolia,lectotype,K,,Maingay,3029,1867/1868,,Melaka [Malacca],Malaysia,"Nomenclature, p. 65","Peninsular Malaysia; type of synonym D. pachyphylla; printed 'Maingay 3029 [Kew Distr. 974], 1867/68'; K printed '[no barcode]'"
+Diospyros lanceifolia var. lanceifolia,isolectotype,K,,Maingay,3029,1867/1868,,Melaka [Malacca],Malaysia,"Nomenclature, p. 65",Peninsular Malaysia; type of synonym D. pachyphylla; K printed '[no barcode]'; the lectotype is also at K
+Diospyros lanceifolia var. lanceifolia,isolectotype,P,P00721665,Maingay,3029,1867/1868,,Melaka [Malacca],Malaysia,"Nomenclature, p. 65",Peninsular Malaysia; type of synonym D. pachyphylla
+Diospyros latisepala,lectotype,SING,SING0247435,Kunstler,7637,1885-05,"Larut, G. Pondok",Perak,Malaysia,"Nomenclature, p. 66",Peninsular Malaysia
+Diospyros latisepala,isolectotype,E,,Kunstler,7637,1885-05,"Larut, G. Pondok",Perak,Malaysia,"Nomenclature, p. 66",Peninsular Malaysia; printed 'E [no barcode]'
+Diospyros latisepala,isolectotype,K,K000792598,Kunstler,7637,1885-05,"Larut, G. Pondok",Perak,Malaysia,"Nomenclature, p. 66",Peninsular Malaysia
+Diospyros latisepala,isolectotype,L,L0005990,Kunstler,7637,1885-05,"Larut, G. Pondok",Perak,Malaysia,"Nomenclature, p. 66",Peninsular Malaysia
+Diospyros longipilosa,holotype,BKF,BKF080052,Larsen & Larsen,33348,1974-04-25,Hat Him Dam,Ranong,Thailand,"Nomenclature, p. 68","printed 'Peninsular Thailand, Ranong, Hat Him Dam'"
+Diospyros longipilosa,holotype,KEP,11992,Loh,FRI 13436,1969-09-15,Ulu Telemong FR,Terengganu,Malaysia,"Nomenclature, p. 68","Peninsular Malaysia; type of synonym D. trengganuensis; printed 'Ulu Terengganu, Ulu Telemong FR' (state inferred as Terengganu)"
+Diospyros longipilosa,isotype,A,A00062579,Loh,FRI 13436,1969-09-15,Ulu Telemong FR,Terengganu,Malaysia,"Nomenclature, p. 68",Peninsular Malaysia; type of synonym D. trengganuensis; state inferred from 'Ulu Terengganu'
+Diospyros longipilosa,isotype,SING,SING0250090,Loh,FRI 13436,1969-09-15,Ulu Telemong FR,Terengganu,Malaysia,"Nomenclature, p. 68",Peninsular Malaysia; type of synonym D. trengganuensis; state inferred from 'Ulu Terengganu'
+Diospyros maingayi,lectotype,K,K000792370,Maingay,1702,1867-10-25,,Melaka,Malaysia,"Nomenclature, p. 70",Peninsular Malaysia; type of basionym Maba maingayi; printed 'Maingay 1702 [Kew Distr. 976]'; closing parenthesis missing in print
+Diospyros maingayi,lectotype,K,K000792367,Ridley,2755,1891,Singapore Botanic Gardens Jungle,,Singapore,"Nomenclature, p. 70",type of synonym D. bilocularis; printed 'K [[K000792367]' (double bracket)
+Diospyros maingayi,isolectotype,BM,,Ridley,2755,1891,Singapore Botanic Gardens Jungle,,Singapore,"Nomenclature, p. 70",type of synonym D. bilocularis; printed 'BM [no barcode]'
+Diospyros maingayi,isolectotype,E,E00318416,Ridley,2755,1891,Singapore Botanic Gardens Jungle,,Singapore,"Nomenclature, p. 70",type of synonym D. bilocularis
+Diospyros maingayi,isolectotype,K,K000792368,Ridley,2755,1891,Singapore Botanic Gardens Jungle,,Singapore,"Nomenclature, p. 70",type of synonym D. bilocularis
+Diospyros maingayi,isolectotype,K,K000792369,Ridley,2755,1891,Singapore Botanic Gardens Jungle,,Singapore,"Nomenclature, p. 70",type of synonym D. bilocularis
+Diospyros montana,lectotype,,,Roxburgh,Pl. Coromandel 1 (1795) pl. 48,,,,,"Nomenclature, p. 71","type is a published plate, not a herbarium specimen; designated by Singh 2005; no collector printed (Roxburgh is the author of the plate)"
+Diospyros montana,lectotype,,,Roxburgh,Pl. Coromandel 1 (1795) pl. 50,,,,,"Nomenclature, p. 71","type of synonym D. cordifolia; type is a published plate, not a herbarium specimen; designated by Singh 2005"
+Diospyros montana,lectotype,SING,SING0052425,Hamid,CF3827,1919-04-16,"Lower Siam [Southwest, Hat Sunuh or Lajburi]",,Thailand,"Nomenclature, p. 72",type of synonym D. pubicalyx
+Diospyros montana,isolectotype,K,K001089523,Hamid,CF3827,1919-04-16,"Lower Siam [Southwest, Hat Sunuh or Lajburi]",,Thailand,"Nomenclature, p. 72",type of synonym D. pubicalyx
+Diospyros nutans,lectotype,K,K000792353,King's Coll.,3513,1882-10,,Perak,Malaysia,"Nomenclature, p. 73",Peninsular Malaysia
+Diospyros nutans,isolectotype,K,K000792354,King's Coll.,3513,1882-10,,Perak,Malaysia,"Nomenclature, p. 73",Peninsular Malaysia
+Diospyros oblonga,lectotype,K-W,K001038214,Wallich,s.n.,1822-08,,Penang,Malaysia,"Nomenclature, p. 75",Peninsular Malaysia; type of homotypic synonym D. pilosanthera var. oblonga; printed 'Wallich s.n. (EICH no. 4124)'
+Diospyros oblonga,isolectotype,G,G00142427,Wallich,s.n.,1822-08,,Penang,Malaysia,"Nomenclature, p. 75",Peninsular Malaysia; type of homotypic synonym D. pilosanthera var. oblonga
+Diospyros oblonga,neotype,US,US00623728,Ramos,Species Blancoanae No. 820,1915-02-11,Luzon,Batangas Prov.,Philippines,"Nomenclature, p. 75",type of heterotypic synonym D. pilosanthera; printed 'Batangas Prov. Luzon'; closing parenthesis missing in print
+Diospyros oblonga var. chikusensis,holotype,KEP,11423,Speldewinde,KEP 11749,1926-09-18,Chikus FR,Perak,Malaysia,"Nomenclature, p. 76",Peninsular Malaysia; type of basionym D. pilosanthera var. chikusensis
+Diospyros oblonga var. chikusensis,isotype,SING,SING0248146,Speldewinde,KEP 11749,1926-09-18,Chikus FR,Perak,Malaysia,"Nomenclature, p. 76",Peninsular Malaysia; type of basionym D. pilosanthera var. chikusensis
+Diospyros oblonga var. helferi,lectotype,K,,Helfer,3632,,Tenasserim or Andamans Is.,,,"Nomenclature, p. 77",type of basionym D. helferi; K printed without catalogue number; designated by Singh 2005; closing parenthesis missing in print; state and country not printed
+Diospyros oblonga var. nurii,holotype,KEP,11396,Kochummen,FRI 23148,1975-10-27,Kuala Langat FR,Selangor,Malaysia,"Nomenclature, p. 78",Peninsular Malaysia; type of basionym D. pilosanthera var. nurii
+Diospyros oblonga var. nurii,isotype,K,K000792586,Kochummen,FRI 23148,1975-10-27,Kuala Langat FR,Selangor,Malaysia,"Nomenclature, p. 78",Peninsular Malaysia; type of basionym D. pilosanthera var. nurii
+Diospyros pauciflora,lectotype,SING,SING0052822,King's Coll.,7363,1885-03,Larut,Perak,Malaysia,"Nomenclature, p. 79",Peninsular Malaysia
+Diospyros pauciflora,isolectotype,P,P00721666,King's Coll.,7363,1885-03,Larut,Perak,Malaysia,"Nomenclature, p. 79",Peninsular Malaysia
+Diospyros penangiana,lectotype,K,K000792360,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros penangiana,isolectotype,BM,,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia; printed 'BM [no barcode]'
+Diospyros penangiana,isolectotype,K,K001345697,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros penangiana,isolectotype,K,K001345699,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros penangiana,isolectotype,L,L0538545,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros penangiana,isolectotype,SING,SING0052856,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros penangiana,isolectotype,SING,SING0247978,Curtis,2221,1890-02,,Penang,Malaysia,"Nomenclature, p. 80",Peninsular Malaysia
+Diospyros pendula,lectotype,L,L2665950,van Hasselt,s.n.,,"Bantam, Mt Pulassarie",Java,Indonesia,"Nomenclature, p. 82","printed 'L [L2665950, specimen on left side only]'; country inferred (Java); closing parenthesis missing in print"
+Diospyros pendula,lectotype,K-W,K001038209,Wallich,4128,1826,Amherst [Kyaikkami],,Myanmar,"Nomenclature, p. 82",type of synonym D. oleifolia
+Diospyros peregrina,,,,Rheede,Hort. Mal. 3 (1682) t. 41,,,,,"Nomenclature, p. 83","type is a published plate (Rheede, Hort. Mal. 3, t. 41), not a herbarium specimen; type of basionym Embryopteris peregrina; printed 'designated by Singh' with no status word; Garcinia malabarica Desr. type printed as 'not found'"
+Diospyros pyrrhocarpa,lectotype,U,U0001658,Diepenhorst,HB 2351,,Priaman,Sumatra,Indonesia,"Nomenclature, p. 85",country inferred (Sumatra)
+Diospyros pyrrhocarpa,lectotype,K,K000792569,King's Coll.,7676,1885-05,near G. Bubu,Perak,Malaysia,"Nomenclature, p. 85",Peninsular Malaysia; type of synonym D. reflexa
+Diospyros pyrrhocarpa,isolectotype,P,P00721682,King's Coll.,7676,1885-05,near G. Bubu,Perak,Malaysia,"Nomenclature, p. 85",Peninsular Malaysia; type of synonym D. reflexa
+Diospyros ridleyi,lectotype,SING,SING0052832,Ridley,s.n.,1889,Johor Baru,Johor,Malaysia,"Nomenclature, p. 86",Peninsular Malaysia
+Diospyros rigida,lectotype,FI,FI013000,Beccari,PB2285,1866-07,Mt Matang,Sarawak,Malaysia,"Nomenclature, p. 87",Borneo
+Diospyros rigida,isolectotype,K,K000792647,Beccari,PB2285,1866-07,Mt Matang,Sarawak,Malaysia,"Nomenclature, p. 87",Borneo
+Diospyros rufa,lectotype,SING,SING0052835,Kunstler,6712,1884-10,Larut,Perak,Malaysia,"Nomenclature, p. 88",Peninsular Malaysia
+Diospyros rufa,isolectotype,BM,,Kunstler,6712,1884-10,Larut,Perak,Malaysia,"Nomenclature, p. 88",Peninsular Malaysia; printed 'BM [no barcode]'
+Diospyros rufa,isolectotype,K,K000792577,Kunstler,6712,1884-10,Larut,Perak,Malaysia,"Nomenclature, p. 88",Peninsular Malaysia
+Diospyros rufa,isolectotype,K,K000792578,Kunstler,6712,1884-10,Larut,Perak,Malaysia,"Nomenclature, p. 88",Peninsular Malaysia
+Diospyros scortechinii,lectotype,K,K000792362,Scortechini,377,1884-04,,Perak,Malaysia,"Nomenclature, p. 90",Peninsular Malaysia
+Diospyros scortechinii,isolectotype,BM,,Scortechini,377,1884-04,,Perak,Malaysia,"Nomenclature, p. 90",Peninsular Malaysia; printed 'BM [no barcode]'
+Diospyros scortechinii,isolectotype,SING,SING0052902,Scortechini,377,1884-04,,Perak,Malaysia,"Nomenclature, p. 90",Peninsular Malaysia
+Diospyros scortechinii,lectotype,SING,SING00052823,Wray,3214,1888-09,Bt. Larut [Maxwell Hill],Perak,Malaysia,"Nomenclature, p. 90",Peninsular Malaysia; type of synonym D. nana; printed 'SING 00052823' (with a space); closing parenthesis missing in print
+Diospyros selangorensis,lectotype,SING,SING0052850,Burkill & Holttum,8883,1922-09-28,G. Semangkok,Selangor,Malaysia,"Nomenclature, p. 91",Peninsular Malaysia
+Diospyros selangorensis,isolectotype,KEP,11614,Burkill & Holttum,8883,1922-09-28,G. Semangkok,Selangor,Malaysia,"Nomenclature, p. 91",Peninsular Malaysia
+Diospyros siamang,lectotype,L,L0006065,For. Res. Inst. Buitenz.,T.198,1921-12-21,Palembang,Sumatra,Indonesia,"Nomenclature, p. 92","printed 'For. Res. Inst. Buitenz. T.198, Sumatra, 21 Dec. 1921, Sumatra, Palembang' (Sumatra printed twice); country inferred (Sumatra)"
+Diospyros siamang,isolectotype,BM,,For. Res. Inst. Buitenz.,T.198,1921-12-21,Palembang,Sumatra,Indonesia,"Nomenclature, p. 92",printed 'isolectotype BM' with no catalogue number; country inferred (Sumatra)
+Diospyros singaporensis,lectotype,SING,SING0248193,Deshmukh,s.n.,1920-01-13,"Cult. in Botanic Gardens, Singapore",,Singapore,"Nomenclature, p. 93",cultivated specimen; closing parenthesis missing in print
+Diospyros singaporensis,holotype,KEP,11543,Kochummen,FRI 16062,1970-07-25,Labis FR,Johor,Malaysia,"Nomenclature, p. 93",Peninsular Malaysia; type of synonym D. kochummenii (syn. nov.)
+Diospyros singaporensis,isotype,A,A00062577,Kochummen,FRI 16062,1970-07-25,Labis FR,Johor,Malaysia,"Nomenclature, p. 93",Peninsular Malaysia; type of synonym D. kochummenii (syn. nov.)
+Diospyros singaporensis,isotype,SING,SING0250081,Kochummen,FRI 16062,1970-07-25,Labis FR,Johor,Malaysia,"Nomenclature, p. 93",Peninsular Malaysia; type of synonym D. kochummenii (syn. nov.)
+Diospyros styraciformis,lectotype,SING,SING0052847,Ridley,3787,1892,Bt. Timah,,Singapore,"Nomenclature, p. 95","printed 'Singapore, Bt. Timah'"
+Diospyros styraciformis,isolectotype,BM,,Ridley,3787,1892,Bt. Timah,,Singapore,"Nomenclature, p. 95",printed 'BM [no barcode]'
+Diospyros subrhomboidea,lectotype,K,K000792366,King's Coll.,7302,1885-02,Larut,Perak,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia
+Diospyros subrhomboidea,isolectotype,BO,1678289,King's Coll.,7302,1885-02,Larut,Perak,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia; printed 'BO [1678289]'
+Diospyros subrhomboidea,isolectotype,E,,King's Coll.,7302,1885-02,Larut,Perak,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia; printed 'E [no barcode]'
+Diospyros subrhomboidea,isolectotype,P,P00721740,King's Coll.,7302,1885-02,Larut,Perak,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia
+Diospyros subrhomboidea,lectotype,KEP,,Symington,22778,1930-03-11,"Kajang, Sg. Lalang FR",Selangor,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia; type of synonym D. kajangensis; KEP printed without catalogue number
+Diospyros subrhomboidea,isolectotype,SING,SING0053012,Symington,22778,1930-03-11,"Kajang, Sg. Lalang FR",Selangor,Malaysia,"Nomenclature, p. 97",Peninsular Malaysia; type of synonym D. kajangensis
+Diospyros subrhomboidea,lectotype,KEP,10733,Baker,s.n.,1917-07-17,Singapore Botanic Gardens,,Singapore,"Nomenclature, p. 97","type of synonym D. confusa; printed 'Baker s.n., 17 July 1917, Singapore Botanic Gardens'"
+Diospyros sumatrana,lectotype,L,L0006080,Junghuhn,s.n.,,Angkola sup. Distr.,Sumatra,Indonesia,"Nomenclature, p. 98",type follows homotypic synonym Ebenus sumatrana and applies to the accepted name; country inferred (Sumatra); closing parenthesis missing in print
+Diospyros sumatrana,lectotype,K-W,K001127125,Porter,s.n.,,Penang,,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym Guatteria flavicans / D. flavicans / D. sumatrana var. flavicans; printed 'Porter s.n. [Wallich Cat. Num. 7295]'; closing parenthesis missing in print
+Diospyros sumatrana,lectotype,K,K000792594,Maingay,1703,,Melaka,,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. decipiens (and D. sumatrana var. decipiens); printed 'Maingay 1703 [Kew Distr. 972] ... the female only'
+Diospyros sumatrana,lectotype,BO,1681577,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita (nom. illegit.) (Type: follows both names); printed 'BO [1681577]' with no 'sheet'
+Diospyros sumatrana,isolectotype,BO,1680145,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita
+Diospyros sumatrana,isolectotype,KEP,11515,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita
+Diospyros sumatrana,isolectotype,MICH,1192226,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita; printed 'MICH [1192226]' without institution prefix
+Diospyros sumatrana,isolectotype,NY,00334765,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita; printed 'NY [00334765]' without institution prefix
+Diospyros sumatrana,isolectotype,SING,SING0249462,Henderson,22290,1929-07-30,G. Senyum,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. velutinosa / D. vestita
+Diospyros sumatrana,lectotype,SING,SING0248202,Yeop with Foxworthy,3166,1919-04-16,Lubuk Paku,Pahang,Malaysia,"Nomenclature, p. 98",Peninsular Malaysia; type of synonym D. tubicalyx; printed 'Yeop 3166 with Foxworthy'
+Diospyros sumatrana,isolectotype,KEP,11915,Yeop with Foxworthy,3166,1919-04-16,Lubuk Paku,Pahang,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. tubicalyx
+Diospyros sumatrana,isolectotype,SING,SING0248504,Yeop with Foxworthy,3166,1919-04-16,Lubuk Paku,Pahang,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. tubicalyx
+Diospyros sumatrana,lectotype,SING,SING0052923,Curtis,2907,1893-02,"G. Loscai, (Tongkah) Junk Seylan [=Jungceylon] Is.",,Thailand,"Nomenclature, p. 99",type of synonym D. dumosa; printed 'Thailand [Lower Siam]'
+Diospyros sumatrana,isolectotype,SING,SING0052924,Curtis,2907,1893-02,"G. Loscai, (Tongkah) Junk Seylan [=Jungceylon] Is.",,Thailand,"Nomenclature, p. 99",type of synonym D. dumosa
+Diospyros sumatrana,lectotype,SING,SING0053009,Henderson,11138,1923-06-18,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. hendersonii
+Diospyros sumatrana,isolectotype,SING,SING0053008,Henderson,11138,1923-06-18,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. hendersonii
+Diospyros sumatrana,isolectotype,SING,SING0246542,Henderson,11138,1923-06-18,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. hendersonii
+Diospyros sumatrana,holotype,SING,SING0136659,King's Coll.,8570,,,Perak,Malaysia,"Nomenclature, p. 99",Peninsular Malaysia; type of synonym D. glomerulata; closing parenthesis missing in print
+Diospyros tahanensis,lectotype,SING,SING0053633,Ridley,s.n.,1891-08,Tahan River,Pahang,Malaysia,"Nomenclature, p. 100",Peninsular Malaysia; printed 'SING 0053633' (with a space); closing parenthesis missing in print
+Diospyros toposia,,,,Nürvala,"Hortus Malabar part III, tab 42",,,,,"Nomenclature, p. 101","type is a published plate (printed 'Plate Nürvala in Hortus Malabar part III, tab 42'), not a herbarium specimen; status not given; closing quotation mark missing in print"
+Diospyros toposioides,lectotype,K,K000792572,King's Coll.,8242,,Lumut,Perak,Malaysia,"Nomenclature, p. 103",Peninsular Malaysia; printed '[lectotype K [K000792572]' (opening square bracket instead of parenthesis)
+Diospyros toposioides,isolectotype,K,K000792573,King's Coll.,8242,,Lumut,Perak,Malaysia,"Nomenclature, p. 103",Peninsular Malaysia
+Diospyros transitoria,lectotype,BO,680068,Hanif & Nur,SFN 4060,1918-12-16,,,Thailand,"Nomenclature, p. 104",printed 'Thailand [Lower Siam]'; printed 'BO [680068]' without 'sheet'
+Diospyros transitoria,isolectotype,K,K000792523,Hanif & Nur,SFN 4060,1918-12-16,,,Thailand,"Nomenclature, p. 104",
+Diospyros transitoria,isolectotype,SING,SING0052843,Hanif & Nur,SFN 4060,1918-12-16,,,Thailand,"Nomenclature, p. 104",
+Diospyros transitoria,holotype,SING,,Yakim,7729,1922-12-06,"Tasik Dayang Bunting, Langkawi",Kedah,Malaysia,"Nomenclature, p. 104",Peninsular Malaysia; type of synonym D. transitoria var. reticulata ('nom. lleg.' as printed); SING printed without catalogue number
+Diospyros tristis,lectotype,SING,SING0052839,Wray,2190,1888-07,,Perak,Malaysia,"Nomenclature, p. 105",Peninsular Malaysia; closing parenthesis missing in print
+Diospyros truncata,lectotype,P,,Zollinger,1156,1843-03-08,Tjikoya,Java,Indonesia,"Nomenclature, p. 106",printed 'P (n.v.)' (not seen); country inferred (Java)
+Diospyros truncata,isolectotype,S,S09-33801,Zollinger,1156,1843-03-08,Tjikoya,Java,Indonesia,"Nomenclature, p. 106",country inferred (Java)
+Diospyros truncata,lectotype,BO,1681480,Henderson,SFN 23471,1930-04-07,Cameron Highlands,Pahang,Malaysia,"Nomenclature, p. 106",Peninsular Malaysia; type of synonym D. truncata var. major; printed 'BO [1681480]' without 'sheet'
+Diospyros truncata,isolectotype,KEP,KEP12430,Henderson,SFN 23471,1930-04-07,Cameron Highlands,Pahang,Malaysia,"Nomenclature, p. 106",Peninsular Malaysia; type of synonym D. truncata var. major
+Diospyros truncata,isolectotype,SING,SING0248627,Henderson,SFN 23471,1930-04-07,Cameron Highlands,Pahang,Malaysia,"Nomenclature, p. 106",Peninsular Malaysia; type of synonym D. truncata var. major
+Diospyros undulata,lectotype,K-W,K001038226,Wallich,Cat. Num. 4136,1827,Amherst [Kyaikkami],,Myanmar,"Nomenclature, p. 108",
+Diospyros undulata,isolectotype,K,K000792428,Wallich,Cat. Num. 4136,1827,Amherst [Kyaikkami],,Myanmar,"Nomenclature, p. 108",
+Diospyros undulata,isolectotype,M,M0173990,Wallich,Cat. Num. 4136,1827,Amherst [Kyaikkami],,Myanmar,"Nomenclature, p. 108",
+Diospyros undulata var. cratericalyx,lectotype,BM,BM000884674,Kerr,2059,1911-09-18,"Sriracha, Nawng Kaw",,Thailand,"Nomenclature, p. 108",type of basionym D. cratericalyx
+Diospyros undulata var. cratericalyx,isolectotype,K,K000792551,Kerr,2059,1911-09-18,"Sriracha, Nawng Kaw",,Thailand,"Nomenclature, p. 108",type of basionym D. cratericalyx
+Diospyros variegata,lectotype,K,,Brandis,947,,,Pegu,Myanmar,"Nomenclature, p. 109",printed 'K (n.v.)' (not seen); designated by Singh 2005; closing bracket printed after the page citation ('245]')
+Diospyros variegata,isolectotype,HBG,HBG507426,Brandis,947,,,Pegu,Myanmar,"Nomenclature, p. 109",
+Diospyros venosa,lectotype,K-W,K001038207,Porter,s.n.,1824-07,,Penang,Malaysia,"Nomenclature, p. 110",Peninsular Malaysia; printed 'Porter s.n. [Wallich EIC 4126]'
+Diospyros venosa,isolectotype,G,G132794/1,Porter,s.n.,1824-07,,Penang,Malaysia,"Nomenclature, p. 110",Peninsular Malaysia
+Diospyros venosa,lectotype,K,K000792375,Helfer,EICH 3618,1839-01-10,Mergui,,Myanmar,"Nomenclature, p. 110",type of synonym Maba merguensis / D. merguensis; printed 'Helfer [EICH 3618]'
+Diospyros venosa,isolectotype,K,K000792387,Helfer,EICH 3618,1839-01-10,Mergui,,Myanmar,"Nomenclature, p. 110",type of synonym Maba merguensis / D. merguensis
+Diospyros venosa var. olivacea,lectotype,K,K000792373,King's Coll.,7877,1885-07,,Perak,Malaysia,"Nomenclature, p. 111",Peninsular Malaysia; type of basionym Maba olivacea
+Diospyros venosa var. olivacea,isolectotype,BM,,King's Coll.,7877,1885-07,,Perak,Malaysia,"Nomenclature, p. 111",Peninsular Malaysia; type of basionym Maba olivacea; printed 'BM [no barcode]'
+Diospyros venosa var. olivacea,isolectotype,SING,SING0052824,King's Coll.,7877,1885-07,,Perak,Malaysia,"Nomenclature, p. 111",Peninsular Malaysia; type of basionym Maba olivacea
+Diospyros wallichii,lectotype,SING,SING0249730,Curtis,2594,1890-06,Langkawi,Kedah,Malaysia,"Nomenclature, p. 113",Peninsular Malaysia
+Diospyros wallichii,isolectotype,K,,Curtis,2594,1890-06,Langkawi,Kedah,Malaysia,"Nomenclature, p. 113",Peninsular Malaysia; K printed without catalogue number
+Diospyros yeobi,lectotype,KEP,11898,Yeob,FMS 3229,1919-05-17,"Sg. Rompin, Batu Hampar",Pahang,Malaysia,"Nomenclature, p. 114-115",Peninsular Malaysia
+Diospyros yeobi,isolectotype,K,K000792579,Yeob,FMS 3229,1919-05-17,"Sg. Rompin, Batu Hampar",Pahang,Malaysia,"Nomenclature, p. 115",Peninsular Malaysia
+Diospyros yeobi,isolectotype,SING,SING0052862,Yeob,FMS 3229,1919-05-17,"Sg. Rompin, Batu Hampar",Pahang,Malaysia,"Nomenclature, p. 115",Peninsular Malaysia
+Diospyros bibracteata,figure specimen,,,,KEP 104596,,,,,"Figure 1, p. 32","Fig. 1A-G (twig, bract, flower bud, corolla, LS male flower, stamens, single stamen); 'KEP 104596' is a herbarium/accession number, collector not given"
+Diospyros bibracteata,figure specimen,,,Mohd Shah,MS 2032,,,,,"Figure 1, p. 32","Fig. 1H-I (infructescence, fruit from below)"
+Diospyros blumutensis,figure specimen,,,,FRI 8793,,,,,"Figure 2, p. 34","Fig. 2A-C (twig, flower, LS male flower); same number as the holotype; collector not printed in caption"
+Diospyros insidiosa,figure specimen,,,,FRI 10915,,,,,"Figure 3, p. 59",Fig. 3A (twig); same number as the type of synonym D. ismailii (Cockburn FRI 10915)
+Diospyros insidiosa,figure specimen,,,,FRI 11751,,,,,"Figure 3, p. 59","Fig. 3B-C (flower, LS male flower)"
+Diospyros insidiosa,figure specimen,,,,FRI 22114,,,,,"Figure 3, p. 59",Fig. 3D (portion of infructescence)
+Diospyros insidiosa,figure specimen,,,,FRI 20381,,,,,"Figure 3, p. 59",Fig. 3E (fruit from below to show calyx)
+Diospyros johorensis,figure specimen,,,,KEP 98984,,,,,"Figure 4, p. 61","Fig. 4A-B (twig, fruit); same number as the holotype (Suppiah KEP 98984)"
+Diospyros longipilosa,figure specimen,,,,FRI 17971,,,,,"Figure 5, p. 69","Fig. 5A-C (flowering twig, male flower, stamens)"
+Diospyros longipilosa,figure specimen,,,,FRI 11403,,,,,"Figure 5, p. 69","Fig. 5D-E (fruiting twig, ripe fruit and seed)"
+Diospyros nutans,figure specimen,,,,FRI 16765,,,,,"Figure 6, p. 74","Fig. 6A-G (flowering twig, lamina base, bract, flower bud, LS female flower, carpel, inflorescence)"
+Diospyros nutans,figure specimen,,,,FRI 19197,,,,,"Figure 6, p. 74",Fig. 6H (infructescence)
+Diospyros singaporensis,figure specimen,,,,FRI 16062,,,,,"Figure 7, p. 94","Fig. 7A and 7D (twig, stamens); same number as the type of synonym D. kochummenii (Kochummen FRI 16062)"
+Diospyros singaporensis,figure specimen,,,,FRI 16480,,,,,"Figure 7, p. 94",Fig. 7B (female flower - calyx and ovary)
+Diospyros singaporensis,figure specimen,,,,FRI 21967,,,,,"Figure 7, p. 94",Fig. 7C (male flower)
