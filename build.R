@@ -129,6 +129,10 @@ Lim_2010_config <- dataset_configure("data/Lim_2010/metadata.yml", definitions)
 Lim_2010_raw <- dataset_process("data/Lim_2010/data.csv", Lim_2010_config, schema, resource_metadata, unit_conversions)
 Lim_2010 <- dataset_update_taxonomy(Lim_2010_raw, taxon_list)
 
+Mabberley_2007_config <- dataset_configure("data/Mabberley_2007/metadata.yml", definitions)
+Mabberley_2007_raw <- dataset_process("data/Mabberley_2007/data.csv", Mabberley_2007_config, schema, resource_metadata, unit_conversions)
+Mabberley_2007 <- dataset_update_taxonomy(Mabberley_2007_raw, taxon_list)
+
 Ng_2002_config <- dataset_configure("data/Ng_2002/metadata.yml", definitions)
 Ng_2002_raw <- dataset_process("data/Ng_2002/data.csv", Ng_2002_config, schema, resource_metadata, unit_conversions)
 Ng_2002 <- dataset_update_taxonomy(Ng_2002_raw, taxon_list)
@@ -232,6 +236,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kochummen_1995,
   Kochummen_2000,
   Lim_2010,
+  Mabberley_2007,
   Ng_2002,
   Nooteboom_2010,
   NorEzzawanis_2010,
