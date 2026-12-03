@@ -702,7 +702,7 @@ sp <- bind_rows(
     p = "p90"
   ),
   s$row(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     SIN,
     "2",
     "2",
@@ -712,7 +712,7 @@ sp <- bind_rows(
     p = "p90"
   ),
   s$row(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     SIN,
     "20",
     "20",

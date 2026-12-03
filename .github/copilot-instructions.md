@@ -40,10 +40,17 @@ A Claude Code hook blocks edits to these files; CI fails if `build.R`,
 Do not change trait definitions in `config/traits.yml`. Raise the change
 upstream, then copy the updated file in.
 
-When an upstream copy renames a trait, leave `data.csv` alone. In each
-`metadata.yml`, keep `var_in` as the old name and set `trait_name` to the
-new one; also rename it in `substitutions` and the question text. Example:
-`var_in: peduncle_length`, `trait_name: inflorescence_peduncle_length`.
+When an upstream copy renames a trait, grep `data/` for the old name. In
+each `metadata.yml`, set `trait_name` to the new name; also rename it in
+`substitutions` and the question text. Then:
+
+- Flora datasets (with `raw/build_trait_data.R`): `data.csv` is generated.
+  Rename the trait in `raw/build_trait_data.R`, rerun it with
+  `flora_rebuild()`, and set `var_in` to the new name. The scripts stop on a
+  trait missing from `traits.yml`.
+- Other datasets: leave `data.csv` alone and keep `var_in` as the old name.
+  Example: `var_in: peduncle_length`,
+  `trait_name: inflorescence_peduncle_length`.
 
 ## Repository Profile
 
