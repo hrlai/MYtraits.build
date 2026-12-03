@@ -22,9 +22,10 @@ Most reviewers do not use GitHub, so they work in Word only:
    taxonomists and botanists", ranked most important first. The trait
    vocabulary and MYtraits team lists after it need no reply and have one
    comment box each.
-3. Each item shows its question in bold. A theme's questions follow under
-   "The N questions this item covers", a heading that starts collapsed
-   (Word 2013 or later); the reviewer opens it with the triangle beside it.
+3. Each theme shows its question in bold. Every item's questions, even a
+   single one, follow under "The N questions this item covers", a heading
+   that starts collapsed (Word 2013 or later); the reviewer opens it with
+   the triangle beside it.
    Then comes a "Your answer" heading and a shaded box. Yes, no or "not
    sure" is an answer; an empty box skips the item. A reviewer may also
    propose a trait the database lacks.
@@ -64,7 +65,7 @@ quarto render inst/notes/flora_questions/questions.qmd
 This writes `questions.md` and `questions.docx` next to the `.qmd`. Add
 `--to gfm` to write only `questions.md`. The two differ only where the
 formats do: the Word file has the name, email and answer boxes, and folds
-each theme's questions under collapsed headings where GitHub uses
+each item's questions under collapsed headings where GitHub uses
 collapsed blocks. Each Word answer box sits under its own Heading 4, which
 ends the fold above it.
 

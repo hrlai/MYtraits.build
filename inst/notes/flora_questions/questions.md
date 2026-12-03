@@ -139,13 +139,23 @@ Floras: CampbellGasis_1996, Cheek_2012, DeWilde_2018, Kiew_2010, Kochummen_2000,
 
 Floras: Ashton_2004 (Dipterocarpaceae). Rows affected: 308.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Ashton_2004 q2** (Dipterocarpaceae): Connectival appendage. Family "connective with more or less prominent appendage" and species clauses such as "connectival appendage aristate, sericeous, exceeding anther" are scored flower_anther_connective_extension = present_general (308 rows, mostly copied from the family). Its length relative to the anther ("c. 3x the length of anther", "short, vestigial") is not mapped to short_extension / long_extension. Confirm present_general, or ask for length levels to be scored.
+
+</details>
 
 ### `Turner_2014 q4`
 
 Floras: Turner_2014 (Annonaceae). Rows affected: 270.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Turner_2014 q4** (Annonaceae): Outer and inner petals. Annonaceae have two petal whorls described separately ("outer petals ovate-lanceolate, c. 18 x 9 mm; inner petals ... slightly smaller"). flower_petal_length and flower_colour carry entity_measured = outer petals or inner petals (about 270 length rows); petals described together have none. Confirm this split.
+
+</details>
 
 ### `inflorescence_axis_length`
 
@@ -166,7 +176,12 @@ Floras: Ashton_2004, CampbellGasis_1996, Hou_2000, Nooteboom_2010 (Dipterocarpac
 
 Floras: DeWilde_2018, Soepadmo_2000 (Fagaceae, Myristicaceae). Rows affected: 146.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Soepadmo_2000 q10** (Fagaceae): New mapping: "forming an angle of 40--60 degrees with the midrib" -\> leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c. 45" as a mean). Lateral vein number ("6--10 pairs") has no trait and is unmapped. Confirm the angle mapping.
+
+</details>
 
 ### `stamen_counting`
 
@@ -347,7 +362,12 @@ Floras: Kiew_2010, Pungga_1996 (Balanophoraceae, Casuarinaceae). Rows affected: 
 
 Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
+
+</details>
 
 ### `described_by_comparison`
 
@@ -531,7 +551,12 @@ Floras: CampbellGasis_1996, Kiew_2015, Kochummen_2000, Wong_2010 (Moraceae, Nymp
 
 Floras: Jaman_2020, NorEzzawanis_2010 (Cibotiaceae, Cyatheaceae). Rows affected: 21.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Jaman_2020 q3** (Cyatheaceae): Pinnule lobes as segments: where pinnules are "lobed almost to the costule" (or to 1--2 mm from it), lobe width, apex, margin and shape are scored as leaflet traits with entity_measured "pinnule lobes" (20 rows, 5 species). Lobes of pinnules cut half-way or less (C. gigantea, C. glabra, C. obscura, C. recommutata, C. squamulata) are unmapped. Confirm the threshold.
+
+</details>
 
 ### `leaf_hairs`
 
@@ -871,7 +896,12 @@ Floras: Adema_1996, Jones_1995 (Rutaceae, Sapindaceae). Rows affected: not count
 
 Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: 2.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **CampbellGasis_1996 q1** (Scyphostegiaceae): Placentation: the genus description says "ovules numerous, crowded on the slightly convex base of the ovary ... placentation parietal" (p. 376). Ovules on the base of the ovary read as basal, but the text names parietal. flower_gynoecium_placentation is scored parietal as printed (genus row and its copy to S. borneensis, 2 rows). Keep parietal, change to basal, or leave unmapped?
+
+</details>
 
 ### `cross_flora_conflict`
 
@@ -891,19 +921,34 @@ Floras: NorEzzawanis_2010_2 (Casuarinaceae). Rows affected: 1.
 
 Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: not counted.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **CampbellGasis_1996 q12** (Scyphostegiaceae): "base rounded, often decurrent down the petiole" (p. 376): the decurrent leaf base is scored as petiole_shape decurrent with commonness qualifier "often" (1 row). Confirm the trait, and that "often" is accepted in a species description.
+
+</details>
 
 ### `Jutta_2012 q13`
 
 Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Jutta_2012 q13** (Cycadaceae): Long-lived. Genus Ecology "They are long-lived, slow-growing" is scored life_history = perennial and copied to 4 taxa. Confirm.
+
+</details>
 
 ### `Jutta_2012 q9`
 
 Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 
+<details>
+<summary>The question this item covers</summary>
+
 - **Jutta_2012 q9** (Cycadaceae): Leaf arrangement. Genus "Leaves ... arranged in close whorls, forming a tufted terminal crown" is scored leaf_phyllotaxis = whorled at genus rank but not copied down, because cycad leaves are usually described as spirally arranged in flushes. Decide whether to keep whorled, copy it down, or leave it unmapped; the tufted crown is unmapped (candidate leaf_arrangement clustered).
+
+</details>
 
 ## Trait vocabulary questions
 
