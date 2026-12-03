@@ -142,6 +142,13 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
 Match local style in the file being edited.
 [Air](https://posit-dev.github.io/air/) formats R code (`air.toml`; `build.R` is
 excluded); pre-commit runs it.
+[Jarl](https://jarl.etiennebacher.com) lints it (`jarl.toml`); pre-commit runs
+it with `--min-r-version 4.6.0`. By hand:
+`jarl check . --min-r-version "$(cat .r-version)"`.
+
+- Use base R's `%notin%` (R 4.6.0 and later), not `!x %in% y`.
+- Silence a lint only with a reason:
+  `# jarl-ignore <rule>: <reason>` above the code it covers.
 
 - Keep existing pipe style (`%>%` or `|>`) within that file.
 - `library(...)` at file top is acceptable where already used.
@@ -290,6 +297,8 @@ Pre-commit (`.pre-commit-config.yaml`; run `pre-commit install` once per
 clone):
 
 - Air formats R scripts.
+- Jarl lints R, R Markdown and Quarto files (`jarl.toml`). It reports and does
+  not fix: run `jarl check --fix` by hand.
 - rumdl lints and fixes Markdown at 80 columns (`.rumdl.toml`). `README.md`,
   `requests.md` and the `flora_coverage/*_summary.md` reports are generated
   and skipped.
