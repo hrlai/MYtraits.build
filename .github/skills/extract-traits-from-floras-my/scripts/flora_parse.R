@@ -700,3 +700,50 @@ flora_cat_rows <- function(
   }
   out
 }
+
+#' Month calendar from flowering or fruiting text
+#'
+#' Reads the months named in a phenology clause ("Flowering in March--May
+#' and September", "fruiting from November to February") as a 12-character
+#' `y`/`n` string, January first. A dash, "to" or "-" between two months
+#' joins them into a span, wrapping past December. "Throughout the year",
+#' "the whole year round" or "all (the) year" give every month. Seasons are
+#' never converted (standing rule "Tropical, aseasonal"); a clause with no
+#' month gives `NA`. Split a clause with a qualified part ("mainly in
+#' March--May") before calling, so each part gets its own row.
+#'
+#' @param x one clause.
+#' @return A `y`/`n` string of length 12, or `NA_character_`.
+flora_calendar <- function(x) {
+  if (
+    str_detect(
+      x,
+      "(?i)throughout the year|the whole year round|all (the )?year|year-round"
+    )
+  ) {
+    return(strrep("y", 12))
+  }
+  months <- month.name
+  tok <- str_extract_all(
+    x,
+    paste0(paste(months, collapse = "|"), "|–|-|\\bto\\b|,|\\band\\b")
+  )[[1]]
+  on <- rep(FALSE, 12)
+  last <- NA
+  joining <- FALSE
+  for (t in tok) {
+    if (t %in% months) {
+      m <- match(t, months)
+      if (joining && !is.na(last)) {
+        span <- if (m >= last) last:m else c(last:12, 1:m)
+        on[span] <- TRUE
+      }
+      on[m] <- TRUE
+      last <- m
+      joining <- FALSE
+    } else {
+      joining <- t %in% c("–", "-", "to")
+    }
+  }
+  if (!any(on)) NA_character_ else paste(if_else(on, "y", "n"), collapse = "")
+}

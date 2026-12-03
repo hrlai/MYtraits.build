@@ -195,4 +195,14 @@ stopifnot(
     "more frequently"
 )
 
+# month calendars (Kochummen_1996 Ecology; copies in Adema_1996, Hou_2000,
+# Kochummen_1995, Kochummen_2000, Soepadmo_2000)
+stopifnot(
+  flora_calendar("Flowering in March–May and September") == "nnyyynnnynnn",
+  flora_calendar("fruiting from November to February") == "yynnnnnnnnyy",
+  flora_calendar("Flowering throughout the year") == strrep("y", 12),
+  is.na(flora_calendar("Flowering in the wet season")),
+  flora_calendar("Flowers in June, fruits in August") == "nnnnnynynnnn"
+)
+
 cat("ok\n")
