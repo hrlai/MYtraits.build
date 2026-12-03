@@ -1,0 +1,273 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Androtium astylum,holotype,K,,Haviland,2860,,Kuching,Sarawak,Malaysia,"Type, p.5",
+Androtium astylum,isotype,BO,,Haviland,2860,,Kuching,Sarawak,Malaysia,"Type, p.5",
+Androtium astylum,isotype,L,,Haviland,2860,,Kuching,Sarawak,Malaysia,"Type, p.5",
+Androtium astylum,isotype,SING,,Haviland,2860,,Kuching,Sarawak,Malaysia,"Type, p.5",
+Bouea oppositifolia,holotype,K,,Wallich,8490,,Pegu,,Myanmar,"Type, p.7",
+Buchanania arborescens,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.10",
+Buchanania insignis,holotype,L,L. sheet no. 897.363-179,Korthals,s.n.,,Borneo,,,"Type, p.10",printed '(= L. sheet no. 897.363–179)'; Borneo only; country not determinable
+Buchanania insignis,isotype,BO,L. sheet no. 897.363-179,Korthals,s.n.,,Borneo,,,"Type, p.10",printed '(= L. sheet no. 897.363–179)'; Borneo only; country not determinable
+Buchanania sessifolia,lectotype,L,,Korthals,1034,,Sumatra,,Indonesia,"Type, p.12","lectotype (Ding Hou, 1978)"
+Buchanania sessifolia,isolectotype,BO,,Korthals,1034,,Sumatra,,Indonesia,"Type, p.12","lectotype (Ding Hou, 1978)"
+Buchanania splendens,holotype,L,,Teijsmann,3715,,E Sumatra,,Indonesia,"Type, p.13",
+Buchanania splendens,isotype,BO,,Teijsmann,3715,,E Sumatra,,Indonesia,"Type, p.13",
+Campnosperma auriculatum,lectotype,L,,Korthals,779,,Sumatra,,Indonesia,"Type, p.14","lectotype (Ding Hou, 1978)"
+Campnosperma auriculatum,isolectotype,BO,,Korthals,779,,Sumatra,,Indonesia,"Type, p.14","lectotype (Ding Hou, 1978)"
+Campnosperma coriaceum,possible holotype,K,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.14",status not printed
+Campnosperma squamatum,holotype,K,,Haviland & Hose,3196,,Kuching,Sarawak,Malaysia,"Type, p.16",
+Campnosperma squamatum,isotype,L,,Haviland & Hose,3196,,Kuching,Sarawak,Malaysia,"Type, p.16",
+Dracontomelon costatum,holotype,L,,Korthals,1836,,"Borneo, Martapura",,,"Type, p.18","Borneo, Martapura printed; country not determinable from printed text"
+Dracontomelon costatum,isotype,BO,,Korthals,1836,,"Borneo, Martapura",,,"Type, p.18","Borneo, Martapura printed; country not determinable from printed text"
+Dracontomelon dao,possible holotype,L,,Merrill,Spec. Blanc. 316,,"Mindanao, Butuan Subprovince",,Philippines,"Type, p.18",status not printed; printed 'Merrill Spec. Blanc. 316'
+Drimycarpus luridus,possible holotype,K,,Maingay,495,,,Malacca,Malaysia,"Type, p.20",status not printed
+Drimycarpus maximus,holotype,KEP,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Drimycarpus maximus,isotype,K,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Drimycarpus maximus,isotype,L,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Drimycarpus maximus,isotype,MO,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Drimycarpus maximus,isotype,SAN,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Drimycarpus maximus,isotype,SAR,,Othman et al.,S. 43483,,"Ulu Sg. Belaga, 7th Division",Sarawak,Malaysia,"Type, p.22",also cited as figure specimen (Fig. 6 A)
+Gluta aptera,syntype,BM,,King's collector,3485,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,K,,King's collector,3485,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,L,,King's collector,3485,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,K,,King's collector,3727,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,SING,,King's collector,3727,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,SING,,King's collector,7636,,Peninsular Malaysia,Perak,Malaysia,"Type, p.24",
+Gluta aptera,syntype,K,,Curtis,1567,,,Penang,Malaysia,"Type, p.24",
+Gluta beccarii,isotype,K,,Beccari,PB 1484,,,Sarawak,Malaysia,"Type, p.26",no holotype cited
+Gluta laxiflora,holotype,K,,Hose,185,,Baram,Sarawak,Malaysia,"Type, p.26",
+Gluta macrocarpa,isotype,K,,Beccari,PB 3051,,,Sarawak,Malaysia,"Type, p.27",no holotype cited
+Gluta oba,isotype,K,,Villamil,316,,North Borneo,Sabah,Malaysia,"Type, p.27",no holotype cited; North Borneo taken as Sabah
+Gluta oba,isotype,SING,,Villamil,316,,North Borneo,Sabah,Malaysia,"Type, p.27",no holotype cited; North Borneo taken as Sabah
+Gluta rugulosa,holotype,L,,Hose,41,,Baram,Sarawak,Malaysia,"Type, p.28",
+Gluta rugulosa,isotype,BM,,Hose,41,,Baram,Sarawak,Malaysia,"Type, p.28",
+Gluta rugulosa,isotype,CGE,,Hose,41,,Baram,Sarawak,Malaysia,"Type, p.28",
+Gluta rugulosa,isotype,K,,Hose,41,,Baram,Sarawak,Malaysia,"Type, p.28",
+Gluta sabahana,holotype,L,,Sinanggul,SAN 40615,,Tawau,Sabah,Malaysia,"Type, p.28",
+Gluta sabahana,isotype,SAN,,Sinanggul,SAN 40615,,Tawau,Sabah,Malaysia,"Type, p.28",
+Gluta speciosa,holotype,K,,Haviland,3147,,,Sarawak,Malaysia,"Type, p.28",
+Gluta speciosa,isotype,L,,Haviland,3147,,,Sarawak,Malaysia,"Type, p.28",
+Gluta speciosa,isotype,SING,,Haviland,3147,,,Sarawak,Malaysia,"Type, p.28",
+Gluta velutina,possible holotype,L,,,s.n.,,Borneo,,,"Type, p.29",status not printed; collector not printed (printed 'Sine coll.'); printed 'n.v.' (not seen); Borneo only; country not determinable
+Gluta wallichii,lectotype,K,,Wall.,Cat. 980,,,,Singapore,"Type, p.29","lectotype (Ding Hou, 1978); printed 'Wall. Cat. 980'"
+Koordersiodendron pinnatum,neotype,,,Merrill,Spec. Blanc. 744,,"Luzon, Angat, Bulacan",,Philippines,"Type, p.30","neotype (Merrill, 1918); neotype herbarium not printed; printed 'Merrill Spec. Blanc. 744'"
+Koordersiodendron pinnatum,isoneotype,L,,Merrill,Spec. Blanc. 744,,"Luzon, Angat, Bulacan",,Philippines,"Type, p.30","neotype (Merrill, 1918); neotype herbarium not printed; printed 'Merrill Spec. Blanc. 744'"
+Mangifera blommesteinii,holotype,L,,G. Mikil,SAN 31986,,Weston Distr.,Sabah,Malaysia,"Type, p.36",
+Mangifera blommesteinii,isotype,SAN,,G. Mikil,SAN 31986,,Weston Distr.,Sabah,Malaysia,"Type, p.36",
+Mangifera caesia,,,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.37",status not printed; institution not stated; printed 'n.v.' (not seen)
+Mangifera decandra,holotype,L,,Singh,SAN 60874,,,Sabah,Malaysia,"Type, p.37",
+Mangifera decandra,isotype,K,,Singh,SAN 60874,,,Sabah,Malaysia,"Type, p.37",
+Mangifera decandra,isotype,SAN,,Singh,SAN 60874,,,Sabah,Malaysia,"Type, p.37",
+Mangifera foetida,,,,Rumph.,,,,,,"Type, p.38",type is an illustration; printed 'Rumph. Herb. Amboin. 1 (1741) t. 28'; status not printed; institution not stated; country not stated
+Mangifera griffithii,holotype,K,,Griffith,1100/1,,,Malacca,Malaysia,"Type, p.39",
+Mangifera griffithii,isotype,CAL,,Griffith,1100/1,,,Malacca,Malaysia,"Type, p.39",
+Mangifera griffithii,isotype,L,,Griffith,1100/1,,,Malacca,Malaysia,"Type, p.39",
+Mangifera griffithii,isotype,P,,Griffith,1100/1,,,Malacca,Malaysia,"Type, p.39",
+Mangifera indica,possible holotype,BM,,,,,,,,"Type, p.39","status not printed; type is a drawing, printed 'Drawing in Hermann's Herb. (BM)'; collector and locality not printed"
+Mangifera khoonmengiana,holotype,KEP,,K.M. Wong,682,,,,Brunei,"Type, p.40",figure specimen cited as Wong WKM 882 (different number)
+Mangifera khoonmengiana,isotype,BRUN,,K.M. Wong,682,,,,Brunei,"Type, p.40",figure specimen cited as Wong WKM 882 (different number)
+Mangifera khoonmengiana,isotype,K,,K.M. Wong,682,,,,Brunei,"Type, p.40",figure specimen cited as Wong WKM 882 (different number)
+Mangifera macrocarpa,holotype,L,L. sheet no. 897.363-552,Blume,s.n.,,"Java, Mt. Seribu",,Indonesia,"Type, p.42",printed '(= L. sheet no. 897. 363–552)'
+Mangifera macrocarpa,isotype,BO,L. sheet no. 897.363-552,Blume,s.n.,,"Java, Mt. Seribu",,Indonesia,"Type, p.42",printed '(= L. sheet no. 897. 363–552)'
+Mangifera magnifica,holotype,KEP,,Conservator of Forests,KEP 20562,,"Peninsular Malaysia, G. Jerai",Kedah,Malaysia,"Type, p.42",
+Mangifera magnifica,isotype,SING,,Conservator of Forests,KEP 20562,,"Peninsular Malaysia, G. Jerai",Kedah,Malaysia,"Type, p.42",
+Mangifera odorata,holotype,K,,Griffith,1098,,,Malacca,Malaysia,"Type, p.35",
+Mangifera odorata,isotype,P,,Griffith,1098,,,Malacca,Malaysia,"Type, p.35",
+Mangifera pajang,holotype,BO,,Kostermans,12534,,"Borneo, Kalimantan",,Indonesia,"Type, p.43",
+Mangifera pajang,isotype,K,,Kostermans,12534,,"Borneo, Kalimantan",,Indonesia,"Type, p.43",
+Mangifera pajang,isotype,L,,Kostermans,12534,,"Borneo, Kalimantan",,Indonesia,"Type, p.43",
+Mangifera pajang,isotype,SAN,,Kostermans,12534,,"Borneo, Kalimantan",,Indonesia,"Type, p.43",
+Mangifera pajang,isotype,SING,,Kostermans,12534,,"Borneo, Kalimantan",,Indonesia,"Type, p.43",
+Mangifera parvifolia,possible holotype,BO,,Koorders,21218,,"Sumatra, Sg. Buwatan",,Indonesia,"Type, p.43",status not printed
+Mangifera pentandra,lectotype,K,,Maingay,471,,,Malacca,Malaysia,"Type, p.33","lectotype (Ding Hou, 1978)"
+Mangifera quadrifida,possible holotype,K,,Jack,Herb. Wallich Cat. 8489,,,Penang,Malaysia,"Type, p.44","status not printed; printed 'Jack, Herb. Wallich Cat. 8489'"
+Mangifera rufocostata,holotype,BO,,Kostermans,9799,,"Borneo, Kalimantan",,Indonesia,"Type, p.44",
+Mangifera rufocostata,isotype,BM,,Kostermans,9799,,"Borneo, Kalimantan",,Indonesia,"Type, p.44",
+Mangifera rufocostata,isotype,L,,Kostermans,9799,,"Borneo, Kalimantan",,Indonesia,"Type, p.44",
+Mangifera subsessilifolia,holotype,L,,Kostermans,s.n.,,Bt. Timah,,Singapore,"Type, p.45",
+Mangifera subsessilifolia,isotype,BO,,Kostermans,s.n.,,Bt. Timah,,Singapore,"Type, p.45",
+Mangifera swintonioides,holotype,BO,,G.H.S. Wood,SAN 16489,,Tawau,Sabah,Malaysia,"Type, p.45",
+Mangifera swintonioides,isotype,KEP,,G.H.S. Wood,SAN 16489,,Tawau,Sabah,Malaysia,"Type, p.45",
+Mangifera swintonioides,isotype,SAN,,G.H.S. Wood,SAN 16489,,Tawau,Sabah,Malaysia,"Type, p.45",
+Mangifera swintonioides,isotype,SING,,G.H.S. Wood,SAN 16489,,Tawau,Sabah,Malaysia,"Type, p.45",
+Mangifera torquenda,holotype,BO,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,A,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,BM,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,K,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,KEP,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,L,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,P,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Mangifera torquenda,isotype,SING,,Kostermans,12533,,"Borneo, Kalimantan",,Indonesia,"Type, p.46",
+Melanochyla angustifolia,holotype,K,,Maingay,492,,,Malacca,Malaysia,"Type, p.49",
+Melanochyla angustifolia,isotype,L,,Maingay,492,,,Malacca,Malaysia,"Type, p.49",
+Melanochyla auriculata,holotype,K,,Maingay,1897,,,Malacca,Malaysia,"Type, p.49",
+Melanochyla axillaris,lectotype,K,,Haviland,2211,,,Sarawak,Malaysia,"Type, p.50","lectotype (Ding Hou, 1978)"
+Melanochyla axillaris,isolectotype,BM,,Haviland,2211,,,Sarawak,Malaysia,"Type, p.50","lectotype (Ding Hou, 1978)"
+Melanochyla axillaris,isolectotype,L,,Haviland,2211,,,Sarawak,Malaysia,"Type, p.50","lectotype (Ding Hou, 1978)"
+Melanochyla axillaris,isolectotype,SING,,Haviland,2211,,,Sarawak,Malaysia,"Type, p.50","lectotype (Ding Hou, 1978)"
+Melanochyla beccariana,syntype,K,,Beccari,PB 2546,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla beccariana,syntype,K,,Haviland,814,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla borneensis,holotype,K,,Beccari,PB 241,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla borneensis,isotype,BO,,Beccari,PB 241,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla borneensis,isotype,L,,Beccari,PB 241,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla borneensis,isotype,S,,Beccari,PB 241,,,Sarawak,Malaysia,"Type, p.52",
+Melanochyla bullata,holotype,L,,Anderson et al.,S. 15436,,Lundu,Sarawak,Malaysia,"Type, p.53",
+Melanochyla bullata,isotype,BO,,Anderson et al.,S. 15436,,Lundu,Sarawak,Malaysia,"Type, p.53",
+Melanochyla bullata,isotype,SAR,,Anderson et al.,S. 15436,,Lundu,Sarawak,Malaysia,"Type, p.53",
+Melanochyla bullata,isotype,SING,,Anderson et al.,S. 15436,,Lundu,Sarawak,Malaysia,"Type, p.53",
+Melanochyla caesia,lectotype,L,L. sheet no. 897.363-1266,Blume,s.n.,,Java,,Indonesia,"Type, p.53","lectotype (Ding Hou, 1978); printed '(= L. sheet no. 897. 363–1266)'"
+Melanochyla caesia,isolectotype,BO,L. sheet no. 897.363-1266,Blume,s.n.,,Java,,Indonesia,"Type, p.53","lectotype (Ding Hou, 1978); printed '(= L. sheet no. 897. 363–1266)'"
+Melanochyla castaneifolia,holotype,L,,Bunang,S. 23016,,,Sarawak,Malaysia,"Type, p.54",
+Melanochyla castaneifolia,isotype,KEP,,Bunang,S. 23016,,,Sarawak,Malaysia,"Type, p.54",
+Melanochyla castaneifolia,isotype,SAN,,Bunang,S. 23016,,,Sarawak,Malaysia,"Type, p.54",
+Melanochyla castaneifolia,isotype,SAR,,Bunang,S. 23016,,,Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,holotype,KEP,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,A,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,BO,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,FHO,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,K,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,L,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,MEL,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,P,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,SAN,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,SING,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla condensata,isotype,SAR,,Ashton,S. 18323,,"Ulu Sinrok, Similajau Forest Reserve",Sarawak,Malaysia,"Type, p.54",
+Melanochyla elmeri,holotype,PNH,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,BO,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,K,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,L,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,S,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,SING,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,NY,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla elmeri,isotype,UC,,Elmer,2133,,Tawau,Sabah,Malaysia,"Type, p.55","holotype printed as 'PNH, destroyed'"
+Melanochyla fulvinervis,lectotype,L,L. sheet no. 897.363-1228,Korthals,s.n.,,"Borneo, Mt. Parawan",,,"Type, p.55","lectotype (Ding Hou, 1978); printed '(= L. sheet no. 897. 363–1228)'; Borneo only, country not determinable"
+Melanochyla minutiflora,holotype,L,,Charington,SAN 17810,,,Sabah,Malaysia,"Type, p.56",
+Melanochyla montana,holotype,SAN,,Mikil,SAN 44330,,"Tambunan, Trus Madi FR",Sabah,Malaysia,"Type, p.56",
+Melanochyla montana,isotype,L,,Mikil,SAN 44330,,"Tambunan, Trus Madi FR",Sabah,Malaysia,"Type, p.56",
+Melanochyla scalarinervis,holotype,SAR,,Ilias,S. 37722,,Semengoh Arboretum,Sarawak,Malaysia,"Type, p.57",
+Melanochyla scalarinervis,isotype,MO,,Ilias,S. 37722,,Semengoh Arboretum,Sarawak,Malaysia,"Type, p.57",
+Melanochyla scalarinervis,isotype,SAN,,Ilias,S. 37722,,Semengoh Arboretum,Sarawak,Malaysia,"Type, p.57",
+Melanochyla semecarpoides,holotype,L,,Sibat,S. 21799,,"Ulu Mayong, Kakus",Sarawak,Malaysia,"Type, p.57",
+Melanochyla semecarpoides,isotype,SAR,,Sibat,S. 21799,,"Ulu Mayong, Kakus",Sarawak,Malaysia,"Type, p.57",
+Melanochyla tomentosa,holotype,K,,Maingay,1803,,,Malacca,Malaysia,"Type, p.58",
+Melanochyla woodiana,holotype,SAN,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,A,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,BO,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,BRI,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,K,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,KEP,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,L,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Melanochyla woodiana,isotype,SING,,G.H.S. Wood,SAN 16969,,Beaufort,Sabah,Malaysia,"Type, p.58",
+Parishia dinghouiana,holotype,SAR,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia dinghouiana,isotype,A,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia dinghouiana,isotype,BO,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia dinghouiana,isotype,K,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia dinghouiana,isotype,L,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia dinghouiana,isotype,SING,,Jugah & Sibat,S. 26300,,Kuching,Sarawak,Malaysia,"Type, p.60",
+Parishia insignis,holotype,K,,Griffith,1037,,,,Myanmar,"Type, p.60",
+Parishia insignis,isotype,SING,,Griffith,1037,,,,Myanmar,"Type, p.60",
+Parishia maingayi,holotype,K,,Maingay,488,,,Malacca,Malaysia,"Type, p.61",
+Parishia maingayi,isotype,L,,Maingay,488,,,Malacca,Malaysia,"Type, p.61",
+Parishia paucijuga,holotype,K,,Maingay,496,,,Malacca,Malaysia,"Type, p.63",
+Parishia sericea,holotype,K,,Haviland,2273,,Kuching,Sarawak,Malaysia,"Type, p.64",
+Parishia trifoliolata,holotype,KEP,,Yii,S. 42974,,Samunsam Wildlife Sanctuary,Sarawak,Malaysia,"Type, p.64",
+Parishia trifoliolata,isotype,K,,Yii,S. 42974,,Samunsam Wildlife Sanctuary,Sarawak,Malaysia,"Type, p.64",
+Parishia trifoliolata,isotype,L,,Yii,S. 42974,,Samunsam Wildlife Sanctuary,Sarawak,Malaysia,"Type, p.64",
+Parishia trifoliolata,isotype,SAN,,Yii,S. 42974,,Samunsam Wildlife Sanctuary,Sarawak,Malaysia,"Type, p.64",
+Parishia trifoliolata,isotype,SAR,,Yii,S. 42974,,Samunsam Wildlife Sanctuary,Sarawak,Malaysia,"Type, p.64",
+Pentaspadon motleyi,holotype,K,,Motley,s.n.,,Borneo,,,"Type, p.67",Borneo only; country not determinable
+Pleiogynium timorense,possible holotype,G,,,s.n.,,Timor,,,"Type, p.69","status not printed; collector not printed (printed 'Sine coll.'); printed 'n.v.' (not seen); Timor only, country not determinable"
+Rhus nodosa,holotype,L,,Blume,s.n.,,"Java, Mount Salak",,Indonesia,"Type, p.70",
+Semecarpus angulatus,holotype,SAN,,Fedilis & Sumbing,SAN 91435,,Kalabakan,Sabah,Malaysia,"Type, p.74",
+Semecarpus angustifolius,holotype,SAN,,Zainudin,5060,,"Telupid, Bukit Tawai Forest Reserve",Sabah,Malaysia,"Type, p.75",
+Semecarpus borneensis,holotype,PNH,,Agama,1061,,"Kudat, Rosop",Sabah,Malaysia,"Type, p.75","holotype printed as 'PNH, destroyed'"
+Semecarpus borneensis,isotype,A,,Agama,1061,,"Kudat, Rosop",Sabah,Malaysia,"Type, p.75","holotype printed as 'PNH, destroyed'"
+Semecarpus bunburyanus,holotype,BM,,Gibbs,3964,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.76",
+Semecarpus calcicolus,holotype,SAN,,Dewol & Rahman,SAN 90206,,"Kota Belud, Mantanani Besar Island",Sabah,Malaysia,"Type, p.76",
+Semecarpus cuneiformis,neotype,L,,Merrill,Spec. Blanc. 283,,"Luzon, Manila",,Philippines,"Type, p.77","neotype (Merrill, 1918); printed 'Merrill Spec. Blanc. 283'"
+Semecarpus cupularis,holotype,SAR,,Ilias,S. 41671,,Kapit,Sarawak,Malaysia,"Type, p.77",
+Semecarpus cupularis,isotype,K,,Ilias,S. 41671,,Kapit,Sarawak,Malaysia,"Type, p.77",
+Semecarpus cupularis,isotype,L,,Ilias,S. 41671,,Kapit,Sarawak,Malaysia,"Type, p.77",
+Semecarpus cupularis,isotype,SAN,,Ilias,S. 41671,,Kapit,Sarawak,Malaysia,"Type, p.77",
+Semecarpus euodiifolius,holotype,KEP,,Mikil,SAN 28100,,Beaufort,Sabah,Malaysia,"Type, p.78",
+Semecarpus euodiifolius,isotype,SAN,,Mikil,SAN 28100,,Beaufort,Sabah,Malaysia,"Type, p.78",
+Semecarpus glaucus,syntype,FI,,Beccari,PB 2875,,,Sarawak,Malaysia,"Type, p.78",printed 'Beccari PB 2875 & 3318'
+Semecarpus glaucus,syntype,FI,,Beccari,PB 3318,,,Sarawak,Malaysia,"Type, p.78",printed 'Beccari PB 2875 & 3318'
+Semecarpus heterophyllus,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.80",
+Semecarpus impressicostatus,holotype,SAN,,Kulip & Goh,SAN 137045,,Tongod,Sabah,Malaysia,"Type, p.80",
+Semecarpus kinabaluensis,holotype,SAN,,Aban & Saikeh,SAN 74108,,Kinabalu Park,Sabah,Malaysia,"Type, p.81",
+Semecarpus kinabaluensis,isotype,K,,Aban & Saikeh,SAN 74108,,Kinabalu Park,Sabah,Malaysia,"Type, p.81",
+Semecarpus kinabaluensis,isotype,L,,Aban & Saikeh,SAN 74108,,Kinabalu Park,Sabah,Malaysia,"Type, p.81",
+Semecarpus lineatus,holotype,L,,Binideh,SAN 55161,,Lahad Datu,Sabah,Malaysia,"Type, p.82",
+Semecarpus lineatus,isotype,SAN,,Binideh,SAN 55161,,Lahad Datu,Sabah,Malaysia,"Type, p.82",
+Semecarpus minutipetalus,holotype,KEP,,Ilias,S. 39169,,Miri,Sarawak,Malaysia,"Type, p.82",
+Semecarpus minutipetalus,isotype,K,,Ilias,S. 39169,,Miri,Sarawak,Malaysia,"Type, p.82",
+Semecarpus minutipetalus,isotype,L,,Ilias,S. 39169,,Miri,Sarawak,Malaysia,"Type, p.82",
+Semecarpus minutipetalus,isotype,SAN,,Ilias,S. 39169,,Miri,Sarawak,Malaysia,"Type, p.82",
+Semecarpus minutipetalus,isotype,SAR,,Ilias,S. 39169,,Miri,Sarawak,Malaysia,"Type, p.82",
+Semecarpus paucinervius,isotype,BO,,Foxworthy,Bur. Sci. 750,,Tawau,Sabah,Malaysia,"Type, p.82",no holotype cited
+Semecarpus pulvinatus,holotype,SAN,,Dewol,SAN 124556,,Kota Kinabatangan,Sabah,Malaysia,"Type, p.83",
+Semecarpus rufovelutinus,holotype,K,,Hose,654,,Miri,Sarawak,Malaysia,"Type, p.83",
+Semecarpus rufovelutinus,isotype,BM,,Hose,654,,Miri,Sarawak,Malaysia,"Type, p.83",
+Semecarpus rufovelutinus,isotype,L,,Hose,654,,Miri,Sarawak,Malaysia,"Type, p.83",
+Semecarpus sandakanus,holotype,KEP,,Saikeh,SAN 87801,,Sandakan,Sabah,Malaysia,"Type, p.84",
+Semecarpus sandakanus,isotype,SAN,,Saikeh,SAN 87801,,Sandakan,Sabah,Malaysia,"Type, p.84",
+Semecarpus trengganuensis,holotype,KEP,,Chan,FRI 16876,,"Peninsular Malaysia, Bukit Bauk FR",Trengganu,Malaysia,"Type, p.84",
+Semecarpus trengganuensis,isotype,A,,Chan,FRI 16876,,"Peninsular Malaysia, Bukit Bauk FR",Trengganu,Malaysia,"Type, p.84",
+Semecarpus trengganuensis,isotype,K,,Chan,FRI 16876,,"Peninsular Malaysia, Bukit Bauk FR",Trengganu,Malaysia,"Type, p.84",
+Semecarpus trengganuensis,isotype,L,,Chan,FRI 16876,,"Peninsular Malaysia, Bukit Bauk FR",Trengganu,Malaysia,"Type, p.84",
+Semecarpus trengganuensis,isotype,SING,,Chan,FRI 16876,,"Peninsular Malaysia, Bukit Bauk FR",Trengganu,Malaysia,"Type, p.84",
+Solenocarpus philippinensis,possible holotype,K,,Elmer,13467,,"Mindanao, Agusan Prov., Cabadbaran, Mt. Urdaneta",,Philippines,"Type, p.87","status not printed; two herbaria cited (K, L)"
+Solenocarpus philippinensis,possible holotype,L,,Elmer,13467,,"Mindanao, Agusan Prov., Cabadbaran, Mt. Urdaneta",,Philippines,"Type, p.87","status not printed; two herbaria cited (K, L)"
+Swintonia acuta,holotype,FI,,Beccari,PB 2753,,Borneo,,,"Type, p.88",Borneo only; country not determinable
+Swintonia acuta,isotype,K,,Beccari,PB 2753,,Borneo,,,"Type, p.88",Borneo only; country not determinable
+Swintonia foxworthyi,syntype,BO,,Elmer,12982,,"Palawan, Puerto Princesa",,Philippines,"Type, p.90",printed 'Elmer 12982 & 13155'
+Swintonia foxworthyi,syntype,L,,Elmer,12982,,"Palawan, Puerto Princesa",,Philippines,"Type, p.90",printed 'Elmer 12982 & 13155'
+Swintonia foxworthyi,syntype,BO,,Elmer,13155,,"Palawan, Puerto Princesa",,Philippines,"Type, p.90",printed 'Elmer 12982 & 13155'
+Swintonia foxworthyi,syntype,L,,Elmer,13155,,"Palawan, Puerto Princesa",,Philippines,"Type, p.90",printed 'Elmer 12982 & 13155'
+Swintonia glauca,holotype,FI,,Beccari,PB 366,,Borneo,,,"Type, p.90",Borneo only; country not determinable
+Swintonia minutalata,holotype,L,,Rosli,S. 14966,,Semengoh Arboretum,Sarawak,Malaysia,"Type, p.91",
+Swintonia minutalata,isotype,K,,Rosli,S. 14966,,Semengoh Arboretum,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,holotype,SAR,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,isotype,K,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,isotype,KEP,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,isotype,L,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,isotype,P,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Swintonia sarawakana,isotype,SAN,,Othman,S. 41497,,Kapit,Sarawak,Malaysia,"Type, p.91",
+Androtium astylum,figure specimen,,,,S. 57105,,,,,"Figure caption, p.6",Fig. 1 A-C; collector not printed
+Bouea oppositifolia,figure specimen,,,,SAN 84754,,,,,"Figure caption, p.8",Fig. 2 A; collector not printed
+Bouea oppositifolia,figure specimen,,,,SAN 78049,,,,,"Figure caption, p.8",Fig. 2 B-C; collector not printed
+Buchanania arborescens,figure specimen,,,,SAN 93275,,,,,"Figure caption, p.11",Fig. 3 A; collector not printed
+Buchanania sessifolia,figure specimen,,,,S. 23375,,,,,"Figure caption, p.11",Fig. 3 B-C; collector not printed
+Campnosperma auriculatum,figure specimen,,,,S. 37161,,,,,"Figure caption, p.15",Fig. 4 A-B; collector not printed
+Campnosperma squamatum,figure specimen,,,,S. 40511,,,,,"Figure caption, p.15",Fig. 4 C-D; collector not printed
+Dracontomelon dao,figure specimen,,,,S. 35022,,,,,"Figure caption, p.19","Fig. 5 A, B and E; collector not printed"
+Dracontomelon dao,figure specimen,,,,SAN 89946,,,,,"Figure caption, p.19",Fig. 5 C-D; collector not printed
+Drimycarpus maximus,figure specimen,,,,S. 43483,,,,,"Figure caption, p.21",Fig. 6 A; collector not printed; same number as the type collection cited under Type (Othman et al. holotype KEP)
+Drimycarpus luridus,figure specimen,,,,S. 22107,,,,,"Figure caption, p.21",Fig. 6 B; collector not printed
+Drimycarpus luridus,figure specimen,,,,SAN 4750,,,,,"Figure caption, p.21","Fig. 6 C; D-E redrawn from Flora Malesiana (FM 1, 8 (1978) 519, f. 56 b and e); collector not printed"
+Gluta aptera,figure specimen,,,,S. 25253,,,,,"Figure caption, p.25",Fig. 7 A-B; collector not printed
+Gluta sabahana,figure specimen,,,,SAN 60402,,,,,"Figure caption, p.25",Fig. 7 C-D; collector not printed
+Gluta sabahana,figure specimen,,,,SAN 110836,,,,,"Figure caption, p.25",Fig. 7 E; collector not printed
+Gluta wallichii,figure specimen,,,Ashton,BRUN 3309,,,,,"Figure caption, p.25",Fig. 7 F
+Koordersiodendron pinnatum,figure specimen,,,,SAN 39031,,,,,"Figure caption, p.31",Fig. 8 A-C; collector not printed
+Mangifera khoonmengiana,figure specimen,,,Wong,WKM 882,,,,,"Figure caption, p.41","Fig. 9 A-D; number differs from the type collection cited under Type (K.M. Wong 682, holotype KEP)"
+Mangifera khoonmengiana,figure specimen,,,,S. 36600,,,,,"Figure caption, p.41",Fig. 9 E; collector not printed
+Melanochyla beccariana,figure specimen,,,,SAN 21255,,,,,"Figure caption, p.51",Fig. 10 A-B; collector not printed
+Melanochyla borneensis,figure specimen,,,,S. 37898,,,,,"Figure caption, p.51",Fig. 10 C-E; collector not printed
+Melanochyla fulvinervis,figure specimen,,,,FRI 10599,,,,,"Figure caption, p.51",Fig. 10 F; collector not printed
+Parishia maingayi,figure specimen,,,,SAN 15031,,,,,"Figure caption, p.62",Fig. 11 A-B; collector not printed
+Parishia maingayi,figure specimen,,,Ladi,BRUN 5108,,,,,"Figure caption, p.62",Fig. 11 C-D
+Parishia maingayi,figure specimen,,,,SAN 16328,,,,,"Figure caption, p.62",Fig. 11 E; collector not printed
+Pentaspadon motleyi,figure specimen,,,,SAN 27312,,,,,"Figure caption, p.66",Fig. 12 A; collector not printed
+Pentaspadon motleyi,figure specimen,,,Hamid,FMS 13252,,,,,"Figure caption, p.66",Fig. 12 B-C
+Pentaspadon motleyi,figure specimen,,,,SAN 25959,,,,,"Figure caption, p.66",Fig. 12 D; collector not printed
+Pleiogynium timorense,figure specimen,,,Kostermans,28246,,,,,"Figure caption, p.68",Fig. 13 A-D
+Rhus nodosa,figure specimen,,,,S. 43015,,,,,"Figure caption, p.71",Fig. 14 A-B; collector not printed
+Rhus nodosa,figure specimen,,,,S. 16547,,,,,"Figure caption, p.71",Fig. 14 C; collector not printed
+Semecarpus glaucus,figure specimen,,,,S. 41896,,,,,"Figure caption, p.79","Fig. 15 A-B; collector not printed; C-D redrawn from Flora Malesiana (FM 1, 8 (1978) 500, f. 47 c and d)"
+Semecarpus glaucus,figure specimen,,,,S. 34664,,,,,"Figure caption, p.79",Fig. 15 E; collector not printed
+Solenocarpus philippinensis,figure specimen,,,,SAN 85111,,,,,"Figure caption, p.86",Fig. 16 A; collector not printed
+Solenocarpus philippinensis,figure specimen,,,,S. 18265,,,,,"Figure caption, p.86",Fig. 16 B-C; collector not printed
+Swintonia acuta,figure specimen,,,,S. 45131,,,,,"Figure caption, p.89","Fig. 17 A-B; collector not printed; C-D redrawn from Flora Malesiana (FM 1, 8 (1978) 441, f. 13)"
+Swintonia acuta,figure specimen,,,,SFN 35665,,,,,"Figure caption, p.89",Fig. 17 I; collector not printed
+Swintonia minutalata,figure specimen,,,,S. 40590,,,,,"Figure caption, p.89","Fig. 17 G; collector not printed; E-F and H redrawn from Flora Malesiana (FM 1, 8 (1978) 441, f. 13)"

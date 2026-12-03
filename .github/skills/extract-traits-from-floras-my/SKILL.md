@@ -514,6 +514,10 @@ had 60 species-level headings, and contained infraspecific headings.
   end restarts with an organ word ("Twigs ...", "Leaves ...") and is
   labelled "Unlabelled note". Relabel it Description when it follows one,
   and do not read its first sentence as the habit (Ashton_2004, 4 species).
+  When the break falls mid-sentence, the first paragraph does not end with
+  "."; join it to the next Description paragraph of the same block, keeping
+  the line offsets for `flora_page_at()` (Kochummen_1996: family pp. 1--2,
+  Swintonia acuta across a plate).
 - `flora_segment()` joins a line ending "letter-" without a space. It drops
   the hyphen when the joined word occurs elsewhere in the treatment ("coria-
   ceous" -> "coriaceous") and keeps it otherwise, since it may be a real
@@ -526,6 +530,10 @@ had 60 species-level headings, and contained infraspecific headings.
   `flora_grab_dims()` is the shared grabber for "a × b" and "a × b × c"
   sizes (the third part is thickness: `fruit_height`, `seed_height`); use
   it rather than writing another (Hou_2000, Beentje_2023).
+- `flora_calendar()` in `flora_parse.R` reads the months of one flowering
+  or fruiting clause as a 12-character `y`/`n` calendar ("throughout the
+  year" gives every month; a clause with no month gives `NA`). Use it
+  rather than a local copy (Kochummen_1996; older datasets keep theirs).
 - Treat figure and map captions as non-treatment text unless they supply a
   separately transcribed voucher. With `flora_read_pdf_lines()`, configure
   `caption_re`, `side_caption_re` and `side_indent`, and inspect dropped lines;

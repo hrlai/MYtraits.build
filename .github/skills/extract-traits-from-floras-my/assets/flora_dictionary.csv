@@ -367,6 +367,7 @@
 "fruit_shape","(?<!ob)conical\b","conical","Ng_2002",""
 "fruit_shape","\bcylindric(al)?\b","cylindrical","Ng_2002",""
 "fruit_shape","\blenticular\b","lenticular","Ng_2002",""
+"fruit_shape","\blentiform\b","lenticular","Kochummen_1996","lens-shaped, a synonym of lenticular (Androtium 'Fruit lentiform')"
 "fruit_shape","\breniform\b","reniform","Ng_2002",""
 "fruit_surface_texture","\b(not|never|without)\b[^,;]*\b(ribbed|ridged|furrowed|grooved|wrinkled|lenticellate)","","Ng_2002","negation blocks the next rows ('not ribbed')"
 "fruit_surface_texture","\bribbed\b|\bridged\b|\bcostate\b","ribbed","Ng_2002","trait added to traits.yml 2026-12"

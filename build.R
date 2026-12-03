@@ -125,6 +125,10 @@ Kochummen_1995_config <- dataset_configure("data/Kochummen_1995/metadata.yml", d
 Kochummen_1995_raw <- dataset_process("data/Kochummen_1995/data.csv", Kochummen_1995_config, schema, resource_metadata, unit_conversions)
 Kochummen_1995 <- dataset_update_taxonomy(Kochummen_1995_raw, taxon_list)
 
+Kochummen_1996_config <- dataset_configure("data/Kochummen_1996/metadata.yml", definitions)
+Kochummen_1996_raw <- dataset_process("data/Kochummen_1996/data.csv", Kochummen_1996_config, schema, resource_metadata, unit_conversions)
+Kochummen_1996 <- dataset_update_taxonomy(Kochummen_1996_raw, taxon_list)
+
 Kochummen_2000_config <- dataset_configure("data/Kochummen_2000/metadata.yml", definitions)
 Kochummen_2000_raw <- dataset_process("data/Kochummen_2000/data.csv", Kochummen_2000_config, schema, resource_metadata, unit_conversions)
 Kochummen_2000 <- dataset_update_taxonomy(Kochummen_2000_raw, taxon_list)
@@ -239,6 +243,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kiew_2010,
   Kiew_2015,
   Kochummen_1995,
+  Kochummen_1996,
   Kochummen_2000,
   Lim_2010,
   Mabberley_2007,
