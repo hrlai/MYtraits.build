@@ -632,7 +632,13 @@ Bespoke checklist (decisions that changed per family):
   label or measurement (Lim_2010). TFSS often puts the label last ("rounded,
   subcordate or subcuneate at base, acuminate at apex"): the unlabelled
   alternatives before an "at base" or "at apex" chunk belong to it
-  (Prance_1995).
+  (Prance_1995). Carry a label only over alternatives of its own
+  character. In fruit, calyx and corolla pieces "apex" names one chunk:
+  "Fruits globose, ..., apex depressed, smooth, glabrous" puts smooth and
+  glabrous on the fruit, not its apex, while a "tube" or "lobes" label
+  carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
+  hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
+  fruit colours unmapped (DeKok_2023).
 - **Comma lists of alternatives.** "Twigs glabrous, pubescent or
   tomentose" lists three states of one character; the first chunk is not a
   state of its own. A chunk parser scores it as glabrous unless it checks
