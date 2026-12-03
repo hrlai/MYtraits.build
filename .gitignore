@@ -74,3 +74,6 @@ rsconnect/
 
 /.quarto/
 **/*.quarto_ipynb
+
+# Word files rendered from questions.qmd for reviewers; sent by email.
+/inst/notes/flora_questions/*.docx

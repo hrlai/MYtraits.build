@@ -25,6 +25,8 @@ Do not hand-edit generated files.
 - `README.md` is rendered from `README.qmd`.
 - `inst/notes/upstream_traits/requests.md`, `requests.csv` and
   `unmapped_pooled.csv` are written by `make_report.R` (see [inst/](#inst)).
+- `inst/notes/flora_questions/questions.md` is rendered from
+  `questions.qmd` (see [inst/](#inst)).
 - `export/` holds build output (git-ignored).
 
 Regenerate pipeline files with `uvr run .github/scripts/setup_pipeline.R`,
@@ -220,6 +222,13 @@ unless requested.
   `uvr run inst/notes/upstream_traits/make_report.R` to regenerate
   `requests.md`, `requests.csv` and `unmapped_pooled.csv`. Read its
   `README.md` first.
+- `inst/notes/flora_questions/`: open questions from flora datasets'
+  `metadata.yml`, ranked for taxonomists and botanists. Edit `themes.csv`
+  and `decisions.csv` only, then run
+  `quarto render inst/notes/flora_questions/questions.qmd --to gfm` to
+  regenerate `questions.md`. The Word file sent to reviewers,
+  `questions.docx`, is rendered from the same `.qmd` (plain `quarto render`
+  writes both) and git-ignored. Read its `README.md` first.
 - `inst/extdata/myflora/`: flora PDFs downloaded by `flora_fetch()`.
   Git-ignored. Never commit PDFs or rendered page images.
 - `inst/notes/flora_coverage/`: one-page summary of what MYtraits holds, for
