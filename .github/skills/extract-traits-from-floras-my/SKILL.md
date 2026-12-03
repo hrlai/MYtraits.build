@@ -730,7 +730,12 @@ Bespoke checklist (decisions that changed per family):
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
   corolla (or corolla tube) length -> `flower_length` with
   `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30); `actinomorphic` -> `actinomorphic_general`; ovary locules
+  (user, 2026-10-30; `corolla tube` when only the tube is measured).
+  Provisional (DeKok_2023 question 4): the lobes of a gamopetalous corolla
+  measured apart from its tube ("tube c. 4 mm long, lobes 4, elliptic,
+  2--2.5 x 0.8--1.2 mm") -> lobe length as `flower_petal_length` with
+  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`), as calyx
+  lobes are sepals; `actinomorphic` -> `actinomorphic_general`; ovary locules
   -> carpels (one locule per carpel) only when placentation is axile or not
   stated. A 1-locular ovary with parietal placentation has several fused
   carpels: count stigma lobes, placentas or fruit valves when the text gives
