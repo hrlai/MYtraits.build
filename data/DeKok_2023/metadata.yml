@@ -1,0 +1,771 @@
+source:
+  dataset:
+    key: DeKok_2023
+    bibtype: InBook
+    year: 2023
+    author: R. P. J. de Kok and C. Puglisi
+    title: Ebenaceae
+    booktitle: 'Flora of Peninsular Malaysia, Series II: Seed Plants, Volume 10'
+    editor: R. Kiew and R. C. K. Chung and L. G. Saw
+    series: Malayan Forest Records No. 49
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 7--116
+    isbn: 978-967-2810-64-3
+contributors:
+  data_collectors:
+    - last_name: de Kok
+      given_name: R. P. J.
+      ORCID: .na
+      affiliation: Singapore Botanic Gardens, Singapore
+    - last_name: Puglisi
+      given_name: C.
+      ORCID: .na
+      affiliation: Singapore Botanic Gardens, Singapore, and Royal Botanic Gardens, Kew, United Kingdom
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2023'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  description: |
+    Morphological traits and flowering and fruiting months of the Ebenaceae
+    of Peninsular Malaysia (one genus, Diospyros, 63 species), extracted
+    from the family treatment in the Flora of Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/FPM/Ebenaceae.pdf, PDF pages 8--117,
+    printed 7--116) is born-digital. Rows come from its text layer
+    (flora_read_pdf_lines()); no page was image-checked. flora_layer_flags()
+    flagged only the front matter, the seven full-page Figures 1--7 (low
+    text; captions in the layer) and the photographic plates (PDF 118--130);
+    it found no page-number breaks in the treatment and one bad-glyph count
+    each on PDF 34 and 78, both outside any scored clause. One decimal split
+    by a space, a colon printed for ';', a height with no unit and one fruit
+    size printed in mm for cm are repaired in raw/source_fixes.csv.
+    raw/segment_source.R segments the text; keys, running heads, map and
+    figure captions are dropped. raw/build_trait_data.R splits each species
+    and variety description into sentences, ';' pieces and ',' clauses,
+    assigns each clause to an organ and part (tube, lobes, apex, base) and
+    scores configured traits. The family and genus descriptions are scored
+    by hand for their unqualified statements. Every unscored clause stays
+    in raw/trait_data.csv as an unmapped row, as do the Distribution,
+    Ecology, Conservation status, Uses, Notes, Taxonomy, Reproductive
+    biology and vernacular-name paragraphs (one row per sentence).
+    Flowering and fruiting months are read from the "Collected in flower
+    ... and fruit ..." sentence of each Ecology paragraph (question 2).
+    Unqualified single-level family and genus values are copied to member
+    species and varieties silent on the trait (trait_scoring_method
+    inferred_from_family or inferred_from_genus); no numbers are copied, and
+    values of an organ reported unknown ("Female flowers unknown", "Seeds
+    unknown") are not copied or inherited. Varieties inherit the species
+    values they are silent on. Ranges are minimum and maximum, parenthetical
+    extremes are extreme_range rows, a single or "c." value is a mean and
+    "up to" values are maxima. Hedged statements, colours of dried
+    specimens, immature fruits and young or glabrescent states are not
+    scored. Keys and figure captions are not trait evidence; type and
+    figure specimens are in raw/DeKok_2023_vouchers.csv.
+  original_file: |
+    Ebenaceae.pdf (de Kok & Puglisi 2023, Flora of Peninsular Malaysia
+    Series II vol. 10, pp. 7--116)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    the columns added by flora_make_data(). Taxon names are as printed. All
+    63 numbered species are segmented. D. ferrea and D. lanceifolia have one
+    variety in Peninsular Malaysia (var. ferrea, var. lanceifolia), which
+    carries the description and is scored at variety rank. D. oblonga (four
+    varieties) and D. venosa (two) have a species description and a
+    description for each variety; both are scored, and each variety inherits
+    the species values it is silent on. D. undulata has one local variety,
+    var. cratericalyx, but its description is printed under the species
+    heading: it is scored at species rank and inherited by the variety
+    (question 6). The introduced D. blancoi, D. ebenum and D. kaki are named
+    only in the genus Distribution (no description or habit), D. coriacea
+    only in the keys (Singapore and Borneo), and four Excluded Names, Maba
+    clarkeana and one dubious variety (p. 116) are not scored; all are
+    listed in raw/taxon_flags.csv. Species and variety values have
+    population region Peninsular Malaysia (FPM guide). The family statement
+    "Fruit fleshy" is not scored, because the genus description gives the
+    pericarp as "fibrous or fleshy". Of 8,454 rows in raw/trait_data.csv,
+    3,905 are mapped (2,941 from the taxa's own descriptions and Ecology
+    months, 70 copied from the family, 693 from the genus and 201 inherited
+    by varieties from the species) and 4,549 are unmapped: 4,019
+    description clauses and 530 sentences of the later sections. The most
+    frequent unmapped characters are the accrescent fruit calyx (shape,
+    size, lobes, indumentum), intercostal venation, petiole shape and
+    indumentum, midrib relief, lateral vein number and looping
+    (brochidodromous), resting buds, twig hair colour and direction, sapwood
+    and inner bark colour, calyx and corolla indumentum and aestivation,
+    bracts, staminode number, ovary and style, and fruit stalk length
+    (summary in raw/unmapped_terms.csv). Type and figure specimens are in
+    raw/DeKok_2023_vouchers.csv (transcribed in one pass and spot-checked
+    only).
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outer bark colour from the Bark sentence; every colour word scored ("greyish black" -> grey black); inner bark and sapwood colours unmapped.'
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outer bark surface from the Bark sentence (smooth, fissured as furrowed, flaky); scaly and cracked have no level.'
+  - var_in: bud_length
+    unit_in: unit
+    trait_name: bud_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the resting (terminal leaf) bud in the Twigs sentence, entity_measured leaf bud; "resting buds minute" not scored.'
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "anthers basifixed", male flowers; copied down.'
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "anthers ... dehiscing by longitudinal slits", male flowers; copied down.'
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Corolla or flower colour of male or female flowers (entity_measured); "greenish white" and "yellowish white" as white only; immature corollas not scored.'
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stamen number of male flowers ("stamens 12--18"); stamens counted "in pairs" ("16--17 pairs") and the genus range not scored.'
+  - var_in: flower_length
+    unit_in: unit
+    trait_name: flower_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Corolla tube length ("corolla ..., tube 4--6 mm long"; entity_measured "<sex> flower corolla tube") or corolla length ("corolla salver-form, 8--12 mm long"; "<sex> flower corolla"); the flower itself is not measured; corollas in bud not scored.'
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "ovary superior", female flowers; copied down.'
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Male or female flowers "4(--5)-merous"; when no merism is printed, the calyx lobe number ("calyx 4-lobed", "lobes 3(--4)"; Ng_2002 question 2). The genus "3--5(--8)-merous" is kept at genus rank.'
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family "actinomorphic" and genus "radially symmetrical"; copied down from the genus.'
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Corolla lobe length, the first dimension of "lobes a x b mm" in the corolla piece, entity_measured "<sex> flower corolla lobe" (question 4).'
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"fragrant" or "strongly fragrant" in the male or female flowers sentence.'
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Calyx lobe length, the first dimension of "lobes a x b mm" (or "lobes ... a mm long") in the calyx piece, entity_measured "<sex> flower calyx lobe" (Nooteboom_2010 question 2); calyx tube and fruit calyx not scored.'
+  - var_in: flower_shape
+    unit_in: .na
+    trait_name: flower_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Corolla shape (salver-form, urceolate, tubular) of male or female flowers.'
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "ovary ... 2--8-carpellate", female flowers; genus rank only (a range).'
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "Flowers unisexual (sporadically bisexual)"; genus rank only (qualified).'
+  - var_in: flowering_time
+    unit_in: .na
+    trait_name: flowering_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Months of the flowering collections in the species Ecology ("Collected in flower from March to July"), as printed; a range across the year end wraps (question 2).'
+  - var_in: flowers_per_inflorescence
+    unit_in: unit
+    trait_name: flowers_per_inflorescence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Flower number of the male or female inflorescence ("1--3-flowered", "6--30 flowers", "flowers solitary"); "few", "several" and "many" not scored.'
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Ripe fruit colour ("red when mature", "ripening yellow"; "green ripening red" scores red); young, immature and dried colours not scored.'
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Fruit length ("2--5 cm long", or the first dimension of "a x b cm") in the Fruits sentence; the accrescent fruit calyx is not the fruit.'
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fruit shape from the Fruits sentence; "depressed globose" and "subglobose" have no level and are not scored.'
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fruit indumentum from the Fruits sentence; not scored when the piece gives a young, glabrescent or changing state.'
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fruit surface (smooth, ribbed, grooved, rugose as wrinkled) from the Fruits sentence; surfaces on drying not scored.'
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "Fruit a berry" (family "berry"); copied down.'
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Fruit diameter ("2--3 cm diameter") or width, or the second dimension of "a x b cm", in the Fruits sentence; diameter scored as width (user, 2026-10-30).'
+  - var_in: fruiting_time
+    unit_in: .na
+    trait_name: fruiting_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Months of the fruiting collections in the species Ecology ("... and fruit from July to April"), as printed; "Fruiting all year round" as every month (question 2).'
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Male or female inflorescence length (entity_measured) from the first piece of the inflorescence sentence ("12--16 mm long", or a bare "7--25 mm"); bracts, stalks and infructescences not scored.'
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus "Inflorescences cymose", copied down; male or female inflorescences "axillary" or "in leaf axils" with no alternative position (entity_measured).'
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf apex from the lamina piece; unlabelled alternatives after "apex" belong to it.'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf base from the lamina piece; unlabelled alternatives after "base" belong to it ("base subcordate, rarely only rounded"); glands at the base unmapped.'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "Leaves simple"; copied down.'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina texture (membranous, chartaceous, coriaceous; "leathery" as coriaceous).'
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"not glaucous (beneath)" in the lamina piece scored not_glaucous; "glaucous beneath" as glaucous.'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina indumentum per surface: hairy when a surface is hairy, glabrous when both are; glabrescent, young states, alternatives and hairs confined to the midrib, veins, base or margin not scored.'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina length, the first dimension of "a x b cm" in the lamina piece.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family and genus "margin entire"; copied down.'
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description "Leaves ... petiolate"; copied down.'
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family and genus "Leaves alternate"; copied down.'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina shape from the lamina piece; "to" and hyphenated shapes score both levels.'
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description "Stipules absent"; copied down.'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina width, the second dimension of "a x b cm" in the lamina piece.'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Petiole length from the petiole piece; petiole shape and indumentum unmapped.'
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: '"bole dbh 5--20(--30) cm" in the habit sentence.'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Growth form noun from the habit sentence ("Small to medium-sized trees", "Shrubs or small trees") and the family and genus "Trees or shrubs".'
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Height from the habit sentence ("3--13 m tall").'
+  - var_in: plant_physical_defence_structures
+    unit_in: .na
+    trait_name: plant_physical_defence_structures
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"Twigs ..., without spines" scored absent with entity_measured twigs (question 3).'
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Seed number from the Seeds sentence ("Seeds 3--6", "Seeds up to 10" as a maximum); the genus "Seeds 1--16" kept at genus rank.'
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family "dioecious, or polygamous" and genus "dioecious (rarely bisexual, very rarely monoecious)"; family and genus rank only (alternatives and qualified; question 5).'
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Twig indumentum from the Twigs sentence; young, glabrescent and dried states not scored.'
+substitutions:
+  - trait_name: bark_colour
+    find: black dark_brown
+    replace: black brown_dark
+  - trait_name: bark_colour
+    find: blackish grey
+    replace: black grey
+  - trait_name: bark_colour
+    find: blackish grey brown
+    replace: black grey brown
+  - trait_name: bark_colour
+    find: dark_brown black
+    replace: brown_dark black
+  - trait_name: bark_colour
+    find: greyish black
+    replace: grey black
+  - trait_name: bark_texture
+    find: fissured
+    replace: furrowed
+  - trait_name: bark_texture
+    find: smooth fissured
+    replace: smooth furrowed
+  - trait_name: flower_anther_dehiscence
+    find: longitudinal slits
+    replace: longitudinal_slit
+  - trait_name: flower_colour
+    find: cream
+    replace: white_cream
+  - trait_name: flower_colour
+    find: cream white
+    replace: white_cream
+  - trait_name: flower_colour
+    find: cream yellow
+    replace: white_cream yellow_orange
+  - trait_name: flower_colour
+    find: pinkish
+    replace: pink
+  - trait_name: flower_colour
+    find: red
+    replace: red_brown
+  - trait_name: flower_colour
+    find: white
+    replace: white_cream
+  - trait_name: flower_colour
+    find: white creamy
+    replace: white_cream
+  - trait_name: flower_colour
+    find: white creamy yellow brown
+    replace: white_cream yellow_orange red_brown
+  - trait_name: flower_colour
+    find: white yellow
+    replace: white_cream yellow_orange
+  - trait_name: flower_colour
+    find: yellow
+    replace: yellow_orange
+  - trait_name: flower_colour
+    find: yellow green
+    replace: yellow_orange green
+  - trait_name: flower_perianth_symmetry
+    find: actinomorphic
+    replace: actinomorphic_general
+  - trait_name: flower_perianth_symmetry
+    find: radially symmetrical
+    replace: actinomorphic_general
+  - trait_name: flower_scent_production
+    find: fragrant
+    replace: scent_produced
+  - trait_name: flower_shape
+    find: salver-form
+    replace: salverform
+  - trait_name: flower_shape
+    find: salver-shaped
+    replace: salverform
+  - trait_name: flower_shape
+    find: tubular
+    replace: tubulate
+  - trait_name: fruit_shape
+    find: ellipsoid globose
+    replace: ellipsoid globoid
+  - trait_name: fruit_shape
+    find: globose
+    replace: globoid
+  - trait_name: fruit_shape
+    find: globose ellipsoid
+    replace: globoid ellipsoid
+  - trait_name: fruit_shape
+    find: globose oblong
+    replace: globoid oblong
+  - trait_name: fruit_shape
+    find: globose ovoid
+    replace: globoid ovoid
+  - trait_name: fruit_shape
+    find: globose pyriform
+    replace: globoid obovoid
+  - trait_name: fruit_shape
+    find: ovoid globose
+    replace: ovoid globoid
+  - trait_name: fruit_surface_hairs
+    find: velutinous
+    replace: hairy
+  - trait_name: fruit_surface_texture
+    find: rugose
+    replace: wrinkled
+  - trait_name: fruit_surface_texture
+    find: smooth rugose
+    replace: smooth wrinkled
+  - trait_name: inflorescence_type
+    find: cymose
+    replace: cyme
+  - trait_name: leaf_apex_shape
+    find: acumen
+    replace: acuminate
+  - trait_name: leaf_glaucousness
+    find: not glaucous
+    replace: not_glaucous
+  - trait_name: leaf_petiole_presence
+    find: petiolate
+    replace: petiole_present
+  - trait_name: leaf_shape
+    find: elliptic
+    replace: elliptical
+  - trait_name: leaf_shape
+    find: elliptic lanceolate
+    replace: elliptical lanceolate
+  - trait_name: leaf_shape
+    find: elliptic oblanceolate
+    replace: elliptical oblanceolate
+  - trait_name: leaf_shape
+    find: elliptic oblong
+    replace: elliptical oblong
+  - trait_name: leaf_shape
+    find: elliptic obovate
+    replace: elliptical obovate
+  - trait_name: leaf_shape
+    find: elliptic ovate oblong obovate
+    replace: elliptical ovate oblong obovate
+  - trait_name: leaf_shape
+    find: lanceolate elliptic
+    replace: lanceolate elliptical
+  - trait_name: leaf_shape
+    find: narrowly_elliptic lanceolate
+    replace: narrowly_elliptical lanceolate
+  - trait_name: leaf_shape
+    find: obovate elliptic
+    replace: obovate elliptical
+  - trait_name: leaf_shape
+    find: ovate elliptic lanceolate
+    replace: ovate elliptical lanceolate
+  - trait_name: leaf_stipule_presence
+    find: stipules absent
+    replace: stipule_absent
+  - trait_name: plant_growth_form
+    find: shrub trees
+    replace: shrub tree
+  - trait_name: plant_growth_form
+    find: shrubs
+    replace: shrub
+  - trait_name: plant_growth_form
+    find: shrubs trees
+    replace: shrub tree
+  - trait_name: plant_growth_form
+    find: trees
+    replace: tree
+  - trait_name: plant_growth_form
+    find: trees shrubs
+    replace: tree shrub
+  - trait_name: plant_physical_defence_structures
+    find: without spines
+    replace: absent
+  - trait_name: sex_type
+    find: bisexual
+    replace: hermaphrodite
+  - trait_name: stem_hairs
+    find: velutinous
+    replace: hairy
+taxonomic_updates:
+  - find: Diospyros ferrea var. ferrea
+    replace: Diospyros ferrea
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Diospyros yeobi
+    replace: Diospyros yeobii
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1: |
+    Fruit size printed in mm. D. undulata (p. 108) has "Fruits globose,
+    1.5--2 mm diameter" with up to 8 seeds and a campanulate fruit calyx;
+    the flowers alone have a corolla tube 5--7 mm long. The size is
+    repaired to "1.5--2 cm diameter" in raw/source_fixes.csv and scored as
+    fruit_width 1.5--2 cm (2 rows). Confirm the repair, or ask for the rows
+    to be dropped.
+  question2: |
+    Collection months as phenology. Each species Ecology ends "Collected in
+    flower from March to July and fruit from July to April" (or "in May",
+    "between December and August"). These months are scored as
+    flowering_time and fruiting_time, months as printed, with a range
+    across the year end wrapping round (57 and 61 rows); "Fruiting all year
+    round" is every month. This follows Kiew_2015 ("collected in flower in
+    February and March"). The months are those of herbarium collections,
+    not field observations. Confirm, or ask for the rows to be dropped.
+  question3: |
+    "without spines". Almost every species says "Twigs ..., without
+    spines"; the genus says "Twigs rarely with spines". The species
+    statement is scored plant_physical_defence_structures absent with
+    entity_measured twigs (44 rows); the genus statement is not scored.
+    Confirm that spineless twigs mean no physical defence structures, or
+    ask for the rows to be kept unmapped.
+  question4: |
+    Corolla lobes and tube. The male and female corollas are measured by
+    their tube ("corolla salver-form, white, tube c. 4 mm long") and their
+    lobes ("lobes elliptic, 2--2.5 x 0.8--1.2 mm"); the flower itself is
+    not measured. The tube length is scored as flower_length with
+    entity_measured "<sex> flower corolla tube" (141 rows; an unlabelled
+    corolla length as "<sex> flower corolla", 19 rows), and the lobe length
+    as flower_petal_length with entity_measured "<sex> flower corolla
+    lobe" (145 rows). Confirm flower_petal_length for the lobes of a
+    gamopetalous corolla, or ask for them to be unmapped.
+  question5: |
+    Sex type of the family and genus. The family is "dioecious, or
+    polygamous" and the genus "dioecious (rarely bisexual, very rarely
+    monoecious)". They are scored at family and genus rank only (not
+    copied: alternatives and qualified values); the genus "rarely
+    bisexual" plants as sex_type hermaphrodite with commonness_qualifier
+    rarely (1 row). Confirm hermaphrodite for "bisexual" plants.
+  question6: |
+    One local variety described under the species. Only D. undulata var.
+    cratericalyx occurs in Peninsular Malaysia (Taxonomy, p. 108), but the
+    description is printed under the species heading and the variety
+    heading has only nomenclature, distribution and ecology. The
+    description is scored at species rank and inherited by the variety;
+    the Ecology months are on the variety. D. ferrea and D. lanceifolia,
+    by contrast, print the description under their one variety. Confirm, or
+    ask for the D. undulata rows to move to variety rank.
+  question7: |
+    Reproductive biology borrowed from TFSS? The genus Reproductive
+    biology (p. 10) cites "Ng, 2002: 32" (the TFSS Ebenaceae) and then
+    states that D. wallichii is strictly dioecious, that some male trees
+    of D. insidiosa regularly bear a few bisexual flowers, that the
+    cultivated D. discolor is monoecious, and that in D. maingayi male and
+    female flowers "may" develop on the same tree. Ng (2002) p. 32 makes the
+    same statements for D. ismailii and D. kaki. Under the regional
+    counterparts rule these sentences are not scored (4 unmapped rows).
+    Decide whether they are de Kok & Puglisi's own observations, in which
+    case sex_type dioecious (D. wallichii) and monoecious (D. discolor, a
+    cultivated species with no description) would be scored.
