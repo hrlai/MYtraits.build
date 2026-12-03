@@ -19,8 +19,8 @@
 - `.github/workflows/` — PR checks (`check-pr.yml`), dependency bump
   (`bump-deps.yml`) and agent workflows
 - `.github/dependabot.yml` — monthly version bumps for GitHub Actions
-- `.pre-commit-config.yaml`, `air.toml`, `.rumdl.toml` — pre-commit hooks and
-  formatter settings
+- `.pre-commit-config.yaml`, `air.toml`, `jarl.toml`, `.rumdl.toml` —
+  pre-commit hooks, formatter and linter settings
 
 ## `data/` conventions
 

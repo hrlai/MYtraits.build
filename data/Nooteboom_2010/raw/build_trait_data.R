@@ -349,12 +349,10 @@ score_chunk <- function(cl) {
       n_hair <- sum(str_detect(pc, paste0("glabr|", hair_re)))
       hc <- pc[str_detect(pc, paste0("glabr|", hair_re))]
       listed <- n_hair > 1 &&
-        any(
-          !str_detect(
-            hc[-1],
-            "^(or )?(rarely|sometimes|often|usually|occasionally)\\b"
-          )
-        )
+        !all(str_detect(
+          hc[-1],
+          "^(or )?(rarely|sometimes|often|usually|occasionally)\\b"
+        ))
       if (
         str_detect(core, hairs_only) &&
           !listed &&
@@ -661,7 +659,7 @@ parse_description <- function(p) {
         !cl$named[i] &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?)?[\\d(]")
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -764,7 +762,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 # ---- later sections -------------------------------------------------------
 
 later <- paras |>
-  filter(!section %in% c("Description", "Nomenclature")) |>
+  filter(section %notin% c("Description", "Nomenclature")) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
   select(block, rank, section, pdf_page, printed_page, sentence) |>
   unnest(sentence) |>
@@ -852,7 +850,8 @@ out <- bind_rows(
     # an FPM species description describes the taxon in Peninsular Malaysia;
     # S. theifolia is known in the region only from Singapore (question 1)
     population_region = if_else(
-      !taxon_rank %in% c("family", "genus") &
+      taxon_rank %notin%
+        c("family", "genus") &
         !is.na(trait) &
         coalesce(rank_scored_from, "species") == "species" &
         word(block, 1, 2) != singapore,

@@ -944,7 +944,7 @@ character_of <- function(x) {
 }
 
 desc_unmapped <- pieces |>
-  filter(!pid %in% unlist(scored_rows$pid)) |>
+  filter(pid %notin% unlist(scored_rows$pid)) |>
   group_by(block, rank, sent, clause) |>
   mutate(run = cumsum(c(1, diff(piece_i) != 1))) |>
   group_by(block, rank, sent, clause, run) |>
@@ -986,7 +986,7 @@ sec_paras <- paras |>
   filter(
     rank %in% c("genus", "species"),
     status %in% c("accepted", "hybrid"),
-    !section %in% c("Nomenclature", "Vernacular names", "Vernacular name"),
+    section %notin% c("Nomenclature", "Vernacular names", "Vernacular name"),
     !(section == "Description" & status == "accepted")
   )
 sec_unmapped <- map(seq_len(nrow(sec_paras)), \(r) {

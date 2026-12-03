@@ -317,7 +317,7 @@ unmapped_organ <- function(organ, sent_organ) {
       str_replace(organ, "lamina", "blade")
     ),
     organ %in% c("male flowers", "female flowers") ~ str_remove(organ, "s$"),
-    !is.na(sex) & !organ %in% c("male flowers", "female flowers") ~ paste(
+    !is.na(sex) & organ %notin% c("male flowers", "female flowers") ~ paste(
       sex,
       "flower",
       organ
@@ -343,7 +343,7 @@ dim_rows <- function(
 # scored, except where the trait has a level for them
 negated_ok <- c("flower_scent_production", "root_system_type")
 cat_rows <- function(trait, x, em = NA_character_) {
-  if (!trait %in% negated_ok && str_detect(x, "\\b(not|never|non)\\b")) {
+  if (trait %notin% negated_ok && str_detect(x, "\\b(not|never|non)\\b")) {
     return(NULL)
   }
   flora_cat_rows(trait, x, dict, em)
@@ -916,12 +916,12 @@ parse_description <- function(p) {
         !cl$named[i] &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?|at )?[\\d(]")
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     # ... nor right after a hair clause ("hairs rusty brown, powdery,
     # 0.1--0.3 mm long" is the hair length)
     if (!is.null(r) && !cl$named[i] && cl$hair_ctx[i]) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })
@@ -1084,7 +1084,7 @@ own <- own |>
 # ---- later sections ----------------------------------------------------------------
 
 later <- paras |>
-  filter(!section %in% c("Description", "Nomenclature")) |>
+  filter(section %notin% c("Description", "Nomenclature")) |>
   mutate(sentence = map(text, \(t) flora_split_sentences(t))) |>
   select(block, rank, section, pdf_page, printed_page, sentence) |>
   unnest(sentence) |>
@@ -1164,7 +1164,7 @@ copied <- copied |>
   ) |>
   select(-female, -male, -fruit)
 inherited <- flora_inherit_infraspecific(
-  own_rows = own |> filter(!rank %in% c("genus", "family")),
+  own_rows = own |> filter(rank %notin% c("genus", "family")),
   members = members
 ) |>
   select(-rank)

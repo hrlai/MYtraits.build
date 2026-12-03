@@ -190,7 +190,7 @@ build_update_taxon_list <- function(
     taxon_list <- taxon_list |>
       dplyr::bind_rows(
         taxon_list_new |>
-          dplyr::filter(!.data$aligned_name %in% taxon_list$aligned_name)
+          dplyr::filter(.data$aligned_name %notin% taxon_list$aligned_name)
       )
   }
 

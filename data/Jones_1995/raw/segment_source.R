@@ -136,7 +136,7 @@ paras <- paras |>
   mutate(
     sp = str_extract(block, paste0("^", in_key_species, "(?= )")),
     move = !is.na(sp) &
-      !section %in% c("Nomenclature", "Description", "Unlabelled note"),
+      section %notin% c("Nomenclature", "Description", "Unlabelled note"),
     block = if_else(move, sp, block),
     rank = if_else(move, "species", rank)
   ) |>

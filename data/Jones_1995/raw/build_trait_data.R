@@ -190,7 +190,7 @@ split_clauses <- function(text) {
         c_org <- organ_of(chunks[ci])
         if (!is.na(c_org)) {
           cur <<- c_org
-          if (!c_org %in% leaf_labels) {
+          if (c_org %notin% leaf_labels) {
             parent <<- c_org
             pos <<- NA_character_
           }
@@ -1030,7 +1030,7 @@ parse_description <- function(p) {
           !named &&
           !str_detect(str_to_lower(text), lead_num_re)
       ) {
-        r <- r |> filter(!value_type %in% c("minimum", "maximum", "mean"))
+        r <- r |> filter(value_type %notin% c("minimum", "maximum", "mean"))
       }
       r
     }
@@ -1087,7 +1087,7 @@ parse_description <- function(p) {
     ) |>
     filter(
       map_lgl(rows, \(r) is.null(r) || !nrow(r)) |
-        (dup_of != "" & !id %in% mapped$id)
+        (dup_of != "" & id %notin% mapped$id)
     ) |>
     transmute(
       trait = NA_character_,
@@ -1246,8 +1246,8 @@ higher <- bind_rows(
   manual |> filter(rank %in% c("family", "genus"))
 )
 species_rows <- bind_rows(
-  own |> filter(!rank %in% c("family", "genus")),
-  manual |> filter(!rank %in% c("family", "genus"))
+  own |> filter(rank %notin% c("family", "genus")),
+  manual |> filter(rank %notin% c("family", "genus"))
 )
 # The family dispersal sentence names its genera, so its "most other
 # Aurantioideae" does not scope the named genera: mask the raw text for the
@@ -1312,7 +1312,7 @@ out <- bind_rows(
     ),
   copied,
   inherited,
-  manual |> filter(!rank %in% c("family", "genus")),
+  manual |> filter(rank %notin% c("family", "genus")),
   manual |>
     filter(rank %in% c("family", "genus")) |>
     mutate(rank_scored_from = rank),

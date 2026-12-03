@@ -483,7 +483,7 @@ score_chunk <- function(cl) {
       }
     },
     tepals = if (
-      so %in% c("tepals", "flowers") | str_detect(so, "^(male|female)")
+      so %in% c("tepals", "flowers") || str_detect(so, "^(male|female)")
     ) {
       em <- flower_em(so)
       m <- str_match(
@@ -728,7 +728,7 @@ parse_description <- function(p) {
           "^((up )?to |c\\. ?|rarely up to )?[\\d(]"
         )
     ) {
-      r <- r |> filter(!unit %in% c("mm", "cm", "m"))
+      r <- r |> filter(unit %notin% c("mm", "cm", "m"))
     }
     r
   })

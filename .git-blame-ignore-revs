@@ -5,3 +5,5 @@
 694cddd352753bd774dcb0ef03c129ebc96e377c
 # docs: lint Markdown with rumdl at 80 columns
 539bbc7983b506b4f49594bf271ff8e5e1208eea
+# style: apply Jarl safe fixes
+4186403dabd3d7c69fd3db4841d8ed12a38cc7ad

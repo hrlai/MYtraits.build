@@ -141,7 +141,7 @@ paras <- paras |>
   mutate(
     section = case_when(
       label_len == 0 &
-        !section %in% c("Description", "Nomenclature", "Unlabelled note") ~
+        section %notin% c("Description", "Nomenclature", "Unlabelled note") ~
         "Note",
       TRUE ~ section
     )

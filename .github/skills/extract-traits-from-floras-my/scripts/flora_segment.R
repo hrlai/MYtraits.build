@@ -113,7 +113,7 @@ flora_segment <- function(
   # after a citation; or a blank line after a sentence end (a page turn inside a
   # sentence does not break).
   paras <- lines |>
-    filter(!drop, is.na(hdr), !rank %in% skip_ranks) |>
+    filter(!drop, is.na(hdr), rank %notin% skip_ranks) |>
     group_by(block) |>
     mutate(
       prev_text = vctrs::vec_fill_missing(

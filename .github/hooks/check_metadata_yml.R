@@ -42,7 +42,7 @@ find_booleans <- function(node, path = character()) {
   }
   if (is.logical(node) && length(node) == 1 && !is.na(node)) {
     p <- paste(path, collapse = ".")
-    if (!p %in% bool_whitelist) {
+    if (p %notin% bool_whitelist) {
       return(sprintf(
         paste0(
           "`%s` read as the logical `%s`, not a string. Bare y/n/yes/no ",
@@ -92,6 +92,7 @@ check_file <- function(path) {
   data <- tryCatch(
     yaml::yaml.load(paste(lines, collapse = "\n")),
     error = function(e) {
+      # jarl-ignore undesirable_operator: record the parse error in check_file().
       notes <<- c(
         notes,
         paste("File does not parse as YAML:", conditionMessage(e))

@@ -1419,7 +1419,7 @@ out <- bind_rows(
     taxon_rank = if_else(taxon_rank == "informal_form", "species", taxon_rank),
     commonness_qualifier = cq
   )
-if (!"population_region" %in% names(out)) {
+if ("population_region" %notin% names(out)) {
   out$population_region <- NA_character_
 }
 

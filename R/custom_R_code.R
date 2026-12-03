@@ -169,7 +169,7 @@ convert_month_range_string_to_binary_worker <- function(str) {
     )[[1]]
     bin <- rep(0, 12)
 
-    for (i in 1:length(m)) {
+    for (i in seq_along(m)) {
       monthFrom <- match(
         regmatches(m[i], regexpr(paste0("^", regexMonths), m[i])),
         tolower(month.abb)

@@ -81,7 +81,7 @@ score <- function(txt, tr) {
         paste(str_replace_all(t[l %in% ""], "_", " "), collapse = ", ")
       }),
       trait_value = map2_chr(terms, lv, \(t, l) {
-        paste(t[!l %in% ""], collapse = " ")
+        paste(t[l %notin% ""], collapse = " ")
       })
     ) |>
     filter(trait_value != "") |>
@@ -488,7 +488,7 @@ parse_description <- function(par_row) {
       hrows <- keep(rows, \(r) {
         r$trait[1] == "plant_height" & identical(r$trait_value_raw[1], raw)
       })
-      if (length(hrows) > 1 && any(map_lgl(hrows, \(r) any(!is.na(r$cq))))) {
+      if (length(hrows) > 1 && any(map_lgl(hrows, \(r) !all(is.na(r$cq))))) {
         rows <<- map(rows, \(r) {
           if (
             r$trait[1] == "plant_height" && identical(r$trait_value_raw[1], raw)
@@ -795,7 +795,7 @@ parse_description <- function(par_row) {
         col_i <- which(
           !str_detect(pl, "hair|tomentose|pubescent") &
             (!str_detect(pl, "calyx") | str_detect(pl, "petals")) &
-            !(seq_along(pl) %in% inf_i)
+            seq_along(pl) %notin% inf_i
         )
         col_text <- str_remove(pieces[col_i], "(?i).*with [a-z]+ calyx and ")
         if (length(col_i)) {
@@ -1150,7 +1150,7 @@ own <- map_dfr(parsed, "rows")
 unm <- map_dfr(parsed, "unmapped")
 
 # Month statements in Ecology paragraphs (species and the single-infra taxa).
-eco <- paras |> filter(section == "Ecology", !rank %in% c("family", "genus"))
+eco <- paras |> filter(section == "Ecology", rank %notin% c("family", "genus"))
 pheno <- map_dfr(seq_len(nrow(eco)), \(i) {
   e <- eco[i, ]
   s <- str_replace_all(e$text, "\u2013\\s+", "\u2013")
@@ -1266,7 +1266,7 @@ higher <- bind_rows(
   filter(!partial)
 species_rows <- bind_rows(
   own_rows |> filter(rank != "genus"),
-  manual_rows |> filter(!rank %in% c("family", "genus"))
+  manual_rows |> filter(rank %notin% c("family", "genus"))
 )
 copied <- flora_copy_down(higher, species_rows, members)
 rejected <- attr(copied, "rejected")
@@ -1401,7 +1401,7 @@ flora_unmapped_summary(td) |>
 # ---- taxon flags ----------------------------------------------------------------------
 
 flags <- paras |>
-  filter(!rank %in% c("family", "genus")) |>
+  filter(rank %notin% c("family", "genus")) |>
   distinct(block, rank) |>
   left_join(
     td |> count(taxon_name, name = "n_rows"),

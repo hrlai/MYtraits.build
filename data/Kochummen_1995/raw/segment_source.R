@@ -176,10 +176,10 @@ paras <- paras |>
       rank %in%
         c("forma", "subspecies", "variety") &
         section != "Description" &
-        !block %in% single_infra ~
+        block %notin% single_infra ~
         "Infraspecific annotation",
       label_len == 0 &
-        !section %in% c("Description", "Nomenclature", "Unlabelled note") ~
+        section %notin% c("Description", "Nomenclature", "Unlabelled note") ~
         "Note",
       TRUE ~ section
     )
