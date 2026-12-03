@@ -218,7 +218,8 @@ split_clauses <- function(text) {
       chunks <- flora_split_pieces(pieces[pi], ",")
       cur <- p_org
       cur_text <- chunks[1]
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         # "base cuneate, glabrous beneath": surfaces are the lamina's
         if (
@@ -231,10 +232,10 @@ split_clauses <- function(text) {
         }
         named <- !is.na(c_org) || ci == 1
         if (!is.na(c_org)) {
-          cur <<- c_org
-          cur_text <<- chunks[ci]
+          cur <- c_org
+          cur_text <- chunks[ci]
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -247,7 +248,8 @@ split_clauses <- function(text) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -297,10 +299,8 @@ score_chunk <- function(cl) {
   if (hedged(lx) || is.na(organ)) {
     return(NULL)
   }
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   in_flower <- so %in% c("flowers", "inflorescences")
   dbh <- function(d, cq_text) {
     dr <- num_rows(
@@ -554,7 +554,7 @@ score_chunk <- function(cl) {
       }
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }

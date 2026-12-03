@@ -179,31 +179,35 @@ colour_scope <- function(s) {
 }
 # ---- clause parser -----------------------------------------------------------------
 
-unmapped <- list()
-cur_clause <- NA_character_
-cur_page <- c(pdf = NA_integer_, printed = NA_integer_)
+# Parser state shared by parse_description() and note_unmapped(): the unmapped
+# notes so far, and the clause and page being parsed.
+parse_state <- new.env()
+parse_state$unmapped <- list()
+parse_state$clause <- NA_character_
+parse_state$page <- c(pdf = NA_integer_, printed = NA_integer_)
 note_unmapped <- function(block, organ, character, text) {
-  unmapped[[length(unmapped) + 1]] <<- tibble(
+  parse_state$unmapped[[length(parse_state$unmapped) + 1]] <- tibble(
     block = block,
     organ = organ,
     character = character,
     text = text,
-    clause = cur_clause,
-    pdf_page = cur_page[["pdf"]],
-    printed_page = cur_page[["printed"]]
+    clause = parse_state$clause,
+    pdf_page = parse_state$page[["pdf"]],
+    printed_page = parse_state$page[["printed"]]
   )
 }
 
 parse_description <- function(par_row) {
   block <- par_row$block
   txt <- norm(par_row$text)
-  rows <- list()
+  acc <- new.env()
+  acc$rows <- list()
   add <- function(trait, value_df, raw, entity = NA, note = NA, pos = 1) {
     pg <- page_at(par_row, pos)
     if (is.na(entity) && !is.na(flower_sex)) {
       entity <- paste(str_to_lower(flower_sex), "flowers")
     }
-    rows[[length(rows) + 1]] <<- value_df |>
+    acc$rows[[length(acc$rows) + 1]] <- value_df |>
       mutate(
         trait = trait,
         trait_value_raw = raw,
@@ -280,8 +284,8 @@ parse_description <- function(par_row) {
       )
       flower_sex <- str_match(sen, "^(Male|Female) flowers:")[, 2]
       cl <- str_remove(cl, "^((Male|Female) flowers|Flowers|Leaf|Leaves):\\s*")
-      cur_clause <<- cl
-      cur_page <<- page_at(par_row, cl_pos)
+      parse_state$clause <- cl
+      parse_state$page <- page_at(par_row, cl_pos)
       org <- coalesce(detect_organ(cl), sen_organ)
       if (is.na(org)) {
         note_unmapped(block, NA, "unparsed clause", cl)
@@ -1138,10 +1142,10 @@ parse_description <- function(par_row) {
       }
     }
   }
-  if (!length(rows)) {
+  if (!length(acc$rows)) {
     return(NULL)
   }
-  bind_rows(rows) |>
+  bind_rows(acc$rows) |>
     mutate(
       entity_measured = if_else(trait == "stem_hairs", "twigs", entity_measured)
     )
@@ -1386,7 +1390,7 @@ stopifnot(all(trait_data$in_traits.yml == "x"))
 # ---- unmapped rows and summary -------------------------------------------------------------------
 rank_of <- paras |> distinct(block, rank)
 unmapped_rows <- bind_rows(
-  bind_rows(unmapped) |>
+  bind_rows(parse_state$unmapped) |>
     filter(character != "unparsed clause") |>
     mutate(source_section = "Description"),
   paras |>

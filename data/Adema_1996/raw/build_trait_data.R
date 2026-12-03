@@ -219,7 +219,10 @@ split_clauses <- function(text) {
     }
     s_sex <- str_extract(sex_label(str_to_lower(s)), "^(fe)?male")
     pieces <- flora_split_pieces(s, ";")
-    map_dfr(seq_along(pieces), \(pi) {
+    # for loops, not map(): the sex, organ and labels carry over to later
+    # pieces and chunks
+    piece_rows <- vector("list", length(pieces))
+    for (pi in seq_along(pieces)) {
       p_org <- organ_of(pieces[pi])
       p_org <- coalesce(p_org, s_org)
       chunks <- flora_split_pieces(pieces[pi], ",")
@@ -228,7 +231,7 @@ split_clauses <- function(text) {
       # following pieces of the sentence
       p_sex <- str_extract(sex_label(str_to_lower(pieces[pi])), "^(fe)?male")
       if (!is.na(p_sex)) {
-        s_sex <<- p_sex
+        s_sex <- p_sex
       }
       cur <- p_org
       # the structure a base / margin / apex label belongs to; a piece that
@@ -237,18 +240,19 @@ split_clauses <- function(text) {
       side <- NA_character_
       sex <- s_sex
       pos <- NA_character_
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         lc <- str_to_lower(chunks[ci])
         c_org <- organ_of(chunks[ci])
         if (!is.na(c_org)) {
-          cur <<- c_org
+          cur <- c_org
           if (c_org %notin% leaf_labels) {
-            parent <<- c_org
-            side <<- NA_character_
+            parent <- c_org
+            side <- NA_character_
             # "filaments ..., in female flowers c. 1.5 mm; anthers": a new organ
             # drops the sex of the previous one
-            sex <<- s_sex
-            pos <<- NA_character_
+            sex <- s_sex
+            pos <- NA_character_
           }
         }
         # Labels carried to the following chunks of the piece: "outer two, 1.5–3.5
@@ -256,7 +260,7 @@ split_clauses <- function(text) {
         # c. 2.5 x 1 cm". A comparison ("outer two smaller") is not a label unless
         # the chunk opens with it ("2 outer smaller ones 1–2.8 x 1–2.3 mm",
         # "outer 2 ovate", "inner 3 sepals ...").
-        s <- str_extract(lc, "\\b(outer|inner)\\b")
+        c_side <- str_extract(lc, "\\b(outer|inner)\\b")
         lead_side <- str_match(lc, "^(?:sepals? )?(?:\\d+ )?(outer|inner)\\b")[,
           2
         ]
@@ -267,15 +271,16 @@ split_clauses <- function(text) {
             (!str_detect(lc, "smaller|larger|shorter|longer") ||
               str_detect(lc, paste0(num, "\\s?", unit_re)))
         ) {
-          side <<- lead_side
+          side <- lead_side
         } else if (
-          !is.na(s) && !str_detect(lc, "\\d|smaller|larger|shorter|longer")
+          !is.na(c_side) &&
+            !str_detect(lc, "\\d|smaller|larger|shorter|longer")
         ) {
-          side <<- s
+          side <- c_side
         }
         x <- str_extract(lc, "\\b(fe)?male\\b")
         if (!is.na(x)) {
-          sex <<- x
+          sex <- x
         }
         # "lateral ones often ovate", "the upper ones ..." name leaflets too
         p <- str_extract(
@@ -283,9 +288,9 @@ split_clauses <- function(text) {
           "^(the )?(lowermost|lower|upper|uppermost|basal|apical|terminal|lateral) (pair of )?(leaflets?|ones)"
         )
         if (!is.na(p)) {
-          pos <<- str_replace(str_remove(p, "^the "), "ones$", "leaflets")
+          pos <- str_replace(str_remove(p, "^the "), "ones$", "leaflets")
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -300,8 +305,10 @@ split_clauses <- function(text) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
-    })
+      }
+      piece_rows[[pi]] <- bind_rows(chunk_rows)
+    }
+    bind_rows(piece_rows)
   })
 }
 
@@ -483,10 +490,8 @@ score_chunk <- function(
       lx,
       "^(the )?(lowermost|lower|upper|uppermost|basal|apical|terminal|lateral) "
     )
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   em_leaf <- coalesce(
     pos,
     if (identical(leaf_kind, "leaflet")) "leaflet" else NA_character_
@@ -914,7 +919,7 @@ score_chunk <- function(
       if (!negative(lx)) add(cat_rows("dispersal_appendage", lx))
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (usual_count && nrow(out)) {
     out <- out |>
       mutate(cq = if_else(unit %in% "{count}" & is.na(cq), "usually", cq))

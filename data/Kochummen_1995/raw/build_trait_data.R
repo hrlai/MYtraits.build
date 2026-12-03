@@ -275,8 +275,10 @@ parse_description <- function(par_row) {
   block <- par_row$block
   rank <- par_row$rank
   txt <- prep(par_row$text, par_row$printed_page)
-  rows <- list()
-  un <- list()
+  # rows and unmapped notes added by the helpers below
+  acc <- new.env()
+  acc$rows <- list()
+  acc$un <- list()
   cur_pos <- 1
 
   emit <- function(
@@ -290,7 +292,7 @@ parse_description <- function(par_row) {
       return(invisible(FALSE))
     }
     pg <- page_at(par_row, cur_pos)
-    rows[[length(rows) + 1]] <<- df |>
+    acc$rows[[length(acc$rows) + 1]] <- df |>
       mutate(
         trait = trait,
         trait_value_raw = raw,
@@ -303,7 +305,7 @@ parse_description <- function(par_row) {
   }
   unmapped <- function(org, character, text) {
     pg <- page_at(par_row, cur_pos)
-    un[[length(un) + 1]] <<- tibble(
+    acc$un[[length(acc$un) + 1]] <- tibble(
       organ = str_replace_all(org, "_", " "),
       character = character,
       trait_value_raw = text,
@@ -386,7 +388,9 @@ parse_description <- function(par_row) {
     used <- rep(FALSE, length(pieces))
     infra_piece <- str_detect(pieces, infra_re)
     ent_sex <- if (!is.na(sex)) paste(sex, "flowers") else NA_character_
-    use <- function(i) used[i] <<- TRUE
+    # use(i) marks piece i as scored in this clause's `used`
+    clause_env <- environment()
+    use <- function(i) clause_env$used[i] <- TRUE
     pl <- str_to_lower(pieces)
     # score a categorical trait on selected pieces; mark pieces it used
     cat_on <- function(trait, idx, entity = NA_character_) {
@@ -485,11 +489,11 @@ parse_description <- function(par_row) {
       }
       # "Medium-sized tree 30 m tall, very rarely to 50 m tall": the
       # unqualified height becomes the usual value
-      hrows <- keep(rows, \(r) {
+      hrows <- keep(acc$rows, \(r) {
         r$trait[1] == "plant_height" & identical(r$trait_value_raw[1], raw)
       })
       if (length(hrows) > 1 && any(map_lgl(hrows, \(r) !all(is.na(r$cq))))) {
-        rows <<- map(rows, \(r) {
+        acc$rows <- map(acc$rows, \(r) {
           if (
             r$trait[1] == "plant_height" && identical(r$trait_value_raw[1], raw)
           ) {
@@ -566,7 +570,7 @@ parse_description <- function(par_row) {
           ),
           raw
         )
-        rows[[length(rows) - 1]]$cq <<- "usually"
+        acc$rows[[length(acc$rows) - 1]]$cq <- "usually"
         use(i)
       }
       cat_on("leaf_lamina_division", all_idx)
@@ -1132,8 +1136,8 @@ parse_description <- function(par_row) {
   }
 
   list(
-    rows = bind_rows(rows) |> mutate(block = block, rank = rank),
-    unmapped = bind_rows(un) |> mutate(block = block, rank = rank)
+    rows = bind_rows(acc$rows) |> mutate(block = block, rank = rank),
+    unmapped = bind_rows(acc$un) |> mutate(block = block, rank = rank)
   )
 }
 

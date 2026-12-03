@@ -262,18 +262,19 @@ split_clauses <- function(text) {
       # 0.1--0.3 mm long" gives the hair length, not the organ's
       ctx <- ""
       in_hairs <- FALSE
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         named <- !is.na(c_org) || ci == 1
         if (!is.na(c_org)) {
-          cur <<- c_org
-          cur_text <<- chunks[ci]
-          ctx <<- ""
-          in_hairs <<- FALSE
+          cur <- c_org
+          cur_text <- chunks[ci]
+          ctx <- ""
+          in_hairs <- FALSE
         }
         ctx_before <- ctx
         hairs_before <- in_hairs
-        ctx <<- paste(ctx, chunks[ci])
+        ctx <- paste(ctx, chunks[ci])
         lc <- str_to_lower(chunks[ci])
         # a hair clause ("hairs rusty brown", "with dense hairs") runs on
         # through chunks of hair adjectives ("powdery") until another
@@ -282,11 +283,11 @@ split_clauses <- function(text) {
           str_detect(lc, "^(with )?([a-z-]+ ){0,4}hairs\\b|^indumentum\\b") &&
             !str_detect(lc, "\\d")
         ) {
-          in_hairs <<- TRUE
+          in_hairs <- TRUE
         } else if (!str_detect(lc, hair_adj_re)) {
-          in_hairs <<- FALSE
+          in_hairs <- FALSE
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           ctx = ctx_before,
           hair_ctx = hairs_before,
           sentence = si,
@@ -301,7 +302,8 @@ split_clauses <- function(text) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -409,10 +411,8 @@ score_chunk <- function(cl) {
   )
   sex <- str_extract(so, "^(male|female)")
   em_flower <- if (!is.na(sex)) paste(sex, "flower") else NA_character_
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   switch(
     organ,
     habit = if (so == "habit") {
@@ -791,7 +791,7 @@ score_chunk <- function(cl) {
       if (!hairs_chunk) add(size_rows("seed_length", "seed_width", x))
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }

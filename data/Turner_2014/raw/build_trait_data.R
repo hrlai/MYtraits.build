@@ -175,14 +175,15 @@ split_clauses <- function(text, first_par = TRUE) {
       chunks <- flora_split_pieces(pieces[pi], ",")
       cur <- p_org
       cur_text <- chunks[1]
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         named <- !is.na(c_org) || ci == 1
         if (!is.na(c_org)) {
-          cur <<- c_org
-          cur_text <<- chunks[ci]
+          cur <- c_org
+          cur_text <- chunks[ci]
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -195,7 +196,8 @@ split_clauses <- function(text, first_par = TRUE) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -282,10 +284,8 @@ score_chunk <- function(cl) {
   # dried-specimen colours and surfaces are not scored (the ripe fruit colour
   # before "drying" is read in the monocarp scorer)
   dried <- str_detect(lx, dry_re)
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   if (is.na(organ)) {
     return(NULL)
   }
@@ -624,7 +624,7 @@ score_chunk <- function(cl) {
       }
     }
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }

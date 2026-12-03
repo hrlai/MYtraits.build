@@ -193,7 +193,8 @@ split_clauses <- function(text, first_par = TRUE) {
       chunks <- flora_split_pieces(pieces[pi], ",")
       cur <- p_org
       cur_text <- chunks[1]
-      map_dfr(seq_along(chunks), \(ci) {
+      chunk_rows <- vector("list", length(chunks))
+      for (ci in seq_along(chunks)) {
         c_org <- match_organ(chunks[ci], part_organs)
         if (identical(s_org, "fruits") && identical(c_org, "sepals")) {
           c_org <- "fruit calyx"
@@ -201,10 +202,10 @@ split_clauses <- function(text, first_par = TRUE) {
         # "Leaves ...; blade ..., base ..." the leaf base is not a buttress
         named <- !is.na(c_org) || ci == 1
         if (!is.na(c_org)) {
-          cur <<- c_org
-          cur_text <<- chunks[ci]
+          cur <- c_org
+          cur_text <- chunks[ci]
         }
-        tibble(
+        chunk_rows[[ci]] <- tibble(
           sentence = si,
           piece = pi,
           chunk = ci,
@@ -217,7 +218,8 @@ split_clauses <- function(text, first_par = TRUE) {
           piece_text = pieces[pi],
           text = chunks[ci]
         )
-      })
+      }
+      bind_rows(chunk_rows)
     })
   })
 }
@@ -268,10 +270,8 @@ score_chunk <- function(cl) {
   ) {
     return(NULL)
   }
-  out <- list()
-  add <- function(r) {
-    if (!is.null(r) && nrow(r)) out[[length(out) + 1]] <<- r
-  }
+  acc <- flora_collector()
+  add <- acc$add
   if (is.na(organ)) {
     return(NULL)
   }
@@ -558,7 +558,7 @@ score_chunk <- function(cl) {
     seeds = add(cat_rows("seedling_germination_location", lx)),
     cotyledons = add(cat_rows("seedling_germination_location", lx))
   )
-  out <- bind_rows(out)
+  out <- bind_rows(acc$rows())
   if (!nrow(out)) {
     return(NULL)
   }
