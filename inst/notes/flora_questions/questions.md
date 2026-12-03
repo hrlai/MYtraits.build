@@ -135,7 +135,9 @@ Floras: CampbellGasis_1996, Cheek_2012, DeWilde_2018, Kiew_2010, Kochummen_2000,
 
 </details>
 
-### `Ashton_2004 q2`
+### `connective_appendage_length`
+
+**Dipterocarp anthers often have an appendage on the connective. Is recording it as present enough, or should its length relative to the anther (short or long) be recorded too?**
 
 Floras: Ashton_2004 (Dipterocarpaceae). Rows affected: 308.
 
@@ -146,7 +148,9 @@ Floras: Ashton_2004 (Dipterocarpaceae). Rows affected: 308.
 
 </details>
 
-### `Turner_2014 q4`
+### `outer_inner_petals`
+
+**Annonaceae have outer and inner petals described separately. Should their size and colour be recorded separately for each whorl, as we do now?**
 
 Floras: Turner_2014 (Annonaceae). Rows affected: 270.
 
@@ -172,7 +176,9 @@ Floras: Ashton_2004, CampbellGasis_1996, Hou_2000, Nooteboom_2010 (Dipterocarpac
 
 </details>
 
-### `Soepadmo_2000 q10`
+### `secondary_vein_angle`
+
+**Where a flora gives the angle between the lateral veins and the midrib (such as 40-60 degrees), may we record it as the secondary vein angle?**
 
 Floras: DeWilde_2018, Soepadmo_2000 (Fagaceae, Myristicaceae). Rows affected: 146.
 
@@ -358,7 +364,9 @@ Floras: Kiew_2010, Pungga_1996 (Balanophoraceae, Casuarinaceae). Rows affected: 
 
 </details>
 
-### `Prance_2012 q7`
+### `leaf_index`
+
+**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
 
 Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
 
@@ -547,7 +555,9 @@ Floras: CampbellGasis_1996, Kiew_2015, Kochummen_2000, Wong_2010 (Moraceae, Nymp
 
 </details>
 
-### `Jaman_2020 q3`
+### `pinnule_lobes`
+
+**In tree ferns, should the lobes of pinnules cut almost to the pinnule's midrib be recorded as leaflets, and lobes cut half-way or less be left out?**
 
 Floras: Jaman_2020, NorEzzawanis_2010 (Cibotiaceae, Cyatheaceae). Rows affected: 21.
 
@@ -892,7 +902,9 @@ Floras: Adema_1996, Jones_1995 (Rutaceae, Sapindaceae). Rows affected: not count
 
 </details>
 
-### `CampbellGasis_1996 q1`
+### `basal_or_parietal_placentation`
+
+**Scyphostegia's ovules sit on the base of the ovary, yet the flora calls the placentation parietal. Should we record it as parietal, as basal, or not at all?**
 
 Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: 2.
 
@@ -917,7 +929,22 @@ Floras: NorEzzawanis_2010_2 (Casuarinaceae). Rows affected: 1.
 
 </details>
 
-### `CampbellGasis_1996 q12`
+### `cycad_leaf_arrangement`
+
+**The Cycas genus description says the leaves are 'arranged in close whorls' in a terminal crown, though they are usually called spiral. Should we record them as whorled, as spiral, or not at all?**
+
+Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Jutta_2012 q9** (Cycadaceae): Leaf arrangement. Genus "Leaves ... arranged in close whorls, forming a tufted terminal crown" is scored leaf_phyllotaxis = whorled at genus rank but not copied down, because cycad leaves are usually described as spirally arranged in flushes. Decide whether to keep whorled, copy it down, or leave it unmapped; the tufted crown is unmapped (candidate leaf_arrangement clustered).
+
+</details>
+
+### `decurrent_leaf_base`
+
+**Should a leaf base 'often decurrent down the petiole' be recorded as a decurrent petiole, keeping the word 'often'?**
 
 Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: not counted.
 
@@ -928,7 +955,9 @@ Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: not counted.
 
 </details>
 
-### `Jutta_2012 q13`
+### `long_lived_perennial`
+
+**Does 'long-lived, slow-growing' in the Cycas genus description justify recording all its species as perennial?**
 
 Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 
@@ -936,17 +965,6 @@ Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 <summary>The question this item covers</summary>
 
 - **Jutta_2012 q13** (Cycadaceae): Long-lived. Genus Ecology "They are long-lived, slow-growing" is scored life_history = perennial and copied to 4 taxa. Confirm.
-
-</details>
-
-### `Jutta_2012 q9`
-
-Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Jutta_2012 q9** (Cycadaceae): Leaf arrangement. Genus "Leaves ... arranged in close whorls, forming a tufted terminal crown" is scored leaf_phyllotaxis = whorled at genus rank but not copied down, because cycad leaves are usually described as spirally arranged in flushes. Decide whether to keep whorled, copy it down, or leave it unmapped; the tufted crown is unmapped (candidate leaf_arrangement clustered).
 
 </details>
 

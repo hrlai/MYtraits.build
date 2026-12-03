@@ -22,7 +22,7 @@ Most reviewers do not use GitHub, so they work in Word only:
    taxonomists and botanists", ranked most important first. The trait
    vocabulary and MYtraits team lists after it need no reply and have one
    comment box each.
-3. Each theme shows its question in bold. Every item's questions, even a
+3. Each item shows its theme's question in bold. Every item's questions, even a
    single one, follow under "The N questions this item covers", a heading
    that starts collapsed (Word 2013 or later); the reviewer opens it with
    the triangle beside it.
@@ -81,7 +81,8 @@ Inputs:
 
 The render stops on a typo in the hand files: a question that no longer
 exists, an unknown theme, audience or status, an answered row without an
-answer, or a question whose audience differs from its theme's. The render
+answer, a `taxonomist` question without a theme, or a question whose audience
+differs from its theme's. The render
 log shows the counts, the asks by audience and tier, then stub rows for
 questions not yet in `decisions.csv`.
 
@@ -97,7 +98,9 @@ questions not yet in `decisions.csv`.
 `decisions.csv`, one row per question (`dataset_id`, `question` as the key in
 `metadata.yml`, e.g. `question3`):
 
-- `theme`: blank when the question shares its decision with no other.
+- `theme`: required for `taxonomist` questions, even when the question
+  shares its decision with no other, so that every reviewer item opens with
+  a plain ask. May be blank for `apd` and `dataset_curator` questions.
 - `audience`:
   - `taxonomist`: how to read the botany, the flora's wording or the
     printed source (misprints, headings, page or voucher citations, taxon
@@ -112,7 +115,8 @@ questions not yet in `decisions.csv`.
 
 ## Ranking
 
-An *ask* is a theme, or a question with no theme. Open and sent asks are
+An *ask* is a theme, or an `apd` or `dataset_curator` question with no
+theme. Open and sent asks are
 ranked in tiers, then by rows affected:
 
 1. A skill rule cites one of its questions (`SKILL.md`, usually
@@ -140,8 +144,9 @@ parallel branches would conflict on the generated files.
 
 1. Render `questions.md`.
 2. Paste the stub rows from the render log into `decisions.csv`. Give each an
-   audience, and a theme when it repeats an existing one (or add a theme to
-   `themes.csv` when two or more questions share a new decision).
+   audience. Give each `taxonomist` question a theme: an existing one when it
+   repeats that decision, or a new row in `themes.csv` with a short ask,
+   even for a single question.
 3. Render again. Fix any error it stops on.
 4. Commit the folder (`questions.docx` stays untracked) and open a PR.
 5. After the merge, render `questions.docx` from `main` and email it to

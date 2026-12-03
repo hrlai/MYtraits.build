@@ -240,7 +240,11 @@ stopifnot(
   "sent questions need a sent_date" = all(
     !is.na(decisions$sent_date[decisions$status == "sent"])
   ),
-  "every theme needs an ask" = all(!is.na(themes$ask))
+  "every theme needs an ask" = all(!is.na(themes$ask)),
+  # Each reviewer item opens with its theme's ask in bold.
+  "taxonomist questions need a theme" = all(
+    !is.na(decisions$theme[decisions$audience == "taxonomist"])
+  )
 )
 bad_theme <- setdiff(na.omit(decisions$theme), themes$theme)
 if (length(bad_theme) > 0) {
@@ -471,7 +475,7 @@ collapsed_list <- function(aud, summary) {
 Below are those questions, grouped so that one answer settles many and ranked by importance. The most important come first, so even a few answers help.
 
 ::: {.content-visible when-format="docx"}
-**How to reply:** most items start with their question in bold. Below it, "The N questions this item covers" (or "The question this item covers") is folded: click the small triangle beside it to read each question in full as we noted it for each flora, or skip it. Then type your view in the shaded box under "Your answer". Leave a box empty to skip an item.
+**How to reply:** each item starts with its question in bold. Below it, "The N questions this item covers" (or "The question this item covers") is folded: click the small triangle beside it to read each question in full as we noted it for each flora, or skip it. Then type your view in the shaded box under "Your answer". Leave a box empty to skip an item.
 
 When you are done, add your name and email below, save this file with your name in the file name, and email it back.
 
