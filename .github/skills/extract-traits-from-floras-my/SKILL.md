@@ -51,6 +51,7 @@ Worked examples, all in this repository:
 | `data/Ashton_2004` | Dipterocarpaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Soepadmo_2000, 267 species and 40 subspecies | largest family so far, one run; nut is the fruit, calyx wings unmapped; subspecies in key annotations inherit; descriptions split by figure pages; family Ecology by hand |
 | `data/Nooteboom_2010` | Symplocaceae, FPM vol. 1 | scanned PDF, OCR draft cleaned by script and every page image-checked, scripted clause parser after Prance_2012, 22 species and 18 infraspecific taxa | single-variety species carry the description at variety rank; varieties with no description inherit; calyx lobes as sepals; comma lists of alternatives not scored; a Singapore-only species flagged |
 | `data/Turner_2014` | Annonaceae, TFSS vol. 8 | born-digital PDF, scripted clause parser after Ashton_2004, 160 species | monocarp is the fruit; colours on drying not scored; outer and inner petals by `entity_measured`; climbing genera annotated in the key to genera not scored; male and female flower sentences |
+| `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
 Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
@@ -553,7 +554,10 @@ had 60 species-level headings, and contained infraspecific headings.
   varieties or subspecies under a species description are a separate case,
   treated three ways so far: unmapped (Kochummen_1995, Kochummen_2000),
   scored at variety rank (Jones_1995) and inherited (Ashton_2004);
-  Kochummen_2000 question 3 asks for one rule.
+  Kochummen_2000 question 3 asks for one rule. Ng_2002 follows Jones_1995:
+  couplet lines dropped, the description after each variety name scored at
+  variety rank, silent traits inherited from the species (provisional,
+  Ng_2002 question 1).
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
@@ -748,7 +752,17 @@ Bespoke checklist (decisions that changed per family):
   with 2--6 completely fused anthers", "anthers 7--11") ->
   `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
   stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. The closed bud of a
+  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional
+  (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or female
+  flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
+  `entity_measured = male flower` or `female flower`; a corolla length "in
+  bud" is not `flower_length`. `leaf_intramarginal_vein` follows the
+  treatment's own key where it defines the term: lateral veins "joining to
+  form an intramarginal vein" -> present (with
+  `leaf_intramarginal_vein_position` from "close to" or "at a distance from"
+  the margin), "(arching and) diminishing toward the margin" -> absent;
+  "intramarginal vein-loops" and hedged statements stay unmapped. "not
+  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
   unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
   `bud_length` / `bud_width` with `entity_measured = male flower bud` or
   `female flower bud`, as for Ashton_2004. Any stated aril ->
