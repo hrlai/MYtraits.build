@@ -514,7 +514,7 @@ b_abbreviata <- bind_rows(
     p = "p70"
   ),
   s$row(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "peduncle c. 1.2 cm long",
     1.2,
     1.2,
@@ -690,7 +690,7 @@ b_fungosa <- bind_rows(
     p = "p72"
   ),
   s$ext(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences with peduncles 0.5–4(–6) cm long",
     b = 0.5,
     c = 4,
@@ -910,7 +910,7 @@ b_hansenii <- bind_rows(
     p = "p74"
   ),
   s$row(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences with peduncles to 1 cm long",
     1,
     1,
@@ -1154,7 +1154,7 @@ b_latisepala <- bind_rows(
     p = "p75"
   ),
   s$rng(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences with peduncle 2.3–6.5 cm long",
     2.3,
     6.5,
@@ -1375,7 +1375,7 @@ b_papuana <- bind_rows(
     p = "p76"
   ),
   s$row(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences with peduncles c. 1.5 cm long",
     1.5,
     1.5,
@@ -1623,7 +1623,7 @@ b_reflexa <- bind_rows(
     p = "p78"
   ),
   s$rng(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences with peduncles 2–5 cm long",
     2,
     5,

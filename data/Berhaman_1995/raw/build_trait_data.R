@@ -534,7 +534,7 @@ deplanchea_bancana <- bind_rows(
   ),
   s$un("stalk ... glabrous to yellow-hairy", "petiole | hairs", p = "p36"),
   s$rng(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "Inflorescences showy, stalk 5--20 cm long",
     "5",
     "20",

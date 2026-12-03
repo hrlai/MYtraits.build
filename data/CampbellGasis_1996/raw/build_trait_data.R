@@ -521,7 +521,7 @@ sp <- bind_rows(
     p = "p376"
   ),
   s$rng(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "peduncles 2.5--20 mm long",
     "2.5",
     "20",
@@ -578,7 +578,7 @@ sp <- bind_rows(
     p = "p376"
   ),
   s$rng(
-    "peduncle_length",
+    "inflorescence_peduncle_length",
     "peduncles 12--35 mm long",
     "12",
     "35",
