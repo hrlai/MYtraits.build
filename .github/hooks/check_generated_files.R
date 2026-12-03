@@ -30,6 +30,12 @@ generated <- list(
     "Written by make_report.R. Edit decisions.csv, then run ",
     "`uvr run inst/notes/upstream_traits/make_report.R`."
   ),
+  # The flora questions page. themes.csv and decisions.csv are the hand-kept
+  # inputs.
+  "^inst/notes/flora_questions/questions\\.md$" = paste0(
+    "Rendered from questions.qmd. Edit themes.csv or decisions.csv, then run ",
+    "`quarto render inst/notes/flora_questions/questions.qmd --to gfm`."
+  ),
   # Build output, git-ignored. Change the inputs and rebuild.
   "^export/" = "Build output. Run `uvr run build.R` instead."
 )

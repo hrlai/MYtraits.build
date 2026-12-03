@@ -51,6 +51,7 @@ jobs:
       - name: Upstream trait report up to date
         run: |
           uvr run inst/notes/upstream_traits/make_report.R
-          git diff --exit-code -- inst/notes/upstream_traits/
+          # The report stamps today's date; ignore that line.
+          git diff --exit-code -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/
       - name: Build database
         run: uvr run build.R
