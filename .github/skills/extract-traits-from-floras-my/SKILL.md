@@ -864,7 +864,19 @@ Bespoke checklist (decisions that changed per family):
   work as `source_id` and a blank `population_region` unless a place is stated
   (user, 2026-11-02, after Cheek_2012 question 9 and Prance_2012). A cited
   observation printed in both the FPM and the TFSS treatment is scored in both
-  datasets, each with the cited `source_id`.
+  datasets, each with the cited `source_id`. When the cited work is the
+  counterpart treatment itself, the passage is borrowed (standing rule
+  "Regional counterparts") even if it names other species: DeKok_2023's
+  Reproductive biology cites "Ng, 2002: 32" and restates Ng's D. ismailii
+  and D. kaki as D. insidiosa and D. discolor; it stays unmapped
+  (provisional, DeKok_2023 question 7).
+- **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
+  species Ecology ends "Collected in flower from March to July and fruit
+  from July to April" (also "in May", "between December and August"). Score
+  the months as printed in `flowering_time` and `fruiting_time`, a range
+  across the year end wrapping round, with a note that they are months of
+  collections (Kiew_2015 did the same). "Fruiting all year round" is every
+  month (standing rule "Tropical, aseasonal").
 - **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
   goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
   of climbing stems is not `stem_diameter` (measured at the plant base):
