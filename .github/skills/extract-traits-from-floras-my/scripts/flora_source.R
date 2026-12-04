@@ -254,10 +254,8 @@ flora_compare_numbers <- function(
   tr <- flora_read_transcription(transcription_file) |>
     group_by(pdf_page) |>
     summarise(text = paste(t, collapse = " "), .groups = "drop")
-  layer <- tibble(
-    pdf_page = seq_along(pdftools::pdf_text(pdf_file)),
-    text = pdftools::pdf_text(pdf_file)
-  )
+  text <- flora_pdf_text(pdf_file)
+  layer <- tibble(pdf_page = seq_along(text), text = text)
   # OCR layers give "-" or "--" for the en dash, "x" for the multiplication
   # sign and line breaks inside a value; normalise both sides so only real
   # differences remain (Kiew_2010: 178 differences before, 24 after).
