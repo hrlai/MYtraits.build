@@ -83,20 +83,14 @@ flora_norm <- function(x) {
       "\\1 \\3 \\2"
     ) |>
     str_replace_all("\u2013 ", "\u2013") |>
+    # a hyphen between digits is a range ("4-5 flowers")
+    str_replace_all("(?<=\\d)-(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)\\s?\u2013\\s?(?=\\d)", "\u2013") |>
     str_replace_all(
       "\\) by \\(|(?<=\\d) by (?=[\\d(])",
       \(m) if (str_detect(m, "^\\)")) ") \u00d7 (" else " \u00d7 "
     ) |>
     str_squish()
-}
-
-# Final step for every character column written to a CSV. Writes ranges as
-# a--b so spreadsheets do not read dates, including parenthetical extremes:
-# "(7\u2013)9" -> "(7--)9", "(\u20136)" -> "(--6)". Coode_2018 left "(\u20137)" as an en
-# dash while converting "4\u20136"; this treats both the same way.
-flora_dashes <- function(x) {
-  str_replace_all(x, "(?<=[0-9)(])\\s?\u2013\\s?(?=[0-9()])", "--")
 }
 
 # trait_value_raw convention: x for the multiplication sign, +/- for the
@@ -216,14 +210,15 @@ flora_parse_range <- function(s) {
 }
 
 # Rows for one numeric value. Typical range -> minimum + maximum; single or
-# "c." value -> mean; "to X" -> maximum; "to a-b" -> minimum + maximum.
+# "c." value -> mean; "c. a-b" -> minimum + maximum; "to X" -> maximum;
+# "to a-b" -> minimum + maximum.
 # Parenthetical extremes go on commonness_qualifier = extreme_range rows, and
 # the typical rows become `usually` (the convention used by all three FPM
 # datasets).
 flora_num_rows <- function(r, unit = r$unit) {
   out <- list()
   ap <- coalesce(str_trim(r$approx), "")
-  if (ap == "c.") {
+  if (ap == "c." && is.na(r$hi)) {
     out[[1]] <- tibble(value = r$lo, value_type = "mean", cq = NA_character_)
   } else if (ap == "to" && is.na(r$hi)) {
     # "to a-b" is a range, not a maximum of a (Hughes_2013 "to 10-15 m tall").
@@ -396,6 +391,10 @@ flora_score_cat <- function(txt, trait, dict) {
         if (is.na(loc[1, 1])) {
           break
         }
+        # an empty match would loop forever
+        if (loc[1, 2] < loc[1, 1]) {
+          stop("Dictionary term_regex matches empty text: ", names(d)[k])
+        }
         out[[length(out) + 1]] <- tibble(
           ci = ci,
           pos = loc[1, 1],
@@ -489,8 +488,7 @@ flora_value_rows <- function(
   cq_text = raw,
   wide_bounds = FALSE
 ) {
-  # "c. 2-2.5 mm" is a range, not a mean of the lower bound
-  r <- flora_parse_range(str_replace(raw, "c\\.\\s?(?=[\\d.]+–)", ""))
+  r <- flora_parse_range(raw)
   if (is.null(r) || is.na(r$unit)) {
     return(NULL)
   }

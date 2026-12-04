@@ -205,4 +205,31 @@ stopifnot(
   flora_calendar("Flowers in June, fruits in August") == "nnnnnynynnnn"
 )
 
+# "c. a-b" is a range, not a mean of a (Coode_2018 "c. 1.6--1.9 cm long")
+stopifnot(
+  identical(
+    flora_parse_dims("c. 2\u20133 \u00d7 1 cm")$len$value_type,
+    c("minimum", "maximum")
+  ),
+  identical(
+    flora_count_rows("t", "c. 4\u20135 flowers", "c. 4\u20135")$value_type,
+    c("minimum", "maximum")
+  ),
+  identical(
+    flora_value_rows("t", "c. 2\u20132.5 mm")$value_type,
+    c("minimum", "maximum")
+  ),
+  identical(flora_value_rows("t", "c. 2 mm")$value_type, "mean")
+)
+# a hyphen between digits is a range dash
+stopifnot(flora_norm("4-5 flowers, 2-locular") == "4\u20135 flowers, 2-locular")
+# a dictionary regex that matches empty text stops, not hangs
+stopifnot(inherits(
+  try(
+    flora_score_cat("petals white", "t", list(t = c("white|" = "white"))),
+    silent = TRUE
+  ),
+  "try-error"
+))
+
 cat("ok\n")
