@@ -176,6 +176,10 @@ flora_hedge_re <- "\\b(probably|perhaps|apparently|possibly|presumably|seemingly
 # auricled") stops flora_cat_rows() scoring that term (standing rule
 # "Negative phrases"). "but" ends the negation: "not cuneate but rounded".
 flora_negation_re <- "\\b(without|not|no|non|never|lacking|neither|nor)\\b"
+# "with or without X" says X varies, so it is not a negation: X keeps its level
+# and flora_cat_rows() notes the phrase (#243: Toona ciliata buttresses,
+# Mabberley_2007 p. 200).
+flora_varies_re <- "\\b(with or without|without or with)\\b"
 # Levels that mean absence stay scorable after a negation word.
 flora_absence_level_re <- "absent|glabrous"
 
@@ -404,14 +408,24 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
           stop("Dictionary term_regex matches empty text: ", names(d)[k])
         }
         level <- d[[k]]
+        varies <- FALSE
         if (
           !is.null(negation_re) &&
             level != "" &&
             !str_detect(level, flora_absence_level_re)
         ) {
           before <- str_remove(str_sub(ch, 1, loc[1, 1] - 1), "^.*\\bbut\\b")
+          varies <- str_detect(
+            before,
+            regex(flora_varies_re, ignore_case = TRUE)
+          )
+          before <- str_remove_all(
+            before,
+            regex(flora_varies_re, ignore_case = TRUE)
+          )
           if (str_detect(before, regex(negation_re, ignore_case = TRUE))) {
             level <- ""
+            varies <- FALSE
           }
         }
         out[[length(out) + 1]] <- tibble(
@@ -419,7 +433,8 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
           pos = loc[1, 1],
           term = str_sub(work, loc[1, 1], loc[1, 2]),
           level = level,
-          cq = q
+          cq = q,
+          varies = varies
         )
         str_sub(work, loc[1, 1], loc[1, 2]) <- strrep(
           "#",
@@ -457,6 +472,8 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
   # terms a blank row claimed in context ("greenish" in "greenish white"), for
   # flora_cat_rows(), which looks terms up again one by one
   attr(res, "blank_terms") <- unique(out$term[out$level == ""])
+  # terms after "with or without", for the note in flora_cat_rows()
+  attr(res, "varies_terms") <- unique(out$term[out$varies])
   res
 }
 
@@ -695,6 +712,11 @@ flora_cat_rows <- function(
         paste(unique(lv[keep]), collapse = " "),
         cq = cq,
         em = em,
+        notes = if (any(terms[keep] %in% attr(s, "varies_terms"))) {
+          "Source says 'with or without': present in some plants only."
+        } else {
+          NA_character_
+        },
         raw = x
       )
     })

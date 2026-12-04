@@ -185,7 +185,9 @@ respect to `data/`, apart from `flora_make_data()`, which writes
   unmapped. `flora_cat_rows()` enforces this: a term after "without", "not",
   "no", "non", "never", "lacking", "neither" or "nor" in its chunk is not
   scored, up to a "but" ("not cuneate but rounded" scores rounded). Levels
-  matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable. Do
+  matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable.
+  "With or without X" (`flora_varies_re`) is not a negation: X is scored and
+  the row noted, since the phrase says X varies (user, 2026-12-05; #243). Do
   not write a local guard for this; pass `negation_re = NULL` only where the
   dictionary scores the negation itself. Watch negation and contrast in any
   clause ("not", "never",

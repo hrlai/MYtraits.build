@@ -147,6 +147,24 @@ stopifnot(
   )$trait_value_clean ==
     "buttressed"
 )
+# "with or without X" is not a negation: X is scored with a note (#243,
+# Toona ciliata, Mabberley_2007 p. 200); a real negation after it still blocks
+wow <- flora_cat_rows("stem_base_form", "with or without buttresses", neg)
+stopifnot(
+  wow$trait_value_clean == "buttressed",
+  str_detect(wow$notes, "with or without"),
+  is.na(flora_cat_rows("stem_base_form", "tree with buttresses", neg)$notes),
+  is.null(flora_cat_rows(
+    "stem_base_form",
+    "with or without hairs, not buttressed",
+    neg
+  )),
+  is.null(flora_cat_rows(
+    "stem_base_form",
+    "with or without hairs and not buttressed",
+    neg
+  ))
+)
 # a leading "to" applies to both dimensions (Jaman_2020 p. 83)
 d1 <- flora_parse_dims("pinnules to 9 × 1.5 cm")
 d2 <- flora_parse_dims("5 to 9 × 2 cm")

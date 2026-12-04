@@ -337,6 +337,9 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
 # inherits its species' own values (rank_scored_from = "species"). Informal
 # forms that are merged into the species with a `form` context should be
 # excluded from `infra_members` and from this step (Coode_2018 rule).
+# Unlike flora_copy_down() (categorical only), numeric rows are inherited too:
+# each keeps its own `unit` and value_type, and a taxon is silent on a trait
+# only if it has no row for it, so no unit check is needed (#244).
 flora_inherit_infraspecific <- function(own_rows, members) {
   infra <- members |> filter(rank != "species") |> select(block, species)
   infra |>
@@ -403,6 +406,11 @@ flora_merge_duplicate_keys <- function(d) {
     summarise(
       across(any_of(c("trait_value", "trait_value_clean")), merge_words),
       trait_value_raw = paste(unique(trait_value_raw), collapse = " | "),
+      # every row's note survives ("with or without" on a later clause, #243)
+      across(any_of("notes"), \(x) {
+        x <- unique(x[!is.na(x)])
+        if (length(x)) paste(x, collapse = " ") else NA_character_
+      }),
       across(everything(), dplyr::first),
       .groups = "drop"
     )
