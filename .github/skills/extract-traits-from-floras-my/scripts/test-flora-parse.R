@@ -99,6 +99,54 @@ stopifnot(
   # papery only when stated (Hou_2000 p. 134)
   is.null(flora_cat_rows("bark_texture", "only slightly peeling", seed))
 )
+# a negated term is not scored (Kochummen_1996 Mangifera, Buchanania), but a
+# level that means absence still is; "but" ends the negation
+neg <- list(
+  stem_base_form = c("buttress" = "buttressed"),
+  leaf_base_shape = c(
+    "auric[a-z]*" = "auriculate",
+    "cuneate" = "cuneate",
+    "rounded" = "rounded"
+  ),
+  stem_hairs = c("glabrous" = "glabrous", "hairy" = "hairy"),
+  plant_physical_defence_structures = c("without spines" = "absent")
+)
+stopifnot(
+  is.null(flora_cat_rows("stem_base_form", "tree without buttresses", neg)),
+  is.null(flora_cat_rows("leaf_base_shape", "base not auricled", neg)),
+  flora_cat_rows(
+    "leaf_base_shape",
+    "base cuneate, without auricles",
+    neg
+  )$trait_value_clean ==
+    "cuneate",
+  flora_cat_rows(
+    "leaf_base_shape",
+    "base not cuneate but rounded",
+    neg
+  )$trait_value_clean ==
+    "rounded",
+  flora_cat_rows(
+    "stem_hairs",
+    "twigs not hairy and glabrous",
+    neg
+  )$trait_value_clean ==
+    "glabrous",
+  flora_cat_rows(
+    "plant_physical_defence_structures",
+    "stems without spines",
+    neg
+  )$trait_value_clean ==
+    "absent",
+  # opt out
+  flora_cat_rows(
+    "stem_base_form",
+    "tree without buttresses",
+    neg,
+    negation_re = NULL
+  )$trait_value_clean ==
+    "buttressed"
+)
 # a leading "to" applies to both dimensions (Jaman_2020 p. 83)
 d1 <- flora_parse_dims("pinnules to 9 × 1.5 cm")
 d2 <- flora_parse_dims("5 to 9 × 2 cm")
@@ -195,14 +243,20 @@ stopifnot(
     "more frequently"
 )
 
-# month calendars (Kochummen_1996 Ecology; copies in Adema_1996, Hou_2000,
-# Kochummen_1995, Kochummen_2000, Soepadmo_2000)
+# month calendars (Kochummen_1996 Ecology; also Adema_1996, DeKok_2023,
+# Hou_2000, Kochummen_1995, Kochummen_2000, Soepadmo_2000)
 stopifnot(
   flora_calendar("Flowering in March–May and September") == "nnyyynnnynnn",
   flora_calendar("fruiting from November to February") == "yynnnnnnnnyy",
   flora_calendar("Flowering throughout the year") == strrep("y", 12),
   is.na(flora_calendar("Flowering in the wet season")),
-  flora_calendar("Flowers in June, fruits in August") == "nnnnnynynnnn"
+  flora_calendar("Flowers in June, fruits in August") == "nnnnnynynnnn",
+  # wording from the former local copies (Soepadmo_2000, Kochummen_2000,
+  # Hou_2000, Adema_1996)
+  flora_calendar("flowering between September and February") == "yynnnnnnyyyy",
+  flora_calendar("fruiting all year round") == strrep("y", 12),
+  flora_calendar("Flowering year round") == strrep("y", 12),
+  flora_calendar("fruiting January-August") == "yyyyyyyynnnn"
 )
 
 # "c. a-b" is a range, not a mean of a (Coode_2018 "c. 1.6--1.9 cm long")

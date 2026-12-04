@@ -177,6 +177,8 @@ flora_pdf_text <- function(file, cache_dir = "inst/extdata/myflora/text") {
 # garbled) and stray characters. Four TFSS PDFs (Cunoniaceae,
 # Dipterocarpaceae, Hernandiaceae, Thymelaeaceae) print every ";" as U+037E
 # (Greek question mark), read here as ";" so pieces split (Ashton_2004).
+# The private-use U+F020 that Anacardiaceae (TFSS) prints after many "x"
+# signs carries no text and is read as a space (Kochummen_1996).
 # They also print every hyphen as U+00AD: pass `soft_hyphen = "-"`. Elsewhere
 # U+00AD is an invisible break point ("out-side", Coode_2018), so it is kept
 # by default and later removed by flora_norm().
@@ -192,7 +194,8 @@ flora_read_pdf_lines <- function(
   soft_hyphen = NULL
 ) {
   pg <- flora_pdf_text(file) |>
-    str_replace_all("\\x{037E}", ";")
+    str_replace_all("\\x{037E}", ";") |>
+    str_replace_all("\\x{F020}", " ")
   if (!is.null(soft_hyphen)) {
     pg <- str_replace_all(pg, "\\x{00AD}", soft_hyphen)
   }

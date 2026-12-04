@@ -155,7 +155,6 @@ Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x
 Gymnacranthera bancana,species,species,,often,Peninsular Malaysia,,,leaf_margin_posture,x,margin often revolute,revolute,revolute,mode,,"Description, p.138",18,138,,DeWilde_2018,revolute,inferred_from_species
 Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.138",18,138,,DeWilde_2018,elliptic lanceolate,inferred_from_species
 Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 15--40 m tall,tree,tree,mode,,"Description, p.138",18,138,,DeWilde_2018,tree,inferred_from_species
-Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.138",18,138,,DeWilde_2018,buttress,inferred_from_species
 Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 15--40 m tall,15,15,minimum,m,"Description, p.138",18,138,,DeWilde_2018,15,inferred_from_species
 Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 15--40 m tall,40,40,maximum,m,"Description, p.138",18,138,,DeWilde_2018,40,inferred_from_species
 Gymnacranthera bancana,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 10--20 mm long,10,10,minimum,mm,"Description, p.138",18,138,,DeWilde_2018,10,inferred_from_species
@@ -403,7 +402,6 @@ Horsfieldia flocculosa,species,species,genus,,,,,sex_type,x,Dioecious shrubs or 
 Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,bark_texture,x,Bark superficially fissured,fissured,furrowed,mode,,"Description, p.155",35,155,,DeWilde_2018,fissured,inferred_from_species
 Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,leaf_arrangement,x,Leaves distichous,distichous,distichous,mode,,"Description, p.155",35,155,,DeWilde_2018,distichous,inferred_from_species
 Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 10--28 m tall,tree,tree,mode,,"Description, p.155",35,155,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.155",35,155,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--28 m tall,10,10,minimum,m,"Description, p.155",35,155,,DeWilde_2018,10,inferred_from_species
 Horsfieldia flocculosa,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--28 m tall,28,28,maximum,m,"Description, p.155",35,155,,DeWilde_2018,28,inferred_from_species
 Horsfieldia flocculosa,species,species,,usually,Peninsular Malaysia,,,petiole_length,x,petiole 7--14(--20) mm long,7,7,minimum,mm,"Description, p.155",35,155,,DeWilde_2018,7,inferred_from_species
@@ -510,7 +508,6 @@ Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,ap
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base more-or-less cuneate to subcordate,cuneate,cuneate,mode,,"Description, p.159",39,159,,DeWilde_2018,cuneate,inferred_from_species
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic-oblong to oblong-oblanceolate,elliptic oblong oblanceolate,elliptical oblong oblanceolate,mode,,"Description, p.159",39,159,,DeWilde_2018,elliptic oblong oblanceolate,inferred_from_species
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 6--25 m tall,tree,tree,mode,,"Description, p.159",39,159,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,stem_base_form,x,without buttresses,buttress,buttressed,mode,,"Description, p.159",39,159,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--25 m tall,6,6,minimum,m,"Description, p.159",39,159,,DeWilde_2018,6,inferred_from_species
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--25 m tall,25,25,maximum,m,"Description, p.159",39,159,,DeWilde_2018,25,inferred_from_species
 Horsfieldia grandis,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 6--15 mm long,6,6,minimum,mm,"Description, p.159",39,159,,DeWilde_2018,6,inferred_from_species
@@ -564,7 +561,6 @@ Horsfieldia irya,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic-o
 Horsfieldia irya,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree (6--)10--25(--30) m tall,tree,tree,mode,,"Description, p.161",41,161,,DeWilde_2018,tree,inferred_from_species
 Horsfieldia irya,species,species,,,Peninsular Malaysia,,,seed_shape,x,globose,globose,globoid,mode,,"Description, p.161",41,161,,DeWilde_2018,globose,inferred_from_species
 Horsfieldia irya,species,species,,sometimes,Peninsular Malaysia,,,stem_base_form,x,sometimes fluted,fluted,fluted,mode,,"Description, p.161",41,161,,DeWilde_2018,fluted,inferred_from_species
-Horsfieldia irya,species,species,,,Peninsular Malaysia,,,stem_base_form,x,without buttresses,buttress,buttressed,mode,,"Description, p.161",41,161,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia irya,species,species,,usually,Peninsular Malaysia,,,plant_height,x,Tree (6--)10--25(--30) m tall,10,10,minimum,m,"Description, p.161",41,161,,DeWilde_2018,10,inferred_from_species
 Horsfieldia irya,species,species,,usually,Peninsular Malaysia,,,plant_height,x,Tree (6--)10--25(--30) m tall,25,25,maximum,m,"Description, p.161",41,161,,DeWilde_2018,25,inferred_from_species
 Horsfieldia irya,species,species,,extreme_range,Peninsular Malaysia,,,plant_height,x,Tree (6--)10--25(--30) m tall,6,6,minimum,m,"Description, p.161",41,161,,DeWilde_2018,6,inferred_from_species
@@ -659,7 +655,6 @@ Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,leaf_arrangement,x
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.164",44,164,,DeWilde_2018,cuneate,inferred_from_species
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,leaf_shape,x,oblong,oblong,oblong,mode,,"Description, p.164",44,164,,DeWilde_2018,oblong,inferred_from_species
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 6--25 m tall,tree,tree,mode,,"Description, p.164",44,164,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.164",44,164,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--25 m tall,6,6,minimum,m,"Description, p.164",44,164,,DeWilde_2018,6,inferred_from_species
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--25 m tall,25,25,maximum,m,"Description, p.164",44,164,,DeWilde_2018,25,inferred_from_species
 Horsfieldia majuscula,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 10--20 mm long,10,10,minimum,mm,"Description, p.164",44,164,,DeWilde_2018,10,inferred_from_species
@@ -798,7 +793,6 @@ Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,bark_texture,x,Bark
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,leaf_arrangement,x,Leaves distichous,distichous,distichous,mode,,"Description, p.171",51,171,,DeWilde_2018,distichous,inferred_from_species
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,leaf_shape,x,oblong,oblong,oblong,mode,,"Description, p.171",51,171,,DeWilde_2018,oblong,inferred_from_species
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 10--25 m tall,tree,tree,mode,,"Description, p.171",51,171,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.171",51,171,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--25 m tall,10,10,minimum,m,"Description, p.171",51,171,,DeWilde_2018,10,inferred_from_species
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--25 m tall,25,25,maximum,m,"Description, p.171",51,171,,DeWilde_2018,25,inferred_from_species
 Horsfieldia punctata,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 6--12 mm long,6,6,minimum,mm,"Description, p.171",51,171,,DeWilde_2018,6,inferred_from_species
@@ -846,7 +840,6 @@ Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,leaf_arrangeme
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.172",52,172,,DeWilde_2018,cuneate,inferred_from_species
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,leaf_shape,x,oblong,oblong,oblong,mode,,"Description, p.172",52,172,,DeWilde_2018,oblong,inferred_from_species
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 7--30 m tall,tree,tree,mode,,"Description, p.172",52,172,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole with or without low-rounded or steep thick buttresses,buttress,buttressed,mode,,"Description, p.172",52,172,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 7--30 m tall,7,7,minimum,m,"Description, p.172",52,172,,DeWilde_2018,7,inferred_from_species
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 7--30 m tall,30,30,maximum,m,"Description, p.172",52,172,,DeWilde_2018,30,inferred_from_species
 Horsfieldia punctatifolia,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 10--17 mm long,10,10,minimum,mm,"Description, p.172",52,172,,DeWilde_2018,10,inferred_from_species
@@ -1096,7 +1089,6 @@ Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,leaf_arrangement,x
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to short-cuneate,rounded cuneate,rounded cuneate,mode,,"Description, p.182",62,182,,DeWilde_2018,rounded cuneate,inferred_from_species
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,leaf_shape,x,ovate-oblong to oblong-lanceolate,ovate oblong lanceolate,ovate oblong lanceolate,mode,,"Description, p.182",62,182,,DeWilde_2018,ovate oblong lanceolate,inferred_from_species
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 10--30 m tall,tree,tree,mode,,"Description, p.182",62,182,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,stem_base_form,x,without buttresses,buttress,buttressed,mode,,"Description, p.182",62,182,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--30 m tall,10,10,minimum,m,"Description, p.182",62,182,,DeWilde_2018,10,inferred_from_species
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--30 m tall,30,30,maximum,m,"Description, p.182",62,182,,DeWilde_2018,30,inferred_from_species
 Horsfieldia wallichii,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 15--35 mm long,15,15,minimum,mm,"Description, p.182",62,182,,DeWilde_2018,15,inferred_from_species
@@ -1471,7 +1463,6 @@ Knema intermedia,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base 
 Knema intermedia,species,species,,,Peninsular Malaysia,,,leaf_shape,x,oblong to lanceolate,oblong lanceolate,oblong lanceolate,mode,,"Description, p.205",85,205,,DeWilde_2018,oblong lanceolate,inferred_from_species
 Knema intermedia,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 5--15(--30) m tall,tree,tree,mode,,"Description, p.205",85,205,,DeWilde_2018,tree,inferred_from_species
 Knema intermedia,species,species,,occasionally,Peninsular Malaysia,,,root_system_type,x,occasionally with stilt-roots,stilt-root,stilt_roots,mode,,"Description, p.205",85,205,,DeWilde_2018,stilt-root,inferred_from_species
-Knema intermedia,species,species,,,Peninsular Malaysia,,,stem_base_form,x,without buttresses,buttress,buttressed,mode,,"Description, p.205",85,205,,DeWilde_2018,buttress,inferred_from_species
 Knema intermedia,species,species,,usually,Peninsular Malaysia,,,plant_height,x,Tree 5--15(--30) m tall,5,5,minimum,m,"Description, p.205",85,205,,DeWilde_2018,5,inferred_from_species
 Knema intermedia,species,species,,usually,Peninsular Malaysia,,,plant_height,x,Tree 5--15(--30) m tall,15,15,maximum,m,"Description, p.205",85,205,,DeWilde_2018,15,inferred_from_species
 Knema intermedia,species,species,,extreme_range,Peninsular Malaysia,,,plant_height,x,Tree 5--15(--30) m tall,30,30,maximum,m,"Description, p.205",85,205,,DeWilde_2018,30,inferred_from_species
@@ -2672,7 +2663,6 @@ Myristica maxima,species,species,,usually,Peninsular Malaysia,,,leaf_base_shape,
 Myristica maxima,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic or oblong-lanceolate,elliptic oblong lanceolate,elliptical oblong lanceolate,mode,,"Description, p.252",132,252,,DeWilde_2018,elliptic oblong lanceolate,inferred_from_species
 Myristica maxima,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 15--33 m tall,tree,tree,mode,,"Description, p.252",132,252,,DeWilde_2018,tree,inferred_from_species
 Myristica maxima,species,species,,sometimes,Peninsular Malaysia,,,root_system_type,x,sometimes with stilt-roots,stilt-root,stilt_roots,mode,,"Description, p.252",132,252,,DeWilde_2018,stilt-root,inferred_from_species
-Myristica maxima,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole with or without buttresses,buttress,buttressed,mode,,"Description, p.252",132,252,,DeWilde_2018,buttress,inferred_from_species
 Myristica maxima,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 15--33 m tall,15,15,minimum,m,"Description, p.252",132,252,,DeWilde_2018,15,inferred_from_species
 Myristica maxima,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 15--33 m tall,33,33,maximum,m,"Description, p.252",132,252,,DeWilde_2018,33,inferred_from_species
 Myristica maxima,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 25--35 mm long,25,25,minimum,mm,"Description, p.252",132,252,,DeWilde_2018,25,inferred_from_species
@@ -2733,7 +2723,6 @@ Myristica wyatt-smithii,species,species,,usually,Peninsular Malaysia,,,leaf_base
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic-oblong or oblong-lanceolate or oblanceolate,elliptic oblong lanceolate oblanceolate,elliptical oblong lanceolate oblanceolate,mode,,"Description, p.255",135,255,,DeWilde_2018,elliptic oblong lanceolate oblanceolate,inferred_from_species
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 9--23 m tall,tree,tree,mode,,"Description, p.255",135,255,,DeWilde_2018,tree,inferred_from_species
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,seed_shape,x,Seed ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.255",135,255,,DeWilde_2018,ellipsoid,inferred_from_species
-Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.255",135,255,,DeWilde_2018,buttress,inferred_from_species
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 9--23 m tall,9,9,minimum,m,"Description, p.255",135,255,,DeWilde_2018,9,inferred_from_species
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 9--23 m tall,23,23,maximum,m,"Description, p.255",135,255,,DeWilde_2018,23,inferred_from_species
 Myristica wyatt-smithii,species,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 15--30 mm long,15,15,minimum,mm,"Description, p.255",135,255,,DeWilde_2018,15,inferred_from_species
@@ -2932,7 +2921,7 @@ Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,frui
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute-acuminate,acute acuminate,acute acuminate,mode,,"Description, p.178",58,178,,DeWilde_2018,acute acuminate,inferred_from_species
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic-oblong to oblong-lanceolate or oblanceolate,elliptic oblong lanceolate oblanceolate,elliptical oblong lanceolate oblanceolate,mode,,"Description, p.178",58,178,,DeWilde_2018,elliptic oblong lanceolate oblanceolate,inferred_from_species
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 6--20 m tall,tree,tree,mode,,"Description, p.178",58,178,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,stem_base_form,x,bole somewhat fluted | with or without short stout buttresses,fluted buttress,fluted buttressed,mode,,"Description, p.178",58,178,,DeWilde_2018,fluted buttress,inferred_from_species
+Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,stem_base_form,x,bole somewhat fluted,fluted,fluted,mode,,"Description, p.178",58,178,,DeWilde_2018,fluted,inferred_from_species
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--20 m tall,6,6,minimum,m,"Description, p.178",58,178,,DeWilde_2018,6,inferred_from_species
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,plant_height,x,Tree 6--20 m tall,20,20,maximum,m,"Description, p.178",58,178,,DeWilde_2018,20,inferred_from_species
 Horsfieldia sucosa subsp. sucosa,subspecies,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 10--20 mm long,10,10,minimum,mm,"Description, p.178",58,178,,DeWilde_2018,10,inferred_from_species
@@ -3303,7 +3292,6 @@ Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malay
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,fruit_colour,x,orange-brown,orange brown,orange brown,mode,,"Description, p.141",21,141,,DeWilde_2018,orange brown,inferred_from_species
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,leaf_shape,x,oblong-lanceolate,oblong lanceolate,oblong lanceolate,mode,,"Description, p.141",21,141,,DeWilde_2018,oblong lanceolate,inferred_from_species
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 3--30 m tall,tree,tree,mode,,"Description, p.141",21,141,,DeWilde_2018,tree,inferred_from_species
-Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.141",21,141,,DeWilde_2018,buttress,inferred_from_species
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 3--30 m tall,3,3,minimum,m,"Description, p.141",21,141,,DeWilde_2018,3,inferred_from_species
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 3--30 m tall,30,30,maximum,m,"Description, p.141",21,141,,DeWilde_2018,30,inferred_from_species
 Gymnacranthera farquhariana var. eugeniifolia,variety,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 7--14 mm long,7,7,minimum,mm,"Description, p.141",21,141,,DeWilde_2018,7,inferred_from_species
@@ -3422,7 +3410,6 @@ Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysi
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,fruit_colour,x,yellow to pinkish orange,yellow pink orange,yellow pink orange,mode,,"Description, p.143",23,143,,DeWilde_2018,yellow pink orange,inferred_from_species
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,leaf_shape,x,-lanceolate,lanceolate,lanceolate,mode,,"Description, p.143",23,143,,DeWilde_2018,lanceolate,inferred_from_species
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 10--30 m tall,tree,tree,mode,,"Description, p.143",23,143,,DeWilde_2018,tree,inferred_from_species
-Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.143",23,143,,DeWilde_2018,buttress,inferred_from_species
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--30 m tall,10,10,minimum,m,"Description, p.143",23,143,,DeWilde_2018,10,inferred_from_species
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--30 m tall,30,30,maximum,m,"Description, p.143",23,143,,DeWilde_2018,30,inferred_from_species
 Gymnacranthera farquhariana var. zippeliana,variety,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 7--15 mm long,7,7,minimum,mm,"Description, p.143",23,143,,DeWilde_2018,7,inferred_from_species
@@ -3455,7 +3442,6 @@ Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,in
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate to broadly rounded,cuneate rounded,cuneate rounded,mode,,"Description, p.144",24,144,,DeWilde_2018,cuneate rounded,inferred_from_species
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to oblong,elliptic oblong,elliptical oblong,mode,,"Description, p.144",24,144,,DeWilde_2018,elliptic oblong,inferred_from_species
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 5--25 m tall,tree,tree,mode,,"Description, p.144",24,144,,DeWilde_2018,tree,inferred_from_species
-Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.144",24,144,,DeWilde_2018,buttress,inferred_from_species
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 5--25 m tall,5,5,minimum,m,"Description, p.144",24,144,,DeWilde_2018,5,inferred_from_species
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,plant_height,x,Tree 5--25 m tall,25,25,maximum,m,"Description, p.144",24,144,,DeWilde_2018,25,inferred_from_species
 Gymnacranthera forbesii var. forbesii,variety,species,,,Peninsular Malaysia,,,petiole_length,x,petiole 8--20 mm long,8,8,minimum,mm,"Description, p.144",24,144,,DeWilde_2018,8,inferred_from_species
@@ -3575,7 +3561,6 @@ Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,
 Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,dispersal_appendage,x,aril bright red,aril,aril,mode,,"Description, p.169",49,169,Aril stated in the description; scored as an aril dispersal appendage.,DeWilde_2018,aril,inferred_from_species
 Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,fruit_colour,x,Fruits yellow orange or brown,yellow orange brown,yellow orange brown,mode,,"Description, p.169",49,169,,DeWilde_2018,yellow orange brown,inferred_from_species
 Horsfieldia polyspherula var. sumatrana,variety,species,,usually,Peninsular Malaysia,,,plant_growth_form,x,Usually a slender tree,tree,tree,mode,,"Description, p.169",49,169,,DeWilde_2018,tree,inferred_from_species
-Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,stem_base_form,x,bole without buttresses,buttress,buttressed,mode,,"Description, p.169",49,169,,DeWilde_2018,buttress,inferred_from_species
 Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,leaf_length,x,Leaves 13--28 x 4.5--9 cm,13,13,minimum,cm,"Description, p.169",49,169,Dimension 1 of '13--28 × 4.5--9 cm' interpreted as length.,DeWilde_2018,13,inferred_from_species
 Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,leaf_length,x,Leaves 13--28 x 4.5--9 cm,28,28,maximum,cm,"Description, p.169",49,169,Dimension 1 of '13--28 × 4.5--9 cm' interpreted as length.,DeWilde_2018,28,inferred_from_species
 Horsfieldia polyspherula var. sumatrana,variety,species,,,Peninsular Malaysia,,,leaf_width,x,Leaves 13--28 x 4.5--9 cm,4.5,4.5,minimum,cm,"Description, p.169",49,169,Dimension 2 of '13--28 × 4.5--9 cm' interpreted as width.,DeWilde_2018,4.5,inferred_from_species

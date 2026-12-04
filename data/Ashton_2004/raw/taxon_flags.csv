@@ -47,20 +47,20 @@ Dipterocarpus palembanicus subsp. borneensis,subspecies,accepted,30,Subspecies t
 Dipterocarpus palembanicus subsp. palembanicus,subspecies,accepted,30,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Dipterocarpus rigidus,species,accepted,30,
 Dipterocarpus sarawakensis,species,accepted,27,
-Dipterocarpus stellatus,species,accepted,33,
-Dipterocarpus stellatus subsp. parvus,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Dipterocarpus stellatus subsp. stellatus,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Dipterocarpus stellatus,species,accepted,32,
+Dipterocarpus stellatus subsp. parvus,subspecies,accepted,32,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Dipterocarpus stellatus subsp. stellatus,subspecies,accepted,32,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Dipterocarpus sublamellatus,species,accepted,31,
 Dipterocarpus tempehes,species,accepted,31,
 Dipterocarpus validus,species,accepted,29,
 Dipterocarpus verrucosus,species,accepted,33,
 Dryobalanops aromatica,species,accepted,32,
 Dryobalanops beccarii,species,accepted,31,
-Dryobalanops fusca,species,accepted,31,
+Dryobalanops fusca,species,accepted,30,
 Dryobalanops keithii,species,accepted,32,
 Dryobalanops lanceolata,species,accepted,31,
 Dryobalanops oblongifolia,species,accepted,0,No species description: the one subspecies in Sabah and Sarawak carries the description.
-Dryobalanops oblongifolia subsp. oblongifolia,subspecies,accepted,35,Only subspecies in Sabah and Sarawak; its description is the local description of the species.
+Dryobalanops oblongifolia subsp. oblongifolia,subspecies,accepted,34,Only subspecies in Sabah and Sarawak; its description is the local description of the species.
 Dryobalanops rappa,species,accepted,33,
 Hopea aequalis,species,accepted,26,
 Hopea altocollina,species,accepted,30,
@@ -78,11 +78,11 @@ Hopea dryobalanoides,species,accepted,28,
 Hopea dyeri,species,accepted,28,
 Hopea enicosanthoides,species,accepted,27,
 Hopea ferruginea,species,accepted,30,
-Hopea fluvialis,species,accepted,30,
+Hopea fluvialis,species,accepted,29,
 Hopea griffithii,species,accepted,29,
 Hopea kerangasensis,species,accepted,30,
-Hopea latifolia,species,accepted,30,
-Hopea longirostrata,species,accepted,23,
+Hopea latifolia,species,accepted,29,
+Hopea longirostrata,species,accepted,22,
 Hopea megacarpa,species,accepted,27,
 Hopea mengerawan,species,accepted,32,
 Hopea mesuoides,species,accepted,27,
@@ -260,29 +260,29 @@ Shorea woodii,species,accepted,25,
 Shorea xanthophylla,species,accepted,35,
 Upuna borneensis,species,accepted,36,Only species of a monotypic genus; heading unnumbered.
 Vatica albiramis,species,accepted,27,
-Vatica badiifolia,species,accepted,29,
-Vatica borneensis,species,accepted,27,
-Vatica brevipes,species,accepted,32,
-Vatica brunigii,species,accepted,30,
+Vatica badiifolia,species,accepted,28,
+Vatica borneensis,species,accepted,26,
+Vatica brevipes,species,accepted,31,
+Vatica brunigii,species,accepted,29,
 Vatica chartacea,species,accepted,26,
 Vatica compressa,species,accepted,26,
 Vatica congesta,species,accepted,31,
 Vatica coriacea,species,accepted,26,
 Vatica dulitensis,species,accepted,26,
-Vatica endertii,species,accepted,28,
-Vatica glabrata,species,accepted,27,
+Vatica endertii,species,accepted,27,
+Vatica glabrata,species,accepted,26,
 Vatica globosa,species,accepted,26,
 Vatica granulata,species,accepted,24,
 Vatica granulata subsp. granulata,subspecies,accepted,24,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica granulata subsp. sabaensis,subspecies,accepted,24,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica havilandii,species,accepted,25,
-Vatica maingayi,species,accepted,29,
-Vatica mangachapoi,species,accepted,28,
-Vatica mangachapoi subsp. mangachapoi,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica mangachapoi subsp. obtusifolia,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica maingayi,species,accepted,28,
+Vatica mangachapoi,species,accepted,27,
+Vatica mangachapoi subsp. mangachapoi,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica mangachapoi subsp. obtusifolia,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica maritima,species,accepted,27,
-Vatica micrantha,species,accepted,29,
-Vatica nitens,species,accepted,29,
+Vatica micrantha,species,accepted,28,
+Vatica nitens,species,accepted,28,
 Vatica oblongifolia,species,accepted,27,
 Vatica oblongifolia subsp. crassilobata,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica oblongifolia subsp. elliptifolia,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
@@ -292,17 +292,17 @@ Vatica oblongifolia subsp. selakoensis,subspecies,accepted,27,Subspecies treated
 Vatica odorata,species,accepted,26,
 Vatica odorata subsp. mindanensis,subspecies,accepted,26,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica odorata subsp. odorata,subspecies,accepted,26,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica parvifolia,species,accepted,28,
-Vatica patentinervia,species,accepted,27,
+Vatica parvifolia,species,accepted,27,
+Vatica patentinervia,species,accepted,26,
 Vatica pedicellata,species,accepted,30,
-Vatica perakensis,species,accepted,24,
+Vatica perakensis,species,accepted,23,
 Vatica rassak,species,accepted,28,
 Vatica rotata,species,accepted,24,
-Vatica rynchocarpa,species,accepted,27,
+Vatica rynchocarpa,species,accepted,26,
 Vatica sarawakensis,species,accepted,28,
 Vatica umbonata,species,accepted,25,
 Vatica umbonata subsp. acrocarpa,subspecies,accepted,25,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica umbonata subsp. umbonata,subspecies,accepted,25,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
 Vatica venulosa,species,accepted,0,No species description: the one subspecies in Sabah and Sarawak carries the description.
-Vatica venulosa subsp. venulosa,subspecies,accepted,28,Only subspecies in Sabah and Sarawak; its description is the local description of the species.
+Vatica venulosa subsp. venulosa,subspecies,accepted,27,Only subspecies in Sabah and Sarawak; its description is the local description of the species.
 Vatica vinosa,species,accepted,25,

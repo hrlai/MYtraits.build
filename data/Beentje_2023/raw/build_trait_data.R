@@ -350,13 +350,11 @@ score_chunk <- function(cl) {
           "( (tall|high|long))?"
         )
       ))
-      if (!negative(pre)) {
-        add(cat_rows("plant_growth_form", pre, weak_re = weak))
-        add(cat_rows("plant_growth_substrate", pre, weak_re = weak))
-        # "lower erect part covered in dead leaves" is part of the stem
-        if (!str_detect(pre, "\\bpart\\b")) {
-          add(cat_rows("stem_growth_habit", pre, weak_re = weak))
-        }
+      add(cat_rows("plant_growth_form", pre, weak_re = weak))
+      add(cat_rows("plant_growth_substrate", pre, weak_re = weak))
+      # "lower erect part covered in dead leaves" is part of the stem
+      if (!str_detect(pre, "\\bpart\\b")) {
+        add(cat_rows("stem_growth_habit", pre, weak_re = weak))
       }
       add(cat_rows("sex_type", lx))
       if (str_detect(lx, "\\bstolons?\\b")) {
@@ -482,12 +480,12 @@ score_chunk <- function(cl) {
           add(cat_rows("leaf_arrangement", lx, weak_re = weak))
         }
       }
-      if (!negative(lx) && !str_detect(lx, "hardly")) {
+      if (!str_detect(lx, "hardly")) {
         add(cat_rows("leaf_glaucousness", lx, weak_re = weak))
       }
     },
     base = if (so == "leaves") {
-      if (!negative(lx)) add(cat_rows("leaf_base_shape", lx, weak_re = weak))
+      add(cat_rows("leaf_base_shape", lx, weak_re = weak))
     },
     auricles = if (so == "leaves") {
       if (!negative(lx) && cl$named) {

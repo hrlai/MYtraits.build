@@ -75,6 +75,7 @@ leaf apex,description,23,Gymnacranthera bancana,(-acuminate),138
 male flower androecium,description,23,Endocomia,androecium with androphore narrow,131
 apex,description,22,Horsfieldia,apex not pointed,145
 midrib,description,22,Gymnacranthera bancana,midrib above flat,138
+bole,description,21,Gymnacranthera bancana,bole without buttresses,138
 bracts,indumentum,21,Gymnacranthera bancana,pubescent,138
 bracts,shape,21,Gymnacranthera bancana,bracts triangular,138
 pedicel,description,21,Horsfieldia brachiata,articulated,151
@@ -107,7 +108,6 @@ male flower lobes,description,12,Endocomia,spreading or recurved at anthesis,131
 male flower staminal disc,shape,12,Knema conferta,circular or more-or-less triangular,193
 leaf base,description,11,Horsfieldia macilenta,(rounded to short),162
 apex,indumentum,10,Horsfieldia brachiata,glabrous,151
-bole,description,10,Horsfieldia brachiata,bole straight,151
 leaf upper surface,indumentum,10,Endocomia canarioides,glabrous,133
 perianth,indumentum,10,Endocomia canarioides,perianth outside with more-or-less sparse greyish hairs 0.1(--0.2) mm long,133
 infructescences,description,9,Endocomia,Infructescences small or large panicles,132
@@ -121,6 +121,7 @@ male flower lobes,count,8,Endocomia canarioides,0.2(--0.3) mm thick,133
 male flower synandrium,shape,8,Endocomia,globose or short-ellipsoid,132
 stalk,count,8,Horsfieldia crassifolia,stalk 2--5(--7) mm long,154
 female flower pedicel,description,7,Horsfieldia flocculosa,pedicel stoutish,156
+habit,description,7,Myristicaceae,branching whorled and plagiotropic,127
 male flower,description,7,Horsfieldia,reniform,145
 male flower androecium,count,7,Horsfieldia flocculosa,1.2--1.5(--2) mm long,156
 male flower androphore,count,7,Horsfieldia crassifolia,androphore 0.2(--0.3) mm long,154
@@ -134,7 +135,6 @@ endosperm,description,6,Myristicaceae,endosperm hard,127
 female flower bracteole,persistence,6,Knema communis,more-or-less caducous,192
 female flower lobes,description,6,Endocomia,lobes narrow,132
 flowers,description,6,Myristicaceae,Flowers small,127
-habit,description,6,Myristicaceae,branching whorled and plagiotropic,127
 infructescences,size,6,Endocomia,to 30 cm long,132
 intercostal veins,size,6,Horsfieldia flocculosa,hairs 1.5--2 mm long,156
 leaf apex,colour,6,Gymnacranthera farquhariana,olivaceous or brown,140
@@ -156,6 +156,7 @@ male flower perianth,indumentum,5,Endocomia,inside pubescent,131
 male flower perianth,texture,5,Endocomia,thinly leathery,131
 petiole,description,5,Horsfieldia macilenta,petiole slender,162
 base,colour,4,Endocomia canarioides,yellow-orange drying dark brown or blackish,133
+buttresses,description,4,Horsfieldia grandis,without buttresses,159
 female flower ovary,description,4,Horsfieldia ridleyana,more-or-less grooved at one side,174
 female flower style,size,4,Horsfieldia tomentosa,c. 0.1 mm long,181
 inflorescences,texture,4,Myristicaceae,woody subsessile simple or 2--4-branched scar-covered wart- or worm-like short shoot with the flowers in subumbels at the end,127

@@ -45,6 +45,10 @@ tryCatch(
       try(flora_read_pdf_lines(pdf, "^NO SUCH LINE$"), silent = TRUE),
       "try-error"
     ))
+    # private-use U+F020 after "x" is read as a space (Kochummen_1996)
+    flora_pdf_text <- \(...) "Leaves 7.5\u201313 x\uf020 2\u20134 cm"
+    l <- flora_read_pdf_lines(pdf, "^Leaves")
+    stopifnot(l$t == "Leaves 7.5\u201313 x 2\u20134 cm")
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)
