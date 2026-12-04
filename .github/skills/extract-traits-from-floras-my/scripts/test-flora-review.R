@@ -112,6 +112,19 @@ tryCatch(
     )
     state <- flora_review_read("Trial")
     stopifnot(identical(state$pages$notes[3:4], c("First note", "Second note")))
+    # a rejected update is not written, so the queue still resumes
+    before <- readLines("data/Trial/raw/review_batches.csv")
+    stopifnot(inherits(
+      try(
+        flora_review_update("Trial", batch_id = "B002", status = "verified"),
+        silent = TRUE
+      ),
+      "try-error"
+    ))
+    stopifnot(
+      identical(readLines("data/Trial/raw/review_batches.csv"), before),
+      flora_review_next("Trial")$batch$batch_id == "B002"
+    )
     writeLines("changed", pdf)
     stopifnot(inherits(
       try(flora_review_next("Trial"), silent = TRUE),

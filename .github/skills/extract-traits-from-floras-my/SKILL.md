@@ -127,11 +127,11 @@ Coode_2018 one.
 | --- | --- |
 | `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min |
 | `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer; `flora_read_pdf_lines()` caches the layer in `inst/extdata/myflora/text/` by PDF checksum (`flora_pdf_text()`) |
-| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; rebuild with `inst/extdata/myflora/build_metadata.py` |
+| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
 | `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
-| `scripts/flora_parse.R` | normalisation, `a--b` dashes, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
+| `scripts/flora_parse.R` | normalisation, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
 | `scripts/flora_qa.R` | `flora_qa(id)` tables; `flora_dataset_test(id)` |
@@ -375,7 +375,7 @@ family, guided by the checklist).
   FPM and all 81 TFSS PDFs are `born_digital`. A producer name does not decide
   this: Acrobat Pro DC wrote both kinds. `flora_pdf_check()` returns the same
   `text_layer` plus glyph and OCR-slip counts; for a PDF missing from the
-  table, inspect a few page images and rerun `build_metadata.py`.
+  table, inspect a few page images and add its row by hand.
 - Use `pdftools::pdf_text()` rather than terminal `pdftotext` output to inspect
   special characters.
 
@@ -733,13 +733,14 @@ Bespoke checklist (decisions that changed per family):
   unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
   textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
 - **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
-  "to X" is a maximum, "to a--b" is minimum a + maximum b
-  (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10
-  before 2026-10, so rebuild it). Missing units (Coode_2018 *E. fraseri* lamina
-  "14--18.5 x (7--)9--12") go in `source_fixes.csv` with the page.
-  A habit height may lack "tall" or "high" ("Tree to 20 m, usually
-  smaller", Prance_1995 p. 158): on the first habit chunk only, match the
-  number with "(tall|high)" optional, not required.
+  "c. a--b" and "to a--b" are minimum a + maximum b, "to X" is a maximum
+  (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10 before
+  2026-10, and "c. a--b" a mean of a before 2026-12). A hyphen between digits
+  reads as a range dash (`flora_norm()`). Missing units (Coode_2018 *E. fraseri*
+  lamina "14--18.5 x (7--)9--12") go in `source_fixes.csv` with the page. A
+  habit height may lack "tall" or "high" ("Tree to 20 m, usually smaller",
+  Prance_1995 p. 158): on the first habit chunk only, match the number with
+  "(tall|high)" optional, not required.
 - **Trunk and stem heights** (provisional, Beentje_2023 question 5). A
   height printed for the trunk or stem rather than the plant ("Shrubs.
   Trunk to 2--3 m tall", "Shrubs with stems 30--60 cm tall") is

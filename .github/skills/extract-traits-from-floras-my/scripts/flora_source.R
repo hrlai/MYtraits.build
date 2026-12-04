@@ -12,8 +12,8 @@ suppressPackageStartupMessages(library(tidyverse))
 filter <- dplyr::filter
 lag <- dplyr::lag
 
-# `text_layer` comes from assets/myflora_metadata.csv (built by
-# inst/extdata/myflora/build_metadata.py from page images and text): scanned_ocr
+# `text_layer` comes from assets/myflora_metadata.csv (built from page images
+# and text by a script not in the repository; add rows by hand): scanned_ocr
 # means page scans carrying an OCR layer; NA means the PDF is not listed, so
 # inspect a few page images. Producer metadata does not tell the two apart:
 # Acrobat Pro DC wrote both. Most TFSS authors typed "x" for the multiplication
@@ -131,8 +131,19 @@ flora_read_transcription <- function(file) {
   tx <- read_lines(file)
   tx <- tx[!str_detect(tx, "^#")]
   is_page <- str_detect(tx, "^@page ")
+  if (!isTRUE(is_page[1])) {
+    stop(file, ": the first non-comment line must be an @page marker")
+  }
   pg_id <- cumsum(is_page)
   pg_tab <- str_match(tx[is_page], "^@page (\\d+) (\\d+)$")
+  bad <- is.na(pg_tab[, 1])
+  if (any(bad)) {
+    stop(
+      file,
+      ": @page needs a PDF page and a printed page: ",
+      paste(tx[is_page][bad], collapse = "; ")
+    )
+  }
   tibble(
     pdf_page = as.integer(pg_tab[pg_id, 2]),
     printed_page = as.integer(pg_tab[pg_id, 3]),
@@ -205,6 +216,9 @@ flora_read_pdf_lines <- function(
     ) |>
     ungroup()
   first <- which(str_detect(lines$t, first_line_re))[1]
+  if (is.na(first)) {
+    stop(file, ": first_line_re matched no line: ", first_line_re)
+  }
   lines <- lines |> filter(line >= first, pdf_page <= last_pdf_page)
   caption <- str_detect(lines$t, caption_re)
   for (i in which(caption)) {

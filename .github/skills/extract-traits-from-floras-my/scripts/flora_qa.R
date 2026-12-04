@@ -95,21 +95,6 @@ flora_qa <- function(
       .groups = "drop"
     ) |>
     filter(str_detect(units, "/"))
-  out$min_gt_max <- num |>
-    filter(commonness_qualifier %in% c(NA, "usually")) |>
-    group_by(
-      taxon_name,
-      trait,
-      entity_measured,
-      form,
-      trait_scoring_method = flora_scoring_method(rank_scored_from, taxon_rank)
-    ) |>
-    summarise(
-      lo = suppressWarnings(min(v[value_type == "minimum"])),
-      hi = suppressWarnings(max(v[value_type == "maximum"])),
-      .groups = "drop"
-    ) |>
-    filter(is.finite(lo), is.finite(hi), lo > hi)
   # allowed range in traits.yml (these rows are excluded at build). The range
   # is in the trait's unit, so convert each value first, as the build does
   # (`unit_in: unit`); a unit with no conversion is listed with a blank value.
@@ -123,12 +108,43 @@ flora_qa <- function(
     if (length(f) != 1) {
       return(NA_real_)
     }
-    eval(parse(text = f), list(x = v))
+    # shortcut: reads only "x*k", "x*1/k" and "x/k" (every length, area and
+    # mass conversion); other formulas give NA. Extend if a trait needs one.
+    k <- str_match(str_squish(f), "^x(\\*|\\*1/|/)([0-9.]+)$")
+    if (is.na(k[1, 1])) {
+      return(NA_real_)
+    }
+    if (k[1, 2] == "*") v * as.numeric(k[1, 3]) else v / as.numeric(k[1, 3])
   }
-  out$outside_allowed <- num |>
+  num <- num |>
     mutate(
       trait_unit = map_chr(trait, \(t) traits[[t]]$units %||% NA_character_),
-      value_in_trait_unit = pmap_dbl(list(v, unit, trait_unit), to_trait_unit),
+      value_in_trait_unit = pmap_dbl(list(v, unit, trait_unit), to_trait_unit)
+    )
+  out$min_gt_max <- num |>
+    filter(commonness_qualifier %in% c(NA, "usually")) |>
+    group_by(
+      taxon_name,
+      trait,
+      entity_measured,
+      form,
+      trait_scoring_method = flora_scoring_method(rank_scored_from, taxon_rank)
+    ) |>
+    summarise(
+      # in the trait's unit, so 2 cm vs 15 mm compares
+      lo = suppressWarnings(min(
+        value_in_trait_unit[value_type == "minimum"],
+        na.rm = TRUE
+      )),
+      hi = suppressWarnings(max(
+        value_in_trait_unit[value_type == "maximum"],
+        na.rm = TRUE
+      )),
+      .groups = "drop"
+    ) |>
+    filter(is.finite(lo), is.finite(hi), lo > hi)
+  out$outside_allowed <- num |>
+    mutate(
       lo = map_dbl(trait, \(t) traits[[t]]$allowed_values_min %||% -Inf),
       hi = map_dbl(trait, \(t) traits[[t]]$allowed_values_max %||% Inf)
     ) |>

@@ -94,6 +94,24 @@ flora_build_references <- function(
     show_col_types = FALSE
   )
   files <- list.files(pdf_dir, "\\.pdf$", recursive = TRUE, full.names = TRUE)
+  # A partial PDF set would drop the other PDFs' references from `out`
+  if (file.exists(out)) {
+    have <- paste0(
+      "pdf/",
+      str_extract(normalizePath(files, "/"), "(FPM|TFSS)/[^/]+$")
+    )
+    lost <- setdiff(read_csv(out, show_col_types = FALSE)$filename, have)
+    if (length(lost)) {
+      stop(
+        "PDFs listed in ",
+        out,
+        " are missing from ",
+        pdf_dir,
+        " (run flora_fetch()): ",
+        paste(lost, collapse = ", ")
+      )
+    }
+  }
   refs <- map(files, function(f) {
     txt <- pdftools::pdf_text(f)
     pg <- map(txt, \(p) str_split_1(p, "\n"))
