@@ -295,6 +295,9 @@ flora_parse_dims <- function(s) {
 # (length, width, thickness; the third part goes to fruit_height /
 # seed_height). Each part may carry "(a–)", "c.", "to" and "(–d)". Text must
 # already use en dashes and "×". Moved from data/Hou_2000 and Beentje_2023.
+# `part` is one value or range, with no capturing group; a dataset passes its
+# own (`rng`) where it reads more ("up to", Mabberley_2007; "5 – 8",
+# Jones_1995).
 .flora_dim_part <- paste0(
   "(?:\\(",
   .flora_num,
@@ -306,8 +309,8 @@ flora_parse_dims <- function(s) {
   .flora_num,
   "\\))?"
 )
-flora_grab_dims <- function(x) {
-  p <- .flora_dim_part
+flora_grab_dims <- function(x, part = .flora_dim_part) {
+  p <- part
   m <- str_match(
     x,
     paste0(
@@ -326,6 +329,12 @@ flora_grab_dims <- function(x) {
   }
   parts <- m[1, 2:4]
   list(raw = m[1, 1], parts = parts[!is.na(parts)], unit = m[1, 5])
+}
+
+# The first "<value or range> <unit> <keyword>" in x ("2–4 cm long"), or NA.
+# `keyword` is a regex ("(tall|high)\\b"); `part` as in flora_grab_dims().
+flora_grab <- function(x, keyword, part = .flora_dim_part) {
+  str_extract(x, paste0(part, "\\s?(mm|cm|m)\\b\\s?", keyword))
 }
 
 # ---- categorical dictionary ------------------------------------------------------------

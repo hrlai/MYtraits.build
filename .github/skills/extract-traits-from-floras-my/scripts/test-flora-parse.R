@@ -165,6 +165,16 @@ stopifnot(
     neg
   ))
 )
+# flora_grab() and flora_grab_dims() take a dataset's own value regex (#244)
+up_to <- str_replace(.flora_dim_part, "to\\\\s", "(?:up )?to\\\\s")
+stopifnot(
+  flora_grab("trees 20–30 m tall, bole", "(tall|high)\\b") == "20–30 m tall",
+  is.na(flora_grab("trees 20–30 m", "(tall|high)\\b")),
+  flora_grab("up to 5 cm long", "long", up_to) == "up to 5 cm long",
+  flora_grab_dims("fruit 2 × 3 × 4 cm")$parts == c("2", "3", "4"),
+  flora_grab_dims("leaves up to 9 × 3 cm", up_to)$raw == "up to 9 × 3 cm",
+  is.null(flora_grab_dims("leaves 9 cm"))
+)
 # a leading "to" applies to both dimensions (Jaman_2020 p. 83)
 d1 <- flora_parse_dims("pinnules to 9 × 1.5 cm")
 d2 <- flora_parse_dims("5 to 9 × 2 cm")

@@ -541,6 +541,9 @@ had 60 species-level headings, and contained infraspecific headings.
   `flora_grab_dims()` is the shared grabber for "a × b" and "a × b × c"
   sizes (the third part is thickness: `fruit_height`, `seed_height`); use
   it rather than writing another (Hou_2000, Beentje_2023).
+  `flora_grab(x, keyword)` takes the first "2–4 cm long" for a keyword. Both
+  take `part`, the dataset's value regex (`rng`), where it reads more ("up
+  to"); every scripted parser uses them (#244).
 - `flora_calendar()` in `flora_parse.R` reads the months of one flowering
   or fruiting clause as a 12-character `y`/`n` calendar ("throughout the
   year" or "year round" gives every month; "between March and May" is a
