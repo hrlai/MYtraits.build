@@ -27,6 +27,24 @@ tryCatch(
       str_detect(flora_pdf_text(pdf, cache), "beta"),
       length(list.files(cache)) == 2
     )
+    # transcription markers: text before the first @page, or an @page
+    # without a printed page, is an error, not a silent NA
+    tx <- file.path(dir, "tx.txt")
+    fails <- \(lines) {
+      writeLines(lines, tx)
+      inherits(try(flora_read_transcription(tx), silent = TRUE), "try-error")
+    }
+    stopifnot(
+      fails(c("Leaves simple.", "@page 6 5", "Fruit red.")),
+      fails(c("@page 6", "Fruit red.")),
+      !fails(c("# note", "@page 6 5", "Fruit red.")),
+      identical(flora_read_transcription(tx)$printed_page, 5L)
+    )
+    # a first_line_re that matches nothing is an error, not an empty dataset
+    stopifnot(inherits(
+      try(flora_read_pdf_lines(pdf, "^NO SUCH LINE$"), silent = TRUE),
+      "try-error"
+    ))
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)
