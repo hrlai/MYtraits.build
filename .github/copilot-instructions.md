@@ -34,8 +34,9 @@ which calls:
 
 `traits.build::build_setup_pipeline(method = "base", database_name = "MYtraits")`
 
-A Claude Code hook blocks edits to these files; CI fails if `build.R`,
-`remake.yml` or the upstream trait report is out of date.
+A Claude Code hook blocks edits to these files; CI fails if `build.R` or
+`remake.yml` is out of date, or if a PR that touches
+`inst/notes/upstream_traits/` leaves the upstream trait report out of date.
 
 Do not change trait definitions in `config/traits.yml`. Raise the change
 upstream, then copy the updated file in.
@@ -115,18 +116,30 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
   not be on `PATH`.
 - Add a package: add it to `uvr.toml`, run `uvr lock`, and commit `uvr.toml`
   and `uvr.lock` together. Cloud agents install with `uvr sync --frozen`,
-  which fails on a stale lockfile.
+  which fails on a stale lockfile. Once `uvr.toml` changes, `uvr lock`
+  re-resolves every package, so adding one package can upgrade others (uvr
+  0.4.8 cannot hold them). Copy `export/data/curr/MYtraits.rds` aside, run
+  `uvr lock`, `uvr sync` and `uvr run build.R`, then
+  `uvr run .github/scripts/compare_databases.R -- old.rds
+  export/data/curr/MYtraits.rds compare.md`. Report any change in the PR.
+  `check-pr.yml` repeats this comparison on every PR that changes `uvr.lock`
+  and writes it to the job summary.
 - `traits.build`, `austraits`, `traits.use`, `taxonAlign` and
   `taxonAlign.dataprep` track their default branch (no `rev` in `uvr.toml`).
   `uvr.lock` still fixes the commit. `traits.use` is a dependency of newer
   `traits.build` and `austraits`; uvr does not read `Remotes:`, so it is
   listed in `uvr.toml`. Move to the latest commits with
   `uvr lock -P traits.build -P austraits -P traits.use` (or
-  `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`. Plain
-  `uvr lock` upgrades every package.
-- `.github/workflows/bump-deps.yml` runs the `traits.build`, `austraits` and
-  `traits.use` bump on the 1st and 15th of each month (or on demand) and opens
-  a PR with the lockfile diff and the `waldo::compare()` of the two builds.
+  `-P taxonAlign -P taxonAlign.dataprep`), then commit `uvr.lock`. `-P` takes
+  only packages named in `uvr.toml`. With `uvr.toml` unchanged, plain
+  `uvr lock` changes nothing; `uvr lock --upgrade` upgrades every package.
+- `.github/workflows/bump-deps.yml` opens two PRs, each with the lockfile
+  diff, the `waldo::compare()` of the two builds, the skill tests and any
+  regenerated `build.R` and `remake.yml`. On the 1st and 15th of each month it
+  bumps `traits.build`, `austraits`, `traits.use` and the uvr CLI (branch
+  `deps/bump-traits-build`). On the 2nd it runs `uvr lock --upgrade` (branch
+  `deps/upgrade-all`), and flags a `taxonAlign` move. Both can run on demand.
+  The workflow force-pushes these branches: do not push to them by hand.
 - A bump of `traits.build` or `austraits` can change the compiled data with no
   error. A bump of `taxonAlign` can change name matches: rerun the taxonomy
   rebuild in `inst/notes/taxonomy/README.md`. Copy
@@ -135,7 +148,9 @@ Packages are managed with [uvr](https://github.com/nbafrank/uvr). Do not use
 - Cloud agents (Copilot and Claude) set up with `.github/agent-setup.sh`.
   Change system libraries there, not in each agent's config.
   It also installs the Quarto CLI (`quarto render README.qmd`); bump
-  `QUARTO_VERSION` there.
+  `QUARTO_VERSION` there. It pins the uvr CLI with `UVR_VERSION`, which
+  `bump-deps.yml` moves to the latest release. Keep your local uvr at the
+  same version.
 - Cloud images default to the POSIX locale, under which R reads
   `config/traits.yml` only up to its first non-ASCII character. A UTF-8
   locale is set in `.github/agent-setup.sh` (Copilot), a SessionStart hook
@@ -302,15 +317,23 @@ rules by hand.
 
 1. the pre-commit hooks on the files the PR changes;
 2. the skill tests (`scripts/test-flora-*.R`);
-3. `.github/scripts/setup_pipeline.R` and the upstream trait report, failing
-   if either changes a tracked file;
+3. `.github/scripts/setup_pipeline.R`, failing if it changes a tracked file,
+   and a render of the upstream trait report. The render must succeed on
+   every PR; it must leave the report unchanged only when the PR touches
+   `inst/notes/upstream_traits/`. Flora dataset PRs do not touch that folder;
+   the report is regenerated after each wave of datasets;
 4. `uvr run build.R`. The database stays on the runner: it is never
-   committed or uploaded.
+   committed or uploaded. Taxa with no `family` (names not aligned yet) are
+   counted per dataset in the job summary, as a warning.
 
 Run the same steps locally before opening a PR when a change touches them.
 Other workflows: `copilot-setup-steps.yml` prepares the Copilot cloud agent,
-`claude.yml` runs Claude Code on `@claude` mentions, and `bump-deps.yml` bumps
-dependencies (see [Environment](#environment)). There is no test framework
+`claude.yml` runs Claude Code on `@claude` mentions, `bump-deps.yml` bumps
+dependencies (see [Environment](#environment)), and
+`rerender-upstream-traits.yml` re-renders the upstream trait report monthly
+and opens a PR (see [inst/](#inst)), and `align-taxonomy.yml` aligns
+unaligned taxon names after merge, or rebuilds the taxon list by hand (see
+`inst/notes/taxonomy/README.md`). There is no test framework
 beyond these; prefer local validation close to the transformation or build
 step, and preserve `traits.build` schema expectations.
 

@@ -1287,6 +1287,14 @@ from the other source, then check:
    Rerun `dataset_process()`, then `build_update_taxon_list()` adds the new
    aligned names to `config/taxon_list.csv`. Report unmatched names and the
    fuzzy matches kept.
+   This step is best-effort. It needs the WCVP reference, and building it
+   needs network access to `sftp.kew.org` and `api.gbif.org` (see
+   "Environment" in the taxonomy README). If the reference cannot be built
+   (network or permissions), do not wait: leave `taxonomic_updates` and
+   `config/taxon_list.csv` alone and open the PR. State in its report that
+   alignment was skipped and why (the error, or the refused host or
+   command). The dataset lands with no `family` for its taxa; `check-pr.yml`
+   lists them, and `align-taxonomy.yml` aligns them after merge.
 5. Check completeness independently of schema tests: compare all accepted
    species and infraspecific headings, description and later sections, unmapped
    clauses, and type/figure vouchers against the source. Passing QA does not

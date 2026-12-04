@@ -1,24 +1,48 @@
-name: Bump traits.build, austraits and traits.use
+name: Bump dependencies
 
-# Moves traits.build, austraits and traits.use to their latest commits,
-# rebuilds the database before and after, and opens (or updates) a PR with
-# uvr.lock and the waldo::compare() of the two builds. Only uvr.lock is
-# committed; the built databases stay on the runner.
+# Two kinds of run, each with its own PR:
 #
-# GitHub cron has no "every 14 days", so this runs on the 1st and 15th of each
-# month. taxonAlign is not bumped here: a bump needs the taxonomy rebuild in
-# inst/notes/taxonomy/README.md.
+# - core (1st and 15th of each month): moves traits.build, austraits and
+#   traits.use to their latest commits (uvr lock -P), and the uvr CLI
+#   (UVR_VERSION in .github/agent-setup.sh) to its latest release. Branch
+#   deps/bump-traits-build.
+# - all (2nd of each month): re-resolves every package to its latest version
+#   (uvr lock --upgrade), CRAN packages and taxonAlign included. Branch
+#   deps/upgrade-all.
+#
+# Each run builds the database before and after, and opens (or updates) a PR
+# with the lockfile diff and the waldo::compare() of the two builds. After a
+# successful build it also runs the skill tests and setup_pipeline.R, and
+# commits build.R and remake.yml if a new traits.build changes them. The built
+# databases stay on the runner.
+#
+# The branches are owned by this workflow: each run rebuilds them from main
+# and force-pushes. Do not push commits to them by hand; they are lost on the
+# next run. To change a bump, merge or close its PR and edit on a branch of
+# your own. Both PRs edit uvr.lock, so merging one makes the other conflict;
+# its next run (or a manual run) rebuilds it from the new main.
+#
+# GitHub cron has no "every 14 days", hence the 1st and 15th. taxonAlign is
+# not moved in core runs: a bump needs the taxonomy rebuild in
+# inst/notes/taxonomy/README.md. An all run says so in its PR when it moves it.
 #
 # Needs Settings > Actions > General > "Allow GitHub Actions to create and
 # approve pull requests". PRs opened with GITHUB_TOKEN do not trigger other
-# workflows, so check-pr.yml does not run on them; this workflow builds instead.
+# workflows, so check-pr.yml does not run on them; this workflow checks instead.
 on:
   schedule:
     - cron: "17 3 1,15 * *"
+    - cron: "47 3 2 * *"
   workflow_dispatch:
+    inputs:
+      scope:
+        description: "core: traits.build, austraits, traits.use and uvr. all: every package."
+        type: choice
+        options: [core, all]
+        default: core
 
 concurrency:
-  group: bump-deps
+  group: bump-deps-${{ (github.event.schedule == '47 3 2 * *' || inputs.scope == 'all') && 'all' || 'core' }}
 
 jobs:
   bump:
@@ -27,7 +51,7 @@ jobs:
       contents: write
       pull-requests: write
     env:
-      BRANCH: deps/bump-traits-build
+      SCOPE: ${{ (github.event.schedule == '47 3 2 * *' || inputs.scope == 'all') && 'all' || 'core' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
@@ -45,45 +69,117 @@ jobs:
         run: |
           uvr run build.R
           cp export/data/curr/MYtraits.rds "$RUNNER_TEMP/old.rds"
-      - name: Bump traits.build, austraits and traits.use
+      - name: Bump the uvr CLI
+        id: uvr
+        if: env.SCOPE == 'core'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          current=$(sed -n 's/^UVR_VERSION=//p' .github/agent-setup.sh)
+          latest=$(gh api repos/nbafrank/uvr/releases/latest --jq .tag_name)
+          newest=$(printf '%s\n' "$current" "$latest" | sort -V | tail -n 1)
+          if [ "$latest" = "$current" ] || [ "$newest" != "$latest" ]; then
+            echo "uvr $current is current."
+            exit 0
+          fi
+          sed -i "s/^UVR_VERSION=.*/UVR_VERSION=$latest/" .github/agent-setup.sh
+          curl -fsSL "https://raw.githubusercontent.com/nbafrank/uvr/${latest}/install.sh" |
+            UVR_VERSION="$latest" sh
+          uvr --version
+          echo "from=$current" >> "$GITHUB_OUTPUT"
+          echo "to=$latest" >> "$GITHUB_OUTPUT"
+      - name: Update the lockfile
         id: lock
         run: |
-          uvr lock -P traits.build -P austraits -P traits.use
-          if git diff --quiet -- uvr.lock; then
-            echo "uvr.lock unchanged; nothing to do."
+          if [ "$SCOPE" = all ]; then
+            uvr lock --upgrade
+          else
+            uvr lock -P traits.build -P austraits -P traits.use
+          fi
+          if git diff --quiet -- uvr.lock .github/agent-setup.sh; then
+            echo "Nothing changed."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Build with the new lockfile
+      - name: Build and check with the new lockfile
         if: steps.lock.outputs.changed == 'true'
-        # A failed build still opens the PR, with the log, so a breaking
-        # release (such as traits.build 3.0.0) is reported, not hidden.
+        # A failed build or check still opens the PR, with the log, so a
+        # breaking release (such as traits.build 3.0.0) is reported, not hidden.
         run: |
+          checks="$RUNNER_TEMP/checks.md"
+          : > "$checks"
+          log="$RUNNER_TEMP/build.log"
           if {
             UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps &&
               uvr run build.R
-          } > "$RUNNER_TEMP/build.log" 2>&1; then
+          } > "$log" 2>&1; then
             uvr run .github/scripts/compare_databases.R -- \
               "$RUNNER_TEMP/old.rds" export/data/curr/MYtraits.rds \
               "$RUNNER_TEMP/compare.md"
+            for f in .github/skills/extract-traits-from-floras-my/scripts/test-flora-*.R; do
+              if ! uvr run "$f" > "$log" 2>&1; then
+                cat "$log"
+                {
+                  echo "- **Skill test \`$f\` failed.** Last 30 lines:"
+                  echo
+                  echo '  ```text'
+                  tail -n 30 "$log" | sed 's/^/  /'
+                  echo '  ```'
+                } >> "$checks"
+              fi
+            done
+            if ! uvr run .github/scripts/setup_pipeline.R > "$log" 2>&1; then
+              cat "$log"
+              echo "- **\`setup_pipeline.R\` failed.** See the workflow log." >> "$checks"
+            elif ! git diff --quiet -- build.R remake.yml; then
+              echo "- \`build.R\` and \`remake.yml\` changed with the new packages; regenerated and committed here." >> "$checks"
+            fi
           else
-            cat "$RUNNER_TEMP/build.log"
+            cat "$log"
             {
               echo "**The build failed with the new lockfile.** Last 60 lines:"
               echo
               echo '```text'
-              tail -n 60 "$RUNNER_TEMP/build.log"
+              tail -n 60 "$log"
               echo '```'
             } > "$RUNNER_TEMP/compare.md"
+            echo "- Skill tests and \`setup_pipeline.R\` not run: the build failed." >> "$checks"
           fi
+          [ -s "$checks" ] || echo "- Skill tests passed; \`build.R\` and \`remake.yml\` unchanged." > "$checks"
       - name: Open or update PR
         if: steps.lock.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          UVR_FROM: ${{ steps.uvr.outputs.from }}
+          UVR_TO: ${{ steps.uvr.outputs.to }}
         run: |
+          if [ "$SCOPE" = all ]; then
+            branch=deps/upgrade-all
+            title="Upgrade all R packages"
+            what="Automated upgrade of every package (\`uvr lock --upgrade\`)."
+          else
+            branch=deps/bump-traits-build
+            title="Bump traits.build, austraits, traits.use and uvr"
+            what="Automated bump of \`traits.build\`, \`austraits\` and \`traits.use\` (\`uvr lock -P traits.build -P austraits -P traits.use\`)."
+          fi
+          taxon_lock() { grep -A3 -E '^name = "taxonAlign(\.dataprep)?"' "$@"; }
           {
-            echo "Automated bump of \`traits.build\`, \`austraits\` and \`traits.use\` (\`uvr lock -P traits.build -P austraits -P traits.use\`)."
+            echo "$what"
+            echo
+            echo "This branch is rebuilt and force-pushed by \`bump-deps.yml\`. Do not push to it by hand."
+            if [ -n "$UVR_TO" ]; then
+              echo
+              echo "uvr CLI: \`$UVR_FROM\` to \`$UVR_TO\` (\`UVR_VERSION\` in \`.github/agent-setup.sh\`). Update your local uvr to match."
+            fi
+            if ! diff -q <(git show HEAD:uvr.lock | taxon_lock) <(taxon_lock uvr.lock) > /dev/null; then
+              echo
+              echo "**\`taxonAlign\` or \`taxonAlign.dataprep\` moved.** Rerun the taxonomy rebuild in \`inst/notes/taxonomy/README.md\` before merging."
+            fi
+            echo
+            echo "## Checks"
+            echo
+            cat "$RUNNER_TEMP/checks.md"
             echo
             echo "## Lockfile changes"
             echo
@@ -97,14 +193,13 @@ jobs:
           } > "$RUNNER_TEMP/body.md"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -C "$BRANCH"
-          git add uvr.lock
-          git commit -m "Bump traits.build, austraits and traits.use"
-          git push --force origin "$BRANCH"
-          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
-            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+          git switch -C "$branch"
+          git add uvr.lock .github/agent-setup.sh build.R remake.yml
+          git commit -m "$title"
+          git push --force origin "$branch"
+          if [ -n "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md"
           else
-            gh pr create --base main --head "$BRANCH" \
-              --title "Bump traits.build, austraits and traits.use" \
-              --body-file "$RUNNER_TEMP/body.md"
+            gh pr create --base main --head "$branch" \
+              --title "$title" --body-file "$RUNNER_TEMP/body.md"
           fi

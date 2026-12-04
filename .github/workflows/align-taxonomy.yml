@@ -1,0 +1,181 @@
+name: Align taxonomy
+
+# Aligns taxon names after merge, in one of two modes (see
+# inst/notes/taxonomy/README.md, "Alignment after merge"):
+#
+# - align (default): on every push to main that changes data/**, or by hand.
+#   Builds the database. If any dataset has taxa with no family (names not
+#   aligned yet, for example because the PR skipped skill step 11.4), aligns
+#   those datasets only with .github/scripts/align_taxonomy.R and opens a PR
+#   from taxonomy/align. Exact matches are committed; fuzzy matches and
+#   unmatched names are listed in the PR body for a curator, or @claude, to
+#   review. Batching here keeps parallel family PRs from conflicting on
+#   config/taxon_list.csv.
+# - full_rebuild: by hand only, when the reference changes: a new WCVP
+#   version (wcvp_version in R/build_taxonomic_reference.R and
+#   inst/notes/taxonomy/rebuild_taxon_list.R), other countries, or a
+#   taxonAlign that changes matching. Optionally moves taxonAlign and
+#   taxonAlign.dataprep to their latest commits first, then runs
+#   rebuild_taxon_list.R and opens a PR from taxonomy/full-rebuild with the
+#   waldo::compare() of the two builds.
+#
+# Nothing runs on a schedule: GBIF records drift, so a calendar rebuild can
+# change matches with no data change. bump-deps.yml leaves taxonAlign out of
+# its core runs for the same reason.
+#
+# While a PR from the mode's branch is open, later runs leave it alone: its
+# branch may hold curator fixes. Merging the align PR changes data/**, so the
+# next run picks up datasets merged in the meantime. A run whose only names
+# left need review opens no PR; it lists them in the job summary.
+#
+# The WCVP download (about 90 MB) and GBIF names are cached by
+# taxonAlign.dataprep in tools::R_user_dir("taxonAlign", "cache"); the cache
+# key holds the WCVP version and the taxonAlign commits in uvr.lock.
+#
+# Needs Settings > Actions > General > "Allow GitHub Actions to create and
+# approve pull requests". PRs opened with GITHUB_TOKEN do not trigger
+# check-pr.yml; push a commit to the branch to run it.
+on:
+  push:
+    branches: [main]
+    paths: ["data/**"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "align: datasets with taxa that have no family. full_rebuild: every dataset, from a rebuilt reference."
+        type: choice
+        options: [align, full_rebuild]
+        default: align
+      bump_taxonalign:
+        description: "full_rebuild only: move taxonAlign and taxonAlign.dataprep to their latest commits first."
+        type: boolean
+        default: false
+
+concurrency:
+  group: align-taxonomy
+
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      MODE: ${{ inputs.mode || 'align' }}
+      BUMP: ${{ inputs.mode == 'full_rebuild' && inputs.bump_taxonalign }}
+      BRANCH: ${{ inputs.mode == 'full_rebuild' && 'taxonomy/full-rebuild' || 'taxonomy/align' }}
+    steps:
+      - name: Check for an open PR
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" \
+            --state open --json number --jq '.[].number')
+          if [ -n "$number" ]; then
+            echo "PR #$number from $BRANCH is open; merge or close it first."
+            echo "open=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check out repository
+        if: steps.pr.outputs.open != 'true'
+        uses: actions/checkout@v7
+      - name: Cache R and packages
+        if: steps.pr.outputs.open != 'true'
+        uses: actions/cache@v6
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
+      - name: Install R, uvr and packages
+        if: steps.pr.outputs.open != 'true'
+        run: bash .github/agent-setup.sh
+      - name: Build with the current taxonomy
+        if: steps.pr.outputs.open != 'true'
+        run: |
+          uvr run build.R
+          cp export/data/curr/MYtraits.rds "$RUNNER_TEMP/old.rds"
+      - name: Bump taxonAlign
+        if: steps.pr.outputs.open != 'true' && env.BUMP == 'true'
+        run: |
+          uvr lock -P taxonAlign -P taxonAlign.dataprep
+          UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps
+      - name: Taxonomy cache key
+        id: key
+        if: steps.pr.outputs.open != 'true'
+        run: |
+          wcvp=$(grep -h 'wcvp_version' R/build_taxonomic_reference.R \
+            inst/notes/taxonomy/rebuild_taxon_list.R)
+          lock=$(grep -A3 -E '^name = "taxonAlign(\.dataprep)?"' uvr.lock)
+          hash=$(printf '%s\n%s\n' "$wcvp" "$lock" | sha256sum | cut -c1-16)
+          echo "key=taxonalign-${{ runner.os }}-$hash" >> "$GITHUB_OUTPUT"
+      - name: Cache the WCVP and GBIF names
+        if: steps.pr.outputs.open != 'true'
+        uses: actions/cache@v6
+        with:
+          # tools::R_user_dir("taxonAlign", "cache") on Linux
+          path: ~/.cache/R/taxonAlign
+          key: ${{ steps.key.outputs.key }}
+      - name: Align
+        id: align
+        if: steps.pr.outputs.open != 'true'
+        run: |
+          uvr run .github/scripts/align_taxonomy.R -- "$MODE" "$RUNNER_TEMP/review.md"
+          {
+            echo "## Taxonomy alignment ($MODE)"
+            echo
+            cat "$RUNNER_TEMP/review.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- data config/taxon_list.csv uvr.lock; then
+            echo "Nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Compare the database
+        if: steps.align.outputs.changed == 'true'
+        run: |
+          uvr run .github/scripts/compare_databases.R -- \
+            "$RUNNER_TEMP/old.rds" export/data/curr/MYtraits.rds \
+            "$RUNNER_TEMP/compare.md"
+      - name: Open PR
+        if: steps.align.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$MODE" = full_rebuild ]; then
+            title="Taxonomy: full rebuild of the taxon list"
+            what="Automated full rebuild (\`inst/notes/taxonomy/rebuild_taxon_list.R\`): rebuilt reference, every dataset realigned, \`config/taxon_list.csv\` rewritten."
+            if [ "$BUMP" = true ]; then
+              what="$what \`taxonAlign\` and \`taxonAlign.dataprep\` moved to their latest commits first (\`uvr.lock\`)."
+            fi
+          else
+            title="Taxonomy: align new names"
+            what="Automated alignment (\`.github/scripts/align_taxonomy.R\`) of the datasets with taxa that had no family. Exact matches are written to \`metadata.yml\` and \`config/taxon_list.csv\`."
+          fi
+          {
+            echo "$what"
+            echo
+            echo "Before merging: review the names below on this branch, as in \`inst/notes/taxonomy/README.md\` (\"Review alignments\"), rerun \`build.R\` and push. Trait values should not change; only \`taxon_name\` and the taxonomy tables should."
+            echo
+            echo "## Names to review"
+            echo
+            cat "$RUNNER_TEMP/review.md"
+            echo
+            echo "## Database changes"
+            echo
+            cat "$RUNNER_TEMP/compare.md"
+          } > "$RUNNER_TEMP/body.md"
+          # A PR body holds at most 65,536 characters.
+          head -c 60000 "$RUNNER_TEMP/body.md" > "$RUNNER_TEMP/body_trimmed.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add config/taxon_list.csv uvr.lock
+          git add -- 'data/*/metadata.yml'
+          git commit -m "$title"
+          # Only a merged or closed PR's branch is replaced.
+          git push --force origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "$title" --body-file "$RUNNER_TEMP/body_trimmed.md"
