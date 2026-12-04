@@ -178,6 +178,12 @@ flora_qual_words <- c(
 )
 flora_qual_re <- paste0("\\b(", paste(flora_qual_words, collapse = "|"), ")\\b")
 flora_hedge_re <- "\\b(probably|perhaps|apparently|possibly|presumably|seemingly)\\b"
+# A negation word before a term in its chunk ("without buttresses", "not
+# auricled") stops flora_cat_rows() scoring that term (standing rule
+# "Negative phrases"). "but" ends the negation: "not cuneate but rounded".
+flora_negation_re <- "\\b(without|not|no|non|never|lacking|neither|nor)\\b"
+# Levels that mean absence stay scorable after a negation word.
+flora_absence_level_re <- "absent|glabrous"
 
 # ---- numbers ------------------------------------------------------------------------
 
@@ -370,9 +376,11 @@ flora_load_dict <- function(file) {
 # Score one clause for one trait. Alternatives split on commas and on
 # "or/and/to <commonness word>". Values keep text order. Any commonness word
 # moves that chunk to its own row; the unqualified chunk then becomes `usually`.
-# A chunk holding a hedge word is skipped. Returns one row per commonness
-# qualifier: cq, trait_value (source terms), trait_value_clean (levels), trait.
-flora_score_cat <- function(txt, trait, dict) {
+# A chunk holding a hedge word is skipped. With `negation_re`, a term with a
+# negation word before it in its chunk gets no level, unless its level matches
+# flora_absence_level_re. Returns one row per commonness qualifier: cq,
+# trait_value (source terms), trait_value_clean (levels), trait.
+flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
   d <- dict[[trait]]
   chunks <- unlist(str_split(
     txt,
@@ -396,11 +404,22 @@ flora_score_cat <- function(txt, trait, dict) {
         if (is.na(loc[1, 1])) {
           break
         }
+        level <- d[[k]]
+        if (
+          !is.null(negation_re) &&
+            level != "" &&
+            !str_detect(level, flora_absence_level_re)
+        ) {
+          before <- str_remove(str_sub(ch, 1, loc[1, 1] - 1), "^.*\\bbut\\b")
+          if (str_detect(before, regex(negation_re, ignore_case = TRUE))) {
+            level <- ""
+          }
+        }
         out[[length(out) + 1]] <- tibble(
           ci = ci,
           pos = loc[1, 1],
           term = str_sub(work, loc[1, 1], loc[1, 2]),
-          level = d[[k]],
+          level = level,
           cq = q
         )
         str_sub(work, loc[1, 1], loc[1, 2]) <- strrep(
@@ -635,6 +654,8 @@ flora_term_level <- function(trait, term, dict) {
 #   rare_words          "X and <word> Y": Y is rarer, so X gets no `usually`
 #   lead_exceptionally  "exceptionally ..." at the start sets cq
 #   keep_unmapped       keep a row when no matched term has a level (Adema_1996)
+#   negation_re         a term after one of these words in its chunk is not
+#                       scored ("without buttresses"); NULL turns it off
 flora_cat_rows <- function(
   trait,
   x,
@@ -643,7 +664,8 @@ flora_cat_rows <- function(
   weak_re = NULL,
   rare_words = c("sometimes", "rarely", "occasionally"),
   lead_exceptionally = FALSE,
-  keep_unmapped = FALSE
+  keep_unmapped = FALSE,
+  negation_re = flora_negation_re
 ) {
   if (
     str_detect(x, flora_hedge_re) ||
@@ -651,7 +673,7 @@ flora_cat_rows <- function(
   ) {
     return(NULL)
   }
-  s <- flora_score_cat(x, trait, dict)
+  s <- flora_score_cat(x, trait, dict, negation_re)
   if (is.null(s)) {
     return(NULL)
   }
@@ -706,8 +728,9 @@ flora_cat_rows <- function(
 #' Reads the months named in a phenology clause ("Flowering in March--May
 #' and September", "fruiting from November to February") as a 12-character
 #' `y`/`n` string, January first. A dash, "to" or "-" between two months
-#' joins them into a span, wrapping past December. "Throughout the year",
-#' "the whole year round" or "all (the) year" give every month. Seasons are
+#' joins them into a span, wrapping past December, as does "between March and
+#' May". "Throughout the year", "(the whole) year round", "year-round" or
+#' "all (the) year" give every month. Seasons are
 #' never converted (standing rule "Tropical, aseasonal"); a clause with no
 #' month gives `NA`. Split a clause with a qualified part ("mainly in
 #' March--May") before calling, so each part gets its own row.
@@ -718,15 +741,22 @@ flora_calendar <- function(x) {
   if (
     str_detect(
       x,
-      "(?i)throughout the year|the whole year round|all (the )?year|year-round"
+      "(?i)throughout the year|year[- ]round|all (the )?year"
     )
   ) {
     return(strrep("y", 12))
   }
   months <- month.name
+  month_re <- paste(months, collapse = "|")
+  # "between September and February" is a span (Soepadmo_2000)
+  x <- str_replace_all(
+    x,
+    paste0("between (", month_re, ") and (", month_re, ")"),
+    "\\1\u2013\\2"
+  )
   tok <- str_extract_all(
     x,
-    paste0(paste(months, collapse = "|"), "|–|-|\\bto\\b|,|\\band\\b")
+    paste0(month_re, "|–|-|\\bto\\b|,|\\band\\b")
   )[[1]]
   on <- rep(FALSE, 12)
   last <- NA
