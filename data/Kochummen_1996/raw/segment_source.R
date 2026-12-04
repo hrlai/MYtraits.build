@@ -6,8 +6,8 @@
 # (printed = pdf - 6). PDF pages 12, 14, 17, 21, 25, 27, 31, 37, 47, 57, 68,
 # 72, 74, 77, 85, 92 and 95 are figure plates (low_text); their captions supply
 # figure specimens only (raw/Kochummen_1996_vouchers.csv) and are dropped here.
-# The layer prints a private-use U+F020 after many "x" signs; it is read as a
-# space.
+# The layer prints a private-use U+F020 after many "x" signs;
+# flora_read_pdf_lines() reads it as a space.
 #
 # 17 genera have headings. Pegia is annotated only in the key to genera
 # (p. 4); its annotation is segmented as a genus block but scored by hand
@@ -91,7 +91,6 @@ lines <- flora_read_pdf_lines(
   drop_pages = plate_pages
 ) |>
   mutate(
-    t = str_squish(str_replace_all(t, "\\x{F020}", " ")),
     # author address under the family heading (p. 1)
     drop = drop |
       str_detect(
