@@ -68,6 +68,7 @@ updates in `metadata.yml`.
 | `inst/taxonomy/taxonomic_reference.parquet` | The reference used for matching. |
 | `config/taxon_list.csv` | One row per aligned name, with its accepted name and identifiers. |
 | `inst/notes/taxonomy/rebuild_taxon_list.R` | Runs the whole rebuild. |
+| `.github/scripts/align_taxonomy.R` | Aligns after merge, for `align-taxonomy.yml`. |
 
 ## Add a new dataset's names
 
@@ -98,6 +99,54 @@ build_update_taxon_list(processed, resources)
 With `replace = FALSE` (the default), only aligned names not yet in
 `config/taxon_list.csv` are added. Every name in the dataset should now have
 a `family` after `dataset_update_taxonomy()`.
+
+## Alignment after merge
+
+Aligning in a dataset's own PR is best-effort (skill step 11.4): an agent
+that cannot build the reference opens its PR without aligning. Every aligned
+name gets a family, so a taxon with no `family` in the built database has
+not been aligned yet. `unaligned_datasets()` (in
+`R/build_align_taxon_names.R`) counts them per dataset.
+
+- `check-pr.yml` writes the counts to each PR's job summary, as a warning.
+- `.github/workflows/align-taxonomy.yml`, mode `align`, runs on every push
+  to `main` that changes `data/**`, and by hand. It aligns only the datasets
+  with taxa that have no family (`.github/scripts/align_taxonomy.R`) and
+  opens one PR from `taxonomy/align`. This batches parallel family PRs into
+  one `config/taxon_list.csv` change. The PR commits exact matches only. It
+  lists fuzzy matches (genus-changing ones apart), unmatched names and
+  species names matched only to genus or family in its body. Add the right
+  entries on its branch ("Review alignments"), rerun `build.R` and push.
+  Names left unresolved are listed again in the job summary of later runs,
+  which open no PR for them alone.
+- Mode `full_rebuild` (by hand only) runs the full rebuild below.
+
+While a PR from either branch is open, the workflow leaves it alone.
+
+## Environment
+
+Building the reference needs network access to:
+
+- `sftp.kew.org`: the WCVP download
+- `api.gbif.org`: GBIF occurrence and name queries
+
+These come from proxy refusals in a cloud session; the list may not be
+complete. taxonAlign.dataprep caches both in
+`tools::R_user_dir("taxonAlign", "cache")` (`~/.cache/R/taxonAlign` on
+Linux): about 90 MB for the WCVP plus the GBIF names. The first build takes
+about 5 minutes; later builds reuse the cache.
+
+- **Cloud agents.** A Claude Code cloud environment must allow both hosts
+  (`MYtraits-cloud` does). Session command permissions can still block the
+  build; then rely on the post-merge workflow. The Copilot coding agent
+  needs both hosts in its firewall allowlist (repository settings).
+  Containers are ephemeral, so each session pays the first build.
+- **GitHub Actions.** Runners have open internet. `align-taxonomy.yml`
+  caches the folder above, keyed on the WCVP version and the taxonAlign
+  commits in `uvr.lock`.
+- **Local agents and curators.** Corporate proxies or firewalls may need
+  both hosts allowed. Build the reference once per machine; rebuild it only
+  when the reference changes. Never commit the parquet.
 
 ## Review alignments
 
@@ -131,7 +180,13 @@ entries: it skips names already aligned to a reference name or given a
 ## Rebuild everything
 
 Do this when the reference changes: a new WCVP version, other countries, or a
-new taxonAlign that changes matching.
+new taxonAlign that changes matching. Never on a schedule: GBIF records
+drift, so a rebuild can change matches with no data change.
+
+Run `align-taxonomy.yml` by hand with mode `full_rebuild` (tick
+`bump_taxonalign` to move taxonAlign first; after a WCVP version change,
+run it once that change merges). It opens a PR with the `waldo::compare()`
+of the two builds and the names to review. Or run it locally:
 
 ```bash
 uvr run inst/notes/taxonomy/rebuild_taxon_list.R
@@ -174,7 +229,9 @@ uvr lock -P taxonAlign -P taxonAlign.dataprep
 uvr sync
 ```
 
-Then run the full rebuild above and report any change in names.
+Then run the full rebuild above and report any change in names. The
+`full_rebuild` mode of `align-taxonomy.yml` does both steps with
+`bump_taxonalign` ticked.
 
 Known upstream issues (as of 2026-11-16). Recheck after each bump:
 

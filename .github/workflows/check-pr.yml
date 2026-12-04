@@ -66,6 +66,17 @@ jobs:
           git diff --exit-code -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/
       - name: Build database
         run: uvr run build.R
+      - name: Report taxa with no family
+        # Names not aligned yet (taxonomy step 11.4 skipped, for example).
+        # Warns, does not fail: align-taxonomy.yml aligns them after merge.
+        run: |
+          uvr run .github/scripts/report_unaligned.R -- \
+            export/data/curr/MYtraits.rds "$RUNNER_TEMP/unaligned.md"
+          {
+            echo "## Taxa with no family"
+            echo
+            cat "$RUNNER_TEMP/unaligned.md"
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Compare the database with the base lockfile
         # Only when the PR changes uvr.lock: rebuilds this PR's data with the
         # base branch's packages and reports the difference in the job

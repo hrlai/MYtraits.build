@@ -948,7 +948,15 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttress'
     replace: 'buttressed'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Pleiogynium timorense
+    replace: Pleiogynium timoriense
+    reason: 'Manual alignment: spelling variant of the WCVP name (MYtraits curation, 2026-12-04)'
+    taxonomic_resolution: species
+  - find: Semecarpus calcicolus
+    replace: Semecarpus calcicola
+    reason: 'Manual alignment: spelling variant of the WCVP name (MYtraits curation, 2026-12-04)'
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
