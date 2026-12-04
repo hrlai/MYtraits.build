@@ -60,6 +60,7 @@ stylopodium,description,44,Anisoptera costata,stylopodium cylindrical,73
 fruit calyx,texture,43,Upuna,thinly chartaceous,348
 nuts,indumentum,43,Hopea,generally glabrous,139
 bark,colour,41,Hopea,chocolate-brown mottled,139
+leaf margin,description,41,Dipterocarpus,margin usually sinuate towards apex,85
 petiole,size,41,Dipterocarpus acutangulus,to 2 mm diameter,92
 leaves,venation,39,Anisoptera grossivenia,Leaf venation below,74
 fruits,count,38,Dipterocarpus,tube smooth or adorned with 5 species-specific ribs,86
@@ -80,7 +81,6 @@ twigs,colour,26,Hopea,brown,139
 midrib,indumentum,24,Dipterocarpus cuspidatus,midrib above and venation below sparsely pubescent with persistent pale greyish brown bristle-like hairs,102
 lamina,indumentum,23,Dipterocarpus sarawakensis,blade margin setose,121
 lamina,description,20,Dipterocarpus lamellatus,leaf blade and fruit calyx sparsely so,113
-leaf margin,description,20,Dipterocarpus,margin usually sinuate towards apex,85
 resin,description,20,Dipterocarpaceae,resinous trees,63
 leaf lateral veins,indumentum,19,Anisoptera costata,prominent and tomentose below,73
 stamens,description,19,Dipterocarpaceae,hypogynous or subperigynous,63
