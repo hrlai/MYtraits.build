@@ -34,8 +34,9 @@ which calls:
 
 `traits.build::build_setup_pipeline(method = "base", database_name = "MYtraits")`
 
-A Claude Code hook blocks edits to these files; CI fails if `build.R`,
-`remake.yml` or the upstream trait report is out of date.
+A Claude Code hook blocks edits to these files; CI fails if `build.R` or
+`remake.yml` is out of date, or if a PR that touches
+`inst/notes/upstream_traits/` leaves the upstream trait report out of date.
 
 Do not change trait definitions in `config/traits.yml`. Raise the change
 upstream, then copy the updated file in.
@@ -302,15 +303,20 @@ rules by hand.
 
 1. the pre-commit hooks on the files the PR changes;
 2. the skill tests (`scripts/test-flora-*.R`);
-3. `.github/scripts/setup_pipeline.R` and the upstream trait report, failing
-   if either changes a tracked file;
+3. `.github/scripts/setup_pipeline.R`, failing if it changes a tracked file,
+   and a render of the upstream trait report. The render must succeed on
+   every PR; it must leave the report unchanged only when the PR touches
+   `inst/notes/upstream_traits/`. Flora dataset PRs do not touch that folder;
+   the report is regenerated after each wave of datasets;
 4. `uvr run build.R`. The database stays on the runner: it is never
    committed or uploaded.
 
 Run the same steps locally before opening a PR when a change touches them.
 Other workflows: `copilot-setup-steps.yml` prepares the Copilot cloud agent,
-`claude.yml` runs Claude Code on `@claude` mentions, and `bump-deps.yml` bumps
-dependencies (see [Environment](#environment)). There is no test framework
+`claude.yml` runs Claude Code on `@claude` mentions, `bump-deps.yml` bumps
+dependencies (see [Environment](#environment)), and
+`rerender-upstream-traits.yml` re-renders the upstream trait report monthly
+and opens a PR (see [inst/](#inst)). There is no test framework
 beyond these; prefer local validation close to the transformation or build
 step, and preserve `traits.build` schema expectations.
 
