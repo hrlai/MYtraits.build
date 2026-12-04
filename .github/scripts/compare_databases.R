@@ -1,5 +1,6 @@
 # Compare two builds of the database and write a Markdown summary.
-# Used by .github/workflows/bump-deps.yml. Run from the project root:
+# Used by .github/workflows/bump-deps.yml and check-pr.yml. Run from the
+# project root:
 #   uvr run .github/scripts/compare_databases.R -- old.rds new.rds out.md
 
 args <- commandArgs(trailingOnly = TRUE)

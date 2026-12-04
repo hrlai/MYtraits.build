@@ -1,8 +1,10 @@
 name: Check PR
 
 # Checks a PR: pre-commit hooks on the changed files, skill tests, generated
-# files up to date, and a full database build. The built database stays on the
-# runner; nothing is committed or uploaded.
+# files up to date, and a full database build. When the PR changes uvr.lock,
+# it also rebuilds with the base lockfile and reports the difference in the job
+# summary. The built database stays on the runner; nothing is committed or
+# uploaded.
 on:
   pull_request:
   workflow_dispatch:
@@ -55,3 +57,37 @@ jobs:
           git diff --exit-code -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/
       - name: Build database
         run: uvr run build.R
+      - name: Compare the database with the base lockfile
+        # Only when the PR changes uvr.lock: rebuilds this PR's data with the
+        # base branch's packages and reports the difference in the job
+        # summary. A change is reported, not failed; review it before merging.
+        if: github.event_name == 'pull_request'
+        run: |
+          base=origin/${{ github.base_ref }}
+          if git diff --quiet "$base"...HEAD -- uvr.lock; then
+            echo "uvr.lock unchanged; nothing to compare."
+            exit 0
+          fi
+          cp export/data/curr/MYtraits.rds "$RUNNER_TEMP/new.rds"
+          # uvr sync --frozen refuses a lockfile that does not match uvr.toml.
+          git show "$base":uvr.lock > uvr.lock
+          git show "$base":uvr.toml > uvr.toml
+          if {
+            UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps &&
+              uvr run build.R
+          } > "$RUNNER_TEMP/old.log" 2>&1; then
+            uvr run .github/scripts/compare_databases.R -- \
+              export/data/curr/MYtraits.rds "$RUNNER_TEMP/new.rds" \
+              "$RUNNER_TEMP/compare.md"
+          else
+            cat "$RUNNER_TEMP/old.log"
+            echo "The build with the base lockfile failed; no comparison." \
+              > "$RUNNER_TEMP/compare.md"
+          fi
+          git checkout -- uvr.lock uvr.toml
+          {
+            echo "## Database: base lockfile vs this PR's lockfile"
+            echo
+            cat "$RUNNER_TEMP/compare.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/compare.md"
