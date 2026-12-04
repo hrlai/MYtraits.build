@@ -26,6 +26,16 @@ flora_review_relpath <- function(path) {
   paste(c(rep("..", length(root) - n), path[-seq_len(n)]), collapse = "/")
 }
 
+# Page review flags, in manifest column order
+.flora_review_flags <- c(
+  "printed_page_verified",
+  "transcription_checked",
+  "headings_checked",
+  "sections_checked",
+  "clauses_checked",
+  "vouchers_checked"
+)
+
 flora_review_read <- function(id) {
   paths <- flora_review_paths(id)
   if (!file.exists(paths$manifest) || !file.exists(paths$batches)) {
@@ -126,7 +136,13 @@ flora_review_prepare <- function(
 }
 
 flora_review_next <- function(id) {
-  state <- flora_review_read(id)
+  flora_review_check(id, flora_review_read(id))
+}
+
+# Validate review `state` (as from flora_review_read()) and return the next
+# task. flora_review_update() runs it before writing, so a rejected update
+# never reaches disk.
+flora_review_check <- function(id, state) {
   pages <- state$pages
   batches <- state$batches
   if (!nrow(pages) || !nrow(batches)) {
@@ -182,14 +198,7 @@ flora_review_next <- function(id) {
   ) {
     stop("Source PDF missing or changed; resolve before resuming")
   }
-  checks <- c(
-    "printed_page_verified",
-    "transcription_checked",
-    "headings_checked",
-    "sections_checked",
-    "clauses_checked",
-    "vouchers_checked"
-  )
+  checks <- .flora_review_flags
   for (col in checks) {
     if (
       col %notin%
@@ -324,14 +333,7 @@ flora_review_update <- function(
 ) {
   paths <- flora_review_paths(id)
   state <- flora_review_read(id)
-  page_flags <- c(
-    "printed_page_verified",
-    "transcription_checked",
-    "headings_checked",
-    "sections_checked",
-    "clauses_checked",
-    "vouchers_checked"
-  )
+  page_flags <- .flora_review_flags
   if (!is.list(flags) || !all(names(flags) %in% page_flags)) {
     stop("flags must be a named list of page review flags")
   }
@@ -403,6 +405,7 @@ flora_review_update <- function(
   ) {
     stop("Batch updates require batch_id")
   }
+  flora_review_check(id, state)
   readr::write_csv(state$pages, paths$manifest, na = "")
   readr::write_csv(state$batches, paths$batches, na = "")
   flora_review_next(id)
@@ -424,14 +427,7 @@ flora_review_status <- function(id) {
     pages_total = nrow(state$pages),
     pages_fully_checked = sum(
       vapply(
-        state$pages[c(
-          "printed_page_verified",
-          "transcription_checked",
-          "headings_checked",
-          "sections_checked",
-          "clauses_checked",
-          "vouchers_checked"
-        )],
+        state$pages[.flora_review_flags],
         identity,
         logical(nrow(state$pages))
       ) |>
@@ -505,14 +501,7 @@ flora_review_handoff <- function(id) {
     )
   } else {
     pages <- task$pages
-    flags <- c(
-      "printed_page_verified",
-      "transcription_checked",
-      "headings_checked",
-      "sections_checked",
-      "clauses_checked",
-      "vouchers_checked"
-    )
+    flags <- .flora_review_flags
     pending <- flags[!vapply(pages[flags], all, logical(1))]
     lines <- c(
       paste0("# ", id, " review handoff"),
