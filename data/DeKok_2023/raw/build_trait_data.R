@@ -1271,46 +1271,6 @@ later_unmapped <- later |>
 # Flowering and fruiting months from "Collected in flower from March to July
 # and fruit from July to April" (months of the collections, as printed;
 # Kiew_2015 precedent). "Fruiting all year round" is every month.
-months <- c(
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December"
-)
-month_re <- paste(months, collapse = "|")
-calendar <- function(x) {
-  if (str_detect(x, "all (the )?year( round)?|throughout the year")) {
-    return(strrep("y", 12))
-  }
-  x <- str_replace_all(x, "between (\\w+) and", "between \\1 to")
-  tok <- str_extract_all(x, paste0(month_re, "|–|\\bto\\b"))[[1]]
-  on <- rep(FALSE, 12)
-  last <- NA
-  joining <- FALSE
-  for (t in tok) {
-    if (t %in% months) {
-      m <- match(t, months)
-      if (joining && !is.na(last)) {
-        span <- if (m >= last) last:m else c(last:12, 1:m)
-        on[span] <- TRUE
-      }
-      on[m] <- TRUE
-      last <- m
-      joining <- FALSE
-    } else {
-      joining <- TRUE
-    }
-  }
-  if (!any(on)) NA_character_ else paste(if_else(on, "y", "n"), collapse = "")
-}
 pheno <- later |>
   filter(
     section == "Ecology",
@@ -1329,7 +1289,7 @@ pheno <- later |>
   ) |>
   pivot_longer(c(flower, fruit), names_to = "what", values_to = "part") |>
   filter(!is.na(part)) |>
-  mutate(value = map_chr(part, calendar)) |>
+  mutate(value = map_chr(part, flora_calendar)) |>
   filter(!is.na(value))
 pheno_rows <- pheno |>
   transmute(

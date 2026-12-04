@@ -110,7 +110,6 @@ hedged <- \(x) {
   str_detect(x, paste0(flora_hedge_re, "|more-or-less|more or less"))
 }
 qualifier <- \(x) str_match(x, flora_qual_re)[, 2]
-negative <- \(x) str_detect(x, "\\b(without|not|absent|lacking|no|non|none)\\b")
 hair_re <- paste0(
   "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsute|pilose|",
   "villous|villose|sericeous|velutinous|velvety|woolly|puberul|setose|",
@@ -415,8 +414,8 @@ score_chunk <- function(cl) {
       # "either with small buttresses or with stilt-roots" (Campnosperma)
       # varies between species: not scored
       if (!str_detect(lx, "\\bor\\b")) {
-        # "without buttresses": stem_base_form has no absent level
-        if (str_detect(lx, "buttress") && !str_detect(lx, "without buttress")) {
+        # "without buttresses": flora_cat_rows() skips negated terms
+        if (str_detect(lx, "buttress")) {
           add(cat_rows("stem_base_form", lx))
         }
         if (str_detect(lx, "stilt[- ]?root")) {
@@ -534,11 +533,9 @@ score_chunk <- function(cl) {
       }
     },
     base = if (!dried && !str_detect(lx, "petiole|gland")) {
-      # "without auricles", "not auricled": negated shapes are not scored
-      lb <- str_remove(lx, "(^|\\s*,?\\s*(and )?)\\b(not|without)\\b.*$")
-      if (nzchar(lb)) {
-        add(mut(cat_rows("leaf_base_shape", lb, em = lem), trait_value_raw = x))
-      }
+      # "without auricles", "not auricled": flora_cat_rows() skips negated
+      # shapes
+      add(mut(cat_rows("leaf_base_shape", lx, em = lem), trait_value_raw = x))
     },
     margin = if (!dried) add(cat_rows("leaf_margin", lx, em = lem)),
     apex = if (!dried) add(cat_rows("leaf_apex_shape", lx, em = lem)),

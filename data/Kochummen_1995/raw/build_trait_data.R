@@ -236,39 +236,6 @@ piece_char <- function(org, p) {
   )
 }
 
-# ---- month calendars ------------------------------------------------------------
-
-months <- c(
-  January = 1,
-  February = 2,
-  March = 3,
-  April = 4,
-  May = 5,
-  June = 6,
-  July = 7,
-  August = 8,
-  September = 9,
-  October = 10,
-  November = 11,
-  December = 12
-)
-mon_re <- paste(names(months), collapse = "|")
-calendar <- function(s) {
-  y <- rep("n", 12)
-  pairs <- str_match_all(
-    s,
-    paste0("(", mon_re, ")\\s?(?:–|to)\\s?(", mon_re, ")")
-  )[[1]]
-  for (i in seq_len(nrow(pairs))) {
-    a <- months[[pairs[i, 2]]]
-    b <- months[[pairs[i, 3]]]
-    y[if (a <= b) a:b else c(a:12, 1:b)] <- "y"
-  }
-  single <- str_extract_all(s, mon_re)[[1]]
-  y[months[single]] <- "y"
-  if (all(y == "n")) NA_character_ else paste(y, collapse = "")
-}
-
 # ---- clause parser ------------------------------------------------------------------
 
 parse_description <- function(par_row) {
@@ -1162,7 +1129,7 @@ pheno <- map_dfr(seq_len(nrow(eco)), \(i) {
   fr <- str_match(s, "((?:[Ff]ruit(?:s|ing))[^.]*)")[, 2]
   out <- list()
   for (k in list(c("flowering_time", fl), c("fruiting_time", fr))) {
-    cal <- if (is.na(k[2])) NA_character_ else calendar(k[2])
+    cal <- if (is.na(k[2])) NA_character_ else flora_calendar(k[2])
     if (!is.na(cal)) {
       pos <- str_locate(e$text, fixed(str_sub(k[2], 1, 12)))[1, 1]
       pg <- flora_page_at(e, coalesce(pos, 1L))

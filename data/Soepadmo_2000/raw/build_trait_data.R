@@ -763,51 +763,7 @@ later <- paras |>
   mutate(sentence = str_squish(sentence)) |>
   filter(sentence != "")
 
-months <- c(
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December"
-)
-month_re <- paste(months, collapse = "|")
-calendar <- function(x) {
-  if (str_detect(x, "throughout the year|the whole year round|all year")) {
-    return(strrep("y", 12))
-  }
-  # "between September and February" is a range
-  x <- str_replace_all(
-    x,
-    paste0("between (", month_re, ") and (", month_re, ")"),
-    "\\1–\\2"
-  )
-  tok <- str_extract_all(x, paste0(month_re, "|–|-|\\bto\\b|,|\\band\\b"))[[1]]
-  on <- rep(FALSE, 12)
-  last <- NA
-  joining <- FALSE
-  for (t in tok) {
-    if (t %in% months) {
-      m <- match(t, months)
-      if (joining && !is.na(last)) {
-        span <- if (m >= last) last:m else c(last:12, 1:m)
-        on[span] <- TRUE
-      }
-      on[m] <- TRUE
-      last <- m
-      joining <- FALSE
-    } else {
-      joining <- t %in% c("–", "-", "to")
-    }
-  }
-  if (!any(on)) NA_character_ else paste(if_else(on, "y", "n"), collapse = "")
-}
+month_re <- paste(month.name, collapse = "|")
 pheno_part <- function(s, what) {
   re <- if (what == "flower") {
     "(?i)\\bflower(ing|s|ed)?( and fruiting)?\\b(?:(?!fruit)[^;.])*"
@@ -827,7 +783,7 @@ pheno <- later |>
     !is.na(part),
     str_detect(part, paste0(month_re, "|throughout the year|whole year round"))
   ) |>
-  mutate(value = map_chr(part, calendar))
+  mutate(value = map_chr(part, flora_calendar))
 pheno_rows <- bind_rows(
   pheno |>
     transmute(

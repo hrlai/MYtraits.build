@@ -182,7 +182,13 @@ respect to `data/`, apart from `flora_make_data()`, which writes
 - **Score only what the text states.** No pollinator, dispersal or
   `inferred` typical values from morphology. Negative phrases ("without
   stipules") are not scored when the trait has no `absent` level; list them as
-  unmapped. Watch negation and contrast in any clause ("not", "never",
+  unmapped. `flora_cat_rows()` enforces this: a term after "without", "not",
+  "no", "non", "never", "lacking", "neither" or "nor" in its chunk is not
+  scored, up to a "but" ("not cuneate but rounded" scores rounded). Levels
+  matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable. Do
+  not write a local guard for this; pass `negation_re = NULL` only where the
+  dictionary scores the negation itself. Watch negation and contrast in any
+  clause ("not", "never",
   "rather than", "unlike"): "insect-pollinated rather than self-pollinating"
   scores insect, not self.
 - **Regions.** The FPM guide makes a species description Peninsular Malaysian;
@@ -510,6 +516,9 @@ had 60 species-level headings, and contained infraspecific headings.
   as ";" (Ashton_2004: 7,121 of them; without it no piece splits on ";");
   pass `soft_hyphen = "-"` for these four only. In other PDFs U+00AD is an
   invisible break point ("out-side", Coode_2018) and must not become "-".
+- Anacardiaceae (TFSS vol. 2) prints a private-use U+F020 after many "x"
+  signs in sizes. `flora_read_pdf_lines()` reads it as a space
+  (Kochummen_1996).
 - A description interrupted by a figure page or a page turn after a sentence
   end restarts with an organ word ("Twigs ...", "Leaves ...") and is
   labelled "Unlabelled note". Relabel it Description when it follows one,
@@ -532,8 +541,9 @@ had 60 species-level headings, and contained infraspecific headings.
   it rather than writing another (Hou_2000, Beentje_2023).
 - `flora_calendar()` in `flora_parse.R` reads the months of one flowering
   or fruiting clause as a 12-character `y`/`n` calendar ("throughout the
-  year" gives every month; a clause with no month gives `NA`). Use it
-  rather than a local copy (Kochummen_1996; older datasets keep theirs).
+  year" or "year round" gives every month; "between March and May" is a
+  span; a clause with no month gives `NA`). Every scripted parser uses it; add
+  new wording to it with a test, not to a local copy.
 - Treat figure and map captions as non-treatment text unless they supply a
   separately transcribed voucher. With `flora_read_pdf_lines()`, configure
   `caption_re`, `side_caption_re` and `side_indent`, and inspect dropped lines;
