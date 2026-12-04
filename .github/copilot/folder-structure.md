@@ -17,7 +17,8 @@
   `.claude/settings.json` wires them into Claude Code
 - `.github/scripts/` — R scripts run by CI workflows
 - `.github/workflows/` — PR checks (`check-pr.yml`), dependency bump
-  (`bump-deps.yml`) and agent workflows
+  (`bump-deps.yml`), monthly upstream trait report re-render
+  (`rerender-upstream-traits.yml`) and agent workflows
 - `.github/dependabot.yml` — monthly version bumps for GitHub Actions
 - `.pre-commit-config.yaml`, `air.toml`, `jarl.toml`, `.rumdl.toml` —
   pre-commit hooks, formatter and linter settings

@@ -313,8 +313,10 @@ rules by hand.
 
 Run the same steps locally before opening a PR when a change touches them.
 Other workflows: `copilot-setup-steps.yml` prepares the Copilot cloud agent,
-`claude.yml` runs Claude Code on `@claude` mentions, and `bump-deps.yml` bumps
-dependencies (see [Environment](#environment)). There is no test framework
+`claude.yml` runs Claude Code on `@claude` mentions, `bump-deps.yml` bumps
+dependencies (see [Environment](#environment)), and
+`rerender-upstream-traits.yml` re-renders the upstream trait report monthly
+and opens a PR (see [inst/](#inst)). There is no test framework
 beyond these; prefer local validation close to the transformation or build
 step, and preserve `traits.build` schema expectations.
 
