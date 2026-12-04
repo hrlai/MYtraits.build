@@ -28,9 +28,16 @@ aligned <- lapply(dataset_ids, function(id) {
 }) |>
   dplyr::bind_rows()
 
-# Names to review by hand: fuzzy matches and names with no match
+# Names to review by hand: fuzzy matches, names with no match, and species
+# matched only to their genus or family (the epithet may be misspelt)
 aligned |>
-  dplyr::filter(is.na(.data$replace) | .data$chars_changed > 0) |>
+  dplyr::filter(
+    is.na(.data$replace) |
+      .data$chars_changed > 0 |
+      (.data$taxonomic_resolution %in%
+        c("genus", "family") &
+        stringr::str_detect(.data$find, " "))
+  ) |>
   readr::write_csv(review_path, na = "")
 message("Review ", review_path, " and fix entries in data/*/metadata.yml.")
 

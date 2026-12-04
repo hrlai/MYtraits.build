@@ -28,6 +28,8 @@ build_mytraits_reference <- function(
   reference <- reference |>
     dplyr::mutate(taxonomic_dataset = "WCVP")
 
+  # inst/taxonomy/ is git-ignored, so a fresh checkout lacks it
+  dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)
   arrow::write_parquet(reference, output_path)
   message(
     "Wrote ",
