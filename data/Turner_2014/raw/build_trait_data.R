@@ -71,9 +71,7 @@ rng <- paste0(
 unit_re <- "(mm|cm|m)\\b"
 cnt <- "(?:\\(\\d+–\\)\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 
-grab <- function(x, keyword) {
-  str_extract(x, paste0(rng, "\\s?", unit_re, "\\s?", keyword))
-}
+grab <- \(x, keyword) flora_grab(x, keyword, rng)
 # "a × b unit" and "a unit × b unit" (outer petals "2–3 cm × 5–10 mm"); the
 # first part keeps its own unit, which flora_parse_range() reads first
 grab_dims <- function(x) {
