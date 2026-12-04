@@ -75,11 +75,11 @@ leaf apex,description,23,Gymnacranthera bancana,(-acuminate),138
 male flower androecium,description,23,Endocomia,androecium with androphore narrow,131
 apex,description,22,Horsfieldia,apex not pointed,145
 midrib,description,22,Gymnacranthera bancana,midrib above flat,138
-bole,description,21,Gymnacranthera bancana,bole without buttresses,138
 bracts,indumentum,21,Gymnacranthera bancana,pubescent,138
 bracts,shape,21,Gymnacranthera bancana,bracts triangular,138
 pedicel,description,21,Horsfieldia brachiata,articulated,151
 female inflorescences,size,20,Gymnacranthera farquhariana,2 cm wide,140
+bole,description,19,Gymnacranthera bancana,bole without buttresses,138
 male flower apex,description,19,Myristica,the apex often a sterile,234
 base,description,18,Endocomia canarioides,finely granulate,133
 inflorescences,count,18,Knema,a sessile or 5(--10) mm-long pedunculate,184
@@ -121,7 +121,6 @@ male flower lobes,count,8,Endocomia canarioides,0.2(--0.3) mm thick,133
 male flower synandrium,shape,8,Endocomia,globose or short-ellipsoid,132
 stalk,count,8,Horsfieldia crassifolia,stalk 2--5(--7) mm long,154
 female flower pedicel,description,7,Horsfieldia flocculosa,pedicel stoutish,156
-habit,description,7,Myristicaceae,branching whorled and plagiotropic,127
 male flower,description,7,Horsfieldia,reniform,145
 male flower androecium,count,7,Horsfieldia flocculosa,1.2--1.5(--2) mm long,156
 male flower androphore,count,7,Horsfieldia crassifolia,androphore 0.2(--0.3) mm long,154
@@ -135,6 +134,7 @@ endosperm,description,6,Myristicaceae,endosperm hard,127
 female flower bracteole,persistence,6,Knema communis,more-or-less caducous,192
 female flower lobes,description,6,Endocomia,lobes narrow,132
 flowers,description,6,Myristicaceae,Flowers small,127
+habit,description,6,Myristicaceae,branching whorled and plagiotropic,127
 infructescences,size,6,Endocomia,to 30 cm long,132
 intercostal veins,size,6,Horsfieldia flocculosa,hairs 1.5--2 mm long,156
 leaf apex,colour,6,Gymnacranthera farquhariana,olivaceous or brown,140
