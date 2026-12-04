@@ -39,9 +39,10 @@ td <- tribble(
   )
 write_csv(td, file.path(root, "data", id, "raw", "trait_data.csv"), na = "")
 withr::with_dir(root, {
-  qa <- capture.output(
-    out <- flora_qa(id, traits = traits, unit_conversions = unit_conversions)
-  )
+  # flora_qa() prints every table; keep the test output short
+  sink(nullfile())
+  out <- flora_qa(id, traits = traits, unit_conversions = unit_conversions)
+  sink()
   dd <- flora_make_data(id, traits = traits)
   written <- read_csv(
     file.path("data", id, "data.csv"),
@@ -53,7 +54,7 @@ unlink(root, recursive = TRUE)
 stopifnot(
   identical(out$min_gt_max$taxon_name, "A a"),
   nrow(written) == 6,
-  all(!is.na(written$trait)),
+  !anyNA(written$trait),
   identical(
     written$value,
     c("2", "15", "5", "1", "oblong", "nnynnnnnnnnn")
