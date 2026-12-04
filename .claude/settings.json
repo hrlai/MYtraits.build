@@ -6,6 +6,10 @@
           {
             "type": "command",
             "command": "[ \"$(locale charmap 2>/dev/null)\" = UTF-8 ] || [ -z \"$CLAUDE_ENV_FILE\" ] || echo 'export LANG=C.UTF-8 LC_ALL=C.UTF-8' >> \"$CLAUDE_ENV_FILE\""
+          },
+          {
+            "type": "command",
+            "command": "command -v uvr >/dev/null 2>&1 || echo 'WARNING: uvr is not on PATH, so the Claude Code hooks in .claude/settings.json are off: nothing guards generated files, staging, commits to main or PRs behind origin/main. Follow those rules by hand, or install uvr with bash .github/agent-setup.sh.'"
           }
         ]
       }

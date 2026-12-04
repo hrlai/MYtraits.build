@@ -18,7 +18,11 @@ if [ -n "${GITHUB_ENV:-}" ]; then
 fi
 
 # uvr CLI, linked onto the default PATH so later agent shells find it.
-curl -fsSL https://raw.githubusercontent.com/nbafrank/uvr/main/install.sh | UVR_VERSION=v0.4.8 sh
+# The installer is taken from the same tag as the binary. bump-deps.yml moves
+# UVR_VERSION to the latest release; keep it on one line of its own.
+UVR_VERSION=v0.4.8
+curl -fsSL "https://raw.githubusercontent.com/nbafrank/uvr/${UVR_VERSION}/install.sh" |
+  UVR_VERSION="$UVR_VERSION" sh
 $SUDO ln -sf "$HOME/.local/bin/uvr" /usr/local/bin/uvr
 
 uvr r install "$(cat .r-version)"
