@@ -53,18 +53,33 @@ flora_rebuild <- function(
   )
   on.exit(parallel::stopCluster(cl))
   rscript <- file.path(R.home("bin"), "Rscript")
-  status <- parallel::parLapplyLB(cl, ids, \(id) {
-    system2(
-      rscript,
-      file.path("data", id, "raw", "build_trait_data.R"),
-      stdout = FALSE,
-      stderr = FALSE
-    )
-  })
+  logs <- set_names(tempfile(fileext = rep(".log", length(ids))), ids)
+  status <- parallel::clusterMap(
+    cl,
+    \(id, log) {
+      system2(
+        rscript,
+        file.path("data", id, "raw", "build_trait_data.R"),
+        # Rscript prints some fatal errors on stdout
+        stdout = log,
+        stderr = log
+      )
+    },
+    ids,
+    logs,
+    .scheduling = "dynamic"
+  )
   traits <- yaml::read_yaml("config/traits.yml")$traits$elements
   map2(ids, status, \(id, status) {
     msg <- if (status != 0) {
-      paste("build_trait_data.R exited with status", status)
+      err <- if (file.exists(logs[[id]])) read_lines(logs[[id]]) else ""
+      paste(
+        c(
+          paste("build_trait_data.R exited with status", status),
+          tail(err, 5)
+        ),
+        collapse = "\n"
+      )
     } else {
       tryCatch(
         {

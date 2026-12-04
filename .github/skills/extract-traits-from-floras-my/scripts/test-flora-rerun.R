@@ -9,3 +9,5 @@ stopifnot(nrow(flora_unmapped_find("zzzz-no-match", "Jones_1995")) == 0)
 # a build that cannot run is reported, not fatal
 bad <- suppressMessages(flora_rebuild("No_such_dataset"))
 stopifnot(nrow(bad) == 1, bad$result != "ok")
+# with the script's error message
+stopifnot(str_detect(bad$result, "No_such_dataset"))
