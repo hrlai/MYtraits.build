@@ -164,3 +164,26 @@ write_taxonomic_updates <- function(updates, dataset_id, path_data = "data") {
   writeLines(enc2utf8(lines), path, useBytes = TRUE)
   invisible(path)
 }
+
+#' Count the taxa with no family, per dataset.
+#'
+#' Every aligned name gets a family, including `Family sp. [...]` names (see
+#' `inst/notes/taxonomy/README.md`), so a taxon with no `family` in a built
+#' database has not been aligned yet. Used by `check-pr.yml` and
+#' `align-taxonomy.yml`.
+#'
+#' @param database A compiled MYtraits database, e.g.
+#'   `readRDS("export/data/curr/MYtraits.rds")`.
+#'
+#' @return A tibble with `dataset_id` and `n` (taxa with no family), one row
+#'   per dataset that has any.
+unaligned_datasets <- function(database) {
+  database$traits |>
+    dplyr::distinct(.data$dataset_id, .data$taxon_name) |>
+    dplyr::left_join(
+      dplyr::select(database$taxa, dplyr::all_of(c("taxon_name", "family"))),
+      by = "taxon_name"
+    ) |>
+    dplyr::filter(is.na(.data$family)) |>
+    dplyr::count(.data$dataset_id)
+}

@@ -323,14 +323,17 @@ rules by hand.
    `inst/notes/upstream_traits/`. Flora dataset PRs do not touch that folder;
    the report is regenerated after each wave of datasets;
 4. `uvr run build.R`. The database stays on the runner: it is never
-   committed or uploaded.
+   committed or uploaded. Taxa with no `family` (names not aligned yet) are
+   counted per dataset in the job summary, as a warning.
 
 Run the same steps locally before opening a PR when a change touches them.
 Other workflows: `copilot-setup-steps.yml` prepares the Copilot cloud agent,
 `claude.yml` runs Claude Code on `@claude` mentions, `bump-deps.yml` bumps
 dependencies (see [Environment](#environment)), and
 `rerender-upstream-traits.yml` re-renders the upstream trait report monthly
-and opens a PR (see [inst/](#inst)). There is no test framework
+and opens a PR (see [inst/](#inst)), and `align-taxonomy.yml` aligns
+unaligned taxon names after merge, or rebuilds the taxon list by hand (see
+`inst/notes/taxonomy/README.md`). There is no test framework
 beyond these; prefer local validation close to the transformation or build
 step, and preserve `traits.build` schema expectations.
 
