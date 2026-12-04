@@ -1221,46 +1221,7 @@ later <- paras |>
 
 # Phenology: months only where the text names them. "A to B" and "A–B" are
 # inclusive ranges and may wrap past December.
-months <- c(
-  "January",
-  "February",
-  "March",
-  "April",
-  "May",
-  "June",
-  "July",
-  "August",
-  "September",
-  "October",
-  "November",
-  "December"
-)
-month_re <- paste(months, collapse = "|")
-calendar <- function(x) {
-  if (str_detect(x, "throughout the year|all year")) {
-    return(strrep("y", 12))
-  }
-  # this edition also prints month ranges with a hyphen ("January-August")
-  tok <- str_extract_all(x, paste0(month_re, "|–|-|\\bto\\b|,|\\band\\b"))[[1]]
-  on <- rep(FALSE, 12)
-  last <- NA
-  joining <- FALSE
-  for (t in tok) {
-    if (t %in% months) {
-      m <- match(t, months)
-      if (joining && !is.na(last)) {
-        span <- if (m >= last) last:m else c(last:12, 1:m)
-        on[span] <- TRUE
-      }
-      on[m] <- TRUE
-      last <- m
-      joining <- FALSE
-    } else {
-      joining <- t %in% c("–", "-", "to")
-    }
-  }
-  if (!any(on)) NA_character_ else paste(if_else(on, "y", "n"), collapse = "")
-}
+month_re <- paste(month.name, collapse = "|")
 pheno_part <- function(s, what) {
   re <- if (what == "flower") {
     # stop before a following "fruiting" clause ("..., fruiting May–September")
@@ -1281,7 +1242,7 @@ pheno <- later |>
     !is.na(part),
     str_detect(part, paste0(month_re, "|throughout the year"))
   ) |>
-  mutate(value = map_chr(part, calendar))
+  mutate(value = map_chr(part, flora_calendar))
 pheno_rows <- bind_rows(
   pheno |>
     transmute(
