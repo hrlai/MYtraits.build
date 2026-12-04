@@ -1,0 +1,100 @@
+name: Re-render upstream trait report
+
+# Renders inst/notes/upstream_traits/requests.qmd on main and opens a PR with
+# the regenerated report when anything but the date line changes. While that
+# PR is open, later runs leave it alone: its branch may hold hand edits to
+# decisions.csv. Flora dataset PRs no longer commit the report (check-pr.yml checks
+# it only on PRs that touch the folder), so this keeps main from lagging.
+#
+# The PR body carries the render log: the counts and the stub rows to paste
+# into decisions.csv. Fill them in on the PR branch and render again before
+# merging (see inst/notes/upstream_traits/README.md, "Update cycle").
+#
+# Runs monthly on the 8th, away from bump-deps.yml (1st and 15th), or from the
+# Actions tab with "Run workflow". Needs Settings > Actions > General > "Allow
+# GitHub Actions to create and approve pull requests". PRs opened with
+# GITHUB_TOKEN do not trigger check-pr.yml; push a commit to the branch to run
+# it.
+on:
+  schedule:
+    - cron: "41 4 8 * *"
+  workflow_dispatch:
+
+concurrency:
+  group: rerender-upstream-traits
+
+jobs:
+  rerender:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      BRANCH: upstream-traits/rerender
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+      - name: Cache R and packages
+        uses: actions/cache@v6
+        with:
+          # ~/.uvr only: with .uvr/library restored, uvr sync skips its check for
+          # system libraries (apt), and packages then fail to load.
+          path: ~/.uvr
+          # agent-setup.sh pins the uvr version: a new uvr starts a new cache.
+          key: uvr-${{ runner.os }}-${{ hashFiles('.r-version', 'uvr.lock', '.github/agent-setup.sh') }}
+      - name: Install R, uvr and packages
+        run: bash .github/agent-setup.sh
+      - name: Render the report
+        id: render
+        run: |
+          set -o pipefail
+          quarto render inst/notes/upstream_traits/requests.qmd 2>&1 |
+            tee "$RUNNER_TEMP/render.log"
+          # The report stamps today's date; ignore that line.
+          if git diff --quiet -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/; then
+            echo "Report unchanged; nothing to do."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open PR
+        if: steps.render.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            echo "A re-render PR from $BRANCH is open; merge or close it first."
+            exit 0
+          fi
+          {
+            echo "Automated re-render of the upstream trait report (\`quarto render inst/notes/upstream_traits/requests.qmd\`) with the datasets merged since the last render."
+            echo
+            echo "Before merging: paste the stub rows from the log into \`decisions.csv\`, fill them in, render again and push. See \`inst/notes/upstream_traits/README.md\`, \"Update cycle\"."
+            echo
+            echo "## Changed files"
+            echo
+            echo '```text'
+            git diff --stat -- inst/notes/upstream_traits/
+            echo '```'
+            echo
+            echo "<details><summary>Render log (last 150 lines)</summary>"
+            echo
+            echo '```text'
+            # Strip the ANSI colours cli writes even to a pipe.
+            tail -n 150 "$RUNNER_TEMP/render.log" | sed 's/\x1b\[[0-9;]*m//g'
+            echo '```'
+            echo
+            echo "</details>"
+          } > "$RUNNER_TEMP/body.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add inst/notes/upstream_traits/requests.md \
+            inst/notes/upstream_traits/requests.csv \
+            inst/notes/upstream_traits/unmapped_pooled.csv
+          git commit -m "Upstream traits: re-render the report"
+          # Only a merged or closed PR's branch is replaced.
+          git push --force origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Upstream traits: re-render the report" \
+            --body-file "$RUNNER_TEMP/body.md"

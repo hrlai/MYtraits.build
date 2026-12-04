@@ -50,9 +50,18 @@ jobs:
         run: |
           uvr run .github/scripts/setup_pipeline.R
           git diff --exit-code -- build.R remake.yml
+      - name: Upstream trait report renders
+        run: quarto render inst/notes/upstream_traits/requests.qmd
       - name: Upstream trait report up to date
+        # Only for PRs that edit the report folder. Flora dataset PRs leave it
+        # alone, as parallel branches conflict on the generated files; it is
+        # regenerated after each wave of datasets (see its README.md).
+        if: github.event_name == 'pull_request'
         run: |
-          quarto render inst/notes/upstream_traits/requests.qmd
+          if git diff --quiet origin/${{ github.base_ref }}...HEAD -- inst/notes/upstream_traits/; then
+            echo "PR does not touch inst/notes/upstream_traits/; skipping."
+            exit 0
+          fi
           # The report stamps today's date; ignore that line.
           git diff --exit-code -I '^\*\*Updated [0-9-]*\.\*\*' -- inst/notes/upstream_traits/
       - name: Build database

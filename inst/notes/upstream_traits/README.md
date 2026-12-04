@@ -67,7 +67,15 @@ section. Once any row has `status = sent`, unsent requests are marked
 
 Run this after each wave of new flora datasets has merged, on a branch from
 `origin/main`. Do not run it on a family branch: parallel branches would
-conflict on the generated files.
+conflict on the generated files. CI renders the report on every PR but
+checks that it is up to date only when the PR touches this folder, so the
+copy on `main` lags behind new datasets until the next wave.
+
+`.github/workflows/rerender-upstream-traits.yml` does step 1 on the 8th of
+each month, or on demand from the Actions tab ("Run workflow"). When the
+report changed, it opens a PR from `upstream-traits/rerender` with the
+render log in the body. Do steps 2 and 3 on that branch, push, and merge.
+While the PR is open, later runs skip.
 
 1. Render `requests.qmd`.
 2. Paste the stub rows from the render log into `decisions.csv` and fill
