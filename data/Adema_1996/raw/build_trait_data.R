@@ -918,7 +918,7 @@ score_chunk <- function(
       # colour of the seed itself, not of its sarcotesta or arillode
       own <- str_remove(lx, "\\b(with|covered|enclosed|partly|completely)\\b.*")
       add(cat_rows("seed_colour", own))
-      if (!negative(lx)) add(cat_rows("dispersal_appendage", lx))
+      add(cat_rows("dispersal_appendage", lx))
     }
   )
   out <- bind_rows(acc$rows())
