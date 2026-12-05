@@ -927,7 +927,7 @@ Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,leaf_arrangement,x
 Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.151",31,151,,
 Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic-oblong to oblong,elliptic oblong,elliptical oblong,mode,,"Description, p.151",31,151,,
 Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree 10--35 m tall,tree,tree,mode,,"Description, p.151",31,151,,
-Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,stem_base_form,x,seldom with buttresses to 50 cm high,buttress,buttressed,mode,,"Description, p.151",31,151,,
+Horsfieldia brachiata,species,species,,seldom,Peninsular Malaysia,,,stem_base_form,x,seldom with buttresses to 50 cm high,buttress,buttressed,mode,,"Description, p.151",31,151,,
 Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--35 m tall,10,10,minimum,m,"Description, p.151",31,151,,
 Horsfieldia brachiata,species,species,,,Peninsular Malaysia,,,plant_height,x,Tree 10--35 m tall,35,35,maximum,m,"Description, p.151",31,151,,
 Horsfieldia brachiata,species,species,,usually,Peninsular Malaysia,,,petiole_length,x,petiole 8--13(--20) mm long,8,8,minimum,mm,"Description, p.151",31,151,,

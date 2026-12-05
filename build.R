@@ -197,6 +197,10 @@ Turner_2014_config <- dataset_configure("data/Turner_2014/metadata.yml", definit
 Turner_2014_raw <- dataset_process("data/Turner_2014/data.csv", Turner_2014_config, schema, resource_metadata, unit_conversions)
 Turner_2014 <- dataset_update_taxonomy(Turner_2014_raw, taxon_list)
 
+Wilkie_2011_config <- dataset_configure("data/Wilkie_2011/metadata.yml", definitions)
+Wilkie_2011_raw <- dataset_process("data/Wilkie_2011/data.csv", Wilkie_2011_config, schema, resource_metadata, unit_conversions)
+Wilkie_2011 <- dataset_update_taxonomy(Wilkie_2011_raw, taxon_list)
+
 Wong_2010_config <- dataset_configure("data/Wong_2010/metadata.yml", definitions)
 Wong_2010_raw <- dataset_process("data/Wong_2010/data.csv", Wong_2010_config, schema, resource_metadata, unit_conversions)
 Wong_2010 <- dataset_update_taxonomy(Wong_2010_raw, taxon_list)
@@ -261,6 +265,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Thomas_1995,
   Thomas_1995_2,
   Turner_2014,
+  Wilkie_2011,
   Wong_2010,
   Wright_2024,
   Wright_2024_2,

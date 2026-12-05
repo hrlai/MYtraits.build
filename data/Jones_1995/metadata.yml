@@ -894,6 +894,9 @@ substitutions:
   - trait_name: plant_growth_form
     find: 'trees shrubs woody_climbers'
     replace: 'tree shrub climber_woody'
+  - trait_name: plant_growth_form
+    find: 'herbs'
+    replace: 'herb'
   - trait_name: seed_colour
     find: 'black red'
     replace: 'black red_brown'

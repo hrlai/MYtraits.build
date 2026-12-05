@@ -6,7 +6,7 @@ Moraceae,family,species,,,,,,leaf_arrangement,x,Leaves alternate (distichous or 
 Moraceae,family,species,,,,,,leaf_margin,x,revolute or faintly toothed,toothed,toothed,mode,,"Description, p.181",7,181,,
 Moraceae,family,species,,,,,,leaf_margin_posture,x,margin plane | revolute or faintly toothed,plane revolute,flat revolute,mode,,"Description, p.181",7,181,,
 Moraceae,family,species,,,,,,leaf_phyllotaxis,x,Leaves alternate (distichous or spiral),alternate,alternate,mode,,"Description, p.181",7,181,,
-Moraceae,family,species,,,,,,plant_growth_form,x,Dioecious or monoecious trees | shrubs | climbers,trees shrubs climbers,tree shrub climber,mode,,"Description, p.181",7,181,,
+Moraceae,family,species,,,,,,plant_growth_form,x,Dioecious or monoecious trees | shrubs | climbers | epiphytes or herbs with white or rarely pale yellow-brown latex (except some species of Streblus),trees shrubs climbers herbs,tree shrub climber herb,mode,,"Description, p.181",7,181,,
 Moraceae,family,species,,,,,,plant_growth_substrate,x,stranglers | epiphytes or herbs with white or rarely pale yellow-brown latex (except some species of Streblus),stranglers epiphytes,hemiepiphyte epiphyte,mode,,"Description, p.181",7,181,,
 Moraceae,family,species,,,,,,sex_type,x,Dioecious or monoecious trees,dioecious monoecious,dioecious monoecious,mode,,"Description, p.181",7,181,,
 Moraceae,family,species,,,,,,,,bole (if present) with or without buttresses,,,mode,,"Description, p.181",7,181,UNMAPPED: habit | description,
