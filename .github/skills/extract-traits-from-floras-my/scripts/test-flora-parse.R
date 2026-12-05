@@ -191,6 +191,12 @@ stopifnot(
 )
 # U+037E for ";" is a bad glyph (Ashton_2004, TFSS vol. 5)
 stopifnot(str_detect("leaves; twigs", .flora_bad_glyph_re))
+# a C0 control character for the multiplication sign is a bad glyph
+# (Wilkie_2011, TFSS vol. 7 "5–12 \u0001 2–5 cm"); line breaks and tabs are not
+stopifnot(
+  str_detect("5–12 \u0001 2–5 cm", .flora_bad_glyph_re),
+  !str_detect("leaves\n\ttwigs\r", .flora_bad_glyph_re)
+)
 # "more often" is its own commonness word (Jaman_2020 p. 89)
 stopifnot(str_match("more often c. 45 cm", flora_qual_re)[, 2] == "more often")
 # a full stop with no space ends a sentence (DeWilde_2018 p. 161), but not
