@@ -995,6 +995,9 @@ substitutions:
     find: 'trees shrubs climbers'
     replace: 'tree shrub climber'
   - trait_name: plant_growth_form
+    find: 'trees shrubs climbers herbs'
+    replace: 'tree shrub climber herb'
+  - trait_name: plant_growth_form
     find: 'trees woody_climbers'
     replace: 'tree climber_woody'
   - trait_name: plant_growth_substrate
