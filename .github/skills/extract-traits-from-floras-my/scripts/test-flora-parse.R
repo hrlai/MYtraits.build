@@ -197,6 +197,8 @@ stopifnot(
   str_detect("5–12 \u0001 2–5 cm", .flora_bad_glyph_re),
   !str_detect("leaves\n\ttwigs\r", .flora_bad_glyph_re)
 )
+# "seldom" is a commonness word (Jones_1995 "or seldom herbs")
+stopifnot(str_match("or seldom herbs", flora_qual_re)[, 2] == "seldom")
 # "more often" is its own commonness word (Jaman_2020 p. 89)
 stopifnot(str_match("more often c. 45 cm", flora_qual_re)[, 2] == "more often")
 # a full stop with no space ends a sentence (DeWilde_2018 p. 161), but not

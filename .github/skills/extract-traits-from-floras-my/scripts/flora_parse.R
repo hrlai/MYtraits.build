@@ -168,7 +168,10 @@ flora_qual_words <- c(
   "exceptionally",
   "very rarely",
   "very occasionally",
-  "typically"
+  "typically",
+  # "or seldom herbs" (Jones_1995 family), "seldom with buttresses"
+  # (DeWilde_2018)
+  "seldom"
 )
 flora_qual_re <- paste0("\\b(", paste(flora_qual_words, collapse = "|"), ")\\b")
 flora_hedge_re <- "\\b(probably|perhaps|apparently|possibly|presumably|seemingly)\\b"
