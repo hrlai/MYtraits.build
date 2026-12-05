@@ -81,29 +81,9 @@ cnt <- "(?:\\(\\d+–\\)\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 cnt_end <- "(?=,|$| or\\b|\\s\\(|;)"
 
 # one value or range followed by a unit and a keyword
-grab <- function(x, keyword) {
-  str_extract(x, paste0(rng, "\\s?", unit_re, "\\s?", keyword))
-}
+grab <- \(x, keyword) flora_grab(x, keyword, rng)
 # "a x b (x c) unit"
-grab_dims <- function(x) {
-  m <- str_match(
-    x,
-    paste0(
-      "(",
-      rng,
-      ")\\s?×\\s?(",
-      rng,
-      ")(?:\\s?×\\s?(",
-      rng,
-      "))?\\s?",
-      unit_re
-    )
-  )
-  if (is.na(m[1, 1])) {
-    return(NULL)
-  }
-  list(raw = m[1, 1], parts = discard(m[1, 2:4], is.na), unit = m[1, 5])
-}
+grab_dims <- \(x) flora_grab_dims(x, rng)
 
 lead_num_re <- "^((to|up to|c\\.|usually|mostly|often|sometimes|rarely|about)\\s?)*[\\d(]"
 

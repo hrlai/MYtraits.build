@@ -89,19 +89,8 @@ rng <- paste0(
 unit_re <- "(mm|cm|m)\\b"
 cnt <- "(?:\\(\\d+–\\)\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 
-grab <- function(x, keyword) {
-  str_extract(x, paste0(rng, "\\s?", unit_re, "\\s?", keyword))
-}
-grab_dims <- function(x) {
-  m <- str_match(
-    x,
-    paste0("(", rng, ")\\s?×\\s?(", rng, ")\\s?", unit_re)
-  )
-  if (is.na(m[1, 1])) {
-    return(NULL)
-  }
-  list(raw = m[1, 1], parts = m[1, 2:3], unit = m[1, 4])
-}
+grab <- \(x, keyword) flora_grab(x, keyword, rng)
+grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
 qualifier <- \(x) str_match(x, flora_qual_re)[, 2]

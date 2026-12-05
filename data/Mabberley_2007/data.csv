@@ -4533,6 +4533,7 @@ Toona ciliata,species,species,,usually,Sabah and Sarawak,,leaflet,leaf_base_shap
 Toona ciliata,species,species,,,Sabah and Sarawak,,leaflet,leaf_margin,x,margins entire,entire,entire,mode,,"Description, p.200",190,200,,Mabberley_2007,entire,inferred_from_species
 Toona ciliata,species,species,,,Sabah and Sarawak,,leaflet,leaf_shape,x,lanceolate to ovate-lanceolate,lanceolate ovate,lanceolate ovate,mode,,"Description, p.200",190,200,,Mabberley_2007,lanceolate ovate,inferred_from_species
 Toona ciliata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.200",190,200,,Mabberley_2007,tree,inferred_from_species
+Toona ciliata,species,species,,,Sabah and Sarawak,,,stem_base_form,x,with or without buttresses,buttress,buttressed,mode,,"Description, p.200",190,200,Source says 'with or without': present in some plants only.,Mabberley_2007,buttress,inferred_from_species
 Toona ciliata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.200",190,200,,Mabberley_2007,35,inferred_from_species
 Toona ciliata,species,species,,usually,Sabah and Sarawak,,compound leaf,leaf_length,x,(15--)26--35(--69) cm long,26,26,minimum,cm,"Description, p.200",190,200,,Mabberley_2007,26,inferred_from_species
 Toona ciliata,species,species,,usually,Sabah and Sarawak,,compound leaf,leaf_length,x,(15--)26--35(--69) cm long,35,35,maximum,cm,"Description, p.200",190,200,,Mabberley_2007,35,inferred_from_species
@@ -4589,6 +4590,7 @@ Toona sureni,species,species,genus,,Sabah and Sarawak,,,fruit_type,x,fruit a woo
 Toona sureni,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark grey-brown | grey | light- or dark-brown,grey brown,grey brown,mode,,"Description, p.202",192,202,,Mabberley_2007,grey brown,inferred_from_species
 Toona sureni,species,species,,usually,Sabah and Sarawak,,,bark_texture,x,usually vertically fissured and flaking,fissured flaking,furrowed flaky,mode,,"Description, p.202",192,202,,Mabberley_2007,fissured flaking,inferred_from_species
 Toona sureni,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.202",192,202,,Mabberley_2007,tree,inferred_from_species
+Toona sureni,species,species,,,Sabah and Sarawak,,,stem_base_form,x,with or without buttresses,buttress,buttressed,mode,,"Description, p.202",192,202,Source says 'with or without': present in some plants only.,Mabberley_2007,buttress,inferred_from_species
 Toona sureni,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.202",192,202,,Mabberley_2007,40,inferred_from_species
 Toona sureni,species,species,,,Sabah and Sarawak,,,dispersal_appendage,x,seeds winged at both ends | wings unequal with broadly obtuse apices,winged wings,wings,mode,,"Description, p.203",193,203,,Mabberley_2007,winged wings,inferred_from_species
 Toona sureni,species,species,,,Sabah and Sarawak,,flower,flower_colour,x,petals white or creamy-white,white creamy,white_cream,mode,,"Description, p.203",193,203,,Mabberley_2007,white creamy,inferred_from_species
@@ -4636,7 +4638,7 @@ Vavaea amicorum,species,species,genus,,Sabah and Sarawak,,,fruit_type,x,fruit a 
 Vavaea amicorum,species,species,genus,,Sabah and Sarawak,,,leaf_compoundness,x,simple,simple,simple,mode,,"Genus description, p.204",194,204,Copied from the Vavaea description.,Mabberley_2007,simple,inferred_from_genus
 Vavaea amicorum,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark brown,brown,brown,mode,,"Description, p.206",196,206,,Mabberley_2007,brown,inferred_from_species
 Vavaea amicorum,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.206",196,206,,Mabberley_2007,smooth,inferred_from_species
-Vavaea amicorum,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex obtuse,obtuse,obtuse,mode,,"Description, p.206",196,206,,Mabberley_2007,obtuse,inferred_from_species
+Vavaea amicorum,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex obtuse | with or without an acute to obtuse acumen,obtuse acute acumen,obtuse acute acuminate,mode,,"Description, p.206",196,206,Source says 'with or without': present in some plants only.,Mabberley_2007,obtuse acute acumen,inferred_from_species
 Vavaea amicorum,species,species,,rarely,Sabah and Sarawak,,,leaf_base_shape,x,rarely truncate,truncate,truncate,mode,,"Description, p.206",196,206,,Mabberley_2007,truncate,inferred_from_species
 Vavaea amicorum,species,species,,usually,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate to attenuate,cuneate attenuate,cuneate attenuate,mode,,"Description, p.206",196,206,,Mabberley_2007,cuneate attenuate,inferred_from_species
 Vavaea amicorum,species,species,,rarely,Sabah and Sarawak,,,leaf_shape,x,rarely orbicular,orbicular,orbicular,mode,,"Description, p.206",196,206,,Mabberley_2007,orbicular,inferred_from_species

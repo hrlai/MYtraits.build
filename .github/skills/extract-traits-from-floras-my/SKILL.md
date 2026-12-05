@@ -185,7 +185,9 @@ respect to `data/`, apart from `flora_make_data()`, which writes
   unmapped. `flora_cat_rows()` enforces this: a term after "without", "not",
   "no", "non", "never", "lacking", "neither" or "nor" in its chunk is not
   scored, up to a "but" ("not cuneate but rounded" scores rounded). Levels
-  matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable. Do
+  matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable.
+  "With or without X" (`flora_varies_re`) is not a negation: X is scored and
+  the row noted, since the phrase says X varies (user, 2026-12-05; #243). Do
   not write a local guard for this; pass `negation_re = NULL` only where the
   dictionary scores the negation itself. Watch negation and contrast in any
   clause ("not", "never",
@@ -539,6 +541,9 @@ had 60 species-level headings, and contained infraspecific headings.
   `flora_grab_dims()` is the shared grabber for "a × b" and "a × b × c"
   sizes (the third part is thickness: `fruit_height`, `seed_height`); use
   it rather than writing another (Hou_2000, Beentje_2023).
+  `flora_grab(x, keyword)` takes the first "2–4 cm long" for a keyword. Both
+  take `part`, the dataset's value regex (`rng`), where it reads more ("up
+  to"); every scripted parser uses them (#244).
 - `flora_calendar()` in `flora_parse.R` reads the months of one flowering
   or fruiting clause as a 12-character `y`/`n` calendar ("throughout the
   year" or "year round" gives every month; "between March and May" is a

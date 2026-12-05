@@ -114,9 +114,7 @@ rng <- paste0(
 unit_re <- "(mm|cm|m)\\b"
 cnt <- "(?:\\(\\d+–\\)\\s?)?(?:c\\.\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 
-grab <- function(x, keyword) {
-  str_extract(x, paste0(rng, "\\s?", unit_re, "\\s?", keyword))
-}
+grab <- \(x, keyword) flora_grab(x, keyword, rng)
 # a length printed without "long" ("peduncle 1--1.5 cm")
 grab_len <- function(x) {
   str_extract(
@@ -129,16 +127,7 @@ grab_len <- function(x) {
     )
   )
 }
-grab_dims <- function(x) {
-  m <- str_match(
-    x,
-    paste0("(", rng, ")\\s?×\\s?(", rng, ")\\s?", unit_re)
-  )
-  if (is.na(m[1, 1])) {
-    return(NULL)
-  }
-  list(raw = m[1, 1], parts = m[1, 2:3], unit = m[1, 4])
-}
+grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
 hair_re <- paste0(
