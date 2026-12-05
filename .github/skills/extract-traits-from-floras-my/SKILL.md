@@ -54,6 +54,7 @@ Worked examples, all in this repository:
 | `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
 | `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
+| `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
 Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
@@ -694,7 +695,11 @@ Bespoke checklist (decisions that changed per family):
   scored on the monocarp: size, ripe colour, indumentum, wall thickness and
   seeds per monocarp (`seeds_per_fruit`) with `entity_measured = monocarp`;
   the number of monocarps and the monocarp stipe stay unmapped
-  (provisional, Turner_2014 question 1).
+  (provisional, Turner_2014 question 1). Free follicles from one flower
+  (Sterculia, Scaphium) and the free samaroid carpels of Heritiera are
+  scored the same way, with `entity_measured = follicle` or `fruit carpel`;
+  "samaroid" gives `fruit_type = samara`, and the nut and wing of a samaroid
+  carpel stay unmapped (provisional, Wilkie_2011 question 1).
 - **Unisexual flowers.** Male and female flowers as `entity_measured`;
   staminode lengths are not fertile-stamen lengths (Coode_2018 question 1).
 - **Dimension pairs `L x W`.** First dimension is length (state the assumption
