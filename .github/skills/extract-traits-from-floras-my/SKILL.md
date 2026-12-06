@@ -53,6 +53,7 @@ Worked examples, all in this repository:
 | `data/Turner_2014` | Annonaceae, TFSS vol. 8 | born-digital PDF, scripted clause parser after Ashton_2004, 160 species | monocarp is the fruit; colours on drying not scored; outer and inner petals by `entity_measured`; climbing genera annotated in the key to genera not scored; male and female flower sentences |
 | `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
+| `data/Chai_2002` | Sapotaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Wilkie_2011, 118 species, 2 cultivated species described in keys, 4 varieties | sepal whorls by `entity_measured`; stipule presence and size; pericarp as the fruit surface; latex and seed scar unmapped; incompletely known species kept unscored |
 | `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
 | `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 
@@ -864,7 +865,14 @@ Bespoke checklist (decisions that changed per family):
   the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
   (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
   stomatal crypts" -> `leaf_stomatal_position = encrypted`; "without stomatal
-  crypts" has no level and stays unmapped.
+  crypts" has no level and stays unmapped. Provisional (Chai_2002 questions 1
+  and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
+  `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
+  `leaf_stipule_presence = stipule_absent` and a described stipule ->
+  `stipule_present` (alternatives such as "present or absent" not scored);
+  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
+  `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
+  `inner sepals`, as the petal whorls of Turner_2014.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
   Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
   `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;
