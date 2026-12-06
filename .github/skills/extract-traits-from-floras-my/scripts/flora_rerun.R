@@ -53,25 +53,32 @@ flora_rebuild <- function(
   )
   on.exit(parallel::stopCluster(cl))
   rscript <- file.path(R.home("bin"), "Rscript")
+  scripts <- file.path("data", ids, "raw", "build_trait_data.R")
   logs <- set_names(tempfile(fileext = rep(".log", length(ids))), ids)
   status <- parallel::clusterMap(
     cl,
-    \(id, log) {
+    \(script, log) {
+      # Rscript on Windows exits 5 with no output for a missing script
+      if (!file.exists(script)) {
+        return(NA_integer_)
+      }
       system2(
         rscript,
-        file.path("data", id, "raw", "build_trait_data.R"),
+        script,
         # Rscript prints some fatal errors on stdout
         stdout = log,
         stderr = log
       )
     },
-    ids,
+    scripts,
     logs,
     .scheduling = "dynamic"
   )
   traits <- yaml::read_yaml("config/traits.yml")$traits$elements
-  map2(ids, status, \(id, status) {
-    msg <- if (status != 0) {
+  pmap(list(ids, status, scripts), \(id, status, script) {
+    msg <- if (is.na(status)) {
+      paste(script, "does not exist")
+    } else if (status != 0) {
       err <- if (file.exists(logs[[id]])) read_lines(logs[[id]]) else ""
       paste(
         c(
