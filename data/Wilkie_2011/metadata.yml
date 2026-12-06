@@ -51,7 +51,7 @@ dataset:
     text: an image and its caption), the front matter and the plates, which
     are not treatment text, and bad glyphs on 68 pages: the layer prints
     every multiplication sign as U+0001 (188 times), which the page image of
-    p. 342 confirmed; one row of raw/source_fixes.csv restores it.
+    p. 342 confirmed; flora_read_pdf_lines() reads it as the sign.
     raw/segment_source.R segments the text; keys, running heads and figure
     captions are dropped, except the descriptions of the three varieties of
     Sterculia rubiginosa printed inside the key to varieties.

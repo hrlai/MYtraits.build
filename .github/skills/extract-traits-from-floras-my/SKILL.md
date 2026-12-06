@@ -20,9 +20,12 @@ run; stop partway only when the prompt or the user asks for a pause
   local work. Cloud agent sessions (Claude Code on the web, Copilot) are pinned
   to a harness-assigned branch such as `claude/happy-bardeen-tk22fm`: use it,
   note it in the PR, and do not treat it as an "existing branch" stop.
-- **Do not run `build.R`**, and do not regenerate it with
-  `build_setup_pipeline()`, unless the user asks. Per-dataset checks
-  (`dataset_test()`, `dataset_process()`; step 11) are enough.
+- **Do not run `build.R`** unless the user or the prompt asks (for example
+  an overlap check). Per-dataset checks (`dataset_test()`,
+  `dataset_process()`; step 11) are enough.
+- **Regenerate `build.R` for a new dataset** with
+  `uvr run .github/scripts/setup_pipeline.R`, and commit `build.R` and
+  `remake.yml`. CI fails a PR whose new `data/<id>/` leaves them out of date.
 
 Worked examples, all in this repository:
 
@@ -404,12 +407,12 @@ misreads; image checking is for scans.
     operator `⋅` (U+22C5) used for the multiplication sign in Adema_1996,
     and the Greek question mark U+037E printed for ";" (TFSS segmentation,
     below; `flora_read_pdf_lines()` converts it, so it needs no repair), and
-    C0 control characters: Sterculiaceae (TFSS vol. 7) prints every "×" as
-    U+0001, which reads as a blank between the numbers of a size; one
-    blank-page row `\x{0001}` -> `×` in `source_fixes.csv` repairs it
-    (Wilkie_2011).
-    Myrtaceae and Lamiaceae (TFSS) also hold hundreds of them; check their
-    images before reusing that row.
+    C0 control characters: TFSS vol. 7 (Sterculiaceae, Myrtaceae,
+    Lamiaceae) prints every "×" as U+0001, which reads as a blank between
+    the numbers of a size; `flora_read_pdf_lines()` reads it as "×" there,
+    so it needs no repair (Wilkie_2011). Elsewhere U+0001 stays: Lamiaceae
+    prints the superscript 1 of its author lines with it, and the front
+    matter an em dash (image-checked).
     Read the image and repair the others in `raw/source_fixes.csv`. Other
     substitutes may exist: if a page image shows a sign that the layer gives as
     an unexpected character, add it to `.flora_bad_glyph_re` in
@@ -1482,9 +1485,15 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
   as separate observations with a `form` context, or unmapped (#171).
 - **Indumentum sentences listing several organs** ("Twig, inflorescence,
   petiole and leaf bud persistently pubescent", about 700 Ashton_2004 rows,
-  question 10). Now unmapped. Options: split into `stem_hairs` and
-  `leaf_hairs_adult_leaves` when the organ is listed and the hairs are
-  persistent, or keep unmapped (#171).
+  question 10; "Twigs, buds and stipules with dense rusty stellate hairs",
+  Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into
+  `stem_hairs` and `leaf_hairs_adult_leaves` when the organ is listed and the
+  hairs are persistent, or keep unmapped (#171).
+- **Caudate, cuspidate and tapering** have no level: `leaf_apex_shape`
+  lacks caudate and cuspidate, and a "tapering" base may be cuneate or
+  attenuate (Sterculia cuspidata, S. stipulata, Wilkie_2011). Now
+  unmapped. Options: map caudate to `acuminate` and cuspidate to
+  `apiculate`, or ask upstream for the levels.
 - **Scabrid, lepidote, epilose** have no hair level (Ashton_2004
   "cream-lepidote below": peltate scales). Now unmapped or blocked.
   Decide whether, and to which levels, they map (#171).
