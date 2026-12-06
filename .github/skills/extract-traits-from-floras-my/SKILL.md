@@ -406,12 +406,10 @@ misreads; image checking is for scans.
     operator `⋅` (U+22C5) used for the multiplication sign in Adema_1996,
     and the Greek question mark U+037E printed for ";" (TFSS segmentation,
     below; `flora_read_pdf_lines()` converts it, so it needs no repair), and
-    C0 control characters: Sterculiaceae (TFSS vol. 7) prints every "×" as
-    U+0001, which reads as a blank between the numbers of a size; one
-    blank-page row `\x{0001}` -> `×` in `source_fixes.csv` repairs it
-    (Wilkie_2011).
-    Myrtaceae and Lamiaceae (TFSS) also hold hundreds of them; check their
-    images before reusing that row.
+    C0 control characters: TFSS vol. 7 (Sterculiaceae, Myrtaceae,
+    Lamiaceae) prints every "×" as U+0001, which reads as a blank between
+    the numbers of a size; `flora_read_pdf_lines()` reads it as "×", so it
+    needs no repair (Wilkie_2011; image-checked in Myrtaceae and Lamiaceae).
     Read the image and repair the others in `raw/source_fixes.csv`. Other
     substitutes may exist: if a page image shows a sign that the layer gives as
     an unexpected character, add it to `.flora_bad_glyph_re` in
