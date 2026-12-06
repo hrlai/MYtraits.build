@@ -1473,9 +1473,9 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
 - **Indumentum sentences listing several organs** ("Twig, inflorescence,
   petiole and leaf bud persistently pubescent", about 700 Ashton_2004 rows,
   question 10; "Twigs, buds and stipules with dense rusty stellate hairs",
-  Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into `stem_hairs` and
-  `leaf_hairs_adult_leaves` when the organ is listed and the hairs are
-  persistent, or keep unmapped (#171).
+  Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into
+  `stem_hairs` and `leaf_hairs_adult_leaves` when the organ is listed and the
+  hairs are persistent, or keep unmapped (#171).
 - **Caudate, cuspidate and tapering** have no level: `leaf_apex_shape`
   lacks caudate and cuspidate, and a "tapering" base may be cuneate or
   attenuate (Sterculia cuspidata, S. stipulata, Wilkie_2011). Now
