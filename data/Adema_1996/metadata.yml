@@ -629,6 +629,9 @@ substitutions:
     find: 'introrse latero-introrse'
     replace: 'introrse'
   - trait_name: flower_anther_orientation
+    find: 'laterally_dehiscent'
+    replace: 'latrorse'
+  - trait_name: flower_anther_orientation
     find: 'latero-introrse'
     replace: 'introrse'
   - trait_name: flower_anther_orientation
