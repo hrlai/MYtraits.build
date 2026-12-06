@@ -88,7 +88,6 @@ indumentum,indumentum,4,Ficus benjamina,All parts glabrous,262
 inflorescences bracts,size,4,Artocarpus peltatus,up to 0.4 mm across,207
 latex,description,4,Parartocarpus,latex abundant,318
 leaf blade,description,4,Moraceae,simple,181
-leaf margin,description,4,Artocarpus lanceifolius,margin undulate,201
 leaves,indumentum,4,Parartocarpus,glabrous or variously pubescent or scabrous,318
 male flowers,count,4,Moraceae,Male (staminate) flowers with (1--)4(--8) stamens opposite the tepals,181
 male inflorescences peduncle,indumentum,4,Artocarpus sarawakensis,scabrid with scattered long hairs,210
@@ -105,6 +104,7 @@ flowers,description,3,Moraceae,Flowers small,181
 habit,size,3,Ficus cumingii,up to 4 cm tall,269
 lateral veins,indumentum,3,Artocarpus nitidus,appressed short-hairy below,203
 leaf blade,venation,3,Moraceae,pinnately veined or with distinct basal pair(s) of lateral veins,181
+leaf margin,description,3,Ficus sinuata,margin sinuate,305
 leaves,count,3,Artocarpus elasticus,Leaves of juvenile trees 2--3-times pinnatifid,197
 leaves,venation,3,Antiaris,pinnately veined,185
 pistillode,count,3,Streblus glaber,4-angled,331

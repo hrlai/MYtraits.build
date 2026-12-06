@@ -860,6 +860,9 @@ substitutions:
     find: 'plane revolute'
     replace: 'flat revolute'
   - trait_name: leaf_margin_posture
+    find: 'plane undulate'
+    replace: 'flat undulate'
+  - trait_name: leaf_margin_posture
     find: 'revolute plane'
     replace: 'revolute flat'
   - trait_name: leaf_shape
