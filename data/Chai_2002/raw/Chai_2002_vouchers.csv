@@ -1,0 +1,355 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aulandra beccarii,holotype,P,,Beccari,PB 3347,,"Bt. Balang, Batang Lupar",Sarawak,Malaysia,"Type, p.207",type of basionym Palaquium beccarii; Borneo
+Aulandra beccarii,isotype,K,,Beccari,PB 3347,,"Bt. Balang, Batang Lupar",Sarawak,Malaysia,"Type, p.207",type of basionym Palaquium beccarii; Borneo
+Aulandra beccarii,isotype,L,,Beccari,PB 3347,,"Bt. Balang, Batang Lupar",Sarawak,Malaysia,"Type, p.207",type of basionym Palaquium beccarii; Borneo
+Aulandra longifolia,holotype,BO,,Amdjah,238,,Lumbis,Kalimantan,Indonesia,"Type, p.208",Borneo; country inferred (Kalimantan)
+Aulandra longifolia,isotype,L,,Amdjah,238,,Lumbis,Kalimantan,Indonesia,"Type, p.208",Borneo; country inferred (Kalimantan)
+Aulandra longifolia,figure specimen,,,S,28156,,,,,"Fig. 1, p.209",collection series number; panels A–H
+Aulandra longifolia,figure specimen,,,S,29662,,,,,"Fig. 1, p.209",collection series number; panels I–K
+Chrysophyllum roxburghii,figure specimen,,,S,34650,,,,,"Fig. 2, p.212",collection series number; panels A–B
+Chrysophyllum roxburghii,figure specimen,,,SAN,83853,,,,,"Fig. 2, p.212",collection series number; panels C–D
+Diploknema sebifera,holotype,L,,Knappert,s.n.,,Amuntai district,Kalimantan,Indonesia,"Type, p.213",Borneo; country inferred (Kalimantan)
+Diploknema sebifera,isotype,K,,Knappert,s.n.,,Amuntai district,Kalimantan,Indonesia,"Type, p.213",Borneo; country inferred (Kalimantan)
+Diploknema sebifera,figure specimen,,,SAN,15547,,,,,"Fig. 3, p.214",collection series number; panels A–E
+Diploknema sebifera,figure specimen,,,Knappert,s.n.,,,,,"Fig. 3, p.214",printed as Knappert s.n. = RHL Sheet No. 202390; same collector and number as the holotype (Knappert s.n.); panel F
+Eberhardtia aurata,holotype,P,,Balansa,4338,,"Mt. Bluir, alt. 1400 m",Tonkin,,"Type, p.216","type of basionym Planchonella aurata; printed as Indo-China, Tonkin"
+Eberhardtia aurata,figure specimen,,,FRI,41348,,,,,"Fig. 4, p.217",collection series number; all panels
+Isonandra borneensis,holotype,BO,,Amdjah,162,,Bt. Mili,Kalimantan,Indonesia,"Type, p.218",printed as Amdjah (exp. Nieuwenhuis) 162; Borneo; country inferred (Kalimantan)
+Isonandra borneensis,figure specimen,,,BRUN,149,,,,,"Fig. 5, p.219",collection series number; all panels
+Isonandra lanceolata var. lanceolata,lectotype,K,,Wight,1732,,"Deccan, Courtallum",,India,"Type, p.220","lectotype designated by Jeuken 1952; type of the species, applies to autonym var. lanceolata; printed as hololectotype K; printed as Herb. Wight No. 1732"
+Isonandra lanceolata var. gracilis,possible holotype,BO,,Amdjah,985,,Samenggaris,Kalimantan,Indonesia,"Type, p.220",type of basionym Isonandra gracilis; status not printed; Borneo; country inferred (Kalimantan)
+Madhuca barbata,holotype,L,,Haviland & Hose,3482A,,Kuching,Sarawak,Malaysia,"Type, p.227",Borneo
+Madhuca borneensis,holotype,L,,Jaheri,s.n.,,,Kalimantan,Indonesia,"Type, p.228",printed as Jaheri s.n. (exp. Nieuwenhuis); Borneo; country inferred (Kalimantan)
+Madhuca borneensis,isotype,BO,,Jaheri,s.n.,,,Kalimantan,Indonesia,"Type, p.228",printed as Jaheri s.n. (exp. Nieuwenhuis); Borneo; country inferred (Kalimantan)
+Madhuca brochidodroma,holotype,FI,,Beccari,PB 3085,,,Sarawak,Malaysia,"Type, p.228",Borneo
+Madhuca brochidodroma,isotype,P,,Beccari,PB 3085,,,Sarawak,Malaysia,"Type, p.228",Borneo
+Madhuca burckiana,holotype,BO,,Koorders,18883ß,,"Minahasa, Menado",Sulawesi,Indonesia,"Type, p.229",type of basionym Illipe burckiana; country inferred (Sulawesi)
+Madhuca burckiana,isotype,L,,Koorders,18883ß,,"Minahasa, Menado",Sulawesi,Indonesia,"Type, p.229",type of basionym Illipe burckiana; country inferred (Sulawesi)
+Madhuca cheongiana,holotype,FI,,Beccari,PB 3105,,Kuching,Sarawak,Malaysia,"Type, p.230",n.v. (not seen); Borneo
+Madhuca costulata,holotype,P,,Beccari,PB 3000,,Matang,Sarawak,Malaysia,"Type, p.231",type of basionym Kakosmanthus costulatus; Borneo
+Madhuca costulata,isotype,L,,Beccari,PB 3000,,Matang,Sarawak,Malaysia,"Type, p.231",type of basionym Kakosmanthus costulatus; Borneo
+Madhuca crassipes,holotype,FI,,Beccari,PB 904,,Kuching,Sarawak,Malaysia,"Type, p.231",type of basionym Bassia crassipes; Borneo
+Madhuca crassipes,isotype,L,,Beccari,PB 904,,Kuching,Sarawak,Malaysia,"Type, p.231",type of basionym Bassia crassipes; Borneo
+Madhuca crassipes,isotype,P,,Beccari,PB 904,,Kuching,Sarawak,Malaysia,"Type, p.231",type of basionym Bassia crassipes; Borneo
+Madhuca crassipes,figure specimen,,,S,16657,,,,,"Fig. 6, p.232",collection series number; panels A–F
+Madhuca crassipes,figure specimen,,,S,32197,,,,,"Fig. 6, p.232",collection series number; panel G
+Madhuca curtisii,holotype,SING,,Curtis,1451,,Government Hill,Penang,Malaysia,"Type, p.233",type of basionym Bassia curtisii; Peninsular Malaysia
+Madhuca curtisii,isotype,L,,Curtis,1451,,Government Hill,Penang,Malaysia,"Type, p.233",type of basionym Bassia curtisii; Peninsular Malaysia
+Madhuca daemonica,possible holotype,KEP,,Egar,A 0932,,Setapok FR,Sarawak,Malaysia,"Type, p.234",type of basionym Ganua daemonica; status not printed; Borneo
+Madhuca dubardii,holotype,BO,,Agama,538,,,Sabah,Malaysia,"Type, p.235",Borneo
+Madhuca dubardii,isotype,K,,Agama,538,,,Sabah,Malaysia,"Type, p.235",Borneo
+Madhuca elmeri,lectotype,PNH,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; printed as hololectotype PNH; Borneo
+Madhuca elmeri,isolectotype,BM,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,K,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,L,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,P,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,S,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,SING,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca elmeri,isolectotype,U,,Elmer,21172,,Tawau,Sabah,Malaysia,"Type, p.235",lectotype designated by P. Royen 1960; Borneo
+Madhuca endertii,holotype,BO,,Endert,4455,,"W Kutei, Kemul, Mt. Kong",Kalimantan,Indonesia,"Type, p.236",Borneo; country inferred (Kalimantan)
+Madhuca endertii,isotype,K,,Endert,4455,,"W Kutei, Kemul, Mt. Kong",Kalimantan,Indonesia,"Type, p.236",Borneo; country inferred (Kalimantan)
+Madhuca endertii,isotype,L,,Endert,4455,,"W Kutei, Kemul, Mt. Kong",Kalimantan,Indonesia,"Type, p.236",Borneo; country inferred (Kalimantan)
+Madhuca engkikiana,holotype,SAR,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,AA,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,K,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,KEP,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,L,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,SAN,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,isotype,SING,,Kodoh,SAN 83612,,"Sandakan, Telupid",Sabah,Malaysia,"Type, p.236",Borneo
+Madhuca engkikiana,figure specimen,,,SAN,83612,,,,,"Fig. 7, p.237",collection series number; same collection as the holotype; panels A–I
+Madhuca engkikiana,figure specimen,,,SAN,131963,,,,,"Fig. 7, p.237",collection series number; panel J
+Madhuca engleri,holotype,FI,,Beccari,PB 1598,,Kuching,Sarawak,Malaysia,"Type, p.238",type of basionym Payena beccarii; Borneo
+Madhuca engleri,isotype,K,,Beccari,PB 1598,,Kuching,Sarawak,Malaysia,"Type, p.238",type of basionym Payena beccarii; Borneo
+Madhuca engleri,isotype,P,,Beccari,PB 1598,,Kuching,Sarawak,Malaysia,"Type, p.238",type of basionym Payena beccarii; Borneo
+Madhuca erythrophylla,holotype,SING,,Curtis,3652,,,Penang,Malaysia,"Type, p.239",type of basionym Bassia erythrophylla; Peninsular Malaysia
+Madhuca erythrophylla,isotype,K,,Curtis,3652,,,Penang,Malaysia,"Type, p.239",type of basionym Bassia erythrophylla; Peninsular Malaysia
+Madhuca fusca,holotype,FI,,Beccari,PB 3503,,Kuching,Sarawak,Malaysia,"Type, p.239",type of basionym Illipe fusca; Borneo
+Madhuca fusca,isotype,L,,Beccari,PB 3503,,Kuching,Sarawak,Malaysia,"Type, p.239",type of basionym Illipe fusca; Borneo
+Madhuca fusca,isotype,S,,Beccari,PB 3503,,Kuching,Sarawak,Malaysia,"Type, p.239",type of basionym Illipe fusca; Borneo
+Madhuca fusca,figure specimen,,,Beccari,PB 3503,,,,,"Fig. 8, p.240",same collection as the holotype; all panels
+Madhuca glabrescens,holotype,BO,,Nieuwenhuis,652,,Sg. Magne,Kalimantan,Indonesia,"Type, p.241",Borneo; country inferred (Kalimantan)
+Madhuca hirtiflora,holotype,SING,,Md. Haniff & Md. Nur,6949,,Sg. Siput,Perak,Malaysia,"Type, p.242",type of basionym Bassia hirtiflora; Peninsular Malaysia
+Madhuca kingiana,lectotype,SING,,King’s Collector,3314,,Larut,Perak,Malaysia,"Type, p.242",type of basionym Bassia kingiana; lectotype designated by P. Royen 1960; printed as hololectotype SING; Peninsular Malaysia
+Madhuca korthalsii,holotype,L,,Korthals,s.n.,,,Sumatra,Indonesia,"Type, p.243",type of basionym Bassia korthalsii; country inferred (Sumatra)
+Madhuca korthalsii,isotype,BO,,Korthals,s.n.,,,Sumatra,Indonesia,"Type, p.243",type of basionym Bassia korthalsii; country inferred (Sumatra)
+Madhuca kuchingensis,holotype,FI,,Beccari,PB 2241,,Kuching,Sarawak,Malaysia,"Type, p.244",Borneo
+Madhuca kuchingensis,isotype,L,,Beccari,PB 2241,,Kuching,Sarawak,Malaysia,"Type, p.244",Borneo
+Madhuca lancifolia,holotype,BO,,Teijsmann,8648,,Sintang,Kalimantan,Indonesia,"Type, p.245",type of basionym Payena lancifolia; Borneo; country inferred (Kalimantan)
+Madhuca lancifolia,isotype,K,,Teijsmann,8648,,Sintang,Kalimantan,Indonesia,"Type, p.245",type of basionym Payena lancifolia; Borneo; country inferred (Kalimantan)
+Madhuca lancifolia,isotype,L,,Teijsmann,8648,,Sintang,Kalimantan,Indonesia,"Type, p.245",type of basionym Payena lancifolia; Borneo; country inferred (Kalimantan)
+Madhuca malaccensis,holotype,K,,Griffith,3610,,,Melaka,Malaysia,"Type, p.245",type of basionym Payena malaccensis; Peninsular Malaysia; printed as Malacca
+Madhuca markleeana,holotype,SAR,,Yii,S 72728,,Bt. Meluku,Sarawak,Malaysia,"Type, p.246",Borneo
+Madhuca markleeana,isotype,K,,Yii,S 72728,,Bt. Meluku,Sarawak,Malaysia,"Type, p.246",Borneo
+Madhuca markleeana,isotype,KEP,,Yii,S 72728,,Bt. Meluku,Sarawak,Malaysia,"Type, p.246",Borneo
+Madhuca markleeana,isotype,L,,Yii,S 72728,,Bt. Meluku,Sarawak,Malaysia,"Type, p.246",Borneo
+Madhuca markleeana,isotype,SAN,,Yii,S 72728,,Bt. Meluku,Sarawak,Malaysia,"Type, p.246",Borneo
+Madhuca markleeana,figure specimen,,,S,72729,,,,,"Fig. 9, p.247",collection series number; panels A–C
+Madhuca markleeana,figure specimen,,,S,72728,,,,,"Fig. 9, p.247",collection series number; same collection as the holotype; panels D–K
+Madhuca mindanaensis,possible holotype,PNH,,Miranda,FB 17977,,Mindanao,,Philippines,"Type, p.248",type of basionym Bassia mindanaensis; † destroyed; status not printed
+Madhuca mindanaensis,neotype,L,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; printed as holoneotype L; Borneo
+Madhuca mindanaensis,isoneotype,BM,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; Borneo
+Madhuca mindanaensis,isoneotype,K,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; Borneo
+Madhuca mindanaensis,isoneotype,P,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; Borneo
+Madhuca mindanaensis,isoneotype,SING,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; Borneo
+Madhuca mindanaensis,isoneotype,U,,Elmer,20596,,"Tawau, Elphinstone",Sabah,Malaysia,"Type, p.248",type of basionym Bassia mindanaensis; neotype designated by P. Royen 1960; Borneo
+Madhuca montana,holotype,L,,Clemens,30861,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.249",Borneo
+Madhuca montana,isotype,BM,,Clemens,30861,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.249",Borneo
+Madhuca montana,isotype,K,,Clemens,30861,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.249",Borneo
+Madhuca monticola,possible syntype,BM,,Merrill,9622,,"Palawan, Silanga",,Philippines,"Type, p.249",type of basionym Bassia monticola; status not printed; several herbaria listed without status
+Madhuca monticola,possible syntype,L,,Merrill,9622,,"Palawan, Silanga",,Philippines,"Type, p.249",type of basionym Bassia monticola; status not printed; several herbaria listed without status
+Madhuca monticola,possible syntype,NSW,,Merrill,9622,,"Palawan, Silanga",,Philippines,"Type, p.249",type of basionym Bassia monticola; status not printed; several herbaria listed without status
+Madhuca motleyana,holotype,P,,Motley,857,,Banjarmasin,Kalimantan,Indonesia,"Type, p.250",type of basionym Isonandra motleyana; Borneo; country inferred (Kalimantan)
+Madhuca motleyana,isotype,L,,Motley,857,,Banjarmasin,Kalimantan,Indonesia,"Type, p.250",type of basionym Isonandra motleyana; Borneo; country inferred (Kalimantan)
+Madhuca multinervia,holotype,SAR,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,BO,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,K,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,KEP,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,L,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,SAN,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,isotype,SING,,Dewol,SAN 97008,,"Tongod, Bt. Pantagaluang",Sabah,Malaysia,"Type, p.250",Borneo
+Madhuca multinervia,figure specimen,,,SAN,97008,,,,,"Fig. 10, p.251",collection series number; all panels; same collection as the holotype
+Madhuca oblongifolia,holotype,PNH,,Alambra,FB 27101,,"Luzon, Camarines Province",,Philippines,"Type, p.252",type of basionym Bassia oblongifolia; † destroyed
+Madhuca oblongifolia,isotype,K,,Alambra,FB 27101,,"Luzon, Camarines Province",,Philippines,"Type, p.252",type of basionym Bassia oblongifolia
+Madhuca oblongifolia,figure specimen,,,S,43468,,,,,"Fig. 11, p.253",collection series number; all panels
+Madhuca ochracea,holotype,SAR,,Wright,S 29130,,Niah NP,Sarawak,Malaysia,"Type, p.254",Borneo
+Madhuca ochracea,isotype,K,,Wright,S 29130,,Niah NP,Sarawak,Malaysia,"Type, p.254",Borneo
+Madhuca ochracea,isotype,L,,Wright,S 29130,,Niah NP,Sarawak,Malaysia,"Type, p.254",Borneo
+Madhuca ochracea,isotype,SAN,,Wright,S 29130,,Niah NP,Sarawak,Malaysia,"Type, p.254",Borneo
+Madhuca ochracea,isotype,SING,,Wright,S 29130,,Niah NP,Sarawak,Malaysia,"Type, p.254",Borneo
+Madhuca ochracea,figure specimen,,,S,29130,,,,,"Fig. 12, p.255",collection series number; same collection as the holotype; panels A–I
+Madhuca ochracea,figure specimen,,,S,23100,,,,,"Fig. 12, p.255",collection series number; panel J
+Madhuca palembanica,holotype,U,,Teijsmann,3891,,"Palembang, Muaradua",Sumatra,Indonesia,"Type, p.254",type of basionym Podocarpus palembanicus; country inferred (Sumatra)
+Madhuca palembanica,isotype,BO,,Teijsmann,3891,,"Palembang, Muaradua",Sumatra,Indonesia,"Type, p.254",type of basionym Podocarpus palembanicus; country inferred (Sumatra)
+Madhuca pallida,holotype,L,,Burck,s.n.,,Mt. Singgalang,Sumatra,Indonesia,"Type, p.256",type of basionym Bassia pallida; printed as Burck s.n. (= RHL Sheet Nos. 908225 and 908226); country inferred (Sumatra)
+Madhuca primoplagensis,holotype,L,,Dania,S 41015,,"Sabal FR, 74th mile Kuching-Simenggand Road",Sarawak,Malaysia,"Type, p.257",Borneo
+Madhuca primoplagensis,isotype,K,,Dania,S 41015,,"Sabal FR, 74th mile Kuching-Simenggand Road",Sarawak,Malaysia,"Type, p.257",Borneo
+Madhuca primoplagensis,isotype,KEP,,Dania,S 41015,,"Sabal FR, 74th mile Kuching-Simenggand Road",Sarawak,Malaysia,"Type, p.257",Borneo
+Madhuca primoplagensis,isotype,SAN,,Dania,S 41015,,"Sabal FR, 74th mile Kuching-Simenggand Road",Sarawak,Malaysia,"Type, p.257",Borneo
+Madhuca primoplagensis,isotype,SAR,,Dania,S 41015,,"Sabal FR, 74th mile Kuching-Simenggand Road",Sarawak,Malaysia,"Type, p.257",Borneo
+Madhuca primoplagensis,figure specimen,,,S,41015,,,,,"Fig. 13, p.258",collection series number; same collection as the holotype; panels A–H
+Madhuca primoplagensis,figure specimen,,,S,41119,,,,,"Fig. 13, p.258",collection series number; panels I–J
+Madhuca prolixa,holotype,FI,,Beccari,PB 2446,,Kuching,Sarawak,Malaysia,"Type, p.259",type of basionym Ganua prolixa; Borneo
+Madhuca prolixa,isotype,L,,Beccari,PB 2446,,Kuching,Sarawak,Malaysia,"Type, p.259",type of basionym Ganua prolixa; Borneo
+Madhuca pubicalyx,holotype,K,,Creagh,s.n.,,,Sabah,Malaysia,"Type, p.259",Borneo
+Madhuca rufa,holotype,CAL,,King’s Collector,4550,,Gopeng,Perak,Malaysia,"Type, p.260",type of basionym Isonandra rufa; Peninsular Malaysia
+Madhuca rufa,isotype,SING,,King’s Collector,4550,,Gopeng,Perak,Malaysia,"Type, p.260",type of basionym Isonandra rufa; Peninsular Malaysia
+Madhuca sandakanensis,holotype,L,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sandakanensis,isotype,A,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sandakanensis,isotype,K,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sandakanensis,isotype,KEP,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sandakanensis,isotype,SAN,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sandakanensis,isotype,SING,,Wood,SAN 16908,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.260",Borneo
+Madhuca sarawahensis,lectotype,P,,Beccari,PB 423,,Kuching,Sarawak,Malaysia,"Type, p.261",type of basionym Kakosmanthus sarawahensis; lectotype designated by P. Royen 1960; printed as hololectotype P; Borneo
+Madhuca sarawahensis,isolectotype,FI,,Beccari,PB 423,,Kuching,Sarawak,Malaysia,"Type, p.261",type of basionym Kakosmanthus sarawahensis; lectotype designated by P. Royen 1960; Borneo
+Madhuca sarawahensis,isolectotype,L,,Beccari,PB 423,,Kuching,Sarawak,Malaysia,"Type, p.261",type of basionym Kakosmanthus sarawahensis; lectotype designated by P. Royen 1960; Borneo
+Madhuca sarawahensis,figure specimen,,,S,25492,,,,,"Fig. 14, p.262",collection series number; panels A–H
+Madhuca sarawahensis,figure specimen,,,S,29474,,,,,"Fig. 14, p.262",collection series number; panels I–K
+Madhuca sepilokensis,holotype,L,,Wood,SAN 16032,,"Sandakan, Sepilok FR, compt. 7",Sabah,Malaysia,"Type, p.263",Borneo
+Madhuca sepilokensis,isotype,A,,Wood,SAN 16032,,"Sandakan, Sepilok FR, compt. 7",Sabah,Malaysia,"Type, p.263",Borneo
+Madhuca sepilokensis,isotype,K,,Wood,SAN 16032,,"Sandakan, Sepilok FR, compt. 7",Sabah,Malaysia,"Type, p.263",Borneo
+Madhuca sepilokensis,isotype,SAN,,Wood,SAN 16032,,"Sandakan, Sepilok FR, compt. 7",Sabah,Malaysia,"Type, p.263",Borneo
+Madhuca sepilokensis,isotype,SING,,Wood,SAN 16032,,"Sandakan, Sepilok FR, compt. 7",Sabah,Malaysia,"Type, p.263",Borneo
+Madhuca sericea,holotype,BO,,Horsfield,s.n.,,Bangka,Sumatra,Indonesia,"Type, p.263",type of basionym Payena sericea; country inferred (Sumatra)
+Madhuca sericea,isotype,K,,Horsfield,s.n.,,Bangka,Sumatra,Indonesia,"Type, p.263",type of basionym Payena sericea; country inferred (Sumatra)
+Madhuca sessilis,holotype,SING,,Ridley,5076,,,Singapore,Singapore,"Type, p.264",type of basionym Payena sessilis; country inferred (Singapore)
+Madhuca silamensis,holotype,SAR,,Mujin,SAN 37849,,Mt. Silam,Sabah,Malaysia,"Type, p.265",Borneo
+Madhuca silamensis,isotype,SAN,,Mujin,SAN 37849,,Mt. Silam,Sabah,Malaysia,"Type, p.265",Borneo
+Madhuca silamensis,figure specimen,,,SAN,37849,,,,,"Fig. 15, p.266",collection series number; all panels; same collection as the holotype
+Madhuca spectabilis,holotype,L,,NIFS,bb 13911,,Balikpapan,Kalimantan,Indonesia,"Type, p.265",Borneo; country inferred (Kalimantan)
+Madhuca spectabilis,isotype,BO,,NIFS,bb 13911,,Balikpapan,Kalimantan,Indonesia,"Type, p.265",Borneo; country inferred (Kalimantan)
+Madhuca spectabilis,isotype,SING,,NIFS,bb 13911,,Balikpapan,Kalimantan,Indonesia,"Type, p.265",Borneo; country inferred (Kalimantan)
+Madhuca utilis,holotype,K,,Hashim,CF 477,,Ulu Selangor,,Malaysia,"Type, p.267",type of basionym Payena utilis; Peninsular Malaysia
+Madhuca utilis,isotype,KEP,,Hashim,CF 477,,Ulu Selangor,,Malaysia,"Type, p.267",type of basionym Payena utilis; Peninsular Malaysia
+Madhuca vulpina,holotype,L,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,A,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,BO,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,FHO,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,K,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,MEL,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,SAN,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,SAR,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca vulpina,isotype,SING,,Sibat,S 24613,,Nyabau FR,Sarawak,Malaysia,"Type, p.267",Borneo
+Madhuca woodii,holotype,L,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,A,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,BO,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,BRI,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,K,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,KEP,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Madhuca woodii,isotype,SING,,Wood,SAN 15215,,"Beaufort district, Pangi",Sabah,Malaysia,"Type, p.268",Borneo
+Palaquium beccarianum,holotype,P,,Beccari,PB 4069,,"Kuching, Matang",Sarawak,Malaysia,"Type, p.278",type of basionym Croixia beccariana; Borneo
+Palaquium beccarianum,isotype,FI,,Beccari,PB 4069,,"Kuching, Matang",Sarawak,Malaysia,"Type, p.278",type of basionym Croixia beccariana; printed as Fl; Borneo
+Palaquium beccarianum,isotype,L,,Beccari,PB 4069,,"Kuching, Matang",Sarawak,Malaysia,"Type, p.278",type of basionym Croixia beccariana; Borneo
+Palaquium beccarianum,figure specimen,,,SAN,92727,,,,,"Fig. 17, p.279",collection series number; all panels
+Palaquium calophyllum,holotype,BO,,Teijsmann,s.n.,,,Kalimantan,Indonesia,"Type, p.278",type of basionym Isonandra calophylla; Borneo; country inferred (Kalimantan)
+Palaquium calophyllum,figure specimen,,,S,18487,,,,,"Fig. 18, p.280",collection series number; all panels
+Palaquium cochlearifolium,holotype,L,,Buwalda,7810,,Sampit,Kalimantan,Indonesia,"Type, p.281",Borneo; country inferred (Kalimantan)
+Palaquium cochlearifolium,isotype,BO,,Buwalda,7810,,Sampit,Kalimantan,Indonesia,"Type, p.281",Borneo; country inferred (Kalimantan)
+Palaquium cochlearifolium,isotype,PNH,,Buwalda,7810,,Sampit,Kalimantan,Indonesia,"Type, p.281",Borneo; country inferred (Kalimantan)
+Palaquium cochlearifolium,isotype,SING,,Buwalda,7810,,Sampit,Kalimantan,Indonesia,"Type, p.281",Borneo; country inferred (Kalimantan)
+Palaquium cochlearifolium,figure specimen,,,S,8697,,,,,"Fig. 19, p.282",collection series number; all panels
+Palaquium crassifolium,holotype,P,,Beccari,PB 2099,,,Sarawak,Malaysia,"Type, p.283",Borneo
+Palaquium crassifolium,isotype,FI,,Beccari,PB 2099,,,Sarawak,Malaysia,"Type, p.283",Borneo
+Palaquium crassifolium,isotype,L,,Beccari,PB 2099,,,Sarawak,Malaysia,"Type, p.283",Borneo
+Palaquium cryptocariifolium,holotype,E,,Forest Service Sarawak,1,,Semengoh FR,Sarawak,Malaysia,"Type, p.284",Borneo
+Palaquium cryptocariifolium,isotype,L,,Forest Service Sarawak,1,,Semengoh FR,Sarawak,Malaysia,"Type, p.284",Borneo
+Palaquium dasyphyllum,holotype,BO,,Teijsmann,s.n.,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.284",Borneo; country inferred (Kalimantan)
+Palaquium dasyphyllum,isotype,L,,Teijsmann,s.n.,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.284",Borneo; country inferred (Kalimantan)
+Palaquium decurrens,holotype,BO,,Hallier,357,,Lumukutan,Kalimantan,Indonesia,"Type, p.285",Borneo; country inferred (Kalimantan)
+Palaquium decurrens,isotype,L,,Hallier,357,,Lumukutan,Kalimantan,Indonesia,"Type, p.285",Borneo; country inferred (Kalimantan)
+Palaquium decurrens,isotype,NY,,Hallier,357,,Lumukutan,Kalimantan,Indonesia,"Type, p.285",Borneo; country inferred (Kalimantan)
+Palaquium edenii,holotype,FI,,Beccari,PB 361,,,Sarawak,Malaysia,"Type, p.286",Borneo
+Palaquium edenii,isotype,G,,Beccari,PB 361,,,Sarawak,Malaysia,"Type, p.286",Borneo
+Palaquium edenii,isotype,P,,Beccari,PB 361,,,Sarawak,Malaysia,"Type, p.286",Borneo
+Palaquium elegans,holotype,L,,Haviland,898/801,,"Rejang, Sibu",Sarawak,Malaysia,"Type, p.286",Borneo
+Palaquium elegans,isotype,SAR,,Haviland,898/801,,"Rejang, Sibu",Sarawak,Malaysia,"Type, p.286",Borneo
+Palaquium ferrugineum,holotype,P,,Beccari,PB 2283,,near Matang,Sarawak,Malaysia,"Type, p.287",Borneo
+Palaquium ferrugineum,isotype,FI,,Beccari,PB 2283,,near Matang,Sarawak,Malaysia,"Type, p.287",Borneo
+Palaquium ferrugineum,isotype,G,,Beccari,PB 2283,,near Matang,Sarawak,Malaysia,"Type, p.287",Borneo
+Palaquium ferrugineum,isotype,L,,Beccari,PB 2283,,near Matang,Sarawak,Malaysia,"Type, p.287",Borneo
+Palaquium gutta,lectotype,K,,Lobb,290,,,Singapore,Singapore,"Type, p.288",type of basionym Isonandra gutta; lectotype designated by P. Royen 1960; printed as holotype K; country inferred (Singapore)
+Palaquium gutta,isolectotype,SING,,Lobb,290,,,Singapore,Singapore,"Type, p.288",type of basionym Isonandra gutta; lectotype designated by P. Royen 1960; printed as isotype SING; country inferred (Singapore)
+Palaquium herveyi,holotype,K,,Hervey,s.n.,,,Melaka,Malaysia,"Type, p.289",Peninsular Malaysia; printed as Malacca
+Palaquium hexandrum,holotype,K,,Griffith,3609,,Nanguli,Melaka,Malaysia,"Type, p.289",type of basionym Isonandra hexandra; Peninsular Malaysia; printed as Malacca
+Palaquium hexandrum,isotype,L,,Griffith,3609,,Nanguli,Melaka,Malaysia,"Type, p.289",type of basionym Isonandra hexandra; Peninsular Malaysia; printed as Malacca
+Palaquium hispidum,holotype,L,,van Delden,s.n.,,Kuala Lipis,Pahang,Malaysia,"Type, p.290",Peninsular Malaysia
+Palaquium hispidum,isotype,BO,,van Delden,s.n.,,Kuala Lipis,Pahang,Malaysia,"Type, p.290",Peninsular Malaysia
+Palaquium kinabaluense,holotype,L,,Clemens,27635,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.291",Borneo
+Palaquium kinabaluense,isotype,BM,,Clemens,27635,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.291",Borneo
+Palaquium kinabaluense,isotype,CAL,,Clemens,27635,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.291",Borneo
+Palaquium kinabaluense,isotype,G,,Clemens,27635,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.291",Borneo
+Palaquium kinabaluense,isotype,SING,,Clemens,27635,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.291",Borneo
+Palaquium leiocarpum,lectotype,BO,,Romburgh,2,,,Kalimantan,Indonesia,"Type, p.292",lectotype designated by P. Royen 1960; printed as hololectotype BO; Borneo; country inferred (Kalimantan)
+Palaquium lisophyllum,holotype,FI,,Beccari,PB 3286,,Marop,Sarawak,Malaysia,"Type, p.292",Borneo
+Palaquium lisophyllum,isotype,L,,Beccari,PB 3286,,Marop,Sarawak,Malaysia,"Type, p.292",Borneo
+Palaquium maingayi,holotype,K,,Maingay,996/2,,,Melaka,Malaysia,"Type, p.293",type of basionym Dichopsis maingayi; Peninsular Malaysia; printed as Malacca
+Palaquium maingayi,isotype,L,,Maingay,996/2,,,Melaka,Malaysia,"Type, p.293",type of basionym Dichopsis maingayi; Peninsular Malaysia; printed as Malacca
+Palaquium majas,holotype,BO,,Jaheri,1085,,Sg. Brunei,Kalimantan,Indonesia,"Type, p.294",Borneo; country inferred (Kalimantan)
+Palaquium majas,isotype,L,,Jaheri,1085,,Sg. Brunei,Kalimantan,Indonesia,"Type, p.294",Borneo; country inferred (Kalimantan)
+Palaquium microphyllum,holotype,SING,,Ridley,10840,,Bt. Timah,Singapore,Singapore,"Type, p.294",country inferred (Singapore)
+Palaquium multiflorum,holotype,P,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium multiflorum,isotype,FI,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium multiflorum,isotype,G,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium multiflorum,isotype,L,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium multiflorum,isotype,NY,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium multiflorum,isotype,SING,,Beccari,PB 1439,,Matang,Sarawak,Malaysia,"Type, p.295",Borneo
+Palaquium obovatum,holotype,K,,Griffith,3606,,,Melaka,Malaysia,"Type, p.296",type of basionym Isonandra obovata; Peninsular Malaysia; printed as Malacca
+Palaquium ottolanderi,holotype,L,,Koorders,10158ß,,"Banjumas, Pelabuhan Ratu",Java,Indonesia,"Type, p.296",country inferred (Java)
+Palaquium ottolanderi,isotype,BO,,Koorders,10158ß,,"Banjumas, Pelabuhan Ratu",Java,Indonesia,"Type, p.296",country inferred (Java)
+Palaquium pseudocuneatum,holotype,BO,,Egon,340,,,Sarawak,Malaysia,"Type, p.297",Borneo
+Palaquium pseudocuneatum,isotype,SAR,,Egon,340,,,Sarawak,Malaysia,"Type, p.297",Borneo
+Palaquium pseudorostratum,holotype,BO,,bb.,9449,,"Tuwanan, Lower Dajak",Kalimantan,Indonesia,"Type, p.298",collection series number; Borneo; country inferred (Kalimantan)
+Palaquium pseudorostratum,isotype,L,,bb.,9449,,"Tuwanan, Lower Dajak",Kalimantan,Indonesia,"Type, p.298",collection series number; Borneo; country inferred (Kalimantan)
+Palaquium quercifolium,holotype,BO,,Motley,VII,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.299",type of basionym Isonandra quercifolia; printed as Motley VII (= de Vriese 1367); Borneo; country inferred (Kalimantan)
+Palaquium quercifolium,isotype,L,,Motley,VII,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.299",type of basionym Isonandra quercifolia; printed as Motley VII (= de Vriese 1367); Borneo; country inferred (Kalimantan)
+Palaquium ridleyi,holotype,K,,Ridley,3591a,,Kranji,Singapore,Singapore,"Type, p.299",country inferred (Singapore)
+Palaquium rigidum,holotype,FI,,Beccari,PB 2284,,Matang,Sarawak,Malaysia,"Type, p.300",Borneo
+Palaquium rigidum,isotype,G,,Beccari,PB 2284,,Matang,Sarawak,Malaysia,"Type, p.300",Borneo
+Palaquium rigidum,isotype,L,,Beccari,PB 2284,,Matang,Sarawak,Malaysia,"Type, p.300",Borneo
+Palaquium rioense,holotype,BO,,Hort. Bog.,IV. C. 23,,"Riau, cultivated at the Bogor Botanic Gardens",Sumatra,Indonesia,"Type, p.301",country inferred (Sumatra)
+Palaquium rioense,isotype,NY,,Hort. Bog.,IV. C. 23,,"Riau, cultivated at the Bogor Botanic Gardens",Sumatra,Indonesia,"Type, p.301",country inferred (Sumatra)
+Palaquium rivulare,holotype,BO,,Endert,3021,,W Kutai,Kalimantan,Indonesia,"Type, p.301",Borneo; country inferred (Kalimantan)
+Palaquium rivulare,isotype,L,,Endert,3021,,W Kutai,Kalimantan,Indonesia,"Type, p.301",Borneo; country inferred (Kalimantan)
+Palaquium rostratum,holotype,BO,,Teijsmann,HB 3276,,"Bangka, Djebus",Sumatra,Indonesia,"Type, p.302",type of basionym Isonandra rostrata; country inferred (Sumatra)
+Palaquium rostratum,isotype,L,,Teijsmann,HB 3276,,"Bangka, Djebus",Sumatra,Indonesia,"Type, p.302",type of basionym Isonandra rostrata; country inferred (Sumatra)
+Palaquium rufolanigerum,holotype,SAR,,Rambli,1754,,"Kuching, Semengoh FR",Sarawak,Malaysia,"Type, p.303",printed as Rambli 1754 (= S 48); Borneo
+Palaquium rufolanigerum,isotype,KEP,,Rambli,1754,,"Kuching, Semengoh FR",Sarawak,Malaysia,"Type, p.303",printed as Rambli 1754 (= S 48); Borneo
+Palaquium rufolanigerum,figure specimen,,,S,32502,,,,,"Fig. 20, p.304",collection series number; all panels
+Palaquium sericeum,holotype,BO,,Jaheri,716,,Blulu,Kalimantan,Indonesia,"Type, p.305",Borneo; country inferred (Kalimantan)
+Palaquium stellatum,holotype,SING,,Scortechini,1855,,,Perak,Malaysia,"Type, p.305",Peninsular Malaysia
+Palaquium stipulare,holotype,P,,Beccari,PB 1549,,Matang,Sarawak,Malaysia,"Type, p.306",Borneo
+Palaquium stipulare,isotype,FI,,Beccari,PB 1549,,Matang,Sarawak,Malaysia,"Type, p.306",Borneo
+Palaquium stipulare,figure specimen,,,S,39251,,,,,"Fig. 21, p.307",collection series number; all panels
+Palaquium sumatranum,holotype,BO,,Teijsmann,s.n.,,,Sumatra,Indonesia,"Type, p.308",country inferred (Sumatra)
+Palaquium supfianum,holotype,B,,Schlechter,13921,,"New Guinea, Bismarck Mts.",,,"Type, p.308",† destroyed
+Palaquium supfianum,isotype,P,,Schlechter,13921,,"New Guinea, Bismarck Mts.",,,"Type, p.308",
+Palaquium tenuipetiolatum,holotype,PNH,,Barnes,154,,"Luzon, Lamao R.",,Philippines,"Type, p.309",
+Palaquium tenuipetiolatum,isotype,NY,,Barnes,154,,"Luzon, Lamao R.",,Philippines,"Type, p.309",
+Palaquium tenuipetiolatum,isotype,SING,,Barnes,154,,"Luzon, Lamao R.",,Philippines,"Type, p.309",
+Palaquium vexillatum,holotype,L,,Kostermans,7325,,Balikpapan,Kalimantan,Indonesia,"Type, p.310",Borneo; country inferred (Kalimantan)
+Palaquium vexillatum,isotype,BO,,Kostermans,7325,,Balikpapan,Kalimantan,Indonesia,"Type, p.310",Borneo; country inferred (Kalimantan)
+Palaquium walsurifolium,holotype,P,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium walsurifolium,isotype,FI,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium walsurifolium,isotype,G,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium walsurifolium,isotype,L,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium walsurifolium,isotype,NY,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium walsurifolium,isotype,S,,Beccari,PB 557,,Kuching,Sarawak,Malaysia,"Type, p.310",Borneo
+Palaquium xanthochymum,holotype,BO,,Motley,VI,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.311",type of basionym Isonandra xanthochyma; printed as Motley VI (= de Vriese 1366); Borneo; country inferred (Kalimantan)
+Palaquium xanthochymum,isotype,BM,,Motley,VI,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.311",type of basionym Isonandra xanthochyma; printed as Motley VI (= de Vriese 1366); Borneo; country inferred (Kalimantan)
+Palaquium xanthochymum,isotype,L,,Motley,VI,,Bandjarmasin,Kalimantan,Indonesia,"Type, p.311",type of basionym Isonandra xanthochyma; printed as Motley VI (= de Vriese 1366); Borneo; country inferred (Kalimantan)
+Payena acuminata,lectotype,L,,Blume,239,,,Java,Indonesia,"Type, p.315",type of basionym Mimusops acuminata; lectotype designated by A. Bruggen 1958; printed as hololectotype L; country inferred (Java)
+Payena ferruginea,holotype,KEP,,Ahmad,SAN 47698,,"Lahad Datu, Silam Road",Sabah,Malaysia,"Type, p.316",Borneo
+Payena ferruginea,isotype,K,,Ahmad,SAN 47698,,"Lahad Datu, Silam Road",Sabah,Malaysia,"Type, p.316",Borneo
+Payena ferruginea,isotype,L,,Ahmad,SAN 47698,,"Lahad Datu, Silam Road",Sabah,Malaysia,"Type, p.316",Borneo
+Payena ferruginea,isotype,SAN,,Ahmad,SAN 47698,,"Lahad Datu, Silam Road",Sabah,Malaysia,"Type, p.316",Borneo
+Payena ferruginea,isotype,SAR,,Ahmad,SAN 47698,,"Lahad Datu, Silam Road",Sabah,Malaysia,"Type, p.316",Borneo
+Payena ferruginea,figure specimen,,,SAN,47698,,,,,"Fig. 22, p.317",collection series number; same collection as the holotype; panels A–G
+Payena ferruginea,figure specimen,,,SAN,31640,,,,,"Fig. 22, p.317","collection series number; panels H, J"
+Payena ferruginea,figure specimen,,,SAN,22890,,,,,"Fig. 22, p.317",collection series number; panel I
+Payena gigas,holotype,L,,Clemens,27452,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.316",Borneo
+Payena gigas,isotype,BM,,Clemens,27452,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.316",Borneo
+Payena gigas,isotype,BO,,Clemens,27452,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.316",Borneo
+Payena gigas,isotype,G,,Clemens,27452,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.316",Borneo
+Payena gigas,isotype,K,,Clemens,27452,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.316",Borneo
+Payena grandistipula,holotype,SAR,,Ismawi et al.,S 43621,,"7th Division, Ulu Belaga, Semawat R.",Sarawak,Malaysia,"Type, p.318",Borneo
+Payena grandistipula,isotype,K,,Ismawi et al.,S 43621,,"7th Division, Ulu Belaga, Semawat R.",Sarawak,Malaysia,"Type, p.318",Borneo
+Payena grandistipula,isotype,KEP,,Ismawi et al.,S 43621,,"7th Division, Ulu Belaga, Semawat R.",Sarawak,Malaysia,"Type, p.318",Borneo
+Payena grandistipula,isotype,L,,Ismawi et al.,S 43621,,"7th Division, Ulu Belaga, Semawat R.",Sarawak,Malaysia,"Type, p.318",Borneo
+Payena grandistipula,isotype,SAN,,Ismawi et al.,S 43621,,"7th Division, Ulu Belaga, Semawat R.",Sarawak,Malaysia,"Type, p.318",Borneo
+Payena grandistipula,figure specimen,,,S,43621,,,,,"Fig. 23, p.319",collection series number; all panels; same collection as the holotype
+Payena kapitensis,holotype,SAN,,Gary,S 37211,,"7th Division, Kapit, Balleh, Ulu Melinau R.",Sarawak,Malaysia,"Type, p.320",Borneo
+Payena kapitensis,isotype,K,,Gary,S 37211,,"7th Division, Kapit, Balleh, Ulu Melinau R.",Sarawak,Malaysia,"Type, p.320",Borneo
+Payena kapitensis,isotype,KEP,,Gary,S 37211,,"7th Division, Kapit, Balleh, Ulu Melinau R.",Sarawak,Malaysia,"Type, p.320",Borneo
+Payena kapitensis,isotype,L,,Gary,S 37211,,"7th Division, Kapit, Balleh, Ulu Melinau R.",Sarawak,Malaysia,"Type, p.320",Borneo
+Payena kapitensis,isotype,SAR,,Gary,S 37211,,"7th Division, Kapit, Balleh, Ulu Melinau R.",Sarawak,Malaysia,"Type, p.320",Borneo
+Payena kapitensis,figure specimen,,,S,37211,,,,,"Fig. 24, p.321",collection series number; all panels; same collection as the holotype
+Payena khoonmengiana,holotype,SAN,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,A,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,BO,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,K,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,KEP,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,L,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,SAR,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,isotype,SING,,Mat-Salleh,KMS 3313,,"Kinabatangan district, Bt. Tawai FR",Sabah,Malaysia,"Type, p.320",Borneo
+Payena khoonmengiana,figure specimen,,,Mat-Salleh,KMS 3313,,,,,"Fig. 25, p.322",same collection as the holotype; panels A–B
+Payena khoonmengiana,figure specimen,,,Zainuddin,AZ 5048,,,,,"Fig. 25, p.322",panels C–G
+Payena kinabaluensis,holotype,K,,Clemens,26329,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.323",Borneo
+Payena kinabaluensis,isotype,L,,Clemens,26329,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.323",Borneo
+Payena kinabaluensis,isotype,SING,,Clemens,26329,,"Mt. Kinabalu, Dallas",Sabah,Malaysia,"Type, p.323",Borneo
+Payena kinabaluensis,figure specimen,,,Clemens,26329,,,,,"Fig. 26, p.324",same collection as the holotype; all panels
+Payena lamii,holotype,SAR,,Everett,s.n.,,Bintulu,Sarawak,Malaysia,"Type, p.323",Borneo
+Payena lamii,isotype,L,,Everett,s.n.,,Bintulu,Sarawak,Malaysia,"Type, p.323",Borneo
+Payena leerii,neotype,BM,,Teijsmann,s.n.,,,Sumatra,Indonesia,"Type, p.325","type of basionym Azaola leerii; neotype designated by A. Bruggen 1958; printed as holoneotype BM; printed as Teijsmann, s.n. (= Herbarium Hance 13935); country inferred (Sumatra)"
+Payena longipedicellata,lectotype,K,,King’s Collector,2940,,Larut,Perak,Malaysia,"Type, p.326",lectotype designated by A. Bruggen 1958; Peninsular Malaysia
+Payena microphylla,possible syntype,BO,,Motley,203,,Banjarmasin,Kalimantan,Indonesia,"Type, p.327",type of basionym Isonandra microphylla; status not printed; several herbaria listed without status; Borneo; country inferred (Kalimantan)
+Payena microphylla,possible syntype,K,,Motley,203,,Banjarmasin,Kalimantan,Indonesia,"Type, p.327",type of basionym Isonandra microphylla; status not printed; several herbaria listed without status; Borneo; country inferred (Kalimantan)
+Payena microphylla,possible syntype,L,,Motley,203,,Banjarmasin,Kalimantan,Indonesia,"Type, p.327",type of basionym Isonandra microphylla; status not printed; several herbaria listed without status; Borneo; country inferred (Kalimantan)
+Payena microphylla,possible syntype,P,,Motley,203,,Banjarmasin,Kalimantan,Indonesia,"Type, p.327",type of basionym Isonandra microphylla; status not printed; several herbaria listed without status; Borneo; country inferred (Kalimantan)
+Payena obscura var. havilandii,lectotype,K,,Haviland,2320,,near Kuching,Sarawak,Malaysia,"Type, p.328",type of basionym Payena havilandii; lectotype designated by Pereira 1997; Borneo
+Payena obscura var. obscura,possible holotype,BO,,Burck,s.n.,,Pangkalan,Sumatra,Indonesia,"Type, p.328","type of the species, applies to autonym var. obscura; status not printed; printed as Burck s.n. (= Herbarium Bogoriense No. 151344); country inferred (Sumatra)"
+Pouteria duclitan,isoneotype,NSW,,Merrill,,,"Luzon, Manila",,Philippines,"Type, p.331","type of basionym Sideroxylon duclitan; neotype designated by Merrill 1918; printed as Merrill Spec. Blancoan. 1; a publication (Species Blancoanae), not a specimen"
+Pouteria firma,holotype,BO,,Teijsmann,s.n.,,"Bangka, Plangas",Sumatra,Indonesia,"Type, p.332",type of basionym Chrysophyllum firmum; country inferred (Sumatra)
+Pouteria firma,figure specimen,,,Nooteboom,2122,,,,,"Fig. 27, p.333",all panels
+Pouteria glabra,holotype,SING,,Ridley,15770,,Sepang Mines,Selangor,Malaysia,"Type, p.332",type of basionym Sideroxylon glabrum; Peninsular Malaysia
+Pouteria glabra,isotype,K,,Ridley,15770,,Sepang Mines,Selangor,Malaysia,"Type, p.332",type of basionym Sideroxylon glabrum; Peninsular Malaysia
+Pouteria linggensis,holotype,BO,,Teijsmann,s.n.,1899,"Lingga Is., Bt. Besar",Sumatra,Indonesia,"Type, p.334",type of basionym Sideroxylon linggense; year printed in parentheses after s.n. (taken as collection year); country inferred (Sumatra)
+Pouteria linggensis,isotype,L,,Teijsmann,s.n.,1899,"Lingga Is., Bt. Besar",Sumatra,Indonesia,"Type, p.334",type of basionym Sideroxylon linggense; year printed in parentheses after s.n. (taken as collection year); country inferred (Sumatra)
+Pouteria linggensis,figure specimen,,,SAN,42022,,,,,"Fig. 28, p.335",collection series number; panels A–D
+Pouteria linggensis,figure specimen,,,SAN,23860,,,,,"Fig. 28, p.335",collection series number; panels E–F
+Pouteria maclayana,holotype,MEL,,Miklucho-Maclay,s.n.,,"SE New Guinea, Western division, Oriomo R., Wuroi",,,"Type, p.336",type of basionym Illipe maclayana
+Pouteria maclayana,isotype,P,,Miklucho-Maclay,s.n.,,"SE New Guinea, Western division, Oriomo R., Wuroi",,,"Type, p.336",type of basionym Illipe maclayana
+Pouteria maingayi,holotype,K,,Maingay,993,,Sg. Udang,Melaka,Malaysia,"Type, p.337",type of basionym Sideroxylon maingayi; Peninsular Malaysia; printed as Malacca
+Pouteria malaccensis,holotype,SING,,Maingay,994,,,Melaka,Malaysia,"Type, p.337",type of basionym Sideroxylon malaccense; Peninsular Malaysia; printed as Malacca
+Pouteria malaccensis,isotype,L,,Maingay,994,,,Melaka,Malaysia,"Type, p.337",type of basionym Sideroxylon malaccense; Peninsular Malaysia; printed as Malacca
+Pouteria malaccensis,isotype,P,,Maingay,994,,,Melaka,Malaysia,"Type, p.337",type of basionym Sideroxylon malaccense; Peninsular Malaysia; printed as Malacca
+Pouteria mindanaensis,possible holotype,PNH,,Clemens,1126,,Mindanao,,Philippines,"Type, p.338",type of basionym Planchonella mindanaensis; † destroyed; printed with ?
+Pouteria mindanaensis,isotype,BO,,Clemens,1126,,Mindanao,,Philippines,"Type, p.338",type of basionym Planchonella mindanaensis
+Pouteria mindanaensis,isotype,G,,Clemens,1126,,Mindanao,,Philippines,"Type, p.338",type of basionym Planchonella mindanaensis
+Pouteria mindanaensis,isotype,K,,Clemens,1126,,Mindanao,,Philippines,"Type, p.338",type of basionym Planchonella mindanaensis
+Pouteria mindanaensis,isotype,L,,Clemens,1126,,Mindanao,,Philippines,"Type, p.338",type of basionym Planchonella mindanaensis
+Pouteria mindanaensis,figure specimen,,,S,46953,,,,,"Fig. 29, p.339",collection series number; all panels
+Pouteria obovata,holotype,K,,Banks,s.n.,,,,Australia,"Type, p.340",type of basionym Sersalisia obovata
+Pouteria obovata,figure specimen,,,S,36619,,,,,"Fig. 30, p.341",collection series number; panels A–C
+Pouteria obovata,figure specimen,,,S,37143,,,,,"Fig. 30, p.341",collection series number; panels D–F
+Sarcosperma paniculatum,holotype,K,,King’s Collector,8086,,Batang Padang,Perak,Malaysia,"Type, p.344",type of basionym Bracea paniculata; Peninsular Malaysia
+Sarcosperma paniculatum,figure specimen,,,Maradjo,142,,,,,"Fig. 31, p.345",printed as Maradjo 142 (= Meijer 5005); panels A–C
+Sarcosperma paniculatum,figure specimen,,,For. Dept.,CF 875,,,,,"Fig. 31, p.345",printed as For. Dept. CF 875; panels D–E
