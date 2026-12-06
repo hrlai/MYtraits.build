@@ -1,0 +1,177 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Commersonia bartramia,lectotype,,,Rumphius,,,,,,"Type, p.336","type of basionym Muntingia bartramia; lectotype designated by Merrill 1917; printed as Rumphius Herb. Amb. 3: 87, t. 119; an illustration, not a specimen"
+Commersonia bartramia,figure specimen,,,S,59926,,,,,"Figure 1, p.335","collection series number; panels A–G"
+Commersonia bartramia,figure specimen,,,S,51522,,,,,"Figure 1, p.335","collection series number; panels H–K"
+Firmiana malayana,holotype,BO,,Kostermans,s.n.,,cultivated at the Bogor Botanic Garden,Java,Indonesia,"Type, p.339",country inferred (Java)
+Firmiana malayana,isotype,K,K 000380113,Kostermans,s.n.,,cultivated at the Bogor Botanic Garden,Java,Indonesia,"Type, p.339",country inferred (Java)
+Firmiana malayana,isotype,L,L 0012731; L 0012732; L 0012733; L 0012734,Kostermans,s.n.,,cultivated at the Bogor Botanic Garden,Java,Indonesia,"Type, p.339","country inferred (Java); printed as Barcodes L 0012731, 0012732, 0012733 & 0012734"
+Firmiana malayana,figure specimen,,,S,25513,,,,,"Figure 2, p.338","collection series number; panels A, D–E, H"
+Firmiana malayana,figure specimen,,,S,37516,,,,,"Figure 2, p.338","collection series number; panels B–C"
+Firmiana malayana,figure specimen,,,S,4004,,,,,"Figure 2, p.338","collection series number; panels F–G; caption prints S 4004 but the Distribution paragraph cites Anderson 4004 (p.339), so the series prefix may be a slip"
+Heritiera albiflora,holotype,K,K 000671677,Haviland,2262,,near Kuching,Sarawak,Malaysia,"Type, p.342",type of basionym Tarrietia albiflora; Borneo
+Heritiera albiflora,isotype,L,L 0012745,Haviland,2262,,near Kuching,Sarawak,Malaysia,"Type, p.342",type of basionym Tarrietia albiflora; Borneo
+Heritiera albiflora,isotype,SING,,Haviland,2262,,near Kuching,Sarawak,Malaysia,"Type, p.342",type of basionym Tarrietia albiflora; Borneo
+Heritiera aurea,holotype,KEP,,For. Dept. Sarawak,374,,Semengoh FR,Sarawak,Malaysia,"Type, p.344",Borneo; forest department collection number
+Heritiera aurea,isotype,SAR,,For. Dept. Sarawak,374,,Semengoh FR,Sarawak,Malaysia,"Type, p.344",Borneo; forest department collection number
+Heritiera aurea,figure specimen,,,For. Dept. Sarawak,374,,,,,"Figure 3, p.343",panels A–C; same collection as the type
+Heritiera borneensis,holotype,PNH,,Villamil,3 (Bur. Sci.),,,Sabah,Malaysia,"Type, p.344",type of basionym Tarrietia borneensis; holotype possibly destroyed; Bureau of Science number as printed; Borneo
+Heritiera borneensis,isotype,US,00810638,Villamil,3 (Bur. Sci.),,,Sabah,Malaysia,"Type, p.344",type of basionym Tarrietia borneensis; Bureau of Science number as printed; Borneo
+Heritiera borneensis,holotype,K,K 000671690,Derry,s.n.,,loc. incert.,Melaka,Malaysia,"Type, p.344","type of heterotypic synonym Tarrietia unifoliolata; printed as Malacca, loc. incert. (locality uncertain); country inferred (Malacca)"
+Heritiera catappa,holotype,SING,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,A,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,BO,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,BRI,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,KEP,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,L,L 0062814,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera catappa,isotype,SAN,,G.H.S. Wood,SAN 16756,,"Sipitang district, Ulu Mendalong",Sabah,Malaysia,"Type, p.345",Borneo
+Heritiera elata,holotype,SING,,Ridley,6015,,Singapore Botanic Garden,Singapore,Singapore,"Type, p.346",country inferred (Singapore)
+Heritiera elata,isotype,K,K 000671694,Ridley,6015,,Singapore Botanic Garden,Singapore,Singapore,"Type, p.346",country inferred (Singapore)
+Heritiera globosa,holotype,BO,,Teijsmann,s.n.,,Kapuas R.,Kalimantan,Indonesia,"Type, p.346",printed as s.n. (= HB 123456); Borneo; country inferred (Kalimantan)
+Heritiera globosa,isotype,K,K 000671681,Teijsmann,s.n.,,Kapuas R.,Kalimantan,Indonesia,"Type, p.346",printed as s.n. (= HB 123456); Borneo; country inferred (Kalimantan)
+Heritiera globosa,isotype,L,L 0012747,Teijsmann,s.n.,,Kapuas R.,Kalimantan,Indonesia,"Type, p.346",printed as s.n. (= HB 123456); Borneo; country inferred (Kalimantan)
+Heritiera globosa,isotype,UC,,Teijsmann,s.n.,,Kapuas R.,Kalimantan,Indonesia,"Type, p.346",printed as s.n. (= HB 123456); Borneo; country inferred (Kalimantan)
+Heritiera globosa,figure specimen,,,SAN,55981,,,,,"Figure 4, p.347","collection series number; panels A–E"
+Heritiera globosa,figure specimen,,,S,16700,,,,,"Figure 4, p.347","collection series number; panels F–I"
+Heritiera impressinervia,holotype,KEP,171996,Suhaile,FD FMS 37055,,"14.5 mile, Tutong Road",,Brunei,"Type, p.348",Borneo; FD FMS = Forest Department Federated Malay States number series
+Heritiera javanica,holotype,L,L 0012748,Blume,s.n.,,,Java,Indonesia,"Type, p.349",type of basionym Tarrietia javanica; collector printed as Blume? (query in source); country inferred (Java)
+Heritiera javanica,isotype,BO,,Blume,s.n.,,,Java,Indonesia,"Type, p.349",type of basionym Tarrietia javanica; collector printed as Blume? (query in source); country inferred (Java)
+Heritiera javanica,isotype,L,L 0012749; L 0012750; L 0012751; L 0012752; L 0012753; L 0012754,Blume,s.n.,,,Java,Indonesia,"Type, p.349","type of basionym Tarrietia javanica; collector printed as Blume? (query in source); country inferred (Java); printed as Barcodes L 0012749, 0012750, 0012751, 0012752, 0012753 & 0012754"
+Heritiera littoralis,lectotype,,,Rheede,,,,,,"Type, p.350","lectotype designated here (by the flora authors); printed as Rheede Mal. 6 (1686) 37, t. 21; an illustration, not a specimen"
+Heritiera littoralis,figure specimen,,,S,72620,,,,,"Figure 5, p.351","collection series number; panels A–B"
+Heritiera littoralis,figure specimen,,,S,38250,,,,,"Figure 5, p.351","collection series number; panels C–E"
+Heritiera littoralis,figure specimen,,,S,41960,,,,,"Figure 5, p.351","collection series number; panel F"
+Heritiera littoralis,figure specimen,,,S,33500,,,,,"Figure 5, p.351","collection series number; panels G–H"
+Heritiera magnifica,holotype,BO,,Jugah Kudi,S 27752,,"Bintulu district, outside Niah FR",Sarawak,Malaysia,"Type, p.352",Borneo
+Heritiera magnifica,isotype,L,L 0012756,Jugah Kudi,S 27752,,"Bintulu district, outside Niah FR",Sarawak,Malaysia,"Type, p.352",Borneo
+Heritiera magnifica,isotype,SAR,,Jugah Kudi,S 27752,,"Bintulu district, outside Niah FR",Sarawak,Malaysia,"Type, p.352",Borneo
+Heritiera magnifica,isotype,SING,,Jugah Kudi,S 27752,,"Bintulu district, outside Niah FR",Sarawak,Malaysia,"Type, p.352",Borneo
+Heritiera simplicifolia,lectotype,K,K 000671697,Maingay,1574,,,Melaka,Malaysia,"Type, p.352","type of basionym Tarrietia simplicifolia; lectotype designated here (by the flora authors); printed as Maingay 1574 (= Kew Distrib. 231), Peninsular Malaysia, Malacca; country inferred"
+Heritiera simplicifolia,figure specimen,,,S,15428,,,,,"Figure 6, p.353","collection series number; panels A–B"
+Heritiera simplicifolia,figure specimen,,,S,36833,,,,,"Figure 6, p.353","collection series number; panels C–G"
+Heritiera simplicifolia,figure specimen,,,KEP,98190,,,,,"Figure 6, p.353","collection series number (Forest Research Institute Malaysia); panel H"
+Heritiera sumatrana,lectotype,BO,,Teijsmann,s.n.,,"Palembang, Muara Dua",Sumatra,Indonesia,"Type, p.354","type of basionym Tarrietia sumatrana; lectotype designated here (by the flora authors); country inferred (Sumatra)"
+Heritiera sumatrana,isolectotype,L,L 0012759,Teijsmann,s.n.,,"Palembang, Muara Dua",Sumatra,Indonesia,"Type, p.354","type of basionym Tarrietia sumatrana; lectotype designated here (by the flora authors); country inferred (Sumatra)"
+Heritiera sumatrana,figure specimen,,,SAN,39696,,,,,"Figure 7, p.355","collection series number; panels A–B"
+Heritiera sumatrana,figure specimen,,,Kostermans,21161,,,,,"Figure 7, p.355",panels C–F
+Kleinhovia hospita,type,LINN,1073.1,Kleinhoff,s.n.,,,,,"Type, p.357",No status word printed; printed as Herb. LINN. No 1073.1; LINN
+Kleinhovia hospita,figure specimen,,,SAN,47704,,,,,"Figure 8, p.358","collection series number; panels A–F"
+Kleinhovia hospita,figure specimen,,,SAN,88480,,,,,"Figure 8, p.358","collection series number; panels G–I"
+Leptonychia caudata,lectotype,K-W,,Wallich,Cat. 1099,,Penang,Penang,Malaysia,"Type, p.359","type of basionym Grewia caudata; lectotype designated here (by the flora authors); collection date printed as August or November 1822 (ambiguous, left blank); printed as Peninsular Malaysia, Penang; country inferred"
+Leptonychia caudata,isolectotype,L,L 0012764; L 0012765; L 0062818,Wallich,Cat. 1099,,Penang,Penang,Malaysia,"Type, p.359","type of basionym Grewia caudata; lectotype designated here (by the flora authors); collection date printed as August or November 1822 (ambiguous, left blank); printed as Barcodes L 0012764, 0012765 & 0062818; country inferred"
+Leptonychia caudata,isolectotype,P,,Wallich,Cat. 1099,,Penang,Penang,Malaysia,"Type, p.359","type of basionym Grewia caudata; lectotype designated here (by the flora authors); collection date printed as August or November 1822 (ambiguous, left blank); country inferred"
+Leptonychia caudata,figure specimen,,,Chew,CWL 1338,,,,,"Figure 9, p.360",panels A–C
+Leptonychia caudata,figure specimen,,,S,36669,,,,,"Figure 9, p.360","collection series number; panels D–H"
+Leptonychia caudata,figure specimen,,,SAN,90279,,,,,"Figure 9, p.360","collection series number; panels I–J"
+Melochia umbellata,type,,,,,,,,,"Type, p.364","type of basionym Visenia umbellata; printed as ""Type: not traced""; no collector or herbarium given"
+Melochia umbellata,figure specimen,,,SAN,69382,,,,,"Figure 10, p.363","collection series number; panels A–E"
+Melochia umbellata,figure specimen,,,FRI,11772,,,,,"Figure 10, p.363","collection series number (Forest Research Institute Malaysia); panels F–H"
+Pterocymbium tinctorium,neotype,K,,Merrill,Species Blancoanae 870,1915-03,"Laguna Prov., Mt. Maquiling",Luzon,Philippines,"Type, p.365","type of basionym Heritiera tinctoria; neotype designated here (by the flora authors)"
+Pterocymbium tubulatum,lectotype,K,K 000671561,Maingay,2632,,,Melaka,Malaysia,"Type, p.368","type of basionym Sterculia tubulata; lectotype designated here (by the flora authors); printed as Maingay 2632 (= Kew Distr. 228), Peninsular Malaysia, Malacca; country inferred"
+Pterocymbium tubulatum,isolectotype,K,K 000671563,Maingay,2632,,,Melaka,Malaysia,"Type, p.368","type of basionym Sterculia tubulata; lectotype designated here (by the flora authors); isolectotype at the same herbarium (K) as the lectotype, as printed; country inferred"
+Pterocymbium tubulatum,holotype,,,Elmer,21894,,Tawao = Tawau,Sabah,Malaysia,"Type, p.368","type of heterotypic synonym Pterocymbium parviflorum; holotype not seen (n.v.), herbarium not printed; Borneo"
+Pterocymbium tubulatum,isotype,L,L 0012779,Elmer,21894,,Tawao = Tawau,Sabah,Malaysia,"Type, p.368",type of heterotypic synonym Pterocymbium parviflorum; Borneo
+Pterocymbium tubulatum,isotype,US,00902066,Elmer,21894,,Tawao = Tawau,Sabah,Malaysia,"Type, p.368",type of heterotypic synonym Pterocymbium parviflorum; Borneo
+Pterocymbium tubulatum,figure specimen,,,S,19289,,,,,"Figure 11, p.367","collection series number; panels A–B"
+Pterocymbium tubulatum,figure specimen,,,S,18650,,,,,"Figure 11, p.367","collection series number; panels C–G"
+Pterocymbium tubulatum,figure specimen,,,FRI,6524,,,,,"Figure 11, p.367","collection series number (Forest Research Institute Malaysia); panels H–I"
+Pterocymbium tubulatum,figure specimen,,,S,19266,,,,,"Figure 11, p.367","collection series number; panels J–L"
+Pterospermum diversifolium,lectotype,K,K 000671873,Blume,s.n.,,,Java,Indonesia,"Type, p.370","lectotype designated here (by the flora authors); country inferred (Java)"
+Pterospermum diversifolium,figure specimen,,,SAN,82342,,,,,"Figure 12, p.371","collection series number; panels A–C"
+Pterospermum diversifolium,figure specimen,,,SAN,77136,,,,,"Figure 12, p.371","collection series number; panel D"
+Pterospermum diversifolium,figure specimen,,,Hose,s.n.,1895-04-23,,,,"Figure 12, p.371",printed as Hose s.n. 23.4.1895; panels E–F
+Pterospermum elongatum,lectotype,L,L 0698622,Korthals,s.n.,,"Banjarmasin, Doesoen, along Kapuas R.",Kalimantan,Indonesia,"Type, p.372","lectotype designated here (by the flora authors); Borneo; country inferred (Kalimantan)"
+Pterospermum javanicum,type,,,Junghuhn,s.n.,,,Java,Indonesia,"Type, p.373",No status word printed; printed as untraced; country inferred (Java)
+Pterospermum subpeltatum,holotype,NY,,Williams,2350,,"Zamboanga, Sax R.",Mindanao,Philippines,"Type, p.374","printed as Mindanao, Zamboanga, Sax R."
+Pterospermum subpeltatum,isotype,NY,,Williams,2350,,"Zamboanga, Sax R.",Mindanao,Philippines,"Type, p.374","isotype at the same herbarium (NY) as the holotype, as printed; printed as Mindanao, Zamboanga, Sax R."
+Pterospermum subpeltatum,holotype,K,K 000671872,Haviland,2125,,Belaga,Sarawak,Malaysia,"Type, p.374",type of heterotypic synonym Pterospermum stapfianum; Borneo
+Pterospermum subpeltatum,isotype,L,L 0062821,Haviland,2125,,Belaga,Sarawak,Malaysia,"Type, p.374",type of heterotypic synonym Pterospermum stapfianum; Borneo
+Pterygota horsfieldii,holotype,BM,,Horsfield,s.n.,,,Java,Indonesia,"Type, p.375","type of basionym Tetradia horsfieldii; country inferred (Java)"
+Pterygota horsfieldii,isotype,K,K 000671573,Horsfield,s.n.,,,Java,Indonesia,"Type, p.375","type of basionym Tetradia horsfieldii; country inferred (Java)"
+Pterygota horsfieldii,figure specimen,,,Kostermans,5365,,,,,"Figure 13, p.376","panels A, F–G"
+Pterygota horsfieldii,figure specimen,,,SAN A,3680,,,,,"Figure 13, p.376","collection series number (SAN A series; cited as G.H.S. Wood SAN A 3680 on p.377); panels B–E"
+Scaphium affine,lectotype,K,K 000582407,Maingay,1856,,,Melaka,Malaysia,"Type, p.379","type of basionym Sterculia affinis; lectotype designated by Phonsena & Wilkie 2008; printed as Maingay 1856 (= Kew Distrib. 225), Peninsular Malaysia, Malacca; country inferred"
+Scaphium burkillfilii,holotype,SING,,Ilias Paie,S 15575,,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.380",Borneo
+Scaphium burkillfilii,isotype,BO,,Ilias Paie,S 15575,,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.380",Borneo
+Scaphium burkillfilii,isotype,K,K 000582404,Ilias Paie,S 15575,,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.380",Borneo
+Scaphium burkillfilii,isotype,SAN,,Ilias Paie,S 15575,,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.380",Borneo
+Scaphium burkillfilii,isotype,SAR,,Ilias Paie,S 15575,,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.380",Borneo
+Scaphium longiflorum,lectotype,K,K 000582405,Scortechini,2077,,,Perak,Malaysia,"Type, p.381","lectotype designated by Wilkie 2009; printed as Peninsular Malaysia, Perak; country inferred"
+Scaphium longiflorum,isolectotype,BO,,Scortechini,2077,,,Perak,Malaysia,"Type, p.381","lectotype designated by Wilkie 2009; printed as Peninsular Malaysia, Perak; country inferred"
+Scaphium longiflorum,isolectotype,SING,,Scortechini,2077,,,Perak,Malaysia,"Type, p.381","lectotype designated by Wilkie 2009; printed as Peninsular Malaysia, Perak; country inferred"
+Scaphium longipetiolatum,holotype,K,K 000582402,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,isotype,BO,,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,isotype,L,L 0096417,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,isotype,SAN,,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,isotype,SAR,,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,isotype,SING,,Meijer,SAN 19494,,Tawau River FR,Sabah,Malaysia,"Type, p.381",type of basionym Microcos longipetiolata; Borneo
+Scaphium longipetiolatum,figure specimen,,,SAN,135160,,,,,"Figure 14, p.382","collection series number; panel A"
+Scaphium longipetiolatum,figure specimen,,,S,46567,,,,,"Figure 14, p.382","collection series number; panels B–F"
+Scaphium longipetiolatum,figure specimen,,,SAN,116855,,,,,"Figure 14, p.382","collection series number; panels G–H"
+Scaphium macropodum,lectotype,L,L 0012789,Teijsmann,4225,,"Gedang Areta, Lampongs Tarabangi",Sumatra,Indonesia,"Type, p.384","type of basionym Carpophyllium macropodum; lectotype designated by Wilkie 2009; country inferred (Sumatra)"
+Scaphium macropodum,isolectotype,BO,,Teijsmann,4225,,"Gedang Areta, Lampongs Tarabangi",Sumatra,Indonesia,"Type, p.384","type of basionym Carpophyllium macropodum; lectotype designated by Wilkie 2009; country inferred (Sumatra)"
+Scaphium macropodum,isolectotype,K,K 000582400,Teijsmann,4225,,"Gedang Areta, Lampongs Tarabangi",Sumatra,Indonesia,"Type, p.384","type of basionym Carpophyllium macropodum; lectotype designated by Wilkie 2009; country inferred (Sumatra)"
+Scaphium parviflorum,holotype,SAR,,Bernard Lee,S 46416,,"Miri district, Lambir Hills National Park",Sarawak,Malaysia,"Type, p.385",Borneo
+Scaphium parviflorum,isotype,K,K 000582401,Bernard Lee,S 46416,,"Miri district, Lambir Hills National Park",Sarawak,Malaysia,"Type, p.385",Borneo
+Scaphium parviflorum,isotype,L,L 0096555,Bernard Lee,S 46416,,"Miri district, Lambir Hills National Park",Sarawak,Malaysia,"Type, p.385",Borneo
+Sterculia ceramica,holotype,BM,,Beccari,s.n.,1802-03,Ceram (Seram),Maluku,Indonesia,"Type, p.388","printed as Moluccas (Maluku), Ceram (Seram), March 1802; year 1802 as printed (Beccari was born in 1843, so probably an error in the source); country inferred (Maluku)"
+Sterculia coccinea,holotype,,,Jack,s.n.,,Penang,Penang,Malaysia,"Type, p.389","holotype lost; printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia coccinea,isotype,K-W,,Jack,s.n.,,Penang,Penang,Malaysia,"Type, p.389","printed as isotype [= Wallich Cat. No 1138] K-W; printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia coccinea,holotype,A,,Castillo,665,,,Sabah,Malaysia,"Type, p.389",type of heterotypic synonym Sterculia membranacea; not seen (n.v.); Borneo
+Sterculia coccinea,holotype,A,,Native Collector,1382,,,Sarawak,Malaysia,"Type, p.389",type of heterotypic synonym Sterculia acuminatissima; not seen (n.v.); Borneo
+Sterculia cordata,lectotype,L,L 0012798,Blume,590,,,Java,Indonesia,"Type, p.390","lectotype designated by Tantra 1976; country inferred (Java)"
+Sterculia cordata var. montana,holotype,PNH,,Elmer,6761,1904-11,Mt. Marivales,Luzon,Philippines,"Type, p.391",type of basionym Sterculia montana; holotype not seen (n.v.)
+Sterculia cordata var. montana,isotype,E,,Elmer,6761,1904-11,Mt. Marivales,Luzon,Philippines,"Type, p.391",type of basionym Sterculia montana
+Sterculia cordata var. montana,isotype,K,K 000671761,Elmer,6761,1904-11,Mt. Marivales,Luzon,Philippines,"Type, p.391",type of basionym Sterculia montana
+Sterculia cuspidata,holotype,BM,,Raffles,s.n.,,,Sumatra,Indonesia,"Type, p.391",country inferred (Sumatra)
+Sterculia foetida,type,LINN,1143.1,,,,,Sri Lanka,Sri Lanka,"Type, p.392","No status word printed; printed as LINN 1143.1, Sri Lanka (LINN); no collector given"
+Sterculia gilva,holotype,L,,Diepenhorst,HB 2233,,Pariaman,Sumatra,Indonesia,"Type, p.393",country inferred (Sumatra)
+Sterculia gilva,isotype,BO,,Diepenhorst,HB 2233,,Pariaman,Sumatra,Indonesia,"Type, p.393",country inferred (Sumatra)
+Sterculia gilva,isotype,K,,Diepenhorst,HB 2233,,Pariaman,Sumatra,Indonesia,"Type, p.393",country inferred (Sumatra)
+Sterculia lancaviensis,syntype,K,,Ridley,s.n.,,"Langkawi Is., Kuah",Kedah,Malaysia,"Type, p.394","printed as Peninsular Malaysia, Langkawi Is., Kuah; state and country inferred"
+Sterculia lancaviensis,syntype,SING,,Ridley,s.n.,,"Langkawi Is., Kuah",Kedah,Malaysia,"Type, p.394","printed as Peninsular Malaysia, Langkawi Is., Kuah; state and country inferred"
+Sterculia lancaviensis,syntype,K,K 000671726; K 671727,Curtis,3414,,"Langkawi Is., Terutau",Kedah,Malaysia,"Type, p.394","printed as Barcodes K 000671726 & 671727; state and country inferred"
+Sterculia lancaviensis,syntype,SING,,Curtis,3414,,"Langkawi Is., Terutau",Kedah,Malaysia,"Type, p.394",state and country inferred
+Sterculia longipetiolata,lectotype,L,L 0062827,Ramos,1725,,Sandakan,Sabah,Malaysia,"Type, p.395","lectotype designated by Tantra 1976; Borneo"
+Sterculia longipetiolata,isolectotype,BO,,Ramos,1725,,Sandakan,Sabah,Malaysia,"Type, p.395","lectotype designated by Tantra 1976; Borneo"
+Sterculia longipetiolata,isolectotype,K,,Ramos,1725,,Sandakan,Sabah,Malaysia,"Type, p.395","lectotype designated by Tantra 1976; Borneo"
+Sterculia macrophylla,holotype,G,,La Haye,s.n.,,,Java,Indonesia,"Type, p.395",country inferred (Java)
+Sterculia megistophylla,holotype,BM,,Robinson & Kloss,s.n.,,"Kerinci, Sg. Kumbang",Sumatra,Indonesia,"Type, p.396",country inferred (Sumatra)
+Sterculia megistophylla,isotype,K,K 000671786,Robinson & Kloss,s.n.,,"Kerinci, Sg. Kumbang",Sumatra,Indonesia,"Type, p.396",country inferred (Sumatra)
+Sterculia oblongata,holotype,BM,,Cuming,516,,,Luzon,Philippines,"Type, p.397",
+Sterculia oblongata,isotype,K,,Cuming,516,,,Luzon,Philippines,"Type, p.397",
+Sterculia oblongata,isotype,L,L 0062828,Cuming,516,,,Luzon,Philippines,"Type, p.397",
+Sterculia parviflora,type,K,,Roxburgh,drawing no. 2531,,,,India,"Type, p.398","No status word printed; printed as Roxburgh's drawing no. 2531, India (K); an illustration, not a specimen"
+Sterculia parvifolia,holotype,K-W,,Wallich,1123,,Penang,Penang,Malaysia,"Type, p.399","printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia parvifolia,isotype,BM,,Wallich,1123,,Penang,Penang,Malaysia,"Type, p.399","printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia parvifolia,isotype,E,,Wallich,1123,,Penang,Penang,Malaysia,"Type, p.399","printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia parvifolia,isotype,K,,Wallich,1123,,Penang,Penang,Malaysia,"Type, p.399","printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia parvifolia,isotype,L,L 0012847,Wallich,1123,,Penang,Penang,Malaysia,"Type, p.399","printed as Peninsular Malaysia, Penang; country inferred"
+Sterculia rhoidifolia,holotype,K,K 000671780,Haviland,2123,,near Kuching,Sarawak,Malaysia,"Type, p.399",Borneo
+Sterculia rhoidifolia,isotype,BM,,Haviland,2123,,near Kuching,Sarawak,Malaysia,"Type, p.399",Borneo
+Sterculia rhoidifolia,isotype,CAL,,Haviland,2123,,near Kuching,Sarawak,Malaysia,"Type, p.399",Borneo
+Sterculia rhoidifolia,isotype,L,L 0012852,Haviland,2123,,near Kuching,Sarawak,Malaysia,"Type, p.399",Borneo
+Sterculia rhoidifolia,figure specimen,,,S,30190,,,,,"Figure 15, p.400","collection series number; panels A–B"
+Sterculia rhoidifolia,figure specimen,,,SAN,33619,,,,,"Figure 15, p.400","collection series number; panels C–E"
+Sterculia rhoidifolia,figure specimen,,,S,12392,,,,,"Figure 15, p.400","collection series number; panel F"
+Sterculia rhynchophylla,holotype,B,,Beccari,3629,,,Sarawak,Malaysia,"Type, p.401","holotype not seen (n.v.); Borneo"
+Sterculia rubiginosa,holotype,P,,Jussieu & Thouin,462,,,Java,Indonesia,"Type, p.402","country inferred (Java)"
+Sterculia rubiginosa,isotype,LINN,,Jussieu & Thouin,462,,,Java,Indonesia,"Type, p.402","country inferred (Java)"
+Sterculia rubiginosa var. setistipula,holotype,UC,,Elmer,21818,,[Elphistone Prov.] Tawau district,Sabah,Malaysia,"Type, p.403","type of basionym Sterculia setistipula; Borneo"
+Sterculia rubiginosa var. setistipula,isotype,BM,,Elmer,21818,,[Elphistone Prov.] Tawau district,Sabah,Malaysia,"Type, p.403","type of basionym Sterculia setistipula; Borneo"
+Sterculia rubiginosa var. setistipula,isotype,K,,Elmer,21818,,[Elphistone Prov.] Tawau district,Sabah,Malaysia,"Type, p.403","type of basionym Sterculia setistipula; Borneo"
+Sterculia rubiginosa var. setistipula,isotype,L,L 0012863,Elmer,21818,,[Elphistone Prov.] Tawau district,Sabah,Malaysia,"Type, p.403","type of basionym Sterculia setistipula; Borneo"
+Sterculia rubiginosa var. divaricata,holotype,GH,,Wenzel,93,,Leyte Is.,Leyte,Philippines,"Type, p.404","type of basionym Sterculia divaricata"
+Sterculia rubiginosa var. divaricata,isotype,A,,Wenzel,93,,Leyte Is.,Leyte,Philippines,"Type, p.404","type of basionym Sterculia divaricata"
+Sterculia scortechinii,holotype,K,K 000671735,Scortechini,2068,,,Perak,Malaysia,"Type, p.404","printed as Peninsular Malaysia, Perak; country inferred"
+Sterculia scortechinii,isotype,BM,,Scortechini,2068,,,Perak,Malaysia,"Type, p.404","printed as Peninsular Malaysia, Perak; country inferred"
+Sterculia scortechinii,isotype,L,L 0012865,Scortechini,2068,,,Perak,Malaysia,"Type, p.404","printed as Peninsular Malaysia, Perak; country inferred"
+Sterculia stipulata,holotype,L,L 0062833,Korthals,s.n.,,,Kalimantan,Indonesia,"Type, p.405","Borneo; country inferred (Kalimantan)"
+Sterculia stipulata,figure specimen,,,SAN,142167,,,,,"Figure 16, p.406","collection series number; panels A–C"
+Sterculia stipulata,figure specimen,,,SAN,89142,,,,,"Figure 16, p.406","collection series number; panel D"
+Sterculia stipulata,figure specimen,,,SAN,115376,,,,,"Figure 16, p.406","collection series number; panel E"
+Sterculia stipulata,figure specimen,,,SAN,90982,,,,,"Figure 16, p.406","collection series number; panel F"
+Sterculia stipulata,figure specimen,,,SAN,95674,,,,,"Figure 16, p.406","collection series number; panels G–H"
+Sterculia campaniflora,type,,,Hose,450,,Baram,Sarawak,Malaysia,"Type, p.407","No status word printed; printed as untraced; Borneo; other specimens cited (also untraced): Haviland 734, Brunei, Limbang; Motley 948, Kalimantan, Banjarmasin"
+Sterculia elmeri,holotype,UC,,Elmer,20563,,near Tawau,Sabah,Malaysia,"Type, p.407","holotype not seen (n.v.); Borneo"
+Sterculia elmeri,isotype,L,L 0062825,Elmer,20563,,near Tawau,Sabah,Malaysia,"Type, p.407","only images seen; Borneo"
+Sterculia elmeri,isotype,MO,959258,Elmer,20563,,near Tawau,Sabah,Malaysia,"Type, p.407","only images seen; Borneo"

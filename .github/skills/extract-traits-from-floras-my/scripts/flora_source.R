@@ -21,8 +21,11 @@ lag <- dplyr::lag
 # could not map (U+FFFD, private use), common with unembedded fonts, plus the
 # dot operator U+22C5 that a Symbol font gave for the multiplication sign
 # (Adema_1996), and the Greek question mark U+037E printed for every ";" in
-# four TFSS PDFs (Ashton_2004; flora_read_pdf_lines() converts it).
-.flora_bad_glyph_re <- "[\ufffd\ue000-\uf8ff\u22c5\u037e]"
+# four TFSS PDFs (Ashton_2004; flora_read_pdf_lines() converts it), and C0
+# control characters other than tab and line breaks: Sterculiaceae (TFSS vol.
+# 7) prints every multiplication sign as U+0001 (Wilkie_2011), and Myrtaceae
+# and Lamiaceae also hold hundreds of them.
+.flora_bad_glyph_re <- "[\ufffd\ue000-\uf8ff\u22c5\u037e\u0001-\u0008\u000b\u000c\u000e-\u001f]"
 
 flora_pdf_check <- function(file) {
   info <- pdftools::pdf_info(file)

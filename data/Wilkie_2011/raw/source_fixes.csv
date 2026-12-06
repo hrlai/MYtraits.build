@@ -1,0 +1,2 @@
+pattern,replacement,page,reason
+"\x{0001}",×,,"the text layer prints every multiplication sign as U+0001 (shown as a double space, '5–12  2–5 cm'); checked on the page image of p. 342 (Heritiera albiflora)"

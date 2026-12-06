@@ -1,0 +1,59 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Commersonia bartramia,species,accepted,35,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Firmiana malayana,species,accepted,33,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Heritiera albiflora,species,accepted,35,
+Heritiera aurea,species,accepted,28,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
+Heritiera borneensis,species,accepted,20,
+Heritiera catappa,species,accepted,21,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
+Heritiera elata,species,accepted,37,Description says 'Female flowers unknown': no values for those organs copied down.
+Heritiera globosa,species,accepted,32,Description says 'Female flowers unknown': no values for those organs copied down.
+Heritiera impressinervia,species,accepted,26,
+Heritiera javanica,species,accepted,32,
+Heritiera littoralis,species,accepted,33,
+Heritiera magnifica,species,accepted,26,"Description says 'Male flowers unknown', 'Fruit carpels unknown': no values for those organs copied down."
+Heritiera simplicifolia,species,accepted,36,
+Heritiera sumatrana,species,accepted,39,
+Kleinhovia hospita,species,accepted,26,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Leptonychia caudata,species,accepted,49,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Melochia umbellata,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Pterocymbium tinctorium,species,accepted,37,
+Pterocymbium tubulatum,species,accepted,40,
+Pterospermum diversifolium,species,accepted,46,
+Pterospermum elongatum,species,accepted,43,
+Pterospermum javanicum,species,accepted,44,
+Pterospermum subpeltatum,species,accepted,42,
+Pterygota horsfieldii,species,accepted,37,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Scaphium affine,species,accepted,49,
+Scaphium burkillfilii,species,accepted,31,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
+Scaphium longiflorum,species,accepted,54,
+Scaphium longipetiolatum,species,accepted,45,
+Scaphium macropodum,species,accepted,51,
+Scaphium parviflorum,species,accepted,52,Description says 'Male flowers unknown': no values for those organs copied down.
+Sterculia campaniflora,species,incompletely known,0,"Incompletely known species (p. 407): nomenclature only, no description; not scored."
+Sterculia ceramica,species,accepted,42,Description says 'Female flowers unknown': no values for those organs copied down.
+Sterculia coccinea,species,accepted,0,Described only through its one variety in Sabah and Sarawak; no species-rank rows.
+Sterculia coccinea var. coccinea,variety,accepted,46,The only variety in Sabah and Sarawak: its description is scored at variety rank.
+Sterculia cordata,species,accepted,0,Described only through its one variety in Sabah and Sarawak; no species-rank rows.
+Sterculia cordata var. montana,variety,accepted,49,The only variety in Sabah and Sarawak: its description is scored at variety rank.
+Sterculia cuspidata,species,accepted,50,
+Sterculia elmeri,species,incompletely known,0,"Incompletely known species (p. 407): nomenclature only, no description; not scored."
+Sterculia foetida,species,accepted,48,
+Sterculia gilva,species,accepted,46,
+Sterculia lancaviensis,species,accepted,45,
+Sterculia longipetiolata,species,accepted,22,Description says 'Female flowers unknown': no values for those organs copied down.
+Sterculia macrophylla,species,accepted,46,
+Sterculia megistophylla,species,accepted,41,
+Sterculia oblongata,species,accepted,50,
+Sterculia parviflora,species,accepted,42,
+Sterculia parvifolia,species,accepted,44,
+Sterculia rhoidifolia,species,accepted,41,
+Sterculia rhynchophylla,species,accepted,39,Description says 'Seeds unknown': no values for those organs copied down.
+Sterculia rubiginosa,species,accepted,44,
+Sterculia rubiginosa var. divaricata,variety,accepted,44,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
+Sterculia rubiginosa var. rubiginosa,variety,accepted,44,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
+Sterculia rubiginosa var. setistipula,variety,accepted,45,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
+Sterculia scortechinii,species,accepted,31,
+Sterculia stipulata,species,accepted,42,
+Byttneria,genus,key annotation,1,"Climbing genus (c. 4 species in Sabah and Sarawak) described only as an annotation in the key to genera (pp. 332--333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row."
+Abroma,genus,key annotation,1,"Shrubby genus (less than 4 m tall; 'probably only a single variable species, A. augusta') described only as an annotation in the key to genera (p. 333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row."
+Melochia corchorifolia,species,key annotation,1,"Herb or shrub annotated in the key to Melochia species (p. 362), not treated as a tree; in Borneo (no Sabah or Sarawak locality); only its habit is scored, from raw/manual_rows.csv."
