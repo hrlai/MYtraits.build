@@ -83,7 +83,9 @@ flora_norm <- function(x) {
       "\\1 \\3 \\2"
     ) |>
     str_replace_all("\u2013 ", "\u2013") |>
-    # a hyphen between digits is a range ("4-5 flowers")
+    # a hyphen or minus sign (U+2212) between digits is a range ("4-5
+    # flowers", "sepals 4\u22125", Chai_2002 p. 344)
+    str_replace_all("(?<=\\d)\\s?\u2212\\s?(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)-(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)\\s?\u2013\\s?(?=\\d)", "\u2013") |>
     str_replace_all(

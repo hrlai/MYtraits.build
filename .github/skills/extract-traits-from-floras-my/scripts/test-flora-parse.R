@@ -313,6 +313,12 @@ stopifnot(
 )
 # a hyphen between digits is a range dash
 stopifnot(flora_norm("4-5 flowers, 2-locular") == "4\u20135 flowers, 2-locular")
+# so is a minus sign, U+2212 (Chai_2002 p. 344); not between words
+stopifnot(
+  flora_norm("sepals 4\u22125, stipels 0.5 \u2212 2 mm") ==
+    "sepals 4\u20135, stipels 0.5\u20132 mm",
+  flora_norm("elliptic\u2212oblong") == "elliptic\u2212oblong"
+)
 # a dictionary regex that matches empty text stops, not hangs
 stopifnot(inherits(
   try(

@@ -528,6 +528,11 @@ had 60 species-level headings, and contained infraspecific headings.
 - Anacardiaceae (TFSS vol. 2) prints a private-use U+F020 after many "x"
   signs in sizes. `flora_read_pdf_lines()` reads it as a space
   (Kochummen_1996).
+- Many PDFs (43 of the local FPM and TFSS files) print a minus sign U+2212
+  for some range dashes ("sepals 4−5", "stipels 0.5−2 mm"). `flora_norm()`
+  reads it as a range dash between digits, so a build script needs no local
+  replacement (Chai_2002 p. 344; Kochummen_1995, Kochummen_2000,
+  Prance_1995, Soepadmo_2000 and Jones_1995 each carried one).
 - A description interrupted by a figure page or a page turn after a sentence
   end restarts with an organ word ("Twigs ...", "Leaves ...") and is
   labelled "Unlabelled note". Relabel it Description when it follows one,
