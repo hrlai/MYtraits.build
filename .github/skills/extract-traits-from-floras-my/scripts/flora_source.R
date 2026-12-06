@@ -24,7 +24,7 @@ lag <- dplyr::lag
 # four TFSS PDFs (Ashton_2004; flora_read_pdf_lines() converts it), and C0
 # control characters other than tab and line breaks: TFSS vol. 7
 # (Sterculiaceae, Myrtaceae, Lamiaceae) prints every multiplication sign as
-# U+0001 (Wilkie_2011; flora_read_pdf_lines() converts it).
+# U+0001 (Wilkie_2011; flora_read_pdf_lines() converts it inside sizes).
 .flora_bad_glyph_re <- "[\ufffd\ue000-\uf8ff\u22c5\u037e\u0001-\u0008\u000b\u000c\u000e-\u001f]"
 
 flora_pdf_check <- function(file) {
@@ -185,9 +185,10 @@ flora_pdf_text <- function(file, cache_dir = "inst/extdata/myflora/text") {
 # They also print every hyphen as U+00AD: pass `soft_hyphen = "-"`. Elsewhere
 # U+00AD is an invisible break point ("out-side", Coode_2018), so it is kept
 # by default and later removed by flora_norm().
-# TFSS vol. 7 prints every multiplication sign in its treatments as U+0001,
-# read here as one (Wilkie_2011; image-checked in Myrtaceae and Lamiaceae).
-# Its front matter, before any first_line_re, uses U+0001 once for an em dash.
+# TFSS vol. 7 prints every multiplication sign as U+0001 (Wilkie_2011). It is
+# read as one only between the numbers of a size: Lamiaceae also uses U+0001
+# for the superscript 1 of its author lines, and the front matter for an em
+# dash (page images, Myrtaceae pdf 3 and 15, Lamiaceae pdf 8).
 flora_read_pdf_lines <- function(
   file,
   first_line_re,
@@ -201,7 +202,7 @@ flora_read_pdf_lines <- function(
 ) {
   pg <- flora_pdf_text(file) |>
     str_replace_all("\\x{037E}", ";") |>
-    str_replace_all("\\x{0001}", "\u00d7") |>
+    str_replace_all("([\\d)]\\s*)\\x{0001}(?=\\s*[\\d(])", "\\1\u00d7") |>
     str_replace_all("\\x{F020}", " ")
   if (!is.null(soft_hyphen)) {
     pg <- str_replace_all(pg, "\\x{00AD}", soft_hyphen)

@@ -408,8 +408,10 @@ misreads; image checking is for scans.
     below; `flora_read_pdf_lines()` converts it, so it needs no repair), and
     C0 control characters: TFSS vol. 7 (Sterculiaceae, Myrtaceae,
     Lamiaceae) prints every "×" as U+0001, which reads as a blank between
-    the numbers of a size; `flora_read_pdf_lines()` reads it as "×", so it
-    needs no repair (Wilkie_2011; image-checked in Myrtaceae and Lamiaceae).
+    the numbers of a size; `flora_read_pdf_lines()` reads it as "×" there,
+    so it needs no repair (Wilkie_2011). Elsewhere U+0001 stays: Lamiaceae
+    prints the superscript 1 of its author lines with it, and the front
+    matter an em dash (image-checked).
     Read the image and repair the others in `raw/source_fixes.csv`. Other
     substitutes may exist: if a page image shows a sign that the layer gives as
     an unexpected character, add it to `.flora_bad_glyph_re` in

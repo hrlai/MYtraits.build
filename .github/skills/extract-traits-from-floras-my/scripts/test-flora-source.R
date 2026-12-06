@@ -50,9 +50,14 @@ tryCatch(
     l <- flora_read_pdf_lines(pdf, "^Leaves")
     stopifnot(l$t == "Leaves 7.5\u201313 x 2\u20134 cm")
     # U+0001 is the multiplication sign in TFSS vol. 7 (Wilkie_2011)
-    flora_pdf_text <- \(...) "Leaves 5\u201312 \u0001 2\u20135 cm"
+    # inside a size only, across a line break too; Lamiaceae prints the
+    # superscript 1 of its author lines as U+0001
+    flora_pdf_text <- \(...) "Leaves 5\u201312 \u0001\n(2\u2013)3 cm; Kok\u0001"
     l <- flora_read_pdf_lines(pdf, "^Leaves")
-    stopifnot(l$t == "Leaves 5\u201312 \u00d7 2\u20135 cm")
+    stopifnot(
+      l$t[1] == "Leaves 5\u201312 \u00d7",
+      l$t[2] == "(2\u2013)3 cm; Kok\u0001"
+    )
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)
