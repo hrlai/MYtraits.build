@@ -114,73 +114,73 @@ non_axile <- c("Diploknema", "Sarcosperma")
 # Sentence organs (the description order of the TFSS guide). The first sentence
 # of a description is the habit.
 sent_organs <- tribble(
-  ~organ           , ~re                                                       ,
-  "indumentum"     , "^(all parts|indumentum|young parts)\\b"                  ,
-  "latex"          , "^latex\\b"                                               ,
-  "bark"           , "^(outer |inner )?bark\\b"                                ,
-  "sapwood"        , "^(sapwood|heartwood)\\b"                                 ,
-  "twigs"          , "^(young(est|er)? )?twigs?\\b"                            ,
-  "stipules"       , "^stipules?\\b"                                           ,
-  "terminal buds"  , "^(terminal|leaf) buds?\\b"                               ,
-  "leaves"         , "^leaves|^leaf\\b"                                        ,
-  "infructescence" , "^infructescences?\\b"                                    ,
-  "inflorescences" , "^inflorescences?\\b"                                     ,
-  "flower buds"    , "^flower buds?\\b"                                        ,
-  "flowers"        , "^((male|female|bisexual) )?flowers?\\b|^sepals\\b"       ,
-  "young fruit"    , "^(young|immature) fruits?\\b"                            ,
-  "fruits"         , "^fruits?\\b"                                             ,
+  ~organ           , ~re                                                 ,
+  "indumentum"     , "^(all parts|indumentum|young parts)\\b"            ,
+  "latex"          , "^latex\\b"                                         ,
+  "bark"           , "^(outer |inner )?bark\\b"                          ,
+  "sapwood"        , "^(sapwood|heartwood)\\b"                           ,
+  "twigs"          , "^(young(est|er)? )?twigs?\\b"                      ,
+  "stipules"       , "^stipules?\\b"                                     ,
+  "terminal buds"  , "^(terminal|leaf) buds?\\b"                         ,
+  "leaves"         , "^leaves|^leaf\\b"                                  ,
+  "infructescence" , "^infructescences?\\b"                              ,
+  "inflorescences" , "^inflorescences?\\b"                               ,
+  "flower buds"    , "^flower buds?\\b"                                  ,
+  "flowers"        , "^((male|female|bisexual) )?flowers?\\b|^sepals\\b" ,
+  "young fruit"    , "^(young|immature) fruits?\\b"                      ,
+  "fruits"         , "^fruits?\\b"                                       ,
   "seeds"          , "^seeds?\\b"
 )
 # Piece and chunk labels inside a sentence (first match wins)
 part_organs <- tribble(
-  ~organ                 , ~re                                                                             ,
-  "inner bark"           , "^inner bark\\b"                                                                ,
-  "bark"                 , "^(outer )?bark\\b"                                                             ,
-  "sapwood"              , "^(sapwood|heartwood)\\b"                                                       ,
-  "buttresses"           , "^(with )?(small |steep |low )?buttress"                                        ,
-  "bole"                 , "^bole\\b"                                                                      ,
-  "crown"                , "^crown\\b"                                                                     ,
-  "trunk"                , "^trunk\\b"                                                                     ,
-  "twigs"                , "^(young(est|er)? |older )?twigs?\\b"                                           ,
-  "bud scales"           , "^bud[- ]scales?\\b"                                                            ,
-  "terminal buds"        , "^terminal buds?\\b"                                                            ,
-  "stipules"             , "^stipules?\\b"                                                                 ,
-  "stipels"              , "^stipels?\\b"                                                                  ,
-  "lamina"               , "^(leaf )?blades?\\b"                                                           ,
-  "base"                 , "^bases?\\b"                                                                    ,
-  "margin"               , "^margins?\\b"                                                                  ,
-  "acumen"               , "^(with an? [a-z ]*)?acumen\\b"                                                 ,
-  "outer sepals"         , "^(persistent )?outer sepals?\\b"                                               ,
-  "inner sepals"         , "^(persistent )?inner sepals?\\b"                                               ,
-  "persistent"           , "^persistent\\b"                                                                ,
-  "sepals"               , "^sepals?\\b|^calyx\\b"                                                         ,
-  "corolla lobes"        , "^corolla lobes?\\b"                                                            ,
-  "corolla tube"         , "^corolla tube\\b"                                                              ,
-  "lobes"                , "^(inner |outer )?lobes?\\b"                                                    ,
-  "tube"                 , "^tube\\b"                                                                      ,
-  "apex"                 , "^(apex|apices)\\b"                                                             ,
-  "midrib"               , "^midribs?\\b"                                                                  ,
-  "lateral veins"        , "^(lateral|main lateral) veins?\\b|^veins?\\b"                                  ,
-  "intercostal venation" , "^(intercostal|tertiary|higher order|minor)"                                    ,
-  "petiole"              , "^petioles?\\b"                                                                 ,
-  "brachyblasts"         , "^brachyblasts?\\b"                                                             ,
-  "bracts"               , "^(bracts?|bracteoles?)\\b"                                                     ,
-  "pedicels"             , "^pedicels?\\b"                                                                 ,
-  "corolla"              , "^(corolla|petals?)\\b"                                                         ,
-  "staminal tube"        , "^staminal tube\\b"                                                             ,
-  "staminodes"           , "^staminodes?\\b"                                                               ,
-  "stamens"              , "^stamens?\\b"                                                                  ,
-  "filaments"            , "^(free )?filaments?\\b"                                                        ,
-  "anthers"              , "^anthers?\\b"                                                                  ,
-  "disk"                 , "^(disk|disc|nectary)\\b"                                                       ,
-  "ovary"                , "^ovary\\b"                                                                     ,
-  "ovules"               , "^ovules?\\b"                                                                   ,
-  "styles"               , "^styles?\\b"                                                                   ,
-  "stigma"               , "^stigmas?\\b"                                                                  ,
-  "pericarp"             , "^(pericarp|rind|mesocarp|exocarp|endocarp)\\b"                                 ,
-  "stalk"                , "^(fruit )?stalks?\\b"                                                          ,
-  "testa"                , "^testa\\b"                                                                     ,
-  "scar"                 , "^(seed )?scars?\\b"                                                            ,
+  ~organ                 , ~re                                             ,
+  "inner bark"           , "^inner bark\\b"                                ,
+  "bark"                 , "^(outer )?bark\\b"                             ,
+  "sapwood"              , "^(sapwood|heartwood)\\b"                       ,
+  "buttresses"           , "^(with )?(small |steep |low )?buttress"        ,
+  "bole"                 , "^bole\\b"                                      ,
+  "crown"                , "^crown\\b"                                     ,
+  "trunk"                , "^trunk\\b"                                     ,
+  "twigs"                , "^(young(est|er)? |older )?twigs?\\b"           ,
+  "bud scales"           , "^bud[- ]scales?\\b"                            ,
+  "terminal buds"        , "^terminal buds?\\b"                            ,
+  "stipules"             , "^stipules?\\b"                                 ,
+  "stipels"              , "^stipels?\\b"                                  ,
+  "lamina"               , "^(leaf )?blades?\\b"                           ,
+  "base"                 , "^bases?\\b"                                    ,
+  "margin"               , "^margins?\\b"                                  ,
+  "acumen"               , "^(with an? [a-z ]*)?acumen\\b"                 ,
+  "outer sepals"         , "^(persistent )?outer sepals?\\b"               ,
+  "inner sepals"         , "^(persistent )?inner sepals?\\b"               ,
+  "persistent"           , "^persistent\\b"                                ,
+  "sepals"               , "^sepals?\\b|^calyx\\b"                         ,
+  "corolla lobes"        , "^corolla lobes?\\b"                            ,
+  "corolla tube"         , "^corolla tube\\b"                              ,
+  "lobes"                , "^(inner |outer )?lobes?\\b"                    ,
+  "tube"                 , "^tube\\b"                                      ,
+  "apex"                 , "^(apex|apices)\\b"                             ,
+  "midrib"               , "^midribs?\\b"                                  ,
+  "lateral veins"        , "^(lateral|main lateral) veins?\\b|^veins?\\b"  ,
+  "intercostal venation" , "^(intercostal|tertiary|higher order|minor)"    ,
+  "petiole"              , "^petioles?\\b"                                 ,
+  "brachyblasts"         , "^brachyblasts?\\b"                             ,
+  "bracts"               , "^(bracts?|bracteoles?)\\b"                     ,
+  "pedicels"             , "^pedicels?\\b"                                 ,
+  "corolla"              , "^(corolla|petals?)\\b"                         ,
+  "staminal tube"        , "^staminal tube\\b"                             ,
+  "staminodes"           , "^staminodes?\\b"                               ,
+  "stamens"              , "^stamens?\\b"                                  ,
+  "filaments"            , "^(free )?filaments?\\b"                        ,
+  "anthers"              , "^anthers?\\b"                                  ,
+  "disk"                 , "^(disk|disc|nectary)\\b"                       ,
+  "ovary"                , "^ovary\\b"                                     ,
+  "ovules"               , "^ovules?\\b"                                   ,
+  "styles"               , "^styles?\\b"                                   ,
+  "stigma"               , "^stigmas?\\b"                                  ,
+  "pericarp"             , "^(pericarp|rind|mesocarp|exocarp|endocarp)\\b" ,
+  "stalk"                , "^(fruit )?stalks?\\b"                          ,
+  "testa"                , "^testa\\b"                                     ,
+  "scar"                 , "^(seed )?scars?\\b"                            ,
   "cotyledons"           , "^(cotyledons?|endosperm|embryo)\\b"
 )
 match_organ <- function(x, tab) {
@@ -556,7 +556,9 @@ score_chunk <- function(cl) {
         add(cat_rows("leaf_shape", lx))
       }
     },
-    base = if (so == "leaves" && !dried && !str_detect(lx, "gland|petiole|vein")) {
+    base = if (
+      so == "leaves" && !dried && !str_detect(lx, "gland|petiole|vein")
+    ) {
       add(cat_rows("leaf_base_shape", lx))
     },
     margin = if (so == "leaves" && !dried) {
@@ -706,7 +708,9 @@ score_chunk <- function(cl) {
     },
     anthers = if (so == "flowers") {
       l <- grab(x, "long")
-      if (!is.na(l)) add(num_rows("flower_anther_length", l, cq_text = x))
+      if (!is.na(l)) {
+        add(num_rows("flower_anther_length", l, cq_text = x))
+      }
       add(cat_rows("flower_anther_orientation", lx))
     },
     ovary = if (
@@ -848,7 +852,10 @@ leaf_hairs <- function(piece) {
     case_when(
       str_detect(c, "\\b(on )?both (sides|surfaces)\\b") ~ "both",
       str_detect(c, "\\b(above|upper surface|on upper side)\\b") ~ "upper",
-      str_detect(c, "\\b(below|beneath|underneath|lower surface|on lower side)\\b") ~ "lower",
+      str_detect(
+        c,
+        "\\b(below|beneath|underneath|lower surface|on lower side)\\b"
+      ) ~ "lower",
       TRUE ~ NA_character_
     )
   }
@@ -971,7 +978,12 @@ merism_rows <- function(cl) {
     for (c in ch) {
       if (str_detect(c, "^(corolla|petals?)\\b")) {
         lab <- "corolla"
-      } else if (str_detect(c, "^(sepals?|calyx|stamens?|staminodes?|ovary|style|filaments|anthers)\\b")) {
+      } else if (
+        str_detect(
+          c,
+          "^(sepals?|calyx|stamens?|staminodes?|ovary|style|filaments|anthers)\\b"
+        )
+      ) {
         lab <- NA_character_
       }
       if (is.na(lab)) {
