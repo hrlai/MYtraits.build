@@ -412,7 +412,10 @@ misreads; image checking is for scans.
     the numbers of a size; `flora_read_pdf_lines()` reads it as "×" there,
     so it needs no repair (Wilkie_2011). Elsewhere U+0001 stays: Lamiaceae
     prints the superscript 1 of its author lines with it, and the front
-    matter an em dash (image-checked).
+    matter an em dash (image-checked). Italic sizes print "×" as U+0003
+    ("1.5–9 U+0003 0.5–5 cm"), which the keys also use for "½" ("2½x as
+    long"); it is read as "×" only when spaced between numbers (Ashton_2011,
+    Myrtaceae pdf 18 and 55).
     Read the image and repair the others in `raw/source_fixes.csv`. Other
     substitutes may exist: if a page image shows a sign that the layer gives as
     an unexpected character, add it to `.flora_bad_glyph_re` in
