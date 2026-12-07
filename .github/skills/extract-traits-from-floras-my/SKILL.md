@@ -58,6 +58,7 @@ Worked examples, all in this repository:
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
 | `data/Chai_2002` | Sapotaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Wilkie_2011, 118 species, 2 cultivated species described in keys, 4 varieties | sepal whorls by `entity_measured`; stipule presence and size; pericarp as the fruit surface; latex and seed scar unmapped; incompletely known species kept unscored |
 | `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
+| `data/Ashton_2011` | Myrtaceae s.l., TFSS vol. 7 | born-digital PDF ("×" as U+0001, or U+0003 in italics), scripted clause parser after Chai_2002, 197 species and 38 infraspecific taxa | 170 Syzygium in one run; average-then-range sizes; flower buds measured, not flowers; calyx lobes as merism; "Parts glabrous"; twig cross-section as stem shape; keys to subspecies with couplet-only descriptions; unnamed and unconfirmed species not scored |
 | `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
@@ -769,6 +770,12 @@ Bespoke checklist (decisions that changed per family):
   habit height may lack "tall" or "high" ("Tree to 20 m, usually smaller",
   Prance_1995 p. 158): on the first habit chunk only, match the number with
   "(tall|high)" optional, not required.
+  A size printed as the average then the range in brackets ("c. 40 x
+  11(18--45 x 6--16) cm", "c. 12(6--20) mm"; the Syzygium genus notes say
+  so, Ashton_2011 p. 130) is the average as a mean on a `usually` row and
+  the range on `extreme_range` rows, as `tri()`: rewrite it to "(18--)c.
+  40(--45) x (6--)c. 11(--16) cm" before parsing (provisional, Ashton_2011
+  question 1).
 - **Trunk and stem heights** (provisional, Beentje_2023 question 5). A
   height printed for the trunk or stem rather than the plant ("Shrubs.
   Trunk to 2--3 m tall", "Shrubs with stems 30--60 cm tall") is
@@ -881,7 +888,11 @@ Bespoke checklist (decisions that changed per family):
   `stipule_present` (alternatives such as "present or absent" not scored);
   sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014.
+  `inner sepals`, as the petal whorls of Turner_2014. Provisional
+  (Ashton_2011 question 7): twig cross-section ("round in cross-section",
+  "4-angled", "narrowly 4-winged") -> `stem_shape` (terete, angular, winged,
+  flattened) with `entity_measured = twigs`; the dictionary rows block
+  "hardly winged"; "4-ribbed" stays unmapped.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
   Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
   `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;
@@ -1498,7 +1509,11 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
   question 10; "Twigs, buds and stipules with dense rusty stellate hairs",
   Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into
   `stem_hairs` and `leaf_hairs_adult_leaves` when the organ is listed and the
-  hairs are persistent, or keep unmapped (#171).
+  hairs are persistent, or keep unmapped (#171). A sentence for the whole
+  plant, "Parts glabrous." (96 Ashton_2011 species), is scored as
+  `stem_hairs` and `leaf_hairs_adult_leaves` = glabrous; "Young parts
+  glabrous" and "Exposed living parts ... hairy" stay unmapped
+  (provisional, Ashton_2011 question 3).
 - **Caudate, cuspidate and tapering** have no level: `leaf_apex_shape`
   lacks caudate and cuspidate, and a "tapering" base may be cuneate or
   attenuate (Sterculia cuspidata, S. stipulata, Wilkie_2011). Now
