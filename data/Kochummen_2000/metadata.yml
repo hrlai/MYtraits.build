@@ -625,6 +625,9 @@ traits:
     methods: |
       Twig indumentum where the clause is indumentum only; glabrescent or age-dependent clauses excluded.
 substitutions:
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped rounded'
+    replace: 'cuneate rounded'
   - trait_name: bark_colour
     find: 'dark_brown'
     replace: 'brown_dark'
