@@ -1032,8 +1032,12 @@ Bespoke checklist (decisions that changed per family):
   the wording in `questions:`. Self-pollination and cleistogamy go to
   `breeding_system` (`autogamy`, `cleistogamy`).
 - **Excluded and incompletely known species** are not scored; list them in
-  `taxon_flags.csv`. Cultivated and not-native taxa are scored (standing
-  rule) and listed there too.
+  `taxon_flags.csv`. This holds for a fully described species printed without a
+  name ("*Pouteria* sp. 1", Chai_2002 question 5): its label matches no name in
+  the taxonomic reference, so its values could only sit at genus rank, and no
+  other dataset can share it. Its description stays as unmapped rows, so it can
+  be scored if the species is named. Cultivated and not-native taxa are scored
+  (standing rule) and listed there too.
 - **Named hybrids** (provisional, Cheek_2012 question 1). A "Named Hybrids"
   section after the species gets its own segmenter status (a `section`
   header with `status`, like "Excluded Species"). Hybrid descriptions that
