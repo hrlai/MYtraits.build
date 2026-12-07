@@ -130,6 +130,7 @@
 "flower_anther_attachment","dorsifixed","dorsifixed","Kochummen_1995;Adema_1996",""
 "flower_anther_dehiscence","longitudinal slit","longitudinal_slit","Kochummen_1995",""
 "flower_anther_dehiscence","apical pores","poricidal","Coode_2018;Lim_2010",""
+"flower_anther_dehiscence","\blateral(ly)? slits\b","","Ashton_2011","lateral slits are not short apical slits; unscored until botanists say what they are (Ashton_2011 question 9); blocks the next row"
 "flower_anther_dehiscence","slits","short_apical_slits","Coode_2018;Lim_2010",""
 "flower_ovary_position","superior","superior","Coode_2018;Lim_2010;Adema_1996",""
 "fruit_type","\bbaccate\b|\bberry-like\b","berry","Beentje_2023",""
