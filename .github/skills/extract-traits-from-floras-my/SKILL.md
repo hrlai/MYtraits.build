@@ -866,7 +866,9 @@ Bespoke checklist (decisions that changed per family):
   each side of rachis") -> `leaflet_count` with `unit = pairs` and
   `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
   leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
-  rachis" together is not `petiole_length`. A size "including the wing" is
+  rachis" together is not `petiole_length`. Petiole thickness ("petiole 0.6--1.5
+  cm long, 0.1--0.3 cm thick") -> `petiole_width`, as the petiole is terete
+  (Coode_2018, Kochummen_1995, DeWilde_2000). A size "including the wing" is
   scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
   the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
   (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
@@ -875,8 +877,8 @@ Bespoke checklist (decisions that changed per family):
   and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
   `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
   `leaf_stipule_presence = stipule_absent` and a described stipule ->
-  `stipule_present` (alternatives such as "present or absent" not scored);
-  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
+  `stipule_present` (alternatives such as "present or absent" not scored); sepal
+  whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
   `inner sepals`, as the petal whorls of Turner_2014.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
