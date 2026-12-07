@@ -906,7 +906,11 @@ Bespoke checklist (decisions that changed per family):
   at the tip") stay in `trait_value_raw` and an unmapped row.
   Colours of dried specimens ("drying black", "grey-brown when dry") are
   herbarium colours, not the living colour: never score them for any
-  organ. The fruit colour is the ripe colour: "green ripening red" ->
+  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
+  thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
+  dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
+  (DeWilde_2000, 115 false rows before the fix). The fruit colour is the
+  ripe colour: "green ripening red" ->
   red (provisional, Turner_2014 question 2; DeWilde_2018 and
   Kochummen_1995 already drop the dried part).
 - **Australian precedent.** For a family that also grows in Australia, check
