@@ -114,15 +114,15 @@ dataset:
     introduced from Maluku) appears only in the key to Myristica, and the
     ornamental Horsfieldia iryaghedhi only in genus text and keys; neither
     has a description, so neither is scored (raw/taxon_flags.csv). Of
-    9,696 rows in raw/trait_data.csv, 3,903 are mapped (2,826 from the
+    9,858 rows in raw/trait_data.csv, 4,173 are mapped (3,056 from the
     taxa's own descriptions and Ecology statements, 540 copied from the
-    family, 259 from genera and 278 inherited from species descriptions)
-    and 5,793 are unmapped: 5,279 description clauses and 514 sentences of
+    family, 259 from genera and 318 inherited from species descriptions)
+    and 5,685 are unmapped: 5,171 description clauses and 514 sentences of
     Distribution, Ecology, Conservation status, Uses, Taxonomy, Note and
     vernacular names. Most frequent unmapped characters: fruit shape and
     number per infructescence, lateral vein number and relief, leaf texture
     (membranous, chartaceous, coriaceous), twig diameter, indumentum and
-    bark, leaf dots, fruit stalk length, pedicel length, flower bud shape
+    bark, leaf dots, fruit stalk length, flower bud shape
     and splitting depth, perianth lobe thickness, androphore, synandrium and
     anther locules, ovary and stigma, inflorescence branching and peduncle,
     aril colour and division, endosperm, altitude, habitat and
@@ -508,6 +508,14 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: 'Width of the lamina; ''L x W'' read as length x width.'
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the pedicel of the male or female flower, named in entity_measured (skill step 4, Turner_2014 question 6); fruit stalks not scored.'
   - var_in: petiole_length
     unit_in: unit
     trait_name: petiole_length

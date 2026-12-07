@@ -1,0 +1,160 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Endocomia macrocoma,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Endocomia macrocoma subsp. longipes,subspecies,accepted,57,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Endocomia rufirachis,species,accepted,46,
+Endocomia virella,species,accepted,51,
+Gymnacranthera bancana,species,accepted,53,
+Gymnacranthera contracta,species,accepted,58,
+Gymnacranthera farquhariana,species,accepted,51,
+Gymnacranthera farquhariana var. eugeniifolia,variety,key annotation,53,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Gymnacranthera farquhariana var. farquhariana,variety,key annotation,54,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Gymnacranthera farquhariana var. zippeliana,variety,key annotation,54,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Gymnacranthera forbesii,species,accepted,56,
+Gymnacranthera forbesii var. crassinervis,variety,key annotation,57,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Gymnacranthera forbesii var. forbesii,variety,key annotation,58,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Gymnacranthera ocellata,species,accepted,56,
+Horsfieldia amplomontana,species,accepted,48,
+Horsfieldia androphora,species,accepted,47,
+Horsfieldia borneensis,species,accepted,51,
+Horsfieldia brachiata,species,accepted,58,
+Horsfieldia carnosa,species,accepted,48,
+Horsfieldia crassifolia,species,accepted,63,
+Horsfieldia discolor,species,accepted,39,
+Horsfieldia disticha,species,accepted,33,
+Horsfieldia endertii,species,accepted,60,
+Horsfieldia fragillima,species,accepted,54,
+Horsfieldia gracilis,species,accepted,46,
+Horsfieldia grandis,species,accepted,50,
+Horsfieldia irya,species,accepted,51,
+Horsfieldia laticostata,species,accepted,51,
+Horsfieldia macilenta,species,accepted,48,
+Horsfieldia montana,species,accepted,51,
+Horsfieldia motleyi,species,accepted,52,
+Horsfieldia nervosa,species,accepted,32,
+Horsfieldia obscura,species,accepted,48,
+Horsfieldia obtusa,species,accepted,32,
+Horsfieldia oligocarpa,species,accepted,43,
+Horsfieldia pallidicaula,species,accepted,47,
+Horsfieldia pallidicaula var. macrocarya,variety,key annotation,47,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia pallidicaula var. microcarya,variety,key annotation,48,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia pallidicaula var. pallidicaula,variety,key annotation,49,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia paucinervis,species,accepted,42,
+Horsfieldia penangiana,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Horsfieldia penangiana subsp. obtusifolia,subspecies,accepted,40,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Horsfieldia polyspherula,species,accepted,43,
+Horsfieldia polyspherula var. maxima,variety,key annotation,44,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia polyspherula var. polyspherula,variety,key annotation,46,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia polyspherula var. sumatrana,variety,key annotation,45,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Horsfieldia punctatifolia,species,accepted,51,
+Horsfieldia reticulata,species,accepted,49,
+Horsfieldia ridleyana,species,accepted,54,
+Horsfieldia rufo-lanata,species,accepted,41,
+Horsfieldia sabulosa,species,accepted,47,
+Horsfieldia sessilifolia,species,accepted,30,
+Horsfieldia splendida,species,accepted,47,
+Horsfieldia sterilis,species,accepted,38,
+Horsfieldia subalpina,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Horsfieldia subalpina subsp. kinabaluensis,subspecies,accepted,49,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Horsfieldia sucosa,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Horsfieldia sucosa subsp. bifissa,subspecies,accepted,44,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Horsfieldia tenuifolia,species,accepted,50,
+Horsfieldia tristis,species,accepted,40,
+Horsfieldia wallichii,species,accepted,54,
+Horsfieldia xanthina,species,accepted,39,
+Horsfieldia xanthina subsp. macrophylla,subspecies,key annotation,49,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Horsfieldia xanthina subsp. xanthina,subspecies,key annotation,39,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema ashtonii,species,accepted,34,
+Knema ashtonii var. ashtonii,variety,key annotation,31,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema ashtonii var. cinnamomea,variety,key annotation,32,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema conferta,species,accepted,43,
+Knema curtisii,species,accepted,39,
+Knema curtisii var. arenosa,variety,key annotation,39,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema curtisii var. curtisii,variety,key annotation,44,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema curtisii var. paludosa,variety,key annotation,40,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema elmeri,species,accepted,40,
+Knema emmae,species,accepted,37,
+Knema galeata,species,accepted,42,
+Knema glauca,species,accepted,37,
+Knema glauca var. glauca,variety,key annotation,35,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema glauca var. riparia,variety,key annotation,33,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema glaucescens,species,accepted,41,
+Knema glomerata,species,accepted,40,
+Knema hirtella,species,accepted,41,
+Knema hirtella var. hirtella,variety,key annotation,37,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema hirtella var. pilocarpa,variety,key annotation,30,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1). Male flowers not known (species Notes); no male flower value inherited."
+Knema intermedia,species,accepted,46,
+Knema kinabaluensis,species,accepted,36,
+Knema korthalsii,species,accepted,42,
+Knema korthalsii subsp. korthalsii,subspecies,key annotation,43,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema korthalsii subsp. rimosa,subspecies,key annotation,44,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema kostermansiana,species,accepted,38,
+Knema kunstleri,species,accepted,44,
+Knema kunstleri subsp. alpina,subspecies,key annotation,42,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema kunstleri subsp. coriacea,subspecies,key annotation,42,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema latericia,species,accepted,47,
+Knema latericia subsp. albifolia,subspecies,key annotation,41,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema latericia subsp. ridleyi,subspecies,key annotation,40,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema latifolia,species,accepted,42,
+Knema laurina,species,accepted,43,
+Knema linguiformis,species,accepted,38,
+Knema longepilosa,species,accepted,30,
+Knema lunduensis,species,accepted,42,
+Knema luteola,species,accepted,35,
+Knema membranifolia,species,accepted,39,
+Knema mogeana,species,accepted,45,
+Knema muscosa,species,accepted,29,
+Knema oblongata,species,accepted,41,
+Knema oblongata subsp. oblongata,subspecies,key annotation,41,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema oblongata subsp. parviflora,subspecies,key annotation,38,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema oblongata subsp. pedunculata,subspecies,key annotation,41,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema pallens,species,accepted,44,
+Knema pectinata,species,accepted,36,
+Knema pectinata subsp. pectinata,subspecies,key annotation,35,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema pectinata subsp. vestita,subspecies,key annotation,36,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1)."
+Knema pedicellata,species,accepted,45,
+Knema percoriacea,species,accepted,44,
+Knema percoriacea forma fusca,forma,key annotation,42,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1). Forma treated as an infraspecific rank (question 2)."
+Knema percoriacea forma sarawakensis,forma,key annotation,42,"Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1). Forma treated as an infraspecific rank (question 2)."
+Knema piriformis,species,accepted,32,
+Knema psilantha,species,accepted,37,
+Knema pubiflora,species,accepted,41,
+Knema pulchra,species,accepted,45,
+Knema riangensis,species,accepted,42,
+Knema rufa,species,accepted,32,
+Knema sericea,species,accepted,34,
+Knema stenophylla,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Knema stenophylla subsp. longipedicellata,subspecies,accepted,36,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Knema stylosa,species,accepted,39,
+Knema subhirtella,species,accepted,44,
+Knema tridactyla,species,accepted,42,
+Knema tridactyla subsp. pachydactyla,subspecies,key annotation,40,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema tridactyla subsp. salicifolia,subspecies,key annotation,40,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema tridactyla subsp. sublaevis,subspecies,key annotation,40,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema tridactyla subsp. tridactyla,subspecies,key annotation,40,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Knema uliginosa,species,accepted,32,
+Knema viridis,species,accepted,40,
+Knema woodii,species,accepted,38,
+Myristica beccarii,species,accepted,52,
+Myristica borneensis,species,accepted,55,
+Myristica cinnamomea,species,accepted,54,
+Myristica corticata,species,accepted,43,
+Myristica crassa,species,accepted,60,
+Myristica depressa,species,accepted,50,
+Myristica elliptica,species,accepted,57,
+Myristica extensa,species,accepted,48,
+Myristica fallax,species,accepted,39,
+Myristica gigantea,species,accepted,45,
+Myristica guatteriifolia,species,accepted,62,
+Myristica iners,species,accepted,60,
+Myristica lowiana,species,accepted,52,
+Myristica malaccensis,species,accepted,52,
+Myristica malaccensis subsp. malaccensis,subspecies,key annotation,50,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Myristica malaccensis subsp. papillosa,subspecies,key annotation,50,"Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1)."
+Myristica maxima,species,accepted,60,
+Myristica papyracea,species,accepted,52,
+Myristica simiarum,species,accepted,0,"Only one infraspecific taxon in Sabah and Sarawak; no species description, so the infraspecific taxon carries the description."
+Myristica simiarum subsp. calcarea,subspecies,accepted,42,Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).
+Myristica smythiesii,species,accepted,42,
+Myristica villosa,species,accepted,58,
+Knema latericia subsp. ridleyi forma nana,forma,remark only,0,"Named in a remark under subsp. ridleyi (printed 420) that compares it with the subspecies and with K. minima; no description, so not scored (comparison kept as unmapped Distribution text)."
+Myristica fragrans,species,cultivated,0,"Nutmeg; named only in the family Uses paragraph (printed 336); no description or habit statement, so not scored."
