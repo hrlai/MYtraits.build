@@ -81,6 +81,58 @@ overview <- bind_rows(
   mutate(across(everything(), fmt)) |>
   mutate(Source = c("Flora", "Field-measured", "All"), .before = 1)
 
+# Flora ingestion progress --------------------------------------------------
+
+# A treatment is one family in one flora. The denominator is every family
+# treatment listed in the flora metadata; a treatment counts as ingested when
+# a flora dataset in the database cites it (source title = family, source
+# booktitle = flora).
+flora_treatments <- read_csv(
+  ".github/skills/extract-traits-from-floras-my/assets/myflora_metadata.csv",
+  show_col_types = FALSE
+) |>
+  filter(category %in% c("Angiosperms", "Ferns and Lycophytes", "Gymnosperms")) |>
+  distinct(flora, family, category)
+
+flora_ingested <- unique(traits$dataset_id[traits$source == "Flora"]) |>
+  map(\(id) {
+    src <- yaml::read_yaml(file.path("data", id, "metadata.yml"))$source$dataset
+    tibble(flora = str_extract(src$booktitle, "^[^,]+"), family = src$title)
+  }) |>
+  list_rbind() |>
+  distinct() |>
+  mutate(ingested = TRUE)
+
+unmatched <- anti_join(flora_ingested, flora_treatments, by = c("flora", "family"))
+stopifnot(nrow(unmatched) == 0)
+
+flora_progress <- flora_treatments |>
+  left_join(flora_ingested, by = c("flora", "family")) |>
+  mutate(
+    ingested = coalesce(ingested, FALSE),
+    Flora = case_when(
+      flora == "Tree Flora of Sabah and Sarawak" ~ flora,
+      category == "Ferns and Lycophytes" ~
+        "Flora of Peninsular Malaysia: ferns and lycophytes",
+      .default = "Flora of Peninsular Malaysia: seed plants"
+    )
+  )
+
+progress_table <- bind_rows(
+  flora_progress,
+  mutate(flora_progress, Flora = "All")
+) |>
+  summarise(
+    `Family treatments` = n(),
+    Ingested = sum(ingested),
+    `Done (%)` = round(100 * mean(ingested)),
+    .by = Flora
+  ) |>
+  arrange(Flora == "All", Flora)
+
+n_fam_ingested <- n_distinct(flora_progress$family[flora_progress$ingested])
+n_fam_flora <- n_distinct(flora_progress$family)
+
 # Overlap -----------------------------------------------------------------
 
 taxa_by_source <- split(traits$taxon_name, traits$source) |> map(unique)
@@ -171,6 +223,16 @@ knitr::kable(overview, align = c("l", rep("r", 6)))
 
 A further `r fmt(nrow(db$excluded_data))` values were read from the sources
 but excluded during the build and are not counted above: `r excluded`.
+
+## Flora progress
+
+Family treatments ingested so far. A treatment is one family in one flora, so
+a family in both floras counts twice. `r fmt(n_fam_ingested)` of
+`r fmt(n_fam_flora)` distinct families are ingested.
+
+```{r}
+knitr::kable(progress_table, align = c("l", "r", "r", "r"))
+```
 
 ## Overlap between flora and field data
 
