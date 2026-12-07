@@ -585,7 +585,7 @@ Maasia,genus,species,,,,,,,,"Lowland, hill and submontane forests.",,,mode,,"Eco
 Marsypopetalum,genus,species,,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Description, p.78",89,78,,
 Marsypopetalum,genus,species,,,,,,leaf_arrangement,x,leaves distichous,distichous,distichous,mode,,"Description, p.78",89,78,,
 Marsypopetalum,genus,species,,,,,,plant_growth_form,x,shrubs and small trees,shrubs trees,shrub tree,mode,,"Description, p.78",89,78,,
-Marsypopetalum,genus,species,,,,,,seed_shape,x,ovoid | ellipsoid or fusiform,ovoid ellipsoid,ovoid ellipsoid,mode,,"Description, p.78",89,78,,
+Marsypopetalum,genus,species,,,,,,seed_shape,x,ovoid | ellipsoid or fusiform,ovoid ellipsoid fusiform,ovoid ellipsoid fusiform,mode,,"Description, p.78",89,78,,
 Marsypopetalum,genus,species,,,,,,flowers_per_inflorescence,x,single-flowered,1,1,mean,{count}/{count},"Description, p.78",89,78,,
 Marsypopetalum,genus,species,,,,,monocarp,seeds_per_fruit,x,Seeds 1 in each monocarp,1,1,mean,{count}/{count},"Description, p.78",89,78,Monocarp (fruitlet of the apocarpous fruit) scored as the fruit.,
 Marsypopetalum,genus,species,,,,,,,,Indumentum consisting of simple hairs,,,mode,,"Description, p.78",89,78,UNMAPPED: indumentum | indumentum,

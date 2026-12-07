@@ -792,6 +792,9 @@ substitutions:
   - trait_name: leaf_margin_posture
     find: 'recurved'
     replace: 'revolute'
+  - trait_name: leaf_margin_posture
+    find: 'wavy'
+    replace: 'undulate'
   - trait_name: leaf_shape
     find: 'broadly_elliptic'
     replace: 'widely_elliptical'

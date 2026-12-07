@@ -65,6 +65,10 @@ Carle_2025_config <- dataset_configure("data/Carle_2025/metadata.yml", definitio
 Carle_2025_raw <- dataset_process("data/Carle_2025/data.csv", Carle_2025_config, schema, resource_metadata, unit_conversions)
 Carle_2025 <- dataset_update_taxonomy(Carle_2025_raw, taxon_list)
 
+Chai_2002_config <- dataset_configure("data/Chai_2002/metadata.yml", definitions)
+Chai_2002_raw <- dataset_process("data/Chai_2002/data.csv", Chai_2002_config, schema, resource_metadata, unit_conversions)
+Chai_2002 <- dataset_update_taxonomy(Chai_2002_raw, taxon_list)
+
 Cheek_2012_config <- dataset_configure("data/Cheek_2012/metadata.yml", definitions)
 Cheek_2012_raw <- dataset_process("data/Cheek_2012/data.csv", Cheek_2012_config, schema, resource_metadata, unit_conversions)
 Cheek_2012 <- dataset_update_taxonomy(Cheek_2012_raw, taxon_list)
@@ -232,6 +236,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Burslem_2022_2,
   CampbellGasis_1996,
   Carle_2025,
+  Chai_2002,
   Cheek_2012,
   Coode_2018,
   DeKok_2023,
