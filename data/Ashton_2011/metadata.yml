@@ -1601,3 +1601,13 @@ questions:
     couplets are not scored and the species values are inherited. Decide
     whether couplet text that is the only description of an infraspecific
     taxon may be scored at its rank.
+  question9: |
+    Anthers opening by lateral slits. Three genera have anthers "opening
+    by lateral slits" (Rhodomyrtus p. 118), "dehiscing along lateral
+    slits" (Rhodamnia p. 112) or "versatile with 2 locules opening by
+    lateral slits" (Melaleuca p. 107). flower_anther_dehiscence has the
+    levels longitudinal_slit, short_apical_slits and poricidal. The shared
+    dictionary read any "slits" as short_apical_slits; a row now blocks
+    "lateral slits", so these stay unmapped. Are lateral slits a form of
+    longitudinal_slit (full-length slits on the sides of the anther), or
+    something else?
