@@ -576,31 +576,31 @@ had 60 species-level headings, and contained infraspecific headings.
   Count accepted blocks against the images before parsing; check keys, citations
   and figure labels for false matches as in the general checklist.
 - TFSS treats non-tree taxa only as annotations in a key, some with a short
-  description: 77 Ficus species and varieties (climbers, epiphytes,
-  stranglers) in the key to Ficus species, and the climber genera Trophis
-  and Maclura in the key to genera (Kochummen_2000). Match species headings
-  by their number ("12. Ficus chaii ...") so these stay inside the key
-  block, cancel `var.` headings that fall inside a key to species, and list
-  the annotated taxa in `taxon_flags.csv`. Only their habit is scored, by
-  hand in `raw/manual_rows.csv` (standing rule "Habit is scored for every
-  taxon"; answers Kochummen_2000 question 2). The same holds for whole
-  genera: Annonaceae prints full genus descriptions of its eight climbing
-  genera (about 68 species) only inside the key to genera (habit scored at
-  genus rank), and a species outside the region inside a key to species
-  (not scored; Turner_2014 question 3). Skip the key with a `key` heading
-  so these annotations are never segmented as genus blocks. A key-only
-  genus or species can also be missed entirely (Adema_1996 Cardiospermum
-  and Dodonaea had no flag): list every name after a dot leader in the
-  keys and check each is in `taxon_flags.csv`. Annotations in a key to
-  varieties or subspecies under a species description are a separate case,
-  treated three ways so far: unmapped (Kochummen_1995, Kochummen_2000),
-  scored at variety rank (Jones_1995) and inherited (Ashton_2004);
-  Kochummen_2000 question 3 asks for one rule. Ng_2002 and Mabberley_2007
-  follow Jones_1995: couplet lines dropped, the description after each
-  variety or subspecies name scored at that rank, silent traits inherited
-  from the species (provisional, Ng_2002 question 1, Mabberley_2007
-  question 4). The unlabelled distribution and ecology lines of these taxa
-  get a label in `post_blocks` (`dist_start`, `eco_start` in the segmenters).
+  description: 77 Ficus species and varieties (climbers, epiphytes, stranglers)
+  in the key to Ficus species, and the climber genera Trophis and Maclura in the
+  key to genera (Kochummen_2000). Match species headings by their number ("12.
+  Ficus chaii ...") so these stay inside the key block, cancel `var.` headings
+  that fall inside a key to species, and list the annotated taxa in
+  `taxon_flags.csv`. Only their habit is scored, by hand in
+  `raw/manual_rows.csv` (standing rule "Habit is scored for every taxon";
+  answers Kochummen_2000 question 2). The same holds for whole genera:
+  Annonaceae prints full genus descriptions of its eight climbing genera (about
+  68 species) only inside the key to genera (habit scored at genus rank), and a
+  species outside the region inside a key to species (not scored; Turner_2014
+  question 3). Skip the key with a `key` heading so these annotations are never
+  segmented as genus blocks. A key-only genus or species can also be missed
+  entirely (Adema_1996 Cardiospermum and Dodonaea had no flag): list every name
+  after a dot leader in the keys and check each is in `taxon_flags.csv`.
+  Annotations in a key to varieties or subspecies under a species description
+  are a separate case, treated three ways so far: unmapped (Kochummen_1995,
+  Kochummen_2000), scored at variety rank (Jones_1995) and inherited
+  (Ashton_2004); Kochummen_2000 question 3 asks for one rule. The rule,
+  confirmed by three families (Ng_2002 question 1, Mabberley_2007 question 4,
+  Chai_2002 *Isonandra lanceolata* p. 220), follows Jones_1995: couplet lines
+  dropped, the description after each variety or subspecies name scored at that
+  rank, silent traits inherited from the species. The unlabelled distribution
+  and ecology lines of these taxa get a label in `post_blocks` (`dist_start`,
+  `eco_start` in the segmenters).
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
