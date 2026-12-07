@@ -5,7 +5,7 @@
 
 <img src="../../figures/logo.png" alt="MYtraits logo" width="120" />
 
-*Updated 2026-12-03.*
+*Updated 2026-12-07.*
 
 **Thank you for helping the MYtraits project.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Your answers decide how we score these cases, in the floras done so far and in every flora we add later.
 
@@ -161,6 +161,19 @@ Floras: Turner_2014 (Annonaceae). Rows affected: 270.
 
 </details>
 
+### `secondary_vein_angle`
+
+**Where a flora gives the angle between the lateral veins and the midrib (such as 40-60 degrees), may we record it as the secondary vein angle?**
+
+Floras: Chai_2002, DeWilde_2018, Soepadmo_2000, Wilkie_2011 (Fagaceae, Myristicaceae, Sapotaceae, Sterculiaceae). Rows affected: 260.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Soepadmo_2000 q10** (Fagaceae): New mapping: "forming an angle of 40--60 degrees with the midrib" -\> leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c. 45" as a mean). Lateral vein number ("6--10 pairs") has no trait and is unmapped. Confirm the angle mapping.
+
+</details>
+
 ### `inflorescence_axis_length`
 
 **Is the length of an inflorescence rachis, axis or raceme-unit peduncle a fair measure of inflorescence length?**
@@ -173,19 +186,6 @@ Floras: Ashton_2004, CampbellGasis_1996, Hou_2000, Nooteboom_2010 (Dipterocarpac
 - **Ashton_2004 q3** (Dipterocarpaceae): Inflorescence rachis. "Inflorescences terminal or axillary; rachis to 8 cm long, singly branched" is scored as inflorescence_length with entity_measured = inflorescence rachis (160 rows); "Inflorescences to 20 cm long" is inflorescence_length with no entity. Confirm the rachis mapping.
 - **CampbellGasis_1996 q10** (Scyphostegiaceae): Inflorescence parts (p. 376): the male and female "peduncles" (2.5--20 mm; 12--35 mm) are read as those of the raceme units and scored as inflorescence_peduncle_length with entity_measured male or female raceme unit. The bracts each subtend one flower, so their lengths are scored as flower_bract_length (male 5--10 mm; female 1--4 mm, first dimension of "1--4 x 2--3 mm" read as length although the bract may be wider than long). Confirm both readings.
 - **Nooteboom_2010 q4** (Symplocaceae): Inflorescence axis. 'axis 2--6 cm long' is scored as inflorescence_length with entity_measured inflorescence axis (43 rows), as the rachis is in Ashton_2004. Lengths of the axis 'in fruit' (S. cerasifolia var. cerasifolia) and hair lengths printed after the axis are not scored; 'axis 0--1--2 cm long' (S. crassipes var. curtisii, p. 240, a printed slip) is unmapped. Confirm the mapping.
-
-</details>
-
-### `secondary_vein_angle`
-
-**Where a flora gives the angle between the lateral veins and the midrib (such as 40-60 degrees), may we record it as the secondary vein angle?**
-
-Floras: DeWilde_2018, Soepadmo_2000 (Fagaceae, Myristicaceae). Rows affected: 146.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Soepadmo_2000 q10** (Fagaceae): New mapping: "forming an angle of 40--60 degrees with the midrib" -\> leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c. 45" as a mean). Lateral vein number ("6--10 pairs") has no trait and is unmapped. Confirm the angle mapping.
 
 </details>
 
@@ -209,7 +209,7 @@ Floras: CampbellGasis_1996, Coode_2018, DeWilde_2018, Prance_2012 (Chrysobalanac
 
 **When a flora gives 'n pairs of leaflets (or pinnae)', may we count leaflets as 2n, adding one terminal leaflet for imparipinnate leaves?**
 
-Floras: Hou_2000, Jutta_2012, Kochummen_1995 (Burseraceae, Cycadaceae). Rows affected: 128.
+Floras: Hou_2000, Jutta_2012, Kochummen_1995, Kochummen_1996 (Anacardiaceae, Burseraceae, Cycadaceae). Rows affected: 128.
 
 <details>
 <summary>The 3 questions this item covers</summary>
@@ -270,7 +270,7 @@ Floras: DeWilde_2018, Kiew_2015, Kochummen_2000 (Moraceae, Myristicaceae, Nympha
 
 **Are these nearest-category matches of flora terms acceptable, e.g. fissured to furrowed, rugose to rough, hesperidium to berry, nodding to pendent, partly deciduous to semi-deciduous, lamellar to laminar placentation?**
 
-Floras: Adema_1996, Ashton_2004, Berhaman_1995, CampbellGasis_1996, Cheek_2012, Hou_2000, Jones_1995, Kochummen_1995, NorEzzawanis_2010_2, Pungga_1996, Yao_2010 (Bignoniaceae, Burseraceae, Casuarinaceae, Dipterocarpaceae, Rutaceae, Sapindaceae, Scyphostegiaceae). Rows affected: 106.
+Floras: Adema_1996, Ashton_2004, Berhaman_1995, CampbellGasis_1996, Cheek_2012, Hou_2000, Jones_1995, Kochummen_1995, NorEzzawanis_2010_2, Pungga_1996, Yao_2010 (Bignoniaceae, Burseraceae, Casuarinaceae, Dipterocarpaceae, Rutaceae, Sapindaceae, Scyphostegiaceae). Rows affected: 107.
 
 <details>
 <summary>The 13 questions this item covers</summary>
@@ -291,6 +291,29 @@ Floras: Adema_1996, Ashton_2004, Berhaman_1995, CampbellGasis_1996, Cheek_2012, 
 
 </details>
 
+### `dimension_order`
+
+**When a flora prints sizes as 'a x b' or 'a x b x c', is it safe to read them as length x width (x thickness) for leaves, flower parts, fruits and seeds, even when the second number is larger?**
+
+Floras: Adema_1996, Beentje_2023, Cheek_2012, DeWilde_2018, Hou_2000, Jaman_2020, Nooteboom_2010, Prance_2012, Soepadmo_2000, Turner_2014, Yao_2010 (Annonaceae, Chrysobalanaceae, Cyatheaceae, Fagaceae, Myristicaceae, Pandanaceae, Sapindaceae, Symplocaceae). Rows affected: 54.
+
+<details>
+<summary>The 11 questions this item covers</summary>
+
+- **Adema_1996 q1** (Sapindaceae): Dimensions printed 'a x b (x c)' are read as length, width (and height) for leaflets, leaves, sepals, petals, bracts, fruits and seeds. Confirm this order, in particular for fruits printed with three dimensions (e.g. Nephelium aculeatum 'c. 3 x 2 x 1.75 cm').
+- **Beentje_2023 q3** (Pandanaceae): Dimension triples. Drupe sizes are printed "length x width x thickness" (e.g. B. affinis "20--22 x 4--6 x 2--3 mm"); the first is scored as fruit_length, the second as fruit_width, the third is not scored. Seed and anther "a x b" sizes are read as length x width. Confirm, or say whether the third dimension should go to fruit_height.
+- **Cheek_2012 q3**: Dimension pairs "a x b" are read as length x width for lamina, tepal, capsule valve and seed sizes (all species). Confirm.
+- **DeWilde_2018 q1** (Myristicaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina ('8--30 x 4--13.5 cm') in all taxa that give one. Confirm.
+- **Hou_2000 q12**: Sizes printed as three dimensions ("Fruits 5--8 x 2.5--3.5 x 1.8--2.5 cm", "Seeds 1.7--3 x 1.5--2.5 x 1 cm") are read as length, width and thickness: the third goes to fruit_height and seed_height (11 rows). The first dimension is taken as length throughout, also for transversely oblong seeds (Crudia, "2--2.2 x 3--3.7 cm"). Confirm.
+- **Jaman_2020 q6** (Cyatheaceae): Dimension pairs: in "a x b", the first dimension is scored as length and the second as width (pinnae, pinnules, segments, lobes). "to c. a x b" is scored as maxima of both, and "about"/"c." ranges as plain ranges. Confirm.
+- **Nooteboom_2010 q3** (Symplocaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina (all taxa with a lamina size) and for the fruits of S. cochinchinensis subsp. laurina var. laurina ('4--6 x 3--5 mm') and S. laeteviridis var. laeteviridis ('7--12 x 3--5(--6) mm'). Confirm.
+- **Prance_2012 q1** (Chrysobalanaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina (all species and subspecies with a size) and the receptacle tube of Maranthes corymbosa ('2.5--4 x 2.5--4 mm'). Confirm.
+- **Soepadmo_2000 q8** (Fagaceae): Acorn and nut sizes "L x W" are read as fruit_length then fruit_width. Depressed acorns are wider than long (Lithocarpus pulcher 2--3 x 4--5 cm), consistent with length being the height along the fruit axis. Confirm.
+- **Turner_2014 q7** (Annonaceae): Seed dimensions. Seeds are given as "c. 20 mm long, c. 10 mm diameter, c. 4 mm thick". Length -\> seed_length, diameter (or width, across) -\> seed_width, thickness -\> seed_height (the shortest dimension). Confirm.
+- **Yao_2010 q7**: Sepal '(0.5)-1 x c. 1 mm' and petal 'c. 2-3 x (0.5)-1.5 mm' are read as length x width. Lengths are scored; widths are kept as unmapped rows (candidate flower_sepal_width, flower_petal_width).
+
+</details>
+
 ### `dispersal_appendage_level`
 
 **Which dispersal appendage fits these structures: arillode as aril, wings on a fruitlet, thread-like seed appendages, aril copied to all species?**
@@ -304,6 +327,23 @@ Floras: Adema_1996, Cheek_2012, DeWilde_2018, Hou_2000, Pungga_1996 (Casuarinace
 - **Cheek_2012 q11**: Seed appendages. Seeds are fusiform, "slender due to long basal and apical appendages", with "air-filled, thread-like appendages" blown by wind. dispersal_syndrome anemochory is scored (genus, copied); dispersal_appendage is not, because no level fits thread-like seed-coat appendages (hairs? wing_or_plume?). Decide the level.
 - **DeWilde_2018 q6** (Myristicaceae): Aril. Every fruit or seed clause naming an aril ('aril red', 'aril laciniate to near the base') is scored dispersal_appendage = aril, and the genus statements are copied to member species (46 rows). Aril colour and division (entire, laciniate) have no trait and stay unmapped (candidate traits). Confirm.
 - **Pungga_1996 q1** (Casuarinaceae): dispersal_appendage is scored wings for the samara wing ("Fruitlet a samara with membranous wing", family; "with transparent wing", C. terminale), and the family value is copied to the other three species (5 rows). The level wings is defined as a seed extension; the wing here is on the fruitlet. Keep wings, or use wing_or_plume?
+
+</details>
+
+### `leaf_hairs`
+
+**Is a leaf 'hairy' when hairs are only on one surface, on veins or axes, in stomatal crypts, or only on young leaves, and how should 'glabrescent' be treated?**
+
+Floras: Ashton_2004, Jaman_2020, NorEzzawanis_2010, Prance_1995, Yao_2010 (Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Dipterocarpaceae). Rows affected: 16.
+
+<details>
+<summary>The 5 questions this item covers</summary>
+
+- **Ashton_2004 q10** (Dipterocarpaceae): Indumentum of several organs. Most species have a sentence such as "Twig, inflorescence, petiole, leaf bud, parts of flower exposed in bud, stipules and venation below more or less persistently rusty-brown scabrid-pubescent" (700 unmapped 'indumentum' rows). These are not scored, so stem_hairs and leaf_hairs_adult_leaves are scored for few species (6 and 26 taxa). Leaves "cream-lepidote below" (scales, not hairs) are not scored either. Decide whether stem_hairs (twig listed, hairs persistent) and leaf_hairs_adult_leaves (leaf surface listed) should be scored from these sentences.
+- **Jaman_2020 q2** (Cyatheaceae): Leaf hairs on pinna axes: hairs (not scales) on the costa, costules, costulets or veins are scored leaf_hairs_adult_leaves = hairy with entity_measured "pinna axes and veins" (10 species, e.g. C. sumatrana "lower surface of costa covered throughout with short flexuous brown hairs", p. 104), following the per-surface rule and NorEzzawanis_2010 (vein hairs). Not scored: rachis hairs ("appressed hairy above"), hairs on scale margins, glabrescent axes, and C. moluccana "Scales and hairs lacking on lower surface" (upper surface not stated). Confirm.
+- **NorEzzawanis_2010 q4** (Cibotiaceae): Lamina hairs not scored: species "young plants covered all over by soft, pale brown hairs" (could be leaf_hairs_juvenile_leaves hairy, but the dataset life stage is adult) and genus "with all axes more or less hairy, glabrous when mature" (hedged, and the species reports hairy veins on mature plants). Both are unmapped. Decide whether either should be scored.
+- **Prance_1995 q2** (Chrysobalanaceae): Stomatal crypts (provisional, Prance_1995 question 2). Parinari leaves "with stomatal crypts filled with grey lanate pubescence beneath" are scored as leaf_stomatal_position = encrypted (5 rows: genus "usually" plus P. costata, P. metallica, P. oblongifolia, P. rigida). "without stomatal crypts" (7 taxa) has no level and stays unmapped. Confirm that crypts map to "encrypted". Hairs in crypts do not count as a hairy lower surface (user decision, 2026-11-02), so P. costata, P. metallica, P. oblongifolia and P. rigida have no leaf_hairs_adult_leaves row.
+- **Yao_2010 q6**: The sentence 'glossy above, sparsely minutely pubescent, subglabrous beneath' is ambiguous; adaxial leaf hairs are scored hairy and abaxial glabrous (usually) / hairy (rarely, 'so near the base').
 
 </details>
 
@@ -361,19 +401,6 @@ Floras: Kiew_2010, Pungga_1996 (Balanophoraceae, Casuarinaceae). Rows affected: 
 
 - **Kiew_2010 q1** (Balanophoraceae): Holoparasitism is not stated. The family description says "Herbaceous, fleshy root parasites without roots, stems or chlorophyll" (p. 67). This is scored parasitic = root_parasitic and plant_photosynthetic_organ = non-photosynthetic_plant, on the family row and copied to all 7 taxa; holoparasitic is not scored because the word is not printed (skill: score parasitism only as stated). Should a root parasite stated to lack chlorophyll also score parasitic = holoparasitic (8 rows)?
 - **Pungga_1996 q5** (Casuarinaceae): Sex: the family "Dioecious or less commonly monoecious" is scored dioecious (usually) and monoecious (less often). Casuarina and Gymnostoma genera give "dioecious or monoecious" (two levels, not copied), so G. nobile and G. sumatranum have no sex_type; C. equisetifolia is monoecious and C. terminale gets dioecious from the Ceuthostoma genus. Neither the AusTraits flora datasets nor this treatment gives the sex of G. nobile or G. sumatranum; a source for Borneo material is needed. flower_structural_sex_type (unisexual) is implied by the separate male and female flowers but never stated, so it is not scored. Confirm the "less often" label, and decide whether unisexual should be scored at family rank.
-
-</details>
-
-### `leaf_index`
-
-**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
-
-Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
 
 </details>
 
@@ -501,29 +528,6 @@ Floras: Jaman_2020, NorEzzawanis_2010_2, Wong_2010 (Casuarinaceae, Cyatheaceae).
 
 </details>
 
-### `dimension_order`
-
-**When a flora prints sizes as 'a x b' or 'a x b x c', is it safe to read them as length x width (x thickness) for leaves, flower parts, fruits and seeds, even when the second number is larger?**
-
-Floras: Adema_1996, Beentje_2023, Cheek_2012, DeWilde_2018, Hou_2000, Jaman_2020, Nooteboom_2010, Prance_2012, Soepadmo_2000, Turner_2014, Yao_2010 (Annonaceae, Chrysobalanaceae, Cyatheaceae, Fagaceae, Myristicaceae, Pandanaceae, Sapindaceae, Symplocaceae). Rows affected: 54.
-
-<details>
-<summary>The 11 questions this item covers</summary>
-
-- **Adema_1996 q1** (Sapindaceae): Dimensions printed 'a x b (x c)' are read as length, width (and height) for leaflets, leaves, sepals, petals, bracts, fruits and seeds. Confirm this order, in particular for fruits printed with three dimensions (e.g. Nephelium aculeatum 'c. 3 x 2 x 1.75 cm').
-- **Beentje_2023 q3** (Pandanaceae): Dimension triples. Drupe sizes are printed "length x width x thickness" (e.g. B. affinis "20--22 x 4--6 x 2--3 mm"); the first is scored as fruit_length, the second as fruit_width, the third is not scored. Seed and anther "a x b" sizes are read as length x width. Confirm, or say whether the third dimension should go to fruit_height.
-- **Cheek_2012 q3**: Dimension pairs "a x b" are read as length x width for lamina, tepal, capsule valve and seed sizes (all species). Confirm.
-- **DeWilde_2018 q1** (Myristicaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina ('8--30 x 4--13.5 cm') in all taxa that give one. Confirm.
-- **Hou_2000 q12**: Sizes printed as three dimensions ("Fruits 5--8 x 2.5--3.5 x 1.8--2.5 cm", "Seeds 1.7--3 x 1.5--2.5 x 1 cm") are read as length, width and thickness: the third goes to fruit_height and seed_height (11 rows). The first dimension is taken as length throughout, also for transversely oblong seeds (Crudia, "2--2.2 x 3--3.7 cm"). Confirm.
-- **Jaman_2020 q6** (Cyatheaceae): Dimension pairs: in "a x b", the first dimension is scored as length and the second as width (pinnae, pinnules, segments, lobes). "to c. a x b" is scored as maxima of both, and "about"/"c." ranges as plain ranges. Confirm.
-- **Nooteboom_2010 q3** (Symplocaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina (all taxa with a lamina size) and for the fruits of S. cochinchinensis subsp. laurina var. laurina ('4--6 x 3--5 mm') and S. laeteviridis var. laeteviridis ('7--12 x 3--5(--6) mm'). Confirm.
-- **Prance_2012 q1** (Chrysobalanaceae): Dimension pairs. 'a x b' sizes are read as length x width for the lamina (all species and subspecies with a size) and the receptacle tube of Maranthes corymbosa ('2.5--4 x 2.5--4 mm'). Confirm.
-- **Soepadmo_2000 q8** (Fagaceae): Acorn and nut sizes "L x W" are read as fruit_length then fruit_width. Depressed acorns are wider than long (Lithocarpus pulcher 2--3 x 4--5 cm), consistent with length being the height along the fruit axis. Confirm.
-- **Turner_2014 q7** (Annonaceae): Seed dimensions. Seeds are given as "c. 20 mm long, c. 10 mm diameter, c. 4 mm thick". Length -\> seed_length, diameter (or width, across) -\> seed_width, thickness -\> seed_height (the shortest dimension). Confirm.
-- **Yao_2010 q7**: Sepal '(0.5)-1 x c. 1 mm' and petal 'c. 2-3 x (0.5)-1.5 mm' are read as length x width. Lengths are scored; widths are kept as unmapped rows (candidate flower_sepal_width, flower_petal_width).
-
-</details>
-
 ### `growth_form_from_group_name`
 
 **May a growth form be inferred from a group name when the habit word is not printed, e.g. 'pandan' as palm-like, cycad 'palm-like trees', or Selaginella as a lycophyte from its placement in Lycopsida?**
@@ -565,23 +569,6 @@ Floras: Jaman_2020, NorEzzawanis_2010 (Cibotiaceae, Cyatheaceae). Rows affected:
 <summary>The question this item covers</summary>
 
 - **Jaman_2020 q3** (Cyatheaceae): Pinnule lobes as segments: where pinnules are "lobed almost to the costule" (or to 1--2 mm from it), lobe width, apex, margin and shape are scored as leaflet traits with entity_measured "pinnule lobes" (20 rows, 5 species). Lobes of pinnules cut half-way or less (C. gigantea, C. glabra, C. obscura, C. recommutata, C. squamulata) are unmapped. Confirm the threshold.
-
-</details>
-
-### `leaf_hairs`
-
-**Is a leaf 'hairy' when hairs are only on one surface, on veins or axes, in stomatal crypts, or only on young leaves, and how should 'glabrescent' be treated?**
-
-Floras: Ashton_2004, Jaman_2020, NorEzzawanis_2010, Prance_1995, Yao_2010 (Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Dipterocarpaceae). Rows affected: 16.
-
-<details>
-<summary>The 5 questions this item covers</summary>
-
-- **Ashton_2004 q10** (Dipterocarpaceae): Indumentum of several organs. Most species have a sentence such as "Twig, inflorescence, petiole, leaf bud, parts of flower exposed in bud, stipules and venation below more or less persistently rusty-brown scabrid-pubescent" (700 unmapped 'indumentum' rows). These are not scored, so stem_hairs and leaf_hairs_adult_leaves are scored for few species (6 and 26 taxa). Leaves "cream-lepidote below" (scales, not hairs) are not scored either. Decide whether stem_hairs (twig listed, hairs persistent) and leaf_hairs_adult_leaves (leaf surface listed) should be scored from these sentences.
-- **Jaman_2020 q2** (Cyatheaceae): Leaf hairs on pinna axes: hairs (not scales) on the costa, costules, costulets or veins are scored leaf_hairs_adult_leaves = hairy with entity_measured "pinna axes and veins" (10 species, e.g. C. sumatrana "lower surface of costa covered throughout with short flexuous brown hairs", p. 104), following the per-surface rule and NorEzzawanis_2010 (vein hairs). Not scored: rachis hairs ("appressed hairy above"), hairs on scale margins, glabrescent axes, and C. moluccana "Scales and hairs lacking on lower surface" (upper surface not stated). Confirm.
-- **NorEzzawanis_2010 q4** (Cibotiaceae): Lamina hairs not scored: species "young plants covered all over by soft, pale brown hairs" (could be leaf_hairs_juvenile_leaves hairy, but the dataset life stage is adult) and genus "with all axes more or less hairy, glabrous when mature" (hedged, and the species reports hairy veins on mature plants). Both are unmapped. Decide whether either should be scored.
-- **Prance_1995 q2** (Chrysobalanaceae): Stomatal crypts (provisional, Prance_1995 question 2). Parinari leaves "with stomatal crypts filled with grey lanate pubescence beneath" are scored as leaf_stomatal_position = encrypted (5 rows: genus "usually" plus P. costata, P. metallica, P. oblongifolia, P. rigida). "without stomatal crypts" (7 taxa) has no level and stays unmapped. Confirm that crypts map to "encrypted". Hairs in crypts do not count as a hairy lower surface (user decision, 2026-11-02), so P. costata, P. metallica, P. oblongifolia and P. rigida have no leaf_hairs_adult_leaves row.
-- **Yao_2010 q6**: The sentence 'glossy above, sparsely minutely pubescent, subglabrous beneath' is ambiguous; adaxial leaf hairs are scored hairy and abaxial glabrous (usually) / hairy (rarely, 'so near the base').
 
 </details>
 
@@ -902,6 +889,32 @@ Floras: Adema_1996, Jones_1995 (Rutaceae, Sapindaceae). Rows affected: not count
 
 </details>
 
+### `unmatched_term_levels`
+
+**Some common flora terms match no category in our vocabulary: obovoid and laterally compressed seeds, decurrent leaf bases, scaly bark. Is there a close category each can be recorded as (obovoid as ovoid, laterally compressed as flattened ovoid or ellipsoid, decurrent as attenuate, scaly as flaky), or should they be left unrecorded?**
+
+Floras: Chai_2002 (Sapotaceae). Rows affected: 29.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Chai_2002 q7** (Sapotaceae): Terms with no level. Four common Sapotaceae terms match no level of their trait and stay unmapped: seeds "obovoid" (seed_shape; 14 rows, e.g. Diploknema sebifera p. 215), seeds "laterally compressed" (seed_shape; 29 rows, family p. 203 and Chrysophyllum p. 210), leaf base "decurrent" (leaf_base_shape; 20 rows, e.g. Aulandra longifolia p. 208) and bark "scaly" (bark_texture; Madhuca glabrescens p. 241). The shared dictionary keeps them as blank-level rows, so they block the general rows. Decide for each whether a close level fits (obovoid as ovoid, laterally compressed as ovoid_flattened or ellipsoid_flattened, decurrent as attenuate, scaly as flaky), or whether they stay unmapped until a level is added.
+
+</details>
+
+### `leaf_index`
+
+**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
+
+Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
+
+</details>
+
 ### `basal_or_parietal_placentation`
 
 **Scyphostegia's ovules sit on the base of the ovary, yet the flora calls the placentation parietal. Should we record it as parietal, as basal, or not at all?**
@@ -1057,3 +1070,5 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **Turner_2014 q6** \[`conditional_values`\]: Fruiting pedicels. Most species give "Fruiting pedicels 8--18 mm long, 3--3.5 mm thick" after the flowers (131 taxa); the flowering pedicel is scored as pedicel_length, the fruiting pedicel is unmapped. Decide whether fruiting pedicels should go to pedicel_length with entity_measured = fruiting pedicel.
 
 </details>
+
+*44 newer question(s) are not yet sorted and are not shown above.*
