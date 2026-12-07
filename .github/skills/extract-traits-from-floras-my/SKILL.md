@@ -680,7 +680,12 @@ Bespoke checklist (decisions that changed per family):
   glabrous on the fruit, not its apex, while a "tube" or "lobes" label
   carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
   hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
-  fruit colours unmapped (DeKok_2023).
+  fruit colours unmapped (DeKok_2023). Some TFSS leaf sentences put the
+  blade in an unlabelled piece after the texture piece ("Leaves
+  chartaceous, upper surface ..., lower surface ...; elliptic to oblong,
+  12--32 x 4--13 cm, base rounded"): read an unlabelled later piece of the
+  leaf sentence as the blade, or its shape is lost (DeWilde_2000, 104
+  species).
 - **Comma lists of alternatives.** "Twigs glabrous, pubescent or
   tomentose" lists three states of one character; the first chunk is not a
   state of its own. A chunk parser scores it as glabrous unless it checks
