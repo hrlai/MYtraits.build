@@ -1,0 +1,674 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Baeckea frutescens,type,LINN,,Osbeck,s.n.,,"Guangzhou, Guangdong prov.",Guangdong prov.,China,"Type, p. 94",Type has no status word in the flora.
+Baeckea frutescens,figure specimen,,,,SAN 103360,,,,,"Fig. 1 caption, p. 95",Fig. 1 A–G
+Baeckea frutescens,figure specimen,,,,SAN 96285,,,,,"Fig. 1 caption, p. 95",Fig. 1 H–I
+Decaspermum parviflorum,holotype,P-LA,,‘Sonnerat’ (probably Commerson),s.n.,,,,Java,"Type, p. 97",Type of the basionym Eugenia parviflora Lam.
+Decaspermum parviflorum,isotype,P-JU,P-JU 13911,‘Sonnerat’ (probably Commerson),s.n.,,,,Java,"Type, p. 97",Type of the basionym Eugenia parviflora Lam.
+Decaspermum parviflorum,figure specimen,,,,S 79989,,,,,"Fig. 2 caption, p. 98",Fig. 2 A–E
+Decaspermum parviflorum,figure specimen,,,,SAN 117906,,,,,"Fig. 2 caption, p. 98",Fig. 2 F–G
+Decaspermum parviflorum,figure specimen,,,,SAN 84426,,,,,"Fig. 2 caption, p. 98",Fig. 2 H–I
+Decaspermum vitis-idaea,holotype,K,,Haviland,1261,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 99",
+Eugenia reinwardtiana,holotype,L,L 0009465,Reinwardt,s.n.,,Saparua,,Maluku (Moluccas),"Type, p. 100",Type of the basionym Myrtus reinwardtiana Blume.
+Eugenia reinwardtiana,figure specimen,,,,FD FMS 36687,,,,,"Fig. 3 caption, p. 101",Fig. 3 A–D
+Eugenia reinwardtiana,figure specimen,,,,FD FMS 44468,,,,,"Fig. 3 caption, p. 101",Fig. 3 E
+Eugenia reinwardtiana,figure specimen,,,Sugau,363,,,,,"Fig. 3 caption, p. 101",Fig. 3 F
+Leptospermum javanicum,holotype,L,L 0009496 & L 0009497,Blume,s.n.,,in cacumine montis Gede,,Java,"Type, p. 103",Two barcodes printed for the single holotype (L 0009496 & L 0009497).
+Leptospermum javanicum,figure specimen,,,,S 58548,,,,,"Fig. 4 caption, p. 104",Fig. 4 A
+Leptospermum javanicum,figure specimen,,,,S 35819,,,,,"Fig. 4 caption, p. 104",Fig. 4 B–G
+Leptospermum recurvum,holotype,K,,Low(e),s.n.,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 105",Collector printed as Low(e).
+Leptospermum recurvum,figure specimen,,,,SPN 5155,,,,,"Fig. 5 caption, p. 106",Fig. 5 A
+Leptospermum recurvum,figure specimen,,,,S 27085,,,,,"Fig. 5 caption, p. 106","Fig. 5 B–C, I–K"
+Leptospermum recurvum,figure specimen,,,,KEP 80372,,,,,"Fig. 5 caption, p. 106",Fig. 5 D–H
+Melaleuca cajuputi,type,,,Rumphius,,,,,,"Type, p. 108","Type printed as Rumphius Herb. Amboin. 2 (1741) 76, t. 17, fig. 1, 2 (figures and description): an illustration, no herbarium; no status word."
+Melaleuca cajuputi subsp. cumingiana,isotype,K,,Cuming,2437,1841,‘Sumatra’ (mislabeled ‘Singapore’ at K),,Sumatra,"Type, p. 108",Type of the basionym Melaleuca cumingiana Turcz.
+Melaleuca cajuputi subsp. cumingiana,figure specimen,,,Frodin,2138,,,,,"Fig. 6 caption, p. 109","Fig. 6 A, C–F"
+Melaleuca cajuputi subsp. cumingiana,figure specimen,,,,S 56311,,,,,"Fig. 6 caption, p. 109",Fig. 6 B
+Melaleuca cajuputi subsp. cumingiana,figure specimen,,,,S 56312,,,,,"Fig. 6 caption, p. 109",Fig. 6 G–I
+Osbornia octodonta,holotype,MEL,,D. Henne,s.n.,,Trinity Bay,,N Australia,"Type, p. 110",n.v.
+Osbornia octodonta,figure specimen,,,,S 53795,,,,,"Fig. 7 caption, p. 111","Fig. 7 A, E–F"
+Osbornia octodonta,figure specimen,,,,S 38933,,,,,"Fig. 7 caption, p. 111",Fig. 7 B–D
+Rhodamnia cinerea,isotype,L,,Jack,s.n.,,loc. incert.,,Sumatra,"Type, p. 113",
+Rhodamnia cinerea,figure specimen,,,,S 46092,,,,,"Fig. 8 caption, p. 114","Fig. 8 A–B, G–I"
+Rhodamnia cinerea,figure specimen,,,,S 47308,,,,,"Fig. 8 caption, p. 114",Fig. 8 C–F
+Rhodamnia mulleri,holotype,L,,Muller,s.n.,,"Doesoen, Karrau R.",S Kalimantan,Indonesia,"Type, p. 115",Type of the basionym Myrtus mulleri Korth.
+Rhodamnia uniflora,isotype,BM,,Wray & Robinson,5500,,loc. incert.,,Peninsular Malaysia,"Type, p. 117",Type of the basionym Rhodamnia trinervia Blume var. uniflora Ridl.
+Rhodamnia uniflora,figure specimen,,,Carrick,540,,,,,"Fig. 9 caption, p. 116",Fig. 9 A–G
+Rhodamnia uniflora,figure specimen,,,Brooke,8572,,,,,"Fig. 9 caption, p. 116",Fig. 9 H–J
+Rhodomyrtus tomentosa,figure specimen,,,,S 56303,,,,,"Fig. 10 caption, p. 119",Fig. 10 A–C
+Rhodomyrtus tomentosa,figure specimen,,,,S 57315,,,,,"Fig. 10 caption, p. 119",Fig. 10 D–F
+Rhodomyrtus tomentosa,figure specimen,,,,S 24538,,,,,"Fig. 10 caption, p. 119",Fig. 10 G–I
+Seorsus taxifolius,lectotype,UC,,Mjöberg,111,1922-10,"G. Murud, NE Sarawak, at 2400 m",Sarawak,Malaysia,"Type, p. 122","n.v.; Lectotype designated by Bean (1997); type of the basionym Baeckea taxifolia Merr.; collector name appears as Mj[control char]berg in the text layer, read as Mjöberg (cf. Mjöberg 179 under Xanthomyrtus); month printed as Oct. 1922."
+Seorsus taxifolius,isolectotype,BM,,Mjöberg,111,1922-10,"G. Murud, NE Sarawak, at 2400 m",Sarawak,Malaysia,"Type, p. 122","Lectotype designated by Bean (1997); type of the basionym Baeckea taxifolia Merr.; collector name appears as Mj[control char]berg in the text layer, read as Mjöberg (cf. Mjöberg 179 under Xanthomyrtus); month printed as Oct. 1922."
+Seorsus taxifolius,isolectotype,K,,Mjöberg,111,1922-10,"G. Murud, NE Sarawak, at 2400 m",Sarawak,Malaysia,"Type, p. 122","Lectotype designated by Bean (1997); type of the basionym Baeckea taxifolia Merr.; collector name appears as Mj[control char]berg in the text layer, read as Mjöberg (cf. Mjöberg 179 under Xanthomyrtus); month printed as Oct. 1922."
+Seorsus taxifolius,figure specimen,,,Nooteboom & Chai,02016,,,,,"Fig. 11 caption, p. 121",Fig. 11 A–F
+Seorsus taxifolius,figure specimen,,,,S 80014,,,,,"Fig. 11 caption, p. 121",Fig. 11 G–I
+Syzygium acuminatissimum,holotype,L,,Blume,s.n.,,loc. incert.,,Java,"Type, p. 164",Type of the basionym Myrtus acuminatissima Blume.
+Syzygium adenophyllum,holotype,A,,Clemens,50338,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 165",
+Syzygium adenophyllum,isotype,K,,Clemens,50338,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 165",
+Syzygium adenophyllum,isotype,L,,Clemens,50338,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 165",
+Syzygium ampullarium,holotype,K,,Haviland,1096,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 166",Type of the basionym Eugenia ampullaria Stapf.
+Syzygium ampullarium,isotype,SING,,Haviland,1096,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 166",Type of the basionym Eugenia ampullaria Stapf.
+Syzygium anthicoides,holotype,K,,Othman et al.,S 41491,,"Bt. Semusoh, Melatai, Balleh",Sarawak,Malaysia,"Type, p. 167",
+Syzygium anthicoides,isotype,KEP,,Othman et al.,S 41491,,"Bt. Semusoh, Melatai, Balleh",Sarawak,Malaysia,"Type, p. 167",
+Syzygium anthicoides,isotype,L,,Othman et al.,S 41491,,"Bt. Semusoh, Melatai, Balleh",Sarawak,Malaysia,"Type, p. 167",
+Syzygium anthicoides,isotype,SAR,,Othman et al.,S 41491,,"Bt. Semusoh, Melatai, Balleh",Sarawak,Malaysia,"Type, p. 167",
+Syzygium anthicum,holotype,K,,Haviland,3213,,near Kuching,Sarawak,Malaysia,"Type, p. 167",Printed as Haviland 3213 (in part); type of the basionym Eugenia anthica Ridl.
+Syzygium antisepticum,holotype,L,,Blume,s.n.,,loc. incert.,,Java,"Type, p. 168",n.v.; Type of the basionym Caryophyllus antisepticus Blume.
+Syzygium antisepticum,isotype,A,,Blume,s.n.,,loc. incert.,,Java,"Type, p. 168",fragment (printed as isotype (fragment) A); Type of the basionym Caryophyllus antisepticus Blume.
+Syzygium antisepticum,holotype,A,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium antisepticum,isotype,BM,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium antisepticum,isotype,BO,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium antisepticum,isotype,K,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium antisepticum,isotype,L,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium antisepticum,isotype,NY,,Clemens,28478,,"Tenompok, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 168",Type of the heterotypic synonym S. ovatifolium Merr. & L.M.Perry (syn. nov.).
+Syzygium apiarii,holotype,K,,J.H. Beaman,11470,,G. Murud summit ridge,Sarawak,Malaysia,"Type, p. 169",
+Syzygium aqueum,type,G?,,Burmann herb.,,,,,,"Type, p. 169","n.v.; institution printed as G?; Type printed as Burmann herb. (G?, n.v.); no status word; type of the basionym Eugenia aquea Burm. f."
+Syzygium arcanum,holotype,K,,P.S. Ashton,S 18202,,"Ulu Sebako, Belaga district",Sarawak,Malaysia,"Type, p. 170",
+Syzygium arcanum,isotype,KEP,,P.S. Ashton,S 18202,,"Ulu Sebako, Belaga district",Sarawak,Malaysia,"Type, p. 170",
+Syzygium arcanum,isotype,L,,P.S. Ashton,S 18202,,"Ulu Sebako, Belaga district",Sarawak,Malaysia,"Type, p. 170",
+Syzygium arcanum,isotype,SAR,,P.S. Ashton,S 18202,,"Ulu Sebako, Belaga district",Sarawak,Malaysia,"Type, p. 170",
+Syzygium arcanum,isotype,SING,,P.S. Ashton,S 18202,,"Ulu Sebako, Belaga district",Sarawak,Malaysia,"Type, p. 170",
+Syzygium aromaticum,lectotype,LINN,,Herb. Clifford,207,,‘Caryophullus 1 in moluccas soloaridissimo’,,,"Type, p. 171","Lectotype designated by Mc Vaugh & Howard, Fl. Lesser Antilles 5 (1989) 528; type of the basionym Caryophyllus aromaticus L."
+Syzygium attenuatum,type,U,U0005205,Junghun,s.n.,,Ungaran,W Java,Java,"Type, p. 172",n.v.; printed as U Barcode U0005205; Type printed without status word; type of the basionym Jambosa attenuata Miq.
+Syzygium badescens,holotype,K,,Orolfo,SAN 1818,,"Lokapas-Bongawan forest, Kudat district",Sabah,Malaysia,"Type, p. 173",
+Syzygium bakoense,holotype,K,,Yii,S 42002,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 173",
+Syzygium bakoense,isotype,KEP,,Yii,S 42002,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 173",
+Syzygium bakoense,isotype,L,,Yii,S 42002,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 173",
+Syzygium bakoense,isotype,SAR,,Yii,S 42002,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 173",
+Syzygium bankense,holotype,BO,,sin. coll.,sin. num.,,Cult. Hort. Bog.,,Java,"Type, p. 174","n.v.; Type of the basionym Microjambosa (?) bankensis Hassk.; collector and number printed as sin. coll., sin. num."
+Syzygium bankense subsp. perparvifolium,holotype,PNH,,Foxworthy,454,,"Mt. Santubong, Kuching district",Sarawak,Malaysia,"Type, p. 175","destroyed; Type of the basionym Eugenia perparvifolia Merr.; also cited on p. 174 in the species paragraph (type of heterotypic synonym E. perparvifolia, same data)."
+Syzygium bankense subsp. perparvifolium,isotype,K,,Foxworthy,454,,"Mt. Santubong, Kuching district",Sarawak,Malaysia,"Type, p. 175","Type of the basionym Eugenia perparvifolia Merr.; also cited on p. 174 in the species paragraph (type of heterotypic synonym E. perparvifolia, same data)."
+Syzygium bankense subsp. perparvifolium,holotype,K,,Haviland,2057,,"Bungoh Range, Kuching district",Sarawak,Malaysia,"Type, p. 175","Type of the heterotypic synonym Eugenia gaultherioides Ridl.; also cited on p. 174 in the species paragraph, where locality is printed only as Borneo (inconsistent detail)."
+Syzygium baramense,holotype,PNH,,Hose,399,,"Sg. Entuyut, Baram district",Sarawak,Malaysia,"Type, p. 176",destroyed; Type of the basionym Eugenia baramensis Merr.
+Syzygium baramense,isotype,K,,Hose,399,,"Sg. Entuyut, Baram district",Sarawak,Malaysia,"Type, p. 176",Type of the basionym Eugenia baramensis Merr.
+Syzygium baramense,isotype,L,L 0009406,Hose,399,,"Sg. Entuyut, Baram district",Sarawak,Malaysia,"Type, p. 176",Type of the basionym Eugenia baramensis Merr.
+Syzygium barringtonioides,holotype,K,,Moulton,6740,,"Sio Malit, Ulu Baram",Sarawak,Malaysia,"Type, p. 176",Type of the basionym Eugenia barringtonioides Ridl.
+Syzygium barringtonioides,isotype,SING,,Moulton,6740,,"Sio Malit, Ulu Baram",Sarawak,Malaysia,"Type, p. 176",Type of the basionym Eugenia barringtonioides Ridl.
+Syzygium barringtonioides var. quadrisepalum,holotype,K,,P. Chai,S 18946,,"Pelagus Rapids, Rejang, Kapit district",Sarawak,Malaysia,"Type, p. 177",
+Syzygium barringtonioides var. quadrisepalum,isotype,KEP,,P. Chai,S 18946,,"Pelagus Rapids, Rejang, Kapit district",Sarawak,Malaysia,"Type, p. 177",
+Syzygium barringtonioides var. quadrisepalum,isotype,L,,P. Chai,S 18946,,"Pelagus Rapids, Rejang, Kapit district",Sarawak,Malaysia,"Type, p. 177",
+Syzygium barringtonioides var. quadrisepalum,isotype,SING,,P. Chai,S 18946,,"Pelagus Rapids, Rejang, Kapit district",Sarawak,Malaysia,"Type, p. 177",
+Syzygium beccarii,holotype,K,,Beccari,2583,,Matang,Sarawak,Malaysia,"Type, p. 177",Type of the basionym Eugenia beccarii Ridl.
+Syzygium bicostatum,holotype,K,,Banyeng & Ilias,S 45062,,base of Bt. Sadok,Sarawak,Malaysia,"Type, p. 178","Locality printed as base of Bt. Sadok, flowers."
+Syzygium bicostatum,isotype,KEP,KEP 162051,Banyeng & Ilias,S 45062,,base of Bt. Sadok,Sarawak,Malaysia,"Type, p. 178","Locality printed as base of Bt. Sadok, flowers."
+Syzygium bicostatum,isotype,L,,Banyeng & Ilias,S 45062,,base of Bt. Sadok,Sarawak,Malaysia,"Type, p. 178","Locality printed as base of Bt. Sadok, flowers."
+Syzygium bicostatum,isotype,SAR,,Banyeng & Ilias,S 45062,,base of Bt. Sadok,Sarawak,Malaysia,"Type, p. 178","Locality printed as base of Bt. Sadok, flowers."
+Syzygium biniflorum,holotype,K,,C.J. Brooks,7103,,"Lubok Tandin, Bencoolen [Bengkulen]",,Sumatra,"Type, p. 179",Type of the basionym Eugenia biniflora Ridl.
+Syzygium borneense,holotype,L,L 0009408,Korthals,s.n.,,G. Pamatton,Kalimantan,Indonesia,"Type, p. 180",Type of the basionym Eugenia borneensis Miq.
+Syzygium borneense,holotype,B,,Hackenberg,17,,Sampit,W Kalimantan,Indonesia,"Type, p. 180","destroyed; Type of the heterotypic synonym S. hackenbergii Diels (syn. nov.); mentioned again p. 181 (holotype B, destroyed; fragment in A)."
+Syzygium borneense,type,A,,Hackenberg,17,,Sampit,W Kalimantan,Indonesia,"Type, p. 180","fragment of destroyed holotype (printed fragment A; no status word); Type of the heterotypic synonym S. hackenbergii Diels (syn. nov.); mentioned again p. 181 (holotype B, destroyed; fragment in A)."
+Syzygium calyptrocalyx,holotype,A,,Haviland & Hose,3382E,1894-10-31,near Kuching,Sarawak,Malaysia,"Type, p. 183",Type of the basionym Cleistocalyx leucocladus Merr. & L.M.Perry; date printed as 31 Oct. 1894.
+Syzygium calyptrocalyx,isotype,BO,,Haviland & Hose,3382E,1894-10-31,near Kuching,Sarawak,Malaysia,"Type, p. 183",Type of the basionym Cleistocalyx leucocladus Merr. & L.M.Perry; date printed as 31 Oct. 1894.
+Syzygium calyptrocalyx,isotype,K,,Haviland & Hose,3382E,1894-10-31,near Kuching,Sarawak,Malaysia,"Type, p. 183",Type of the basionym Cleistocalyx leucocladus Merr. & L.M.Perry; date printed as 31 Oct. 1894.
+Syzygium calyptrocalyx,isotype,L,L 0009333,Haviland & Hose,3382E,1894-10-31,near Kuching,Sarawak,Malaysia,"Type, p. 183",Type of the basionym Cleistocalyx leucocladus Merr. & L.M.Perry; date printed as 31 Oct. 1894.
+Syzygium capitatum,holotype,PNH,,Native Collector (Bur. Sci.),2309,,"Mt. Santubong, near seashore",Sarawak,Malaysia,"Type, p. 184",destroyed; Type of the basionym Eugenia capitata Merr.
+Syzygium capitatum,isotype,A,,Native Collector (Bur. Sci.),2309,,"Mt. Santubong, near seashore",Sarawak,Malaysia,"Type, p. 184",Type of the basionym Eugenia capitata Merr.
+Syzygium capitatum,isotype,K,,Native Collector (Bur. Sci.),2309,,"Mt. Santubong, near seashore",Sarawak,Malaysia,"Type, p. 184",Type of the basionym Eugenia capitata Merr.
+Syzygium caryophylliflorum,holotype,K,,Creagh,s.n.,,loc. incert.,Sabah,Malaysia,"Type, p. 184",Type of the basionym Eugenia caryophylliflora Ridl.
+Syzygium castaneum,lectotype,K,,Hose,359,,Baram district,Sarawak,Malaysia,"Type, p. 185",Lectotype designated by Ashton (2006); type of the basionym Eugenia castanea Merr.
+Syzygium castaneum subsp. altecastaneum,holotype,K,,J.A.R. Anderson,S 30941,,"Mulu NP, G. Api, Miri district",Sarawak,Malaysia,"Type, p. 186",
+Syzygium castaneum subsp. altecastaneum,isotype,SAR,,J.A.R. Anderson,S 30941,,"Mulu NP, G. Api, Miri district",Sarawak,Malaysia,"Type, p. 186",
+Syzygium caudatilimbum,holotype,PNH,,Native Collector (Bur. Sci.),1169,,loc. incert.,Sarawak,Malaysia,"Type, p. 186",destroyed; Type of the basionym Eugenia caudatilimba Merr.
+Syzygium caudatilimbum,isotype,A,,Native Collector (Bur. Sci.),1169,,loc. incert.,Sarawak,Malaysia,"Type, p. 186",Type of the basionym Eugenia caudatilimba Merr.
+Syzygium caudatilimbum,isotype,K,,Native Collector (Bur. Sci.),1169,,loc. incert.,Sarawak,Malaysia,"Type, p. 186",Type of the basionym Eugenia caudatilimba Merr.
+Syzygium caudatilimbum,figure specimen,,,,FD BNB 10538,,,,,"Fig. 14 caption, p. 187","Fig. 14 A, E–G"
+Syzygium caudatilimbum,figure specimen,,,,SAN 36598,,,,,"Fig. 14 caption, p. 187",Fig. 14 B–D
+Syzygium caudatilimbum,figure specimen,,,,SAN 22100,,,,,"Fig. 14 caption, p. 187",Fig. 14 H
+Syzygium caudatilimbum,figure specimen,,,,SAN 92409,,,,,"Fig. 14 caption, p. 187",Fig. 14 I–L
+Syzygium caudatum,holotype,K,,Hose,6,,"Mt. Trekan, Baram district",Sarawak,Malaysia,"Type, p. 188",Type of the basionym Tetraeugenia caudata Merr.
+Syzygium caudatum,holotype,PNH,,Haviland,2930,,near Kuching,Sarawak,Malaysia,"Type, p. 188",? destroyed; Type of the heterotypic synonym Eugenia rhynchophylla Merr. (syn. nov.).
+Syzygium caudatum,isotype,BO,,Haviland,2930,,near Kuching,Sarawak,Malaysia,"Type, p. 188",Type of the heterotypic synonym Eugenia rhynchophylla Merr. (syn. nov.).
+Syzygium caudatum,isotype,K,,Haviland,2930,,near Kuching,Sarawak,Malaysia,"Type, p. 188",Type of the heterotypic synonym Eugenia rhynchophylla Merr. (syn. nov.).
+Syzygium caudatum,isotype,L,,Haviland,2930,,near Kuching,Sarawak,Malaysia,"Type, p. 188",Type of the heterotypic synonym Eugenia rhynchophylla Merr. (syn. nov.).
+Syzygium caudatum,isotype,SING,,Haviland,2930,,near Kuching,Sarawak,Malaysia,"Type, p. 188",Type of the heterotypic synonym Eugenia rhynchophylla Merr. (syn. nov.).
+Syzygium caudatum,holotype,A,,Clemens,31535,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 188",Type of the heterotypic synonym S. aphanomyrtoides Merr. & L.M.Perry (syn. nov.).
+Syzygium caudatum,isotype,K,,Clemens,31535,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 188",Type of the heterotypic synonym S. aphanomyrtoides Merr. & L.M.Perry (syn. nov.).
+Syzygium caudatum,isotype,L,L 0009584,Clemens,31535,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 188",Type of the heterotypic synonym S. aphanomyrtoides Merr. & L.M.Perry (syn. nov.).
+Syzygium cephalophorum,holotype,K,,Haviland,2175/1684,,near Kuching,Sarawak,Malaysia,"Type, p. 189",Type of the basionym Eugenia cephalophora Ridl.
+Syzygium chaii,holotype,K,,Nooteboom & Chai,02103,,"along Pamerario R., Bario, Miri district",Sarawak,Malaysia,"Type, p. 190",
+Syzygium chaii,isotype,KEP,KEP 162655,Nooteboom & Chai,02103,,"along Pamerario R., Bario, Miri district",Sarawak,Malaysia,"Type, p. 190",
+Syzygium chaii,isotype,L,,Nooteboom & Chai,02103,,"along Pamerario R., Bario, Miri district",Sarawak,Malaysia,"Type, p. 190",
+Syzygium chaii,isotype,SAR,,Nooteboom & Chai,02103,,"along Pamerario R., Bario, Miri district",Sarawak,Malaysia,"Type, p. 190",
+Syzygium chloranthum,syntype,CAL; K,,Wallich,3581,,,,Singapore,"Type, p. 190","Institutions (CAL; K) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia chlorantha Duthie."
+Syzygium chloranthum,syntype,CAL; K,,Griffith,s.n.,,,,Malacca,"Type, p. 190","Institutions (CAL; K) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia chlorantha Duthie; printed as Griffith s.n. & Maingay 738, Malacca."
+Syzygium chloranthum,syntype,CAL; K,,Maingay,738,,,,Malacca,"Type, p. 190","Institutions (CAL; K) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia chlorantha Duthie; printed as Griffith s.n. & Maingay 738, Malacca."
+Syzygium christmannii,holotype,K,,Beccari,3251,,loc. incert.,Sarawak,Malaysia,"Type, p. 191",
+Syzygium claviflorum,lectotype,K,,Wallich,3575B,,Chittagong,,Myanmar,"Type, p. 192",Lectotype designated by Ashton (2009); type of the basionym Eugenia claviflora Roxb.; country printed as Myanmar for Chittagong.
+Syzygium claviflorum subsp. tavaiense,holotype,KEP,,Zainudin,5012,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 193",
+Syzygium claviflorum subsp. tavaiense,isotype,K,,Zainudin,5012,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 193",
+Syzygium claviflorum subsp. tavaiense,isotype,SAN,,Zainudin,5012,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 193",
+Syzygium cleistocalyx,holotype,L,L 0009334,Korthals,s.n.,,"on the banks of Banjarmasin R., at G. Bahai",Kalimantan,Indonesia,"Type, p. 193","Type of the basionym Eugenia cleistocalyx Merr. (new name for Jambosa nitida Korth.); printed as holotype L Barcode L 0009334; photo K, rubbing A."
+Syzygium confertum,holotype,L,L 0009418,Korthals,s.n.,,Pulau Lampai,Kalimantan,Indonesia,"Type, p. 194",Type of the basionym Jambosa conferta Korth.
+Syzygium conglobatum,holotype,PNH,,R.S. Williams,2359,,Sax River Zamboanga district,Mindanao,the Philippines,"Type, p. 195",destroyed; Type of the basionym Eugenia conglobata C.B.Rob.
+Syzygium conglobatum,isotype,K,,R.S. Williams,2359,,Sax River Zamboanga district,Mindanao,the Philippines,"Type, p. 195",Type of the basionym Eugenia conglobata C.B.Rob.
+Syzygium cornuflorum,holotype,K,,Soepadmo et al.,FRI 41351,,"Kinabatangan district, Sg. Meliau, Bukit Tawai FR",Sabah,Malaysia,"Type, p. 195",KEP barcodes printed as KEP 172742 & 172743.
+Syzygium cornuflorum,isotype,KEP,KEP 172742 & 172743,Soepadmo et al.,FRI 41351,,"Kinabatangan district, Sg. Meliau, Bukit Tawai FR",Sabah,Malaysia,"Type, p. 195",KEP barcodes printed as KEP 172742 & 172743.
+Syzygium cornuflorum,isotype,SAN,,Soepadmo et al.,FRI 41351,,"Kinabatangan district, Sg. Meliau, Bukit Tawai FR",Sabah,Malaysia,"Type, p. 195",KEP barcodes printed as KEP 172742 & 172743.
+Syzygium cornuflorum,isotype,SAR,,Soepadmo et al.,FRI 41351,,"Kinabatangan district, Sg. Meliau, Bukit Tawai FR",Sabah,Malaysia,"Type, p. 195",KEP barcodes printed as KEP 172742 & 172743.
+Syzygium cornuflorum,isotype,SING,,Soepadmo et al.,FRI 41351,,"Kinabatangan district, Sg. Meliau, Bukit Tawai FR",Sabah,Malaysia,"Type, p. 195",KEP barcodes printed as KEP 172742 & 172743.
+Syzygium cornuflorum,figure specimen,,,,FRI 41351,,,,,"Fig. 15 caption, p. 196",Fig. 15 A–C
+Syzygium cornuflorum,figure specimen,,,A. Zainudin,5028,,,,,"Fig. 15 caption, p. 196",Fig. 15 D–G
+Syzygium creaghii,lectotype,K,,Creagh,7,,,Sabah,Malaysia,"Type, p. 197",Lectotype (here designated); type of the basionym Eugenia creaghii Ridl.
+Syzygium crypteronioides,holotype,K,,Ilias Paie,S 26955,,"Bt. Senibong, Sempadi FR, Lundu district",Sarawak,Malaysia,"Type, p. 198",
+Syzygium crypteronioides,isotype,L,,Ilias Paie,S 26955,,"Bt. Senibong, Sempadi FR, Lundu district",Sarawak,Malaysia,"Type, p. 198",
+Syzygium crypteronioides,isotype,SAR,,Ilias Paie,S 26955,,"Bt. Senibong, Sempadi FR, Lundu district",Sarawak,Malaysia,"Type, p. 198",
+Syzygium cuneiforme,holotype,K,,Clemens,32188,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 198",
+Syzygium cuneiforme,isotype,BO,,Clemens,32188,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 198",
+Syzygium cuneiforme,isotype,L,L 0009419,Clemens,32188,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 198",
+Syzygium cuneiforme,isotype,NY,,Clemens,32188,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 198",
+Syzygium curtisii,lectotype,K,,Kunstler,6149,,Perak,Perak,Peninsular Malaysia,"Type, p. 199",Lectotype designated by Chantaranothai (2001); type of the basionym Eugenia curtisii King.
+Syzygium curtisii,isolectotype,SING,,Kunstler,6149,,Perak,Perak,Peninsular Malaysia,"Type, p. 199",Lectotype designated by Chantaranothai (2001); type of the basionym Eugenia curtisii King.
+Syzygium dasyphyllum,holotype,A,,Clemens,31899,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 200",
+Syzygium dasyphyllum,isotype,BO,,Clemens,31899,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 200",
+Syzygium dasyphyllum,isotype,L,L 0009613,Clemens,31899,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 200",
+Syzygium dasyphyllum,isotype,NY,,Clemens,31899,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 200",
+Syzygium durifolium,holotype,BO,,,bb 17082,,"de Mol, Semitau",Kalimantan,Indonesia,"Type, p. 200",Collector not printed (number printed as bb 17082); de Mol may be the collector.
+Syzygium durifolium,isotype,A,,,bb 17082,,"de Mol, Semitau",Kalimantan,Indonesia,"Type, p. 200",Collector not printed (number printed as bb 17082); de Mol may be the collector.
+Syzygium durifolium,holotype,BO,,Hallier,1646,,G. Kenepai,Kalimantan,Indonesia,"Type, p. 200",Type of the heterotypic synonym S. hallieri Merr. & L.M.Perry (syn. nov.).
+Syzygium durifolium,isotype,L,L 0009430,Hallier,1646,,G. Kenepai,Kalimantan,Indonesia,"Type, p. 200",Type of the heterotypic synonym S. hallieri Merr. & L.M.Perry (syn. nov.).
+Syzygium durifolium,isotype,SING,,Hallier,1646,,G. Kenepai,Kalimantan,Indonesia,"Type, p. 200",Type of the heterotypic synonym S. hallieri Merr. & L.M.Perry (syn. nov.).
+Syzygium elliptilimbum,holotype,PNH,,Native Collector,254,,loc. incert.,Sarawak,Malaysia,"Type, p. 201",(?) destroyed; Type of the basionym Eugenia elliptilimba Merr.
+Syzygium elliptilimbum,isotype,A,,Native Collector,254,,loc. incert.,Sarawak,Malaysia,"Type, p. 201",Type of the basionym Eugenia elliptilimba Merr.
+Syzygium elliptilimbum,isotype,K,,Native Collector,254,,loc. incert.,Sarawak,Malaysia,"Type, p. 201",Type of the basionym Eugenia elliptilimba Merr.
+Syzygium elliptilimbum,isotype,L,L 0009423,Native Collector,254,,loc. incert.,Sarawak,Malaysia,"Type, p. 201",Type of the basionym Eugenia elliptilimba Merr.
+Syzygium elliptilimbum,isotype,SING,,Native Collector,254,,loc. incert.,Sarawak,Malaysia,"Type, p. 201",Type of the basionym Eugenia elliptilimba Merr.
+Syzygium elopurae,holotype,K,,Creagh,s.n.,,Sandakan,Sabah,Malaysia,"Type, p. 202",Type of the basionym Eugenia elopurae Ridl.
+Syzygium erythranthum,holotype,A,,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium erythranthum,isotype,BM,,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium erythranthum,isotype,BO,,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium erythranthum,isotype,L,L 0009620,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium erythranthum,isotype,NY,,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium erythranthum,isotype,SING,,Clemens,33950,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 202",
+Syzygium eugeniforme,holotype,K,,Ilias Paie,S 26308,,"Sg. Belaban, Lawas district",Sarawak,Malaysia,"Type, p. 203",
+Syzygium eugeniforme,isotype,L,,Ilias Paie,S 26308,,"Sg. Belaban, Lawas district",Sarawak,Malaysia,"Type, p. 203",
+Syzygium eugeniforme,isotype,SAR,,Ilias Paie,S 26308,,"Sg. Belaban, Lawas district",Sarawak,Malaysia,"Type, p. 203",
+Syzygium eugeniforme,isotype,SING,,Ilias Paie,S 26308,,"Sg. Belaban, Lawas district",Sarawak,Malaysia,"Type, p. 203",
+Syzygium faciflorum,holotype,K,,J.A.R.Anderson & Ilias,S 26472,,"Mt. Murud, Lawas district",Sarawak,Malaysia,"Type, p. 203","Locality printed as NE Sarawak, Mt. Murud, Lawas district."
+Syzygium faciflorum,isotype,L,,J.A.R.Anderson & Ilias,S 26472,,"Mt. Murud, Lawas district",Sarawak,Malaysia,"Type, p. 203","Locality printed as NE Sarawak, Mt. Murud, Lawas district."
+Syzygium faciflorum,isotype,SAR,,J.A.R.Anderson & Ilias,S 26472,,"Mt. Murud, Lawas district",Sarawak,Malaysia,"Type, p. 203","Locality printed as NE Sarawak, Mt. Murud, Lawas district."
+Syzygium faciflorum,isotype,SING,,J.A.R.Anderson & Ilias,S 26472,,"Mt. Murud, Lawas district",Sarawak,Malaysia,"Type, p. 203","Locality printed as NE Sarawak, Mt. Murud, Lawas district."
+Syzygium faciflorum,figure specimen,,,,S 50993,,,,,"Fig. 16 caption, p. 204","Fig. 16 A, D–E"
+Syzygium faciflorum,figure specimen,,,,S 50884,,,,,"Fig. 16 caption, p. 204",Fig. 16 B
+Syzygium faciflorum,figure specimen,,,,S 51167,,,,,"Fig. 16 caption, p. 204",Fig. 16 C
+Syzygium fastigiatum,holotype,L,,Blume,s.n.,,,,Java,"Type, p. 205",Type of the basionym Calyptranthus fastigiata Blume.
+Syzygium fastigiatum,isotype,K,,Blume,s.n.,,,,Java,"Type, p. 205",Type of the basionym Calyptranthus fastigiata Blume.
+Syzygium fastigiatum,isotype,NY,,Blume,s.n.,,,,Java,"Type, p. 205",Type of the basionym Calyptranthus fastigiata Blume.
+Syzygium filiforme,holotype,K,,Wallich,3580,1822,,,Singapore,"Type, p. 206",Type of the basionym Eugenia filiformis Wall. ex Duthie; year 1822 printed.
+Syzygium filiforme subsp. paraiense,holotype,A,,Clemens,32277,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 207","Type of the basionym S. paraiense Merr. & L.M.Perry; also cited p. 206 in the species paragraph as type of heterotypic synonym S. paraiense (syn. nov.), where the L barcode L 0009659 is given (not on p. 207)."
+Syzygium filiforme subsp. paraiense,isotype,BM,,Clemens,32277,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 207","Type of the basionym S. paraiense Merr. & L.M.Perry; also cited p. 206 in the species paragraph as type of heterotypic synonym S. paraiense (syn. nov.), where the L barcode L 0009659 is given (not on p. 207)."
+Syzygium filiforme subsp. paraiense,isotype,BO,,Clemens,32277,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 207","Type of the basionym S. paraiense Merr. & L.M.Perry; also cited p. 206 in the species paragraph as type of heterotypic synonym S. paraiense (syn. nov.), where the L barcode L 0009659 is given (not on p. 207)."
+Syzygium filiforme subsp. paraiense,isotype,L,L 0009659,Clemens,32277,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 207","Type of the basionym S. paraiense Merr. & L.M.Perry; also cited p. 206 in the species paragraph as type of heterotypic synonym S. paraiense (syn. nov.), where the L barcode L 0009659 is given (not on p. 207)."
+Syzygium filiforme subsp. paraiense,isotype,NY,,Clemens,32277,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 207","Type of the basionym S. paraiense Merr. & L.M.Perry; also cited p. 206 in the species paragraph as type of heterotypic synonym S. paraiense (syn. nov.), where the L barcode L 0009659 is given (not on p. 207)."
+Syzygium flagrimonte,holotype,A,,Argent & Jermy,1017,,"G. Api, Mulu NP, summit ridge",Sarawak,Malaysia,"Type, p. 207","Locality printed as G. Api, Mulu NP, Sarawak, summit ridge."
+Syzygium flagrimonte,isotype,L,,Argent & Jermy,1017,,"G. Api, Mulu NP, summit ridge",Sarawak,Malaysia,"Type, p. 207","Locality printed as G. Api, Mulu NP, Sarawak, summit ridge."
+Syzygium flagrimonte,isotype,SING,,Argent & Jermy,1017,,"G. Api, Mulu NP, summit ridge",Sarawak,Malaysia,"Type, p. 207","Locality printed as G. Api, Mulu NP, Sarawak, summit ridge."
+Syzygium formosum,holotype,K,,Wallich,3609,,"Northern Pen., Martaban, Attaran",,Myanmar,"Type, p. 208",Printed as Wallich 3609 (= Herb. East India Co.); type of the basionym Eugenia formosa Wall.
+Syzygium formosum,holotype,L,L 0009653,Korthals,s.n.,,loc. incert.,Kalimantan,Indonesia,"Type, p. 208",Type of the heterotypic synonym Jambosa mappacea Korth. (syn. nov.).
+Syzygium formosum,holotype,L,L 0009632,Korthals,s.n.,,Martapura,Kalimantan,Indonesia,"Type, p. 208",Type of the heterotypic synonym Jambosa insignis Blume (syn. nov.).; FLAG: same barcode L 0009632 also cited under Syzygium scortechinii p.282
+Syzygium formosum,lectotype,K,,King’s Collector,3401,,"Larut, Perak",Perak,Peninsular Malaysia,"Type, p. 208",Lectotype designated by Chantaranothai & Parnell (1994); type of the heterotypic synonym Eugenia pseudoformosa King (syn. nov.).
+Syzygium formosum,holotype,UC,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium formosum,isotype,A,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium formosum,isotype,K,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium formosum,isotype,L,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium formosum,isotype,NY,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium formosum,isotype,U,,Elmer,21280,,Tawau,Sabah,Malaysia,"Type, p. 208",Type of the heterotypic synonym Eugenia lilacina Merr. (syn. nov.).
+Syzygium fossiramulosum,holotype,K,,J. Ah Wing,SAN 39014,,"Sekong Kecil, Sandakan district",Sabah,Malaysia,"Type, p. 209",
+Syzygium fossiramulosum,isotype,SAN,,J. Ah Wing,SAN 39014,,"Sekong Kecil, Sandakan district",Sabah,Malaysia,"Type, p. 209",
+Syzygium fulvotomentosum,holotype,K,,Sumbing,SAN 125460,,"Trus Madi, Tambunan district",Sabah,Malaysia,"Type, p. 209",
+Syzygium fulvotomentosum,isotype,KEP,KEP 163206,Sumbing,SAN 125460,,"Trus Madi, Tambunan district",Sabah,Malaysia,"Type, p. 209",
+Syzygium fulvotomentosum,isotype,SAN,,Sumbing,SAN 125460,,"Trus Madi, Tambunan district",Sabah,Malaysia,"Type, p. 209",
+Syzygium fusticuliferum,holotype,K,,Beccari,3466,,loc. incert.,Sarawak,Malaysia,"Type, p. 210",Type of the basionym Eugenia fusticulifera Ridl.
+Syzygium garcinifolium,syntype,CAL; K,,King’s Collector,4541,,,Perak,Peninsular Malaysia,"Type, p. 211","Institutions (CAL; K) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia garcinifolia King; printed as King’s Collector 4541, King Collectors 6974, Peninsular Malaysia, Perak (CAL, K)."
+Syzygium garcinifolium,syntype,CAL; K,,King Collectors,6974,,,Perak,Peninsular Malaysia,"Type, p. 211","Institutions (CAL; K) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia garcinifolia King; printed as King’s Collector 4541, King Collectors 6974, Peninsular Malaysia, Perak (CAL, K)."
+Syzygium garcinifolium,syntype,CAL; FI,,Beccari,365,,,,Sumatra,"Type, p. 211","Institutions (CAL; FI) printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia garcinifolia King."
+Syzygium garcinifolium var. patentinervium,holotype,K,,Singh & Noordin,SAN 48490,,Tawau district,Sabah,Malaysia,"Type, p. 211",
+Syzygium garcinifolium var. patentinervium,isotype,KEP,KEP 163193,Singh & Noordin,SAN 48490,,Tawau district,Sabah,Malaysia,"Type, p. 211",
+Syzygium garcinifolium var. patentinervium,isotype,L,,Singh & Noordin,SAN 48490,,Tawau district,Sabah,Malaysia,"Type, p. 211",
+Syzygium garcinifolium var. patentinervium,isotype,SAN,,Singh & Noordin,SAN 48490,,Tawau district,Sabah,Malaysia,"Type, p. 211",
+Syzygium garcinifolium var. patentinervium,isotype,SAR,,Singh & Noordin,SAN 48490,,Tawau district,Sabah,Malaysia,"Type, p. 211",
+Syzygium georgeae,holotype,SING,,Soepadmo et al.,FRI 41256,,"Sg. Meliau, Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 212",
+Syzygium georgeae,isotype,KEP,KEP 165798,Soepadmo et al.,FRI 41256,,"Sg. Meliau, Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 212",
+Syzygium georgeae,isotype,SAN,,Soepadmo et al.,FRI 41256,,"Sg. Meliau, Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 212",
+Syzygium georgeae,isotype,SAR,,Soepadmo et al.,FRI 41256,,"Sg. Meliau, Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 212",
+Syzygium georgeae,figure specimen,,,Cheksum,CST 271,,,,,"Fig. 17 caption, p. 213","Fig. 17 A–B, D"
+Syzygium georgeae,figure specimen,,,Kamaruddin,KMS 3459,,,,,"Fig. 17 caption, p. 213","Fig. 17 C, E"
+Syzygium glabratum,lectotype,L,,Blume,561,,,,Java,"Type, p. 212",Lectotype (no designating author printed); type of the basionym Myrtus glabrata auct. non Sw.
+Syzygium gladiatum,holotype,K,,Haviland,s.n.,,Sipudang,Sarawak,Malaysia,"Type, p. 214",Type of the basionym Eugenia gladiata Ridl.
+Syzygium glanduligerum,holotype,K,,Haviland,2471/1977,,near Kuching,Sarawak,Malaysia,"Type, p. 215",Type of the basionym Eugenia glanduligera Ridl.
+Syzygium gracilipaniculum,holotype,K,,Paul Chai et al.,S 37387,,"Kuching district, Bt. Braang, Pedawan. Limestone summit",Sarawak,Malaysia,"Type, p. 215",
+Syzygium gracilipaniculum,isotype,L,,Paul Chai et al.,S 37387,,"Kuching district, Bt. Braang, Pedawan. Limestone summit",Sarawak,Malaysia,"Type, p. 215",
+Syzygium gracilipaniculum,isotype,SAR,,Paul Chai et al.,S 37387,,"Kuching district, Bt. Braang, Pedawan. Limestone summit",Sarawak,Malaysia,"Type, p. 215",
+Syzygium grande,syntype,K,,Wallich,3603,,Mergui,,Myanmar,"Type, p. 216",Syntype of the basionym Eugenia grandis Wight.
+Syzygium grande,syntype,K,,Griffith,s.n.,,Sylhet,,,"Type, p. 216",Syntype of the basionym Eugenia grandis Wight; country not printed.
+Syzygium grande,holotype,NY,,Creagh,s.n.,,,Sabah,Malaysia,"Type, p. 216",Type of the heterotypic synonym S. megalophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium grande,isotype,K,,Creagh,s.n.,,,Sabah,Malaysia,"Type, p. 216",Type of the heterotypic synonym S. megalophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium grande,holotype,BO,,Endert,1523,,,E Kalimantan,Indonesia,"Type, p. 216",Type of the heterotypic synonym S. endertii Merr. & L.M.Perry (syn. nov.).
+Syzygium griffithii,holotype,CAL,,Griffith,KD 2375,,Malacca,,,"Type, p. 217",Type of the basionym Eugenia griffithii Duthie.
+Syzygium griffithii,isotype,K,,Griffith,KD 2375,,Malacca,,,"Type, p. 217",Type of the basionym Eugenia griffithii Duthie.
+Syzygium havilandii,holotype,PNH,,Native Collector (Bur. Sci.),814,,"Rock road, Kuching",Sarawak,Malaysia,"Type, p. 218",(? destroyed); Type of the basionym Eugenia havilandii Merr.
+Syzygium havilandii,isotype,A,,Native Collector (Bur. Sci.),814,,"Rock road, Kuching",Sarawak,Malaysia,"Type, p. 218",Type of the basionym Eugenia havilandii Merr.
+Syzygium havilandii,isotype,K,,Native Collector (Bur. Sci.),814,,"Rock road, Kuching",Sarawak,Malaysia,"Type, p. 218",Type of the basionym Eugenia havilandii Merr.
+Syzygium havilandii,isotype,L,L 0009431,Native Collector (Bur. Sci.),814,,"Rock road, Kuching",Sarawak,Malaysia,"Type, p. 218",Type of the basionym Eugenia havilandii Merr.
+Syzygium brachypodum,holotype,A,,Elmer,20377,,Sandakan,Sabah,Malaysia,"Type, p. 181",
+Syzygium brachypodum,isotype,K,,Elmer,20377,,Sandakan,Sabah,Malaysia,"Type, p. 181",
+Syzygium brachypodum,isotype,L,L 0009407,Elmer,20377,,Sandakan,Sabah,Malaysia,"Type, p. 181",
+Syzygium brachypodum,isotype,NY,,Elmer,20377,,Sandakan,Sabah,Malaysia,"Type, p. 181",
+Syzygium brachypodum,isotype,U,U 0005208,Elmer,20377,,Sandakan,Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,holotype,A,,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,isotype,BO,,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,isotype,K,,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,isotype,L,L 0009409,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,isotype,NY,,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium brachyrachis,isotype,SING,,Clemens,30731,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 181",
+Syzygium bujangii,holotype,K,,P.S. Ashton,S 18356,,"Bintulu district, Ulu Sinrok, Similajau FR",Sarawak,Malaysia,"Type, p. 182","Locality printed as Bintulu district, Ulu Sinrok, Similajau FR, in young fruit."
+Syzygium bujangii,isotype,L,,P.S. Ashton,S 18356,,"Bintulu district, Ulu Sinrok, Similajau FR",Sarawak,Malaysia,"Type, p. 182","Locality printed as Bintulu district, Ulu Sinrok, Similajau FR, in young fruit."
+Syzygium bujangii,isotype,SAR,,P.S. Ashton,S 18356,,"Bintulu district, Ulu Sinrok, Similajau FR",Sarawak,Malaysia,"Type, p. 182","Locality printed as Bintulu district, Ulu Sinrok, Similajau FR, in young fruit."
+Syzygium bujangii,isotype,SING,,P.S. Ashton,S 18356,,"Bintulu district, Ulu Sinrok, Similajau FR",Sarawak,Malaysia,"Type, p. 182","Locality printed as Bintulu district, Ulu Sinrok, Similajau FR, in young fruit."
+Syzygium hirtum,type,L?,,Korthals,s.n.,,G. Sakumbang,Kalimantan,Indonesia,"Type, p. 219","n.v.; Type printed as (L?, n.v.) without status word; type of the basionym Jambosa hirta Korth."
+Syzygium hoseanum,syntype,CAL; K,,Scortechini,163,,,Perak,Peninsular Malaysia,"Type, p. 219","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia hoseana King; printed as Scortechini 163, Wray 2952, King’s Collector 3407, Peninsular Malaysia, Perak (CAL, K)."
+Syzygium hoseanum,syntype,CAL; K,,Wray,2952,,,Perak,Peninsular Malaysia,"Type, p. 219","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia hoseana King; printed as Scortechini 163, Wray 2952, King’s Collector 3407, Peninsular Malaysia, Perak (CAL, K)."
+Syzygium hoseanum,syntype,CAL; K,,King’s Collector,3407,,,Perak,Peninsular Malaysia,"Type, p. 219","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia hoseana King; printed as Scortechini 163, Wray 2952, King’s Collector 3407, Peninsular Malaysia, Perak (CAL, K)."
+Syzygium houttuynii,holotype,A,A 71359,Clemens,32372,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 220",
+Syzygium houttuynii,isotype,BO,,Clemens,32372,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 220",
+Syzygium houttuynii,isotype,L,L 0009432,Clemens,32372,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 220",
+Syzygium houttuynii,isotype,NY,,Clemens,32372,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 220",
+Syzygium houttuyniifolium,holotype,K,,Lai et al.,S 68996,,"Belaga district, Ulu Kelayan, Usun Apau",Sarawak,Malaysia,"Type, p. 221",
+Syzygium houttuyniifolium,isotype,KEP,KEP 24361,Lai et al.,S 68996,,"Belaga district, Ulu Kelayan, Usun Apau",Sarawak,Malaysia,"Type, p. 221",
+Syzygium houttuyniifolium,isotype,SAR,,Lai et al.,S 68996,,"Belaga district, Ulu Kelayan, Usun Apau",Sarawak,Malaysia,"Type, p. 221",
+Syzygium hypsipetes,holotype,K,,Richards’ Collector,2102,,"Marudi district, Mt. Dulit",Sarawak,Malaysia,"Type, p. 221",
+Syzygium hypsipetes,isotype,A,A 71360,Richards’ Collector,2102,,"Marudi district, Mt. Dulit",Sarawak,Malaysia,"Type, p. 221",
+Syzygium hypsipetes,isotype,L,,Richards’ Collector,2102,,"Marudi district, Mt. Dulit",Sarawak,Malaysia,"Type, p. 221",
+Syzygium idrisii,holotype,K,,I.M. Said,BRUN 15242,,Andulau FR,,Brunei,"Type, p. 222","Locality printed as Andulau FR, fruiting."
+Syzygium idrisii,isotype,SING,,I.M. Said,BRUN 15242,,Andulau FR,,Brunei,"Type, p. 222","Locality printed as Andulau FR, fruiting."
+Syzygium iliasii,holotype,K,,Ilias Paie & Azahari,S 35647,,"Bt. Gaharu, Serian district",Sarawak,Malaysia,"Type, p. 224",
+Syzygium iliasii,isotype,L,,Ilias Paie & Azahari,S 35647,,"Bt. Gaharu, Serian district",Sarawak,Malaysia,"Type, p. 224",
+Syzygium iliasii,isotype,SAR,,Ilias Paie & Azahari,S 35647,,"Bt. Gaharu, Serian district",Sarawak,Malaysia,"Type, p. 224",
+Syzygium iliasii,figure specimen,,,,S 64536,,,,,"Fig. 18 caption, p. 223",Fig. 18 A–E
+Syzygium iliasii,figure specimen,,,,S 34263,,,,,"Fig. 18 caption, p. 223",Fig. 18 F
+Syzygium imperiale,holotype,K,,S. Andrews,794,,"Danum Valley Rainforest Project Area, Lahad Datu district",Sabah,Malaysia,"Type, p. 224",
+Syzygium imperiale,isotype,KEP,KEP 163510,S. Andrews,794,,"Danum Valley Rainforest Project Area, Lahad Datu district",Sabah,Malaysia,"Type, p. 224",
+Syzygium imperiale,isotype,L,,S. Andrews,794,,"Danum Valley Rainforest Project Area, Lahad Datu district",Sabah,Malaysia,"Type, p. 224",
+Syzygium imperiale,isotype,SAN,,S. Andrews,794,,"Danum Valley Rainforest Project Area, Lahad Datu district",Sabah,Malaysia,"Type, p. 224",
+Syzygium imperiale,isotype,SAR,,S. Andrews,794,,"Danum Valley Rainforest Project Area, Lahad Datu district",Sabah,Malaysia,"Type, p. 224",
+Syzygium incarnatum,holotype,A,,Elmer,13231,,"Mt. Pulger, Palawan Isl.",,the Philippines,"Type, p. 225",Type of the basionym Eugenia incarnata Elmer.
+Syzygium inophyllum,lectotype,K,,Wallich,3600,,ex Hort. Calc. 1814,,,"Type, p. 226",Lectotype (designated here); printed as Wallich 3600 ex Hort. Calc. 1814 (K).
+Syzygium inophyllum,syntype,K,,Scortechini,326,,,Perak,,"Type, p. 226",Syntype of the heterotypic synonym Eugenia benardii King.
+Syzygium inophyllum,syntype,K,,Ridley,8617,,,Selangor,,"Type, p. 226",Syntype of the heterotypic synonym Eugenia benardii King.
+Syzygium inophyllum,syntype,K,,Curtis,975,,,Penang,,"Type, p. 226","Syntype of the heterotypic synonym Eugenia benardii King; printed as Curtis 975 & 2845, Penang (K)."
+Syzygium inophyllum,syntype,K,,Curtis,2845,,,Penang,,"Type, p. 226","Syntype of the heterotypic synonym Eugenia benardii King; printed as Curtis 975 & 2845, Penang (K)."
+Syzygium jaherii,holotype,BO,,Jaheri,s.n.,,loc. incert.,W Kalimantan,Indonesia,"Type, p. 226",
+Syzygium jaherii,isotype,A,A 71361,Jaheri,s.n.,,loc. incert.,W Kalimantan,Indonesia,"Type, p. 226",
+Syzygium jambos,lectotype,BM,,Herb. Herman,"2: 220, fig. 188",,“in India”,,,"Type, p. 227","Lectotype designated by Fawcett & Rendle, Fl. Jamaica, Dicots 3 (1926) 352; type of the basionym Eugenia jambos L."
+Syzygium jambos,holotype,L,L 0009640,G. Mueller,s.n.,,,,Borneo,"Type, p. 227","Type of the heterotypic synonym Jambosa leptostachya Blume (S. leptostachyum, syn. nov.)."
+Syzygium jambos,type,A,,G. Mueller,s.n.,,,,Borneo,"Type, p. 227","fragment (printed as fragment or fragm.); no status word; Type of the heterotypic synonym Jambosa leptostachya Blume (S. leptostachyum, syn. nov.)."
+Syzygium jambos,holotype,SING,,Haviland,2146,,Belaga,Sarawak,Malaysia,"Type, p. 227",Type of the heterotypic synonym S. merrillii Masam. (syn. nov.).
+Syzygium jambos,isotype,K,,Haviland,2146,,Belaga,Sarawak,Malaysia,"Type, p. 227",Type of the heterotypic synonym S. merrillii Masam. (syn. nov.).
+Syzygium kalahiense,holotype,L,L 0009635,Korthals,s.n.,,loc. incert.,SE Kalimantan,Indonesia,"Type, p. 228",
+Syzygium kalahiense,type,A,,Korthals,s.n.,,loc. incert.,SE Kalimantan,Indonesia,"Type, p. 228",fragment (printed as fragment or fragm.); no status word
+Syzygium khoonmengianum,holotype,K,,Wong,WKM 2648,,"Kaingeran, Tambunan district",Sabah,Malaysia,"Type, p. 229",
+Syzygium khoonmengianum,isotype,SAN,,Wong,WKM 2648,,"Kaingeran, Tambunan district",Sabah,Malaysia,"Type, p. 229",
+Syzygium khoonmengianum,isotype,SAR,,Wong,WKM 2648,,"Kaingeran, Tambunan district",Sabah,Malaysia,"Type, p. 229",
+Syzygium kiauense,holotype,PNH,,Clemens,10132,,"Kiau, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 229",destroyed; Type of the basionym Eugenia kiauensis Merr.
+Syzygium kiauense,isotype,A,A 69505,Clemens,10132,,"Kiau, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 229",Type of the basionym Eugenia kiauensis Merr.
+Syzygium kinabaluense,holotype,K,,Haviland,1112,,Mt Kinabalu,Sabah,Malaysia,"Type, p. 230",Type of the basionym Eugenia kinabaluensis Stapf.
+Syzygium kinabaluense subsp. exiguifolium,holotype,A,,Clemens,33201,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. exiguifolium Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. exiguifolium (syn. nov.).
+Syzygium kinabaluense subsp. exiguifolium,isotype,BO,,Clemens,33201,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. exiguifolium Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. exiguifolium (syn. nov.).
+Syzygium kinabaluense subsp. exiguifolium,isotype,K,,Clemens,33201,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. exiguifolium Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. exiguifolium (syn. nov.).
+Syzygium kinabaluense subsp. exiguifolium,isotype,L,,Clemens,33201,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. exiguifolium Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. exiguifolium (syn. nov.).
+Syzygium kinabaluense subsp. exiguifolium,isotype,NY,,Clemens,33201,,"Marai Parai, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. exiguifolium Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. exiguifolium (syn. nov.).
+Syzygium kinabaluense subsp. polycladum,holotype,A,,Clemens,30940,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. polycladum Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. polycladum (syn. nov.).
+Syzygium kinabaluense subsp. polycladum,isotype,BM,,Clemens,30940,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. polycladum Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. polycladum (syn. nov.).
+Syzygium kinabaluense subsp. polycladum,isotype,K,,Clemens,30940,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. polycladum Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. polycladum (syn. nov.).
+Syzygium kinabaluense subsp. polycladum,isotype,L,,Clemens,30940,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. polycladum Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. polycladum (syn. nov.).
+Syzygium kinabaluense subsp. polycladum,isotype,NY,,Clemens,30940,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 231",Type of the basionym S. polycladum Merr. & L.M.Perry; also cited p. 230 in the species paragraph as type of heterotypic synonym S. polycladum (syn. nov.).
+Syzygium kudatense,holotype,K,,D. Brand,SAN 30955,,"Legatan, Kudat district",Sabah,Malaysia,"Type, p. 231",
+Syzygium kudatense,isotype,KEP,,D. Brand,SAN 30955,,"Legatan, Kudat district",Sabah,Malaysia,"Type, p. 231",
+Syzygium kudatense,isotype,L,,D. Brand,SAN 30955,,"Legatan, Kudat district",Sabah,Malaysia,"Type, p. 231",
+Syzygium kudatense,isotype,SAR,,D. Brand,SAN 30955,,"Legatan, Kudat district",Sabah,Malaysia,"Type, p. 231",
+Syzygium kudatense,isotype,SING,,D. Brand,SAN 30955,,"Legatan, Kudat district",Sabah,Malaysia,"Type, p. 231",
+Syzygium kudatense,figure specimen,,,,SNP 4172,,,,,"Fig. 19 caption, p. 232","Fig. 19 A, E–F"
+Syzygium kudatense,figure specimen,,,,SAN 135020,,,,,"Fig. 19 caption, p. 232",Fig. 19 B–D
+Syzygium kunstleri,syntype,K,,King’s Collector,3310,,,Perak,,"Type, p. 233","Syntype of the basionym Eugenia kunstleri King; printed as King’s Collector 3310 & 3680, Perak (K)."
+Syzygium kunstleri,syntype,K,,King’s Collector,3680,,,Perak,,"Type, p. 233","Syntype of the basionym Eugenia kunstleri King; printed as King’s Collector 3310 & 3680, Perak (K)."
+Syzygium kunstleri,syntype,CAL; K,,Curtis,179,,,Penang,,"Type, p. 233","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia kunstleri King."
+Syzygium kunstleri,holotype,A,,Maidin,FD BNB 1746,,Kinabatangan,Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. chrysanthum Merr. & L.M.Perry (syn. nov.).
+Syzygium kunstleri,isotype,K,,Maidin,FD BNB 1746,,Kinabatangan,Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. chrysanthum Merr. & L.M.Perry (syn. nov.).
+Syzygium kunstleri,holotype,A,,Clemens,50344,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. stictophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium kunstleri,isotype,BM,,Clemens,50344,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. stictophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium kunstleri,isotype,BO,,Clemens,50344,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. stictophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium kunstleri,isotype,K,,Clemens,50344,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 233",Type of the heterotypic synonym S. stictophyllum Merr. & L.M.Perry (syn. nov.).
+Syzygium lambirense,holotype,K,,Yii P.C.,S 43106,,"Bukit Lambir summit, Miri district, 500 m",Sarawak,Malaysia,"Type, p. 234","Locality printed as Bukit Lambir summit, Miri district, 500 m, flowers."
+Syzygium lambirense,isotype,KEP,,Yii P.C.,S 43106,,"Bukit Lambir summit, Miri district, 500 m",Sarawak,Malaysia,"Type, p. 234","Locality printed as Bukit Lambir summit, Miri district, 500 m, flowers."
+Syzygium lambirense,isotype,L,,Yii P.C.,S 43106,,"Bukit Lambir summit, Miri district, 500 m",Sarawak,Malaysia,"Type, p. 234","Locality printed as Bukit Lambir summit, Miri district, 500 m, flowers."
+Syzygium lambirense,isotype,SAR,,Yii P.C.,S 43106,,"Bukit Lambir summit, Miri district, 500 m",Sarawak,Malaysia,"Type, p. 234","Locality printed as Bukit Lambir summit, Miri district, 500 m, flowers."
+Syzygium leptostemon,holotype,L,L 0062755,Korthals,s.n.,,loc. incert.,Kalimantan,Indonesia,"Type, p. 234",Type of the basionym Jambosa leptostemon Korth.
+Syzygium leptostemon,holotype,PNH,,Ramos,1466,,Sandakan,Sabah,Malaysia,"Type, p. 234",n.v.; Type of the heterotypic synonym Eugenia sandakanensis Merr. (syn. nov.).
+Syzygium leptostemon,isotype,A,A 69556,Ramos,1466,,Sandakan,Sabah,Malaysia,"Type, p. 234",Type of the heterotypic synonym Eugenia sandakanensis Merr. (syn. nov.).
+Syzygium leucocladum,holotype,K,,Haviland,2147,,"Belaga, Rejang",Sarawak,Malaysia,"Type, p. 235",Type of the basionym Eugenia ambongensis Ridl. var. havilandii Ridl.; flora adds [See Notes below.]
+Syzygium leucocladum,isotype,SING,,Haviland,2147,,"Belaga, Rejang",Sarawak,Malaysia,"Type, p. 235",Type of the basionym Eugenia ambongensis Ridl. var. havilandii Ridl.; flora adds [See Notes below.]
+Syzygium leucoxylon,holotype,L,L 0009440,Korthals,s.n.,,G. Pamatton,Kalimantan,Indonesia,"Type, p. 236",
+Syzygium leucoxylon,type,A,,Korthals,s.n.,,G. Pamatton,Kalimantan,Indonesia,"Type, p. 236",fragm. in A (printed as holotype L Barcode L 0009440; fragm. in A); no status word
+Syzygium longiflorum,holotype,BM,,Cuming,1296,,"Luzon, Cagayan Prov.",,the Philippines,"Type, p. 237",
+Syzygium longiflorum,isotype,L,L 0009641,Cuming,1296,,"Luzon, Cagayan Prov.",,the Philippines,"Type, p. 237",
+Syzygium longiflorum,isotype,A,,Cuming,1296,,"Luzon, Cagayan Prov.",,the Philippines,"Type, p. 237",fragment
+Syzygium longiflorum,holotype,L,,Blume,s.n.,,,,Java,"Type, p. 237",n.v.; Type of the heterotypic synonym Myrtus lineata Blume.
+Syzygium longiflorum,holotype,L,L 0009411,Blume,s.n.,,,,Java,"Type, p. 237","Type of the heterotypic synonym M. cerasiformis Blume; same collector and number format as the type of M. lineata (Blume s.n., Java, holotype L, n.v.) but different barcode status."
+Syzygium longiflorum,type,,,Korthals,s.n.,,,,Borneo,"Type, p. 237","n.v.; Type of the heterotypic synonym Clavimyrtus latifolia Blume; printed as Type: Korthals s.n., Borneo (n.v.); no status word and no institution."
+Syzygium longiflorum,holotype,L,L 0009642,S. coll.,s.n.,,,,Java,"Type, p. 237",Type of the heterotypic synonym Jambosa teysmanni Miq.; collector printed as S. coll.
+Syzygium longiflorum,holotype,K,,Creagh,s.n.,1896-07,loc. incert.,Sabah,Malaysia,"Type, p. 237",Type of the heterotypic synonym Eugenia longicalyx Ridl.; month printed as July 1896.
+Syzygium lunduense,holotype,SING,,Haviland,985,,"G. Gading, Lundu district",Sarawak,Malaysia,"Type, p. 238",Type of the basionym Eugenia lunduensis Merr.
+Syzygium lunduense,isotype,K,,Haviland,985,,"G. Gading, Lundu district",Sarawak,Malaysia,"Type, p. 238",Type of the basionym Eugenia lunduensis Merr.
+Syzygium macromyrtus,holotype,U,0005217,Junghuhn,s.n.,,Surakarta,,Java,"Type, p. 239",Barcode printed as Barcode 0005217; type of the basionym Eugenia macromyrtus Koord. & Valeton.
+Syzygium maingayi,holotype,K,,Maingay,KD 746,,Malacca,,Peninsular Malaysia,"Type, p. 240",Type of the basionym Eugenia oblongifolia Duthie.
+Syzygium malaccense,type,,,van Rheede,"Hort. Malab. 1 (1678) 29, t. 18",,“in India”,,,"Type, p. 240","Type printed as van Rheede, Hort. Malab. 1 (1678) 29, t. 18, “in India” [fide D.H. Nicolson et al.]: an illustration, no herbarium; no status word."
+Syzygium medium,holotype,L,,Korthals,s.n.,,Arenawe,Kalimantan,Indonesia,"Type, p. 241",n.v.; Type of the basionym Jambosa media Korth.
+Syzygium medium,holotype,L,L 0009660,Korthals,s.n.,,G. Pamaton,Kalimantan,Indonesia,"Type, p. 241",Type of the heterotypic synonym S. pauciflorum Merr. & L.M.Perry (syn. nov.).
+Syzygium monticolum,holotype,L,,Hallier,2087,,Sg. Kenepai,W Kalimantan,Indonesia,"Type, p. 242",n.v.
+Syzygium monticolum,isotype,BO,,Hallier,2087,,Sg. Kenepai,W Kalimantan,Indonesia,"Type, p. 242",
+Syzygium moultonii,holotype,PNH,,Native Collector,811,,"Tabawan Road and Rock Road, Kuching",Sarawak,Malaysia,"Type, p. 243",? destroyed; Type of the basionym Eugenia moultonii Merr.
+Syzygium moultonii,isotype,A,,Native Collector,811,,"Tabawan Road and Rock Road, Kuching",Sarawak,Malaysia,"Type, p. 243",Type of the basionym Eugenia moultonii Merr.
+Syzygium moultonii,isotype,L,,Native Collector,811,,"Tabawan Road and Rock Road, Kuching",Sarawak,Malaysia,"Type, p. 243",Type of the basionym Eugenia moultonii Merr.
+Syzygium muelleri,holotype,L,L 0009445,Korthals,s.n.,,"Martapura, P. Lampei",Kalimantan,Indonesia,"Type, p. 243",Type of the basionym Eugenia mülleri Miq.
+Syzygium muelleri,type,K,,Wallich,3585,1822,,,Singapore,"Type, p. 243","Type of the heterotypic synonym Eugenia venulosa Duthie; printed as Wallich No. 3585, Singapore, 1822 (K); no status word."
+Syzygium muelleri,holotype,PNH,,Native Collector,812,1911-07,"Kuching, Matang Road",Sarawak,Malaysia,"Type, p. 243",?destroyed; Type of the heterotypic synonym Eugenia sarawacensis Merr. (syn. nov.); date printed as 1 & 3 July 1911.
+Syzygium muelleri,isotype,A,,Native Collector,812,1911-07,"Kuching, Matang Road",Sarawak,Malaysia,"Type, p. 243",Type of the heterotypic synonym Eugenia sarawacensis Merr. (syn. nov.); date printed as 1 & 3 July 1911.
+Syzygium muelleri,holotype,K,,Haviland & Hose,3219,,near Kuching,Sarawak,Malaysia,"Type, p. 243",Type of the heterotypic synonym Eugenia viburnifolia Ridl. (syn. nov.).
+Syzygium multibracteolatum,holotype,PNH,,Native Collector,2240,,G. Santubong,Sarawak,Malaysia,"Type, p. 244",destroyed; Type of the basionym Eugenia multibracteolata Merr.
+Syzygium multibracteolatum,isotype,K,,Native Collector,2240,,G. Santubong,Sarawak,Malaysia,"Type, p. 244",Type of the basionym Eugenia multibracteolata Merr.
+Syzygium multibracteolatum,isotype,A,,Native Collector,2240,,G. Santubong,Sarawak,Malaysia,"Type, p. 244",fragm. at A (printed as isotype K; fragm. at A); Type of the basionym Eugenia multibracteolata Merr.
+Syzygium myrtifolium,type,?K,,?Roxburgh,s.n.,,"Cult. Hort. Bot. Calcutta, originated from Sumatra",,,"Type, p. 245","Type of the basionym Eugenia myrtifolia Roxb.; printed as Type: ?Roxburgh s.n., Cult. Hort. Bot. Calcutta, originated from Sumatra (?K); no status word, hedged collector and institution."
+Syzygium myrtifolium,holotype,?L,,Korthals,s.n.,,,Kalimantan,Indonesia,"Type, p. 245","n.v.; Type of the heterotypic synonym S. campanulatum Korth. (syn. nov.); printed as holotype ?L, n.v."
+Syzygium myrtilloides,holotype,A,,Clemens,30958,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 246",
+Syzygium myrtilloides,isotype,BM,,Clemens,30958,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 246",
+Syzygium myrtilloides,isotype,BO,,Clemens,30958,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 246",
+Syzygium myrtilloides,isotype,L,L 0009446,Clemens,30958,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 246",
+Syzygium myrtilloides,isotype,NY,,Clemens,30958,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 246",
+Syzygium myrtillus,holotype,K,,Haviland,1109,,"Mt Kinabalu, at c. 2900 m",Sabah,Malaysia,"Type, p. 246",Type of the basionym Eugenia myrtillus Stapf.
+Syzygium napiforme,holotype,BO,,Koorders,s.n.,,"Tjigenteng, Preanger Res.",W Java,Java,"Type, p. 247",n.v.; Type of the basionym Eugenia napiformis Koord. & Valeton.
+Syzygium neriifolium,holotype,FI,,Beccari,3862,,banks of Entabei River,Sarawak,Malaysia,"Type, p. 248",
+Syzygium neriifolium,isotype,K,,Beccari,3862,,banks of Entabei River,Sarawak,Malaysia,"Type, p. 248",
+Syzygium nervosum,lectotype,G-DC,,Roxburgh,s.n.,,,,India,"Type, p. 248","n.v.; Lectotype designated by Panigrahi & Mishra (1985); printed as Roxburgh s.n. [= M. Lambert, 1816), India (G-DC, n.v.; microf. CAL, n.v.)."
+Syzygium nervosum,lectotype,K,,Icon. Roxb.,no. 2256,,,,,"Type, p. 249",Lectotype designated by I.M. Turner (2005) of the heterotypic synonym Eugenia cerasoides Roxb. (Cleistocalyx cerasoides): an illustration (Icon. Roxb. no. 2256); citation begins on p. 248.
+Syzygium nervosum,holotype,U,U 0004982,?Junghuhn,85,,,,Java,"Type, p. 249",Type of the heterotypic synonym S. nodosum Miq.; collector printed as ?Junghuhn.
+Syzygium nigricans,holotype,CAL,,Wray,2221,,Perak,Perak,Peninsular Malaysia,"Type, p. 249",Type of the basionym Eugenia nigricans King.
+Syzygium nigricans,isotype,K,,Wray,2221,,Perak,Perak,Peninsular Malaysia,"Type, p. 249",Type of the basionym Eugenia nigricans King.
+Syzygium nigricans,isotype,SING,,Wray,2221,,Perak,Perak,Peninsular Malaysia,"Type, p. 249",Type of the basionym Eugenia nigricans King.
+Syzygium nigricans subsp. phaeophyllum,holotype,A,,Tandom,FD BNB 3316,,Kimanis,Sabah,Malaysia,"Type, p. 250",Type of the basionym S. leucoxylon Korth. var. phaeophyllum Merr. & L.M.Perry.
+Syzygium nigricans subsp. phaeophyllum,isotype,SAN,,Tandom,FD BNB 3316,,Kimanis,Sabah,Malaysia,"Type, p. 250",Type of the basionym S. leucoxylon Korth. var. phaeophyllum Merr. & L.M.Perry.
+Syzygium nigropunctatum,holotype,BO,,Teijsmann,8219,,Sintang,W Kalimantan,Indonesia,"Type, p. 250",
+Syzygium nigropunctatum,isotype,K,,Teijsmann,8219,,Sintang,W Kalimantan,Indonesia,"Type, p. 250",
+Syzygium nigropunctatum,isotype,L,L 0009645,Teijsmann,8219,,Sintang,W Kalimantan,Indonesia,"Type, p. 250",
+Syzygium nummularium,holotype,K,,Richards’ Collector,1981,,Dulit Ridge,Sarawak,Malaysia,"Type, p. 251",
+Syzygium oblanceolatum,holotype,BM,,Cuming,1676,,"Samar, loc. incert.",,the Philippines,"Type, p. 252",Type of the basionym Eugenia oblanceolata C.B.Robinson.
+Syzygium oblanceolatum subsp. kihamense,holotype,BO,,Endert,2341,,"W Kutei, near Kiham, Batu Bong",E Kalimantan,Indonesia,"Type, p. 252",n.v.; Type of the basionym S. kihamense Merr. & L.M.Perry; also cited on p. 252 in the species paragraph as type of heterotypic synonym S. kihamense (syn. nov.).
+Syzygium oblanceolatum subsp. kihamense,isotype,K,,Endert,2341,,"W Kutei, near Kiham, Batu Bong",E Kalimantan,Indonesia,"Type, p. 252",Type of the basionym S. kihamense Merr. & L.M.Perry; also cited on p. 252 in the species paragraph as type of heterotypic synonym S. kihamense (syn. nov.).
+Syzygium oblanceolatum subsp. kihamense,holotype,BO,,Endert,4063,1925-09-06,"W Kutei, near Long Petak, at c. 400 m",E Kalimantan,Indonesia,"Type, p. 252","n.v.; Type of the heterotypic synonym S. petakense Merr. & L.M.Perry; date printed as Sept. 6, 1925; also cited on p. 252 in the species paragraph (syn. nov.)."
+Syzygium oblanceolatum subsp. kihamense,isotype,K,,Endert,4063,1925-09-06,"W Kutei, near Long Petak, at c. 400 m",E Kalimantan,Indonesia,"Type, p. 252","Type of the heterotypic synonym S. petakense Merr. & L.M.Perry; date printed as Sept. 6, 1925; also cited on p. 252 in the species paragraph (syn. nov.)."
+Syzygium oblanceolatum subsp. kihamense,isotype,L,,Endert,4063,1925-09-06,"W Kutei, near Long Petak, at c. 400 m",E Kalimantan,Indonesia,"Type, p. 252","Type of the heterotypic synonym S. petakense Merr. & L.M.Perry; date printed as Sept. 6, 1925; also cited on p. 252 in the species paragraph (syn. nov.)."
+Syzygium oblanceolatum subsp. kinabaluense,holotype,K,,J.S. Beaman,7939,,"km 58 Kinabalu-Tambunan Rd., 5° 47’N, 116° 20’E, at c. 1450 m altitude",Sabah,Malaysia,"Type, p. 253",
+Syzygium oblatum,type,K,,Wallich,3569,,Chittagong,,Bangladesh,"Type, p. 253",Type has no status word; type of the basionym Eugenia oblata Roxb.
+Syzygium odoardoi,holotype,A,,Clemens,21633,,"Gaat, Ulu Rejang",Sarawak,Malaysia,"Type, p. 254",
+Syzygium odoardoi,isotype,K,,Clemens,21633,,"Gaat, Ulu Rejang",Sarawak,Malaysia,"Type, p. 254",
+Syzygium odoardoi,isotype,NY,,Clemens,21633,,"Gaat, Ulu Rejang",Sarawak,Malaysia,"Type, p. 254",
+Syzygium oligomyrum,holotype,BO,,Hackenburg,107,,Sampit,W Kalimantan,Indonesia,"Type, p. 254","Collector spelled Hackenburg here and Hackenberg (Hackenberg 17, Sampit) under S. borneense p. 180."
+Syzygium oligomyrum,isotype,A,,Hackenburg,107,,Sampit,W Kalimantan,Indonesia,"Type, p. 254","Collector spelled Hackenburg here and Hackenberg (Hackenberg 17, Sampit) under S. borneense p. 180."
+Syzygium oligomyrum,holotype,UC,,Elmer,21522,,Tawau,Sabah,Malaysia,"Type, p. 254",Type of the heterotypic synonym Eugenia ochneocarpa Merr. (syn. nov.).
+Syzygium oligomyrum,isotype,A,,Elmer,21522,,Tawau,Sabah,Malaysia,"Type, p. 254",Type of the heterotypic synonym Eugenia ochneocarpa Merr. (syn. nov.).
+Syzygium oligomyrum,isotype,GH,,Elmer,21522,,Tawau,Sabah,Malaysia,"Type, p. 254",Type of the heterotypic synonym Eugenia ochneocarpa Merr. (syn. nov.).
+Syzygium oligomyrum,isotype,NY,,Elmer,21522,,Tawau,Sabah,Malaysia,"Type, p. 254",Type of the heterotypic synonym Eugenia ochneocarpa Merr. (syn. nov.).
+Syzygium pachyphyllum,type,CAL,,Brandis,1337,,,,Myanmar,"Type, p. 255",n.v.; Type has no status word; type of the basionym Eugenia pachyphylla Kurz.
+Syzygium pachysepalum,holotype,A,,Clemens,34385,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 256",
+Syzygium pachysepalum,isotype,BM,,Clemens,34385,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 256",
+Syzygium pachysepalum,isotype,BO,,Clemens,34385,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 256",
+Syzygium pachysepalum,isotype,L,L 0009650,Clemens,34385,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 256",
+Syzygium pachysepalum,isotype,NY,,Clemens,34385,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 256",
+Syzygium palawanense,neotype,K,,Reynoso & Majaducon,PPI 24338,,"Mt Cleopatra Range, So. Calabayog, Brgy. Temabog, Puero Princesa",Palawan,the Philippines,"Type, p. 256","Neotype (here designated); locality printed as Palawan: Mt Cleopatra Range, So. Calabayog, Brgy. Temabog, Puero Princesa."
+Syzygium paludosum,holotype,K,,Hj. Bujang,S 20880,,"Sibu district, Sg. Mas, Loba Kabang FR",Sarawak,Malaysia,"Type, p. 257","Locality printed as Sibu district, Sg. Mas, Loba Kabang FR, flowers."
+Syzygium paludosum,isotype,L,,Hj. Bujang,S 20880,,"Sibu district, Sg. Mas, Loba Kabang FR",Sarawak,Malaysia,"Type, p. 257","Locality printed as Sibu district, Sg. Mas, Loba Kabang FR, flowers."
+Syzygium paludosum,isotype,SAR,,Hj. Bujang,S 20880,,"Sibu district, Sg. Mas, Loba Kabang FR",Sarawak,Malaysia,"Type, p. 257","Locality printed as Sibu district, Sg. Mas, Loba Kabang FR, flowers."
+Syzygium panzeri,holotype,BO,,Verhoef,67,,"Kg. Baharu, Tanah Bumbuh",Kalimantan,Indonesia,"Type, p. 258",
+Syzygium panzeri,isotype,L,L 0009451,Verhoef,67,,"Kg. Baharu, Tanah Bumbuh",Kalimantan,Indonesia,"Type, p. 258",
+Syzygium paradoxum,holotype,K,,Native Collector (Bur. Sci.),365,,,Sarawak,Malaysia,"Type, p. 258",Type of the basionym Eugenia paradoxa Merr.
+Syzygium paucipunctatum,type,BO,,Zollinger,s.n.,,,,S Sumatra,"Type, p. 259",Type has no status word; type of the basionym Eugenia paucipunctata Koord. & Valeton.
+Syzygium pendens,syntype,CAL; K,,Griffith,2439,,Malacca,,Peninsular Malaysia,"Type, p. 260","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia pendens Duthie; printed as Griffith 2439, Maingay 747, Peninsular Malaysia, Malacca (CAL, K)."
+Syzygium pendens,syntype,CAL; K,,Maingay,747,,Malacca,,Peninsular Malaysia,"Type, p. 260","Institutions printed once for the whole series of syntypes, not specimen by specimen. Syntype of the basionym Eugenia pendens Duthie; printed as Griffith 2439, Maingay 747, Peninsular Malaysia, Malacca (CAL, K)."
+Syzygium penibukanense,holotype,A,,Clemens,30535,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 261",
+Syzygium penibukanense,isotype,BM,,Clemens,30535,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 261",
+Syzygium penibukanense,isotype,BO,,Clemens,30535,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 261",
+Syzygium penibukanense,isotype,K,,Clemens,30535,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 261",
+Syzygium penibukanense,isotype,L,L 0009452,Clemens,30535,,"Penibukan, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 261",
+Syzygium peregrinum,holotype,L,L 0009661,Korthals,s.n.,,G. Sekumbang,Kalimantan,Indonesia,"Type, p. 261",Type of the basionym Jambosa peregrina Blume; locality spelled G. Sekumbang here and G. Sakumbang under S. hirtum p. 219.
+Syzygium perspicuinervium,holotype,A,,Elmer,21682,,near Tawau,Sabah,Malaysia,"Type, p. 262",
+Syzygium perspicuinervium,isotype,K,,Elmer,21682,,near Tawau,Sabah,Malaysia,"Type, p. 262",
+Syzygium perspicuinervium,isotype,L,L 0009454,Elmer,21682,,near Tawau,Sabah,Malaysia,"Type, p. 262",
+Syzygium petrophilum,holotype,A,,Clemens,40082,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 263",
+Syzygium petrophilum,isotype,BM,,Clemens,40082,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 263",
+Syzygium petrophilum,isotype,BO,,Clemens,40082,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 263",
+Syzygium petrophilum,isotype,L,L 0009663,Clemens,40082,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 263",
+Syzygium petrophilum,isotype,NY,,Clemens,40082,,"Colombon Basin, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 263",
+Syzygium phryganodes,holotype,BO,,Endert,5262,,"W Kutei, Kombeng",E Kalimantan,Indonesia,"Type, p. 263",n.v.
+Syzygium phryganodes,isotype,K,,Endert,5262,,"W Kutei, Kombeng",E Kalimantan,Indonesia,"Type, p. 263",
+Syzygium phryganodes,isotype,L,,Endert,5262,,"W Kutei, Kombeng",E Kalimantan,Indonesia,"Type, p. 263",
+Syzygium polyanthum,holotype,K,,Griffith,s.n.,,Mergui,,Myanmar,"Type, p. 264",Type of the basionym Eugenia polyantha Wight.
+Syzygium pontianakense,holotype,BO,,Rachmat,s.n.,1923-11-28,"cult. Hort. Bog. XI.B.IX.164 (from Teijsmann’s seed collection, no. incert., W Kalimantan)",W Kalimantan,Indonesia,"Type, p. 265","Date printed as Nov. 28, 1923."
+Syzygium praestantilimbum,holotype,SING,,,BRUN 18339,,"path to Bukit Teraja, Labi",,Brunei,"Type, p. 266",Collector not printed.
+Syzygium prasiniflorum,syntype,K,,Haviland,2109/1622,,Kuching,,,"Type, p. 266","Syntype of the basionym Eugenia prasiniflora Ridl.; printed as Haviland 2109/1622, Haviland & Hose 3381, Kuching (K); Haviland & Hose 3217A, Niah (K); state and country not printed."
+Syzygium prasiniflorum,syntype,K,,Haviland & Hose,3381,,Kuching,,,"Type, p. 266","Syntype of the basionym Eugenia prasiniflora Ridl.; printed as Haviland 2109/1622, Haviland & Hose 3381, Kuching (K); Haviland & Hose 3217A, Niah (K); state and country not printed."
+Syzygium prasiniflorum,syntype,K,,Haviland & Hose,3217A,,Niah,,,"Type, p. 266","Syntype of the basionym Eugenia prasiniflora Ridl.; printed as Haviland 2109/1622, Haviland & Hose 3381, Kuching (K); Haviland & Hose 3217A, Niah (K); state and country not printed."
+Syzygium pterophorum,holotype,A,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium pterophorum,isotype,BM,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium pterophorum,isotype,BO,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium pterophorum,isotype,K,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium pterophorum,isotype,L,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium pterophorum,isotype,NY,,Clemens,34380,,"Colombon R., Mt. Kinabalu",Sabah,Malaysia,"Type, p. 267",
+Syzygium punctilimbum,holotype,PNH,,Clemens,10888,,"Marai Parai Spur, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 268",destroyed; Type of the basionym Eugenia punctilimba Merr.
+Syzygium punctilimbum,isotype,A,,Clemens,10888,,"Marai Parai Spur, Mt. Kinabalu",Sabah,Malaysia,"Type, p. 268",Type of the basionym Eugenia punctilimba Merr.
+Syzygium pustulatum,holotype,CAL,,Maingay,751,,Malacca,,Peninsular Malaysia,"Type, p. 268",n.v.; Type of the basionym Eugenia pustulata Duthie.
+Syzygium pustulatum,isotype,K,,Maingay,751,,Malacca,,Peninsular Malaysia,"Type, p. 268",Type of the basionym Eugenia pustulata Duthie.
+Syzygium pustulatum,holotype,UC,,Elmer,21223,,Tawau district,Sabah,Malaysia,"Type, p. 268","Type of the heterotypic synonym Eugenia perpuncticulata Merr. (syn. nov.); locality printed as North Borneo (= Sabah), Tawau district; citation continues on p. 269."
+Syzygium pustulatum,isotype,A,,Elmer,21223,,Tawau district,Sabah,Malaysia,"Type, p. 268","Type of the heterotypic synonym Eugenia perpuncticulata Merr. (syn. nov.); locality printed as North Borneo (= Sabah), Tawau district; citation continues on p. 269."
+Syzygium pustulatum,isotype,GH,,Elmer,21223,,Tawau district,Sabah,Malaysia,"Type, p. 268","Type of the heterotypic synonym Eugenia perpuncticulata Merr. (syn. nov.); locality printed as North Borneo (= Sabah), Tawau district; citation continues on p. 269."
+Syzygium pustulatum,isotype,L,L 0009449,Elmer,21223,,Tawau district,Sabah,Malaysia,"Type, p. 268","Type of the heterotypic synonym Eugenia perpuncticulata Merr. (syn. nov.); locality printed as North Borneo (= Sabah), Tawau district; citation continues on p. 269."
+Syzygium pustulatum,holotype,UC,,Elmer,21273,,near Tawau,Sabah,Malaysia,"Type, p. 269",Type of the heterotypic synonym E. perpuncticulata var. brachythyrsa Merr. (syn. nov.).
+Syzygium pustulatum,isotype,A,,Elmer,21273,,near Tawau,Sabah,Malaysia,"Type, p. 269",Type of the heterotypic synonym E. perpuncticulata var. brachythyrsa Merr. (syn. nov.).
+Syzygium pustulatum,isotype,GH,,Elmer,21273,,near Tawau,Sabah,Malaysia,"Type, p. 269",Type of the heterotypic synonym E. perpuncticulata var. brachythyrsa Merr. (syn. nov.).
+Syzygium pustulatum,isotype,L,L 0009453,Elmer,21273,,near Tawau,Sabah,Malaysia,"Type, p. 269",Type of the heterotypic synonym E. perpuncticulata var. brachythyrsa Merr. (syn. nov.).
+Syzygium pycnanthum,holotype,L,,Blume,s.n.,,Nusa Kambangan Isl.,C Java,Java,"Type, p. 269",n.v.; Type of the basionym Myrtus densiflora Blume.
+Syzygium pycnanthum var. angustifolium,syntype,K,,Ridley,s.n.,,Ulu Temayo,Perak,Peninsular Malaysia,"Type, p. 270",Syntype of the basionym Eugenia densiflora (Blume) Miq. var. angustifolia Ridl.
+Syzygium pycnanthum var. angustifolium,syntype,K,,R.H. Yapp,s.n.,,bank of Sg. Kelantan,Kelantan,Peninsular Malaysia,"Type, p. 270",Syntype of the basionym Eugenia densiflora (Blume) Miq. var. angustifolia Ridl.
+Syzygium pycnanthum var. angustifolium,type,,,Foxworthy,s.n.,,Bt. Goh FR,Pahang,Peninsular Malaysia,"Type, p. 270",n.v.; Type of the heterotypic synonym Eugenia foxworthyi Ridl. (syn. nov.); no status word and no institution printed; cited in the species paragraph (pp. 269-270) and again under var. angustifolium (citation runs onto p. 271).
+Syzygium pyrifolium,type,L,,Blume,s.n.,,Mt. Salak,W Java,Java,"Type, p. 271",n.v.; Type has no status word; type of the basionym Calyptranthus pyrifolia Blume.
+Syzygium pyrifolium,holotype,L,L 0009637,Korthals,21a,,? Doesoen,Kalimantan,Indonesia,"Type, p. 271",Type of the heterotypic synonym Eugenia laevigata Miq. (syn. nov.).
+Syzygium quadricostatum,holotype,K,,B. Lee,S 39956,,"Sg. Jelini, Linau-Balui, Belaga district",Sarawak,Malaysia,"Type, p. 272",
+Syzygium quadricostatum,isotype,L,,B. Lee,S 39956,,"Sg. Jelini, Linau-Balui, Belaga district",Sarawak,Malaysia,"Type, p. 272",
+Syzygium quadricostatum,isotype,SAR,,B. Lee,S 39956,,"Sg. Jelini, Linau-Balui, Belaga district",Sarawak,Malaysia,"Type, p. 272",
+Syzygium racemosum,type,L,,Blume,s.n.,,loc. incert.,,Java,"Type, p. 273",n.v.; Type has no status word; type of the basionym Calyptranthus racemosa Blume.
+Syzygium racemosum,holotype,U,U 0005201,Junghuhn,s.n.,,Upper Angkola,,Sumatra,"Type, p. 273",Type of the heterotypic synonym S. angkolanum Miq. (syn. nov.).
+Syzygium racemosum,isotype,L,L 0009582,Junghuhn,s.n.,,Upper Angkola,,Sumatra,"Type, p. 273",Type of the heterotypic synonym S. angkolanum Miq. (syn. nov.).
+Syzygium racemosum,isotype,U,U 0005200,Junghuhn,s.n.,,Upper Angkola,,Sumatra,"Type, p. 273",Type of the heterotypic synonym S. angkolanum Miq. (syn. nov.).
+Syzygium racemosum,holotype,U,,Zippelius,s.n.,,Mt. Malabar,W Java,Java,"Type, p. 273",n.v.; Type of the heterotypic synonym S. zippelianum Miq. (syn. nov.).
+Syzygium racemosum,holotype,U,U 0005214,Horsfield,s.n.,,Surakarta,,Java,"Type, p. 273",Type of the heterotypic synonym S. javanicum Miq. (syn. nov.).
+Syzygium racemosum,holotype,K-W,,Wallich,Cat. 3567,,,Penang,Peninsular Malaysia,"Type, p. 273",Type of the heterotypic synonym S. expansum Wall. (Eugenia expansa) (syn. nov.).
+Syzygium racemosum,holotype,U,U 0005213,Diepenhorst,HB 2880,,Priaman Prov.,W Sumatra,Sumatra,"Type, p. 273",Type of the heterotypic synonym S. euneuron Miq. (syn. nov.).
+Syzygium racemosum,holotype,K,,Ridley,s.n.,,Telom,Pahang,Peninsular Malaysia,"Type, p. 273",Type of the heterotypic synonym Eugenia robinsoniana Ridl. (syn. nov.).
+Syzygium racemosum,holotype,K,,Evans,s.n.,,G. Senyum,Pahang,Peninsular Malaysia,"Type, p. 273",Type of the heterotypic synonym Eugenia evansii Ridl. (syn. nov.).
+Syzygium racemosum,holotype,UC,,Elmer,21123,,Tawau,Sabah,Malaysia,"Type, p. 273",Type of the heterotypic synonym Eugenia brunneoramea Merr. (syn. nov.).
+Syzygium racemosum,isotype,L,L 0009412,Elmer,21123,,Tawau,Sabah,Malaysia,"Type, p. 273",Type of the heterotypic synonym Eugenia brunneoramea Merr. (syn. nov.).
+Syzygium racemosum,holotype,K,,Tan & Wright,S 27274,,G. Subis,Sarawak,Malaysia,"Type, p. 273",Type of the heterotypic synonym S. calcimontanum P.S.Ashton (syn. nov.).
+Syzygium racemosum,isotype,SAR,,Tan & Wright,S 27274,,G. Subis,Sarawak,Malaysia,"Type, p. 273",Type of the heterotypic synonym S. calcimontanum P.S.Ashton (syn. nov.).
+Syzygium racemosum,holotype,K,,Chew,CWL 710,,"Mt. Maja, Bau district",Sarawak,Malaysia,"Type, p. 273",Type of the heterotypic synonym S. tenuicorticum P.S.Ashton (syn. nov.).
+Syzygium racemosum,isotype,L,,Chew,CWL 710,,"Mt. Maja, Bau district",Sarawak,Malaysia,"Type, p. 273",Type of the heterotypic synonym S. tenuicorticum P.S.Ashton (syn. nov.).
+Syzygium racemosum,isotype,SAR,,Chew,CWL 710,,"Mt. Maja, Bau district",Sarawak,Malaysia,"Type, p. 273",Type of the heterotypic synonym S. tenuicorticum P.S.Ashton (syn. nov.).
+Syzygium ramiflorum,holotype,K,,Richards,1309,,"Mt. Dulit, Marudi district",Sarawak,Malaysia,"Type, p. 274",
+Syzygium rejangense,holotype,A,,Clemens,21204,,"Kapit & Ga’at, Ulu Batang Rajang R.",Sarawak,Malaysia,"Type, p. 275",
+Syzygium rejangense,isotype,NY,,Clemens,21204,,"Kapit & Ga’at, Ulu Batang Rajang R.",Sarawak,Malaysia,"Type, p. 275",
+Syzygium rejangense,holotype,FI,,Beccari,2785,1866-11,,Sarawak,Malaysia,"Type, p. 275",Type of the heterotypic synonym S. tetragonocladum Merr. & L.M.Perry (syn. nov.); month printed as Nov. 1866.
+Syzygium remotifolium,holotype,K,,Haviland & Hose,3216,1894-08-31,near Kuching,Sarawak,Malaysia,"Type, p. 276",Type of the basionym Eugenia remotifolia Ridl.; date printed as 31 Aug. 1894.
+Syzygium rheophyticum,holotype,K,,A. Zainudin et al.,4580,,"Ulu Katibas, Song",Sarawak,Malaysia,"Type, p. 276",
+Syzygium rheophyticum,isotype,KEP,,A. Zainudin et al.,4580,,"Ulu Katibas, Song",Sarawak,Malaysia,"Type, p. 276",
+Syzygium rheophyticum,figure specimen,,,,S 64678,,,,,"Fig. 20 caption, p. 277",Fig. 20 A–E
+Syzygium rheophyticum,figure specimen,,,A. Zainudin,4580,,,,,"Fig. 20 caption, p. 277",Fig. 20 F–G
+Syzygium roseomarginatum,holotype,?PNH,,Merritt & Darling,For. Bur. 13975,,"Mt. Piao, Ilocos Norte",Luzon,the Philippines,"Type, p. 278","destroyed; Type of the basionym Eugenia roseomarginata C.B.Rob.; locality printed as Luzon, Mt. Piao, Ilocos Norte."
+Syzygium roseomarginatum,isotype,A,,Merritt & Darling,For. Bur. 13975,,"Mt. Piao, Ilocos Norte",Luzon,the Philippines,"Type, p. 278","Type of the basionym Eugenia roseomarginata C.B.Rob.; locality printed as Luzon, Mt. Piao, Ilocos Norte."
+Syzygium rostratum,type,L,,Blume,s.n.,,,W Java,Java,"Type, p. 279",n.v.; Type has no status word; type of the basionym Calyptranthus rostrata Blume.
+Syzygium rosulentum,holotype,K,,Ridley,s.n.,1915-01-06,"G. Matang, by reservoir",Sarawak,Malaysia,"Type, p. 280","Type of the basionym Eugenia rosulenta Ridl.; date printed as Jan. 6, 1915."
+Syzygium rugosum,holotype,L,L 0009673,Korthals,s.n.,,"Karau, Sg. Dusun",S Kalimantan,Indonesia,"Type, p. 280",Citation runs from p. 280 onto p. 281.
+Syzygium samarangense,holotype,L,,Horsfield,Myrt 1,,ex HLB,,Java,"Type, p. 281",Type of the basionym Myrtus samarangensis Blume.
+Syzygium samarangense,isotype,K,,Horsfield,Myrt 1,,ex HLB,,Java,"Type, p. 281",Type of the basionym Myrtus samarangensis Blume.
+Syzygium scortechinii,lectotype,K,,Maingay,KD 736,,Malacca,,Peninsular Malaysia,"Type, p. 282",Lectotype designated by Chantaranothai & Parnell (1993); type of the basionym Eugenia scortechinii King.
+Syzygium scortechinii,holotype,L,L 0009632,Korthals,s.n.,,Martapura,Kalimantan,Indonesia,"Type, p. 282","Type of the heterotypic synonym Jambosa insignis Blume p.p. (S. insigne, syn. nov.); the same synonym and type specimen (Korthals s.n., Martapura, L 0009632) are also cited under S. formosum p. 208.; FLAG: same barcode L 0009632 also cited under Syzygium formosum p.208"
+Syzygium scortechinii,holotype,PNH,,Clemens,10137,1915-11-30,"Mt. Kinabalu, Kiau",Sabah,Malaysia,"Type, p. 282","destroyed; Type of the heterotypic synonym Eugenia heteroclada Merr. (syn. nov.); date printed as Nov. 30, 1915."
+Syzygium scortechinii,isotype,A,,Clemens,10137,1915-11-30,"Mt. Kinabalu, Kiau",Sabah,Malaysia,"Type, p. 282","Type of the heterotypic synonym Eugenia heteroclada Merr. (syn. nov.); date printed as Nov. 30, 1915."
+Syzygium scortechinii,isotype,K,,Clemens,10137,1915-11-30,"Mt. Kinabalu, Kiau",Sabah,Malaysia,"Type, p. 282","Type of the heterotypic synonym Eugenia heteroclada Merr. (syn. nov.); date printed as Nov. 30, 1915."
+Syzygium scortechinii,holotype,SING,,Ridley,9071,1897-12,Bongaya,Sarawak,Malaysia,"Type, p. 282",Type of the heterotypic synonym Eugenia kingii Merr. (syn. nov.); month printed as Dec. 1897.
+Syzygium scortechinii,isotype,K,,Ridley,9071,1897-12,Bongaya,Sarawak,Malaysia,"Type, p. 282",Type of the heterotypic synonym Eugenia kingii Merr. (syn. nov.); month printed as Dec. 1897.
+Syzygium selukaifolium,holotype,K,,E. Wright & Othman Ismawi,S 32558,,"Ulu Medamit, Limbang district",Sarawak,Malaysia,"Type, p. 283",
+Syzygium selukaifolium,isotype,L,,E. Wright & Othman Ismawi,S 32558,,"Ulu Medamit, Limbang district",Sarawak,Malaysia,"Type, p. 283",
+Syzygium selukaifolium,isotype,SAR,,E. Wright & Othman Ismawi,S 32558,,"Ulu Medamit, Limbang district",Sarawak,Malaysia,"Type, p. 283",
+Syzygium selukaifolium,isotype,SING,,E. Wright & Othman Ismawi,S 32558,,"Ulu Medamit, Limbang district",Sarawak,Malaysia,"Type, p. 283",
+Syzygium silamense,holotype,K,,M.A. Mujin,SAN 31785,,"G. Silam, Lahad Datu district",Sabah,Malaysia,"Type, p. 284",
+Syzygium skiophilum,holotype,CAL,,Maingay,s.n.,,Penang Hill,,Peninsular Malaysia,"Type, p. 284",n.v.; Type of the basionym Eugenia skiophila Duthie.
+Syzygium skiophilum,isotype,K,,Maingay,s.n.,,Penang Hill,,Peninsular Malaysia,"Type, p. 284",Type of the basionym Eugenia skiophila Duthie.
+Syzygium skiophilum,holotype,BO,,Endert,3680,1925-10-28,"W Kutei, near Kemul, at c. 1100 m",E Kalimantan,Indonesia,"Type, p. 284","Type of the heterotypic synonym S. filicaudum Merr. & L.M.Perry (syn. nov.); date printed as Oct. 28, 1925."
+Syzygium skiophilum,isotype,L,,Endert,3680,1925-10-28,"W Kutei, near Kemul, at c. 1100 m",E Kalimantan,Indonesia,"Type, p. 284","Type of the heterotypic synonym S. filicaudum Merr. & L.M.Perry (syn. nov.); date printed as Oct. 28, 1925."
+Syzygium soepadmoi,holotype,K,,Soepadmo et al.,FRI 41353,,"Bt Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 285",
+Syzygium soepadmoi,isotype,KEP,,Soepadmo et al.,FRI 41353,,"Bt Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 285",
+Syzygium soepadmoi,isotype,SAN,,Soepadmo et al.,FRI 41353,,"Bt Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 285",
+Syzygium soepadmoi,isotype,SAR,,Soepadmo et al.,FRI 41353,,"Bt Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 285",
+Syzygium soepadmoi,isotype,SING,,Soepadmo et al.,FRI 41353,,"Bt Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 285",
+Syzygium soepadmoi,figure specimen,,,Cheksum,CST 287,,,,,"Fig. 21 caption, p. 286",Fig. 21 A
+Syzygium soepadmoi,figure specimen,,,A. Zainudin,5032,,,,,"Fig. 21 caption, p. 286",Fig. 21 B–E
+Syzygium soepadmoi,figure specimen,,,,S 34821,,,,,"Fig. 21 caption, p. 286",Fig. 21 F–I
+Syzygium steenisii,holotype,A,,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium steenisii,isotype,BO,,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium steenisii,isotype,BM,,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium steenisii,isotype,K,,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium steenisii,isotype,L,L 0009472,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium steenisii,isotype,NY,,Clemens,32683,,"G. Nunkok, Kinabalu NP",Sabah,Malaysia,"Type, p. 287",
+Syzygium stipitatum,holotype,K,,D. Sundaling,SAN 97280,,"Sg. Binalik, Kinabatangan district",Sabah,Malaysia,"Type, p. 287","Locality printed as Sg. Binalik, Kinabatangan district, in flower."
+Syzygium stipitatum,isotype,KEP,,D. Sundaling,SAN 97280,,"Sg. Binalik, Kinabatangan district",Sabah,Malaysia,"Type, p. 287","Locality printed as Sg. Binalik, Kinabatangan district, in flower."
+Syzygium stipitatum,isotype,L,,D. Sundaling,SAN 97280,,"Sg. Binalik, Kinabatangan district",Sabah,Malaysia,"Type, p. 287","Locality printed as Sg. Binalik, Kinabatangan district, in flower."
+Syzygium stipitatum,isotype,SAN,,D. Sundaling,SAN 97280,,"Sg. Binalik, Kinabatangan district",Sabah,Malaysia,"Type, p. 287","Locality printed as Sg. Binalik, Kinabatangan district, in flower."
+Syzygium stipitatum,isotype,SING,,D. Sundaling,SAN 97280,,"Sg. Binalik, Kinabatangan district",Sabah,Malaysia,"Type, p. 287","Locality printed as Sg. Binalik, Kinabatangan district, in flower."
+Syzygium subcrenatum,holotype,FI,,Beccari,3390,,Danau Lamajan,W Kalimantan,Indonesia,"Type, p. 288",
+Syzygium subcrenatum,type,A,,Beccari,3390,,Danau Lamajan,W Kalimantan,Indonesia,"Type, p. 288",fragment of the holotype (printed fragment A); no status word
+Syzygium subcrenatum,holotype,K,,Maingay,KD 739,,"Malacca, sin. loc.",,Peninsular Malaysia,"Type, p. 288",Type of the heterotypic synonym Eugenia pseudocrenulata M.R.Hend. (syn. nov.).
+Syzygium subcrenatum,isotype,SING,,Maingay,KD 739,,"Malacca, sin. loc.",,Peninsular Malaysia,"Type, p. 288",Type of the heterotypic synonym Eugenia pseudocrenulata M.R.Hend. (syn. nov.).
+Syzygium subcrenatum,holotype,SING,,Corner,SFN 33590,,McRitchie Reservoir,,Singapore,"Type, p. 288",Type of the heterotypic synonym Eugenia nemestrina M.R.Hend. (syn. nov.).
+Syzygium subcrenatum,isotype,K,,Corner,SFN 33590,,McRitchie Reservoir,,Singapore,"Type, p. 288",Type of the heterotypic synonym Eugenia nemestrina M.R.Hend. (syn. nov.).
+Syzygium subisense,holotype,K,,P.C. Yii,S 40164,,"G. Berangin, Ulu Subis",Sarawak,Malaysia,"Type, p. 289",
+Syzygium subisense,isotype,KEP,,P.C. Yii,S 40164,,"G. Berangin, Ulu Subis",Sarawak,Malaysia,"Type, p. 289",
+Syzygium subisense,isotype,L,,P.C. Yii,S 40164,,"G. Berangin, Ulu Subis",Sarawak,Malaysia,"Type, p. 289",
+Syzygium subisense,isotype,SAR,,P.C. Yii,S 40164,,"G. Berangin, Ulu Subis",Sarawak,Malaysia,"Type, p. 289",
+Syzygium subsessilifolium,holotype,SING,,Haviland,2923,,Kuching,Sarawak,Malaysia,"Type, p. 289",Type of the basionym Eugenia subsessilifolia Merr.
+Syzygium subsessilifolium,isotype,BO,,Haviland,2923,,Kuching,Sarawak,Malaysia,"Type, p. 289",Type of the basionym Eugenia subsessilifolia Merr.
+Syzygium subsessilifolium,isotype,K,,Haviland,2923,,Kuching,Sarawak,Malaysia,"Type, p. 289",Type of the basionym Eugenia subsessilifolia Merr.
+Syzygium subsessilifolium,isotype,L,L 0009681,Haviland,2923,,Kuching,Sarawak,Malaysia,"Type, p. 289",Type of the basionym Eugenia subsessilifolia Merr.
+Syzygium syzygioides,type,?L,,Blume,s.n.,,,,Java,"Type, p. 290","n.v.; Type has no status word; type of the basionym Jambosa syzygioides Miq. (printed Java (?L, n.v.))."
+Syzygium tawahense,holotype,L,,Korthals,s.n.,,"Tawah, near Martapura",SW Kalimantan,Indonesia,"Type, p. 291",n.v.; Type of the basionym Jambosa tawahensis Korth.
+Syzygium taytayense,holotype,PNH,,Merrill,9201,,"Taytay, Palawan Isl.",,the Philippines,"Type, p. 292",?destroyed; Type of the basionym Eugenia taytayensis Merr.
+Syzygium taytayense,isotype,K,,Merrill,9201,,"Taytay, Palawan Isl.",,the Philippines,"Type, p. 292",Type of the basionym Eugenia taytayensis Merr.
+Syzygium tenuicaudatum,holotype,NY,,Clemens,21634,,"Sg. Gaat, Kapit district",Sarawak,Malaysia,"Type, p. 292",
+Syzygium tenuicaudatum,isotype,K,,Clemens,21634,,"Sg. Gaat, Kapit district",Sarawak,Malaysia,"Type, p. 292",
+Syzygium tenuilimbum,holotype,K,,Bernard Lee,S 52465,,"Bt. Tebunan, Ulu Trusan, Lawas district",Sarawak,Malaysia,"Type, p. 293",
+Syzygium tenuilimbum,isotype,KEP,,Bernard Lee,S 52465,,"Bt. Tebunan, Ulu Trusan, Lawas district",Sarawak,Malaysia,"Type, p. 293",
+Syzygium tenuilimbum,isotype,SAR,,Bernard Lee,S 52465,,"Bt. Tebunan, Ulu Trusan, Lawas district",Sarawak,Malaysia,"Type, p. 293",
+Syzygium treubii,holotype,BO,,Endert,2458,,"W Kutei, near Long Puhus",E Kalimantan,Indonesia,"Type, p. 294",
+Syzygium treubii,isotype,K,,Endert,2458,,"W Kutei, near Long Puhus",E Kalimantan,Indonesia,"Type, p. 294",
+Syzygium treubii,isotype,L,L 0329881,Endert,2458,,"W Kutei, near Long Puhus",E Kalimantan,Indonesia,"Type, p. 294",
+Syzygium tubiflorum,holotype,SING,,"Ming, Sidken & Jeprin",MB 904,,Meliau Basin Conservation Area,Sabah,Malaysia,"Type, p. 294",
+Syzygium ultramaficum,holotype,K,,B. Perumal & D. Sundaling,SAN 134998,,"Lahad Datu district, Bt. Silam, at c. 850 m",Sabah,Malaysia,"Type, p. 295",
+Syzygium ultramaficum,isotype,SAN,,B. Perumal & D. Sundaling,SAN 134998,,"Lahad Datu district, Bt. Silam, at c. 850 m",Sabah,Malaysia,"Type, p. 295",
+Syzygium urceolatum,holotype,L,L 0009687,Korthals,s.n.,,near Martapura,SE Kalimantan,Indonesia,"Type, p. 295",Type of the basionym Jambosa urceolata Korth.
+Syzygium urceolatum subsp. palembanicum,holotype,U,U 0005222,Teijsmann [Teysmann],HB 3823,,"Palembang, Muara Enim",,Sumatra,"Type, p. 297",Type of the homotypic synonym Eugenia palembanica (Miq.) Merr. and of the basionym S. palembanicum Miq.; barcode U 0005222 is given only in the species paragraph (p. 295); subsp. paragraph (p. 297) prints holotype U.
+Syzygium urceolatum subsp. palembanicum,type,?CAL,,Wallich,s.n.,,,,Singapore,"Type, p. 297","Type of the heterotypic synonym Eugenia lepidocarpa Wall.; printed as type: Wallich s.n., Singapore (?CAL, ?K); no status word; also cited p. 295."
+Syzygium urceolatum subsp. palembanicum,type,?K,,Wallich,s.n.,,,,Singapore,"Type, p. 297","Type of the heterotypic synonym Eugenia lepidocarpa Wall.; printed as type: Wallich s.n., Singapore (?CAL, ?K); no status word; also cited p. 295."
+Syzygium urceolatum subsp. palembanicum,type,,,Robinson,s.n.,,G. Mengkuang,Selangor,Peninsular Malaysia,"Type, p. 295",n.v.; Type of the heterotypic synonym Eugenia selangorensis Ridl. (syn. nov.); no status word and no institution; printed only in the species paragraph (p. 295); also listed as a synonym of subsp. palembanicum p. 297.
+Syzygium urceolatum subsp. kuchingense,holotype,PNH,,Native Collector,258,,near Kuching,Sarawak,Malaysia,"Type, p. 297","destroyed; Type of the basionym Eugenia kuchingensis Merr.; INCONSISTENT: species paragraph (p. 296) prints Native Collector 258, near Kuching (holotype A) with no PNH holotype or isotype."
+Syzygium urceolatum subsp. kuchingense,isotype,A,,Native Collector,258,,near Kuching,Sarawak,Malaysia,"Type, p. 297","Type of the basionym Eugenia kuchingensis Merr.; INCONSISTENT: species paragraph (p. 296) prints Native Collector 258, near Kuching (holotype A) with no PNH holotype or isotype."
+Syzygium valdecoriaceum,holotype,K,,Ashton,S 19623,,"Belaga district, Carapa Pila, Pila-Mujong watershed, 900 m",Sarawak,Malaysia,"Type, p. 297",
+Syzygium valdecoriaceum,isotype,KEP,,Ashton,S 19623,,"Belaga district, Carapa Pila, Pila-Mujong watershed, 900 m",Sarawak,Malaysia,"Type, p. 297",
+Syzygium valdecoriaceum,isotype,L,,Ashton,S 19623,,"Belaga district, Carapa Pila, Pila-Mujong watershed, 900 m",Sarawak,Malaysia,"Type, p. 297",
+Syzygium valdecoriaceum,isotype,SAR,,Ashton,S 19623,,"Belaga district, Carapa Pila, Pila-Mujong watershed, 900 m",Sarawak,Malaysia,"Type, p. 297",
+Syzygium valdecoriaceum,isotype,SING,,Ashton,S 19623,,"Belaga district, Carapa Pila, Pila-Mujong watershed, 900 m",Sarawak,Malaysia,"Type, p. 297",
+Syzygium valdevenosum,holotype,K,,Wallich,s.n. (Cat. No. 3587),,,Penang,,"Type, p. 298",Type of the basionym Eugenia valdevenosa Duthie; country not printed.
+Syzygium valdevenosum,type,?K,,Ridley,s.n.,,"Semangkok Pass, track to Bt. Tegala",Selangor,Peninsular Malaysia,"Type, p. 298","Type of the heterotypic synonym Eugenia alata Ridl.; printed as Type: Ridley s.n. ... (?K); no status word, hedged institution."
+Syzygium valentissimum,holotype,KEP,49674,Julaihi et al.,S 83369,,"Sabal-Balai Ringin FR, Kelingkang Range, Sri Aman district",Sarawak,Malaysia,"Type, p. 299",Barcode printed as Barcode 49674 (without KEP prefix); locality printed with in flower bud.
+Syzygium velutinum,holotype,BRUN,,A.P. Davis,496,,"Belait, Sg. Liang Arboretum",,Brunei,"Type, p. 299",
+Syzygium velutinum,isotype,K,,A.P. Davis,496,,"Belait, Sg. Liang Arboretum",,Brunei,"Type, p. 299",
+Syzygium velutinum,isotype,L,,A.P. Davis,496,,"Belait, Sg. Liang Arboretum",,Brunei,"Type, p. 299",
+Syzygium villamilii,holotype,PNH,,Villamil,229,,"Pinajos R., Kinabatangan district",Sabah,Malaysia,"Type, p. 300",?destroyed; Type of the basionym Eugenia villamilii Merr.
+Syzygium villamilii,isotype,A,,Villamil,229,,"Pinajos R., Kinabatangan district",Sabah,Malaysia,"Type, p. 300",Type of the basionym Eugenia villamilii Merr.
+Syzygium villamilii,isotype,BO,,Villamil,229,,"Pinajos R., Kinabatangan district",Sabah,Malaysia,"Type, p. 300",Type of the basionym Eugenia villamilii Merr.
+Syzygium villamilii,isotype,K,,Villamil,229,,"Pinajos R., Kinabatangan district",Sabah,Malaysia,"Type, p. 300",Type of the basionym Eugenia villamilii Merr.
+Syzygium villamilii,holotype,K,,Native Collector (for P.W. Richards),1431,,"G. Dulit, Marudi district",Sarawak,Malaysia,"Type, p. 300",Type of the heterotypic synonym S. richardsii Airy Shaw (syn. nov.).
+Syzygium villiferum,holotype,K,,Beccari,1253,,near Kuching,Sarawak,Malaysia,"Type, p. 301",Type of the basionym Eugenia villifera Ridl.
+Syzygium viridifolium,holotype,A,,Elmer,12975,1911-04,"Mt. Pulger, Palawan Is.",,the Philippines,"Type, p. 301",Type of the basionym Eugenia viridifolia Elmer; month printed as April 1911.
+Syzygium zeylanicum,lectotype,BM,,Herb. Herman,"4, 21, No. 182",,,,,"Type, p. 302",Lectotype (here designated); type of the basionym Myrtus zeylanica L.
+Tristaniopsis anomala,holotype,PNH,,Native Collector (Bur. Sci.),2868,,G. Murud summit,Sarawak,Malaysia,"Type, p. 311",destroyed; Type of the basionym Tristania anomala Merr.
+Tristaniopsis anomala,isotype,K,,Native Collector (Bur. Sci.),2868,,G. Murud summit,Sarawak,Malaysia,"Type, p. 311",Type of the basionym Tristania anomala Merr.
+Tristaniopsis anomala,figure specimen,,,,S 73519,,,,,"Fig. 22 caption, p. 312",Fig. 22 A–E
+Tristaniopsis anomala,figure specimen,,,P.F. Stevens,311,,,,,"Fig. 22 caption, p. 312",Fig. 22 F–I
+Tristaniopsis beccarii,holotype,K,,Beccari,2244,,loc. incert.,Sarawak,Malaysia,"Type, p. 313",Type of the basionym Tristania beccarii Ridl.
+Tristaniopsis bilocularis,holotype,K,,Haviland,1199,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 313",Type of the basionym Tristania bilocularis Stapf.
+Tristaniopsis elliptica,holotype,K,,Haviland,1257,,"Marai Parai, Mt. Kinabalu, at c. 1800 m",Sabah,Malaysia,"Type, p. 314",Type of the basionym Tristania elliptica Stapf.
+Tristaniopsis kinabaluensis,holotype,K,,A. Gibot,SAN 60705,,"Ranau district, Bt. Hampuan",Sabah,Malaysia,"Type, p. 315",
+Tristaniopsis kinabaluensis,isotype,SAN,,A. Gibot,SAN 60705,,"Ranau district, Bt. Hampuan",Sabah,Malaysia,"Type, p. 315",
+Tristaniopsis kinabaluensis subsp. silamensis,holotype,K,,G. Shea,SAN 75187,,"G. Silam, Lahad Datu district",Sabah,Malaysia,"Type, p. 316",
+Tristaniopsis kinabaluensis subsp. silamensis,isotype,SAN,,G. Shea,SAN 75187,,"G. Silam, Lahad Datu district",Sabah,Malaysia,"Type, p. 316",
+Tristaniopsis kinabaluensis subsp. silamensis,isotype,SING,,G. Shea,SAN 75187,,"G. Silam, Lahad Datu district",Sabah,Malaysia,"Type, p. 316",
+Tristaniopsis merguensis,holotype,CAL,,Griffith,s.n.,,"Mergui, Tennaserin",,Peninsular Myanmar,"Type, p. 316",n.v.; Type of the basionym Tristania merguensis Griff.
+Tristaniopsis merguensis,isotype,K,,Griffith,s.n.,,"Mergui, Tennaserin",,Peninsular Myanmar,"Type, p. 316",Type of the basionym Tristania merguensis Griff.
+Tristaniopsis merguensis subsp. tavaiensis,holotype,K,,L. Madani,SAN 81723,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101639 (no KEP prefix).
+Tristaniopsis merguensis subsp. tavaiensis,isotype,KEP,101639,L. Madani,SAN 81723,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101639 (no KEP prefix).
+Tristaniopsis merguensis subsp. tavaiensis,isotype,SAN,,L. Madani,SAN 81723,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101639 (no KEP prefix).
+Tristaniopsis merguensis subsp. tavaiensis,isotype,SING,,L. Madani,SAN 81723,,"Bt. Tawai FR, Kinabatangan district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101639 (no KEP prefix).
+Tristaniopsis microcarpa,holotype,K,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,BO,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,KEP,101587,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,L,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,SAN,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,SAR,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa,isotype,SING,,H.S. Martyn,SAN 21623,,"Look Mengulang, P. Sakar, Lahad Datu district",Sabah,Malaysia,"Type, p. 317",KEP barcode printed as Barcode 101587 (no KEP prefix).
+Tristaniopsis microcarpa subsp. microcarpa,figure specimen,,,,SAN 83534,,,,,"Fig. 23 caption, p. 318",Fig. 23 A–B
+Tristaniopsis microcarpa subsp. microcarpa,figure specimen,,,,SAN 21623,,,,,"Fig. 23 caption, p. 318",Fig. 23 C–E
+Tristaniopsis microcarpa subsp. microcarpa,figure specimen,,,,S 32801,,,,,"Fig. 23 caption, p. 318",Fig. 23 F–H
+Tristaniopsis microcarpa subsp. corymbosa,holotype,K,,Kodoh & Tarmiji,SAN 83666,,"mile 87.5, Hap Seng logging area, Telupid, Kinabatangan district",Sabah,Malaysia,"Type, p. 319",Number printed as SAN 83666 [erroneously stated as SAN “8366” in the original publication]; KEP barcode printed as Barcode 100819 (no KEP prefix).
+Tristaniopsis microcarpa subsp. corymbosa,isotype,KEP,100819,Kodoh & Tarmiji,SAN 83666,,"mile 87.5, Hap Seng logging area, Telupid, Kinabatangan district",Sabah,Malaysia,"Type, p. 319",Number printed as SAN 83666 [erroneously stated as SAN “8366” in the original publication]; KEP barcode printed as Barcode 100819 (no KEP prefix).
+Tristaniopsis microcarpa subsp. corymbosa,isotype,L,,Kodoh & Tarmiji,SAN 83666,,"mile 87.5, Hap Seng logging area, Telupid, Kinabatangan district",Sabah,Malaysia,"Type, p. 319",Number printed as SAN 83666 [erroneously stated as SAN “8366” in the original publication]; KEP barcode printed as Barcode 100819 (no KEP prefix).
+Tristaniopsis microcarpa subsp. corymbosa,isotype,SAN,,Kodoh & Tarmiji,SAN 83666,,"mile 87.5, Hap Seng logging area, Telupid, Kinabatangan district",Sabah,Malaysia,"Type, p. 319",Number printed as SAN 83666 [erroneously stated as SAN “8366” in the original publication]; KEP barcode printed as Barcode 100819 (no KEP prefix).
+Tristaniopsis microcarpa subsp. corymbosa,isotype,SING,,Kodoh & Tarmiji,SAN 83666,,"mile 87.5, Hap Seng logging area, Telupid, Kinabatangan district",Sabah,Malaysia,"Type, p. 319",Number printed as SAN 83666 [erroneously stated as SAN “8366” in the original publication]; KEP barcode printed as Barcode 100819 (no KEP prefix).
+Tristaniopsis obovata,holotype,BM,,Horsfield,s.n.,,Bangka Isl.,,Sumatra,"Type, p. 319",n.v.; Type of the basionym Tristania obovata Benn.
+Tristaniopsis obovata,holotype,,,M.S. Clemens,9570,1915-10-23,Jesselton (Kota Kinabalu),Sabah,Malaysia,"Type, p. 319",not traced; Type of the heterotypic synonym Tristania clementis Merr. (syn. nov.); date printed as 23 Oct. 1915.
+Tristaniopsis obovata,type,NY,,M.S. Clemens,9570,1915-10-23,Jesselton (Kota Kinabalu),Sabah,Malaysia,"Type, p. 319",fragment (printed as fragment NY); no status word; Type of the heterotypic synonym Tristania clementis Merr. (syn. nov.); date printed as 23 Oct. 1915.
+Tristaniopsis pentandra,holotype,PNH,,Foxworthy,378,,"G. Pueh, Kuching district",Sarawak,Malaysia,"Type, p. 320",n.v.; Type of the basionym Tristania pentandra Merr.; printed as isotype ? SING.
+Tristaniopsis pentandra,possible isotype,SING,,Foxworthy,378,,"G. Pueh, Kuching district",Sarawak,Malaysia,"Type, p. 320",Type of the basionym Tristania pentandra Merr.; printed as isotype ? SING.
+Tristaniopsis rubiginosa,holotype,K,,Purseglove,5053,,"Telok Asam, Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 321",
+Tristaniopsis rubiginosa,isotype,SAR,,Purseglove,5053,,"Telok Asam, Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 321",
+Tristaniopsis rubiginosa,isotype,SING,,Purseglove,5053,,"Telok Asam, Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 321",
+Tristaniopsis whiteana,type,CAL,,Rev. White,s.n.,,,,Singapore,"Type, p. 321",n.v.; Type has no status word; type of the basionym Tristania whiteana Griff.
+Tristaniopsis whiteana subsp. monostemon,holotype,K,,Dan,S 3033,,"Lambir Hills NP, Miri district",Sarawak,Malaysia,"Type, p. 322",
+Tristaniopsis whiteana subsp. monostemon,isotype,L,,Dan,S 3033,,"Lambir Hills NP, Miri district",Sarawak,Malaysia,"Type, p. 322",
+Tristaniopsis whiteana subsp. monostemon,isotype,SAN,,Dan,S 3033,,"Lambir Hills NP, Miri district",Sarawak,Malaysia,"Type, p. 322",
+Tristaniopsis whiteana subsp. monostemon,isotype,SAR,,Dan,S 3033,,"Lambir Hills NP, Miri district",Sarawak,Malaysia,"Type, p. 322",
+Uromyrtus sarawakensis,holotype,K,,Brunig,S 10403,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 323",
+Uromyrtus sarawakensis,isotype,L,,Brunig,S 10403,,"Bako NP, Kuching district",Sarawak,Malaysia,"Type, p. 323",
+Uromyrtus sarawakensis,figure specimen,,,Chew,CWL 1409,,,,,"Fig. 24 caption, p. 324",Fig. 24 A–B
+Uromyrtus sarawakensis,figure specimen,,,,S 29916,,,,,"Fig. 24 caption, p. 324",Fig. 24 C–D
+Uromyrtus sarawakensis,figure specimen,,,,S 8378,,,,,"Fig. 24 caption, p. 324",Fig. 24 E
+Uromyrtus sarawakensis,figure specimen,,,,S 10403,,,,,"Fig. 24 caption, p. 324",Fig. 24 F
+Whiteodendron moultonianum,holotype,E,,Native Collector,172,,Kuching,Sarawak,Malaysia,"Type, p. 325",Type of the basionym Tristania moultoniana W.W.Sm.
+Whiteodendron moultonianum,isotype,K,,Native Collector,172,,Kuching,Sarawak,Malaysia,"Type, p. 325",Type of the basionym Tristania moultoniana W.W.Sm.
+Whiteodendron moultonianum,figure specimen,,,,BRUN 53,,,,,"Fig. 25 caption, p. 326",Fig. 25 A–B
+Whiteodendron moultonianum,figure specimen,,,,S 1253,,,,,"Fig. 25 caption, p. 326",Fig. 25 C–F
+Whiteodendron moultonianum,figure specimen,,,,S 1280,,,,,"Fig. 25 caption, p. 326",Fig. 25 G–J
+Xanthomyrtus flavida,holotype,K,,Haviland,1155,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 329",Type of the basionym Myrtus flavida Stapf.
+Xanthomyrtus flavida,isotype,BM,,Haviland,1155,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 329",Type of the basionym Myrtus flavida Stapf.
+Xanthomyrtus flavida,isotype,L,L 0009720,Haviland,1155,,Mt. Kinabalu,Sabah,Malaysia,"Type, p. 329",Type of the basionym Myrtus flavida Stapf.
+Xanthomyrtus flavida subsp. taxifolia,holotype,K,,J. Anderson,188,,"G. Berumput, Lundu district",Sarawak,Malaysia,"Type, p. 329",Type of the basionym Myrtus taxifolia Ridl.; also cited in the species paragraph (p. 329) as type of the heterotypic synonym (syn. nov.).
+Xanthomyrtus flavida subsp. moultonii,holotype,PNH,,Moulton,6747,1920-11-02,"G. Temasek, Ulu Baram, c. 2100 m",Sarawak,Malaysia,"Type, p. 330","? destroyed; Type of the basionym Myrtus moultonii Merr.; date printed as Nov. 2, 1920; also cited in the species paragraph (p. 329) as type of the heterotypic synonym M. moultonii (syn. nov.)."
+Xanthomyrtus flavida subsp. moultonii,isotype,BM,,Moulton,6747,1920-11-02,"G. Temasek, Ulu Baram, c. 2100 m",Sarawak,Malaysia,"Type, p. 330","Type of the basionym Myrtus moultonii Merr.; date printed as Nov. 2, 1920; also cited in the species paragraph (p. 329) as type of the heterotypic synonym M. moultonii (syn. nov.)."
+Xanthomyrtus flavida subsp. moultonii,isotype,K,,Moulton,6747,1920-11-02,"G. Temasek, Ulu Baram, c. 2100 m",Sarawak,Malaysia,"Type, p. 330","Type of the basionym Myrtus moultonii Merr.; date printed as Nov. 2, 1920; also cited in the species paragraph (p. 329) as type of the heterotypic synonym M. moultonii (syn. nov.)."
+Xanthomyrtus flavida subsp. flavida,holotype,K,,Richards,2508,,"Dulit Ridge, Belaga district",Sarawak,Malaysia,"Type, p. 329","Type of the heterotypic synonym X. flavida var. latifolia Airy Shaw, cited only in the species paragraph (p. 329); the var. is listed as a synonym of subsp. flavida on p. 330."
+Xanthomyrtus flavida subsp. moultonii,figure specimen,,,,S 70900,,,,,"Fig. 26 caption, p. 328","Fig. 26 A–B, F–H"
+Xanthomyrtus flavida subsp. moultonii,figure specimen,,,,S 50861,,,,,"Fig. 26 caption, p. 328",Fig. 26 C–E

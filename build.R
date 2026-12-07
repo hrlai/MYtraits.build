@@ -21,6 +21,10 @@ Ashton_2004_config <- dataset_configure("data/Ashton_2004/metadata.yml", definit
 Ashton_2004_raw <- dataset_process("data/Ashton_2004/data.csv", Ashton_2004_config, schema, resource_metadata, unit_conversions)
 Ashton_2004 <- dataset_update_taxonomy(Ashton_2004_raw, taxon_list)
 
+Ashton_2011_config <- dataset_configure("data/Ashton_2011/metadata.yml", definitions)
+Ashton_2011_raw <- dataset_process("data/Ashton_2011/data.csv", Ashton_2011_config, schema, resource_metadata, unit_conversions)
+Ashton_2011 <- dataset_update_taxonomy(Ashton_2011_raw, taxon_list)
+
 Baltzer_2009_config <- dataset_configure("data/Baltzer_2009/metadata.yml", definitions)
 Baltzer_2009_raw <- dataset_process("data/Baltzer_2009/data.csv", Baltzer_2009_config, schema, resource_metadata, unit_conversions)
 Baltzer_2009 <- dataset_update_taxonomy(Baltzer_2009_raw, taxon_list)
@@ -225,6 +229,7 @@ Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
 MYtraits_raw <- traits.use::bind_databases(
   Adema_1996,
   Ashton_2004,
+  Ashton_2011,
   Baltzer_2009,
   Bartholomew_2022,
   Beentje_2023,
