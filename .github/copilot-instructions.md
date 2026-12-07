@@ -27,6 +27,8 @@ Do not hand-edit generated files.
   `unmapped_pooled.csv` are rendered from `requests.qmd` (see [inst/](#inst)).
 - `inst/notes/flora_questions/questions.md` is rendered from
   `questions.qmd` (see [inst/](#inst)).
+- `inst/notes/flora_coverage/*_summary.md` (and `skill_summary_files/`) are
+  rendered from the matching `.qmd` (see [inst/](#inst)).
 - `export/` holds build output (git-ignored).
 
 Regenerate pipeline files with `uvr run .github/scripts/setup_pipeline.R`,
@@ -270,7 +272,10 @@ unless requested.
   project root with `uvr run build.R && quarto render
   inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
   generated. Reports for other audiences get their own `<audience>_summary`
-  file here.
+  file here: `skill_summary.qmd` measures, for maintainers, how much the
+  flora skill changed per family (git history via `skill_churn.R`; needs a
+  full clone). Render it the same way; `skill_summary.md` and its figures in
+  `skill_summary_files/` are generated.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference

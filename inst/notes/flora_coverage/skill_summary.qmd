@@ -1,0 +1,231 @@
+---
+# Learning curve of the extract-traits-from-floras-my skill, for
+# maintainers: how much SKILL.md, the shared scripts and the assets changed
+# per flora family ingested. Render from the project root, in a full (not
+# shallow) clone, after building the database:
+#   uvr run build.R
+#   quarto render inst/notes/flora_coverage/skill_summary.qmd
+# Input:  git history (via skill_churn.R), export/data/curr/MYtraits.rds
+# Output: inst/notes/flora_coverage/skill_summary.md and the SVG figures in
+#         skill_summary_files/ (regenerated, never edit by hand)
+title: "Flora skill learning curve, for maintainers"
+format:
+  gfm:
+    wrap: none
+    fig-format: svg
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+#| message: false
+#| warning: false
+library(tidyverse)
+
+# .Rprofile attaches dplyr before Rscript attaches stats, so stats::filter
+# would win.
+filter <- dplyr::filter
+
+source("inst/notes/flora_coverage/skill_churn.R")
+
+n_roll <- 5
+
+fmt <- function(x) format(x, big.mark = ",", trim = TRUE)
+roll_median <- function(x) {
+  map_dbl(seq_along(x), \(i) median(x[max(1, i - n_roll + 1):i]))
+}
+
+churn <- skill_churn()
+baseline_ids <- attr(churn, "baseline_ids")
+baseline_size <- attr(churn, "baseline_size")
+head_sha <- system2("git", c("rev-parse", "--short", "HEAD"), stdout = TRUE)
+
+db <- read_rds("export/data/curr/MYtraits.rds")
+dataset_size <- db$traits |>
+  summarise(taxa = n_distinct(taxon_name), rows = n(), .by = dataset_id)
+
+families <- churn |>
+  filter(!is.na(sha)) |>
+  mutate(order = row_number()) |>
+  separate_longer_delim(datasets, ", ") |>
+  left_join(dataset_size, by = c(datasets = "dataset_id")) |>
+  summarise(
+    datasets = paste(datasets, collapse = ", "),
+    taxa = sum(taxa),
+    rows = sum(rows),
+    .by = c(order, date, pr, between_prs, starts_with(c("skill", "script")),
+            matches("^(provisional|test|dict|other|regression)"))
+  )
+stopifnot(!anyNA(families$taxa))
+
+pending <- churn |> filter(is.na(sha))
+
+# Per-family table -------------------------------------------------------
+
+pair <- function(a, b) paste(fmt(a), "/", fmt(b))
+
+family_table <- families |>
+  transmute(
+    `#` = order,
+    Merged = date,
+    PR = paste0("#", pr),
+    Datasets = datasets,
+    Taxa = fmt(taxa),
+    `SKILL.md words` = pair(skill_words_in_pr, skill_words_between),
+    `Script lines` = pair(script_lines_in_pr, script_lines_between),
+    `Test lines` = pair(test_lines_in_pr, test_lines_between),
+    `Dictionary +/−` = paste0("+", dict_added, " / −", dict_removed),
+    `Other assets` = fmt(other_asset_lines),
+    `Regression lines` = fmt(regression_lines),
+    `Provisional +/−` = paste0("+", provisional_added, " / −",
+                               provisional_removed),
+    `Between PRs` = between_prs
+  )
+
+# Indicators --------------------------------------------------------------
+
+curve <- families |>
+  select(order, datasets, taxa, skill_words, script_lines) |>
+  pivot_longer(
+    c(skill_words, script_lines),
+    names_to = "metric",
+    values_to = "churn"
+  ) |>
+  mutate(
+    metric = recode(
+      metric,
+      skill_words = "SKILL.md words",
+      script_lines = "Shared script lines"
+    ),
+    `per 100 taxa` = 100 * churn / taxa
+  ) |>
+  rename(`per family` = churn) |>
+  pivot_longer(
+    c(`per family`, `per 100 taxa`),
+    names_to = "scale",
+    values_to = "churn"
+  ) |>
+  mutate(scale = fct_inorder(scale)) |>
+  arrange(order) |>
+  mutate(rolling = roll_median(churn), .by = c(metric, scale))
+
+n_fam <- nrow(families)
+first_k <- families |> slice_head(n = n_roll)
+last_k <- families |> slice_tail(n = n_roll)
+med <- \(x) fmt(round(median(x)))
+n_no_script <- sum(last_k$script_lines == 0)
+latest <- families |> slice_tail(n = 1)
+growth_last <- latest$skill_words_total -
+  families$skill_words_total[n_fam - n_roll]
+growth_first <- first_k$skill_words_total[n_roll] -
+  baseline_size[["skill_words_total"]]
+```
+
+Generated `r format(Sys.Date())` by
+`inst/notes/flora_coverage/skill_summary.qmd` from the git history at commit
+`r head_sha` and `export/data/curr/MYtraits.rds`. Do not edit by hand.
+
+The `extract-traits-from-floras-my` skill (`SKILL.md`, the shared
+`scripts/flora_*.R`, and `assets/`) is revised as each flora family exposes
+a gap. This report measures how much it changed per family, to see whether
+the skill is levelling off.
+
+## Method
+
+- **Family**: the merge to `main` that added a flora dataset's
+  `raw/build_trait_data.R`, dated by that merge. One merge may add more than
+  one dataset. The `r length(baseline_ids)` datasets of the bootstrap merge
+  (#94: `r paste(baseline_ids, collapse = ", ")`) arrived with the skill and
+  are left out; the skill then had
+  `r fmt(baseline_size[["skill_words_total"]])` words and
+  `r fmt(baseline_size[["script_lines_total"]])` script lines.
+- **Window**: family *k*'s window is every merge after family *k*−1's, up to
+  and including family *k*'s. Changes are split into **in PR** (family *k*'s
+  own merge) and **between** (the other merges in the window: skill
+  follow-ups and fixes). The learning curve uses their sum.
+- **Measures**, summed over each merge's diff against its first parent:
+  words added and removed in `SKILL.md` (word churn, because rumdl rewraps
+  lines at 80 columns); lines added and removed in the shared scripts
+  (excluding tests), the tests and the other assets; dictionary rows added
+  and removed; lines changed in other datasets' existing `data.csv`
+  (regression churn); `provisional` markers added and removed in `SKILL.md`.
+- Taxa per family are from the built database.
+
+## Per family
+
+Churn cells show *in PR / between*.
+
+```{r}
+knitr::kable(family_table, align = c("r", "l", "l", "l", rep("r", 8), "l"))
+```
+
+`r if (nrow(pending) > 0) paste0("Not yet attributed (merges since the latest family, in the next family's window): PRs ", pending$between_prs, "; ", fmt(pending$skill_words), " SKILL.md words, ", fmt(pending$script_lines), " script lines.") else ""`
+
+## Churn per family
+
+Bars are families in merge order; the line is the rolling median of the
+last `r n_roll` families. Large families expose more cases, so churn is also
+shown per 100 taxa.
+
+```{r}
+#| fig-width: 8
+#| fig-height: 5.5
+ggplot(curve, aes(order, churn)) +
+  geom_col(fill = "grey75", width = 0.7) +
+  geom_line(aes(y = rolling), colour = "firebrick", linewidth = 0.8) +
+  facet_grid(scale ~ metric, scales = "free_y", switch = "y") +
+  labs(x = "Family (merge order)", y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(strip.placement = "outside", panel.grid.minor = element_blank())
+```
+
+## Cumulative skill size
+
+```{r}
+#| fig-width: 8
+#| fig-height: 3
+families |>
+  select(order, skill_words_total, script_lines_total) |>
+  add_row(
+    order = 0,
+    skill_words_total = baseline_size[["skill_words_total"]],
+    script_lines_total = baseline_size[["script_lines_total"]]
+  ) |>
+  pivot_longer(-order) |>
+  mutate(
+    name = recode(
+      name,
+      skill_words_total = "SKILL.md words",
+      script_lines_total = "Shared script lines"
+    )
+  ) |>
+  ggplot(aes(order, value)) +
+  geom_line() +
+  geom_point(size = 1) +
+  facet_wrap(~name, scales = "free_y") +
+  expand_limits(y = 0) +
+  labs(x = "Family (merge order; 0 = bootstrap)", y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank())
+```
+
+## Is it levelling off?
+
+Over `r n_fam` families, comparing the first `r n_roll` with the last
+`r n_roll`:
+
+- Median `SKILL.md` churn per family: `r med(first_k$skill_words)` words,
+  then `r med(last_k$skill_words)`.
+- Median shared-script churn per family: `r med(first_k$script_lines)`
+  lines, then `r med(last_k$script_lines)`.
+- `r n_no_script` of the last `r n_roll` families needed no shared-script
+  change (in PR or between).
+- `SKILL.md` grew by `r fmt(growth_first)` words over the first
+  `r n_roll` families and by `r fmt(growth_last)` words over the last
+  `r n_roll`; it now has `r fmt(latest$skill_words_total)` words and the
+  shared scripts `r fmt(latest$script_lines_total)` lines.
+
+These are descriptive. Churn also depends on how unusual a family's
+treatment is, and on changes made for reasons other than the family (a
+refactor between families counts towards the next one).

@@ -1500,6 +1500,9 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
 - List every change in the PR under "Skill changes made" (file, change, kind:
   `new`, `generalised`, `confirmed` or `removed`, reason, evidence, regression
   result) and unfixed problems under "Skill issues not fixed".
+- `inst/notes/flora_coverage/skill_summary.qmd` measures how much this folder
+  changed per family, from git history. Keeping skill changes in their own
+  commits and other datasets' `data/` changes to rebuilds keeps it accurate.
 
 ## Open questions for the user
 
