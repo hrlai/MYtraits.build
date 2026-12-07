@@ -113,7 +113,7 @@ Factual unmapped summaries go in `notes` and `raw/unmapped_terms.csv`.
 - `excluded_data` from `dataset_process()`;
 - numbered questions;
 - top unmapped terms;
-- "help wanted" items for botanists, in plain language;
+- "help wanted" items for botanists, in plain language with no code names;
 - the time taken and the PDF pages processed;
 - **Skill changes made**: a table with columns file, change, kind (`new`,
   `generalised`, `confirmed`, `removed`), reason, evidence (taxon and page),
@@ -122,6 +122,10 @@ Factual unmapped summaries go in `notes` and `raw/unmapped_terms.csv`.
   `SKILL.md § or file — what happened — suggested change — evidence`, grouped
   as skill text, shared scripts, shared dictionary, `traits.yml` candidates,
   and conflicts between this prompt and the skill.
+
+Write the report for the owner and curators: give the plain term first, then
+the code name in backticks on first use, and link the glossary in the skill's
+`README.md` once. See its "Plain terms in writing".
 
 ## Pull request
 

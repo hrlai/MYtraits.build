@@ -5,6 +5,9 @@ description: Extract or resume trait data from Malaysian Flora family treatments
 
 # Extract traits from Malaysian floras
 
+People start from [`README.md`](README.md): the commands in order and a
+glossary of the terms used here.
+
 One family treatment becomes one dataset `data/<Author_Year>/`. Treat FPM
 and TFSS treatments as separate sources and datasets, even when they cover the
 same family: different authors require distinct source citations. Use each
@@ -472,7 +475,9 @@ misreads; image checking is for scans.
     "1" ("I-celled", "lateral veins I 0-17"), split decimals ("7 .5"),
     dots joining words ("with.fine"), key labels ("Sa." for "8a.",
     "lla." for "11a.") and garbled map frames and compass letters
-    (Nooteboom_2010, 22 OCR pages).
+    (Nooteboom_2010, 22 OCR pages). Parenthetical extremes ("(0.5}-1",
+    "(--6)") and collector numbers ("SFNJ 1332" for SFN 11332) are the
+    usual victims elsewhere in the text (Yao_2010).
 
 - Keep errors visible in the draft. Record repairs in `raw/source_fixes.csv`
   (`pattern, replacement, page, reason`) and apply them with
@@ -1497,6 +1502,9 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   `git diff --stat data/` must show no changes outside the current family;
   explain any intended change in the commit, otherwise revert. Report datasets
   that could not be rebuilt (for example a missing local PDF).
+- In PR and issue bodies, give the plain term first, then the code name in
+  backticks on first use, and link the glossary once (README "Plain terms in
+  writing"). Use the glossary's pairings; add a missing term there.
 - List every change in the PR under "Skill changes made" (file, change, kind:
   `new`, `generalised`, `confirmed` or `removed`, reason, evidence, regression
   result) and unfixed problems under "Skill issues not fixed".

@@ -250,7 +250,6 @@ unless requested.
 ### `inst/`
 
 - `inst/figures/`: logo and image assets.
-- `inst/notes/flora_extraction_notes.md`: notes on Malaysian flora extraction.
 - `inst/notes/upstream_traits/`: trait requests to the AusTraits Plant
   Dictionary. Edit `decisions.csv` only, then run
   `quarto render inst/notes/upstream_traits/requests.qmd` to regenerate
@@ -287,7 +286,8 @@ before starting a task it covers, and follow it over the general guidance here.
   family treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and
   Sarawak) into a `data/<id>/` dataset (single taxon-description papers are a
   rare side case).
-  Before editing the skill, read its "Changing this skill" section.
+  Its `README.md` is the human guide: commands in order, examples to copy and a
+  glossary. Before editing the skill, read its "Changing this skill" section.
   `.github/prompts/extract-flora.md` is the issue template for one family.
 
 Only skills listed here are maintained. Ignore other folders in
