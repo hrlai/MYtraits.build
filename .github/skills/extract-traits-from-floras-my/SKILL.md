@@ -59,6 +59,7 @@ Worked examples, all in this repository:
 | `data/Chai_2002` | Sapotaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Wilkie_2011, 118 species, 2 cultivated species described in keys, 4 varieties | sepal whorls by `entity_measured`; stipule presence and size; pericarp as the fruit surface; latex and seed scar unmapped; incompletely known species kept unscored |
 | `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
 | `data/Ashton_2011` | Myrtaceae s.l., TFSS vol. 7 | born-digital PDF ("×" as U+0001, or U+0003 in italics), scripted clause parser after Chai_2002, 197 species and 38 infraspecific taxa | 170 Syzygium in one run; average-then-range sizes; flower buds measured, not flowers; calyx lobes as merism; "Parts glabrous"; twig cross-section as stem shape; keys to subspecies with couplet-only descriptions; unnamed and unconfirmed species not scored |
+| `data/DeWilde_2000` | Myristicaceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after DeWilde_2018, 110 species, 25 subspecies, 20 varieties and 2 formae | TFSS counterpart of DeWilde_2018 (same first author, separate source); unlabelled blade piece in the leaf sentence; key-to-varieties annotations scored and inherited; formae as a rank; "dry pericarp" is not fleshiness; flower pedicels scored; months from Ecology |
 | `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
@@ -349,6 +350,12 @@ invent an unprinted character.
   with a species name.
 - Keys to subspecies, varieties or other infraspecific ranks remain keys and
   are not trait evidence. Their labels establish parentage only.
+- A **forma** heading ("forma sarawakensis W.J. de Wilde", in a "Key to
+  forms") is a formal infraspecific rank: segment it with its own header
+  (`taxon_rank = forma`, name as printed "Knema percoriacea forma
+  sarawakensis"; alignment writes "f."), score it like a variety and let it
+  inherit from the species. It is not an informal form merged into the
+  species with a `form` context (provisional, DeWilde_2000 question 2).
 
 ### Vouchers and figures
 
@@ -684,7 +691,12 @@ Bespoke checklist (decisions that changed per family):
   glabrous on the fruit, not its apex, while a "tube" or "lobes" label
   carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
   hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
-  fruit colours unmapped (DeKok_2023).
+  fruit colours unmapped (DeKok_2023). Some TFSS leaf sentences put the
+  blade in an unlabelled piece after the texture piece ("Leaves
+  chartaceous, upper surface ..., lower surface ...; elliptic to oblong,
+  12--32 x 4--13 cm, base rounded"): read an unlabelled later piece of the
+  leaf sentence as the blade, or its shape is lost (DeWilde_2000, 104
+  species).
 - **Comma lists of alternatives.** "Twigs glabrous, pubescent or
   tomentose" lists three states of one character; the first chunk is not a
   state of its own. A chunk parser scores it as glabrous unless it checks
@@ -876,7 +888,9 @@ Bespoke checklist (decisions that changed per family):
   each side of rachis") -> `leaflet_count` with `unit = pairs` and
   `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
   leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
-  rachis" together is not `petiole_length`. A size "including the wing" is
+  rachis" together is not `petiole_length`. Petiole thickness ("petiole 0.6--1.5
+  cm long, 0.1--0.3 cm thick") -> `petiole_width`, as the petiole is terete
+  (Coode_2018, Kochummen_1995, DeWilde_2000). A size "including the wing" is
   scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
   the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
   (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
@@ -920,7 +934,11 @@ Bespoke checklist (decisions that changed per family):
   at the tip") stay in `trait_value_raw` and an unmapped row.
   Colours of dried specimens ("drying black", "grey-brown when dry") are
   herbarium colours, not the living colour: never score them for any
-  organ. The fruit colour is the ripe colour: "green ripening red" ->
+  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
+  thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
+  dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
+  (DeWilde_2000, 115 false rows before the fix). The fruit colour is the
+  ripe colour: "green ripening red" ->
   red (provisional, Turner_2014 question 2; DeWilde_2018 and
   Kochummen_1995 already drop the dried part).
 - **Australian precedent.** For a family that also grows in Australia, check

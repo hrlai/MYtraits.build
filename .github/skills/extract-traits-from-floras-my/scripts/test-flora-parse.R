@@ -327,5 +327,28 @@ stopifnot(inherits(
   ),
   "try-error"
 ))
+# organ labels: the first matching row wins (DeWilde clause parsers)
+stopifnot(
+  flora_match_organ("and staminal column 2 mm", flora_part_organs) ==
+    "staminal column",
+  flora_match_organ("blades elliptic", flora_part_organs) == "lamina",
+  is.na(flora_match_organ("elliptic", flora_part_organs))
+)
+# size: a dimension pair wins; a diameter is scored as width with a note
+s <- flora_size_rows("fruit_length", "fruit_width", "fruit 2–3 × 1 cm")
+stopifnot(identical(unique(s$trait), c("fruit_length", "fruit_width")))
+s <- flora_size_rows("bud_length", "bud_width", "buds 1–1.5 mm diameter")
+stopifnot(
+  identical(unique(s$trait), "bud_width"),
+  all(grepl("Diameter scored as width", s$notes))
+)
+# leaf hairs: glabrous only when both surfaces are
+cl <- tibble(
+  id = 1:2,
+  organ = c("upper surface", "lower surface"),
+  text = c("upper surface glabrous", "lower surface glabrous")
+)
+stopifnot(flora_leaf_hairs(cl)$row$trait_value == "glabrous")
+stopifnot(is.null(flora_leaf_hairs(cl[1, ])))
 
 cat("ok\n")

@@ -8,7 +8,6 @@ male flower bud,description,66,Endocomia,bud small,131
 twigs,indumentum,66,Myristicaceae,Twigs tomentose,127
 intercostal veins,venation,64,Myristicaceae,intercostal venation sometimes faint,127
 stalk,size,64,Endocomia canarioides,stalk 15--20 mm long,133
-male flower pedicel,size,63,Endocomia canarioides,pedicel 1.5--2.5 mm long,133
 male flower bud,shape,62,Endocomia,ellipsoid,131
 bark,description,59,Endocomia canarioides,bark striate,133
 dots,glands,59,Endocomia,dots absent,131
@@ -22,7 +21,6 @@ inflorescences,size,52,Knema,simple or 2-branched wart-like or worm-like densely
 midrib,venation,52,Endocomia canarioides,above flat or slightly raised,133
 female flower ovary,size,51,Gymnacranthera farquhariana,c. 1 mm diameter,140
 female flower ovary,shape,50,Endocomia,ovary ovoid,132
-female flower pedicel,size,50,Gymnacranthera bancana,pedicel c. 1 mm long,138
 male inflorescences,count,49,Horsfieldia brachiata,male inflorescences 3--4 times branched,151
 female flower bud,description,48,Gymnacranthera farquhariana,split a half to three quarters,140
 inflorescences,description,48,Myristicaceae,either pedunculate,127
@@ -142,7 +140,6 @@ leaves,indumentum,6,Myristicaceae,often with indumentum on both surfaces when yo
 leaves,texture,6,Endocomia,Leaves membranous or chartaceous,131
 male flower,size,6,Horsfieldia brachiata,1--1.5 mm long,151
 male flower apex,size,6,Horsfieldia fulva,2--3 mm long,158
-male flower pedicel,count,6,Horsfieldia polyspherula,0.8--1.5(--2) mm long,167
 pedicel,indumentum,6,Horsfieldia brachiata,pedicel pubescent in various degrees,151
 pericarp,texture,6,Myristicaceae,pericarp leathery,127
 seeds,description,6,Myristicaceae,large,127
@@ -168,6 +165,7 @@ male flower anthers,count,4,Horsfieldia,anthers 2 to about 25,145
 male flower apex,count,4,Horsfieldia superba,with a shallow 3-radiate crack,180
 male flower bracteole,count,4,Myristica depressa,bracteole often more-or-less 2-topped,241
 male flower bracteole,size,4,Knema pseudolaurina,at or to 2 mm below the apex,221
+male flower pedicel,size,4,Knema rigidifolia,0.5(--1) or 1.5--2 mm thick,226
 pericarp,colour,4,Horsfieldia grandis,drying dark brown or reddish brown,160
 sapwood,colour,4,Horsfieldia grandis,whitish to yellowish-pink,159
 apex,colour,3,Horsfieldia brachiata,yellow-brown or green,151
@@ -211,7 +209,6 @@ female flower,size,2,Horsfieldia pulcherrima,c. 3 mm long,171
 female flower bud,indumentum,2,Horsfieldia wallichii,glabrescent,183
 female flower lobes,texture,2,Horsfieldia superba,lobes rather coriaceous,180
 female flower ovary,count,2,Myristica crassa,ovary 3(--4) mm long,238
-female flower pedicel,count,2,Myristica guatteriifolia,pedicel 1--2(--4) mm long,246
 female flower tube,description,2,Gymnacranthera farquhariana,tube short-urceolate,140
 female flower tube,size,2,Gymnacranthera farquhariana,0.7--1.5 mm long,140
 female inflorescences,colour,2,Knema pseudolaurina,flowers with short dense yellow-brown,221

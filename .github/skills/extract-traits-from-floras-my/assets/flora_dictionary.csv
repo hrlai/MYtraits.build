@@ -205,6 +205,7 @@
 "leaf_lamina_division","imparipinnate|pinnately compound|\bpinnate\b","pinnately_compound","Kochummen_1995",""
 "leaf_lamina_division","trifoliolate|\btrifoliate\b","trifoliate","Kochummen_1995;Wilkie_2011",""
 "fruit_fleshiness","\bfleshy\b","fleshy","Kochummen_1995",""
+"fruit_fleshiness","\bdry(?= pericarp\b)|\b(when|on) dry\b|\bdrying\b","","DeWilde_2000","dried-specimen wording ('dry pericarp 2 mm thick', 'when dry', 'drying brown'); a herbarium state, not fleshiness"
 "fruit_fleshiness","\bdry\b","dry","Kochummen_1995",""
 "flower_gynoecium_placentation","\baxile\b","axile","Kochummen_1995",""
 "seedling_germination_location","\bepigeal\b","epigeal","Kochummen_1995",""
