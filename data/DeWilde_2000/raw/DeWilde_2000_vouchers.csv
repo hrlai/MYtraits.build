@@ -1,0 +1,453 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Endocomia macrocoma,lectotype,U,,Teijsmann,5553,,Halmahera,,Maluku,"Type, p.339","Type of the basionym Myristica macrocoma Miq. Lectotype designated by W.J. de Wilde, 1984."
+Endocomia macrocoma subsp. longipes,holotype,L,,De Vogel,888,,,SE Kalimantan,Borneo,"Type, p.339",Type of the accepted name.
+Endocomia macrocoma subsp. longipes,isotype,K,,De Vogel,888,,,SE Kalimantan,Borneo,"Type, p.339",Type of the accepted name.
+Endocomia rufirachis,holotype,SING,,Wood,SAN A 4770,,,Sabah,Borneo,"Type, p.340",Type of the basionym Horsfieldia macrocoma var. rufirachis J. Sinclair. Holotype printed 'n.v.'.
+Endocomia rufirachis,isotype,K,,Wood,SAN A 4770,,,Sabah,Borneo,"Type, p.340",Type of the basionym Horsfieldia macrocoma var. rufirachis J. Sinclair. Holotype printed 'n.v.'.
+Endocomia rufirachis,isotype,L,,Wood,SAN A 4770,,,Sabah,Borneo,"Type, p.340",Type of the basionym Horsfieldia macrocoma var. rufirachis J. Sinclair. Holotype printed 'n.v.'.
+Endocomia rufirachis,isotype,SAN,,Wood,SAN A 4770,,,Sabah,Borneo,"Type, p.340",Type of the basionym Horsfieldia macrocoma var. rufirachis J. Sinclair. Holotype printed 'n.v.'.
+Endocomia virella,holotype,L,,Sadau,SAN 49546,,,Sabah,Borneo,"Type, p.342",Type of the accepted name.
+Endocomia virella,isotype,K,,Sadau,SAN 49546,,,Sabah,Borneo,"Type, p.342",Type of the accepted name.
+Endocomia virella,isotype,SAN,,Sadau,SAN 49546,,,Sabah,Borneo,"Type, p.342",Type of the accepted name.
+Gymnacranthera bancana,,U,,Teijsmann,3279,,Bangka,,Sumatra,"Type, p.345",Type of the basionym Myristica bancana Miq. No type status printed.
+Gymnacranthera contracta,holotype,K,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,BO,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,C,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,FI,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,G,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,M,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,NY,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,P,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera contracta,isotype,S,,Beccari,321,,,Sarawak,Borneo,"Type, p.347",Type of the accepted name.
+Gymnacranthera farquhariana,lectotype,K,,Wallich,Cat. 6795,,,,Singapore,"Type, p.348","Type of the basionym Myristica farquhariana Wall. ex Hook. f. & Thomson (cited 'p.p.'). Lectotype designated by Schouten, 1986."
+Gymnacranthera forbesii,lectotype,K,,Forbes,2976,,,,Sumatra,"Type, p.350","Type of the basionym Myristica forbesii King. Printed 'hololectotype K; isolectotypes BM, L'. Lectotype designated by Schouten, 1986."
+Gymnacranthera forbesii,isolectotype,BM,,Forbes,2976,,,,Sumatra,"Type, p.350","Type of the basionym Myristica forbesii King. Printed 'hololectotype K; isolectotypes BM, L'. Lectotype designated by Schouten, 1986."
+Gymnacranthera forbesii,isolectotype,L,,Forbes,2976,,,,Sumatra,"Type, p.350","Type of the basionym Myristica forbesii King. Printed 'hololectotype K; isolectotypes BM, L'. Lectotype designated by Schouten, 1986."
+Gymnacranthera ocellata,holotype,L,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Gymnacranthera ocellata,isotype,K,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Gymnacranthera ocellata,isotype,KEP,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Gymnacranthera ocellata,isotype,SAN,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Gymnacranthera ocellata,isotype,SAR,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Gymnacranthera ocellata,isotype,SING,,Saikeh,SAN 72177,,Beaufort Hill,Sabah,Borneo,"Type, p.351",Type of the accepted name.
+Horsfieldia amplomontana,holotype,L,,Clemens,30536,,,Sabah,Borneo,"Type, p.361",Type of the accepted name.
+Horsfieldia amplomontana,isotype,BM,,Clemens,30536,,,Sabah,Borneo,"Type, p.361",Type of the accepted name.
+Horsfieldia amplomontana,isotype,K,,Clemens,30536,,,Sabah,Borneo,"Type, p.361",Type of the accepted name.
+Horsfieldia androphora,holotype,L,,Nooteboom & Chai,1710,,"Kapit district, Bt. Goram",Sarawak,Borneo,"Type, p.362",Type of the accepted name.
+Horsfieldia androphora,isotype,K,,Nooteboom & Chai,1710,,"Kapit district, Bt. Goram",Sarawak,Borneo,"Type, p.362",Type of the accepted name.
+Horsfieldia androphora,isotype,SAR,,Nooteboom & Chai,1710,,"Kapit district, Bt. Goram",Sarawak,Borneo,"Type, p.362",Type of the accepted name.
+Horsfieldia borneensis,holotype,L,,Bojang,S. 14610,,,Sarawak,Borneo,"Type, p.363",Type of the accepted name. Collector printed 'Bojang'.
+Horsfieldia borneensis,isotype,K,,Bojang,S. 14610,,,Sarawak,Borneo,"Type, p.363",Type of the accepted name. Collector printed 'Bojang'.
+Horsfieldia borneensis,isotype,SAR,,Bojang,S. 14610,,,Sarawak,Borneo,"Type, p.363",Type of the accepted name. Collector printed 'Bojang'.
+Horsfieldia brachiata,lectotype,CAL,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,A,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,CGE,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,K,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,M,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,P,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,S,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia brachiata,isolectotype,U,,Griffith,4351,,Malacca,Melaka,Peninsular Malaysia,"Type, p.364","Type of the basionym Myristica brachiata King. Printed 'hololectotype CAL; isolectotypes A, CGE, K, M, P, S, U'. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca')."
+Horsfieldia crassifolia,,K,,Griffith,4350,,,,Peninsular Malaysia,"Type, p.366",Type of the basionym Myristica crassifolia Hook. f. & Thomson. No type status printed.
+Horsfieldia discolor,holotype,L,,Kostermans,7414,,,E Kalimantan,Borneo,"Type, p.367",Type of the accepted name.
+Horsfieldia discolor,isotype,BO,,Kostermans,7414,,,E Kalimantan,Borneo,"Type, p.367",Type of the accepted name.
+Horsfieldia disticha,holotype,L,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,A,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,B,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,BM,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,E,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,K,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,NY,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,SAR,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia disticha,isotype,SING,,Sinclair (& Kadim),10453,,Andulau FR,Brunei,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia endertii,holotype,L,,Endert,3996,,W Kutai,E Kalimantan,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia endertii,isotype,A,,Endert,3996,,W Kutai,E Kalimantan,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia endertii,isotype,BO,,Endert,3996,,W Kutai,E Kalimantan,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia endertii,isotype,K,,Endert,3996,,W Kutai,E Kalimantan,Borneo,"Type, p.368",Type of the accepted name.
+Horsfieldia fragillima,holotype,K,,Richards,2602,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.369",Type of the accepted name.
+Horsfieldia fragillima,isotype,A,,Richards,2602,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.369",Type of the accepted name.
+Horsfieldia fragillima,isotype,SING,,Richards,2602,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.369",Type of the accepted name.
+Horsfieldia gracilis,holotype,L,,Ilias,S. 16604,,Miri district,Sarawak,Borneo,"Type, p.371",Type of the accepted name.
+Horsfieldia gracilis,isotype,K,,Ilias,S. 16604,,Miri district,Sarawak,Borneo,"Type, p.371",Type of the accepted name.
+Horsfieldia gracilis,isotype,SAR,,Ilias,S. 16604,,Miri district,Sarawak,Borneo,"Type, p.371",Type of the accepted name.
+Horsfieldia grandis,holotype,K,,Low,s.n.,,,Sabah,Borneo,"Type, p.372",Type of the basionym Myristica grandis Hook. f..
+Horsfieldia irya,,,,Gaertner,,,a plant from Ceylon,,Sri Lanka,"Type, p.373","Type of the basionym Myristica irya Gaertn. Printed 'Type: Gaertner's drawing, plant from Ceylon'. Illustration type: no specimen or herbarium given. No type status printed."
+Horsfieldia laticostata,holotype,K,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia laticostata,isotype,A,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia laticostata,isotype,E,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia laticostata,isotype,L,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia laticostata,isotype,SAR,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia laticostata,isotype,SING,,Sinclair,10265,,"Serian district, Sg. Sabal Tapang",Sarawak,Borneo,"Type, p.374",Type of the basionym H. brachiata var. laticostata J. Sinclair.
+Horsfieldia macilenta,holotype,L,,Aban,SAN 37103,,,Sabah,Borneo,"Type, p.375",Type of the accepted name.
+Horsfieldia macilenta,isotype,SAN,,Aban,SAN 37103,,,Sabah,Borneo,"Type, p.375",Type of the accepted name.
+Horsfieldia montana,holotype,K,,Richards (Native Collector),2509,,"Belaga district, Dulit Range",Sarawak,Borneo,"Type, p.375",Type of the accepted name.
+Horsfieldia montana,isotype,SING,,Richards (Native Collector),2509,,"Belaga district, Dulit Range",Sarawak,Borneo,"Type, p.375",Type of the accepted name.
+Horsfieldia motleyi,holotype,K,,Motley,355,,Banjarmasin,Kalimantan,Borneo,"Type, p.376",Type of the accepted name.
+Horsfieldia motleyi,isotype,CGE,,Motley,355,,Banjarmasin,Kalimantan,Borneo,"Type, p.376",Type of the accepted name.
+Horsfieldia nervosa,holotype,L,,Ilias & Ashton,S. 16652,,,Sarawak,Borneo,"Type, p.377",Type of the accepted name.
+Horsfieldia nervosa,isotype,A,,Ilias & Ashton,S. 16652,,,Sarawak,Borneo,"Type, p.377",Type of the accepted name.
+Horsfieldia nervosa,isotype,K,,Ilias & Ashton,S. 16652,,,Sarawak,Borneo,"Type, p.377",Type of the accepted name.
+Horsfieldia nervosa,isotype,SAN,,Ilias & Ashton,S. 16652,,,Sarawak,Borneo,"Type, p.377",Type of the accepted name.
+Horsfieldia nervosa,isotype,SAR,,Ilias & Ashton,S. 16652,,,Sarawak,Borneo,"Type, p.377",Type of the accepted name.
+Horsfieldia obscura,holotype,L,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,A,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,BO,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,K,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,NY,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,P,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,PNH,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obscura,isotype,SING,,Kostermans,13773,,,E Kalimantan,Borneo,"Type, p.378",Type of the accepted name.
+Horsfieldia obtusa,,L,,Native Collector,BS 821,,,Sarawak,Borneo,"Type, p.379",Type of the accepted name. No type status printed.
+Horsfieldia oligocarpa,lectotype,FI,,Beccari,2066,,"Kuching district, Mt. Matang",Sarawak,Borneo,"Type, p.379","Type of the accepted name. Printed 'hololectotype FI acc. no. 7620'. Lectotype designated by de Wilde, 1986."
+Horsfieldia oligocarpa,isolectotype,K,,Beccari,2066,,"Kuching district, Mt. Matang",Sarawak,Borneo,"Type, p.379","Type of the accepted name. Printed 'hololectotype FI acc. no. 7620'. Lectotype designated by de Wilde, 1986."
+Horsfieldia oligocarpa,isolectotype,P,,Beccari,2066,,"Kuching district, Mt. Matang",Sarawak,Borneo,"Type, p.379","Type of the accepted name. Printed 'hololectotype FI acc. no. 7620'. Lectotype designated by de Wilde, 1986."
+Horsfieldia pallidicaula,holotype,L,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia pallidicaula,isotype,CANB,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia pallidicaula,isotype,G,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia pallidicaula,isotype,K,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia pallidicaula,isotype,SAR,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia pallidicaula,isotype,SING,,Jacobs,5413,,Baram district,Sarawak,Borneo,"Type, p.380",Type of the accepted name.
+Horsfieldia paucinervis,,FI,,Beccari,3279,,,Sarawak,Borneo,"Type, p.381",Type of the accepted name. No type status printed. Printed 'Beccari 3279 (female flowers)'.
+Horsfieldia penangiana,holotype,SING,,Curtis,2406,,,Penang,Peninsular Malaysia,"Type, p.382",Type of the accepted name.
+Horsfieldia penangiana,isotype,BM,,Curtis,2406,,,Penang,Peninsular Malaysia,"Type, p.382",Type of the accepted name.
+Horsfieldia penangiana,isotype,K,,Curtis,2406,,,Penang,Peninsular Malaysia,"Type, p.382",Type of the accepted name.
+Horsfieldia penangiana subsp. obtusifolia,holotype,L,,Dayang Awa & Othman,S. 47061,,,Sarawak,Borneo,"Type, p.382",Type of the accepted name.
+Horsfieldia penangiana subsp. obtusifolia,isotype,K,,Dayang Awa & Othman,S. 47061,,,Sarawak,Borneo,"Type, p.382",Type of the accepted name.
+Horsfieldia penangiana subsp. obtusifolia,isotype,SAR,,Dayang Awa & Othman,S. 47061,,,Sarawak,Borneo,"Type, p.382",Type of the accepted name.
+Horsfieldia polyspherula,lectotype,K,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,BM,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,CAL,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,CGE,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,FI,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,G,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,P,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia polyspherula,isolectotype,U,,Griffith,4354,,,,Peninsular Malaysia,"Type, p.383","Type of the basionym Myristica polyspherula Hook. f. (cited 'p.p.'). Printed 'hololectotype K; isolectotypes BM, CAL, CGE, FI, G, P, U'. Lectotype designated by J. Sinclair, 1975."
+Horsfieldia punctatifolia,holotype,SING,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,B,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,BO,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,DD,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,E,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,K,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,L,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia punctatifolia,isotype,P,,Sinclair,SFN 40211 (= Sinclair 7989),,,,Singapore,"Type, p.384",Type of the accepted name.
+Horsfieldia reticulata,holotype,FI,,Beccari,3475,,,Sarawak,Borneo,"Type, p.385",Type of the accepted name.
+Horsfieldia reticulata,isotype,K,,Beccari,3475,,,Sarawak,Borneo,"Type, p.385",Type of the accepted name.
+Horsfieldia ridleyana,holotype,CAL,,Scortechini,s.n. & 862,,,Perak,Peninsular Malaysia,"Type, p.386","Type of the basionym Myristica ridleyana King. Printed as 'Syntypes: Scortechini s.n. & 862 .. (holotype CAL; isotypes BM, K, L)'; status words follow the printed holotype/isotypes, which is inconsistent with 'Syntypes'."
+Horsfieldia ridleyana,isotype,BM,,Scortechini,s.n. & 862,,,Perak,Peninsular Malaysia,"Type, p.386","Type of the basionym Myristica ridleyana King. Printed as 'Syntypes: Scortechini s.n. & 862 .. (holotype CAL; isotypes BM, K, L)'; status words follow the printed holotype/isotypes, which is inconsistent with 'Syntypes'."
+Horsfieldia ridleyana,isotype,K,,Scortechini,s.n. & 862,,,Perak,Peninsular Malaysia,"Type, p.386","Type of the basionym Myristica ridleyana King. Printed as 'Syntypes: Scortechini s.n. & 862 .. (holotype CAL; isotypes BM, K, L)'; status words follow the printed holotype/isotypes, which is inconsistent with 'Syntypes'."
+Horsfieldia ridleyana,isotype,L,,Scortechini,s.n. & 862,,,Perak,Peninsular Malaysia,"Type, p.386","Type of the basionym Myristica ridleyana King. Printed as 'Syntypes: Scortechini s.n. & 862 .. (holotype CAL; isotypes BM, K, L)'; status words follow the printed holotype/isotypes, which is inconsistent with 'Syntypes'."
+Horsfieldia rufo-lanata,holotype,K,,Richards,1667,,,Sarawak,Borneo,"Type, p.387",Type of the accepted name.
+Horsfieldia rufo-lanata,isotype,SING,,Richards,1667,,,Sarawak,Borneo,"Type, p.387",Type of the accepted name.
+Horsfieldia sabulosa,holotype,K,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,A,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,B,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,E,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,K,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,L,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,NY,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,SAR,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sabulosa,isotype,SING,,Sinclair & Kadim,10491,,Bt. Labi,Brunei,Borneo,"Type, p.387",Type of the accepted name. K printed as both holotype and an isotype; both rows kept.
+Horsfieldia sessilifolia,holotype,L,,Turkey,S. 27808,,"Sibu district, Loba Kabang FR, Bt. Ingan",Sarawak,Borneo,"Type, p.389",Type of the accepted name.
+Horsfieldia sessilifolia,isotype,K,,Turkey,S. 27808,,"Sibu district, Loba Kabang FR, Bt. Ingan",Sarawak,Borneo,"Type, p.389",Type of the accepted name.
+Horsfieldia sessilifolia,isotype,SAR,,Turkey,S. 27808,,"Sibu district, Loba Kabang FR, Bt. Ingan",Sarawak,Borneo,"Type, p.389",Type of the accepted name.
+Horsfieldia sessilifolia,isotype,SING,,Turkey,S. 27808,,"Sibu district, Loba Kabang FR, Bt. Ingan",Sarawak,Borneo,"Type, p.389",Type of the accepted name.
+Horsfieldia splendida,holotype,L,,Othman,S. 33723,,,Sarawak,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia splendida,isotype,SAN,,Othman,S. 33723,,,Sarawak,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia splendida,isotype,SAR,,Othman,S. 33723,,,Sarawak,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia sterilis,holotype,L,,Aban,SAN 30597,,Tawau district,Sabah,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia sterilis,isotype,K,,Aban,SAN 30597,,Tawau district,Sabah,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia sterilis,isotype,SAN,,Aban,SAN 30597,,Tawau district,Sabah,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia sterilis,isotype,SING,,Aban,SAN 30597,,Tawau district,Sabah,Borneo,"Type, p.390",Type of the accepted name.
+Horsfieldia subalpina,holotype,L,,Wray,467,,G. Batu Putih,Perak,Peninsular Malaysia,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina,isotype,BM,,Wray,467,,G. Batu Putih,Perak,Peninsular Malaysia,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina,isotype,CAL,,Wray,467,,G. Batu Putih,Perak,Peninsular Malaysia,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina,isotype,K,,Wray,467,,G. Batu Putih,Perak,Peninsular Malaysia,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina subsp. kinabaluensis,holotype,L,,Clemens,33136,,,Sabah,Borneo,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina subsp. kinabaluensis,isotype,A,,Clemens,33136,,,Sabah,Borneo,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina subsp. kinabaluensis,isotype,BM,,Clemens,33136,,,Sabah,Borneo,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina subsp. kinabaluensis,isotype,K,,Clemens,33136,,,Sabah,Borneo,"Type, p.392",Type of the accepted name.
+Horsfieldia subalpina subsp. kinabaluensis,isotype,SING,,Clemens,33136,,,Sabah,Borneo,"Type, p.392",Type of the accepted name.
+Horsfieldia sucosa,lectotype,K,,King’s Collector,4647,,Gopeng,Perak,Peninsular Malaysia,"Type, p.393","Type of the basionym Myristica sucosa King. Printed 'holotype K; isotypes CAL, G, L' after 'Lectotype (W.J. de Wilde, 1985)'. Lectotype designated by W.J. de Wilde, 1985."
+Horsfieldia sucosa,isolectotype,CAL,,King’s Collector,4647,,Gopeng,Perak,Peninsular Malaysia,"Type, p.393","Type of the basionym Myristica sucosa King. Printed 'holotype K; isotypes CAL, G, L' after 'Lectotype (W.J. de Wilde, 1985)'. Lectotype designated by W.J. de Wilde, 1985."
+Horsfieldia sucosa,isolectotype,G,,King’s Collector,4647,,Gopeng,Perak,Peninsular Malaysia,"Type, p.393","Type of the basionym Myristica sucosa King. Printed 'holotype K; isotypes CAL, G, L' after 'Lectotype (W.J. de Wilde, 1985)'. Lectotype designated by W.J. de Wilde, 1985."
+Horsfieldia sucosa,isolectotype,L,,King’s Collector,4647,,Gopeng,Perak,Peninsular Malaysia,"Type, p.393","Type of the basionym Myristica sucosa King. Printed 'holotype K; isotypes CAL, G, L' after 'Lectotype (W.J. de Wilde, 1985)'. Lectotype designated by W.J. de Wilde, 1985."
+Horsfieldia sucosa subsp. bifissa,holotype,L,,Soegeng,58,,Kutai,Kalimantan,Borneo,"Type, p.393",Type of the accepted name.
+Horsfieldia sucosa subsp. bifissa,isotype,BO,,Soegeng,58,,Kutai,Kalimantan,Borneo,"Type, p.393",Type of the accepted name.
+Horsfieldia tenuifolia,holotype,SING,,Bujang,S. 13686,,,Sarawak,Borneo,"Type, p.394",Type of the basionym H. polyspherula var. tenuifolia J. Sinclair. Collector printed 'Bujang'.
+Horsfieldia tenuifolia,isotype,K,,Bujang,S. 13686,,,Sarawak,Borneo,"Type, p.394",Type of the basionym H. polyspherula var. tenuifolia J. Sinclair. Collector printed 'Bujang'.
+Horsfieldia tenuifolia,isotype,L,,Bujang,S. 13686,,,Sarawak,Borneo,"Type, p.394",Type of the basionym H. polyspherula var. tenuifolia J. Sinclair. Collector printed 'Bujang'.
+Horsfieldia tenuifolia,isotype,S,,Bujang,S. 13686,,,Sarawak,Borneo,"Type, p.394",Type of the basionym H. polyspherula var. tenuifolia J. Sinclair. Collector printed 'Bujang'.
+Horsfieldia tenuifolia,isotype,SAR,,Bujang,S. 13686,,,Sarawak,Borneo,"Type, p.394",Type of the basionym H. polyspherula var. tenuifolia J. Sinclair. Collector printed 'Bujang'.
+Horsfieldia tristis,holotype,L,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia tristis,isotype,K,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia tristis,isotype,KEP,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia tristis,isotype,MO,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia tristis,isotype,SAN,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia tristis,isotype,SAR,,Lai,S. 37470,,,Sarawak,Borneo,"Type, p.396","Type of the accepted name. Printed 'isotypes K, KEP, MO, SAN, SAR, n.v.'; unclear which isotypes are n.v."
+Horsfieldia wallichii,lectotype,K,,Griffith,s.n.,,Malacca,Melaka,Peninsular Malaysia,"Type, p.396",Type of the basionym Myristica wallichii Hook. f. & Thomson. Designator of the lectotype not printed. State Melaka follows DeWilde_2018 (printed 'Malacca').
+Horsfieldia xanthina,holotype,K,,Richards,1927,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.397",Type of the accepted name.
+Horsfieldia xanthina,isotype,A,,Richards,1927,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.397",Type of the accepted name.
+Horsfieldia xanthina,isotype,SING,,Richards,1927,,"Marudi district, Mt. Dulit",Sarawak,Borneo,"Type, p.397",Type of the accepted name.
+Knema ashtonii,holotype,K,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,A,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,BO,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,BRI,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,BRUN,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,KEP,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,L,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,SAN,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema ashtonii,isotype,SING,,"Smythies, Wood & Ashton",SAN 17386,,Temburong district,Brunei,Borneo,"Type, p.405",Type of the accepted name.
+Knema conferta,lectotype,CAL,,King’s Collector,6211,,Larut,Perak,Peninsular Malaysia,"Type, p.406","Type of the basionym Myristica conferta King. Printed 'hololectotype CAL'. Lectotype designated by W.J. de Wilde, 1979."
+Knema conferta,isolectotype,FI,,King’s Collector,6211,,Larut,Perak,Peninsular Malaysia,"Type, p.406","Type of the basionym Myristica conferta King. Printed 'hololectotype CAL'. Lectotype designated by W.J. de Wilde, 1979."
+Knema conferta,isolectotype,G,,King’s Collector,6211,,Larut,Perak,Peninsular Malaysia,"Type, p.406","Type of the basionym Myristica conferta King. Printed 'hololectotype CAL'. Lectotype designated by W.J. de Wilde, 1979."
+Knema conferta,isolectotype,K,,King’s Collector,6211,,Larut,Perak,Peninsular Malaysia,"Type, p.406","Type of the basionym Myristica conferta King. Printed 'hololectotype CAL'. Lectotype designated by W.J. de Wilde, 1979."
+Knema conferta,isolectotype,L,,King’s Collector,6211,,Larut,Perak,Peninsular Malaysia,"Type, p.406","Type of the basionym Myristica conferta King. Printed 'hololectotype CAL'. Lectotype designated by W.J. de Wilde, 1979."
+Knema curtisii,lectotype,CAL,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema curtisii,isolectotype,FI,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema curtisii,isolectotype,G,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema curtisii,isolectotype,K,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema curtisii,isolectotype,L,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema curtisii,isolectotype,SING,,Scortechini,292,,,Perak,Peninsular Malaysia,"Type, p.407",Type of the basionym Myristica curtisii King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema elmeri,holotype,UC,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,A,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,BM,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,BO,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,BR,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,C,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,G,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,K,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,L,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,M,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,NY,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,P,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,SING,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema elmeri,isotype,U,,Elmer,21527,,Tawau district,Sabah,Borneo,"Type, p.408",Type of the accepted name.
+Knema emmae,holotype,L,,Amdjah,144,,G. Muru Tagal,NE Kalimantan,Borneo,"Type, p.409",Type of the accepted name.
+Knema emmae,isotype,BO,,Amdjah,144,,G. Muru Tagal,NE Kalimantan,Borneo,"Type, p.409",Type of the accepted name.
+Knema emmae,isotype,K,,Amdjah,144,,G. Muru Tagal,NE Kalimantan,Borneo,"Type, p.409",Type of the accepted name.
+Knema emmae,isotype,SING,,Amdjah,144,,G. Muru Tagal,NE Kalimantan,Borneo,"Type, p.409",Type of the accepted name.
+Knema galeata,holotype,SAR,,Anderson (Md. Hasan),S. 4855,,Berakas FR,Brunei,Borneo,"Type, p.410",Type of the accepted name.
+Knema galeata,isotype,BRUN,,Anderson (Md. Hasan),S. 4855,,Berakas FR,Brunei,Borneo,"Type, p.410",Type of the accepted name.
+Knema galeata,isotype,KEP,,Anderson (Md. Hasan),S. 4855,,Berakas FR,Brunei,Borneo,"Type, p.410",Type of the accepted name.
+Knema galeata,isotype,SING,,Anderson (Md. Hasan),S. 4855,,Berakas FR,Brunei,Borneo,"Type, p.410",Type of the accepted name.
+Knema glauca,holotype,L,,Blume,s.n.,,,,W Java,"Type, p.410",Type of the basionym Myristica glauca Blume.
+Knema glauca,isotype,BO,,Blume,s.n.,,,,W Java,"Type, p.410",Type of the basionym Myristica glauca Blume.
+Knema glaucescens,,L,,Jack,s.n.,,Bengkulen,,Sumatra,"Type, p.411",Type of the accepted name. No type status printed.
+Knema glomerata,holotype,A,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,BM,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,BO,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,CAL,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,K,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,L,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,NY,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,NSW,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,P,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema glomerata,isotype,US,,Merrill,Spec. Blanc. 504,,"Luzon, Batangas Prov.",,the Philippines,"Type, p.412",Type of the basionym Sterculia glomerata Blanco.
+Knema hirtella,holotype,L,,Mikil,SAN 30235,,Beaufort district,Sabah,Borneo,"Type, p.413",Type of the accepted name.
+Knema hirtella,isotype,SAN,,Mikil,SAN 30235,,Beaufort district,Sabah,Borneo,"Type, p.413",Type of the accepted name.
+Knema intermedia,holotype,L,,Blume,s.n.,,,,Java,"Type, p.414",Type of the basionym Myristica intermedia Blume.
+Knema intermedia,isotype,K,,Blume,s.n.,,,,Java,"Type, p.414",Type of the basionym Myristica intermedia Blume.
+Knema kinabaluensis,holotype,K,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,B,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,E,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,L,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,M,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,SAN,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kinabaluensis,isotype,SING,,Sinclair,9224,,Mt. Kinabalu,Sabah,Borneo,"Type, p.415",Type of the accepted name.
+Knema kostermansiana,holotype,L,,James,SAN 19047,,,Sabah,Borneo,"Type, p.417",Type of the accepted name.
+Knema kostermansiana,isotype,K,,James,SAN 19047,,,Sabah,Borneo,"Type, p.417",Type of the accepted name.
+Knema kostermansiana,isotype,SAN,,James,SAN 19047,,,Sabah,Borneo,"Type, p.417",Type of the accepted name.
+Knema kostermansiana,isotype,SING,,James,SAN 19047,,,Sabah,Borneo,"Type, p.417",Type of the accepted name.
+Knema kunstleri,lectotype,CAL,,King’s Collector,4216,,,,Peninsular Malaysia,"Type, p.418",Type of the basionym Myristica kunstleri King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema kunstleri,isolectotype,BM,,King’s Collector,4216,,,,Peninsular Malaysia,"Type, p.418",Type of the basionym Myristica kunstleri King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema kunstleri,isolectotype,K,,King’s Collector,4216,,,,Peninsular Malaysia,"Type, p.418",Type of the basionym Myristica kunstleri King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema kunstleri,isolectotype,L,,King’s Collector,4216,,,,Peninsular Malaysia,"Type, p.418",Type of the basionym Myristica kunstleri King. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Knema latericia,holotype,A,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,BM,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,BRSL,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,CAL,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,E,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,G,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,K,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema latericia,isotype,L,,Elmer,12757,,Palawan,,the Philippines,"Type, p.419",Type of the accepted name.
+Knema laurina,,L,,Blume,s.n.,,,,Java,"Type, p.423",Type of the basionym Myristica laurina Blume. No type status printed.
+Knema linguiformis,holotype,K,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,A,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,B,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,BM,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,E,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,L,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,M,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,SAN,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema linguiformis,isotype,SING,,Sinclair (Kadim & Kapis),9294,,"Sepilok FR, Compt. 16",Sabah,Borneo,"Type, p.423",Type of the basionym K. curtisii var. linguiformis J. Sinclair.
+Knema longepilosa,holotype,L,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema longepilosa,isotype,A,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema longepilosa,isotype,K,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema longepilosa,isotype,SAN,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema longepilosa,isotype,SAR,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema longepilosa,isotype,SING,,Sibat,S. 22985,,"Limbang district, Mt. Murud",Sarawak,Borneo,"Type, p.425",Type of the basionym K. percoriacea f. longepilosa W.J. de Wilde.
+Knema lunduensis,holotype,K,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema lunduensis,isotype,A,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema lunduensis,isotype,E,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema lunduensis,isotype,L,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema lunduensis,isotype,SAR,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema lunduensis,isotype,SING,,Sinclair (& Kadim),10381,,"Lundu district, G. Gading",Sarawak,Borneo,"Type, p.426",Type of the basionym K. latericia var. lunduensis J. Sinclair.
+Knema luteola,holotype,L,,Endert,2822,,,central E Kalimantan,Borneo,"Type, p.426",Type of the accepted name.
+Knema membranifolia,lectotype,BRSL,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,BM,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,BO,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,G,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,K,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,L,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,P,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema membranifolia,isolectotype,SING,,Winkler,2460,,,SE Kalimantan,Borneo,"Type, p.427",Type of the accepted name. Printed 'hololectotype BRSL'. Designator of the lectotype not printed.
+Knema mogeana,holotype,L,,Mogea (& de Wilde),4446,,,C Kalimantan,Borneo,"Type, p.428",Type of the accepted name.
+Knema mogeana,isotype,BO,,Mogea (& de Wilde),4446,,,C Kalimantan,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,holotype,K,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,A,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,BM,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,BO,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,L,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,NY,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,PNH,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,SAR,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema muscosa,isotype,SING,,Clemens,22120,,"Kapit district, G. Majau, Gat, upper Rejang R.",Sarawak,Borneo,"Type, p.428",Type of the accepted name.
+Knema oblongata,holotype,PNH,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,A,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,BM,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,BO,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,BRI,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,K,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,L,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,UC,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema oblongata,isotype,US,,Ramos,1663,,Sandakan,Sabah,Borneo,"Type, p.429","Type of the accepted name. Printed 'holotype PNH, probably destroyed'."
+Knema pallens,holotype,L,,Saikeh,SAN 73312,,Keningau district,Sabah,Borneo,"Type, p.432",Type of the accepted name.
+Knema pallens,isotype,SAN,,Saikeh,SAN 73312,,Keningau district,Sabah,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,holotype,FI,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,isotype,G,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,isotype,K,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,isotype,M,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,isotype,P,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pectinata,isotype,S,,Beccari,1607,,Kuching district,Sarawak,Borneo,"Type, p.432",Type of the accepted name.
+Knema pedicellata,holotype,L,,Ilias,S. 16626,,"Miri district, G. Lambir",Sarawak,Borneo,"Type, p.434",Type of the accepted name.
+Knema pedicellata,isotype,A,,Ilias,S. 16626,,"Miri district, G. Lambir",Sarawak,Borneo,"Type, p.434",Type of the accepted name.
+Knema pedicellata,isotype,K,,Ilias,S. 16626,,"Miri district, G. Lambir",Sarawak,Borneo,"Type, p.434",Type of the accepted name.
+Knema pedicellata,isotype,SAR,,Ilias,S. 16626,,"Miri district, G. Lambir",Sarawak,Borneo,"Type, p.434",Type of the accepted name.
+Knema percoriacea,holotype,K,,Kostermans,9945,,"Loa Djanan, W Samarinda",E Kalimantan,Borneo,"Type, p.436",Type of the accepted name.
+Knema percoriacea,isotype,BO,,Kostermans,9945,,"Loa Djanan, W Samarinda",E Kalimantan,Borneo,"Type, p.436",Type of the accepted name.
+Knema percoriacea,isotype,L,,Kostermans,9945,,"Loa Djanan, W Samarinda",E Kalimantan,Borneo,"Type, p.436",Type of the accepted name.
+Knema percoriacea,isotype,SING,,Kostermans,9945,,"Loa Djanan, W Samarinda",E Kalimantan,Borneo,"Type, p.436",Type of the accepted name.
+Knema piriformis,holotype,L,,Meijer,SAN 34619,,Ranau district,Sabah,Borneo,"Type, p.437",Type of the accepted name.
+Knema piriformis,isotype,K,,Meijer,SAN 34619,,Ranau district,Sabah,Borneo,"Type, p.437",Type of the accepted name.
+Knema piriformis,isotype,SAN,,Meijer,SAN 34619,,Ranau district,Sabah,Borneo,"Type, p.437",Type of the accepted name.
+Knema psilantha,holotype,L,,Anderson,S. 14373,,Kapit district,Sarawak,Borneo,"Type, p.438",Type of the accepted name.
+Knema psilantha,isotype,K,,Anderson,S. 14373,,Kapit district,Sarawak,Borneo,"Type, p.438",Type of the accepted name.
+Knema psilantha,isotype,SAR,,Anderson,S. 14373,,Kapit district,Sarawak,Borneo,"Type, p.438",Type of the accepted name.
+Knema pubiflora,holotype,L,,Meijer,SAN 25105,,Beluran district,Sabah,Borneo,"Type, p.438",Type of the accepted name. L printed as both holotype and an isotype; both rows kept.
+Knema pubiflora,isotype,BO,,Meijer,SAN 25105,,Beluran district,Sabah,Borneo,"Type, p.438",Type of the accepted name. L printed as both holotype and an isotype; both rows kept.
+Knema pubiflora,isotype,L,,Meijer,SAN 25105,,Beluran district,Sabah,Borneo,"Type, p.438",Type of the accepted name. L printed as both holotype and an isotype; both rows kept.
+Knema pubiflora,isotype,SAN,,Meijer,SAN 25105,,Beluran district,Sabah,Borneo,"Type, p.438",Type of the accepted name. L printed as both holotype and an isotype; both rows kept.
+Knema pubiflora,isotype,SING,,Meijer,SAN 25105,,Beluran district,Sabah,Borneo,"Type, p.438",Type of the accepted name. L printed as both holotype and an isotype; both rows kept.
+Knema pulchra,,L,,Korthals,s.n.,,,,Kalimantan,"Type, p.439","Type of the basionym Myristica pulchra Miq. No type status printed. Printed 'Borneo, Kalimantan (L)'."
+Knema riangensis,holotype,L,,Veldkamp,7941,,"Upper Samba R., Bt. Raya area, estuary of Riang R.",C Kalimantan,Borneo,"Type, p.440",Type of the accepted name.
+Knema riangensis,isotype,BO,,Veldkamp,7941,,"Upper Samba R., Bt. Raya area, estuary of Riang R.",C Kalimantan,Borneo,"Type, p.440",Type of the accepted name.
+Knema rufa,holotype,FI,,Beccari,1798,,Mt. Matang,Sarawak,Borneo,"Type, p.441",Type of the accepted name.
+Knema rufa,isotype,G,,Beccari,1798,,Mt. Matang,Sarawak,Borneo,"Type, p.441",Type of the accepted name.
+Knema rufa,isotype,K,,Beccari,1798,,Mt. Matang,Sarawak,Borneo,"Type, p.441",Type of the accepted name.
+Knema rufa,isotype,P,,Beccari,1798,,Mt. Matang,Sarawak,Borneo,"Type, p.441",Type of the accepted name.
+Knema sericea,holotype,L,,Jaheri,611,,,NE Kalimantan,Borneo,"Type, p.441",Type of the accepted name.
+Knema sericea,isotype,BO,,Jaheri,611,,,NE Kalimantan,Borneo,"Type, p.441",Type of the accepted name.
+Knema sericea,isotype,SING,,Jaheri,611,,,NE Kalimantan,Borneo,"Type, p.441",Type of the accepted name.
+Knema stenophylla,,FI,,Kehding,150,,Klang,,Peninsular Malaysia,"Type, p.442",Type of the basionym Gymnacranthera stenophylla Warb. No type status printed. Printed 'in Herb. Beccari 7714; FI'.
+Knema stenophylla subsp. longipedicellata,holotype,K,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,A,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,BO,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,G,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,L,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,NY,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stenophylla subsp. longipedicellata,isotype,SAR,,Clemens,20345,,"Mukah district, G. Puai",Sarawak,Borneo,"Type, p.442",Type of the basionym K. cinerea var. patentinervia f. longipedicellata J. Sinclair.
+Knema stylosa,holotype,L,,Mikil,SAN 30179,,Beaufort district,Sabah,Borneo,"Type, p.443",Type of the basionym K. hirtella var. stylosa W.J. de Wilde.
+Knema stylosa,isotype,SAN,,Mikil,SAN 30179,,Beaufort district,Sabah,Borneo,"Type, p.443",Type of the basionym K. hirtella var. stylosa W.J. de Wilde.
+Knema subhirtella,holotype,L,,Yii et al.,S. 43132,,,Sarawak,Borneo,"Type, p.443",Type of the accepted name.
+Knema subhirtella,isotype,SAR,,Yii et al.,S. 43132,,,Sarawak,Borneo,"Type, p.443",Type of the accepted name.
+Knema tridactyla,holotype,K,,Richards,1220,,Mt. Dulit,Sarawak,Borneo,"Type, p.444",Type of the accepted name.
+Knema uliginosa,holotype,K,,Main,2098,,"Pulau Nibung, Silimban, Kapuas",W Kalimantan,Borneo,"Type, p.447",Type of the accepted name. Printed 'Main 2098 (exp. Polak)'.
+Knema uliginosa,isotype,A,,Main,2098,,"Pulau Nibung, Silimban, Kapuas",W Kalimantan,Borneo,"Type, p.447",Type of the accepted name. Printed 'Main 2098 (exp. Polak)'.
+Knema uliginosa,isotype,L,,Main,2098,,"Pulau Nibung, Silimban, Kapuas",W Kalimantan,Borneo,"Type, p.447",Type of the accepted name. Printed 'Main 2098 (exp. Polak)'.
+Knema uliginosa,isotype,SING,,Main,2098,,"Pulau Nibung, Silimban, Kapuas",W Kalimantan,Borneo,"Type, p.447",Type of the accepted name. Printed 'Main 2098 (exp. Polak)'.
+Knema viridis,holotype,L,,Yii,S. 37882,,,Sarawak,Borneo,"Type, p.447",Type of the accepted name.
+Knema viridis,isotype,SAR,,Yii,S. 37882,,,Sarawak,Borneo,"Type, p.447",Type of the accepted name.
+Knema woodii,holotype,SING,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,A,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,B,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,BM,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,E,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,K,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,L,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,M,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Knema woodii,isotype,SAN,,Sinclair & Kadim,9298,,"Sepilok FR, Compt. 15",Sabah,Borneo,"Type, p.449",Type of the accepted name.
+Myristica beccarii,holotype,FI,,Beccari,247,,,Sarawak,Borneo,"Type, p.453",Type of the accepted name.
+Myristica beccarii,isotype,G,,Beccari,247,,,Sarawak,Borneo,"Type, p.453",Type of the accepted name.
+Myristica beccarii,isotype,K,,Beccari,247,,,Sarawak,Borneo,"Type, p.453",Type of the accepted name.
+Myristica beccarii,isotype,M,,Beccari,247,,,Sarawak,Borneo,"Type, p.453",Type of the accepted name.
+Myristica beccarii,isotype,P,,Beccari,247,,,Sarawak,Borneo,"Type, p.453",Type of the accepted name.
+Myristica borneensis,lectotype,FI,,Beccari,1574,,Mt. Matang,Sarawak,Borneo,"Type, p.454",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Myristica borneensis,isolectotype,G,,Beccari,1574,,Mt. Matang,Sarawak,Borneo,"Type, p.454",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Myristica borneensis,isolectotype,K,,Beccari,1574,,Mt. Matang,Sarawak,Borneo,"Type, p.454",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Myristica borneensis,isolectotype,P,,Beccari,1574,,Mt. Matang,Sarawak,Borneo,"Type, p.454",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Myristica cinnamomea,lectotype,CAL,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica cinnamomea,isolectotype,BM,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica cinnamomea,isolectotype,FI,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica cinnamomea,isolectotype,K,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica cinnamomea,isolectotype,L,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica cinnamomea,isolectotype,P,,King’s Collector,7474,,,Perak,Peninsular Malaysia,"Type, p.456",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica corticata,holotype,L,,Krispinus,SAN 87293,,,Sabah,Borneo,"Type, p.457","Type of the accepted name. Printed 'K, KEP SAR' (comma missing); read as separate herbaria KEP and SAR."
+Myristica corticata,isotype,K,,Krispinus,SAN 87293,,,Sabah,Borneo,"Type, p.457","Type of the accepted name. Printed 'K, KEP SAR' (comma missing); read as separate herbaria KEP and SAR."
+Myristica corticata,isotype,KEP,,Krispinus,SAN 87293,,,Sabah,Borneo,"Type, p.457","Type of the accepted name. Printed 'K, KEP SAR' (comma missing); read as separate herbaria KEP and SAR."
+Myristica corticata,isotype,SAR,,Krispinus,SAN 87293,,,Sabah,Borneo,"Type, p.457","Type of the accepted name. Printed 'K, KEP SAR' (comma missing); read as separate herbaria KEP and SAR."
+Myristica corticata,isotype,SING,,Krispinus,SAN 87293,,,Sabah,Borneo,"Type, p.457","Type of the accepted name. Printed 'K, KEP SAR' (comma missing); read as separate herbaria KEP and SAR."
+Myristica depressa,holotype,L,,,S. 39108,,,Sarawak,Borneo,"Type, p.459",Type of the accepted name. No collector printed.
+Myristica depressa,isotype,K,,,S. 39108,,,Sarawak,Borneo,"Type, p.459",Type of the accepted name. No collector printed.
+Myristica depressa,isotype,SAR,,,S. 39108,,,Sarawak,Borneo,"Type, p.459",Type of the accepted name. No collector printed.
+Myristica extensa,holotype,L,,Ilias,S. 25678,,,Sarawak,Borneo,"Type, p.461",Type of the accepted name.
+Myristica extensa,isotype,SAR,,Ilias,S. 25678,,,Sarawak,Borneo,"Type, p.461",Type of the accepted name.
+Myristica fallax,,FI,,Beccari,1590,,Mt. Matang,Sarawak,Borneo,"Type, p.461",Type of the accepted name. No type status printed.
+Myristica gigantea,lectotype,CAL,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,E,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,FI,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,K,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,KEP,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,P,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica gigantea,isolectotype,SING,,King’s Collector,6050,,,Perak,Peninsular Malaysia,"Type, p.462",Type of the accepted name. Printed 'hololectotype CAL'. Designator of the lectotype not printed.
+Myristica maxima,lectotype,CAL,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,E,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,FI,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,G,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,K,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,L,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,MEL,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,SING,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica maxima,lectotype,UPS,,King’s Collector,5513,,Larut,Perak,Peninsular Malaysia,"Type, p.467",Type of the accepted name. Herbaria listed together after 'Lectotype' without separating the lectotype from duplicates; all rows given as lectotype as printed. Designator not printed.
+Myristica papyracea,holotype,SING,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica papyracea,isotype,A,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica papyracea,isotype,KEP,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica papyracea,isotype,L,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica papyracea,isotype,MEL,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica papyracea,isotype,SAN,,Wood,SAN A 4775,,"Lahad Datu district, Bt. Kretam",Sabah,Borneo,"Type, p.468",Type of the accepted name.
+Myristica simiarum subsp. calcarea,holotype,L,,Kostermans,13866,,Berau,E Kalimantan,Borneo,"Type, p.469",Type of the accepted name.
+Myristica simiarum subsp. calcarea,isotype,BO,,Kostermans,13866,,Berau,E Kalimantan,Borneo,"Type, p.469",Type of the accepted name.
+Myristica simiarum subsp. calcarea,isotype,K,,Kostermans,13866,,Berau,E Kalimantan,Borneo,"Type, p.469",Type of the accepted name.
+Myristica simiarum subsp. calcarea,isotype,SING,,Kostermans,13866,,Berau,E Kalimantan,Borneo,"Type, p.469",Type of the accepted name.
+Myristica smythiesii,holotype,SING,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,A,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,BO,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,BRIS,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,KEP,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,K,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,L,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica smythiesii,isotype,SAN,,"Ashton, Smythies & Wood",SAN 17440,,Badas FR,Brunei,Borneo,"Type, p.470",Type of the accepted name.
+Myristica villosa,lectotype,FI,,Beccari,1526,,Mt. Matang,Sarawak,Borneo,"Type, p.471",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Myristica villosa,isolectotype,K,,Beccari,1526,,Mt. Matang,Sarawak,Borneo,"Type, p.471",Type of the accepted name. Printed 'hololectotype FI'. Designator of the lectotype not printed.
+Knema latifolia,syntype,B,,Forbes,"2997, 3188",,,,Sumatra,"Type, p.421","Type of the accepted name. Printed as 'Syntypes'. Printed 'B, lost'."
+Knema latifolia,syntype,K,,Forbes,"2997, 3188",,,,Sumatra,"Type, p.421",Type of the accepted name. Printed as 'Syntypes'.
+Knema latifolia,syntype,L,,Forbes,"2997, 3188",,,,Sumatra,"Type, p.421",Type of the accepted name. Printed as 'Syntypes'.
+Knema latifolia,syntype,FI,,Beccari,1991,,,Sarawak,Borneo,"Type, p.421",Type of the accepted name. Printed as 'Syntypes'.
+Knema latifolia,syntype,K,,Beccari,1991,,,Sarawak,Borneo,"Type, p.421",Type of the accepted name. Printed as 'Syntypes'.
