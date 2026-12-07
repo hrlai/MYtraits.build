@@ -44,9 +44,8 @@ repos:
       # the style traits.build's YAML writer produces; remake.yml is generated.
       - id: prettier-yaml
         name: prettier (YAML)
-        entry: prettier --write
-        language: node
-        additional_dependencies: [prettier@3.10.1]
+        entry: npx --yes prettier@3.10.1 --write
+        language: system
         types: [yaml]
         exclude: ^(data/|config/|remake\.yml$)
       - id: check-metadata-yml
