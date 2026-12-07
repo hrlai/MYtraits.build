@@ -428,6 +428,16 @@ score_chunk <- function(cl) {
         add(num_rows("inflorescence_length", l, em = em, cq_text = x))
       }
     },
+    # flower pedicels (skill step 4, Turner_2014 question 6); fruiting
+    # pedicels and fruit stalks are not scored
+    pedicel = if (
+      so %in% c("male flowers", "female flowers", "flowers") && !hairs_chunk
+    ) {
+      l <- grab(x, "long")
+      if (!is.na(l)) {
+        add(num_rows("pedicel_length", l, em = em_flower, cq_text = x))
+      }
+    },
     bracteole = if (!hairs_chunk) {
       l <- grab(x, "long")
       if (!is.na(l)) {
