@@ -168,68 +168,68 @@ qnote <- \(n) paste0("Ashton_2011 question ", n, ".")
 # Sentence organs (the description order of the TFSS guide). The first sentence
 # of a description is the habit.
 sent_organs <- tribble(
-  ~organ           , ~re                                                                                        ,
+  ~organ           , ~re                                                                                          ,
   "indumentum"     , "^(all parts|parts|young parts|(young )?exposed( living)? parts|living parts|indumentum)\\b" ,
-  "bark"           , "^(outer |inner )?bark\\b"                                                                 ,
-  "sapwood"        , "^(sapwood|heartwood)\\b"                                                                  ,
-  "twigs"          , "^(young(est|er)? )?(twigs?|branchlets?)\\b"                                               ,
-  "stipules"       , "^stipules?\\b"                                                                            ,
-  "terminal buds"  , "^(terminal|leaf|apical) buds?\\b"                                                         ,
-  "leaves"         , "^leaves|^leaf\\b"                                                                         ,
-  "infructescence" , "^infructescences?\\b"                                                                     ,
-  "inflorescences" , "^inflorescences?\\b"                                                                      ,
-  "flower buds"    , "^(flower )?buds?\\b"                                                                      ,
-  "flowers"        , "^flowers?\\b|^hypanthium\\b"                                                              ,
-  "young fruit"    , "^(young|immature) fruits?\\b|^fruits? \\((young|immature)\\)"                             ,
-  "fruits"         , "^fruits?\\b"                                                                              ,
+  "bark"           , "^(outer |inner )?bark\\b"                                                                   ,
+  "sapwood"        , "^(sapwood|heartwood)\\b"                                                                    ,
+  "twigs"          , "^(young(est|er)? )?(twigs?|branchlets?)\\b"                                                 ,
+  "stipules"       , "^stipules?\\b"                                                                              ,
+  "terminal buds"  , "^(terminal|leaf|apical) buds?\\b"                                                           ,
+  "leaves"         , "^leaves|^leaf\\b"                                                                           ,
+  "infructescence" , "^infructescences?\\b"                                                                       ,
+  "inflorescences" , "^inflorescences?\\b"                                                                        ,
+  "flower buds"    , "^(flower )?buds?\\b"                                                                        ,
+  "flowers"        , "^flowers?\\b|^hypanthium\\b"                                                                ,
+  "young fruit"    , "^(young|immature) fruits?\\b|^fruits? \\((young|immature)\\)"                               ,
+  "fruits"         , "^fruits?\\b"                                                                                ,
   "seeds"          , "^seeds?\\b"
 )
 # Piece and chunk labels inside a sentence (first match wins)
 part_organs <- tribble(
-  ~organ                 , ~re                                                       ,
-  "inner bark"           , "^inner bark\\b"                                          ,
-  "bark"                 , "^(outer )?bark\\b"                                       ,
-  "sapwood"              , "^(sapwood|heartwood)\\b"                                 ,
+  ~organ                 , ~re                                                             ,
+  "inner bark"           , "^inner bark\\b"                                                ,
+  "bark"                 , "^(outer )?bark\\b"                                             ,
+  "sapwood"              , "^(sapwood|heartwood)\\b"                                       ,
   "stilt roots"          , "^(with |without )?(short |small |prominent )?stilt[- ]?roots?" ,
-  "buttresses"           , "^(with )?(small |steep |low |thin |stout )?buttress"     ,
-  "bole"                 , "^bole\\b"                                                ,
-  "crown"                , "^crown\\b"                                               ,
-  "trunk"                , "^trunk\\b"                                               ,
-  "twigs"                , "^(young(est|er)? |older )?twigs?\\b"                     ,
-  "terminal buds"        , "^((terminal|apical) (leaf )?|leaf )buds?\\b"            ,
-  "stipules"             , "^stipules?\\b"                                           ,
-  "lamina"               , "^(leaf )?blades?\\b"                                     ,
-  "base"                 , "^(leaf )?bases?\\b"                                      ,
-  "margin"               , "^margins?\\b"                                            ,
-  "acumen"               , "^(with an? [a-z ]*)?acumen\\b"                           ,
-  "apex"                 , "^(leaf )?(apex|apices)\\b"                               ,
-  "midrib"               , "^midribs?\\b"                                            ,
-  "intramarginal"        , "^(the )?(inner )?intramarginal veins?\\b"                ,
-  "intercostal venation" , "^(intercostal|tertiary|higher order|minor)"              ,
-  "lateral veins"        , "^(main )?(lateral|main lateral) veins?\\b|^veins?\\b"    ,
-  "venation"             , "^venation\\b"                                            ,
-  "petiole"              , "^petioles?\\b"                                           ,
-  "rachis"               , "^rachis\\b"                                              ,
-  "peduncle"             , "^peduncles?\\b"                                          ,
-  "bracts"               , "^(bracts?|bracteoles?)\\b"                               ,
-  "pedicels"             , "^pedicels?\\b"                                           ,
-  "flower buds"          , "^(flower |mature )?buds?\\b"                             ,
-  "hypanthium"           , "^hypanthium\\b"                                          ,
-  "pseudostalk"          , "^pseudostalks?\\b"                                       ,
-  "calyx lobes"          , "^(calyx lobes?|sepals?)\\b"                              ,
-  "calyx"                , "^calyx\\b"                                               ,
-  "lobes"                , "^lobes?\\b"                                              ,
-  "petals"               , "^(petals?|corolla)\\b"                                   ,
-  "stamens"              , "^stamens?\\b"                                            ,
-  "filaments"            , "^filaments?\\b"                                          ,
-  "anthers"              , "^anthers?\\b"                                            ,
-  "disk"                 , "^(disk|disc)\\b"                                         ,
-  "ovary"                , "^ovary\\b"                                               ,
-  "ovules"               , "^ovules?\\b"                                             ,
-  "styles"               , "^styles?\\b"                                             ,
-  "stigma"               , "^stigmas?\\b"                                            ,
-  "pericarp"             , "^(pericarp|flesh|mesocarp|exocarp|endocarp)\\b"          ,
-  "testa"                , "^testa\\b"                                               ,
+  "buttresses"           , "^(with )?(small |steep |low |thin |stout )?buttress"           ,
+  "bole"                 , "^bole\\b"                                                      ,
+  "crown"                , "^crown\\b"                                                     ,
+  "trunk"                , "^trunk\\b"                                                     ,
+  "twigs"                , "^(young(est|er)? |older )?twigs?\\b"                           ,
+  "terminal buds"        , "^((terminal|apical) (leaf )?|leaf )buds?\\b"                   ,
+  "stipules"             , "^stipules?\\b"                                                 ,
+  "lamina"               , "^(leaf )?blades?\\b"                                           ,
+  "base"                 , "^(leaf )?bases?\\b"                                            ,
+  "margin"               , "^margins?\\b"                                                  ,
+  "acumen"               , "^(with an? [a-z ]*)?acumen\\b"                                 ,
+  "apex"                 , "^(leaf )?(apex|apices)\\b"                                     ,
+  "midrib"               , "^midribs?\\b"                                                  ,
+  "intramarginal"        , "^(the )?(inner )?intramarginal veins?\\b"                      ,
+  "intercostal venation" , "^(intercostal|tertiary|higher order|minor)"                    ,
+  "lateral veins"        , "^(main )?(lateral|main lateral) veins?\\b|^veins?\\b"          ,
+  "venation"             , "^venation\\b"                                                  ,
+  "petiole"              , "^petioles?\\b"                                                 ,
+  "rachis"               , "^rachis\\b"                                                    ,
+  "peduncle"             , "^peduncles?\\b"                                                ,
+  "bracts"               , "^(bracts?|bracteoles?)\\b"                                     ,
+  "pedicels"             , "^pedicels?\\b"                                                 ,
+  "flower buds"          , "^(flower |mature )?buds?\\b"                                   ,
+  "hypanthium"           , "^hypanthium\\b"                                                ,
+  "pseudostalk"          , "^pseudostalks?\\b"                                             ,
+  "calyx lobes"          , "^(calyx lobes?|sepals?)\\b"                                    ,
+  "calyx"                , "^calyx\\b"                                                     ,
+  "lobes"                , "^lobes?\\b"                                                    ,
+  "petals"               , "^(petals?|corolla)\\b"                                         ,
+  "stamens"              , "^stamens?\\b"                                                  ,
+  "filaments"            , "^filaments?\\b"                                                ,
+  "anthers"              , "^anthers?\\b"                                                  ,
+  "disk"                 , "^(disk|disc)\\b"                                               ,
+  "ovary"                , "^ovary\\b"                                                     ,
+  "ovules"               , "^ovules?\\b"                                                   ,
+  "styles"               , "^styles?\\b"                                                   ,
+  "stigma"               , "^stigmas?\\b"                                                  ,
+  "pericarp"             , "^(pericarp|flesh|mesocarp|exocarp|endocarp)\\b"                ,
+  "testa"                , "^testa\\b"                                                     ,
   "cotyledons"           , "^(cotyledons?|endosperm|embryo)\\b"
 )
 match_organ <- function(x, tab) {
@@ -668,8 +668,12 @@ score_chunk <- function(cl) {
     # "bracts ... to 4 × 2 mm", "bracteoles ... c. 3 mm long"; "bracts and
     # bracteoles" together are not scored
     bracts = if (
-      so %in% c("inflorescences", "flowers", "flower buds") &&
-        !str_detect(str_to_lower(cl$organ_text), "bracts? and bracteoles?|bracteoles? and bracts?")
+      so %in%
+        c("inflorescences", "flowers", "flower buds") &&
+        !str_detect(
+          str_to_lower(cl$organ_text),
+          "bracts? and bracteoles?|bracteoles? and bracts?"
+        )
     ) {
       tr <- if (str_detect(str_to_lower(cl$organ_text), "^bracteoles?")) {
         c("flower_bracteole_length", "flower_bracteole_width")
@@ -769,7 +773,8 @@ score_chunk <- function(cl) {
       }
     },
     ovary = if (
-      so %in% c("flowers", "flower buds", "habit") ||
+      so %in%
+        c("flowers", "flower buds", "habit") ||
         cl$rank_ %in% c("family", "genus")
     ) {
       # one locule per carpel: placentation axile in the family
@@ -787,7 +792,12 @@ score_chunk <- function(cl) {
       }
       if (!str_detect(lp, "\\bor\\b") && is.na(qualifier(lp))) {
         if (str_detect(lx, "\\b(semi|half)-inferior\\b")) {
-          add(row("flower_ovary_position", "semi-inferior", "half_inferior", raw = x))
+          add(row(
+            "flower_ovary_position",
+            "semi-inferior",
+            "half_inferior",
+            raw = x
+          ))
         } else if (str_detect(lx, "(?<!-)\\binferior\\b")) {
           add(row("flower_ovary_position", "inferior", "inferior", raw = x))
         }
@@ -819,7 +829,8 @@ score_chunk <- function(cl) {
     },
     # "style c. 12 mm long", "style to 15 mm"; not how far it is exserted
     styles = if (
-      so %in% c("flowers", "flower buds") &&
+      so %in%
+        c("flowers", "flower buds") &&
         !str_detect(lx, "exsert|extend|longer|shorter|than")
     ) {
       add(size_rows(x, "flower_style_length", bare = TRUE))
@@ -885,7 +896,9 @@ score_chunk <- function(cl) {
 # with an indumentum stay unmapped.
 whole_plant_glabrous <- function(sentence) {
   ls <- str_to_lower(sentence)
-  if (!str_detect(ls, "^(all )?parts (entirely |wholly )?glabrous( throughout)?$")) {
+  if (
+    !str_detect(ls, "^(all )?parts (entirely |wholly )?glabrous( throughout)?$")
+  ) {
     return(NULL)
   }
   bind_rows(
@@ -993,7 +1006,11 @@ intramarginal <- function(piece) {
 # ("calyx lobes 4"); one row per paragraph.
 merism_rows <- function(cl) {
   pieces <- cl |>
-    filter(sent_organ %in% c("flowers", "flower buds") | rank_ %in% c("family", "genus")) |>
+    filter(
+      sent_organ %in%
+        c("flowers", "flower buds") |
+        rank_ %in% c("family", "genus")
+    ) |>
     distinct(sentence, piece, piece_text, piece_organ)
   try_re <- list(
     merous = list(
@@ -1001,7 +1018,9 @@ merism_rows <- function(cl) {
       note = NA_character_
     ),
     petals = list(
-      re = paste0("^petals ([1-9]\\d*(?:–\\d+)?)(?![\\d.–]|\\s?(mm|cm|×|-|or\\b|\\())"),
+      re = paste0(
+        "^petals ([1-9]\\d*(?:–\\d+)?)(?![\\d.–]|\\s?(mm|cm|×|-|or\\b|\\())"
+      ),
       note = "Petals counted."
     ),
     calyx = list(
@@ -1021,7 +1040,10 @@ merism_rows <- function(cl) {
     for (i in seq_len(nrow(pieces))) {
       lp <- str_to_lower(pieces$piece_text[i])
       # an "N-lobed" chunk counts the calyx only in a calyx or hypanthium piece
-      if (k == "calyx" && !str_detect(lp, "^(flowers?; )?(calyx|hypanthium|sepals)")) {
+      if (
+        k == "calyx" &&
+          !str_detect(lp, "^(flowers?; )?(calyx|hypanthium|sepals)")
+      ) {
         next
       }
       ch <- flora_split_pieces(lp, ",")
@@ -1033,7 +1055,12 @@ merism_rows <- function(cl) {
           if (is.na(v)) {
             next
           }
-          r <- count_rows("flower_perianth_merism", c, v, notes = try_re[[k]]$note)
+          r <- count_rows(
+            "flower_perianth_merism",
+            c,
+            v,
+            notes = try_re[[k]]$note
+          )
           if (!is.null(r)) {
             r$sentence <- pieces$sentence[i]
             r$piece <- pieces$piece[i]
@@ -1110,7 +1137,10 @@ parse_description <- function(p, score = TRUE, why = NA_character_) {
             "petals",
             "bracts"
           ) &&
-          str_detect(cl$text[i], "^[a-z-]+( to [a-z-]+)? (c\\. |to )?\\(?\\d")) &&
+          str_detect(
+            cl$text[i],
+            "^[a-z-]+( to [a-z-]+)? (c\\. |to )?\\(?\\d"
+          )) &&
         !str_detect(str_to_lower(cl$text[i]), "^((up )?to |c\\. ?)?[\\d(]")
     ) {
       r <- r |> filter(unit %notin% c("mm", "cm", "m"))
@@ -1120,7 +1150,9 @@ parse_description <- function(p, score = TRUE, why = NA_character_) {
   cl$hair_done <- FALSE
   if (score) {
     # the whole plant glabrous
-    for (i in cl$id[cl$sent_organ %in% "indumentum" & cl$chunk == 1 & cl$piece == 1]) {
+    for (i in cl$id[
+      cl$sent_organ %in% "indumentum" & cl$chunk == 1 & cl$piece == 1
+    ]) {
       g <- whole_plant_glabrous(cl$sent_text[i])
       if (!is.null(g)) {
         cl$rows[[i]] <- bind_rows(cl$rows[[i]], g)
@@ -1297,14 +1329,19 @@ parse_description <- function(p, score = TRUE, why = NA_character_) {
             character_of(text) == "size" ~ "twig diameter; candidate trait",
           organ == "acumen" &
             character_of(text) == "size" ~ "acumen length; candidate trait",
-          organ == "pseudostalk" ~ "pseudostalk of the flower bud; candidate trait",
+          organ ==
+            "pseudostalk" ~ "pseudostalk of the flower bud; candidate trait",
           organ == "hypanthium" ~ "hypanthium; candidate trait",
           organ == "stamens" &
-            str_detect(str_to_lower(text), "exsert") ~ "stamen exsertion; candidate trait",
+            str_detect(
+              str_to_lower(text),
+              "exsert"
+            ) ~ "stamen exsertion; candidate trait",
           organ == "buttresses" ~ "buttress size or presence with alternatives",
           organ == "lateral veins" &
             str_detect(text, "pairs") ~ "lateral vein pairs; candidate trait",
-          character_of(text) == "glands" ~ "leaf pits or gland dots; candidate trait",
+          character_of(text) ==
+            "glands" ~ "leaf pits or gland dots; candidate trait",
           TRUE ~ ""
         )
       ),
@@ -1366,9 +1403,9 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 # image-checked; ovary "imperfectly 1–2-locular"); "c. 12 mm diameter" for an
 # 8 m tree (S. fossiramulosum p. 209; cm?).
 misprints <- tribble(
-  ~block                     , ~trait                         , ~organ  , ~character , ~detail                                                                                    ,
-  "Osbornia"                 , "seeds_per_fruit"              , "seeds" , "count"    , "'Seeds 12' may be a misprint for 1--2; not scored (Ashton_2011 question 6)"               ,
-  "Syzygium fossiramulosum"  , "plant_diameter_breast_height" , "habit" , "size"     , "'c. 12 mm diameter' for an 8 m tree may be a misprint for cm; not scored (Ashton_2011 question 6)"
+  ~block                    , ~trait                         , ~organ  , ~character , ~detail                                                                                             ,
+  "Osbornia"                , "seeds_per_fruit"              , "seeds" , "count"    , "'Seeds 12' may be a misprint for 1--2; not scored (Ashton_2011 question 6)"                        ,
+  "Syzygium fossiramulosum" , "plant_diameter_breast_height" , "habit" , "size"     , "'c. 12 mm diameter' for an 8 m tree may be a misprint for cm; not scored (Ashton_2011 question 6)"
 )
 for (k in seq_len(nrow(misprints))) {
   hit <- own$block == misprints$block[k] & own$trait %in% misprints$trait[k]
