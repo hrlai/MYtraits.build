@@ -349,6 +349,12 @@ invent an unprinted character.
 - Keys to subspecies, varieties or other infraspecific ranks remain keys and
   are not trait evidence. Their labels establish parentage only.
 
+- A **forma** heading ("forma sarawakensis W.J. de Wilde", in a "Key to
+  forms") is a formal infraspecific rank: segment it with its own header
+  (`taxon_rank = forma`, name as printed "Knema percoriacea forma
+  sarawakensis"; alignment writes "f."), score it like a variety and let it
+  inherit from the species. It is not an informal form merged into the
+  species with a `form` context (provisional, DeWilde_2000 question 2).
 ### Vouchers and figures
 
 - Type details follow `Type:` and can include collector, number or `s.n.`,
