@@ -64,3 +64,9 @@ $SUDO mkdir -p /opt/quarto
 $SUDO tar -xzf /tmp/quarto.tar.gz -C /opt/quarto --strip-components=1
 $SUDO ln -sf /opt/quarto/bin/quarto /usr/local/bin/quarto
 rm -f /tmp/quarto.tar.gz
+
+# Node and npx, for the prettier-yaml pre-commit hook (language: system).
+# GitHub runners ship Node; other cloud images may not.
+if ! command -v npx > /dev/null; then
+  $SUDO apt-get install -y -qq nodejs npm
+fi
