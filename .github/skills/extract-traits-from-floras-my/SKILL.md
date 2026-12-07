@@ -576,31 +576,31 @@ had 60 species-level headings, and contained infraspecific headings.
   Count accepted blocks against the images before parsing; check keys, citations
   and figure labels for false matches as in the general checklist.
 - TFSS treats non-tree taxa only as annotations in a key, some with a short
-  description: 77 Ficus species and varieties (climbers, epiphytes,
-  stranglers) in the key to Ficus species, and the climber genera Trophis
-  and Maclura in the key to genera (Kochummen_2000). Match species headings
-  by their number ("12. Ficus chaii ...") so these stay inside the key
-  block, cancel `var.` headings that fall inside a key to species, and list
-  the annotated taxa in `taxon_flags.csv`. Only their habit is scored, by
-  hand in `raw/manual_rows.csv` (standing rule "Habit is scored for every
-  taxon"; answers Kochummen_2000 question 2). The same holds for whole
-  genera: Annonaceae prints full genus descriptions of its eight climbing
-  genera (about 68 species) only inside the key to genera (habit scored at
-  genus rank), and a species outside the region inside a key to species
-  (not scored; Turner_2014 question 3). Skip the key with a `key` heading
-  so these annotations are never segmented as genus blocks. A key-only
-  genus or species can also be missed entirely (Adema_1996 Cardiospermum
-  and Dodonaea had no flag): list every name after a dot leader in the
-  keys and check each is in `taxon_flags.csv`. Annotations in a key to
-  varieties or subspecies under a species description are a separate case,
-  treated three ways so far: unmapped (Kochummen_1995, Kochummen_2000),
-  scored at variety rank (Jones_1995) and inherited (Ashton_2004);
-  Kochummen_2000 question 3 asks for one rule. Ng_2002 and Mabberley_2007
-  follow Jones_1995: couplet lines dropped, the description after each
-  variety or subspecies name scored at that rank, silent traits inherited
-  from the species (provisional, Ng_2002 question 1, Mabberley_2007
-  question 4). The unlabelled distribution and ecology lines of these taxa
-  get a label in `post_blocks` (`dist_start`, `eco_start` in the segmenters).
+  description: 77 Ficus species and varieties (climbers, epiphytes, stranglers)
+  in the key to Ficus species, and the climber genera Trophis and Maclura in the
+  key to genera (Kochummen_2000). Match species headings by their number ("12.
+  Ficus chaii ...") so these stay inside the key block, cancel `var.` headings
+  that fall inside a key to species, and list the annotated taxa in
+  `taxon_flags.csv`. Only their habit is scored, by hand in
+  `raw/manual_rows.csv` (standing rule "Habit is scored for every taxon";
+  answers Kochummen_2000 question 2). The same holds for whole genera:
+  Annonaceae prints full genus descriptions of its eight climbing genera (about
+  68 species) only inside the key to genera (habit scored at genus rank), and a
+  species outside the region inside a key to species (not scored; Turner_2014
+  question 3). Skip the key with a `key` heading so these annotations are never
+  segmented as genus blocks. A key-only genus or species can also be missed
+  entirely (Adema_1996 Cardiospermum and Dodonaea had no flag): list every name
+  after a dot leader in the keys and check each is in `taxon_flags.csv`.
+  Annotations in a key to varieties or subspecies under a species description
+  are a separate case, treated three ways so far: unmapped (Kochummen_1995,
+  Kochummen_2000), scored at variety rank (Jones_1995) and inherited
+  (Ashton_2004); Kochummen_2000 question 3 asks for one rule. The rule,
+  confirmed by three families (Ng_2002 question 1, Mabberley_2007 question 4,
+  Chai_2002 *Isonandra lanceolata* p. 220), follows Jones_1995: couplet lines
+  dropped, the description after each variety or subspecies name scored at that
+  rank, silent traits inherited from the species. The unlabelled distribution
+  and ecology lines of these taxa get a label in `post_blocks` (`dist_start`,
+  `eco_start` in the segmenters).
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
@@ -777,11 +777,14 @@ Bespoke checklist (decisions that changed per family):
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
   corolla (or corolla tube) length -> `flower_length` with
   `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30; `corolla tube` when only the tube is measured). Provisional
-  (DeKok_2023 question 4): the lobes of a gamopetalous corolla measured apart
-  from its tube ("tube c. 4 mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm")
-  -> lobe length as `flower_petal_length` with `entity_measured = corolla lobe`
-  (`<sex> flower corolla lobe`), as calyx lobes are sepals; `actinomorphic` ->
+  (user, 2026-10-30; `corolla tube` when only the tube is measured). The
+  lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
+  mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm") -> lobe length as
+  `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it
+  replaced `flower_petal_length` here, DeKok_2023 question 4), with
+  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`). Lobe width
+  has no corolla-lobe trait: `flower_petal_width` with the same
+  `entity_measured` (provisional, Chai_2002 question 3); `actinomorphic` ->
   `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
   when placentation is axile or not stated. A 1-locular ovary with parietal
   placentation has several fused carpels: count stigma lobes, placentas or fruit
@@ -1029,8 +1032,12 @@ Bespoke checklist (decisions that changed per family):
   the wording in `questions:`. Self-pollination and cleistogamy go to
   `breeding_system` (`autogamy`, `cleistogamy`).
 - **Excluded and incompletely known species** are not scored; list them in
-  `taxon_flags.csv`. Cultivated and not-native taxa are scored (standing
-  rule) and listed there too.
+  `taxon_flags.csv`. This holds for a fully described species printed without a
+  name ("*Pouteria* sp. 1", Chai_2002 question 5): its label matches no name in
+  the taxonomic reference, so its values could only sit at genus rank, and no
+  other dataset can share it. Its description stays as unmapped rows, so it can
+  be scored if the species is named. Cultivated and not-native taxa are scored
+  (standing rule) and listed there too.
 - **Named hybrids** (provisional, Cheek_2012 question 1). A "Named Hybrids"
   section after the species gets its own segmenter status (a `section`
   header with `status`, like "Excluded Species"). Hybrid descriptions that

@@ -10,7 +10,8 @@
 #   inst/notes/upstream_traits/decisions.csv   hand-edited, one row per
 #     organ + character: decision (existing / propose / ignore), tier for
 #     proposals (easy / medium / hard), template_trait, proposed_name,
-#     proposed_type, status (draft / sent / accepted / rejected), sent_date
+#     proposed_type, status (draft / sent / accepted / rejected), sent_date,
+#     high_priority (yes / blank)
 #   config/traits.yml in austraits.build (develop branch), to spot proposals
 #     that now exist upstream; falls back to the local config/traits.yml.
 #
@@ -167,6 +168,9 @@ stopifnot(
   ]),
   "status must be draft, sent, accepted or rejected" = all(
     decisions$status %in% c(NA, "draft", "sent", "accepted", "rejected")
+  ),
+  "high_priority must be yes or blank" = all(
+    decisions$high_priority %in% c(NA, "yes")
   )
 )
 bad_template <- setdiff(na.omit(decisions$template_trait), local_traits)
@@ -278,6 +282,7 @@ requests <- proposals |>
     notes = paste(na.omit(notes), collapse = " "),
     status = first(status),
     sent_date = first(na.omit(sent_date)),
+    high_priority = any(high_priority %in% "yes"),
     .groups = "drop"
   ) |>
   mutate(
@@ -306,7 +311,8 @@ requests |>
     datasets,
     notes,
     status,
-    sent_date
+    sent_date,
+    high_priority
   ) |>
   write_csv(file.path(dir_out, "requests.csv"), na = "")
 
@@ -325,6 +331,8 @@ simple <- requests |> filter(priority == "2 new, simple")
 later <- requests |> filter(priority == "3 later")
 asked <- bind_rows(clones, simple)
 quick_wins <- clones |> slice_max(n_taxa, n = 5, with_ties = FALSE)
+# Requests we want first, whatever their taxon count (high_priority = yes).
+priority_asks <- asked |> filter(high_priority)
 # Once a request has been sent, flag what the next email adds.
 any_sent <- any(proposals$status %in% "sent")
 ```
@@ -358,10 +366,11 @@ print_md <- function(d, body, empty = "None.") {
 
 code <- function(x) if_else(is.na(x) | x == "", "", paste0("`", x, "`"))
 
-trait_cell <- function(name, status) {
+trait_cell <- function(name, status, high_priority) {
   paste0(
     code(name),
-    if_else(any_sent & status %in% c(NA, "draft"), " **new**", "")
+    if_else(any_sent & status %in% c(NA, "draft"), " **new**", ""),
+    if_else(high_priority, " **priority**", "")
   )
 }
 ```
@@ -395,6 +404,8 @@ tibble(
   cat(sep = "\n")
 ```
 
+`r if (nrow(priority_asks) > 0) paste0("**Priority requests** (please consider these first, whatever their taxon count; marked **priority** below): ", paste0(code(priority_asks$proposed_name), collapse = ", "), ".")`
+
 `r if (nrow(quick_wins) > 0) paste0("**Quick wins** (clones with most taxa): ", paste0(code(quick_wins$proposed_name), " (", quick_wins$n_taxa, ")", collapse = ", "), ".")`
 
 *Taxa* counts taxon descriptions that state the character; a taxon described in two floras counts twice. *Families* counts plant families. Counts come from `r length(files)` flora datasets.`r if (any_sent) " **new** marks traits added since our last request."`
@@ -419,7 +430,7 @@ clones |>
       paste0(code(template_trait), "<br>", template_type),
       ""
     ),
-    `New trait` = trait_cell(proposed_name, status),
+    `New trait` = trait_cell(proposed_name, status, high_priority),
     Taxa = n_taxa,
     Families = n_families,
     `Example (dataset, printed page)` = example
@@ -435,7 +446,7 @@ clones |>
 #| output: asis
 simple |>
   transmute(
-    `New trait` = trait_cell(proposed_name, status),
+    `New trait` = trait_cell(proposed_name, status, high_priority),
     `Suggested type` = proposed_type,
     Taxa = n_taxa,
     Families = n_families,

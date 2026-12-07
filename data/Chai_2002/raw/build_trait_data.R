@@ -26,8 +26,9 @@
 #   flower_perianth_merism counts the corolla lobes (Mabberley_2007 question 3).
 # - Corolla length -> flower_length (entity_measured = corolla), corolla tube
 #   length -> flower_length (corolla tube) only when the whole corolla is not
-#   measured, corolla lobe size -> flower_petal_length / _width (corolla lobe;
-#   DeKok_2023 question 4). A corolla measured "in bud" is not scored.
+#   measured, corolla lobe length -> flower_corolla_lobe_length and width ->
+#   flower_petal_width (corolla lobe; DeKok_2023 question 4, Chai_2002
+#   question 3). A corolla measured "in bud" is not scored.
 # - Ovary locules are counted as carpels, except in Diploknema and Sarcosperma,
 #   whose genus descriptions give central, apical or basal placentation.
 # - Fruit stalk, persistent sepals and style, seed scar, cotyledons and
@@ -690,7 +691,7 @@ score_chunk <- function(cl) {
         add(qn(
           size_rows(
             x,
-            "flower_petal_length",
+            "flower_corolla_lobe_length",
             "flower_petal_width",
             em = "corolla lobe"
           ),

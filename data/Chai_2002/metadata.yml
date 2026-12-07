@@ -276,9 +276,9 @@ traits:
     replicates: .na
     methods: |
       Family description 'radially symmetrical'; copied down.
-  - var_in: flower_petal_length
+  - var_in: flower_corolla_lobe_length
     unit_in: unit
-    trait_name: flower_petal_length
+    trait_name: flower_corolla_lobe_length
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1327,3 +1327,15 @@ questions:
     does not say whether the first dimension is the height; in several
     species it is the smaller one. Confirm length x width, or decide that
     only sizes stated as "across" or "diameter" are kept.
+  question7: |
+    Terms with no level. Four common Sapotaceae terms match no level of
+    their trait and stay unmapped: seeds "obovoid" (seed_shape; 14 rows,
+    e.g. Diploknema sebifera p. 215), seeds "laterally compressed"
+    (seed_shape; 29 rows, family p. 203 and Chrysophyllum p. 210), leaf base
+    "decurrent" (leaf_base_shape; 20 rows, e.g. Aulandra longifolia p. 208)
+    and bark "scaly" (bark_texture; Madhuca glabrescens p. 241). The shared
+    dictionary keeps them as blank-level rows, so they block the general
+    rows. Decide for each whether a close level fits (obovoid as ovoid,
+    laterally compressed as ovoid_flattened or ellipsoid_flattened, decurrent
+    as attenuate, scaly as flaky), or whether they stay unmapped until a
+    level is added.

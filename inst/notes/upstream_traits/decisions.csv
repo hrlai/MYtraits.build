@@ -1,126 +1,128 @@
-organ,character,decision,tier,template_trait,proposed_name,proposed_type,status,sent_date,notes
-lateral veins,venation,ignore,,,,,,,"Venation pattern, spacing and relief; pair counts are now under count. Not worth requesting yet."
-lateral veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,Pairs of secondary veins.
-leaf lateral veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,
-leaf lateral veins,venation,ignore,,,,,,,Same as lateral veins | venation.
-veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,
-sapwood,colour,propose,easy,bark_colour,sapwood_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.
-inner bark,colour,propose,easy,bark_colour,bark_inner_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.
-petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,
-ovary,indumentum,propose,easy,fruit_surface_hairs,flower_ovary_hairs,categorical (glabrous / hairy),draft,,
-sepals,indumentum,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,
-style,indumentum,propose,easy,fruit_surface_hairs,flower_style_hairs,categorical (glabrous / hairy),draft,,
-filaments,indumentum,propose,easy,fruit_surface_hairs,flower_filament_hairs,categorical (glabrous / hairy),draft,,
-petiole,indumentum,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,Includes the rachis of compound leaves.
-rachis,indumentum,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,
-inflorescences,indumentum,propose,easy,stem_hairs,inflorescence_hairs,categorical (glabrous / hairy),draft,,
-stipules,indumentum,propose,easy,stem_hairs,stipule_hairs,categorical (glabrous / hairy),draft,,
-stipules,size,propose,easy,petiole_length,stipule_length,numeric (mm),draft,,Width often given too.
-petiolules,size,propose,easy,petiole_length,petiolule_length,numeric (mm),draft,,
-leaf acumen,size,propose,easy,petiole_length,leaf_acumen_length,numeric (mm),draft,,Length of the drip tip.
-staminodes,count,propose,easy,flower_fertile_stamens_count,flower_staminodes_count,numeric ({count}),draft,,
-petals,count,propose,easy,flower_perianth_parts_count,flower_petal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.
-domatia,presence,propose,easy,,leaf_domatia,categorical (absent / present),draft,,
-leaves,texture,propose,medium,,leaf_texture,categorical,draft,,"Needs levels, e.g. membranous / chartaceous / coriaceous."
-leaflets,texture,propose,medium,,leaf_texture,categorical,draft,,
-lamina,texture,propose,medium,,leaf_texture,categorical,draft,,
-fruits,shape,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.
-fruits wall,texture,propose,medium,,fruit_wall_texture,categorical,draft,,"Needs levels, e.g. coriaceous / woody."
-fruit wall,texture,propose,medium,,fruit_wall_texture,categorical,draft,,
-midrib,surface,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,Raised / flat / sunken above.
-midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,
-inflorescence,arrangement,propose,medium,,inflorescence_position,categorical,draft,,"Axillary / terminal / cauliflorous."
-stipules,persistence,propose,medium,,stipule_persistence,categorical,draft,,Caducous / persistent.
-bracts,persistence,propose,medium,,bract_persistence,categorical,draft,,Caducous / persistent.
-intercostal venation,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,"Needs a vocabulary, e.g. scalariform / reticulate."
-intercostal veins,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,
-mesocarp,texture,propose,hard,,fruit_mesocarp_texture,categorical,draft,,
-endocarp,texture,propose,hard,,fruit_endocarp_texture,categorical,draft,,
-twigs,indumentum,existing,,stem_hairs,,,,,Skill already maps stem_hairs; check why these rows stayed unmapped.
-fruits,indumentum,existing,,fruit_surface_hairs,,,,,
-leaflets,indumentum,existing,,leaf_hairs_adult_leaves,,,,,
-leaves,indumentum,existing,,leaf_hairs_adult_leaves,,,,,
-leaves,count,existing,,leaflet_count,,,,,"Example is leaflet pairs: ""3--4 pairs of leaflets""."
-lamina parts,shape,existing,,leaf_apex_shape,,,,,Also leaf_base_shape.
-petals,size,existing,,flower_petal_length,,,,,
-leaves,colour,existing,,leaf_surface_colour,,,,,
-stems,size,existing,,stem_diameter,,,,,Trunk diameter may fit plant_diameter_breast_height.
-seeds,count,existing,,seeds_per_fruit,,,,,Some counts are per carpel.
-fruit stalk,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,
-male flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.
-female flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.
-cupules,size,ignore,,,,,,,Fagaceae only.
-cupules,indumentum,ignore,,,,,,,Fagaceae only.
-cupules wall,texture,ignore,,,,,,,Fagaceae only.
-cupules,count,ignore,,,,,,,Fagaceae only.
-fruits scar,size,ignore,,,,,,,Fagaceae only.
-edge,count,ignore,,,,,,,Fagaceae cupule scales.
-syncarps,size,ignore,,,,,,,Annonaceae and Pandanaceae only.
-receptacle,indumentum,ignore,,,,,,,Too family-specific.
-disc,indumentum,ignore,,,,,,,Too fine-grained.
-pistillode,size,ignore,,,,,,,Too fine-grained.
-lateral veins,size,ignore,,,,,,,Vein spacing; rarely given.
-fruits,count,ignore,,,,,,,"Wording is lobes per fruit, not fruit count."
-leaf pleats,armature,ignore,,,,,,,Pandanaceae only.
-fruit calyx,size,propose,easy,fruit_length,fruit_wing_length,numeric (cm),draft,,"Dipterocarp fruit wings (enlarged calyx lobes); main dispersal character (Ashton_2004 q1, #171)."
-fruit calyx,count,propose,easy,flower_perianth_parts_count,fruit_wing_count,numeric ({count}),draft,,Number of wing-like calyx lobes (#171).
-buttresses,size,propose,easy,plant_height,buttress_height,numeric (m),draft,,Buttress height (#171).
-buttress,size,propose,easy,plant_height,buttress_height,numeric (m),draft,,
-resin,colour,propose,medium,,exudate_colour,categorical,draft,,Dammar or resin colour (#171).
-exudate,colour,propose,medium,,exudate_colour,categorical,draft,,
-aril,colour,propose,medium,flower_colour,aril_colour,categorical,draft,,Aril colour (DeWilde_2018 q6; #177).
-arillode,colour,propose,medium,flower_colour,aril_colour,categorical,draft,,
-male flower anther locules,count,propose,easy,flower_fertile_stamens_count,flower_anther_locule_count,numeric ({count}),draft,,Myristicaceae anther locules (DeWilde_2018 q3; #177).
-fruit,shape,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.
-monocarps,count,propose,easy,seeds_per_fruit,fruit_monocarp_count,numeric ({count}),draft,,Monocarps per apocarpous fruit (Turner_2014 q1; #183).
-monocarp stipe,size,propose,easy,pedicel_length,fruit_monocarp_stipe_length,numeric (mm),draft,,Stipe of each monocarp (Turner_2014 q1; #183).
-petiole,size,propose,easy,petiole_length,petiole_thickness,numeric (mm),draft,,"Unmapped petiole sizes are mostly thickness (Turner_2014, 115 taxa; #183); check for lengths missed."
-leaflet glands,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,Leguminosae (Hou_2000; #188).
-leaflets,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,
-leaflet,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,
-valves,texture,propose,medium,,fruit_valve_texture,categorical,draft,,Pod valve texture; twisting during dehiscence (Hou_2000; #188).
-fruits,armature,propose,medium,,fruit_spines,categorical (absent / present),draft,,Sindora pods (Hou_2000; #188).
-twigs,size,propose,easy,branch_terminal_twig_length,branch_terminal_twig_diameter,numeric (mm),draft,,"Twig diameter, often near the apex. stem_diameter is at the plant base."
-fruiting pedicels,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,The skill keeps fruiting pedicels apart from flower pedicels (Turner_2014).
-pedicels,indumentum,propose,easy,stem_hairs,pedicel_hairs,categorical (glabrous / hairy),draft,,
-bracts,indumentum,propose,easy,fruit_surface_hairs,flower_bract_hairs,categorical (glabrous / hairy),draft,,Includes bracteoles.
-calyx,indumentum,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,
-outer petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,
-inner petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,
-sepals,count,propose,easy,flower_perianth_parts_count,flower_sepal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.
-leaf intercostal venation,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,
-leaf blade,texture,propose,medium,,leaf_texture,categorical,draft,,
-leaf midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,
-bracteoles,persistence,propose,medium,,bract_persistence,categorical,draft,,
-pedicels,size,existing,,pedicel_length,,,,,Flower pedicels; check why these stayed unmapped.
-male flower pedicel,size,existing,,pedicel_length,,,,,Sex-specific; check how to record.
-peduncle,size,existing,,inflorescence_peduncle_length,,,,,
-bracts,size,existing,,flower_bract_length,,,,,
-bracteoles,size,existing,,flower_bract_length,,,,,Check entity_measured.
-inflorescences,size,existing,,inflorescence_length,,,,,Some rows are shapes; check.
-inflorescences,count,existing,,flowers_per_inflorescence,,,,,Some rows count branches.
-fruits,size,existing,,fruit_width,,,,,Example is a diameter; lengths go to fruit_length.
-nuts,size,existing,,fruit_width,,,,,The dipterocarp nut is the fruit (Ashton_2004).
-bark,colour,existing,,bark_colour,,,,,
-petals,colour,existing,,flower_colour,,,,,
-stamens,count,existing,,flower_fertile_stamens_count,,,,,Some are whorl counts (flower_androecium_structural_whorls_count).
-leaf blade,indumentum,existing,,leaf_hairs_adult_leaves,,,,,
-midrib,indumentum,existing,,leaf_hairs_adult_leaves,,,,,Hairs on the midrib only; decide whether they count as leaf hairs.
-twigs,colour,ignore,,,,,,,Mostly dried-specimen colour; revisit with a dried-colour context (Turner_2014 question 2).
-petiole,colour,ignore,,,,,,,Mostly dried-specimen colour.
-monocarps,colour,ignore,,,,,,,Mostly dried-specimen colour.
-indumentum,indumentum,ignore,,,,,,,Hair type with no organ.
-flowers,indumentum,ignore,,,,,,,Organ too vague; organ-specific hair traits are requested instead.
-leaves,venation,ignore,,,,,,,Vein relief and visibility; see leaf_midrib_upper_surface and leaf_tertiary_venation_pattern.
-leaf blade,venation,ignore,,,,,,,Same as leaves | venation.
-female inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.
-male inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.
-branchlets,count,ignore,,,,,,,Example counts flowers per branch; one dataset.
-fruit calyx,indumentum,ignore,,,,,,,Dipterocarp wing hairs; one family.
-syconia,size,ignore,,,,,,,Ficus only; as syncarps.
-flowers apex,indumentum,ignore,,,,,,,Too fine-grained.
-male flower bud,shape,ignore,,,,,,,Too fine-grained.
-male flower lobes,size,ignore,,,,,,,Myristicaceae perianth lobe thickness.
-male flower androphore,size,ignore,,,,,,,Myristicaceae only.
-dots,glands,ignore,,,,,,,Too family-specific.
-connective,indumentum,ignore,,,,,,,Too fine-grained.
+organ,character,decision,tier,template_trait,proposed_name,proposed_type,status,sent_date,notes,high_priority
+lateral veins,venation,ignore,,,,,,,"Venation pattern, spacing and relief; pair counts are now under count. Not worth requesting yet.",
+lateral veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,Pairs of secondary veins.,
+leaf lateral veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,,
+leaf lateral veins,venation,ignore,,,,,,,Same as lateral veins | venation.,
+veins,count,propose,easy,leaflet_count,leaf_lateral_vein_pairs_count,numeric ({count}),draft,,,
+sapwood,colour,propose,easy,bark_colour,sapwood_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.,
+inner bark,colour,propose,easy,bark_colour,bark_inner_colour,categorical,draft,,Slash colour of tree floras; levels as bark_colour.,
+petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,
+ovary,indumentum,propose,easy,fruit_surface_hairs,flower_ovary_hairs,categorical (glabrous / hairy),draft,,,
+sepals,indumentum,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,,
+style,indumentum,propose,easy,fruit_surface_hairs,flower_style_hairs,categorical (glabrous / hairy),draft,,,
+filaments,indumentum,propose,easy,fruit_surface_hairs,flower_filament_hairs,categorical (glabrous / hairy),draft,,,
+petiole,indumentum,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,Includes the rachis of compound leaves.,
+rachis,indumentum,propose,easy,stem_hairs,petiole_hairs,categorical (glabrous / hairy),draft,,,
+inflorescences,indumentum,propose,easy,stem_hairs,inflorescence_hairs,categorical (glabrous / hairy),draft,,,
+stipules,indumentum,propose,easy,stem_hairs,stipule_hairs,categorical (glabrous / hairy),draft,,,
+stipules,size,propose,easy,petiole_length,stipule_length,numeric (mm),draft,,Width often given too.,
+petiolules,size,propose,easy,petiole_length,petiolule_length,numeric (mm),draft,,,
+leaf acumen,size,propose,easy,petiole_length,leaf_acumen_length,numeric (mm),draft,,Length of the drip tip.,
+staminodes,count,propose,easy,flower_fertile_stamens_count,flower_staminodes_count,numeric ({count}),draft,,,
+petals,count,propose,easy,flower_perianth_parts_count,flower_petal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.,
+domatia,presence,propose,easy,,leaf_domatia,categorical (absent / present),draft,,,
+leaves,texture,propose,medium,,leaf_texture,categorical,draft,,"Needs levels, e.g. membranous / chartaceous / coriaceous.",
+leaflets,texture,propose,medium,,leaf_texture,categorical,draft,,,
+lamina,texture,propose,medium,,leaf_texture,categorical,draft,,,
+fruits,shape,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.,
+fruits wall,texture,propose,medium,,fruit_wall_texture,categorical,draft,,"Needs levels, e.g. coriaceous / woody.",
+fruit wall,texture,propose,medium,,fruit_wall_texture,categorical,draft,,,
+midrib,surface,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,Raised / flat / sunken above.,
+midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,,
+inflorescence,arrangement,propose,medium,,inflorescence_position,categorical,draft,,"Axillary / terminal / cauliflorous.",
+stipules,persistence,propose,medium,,stipule_persistence,categorical,draft,,Caducous / persistent.,
+bracts,persistence,propose,medium,,bract_persistence,categorical,draft,,Caducous / persistent.,
+intercostal venation,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,"Needs a vocabulary, e.g. scalariform / reticulate.",
+intercostal veins,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,,
+mesocarp,texture,propose,hard,,fruit_mesocarp_texture,categorical,draft,,,
+endocarp,texture,propose,hard,,fruit_endocarp_texture,categorical,draft,,,
+twigs,indumentum,existing,,stem_hairs,,,,,Skill already maps stem_hairs; check why these rows stayed unmapped.,
+fruits,indumentum,existing,,fruit_surface_hairs,,,,,,
+leaflets,indumentum,existing,,leaf_hairs_adult_leaves,,,,,,
+leaves,indumentum,existing,,leaf_hairs_adult_leaves,,,,,,
+leaves,count,existing,,leaflet_count,,,,,"Example is leaflet pairs: ""3--4 pairs of leaflets"".",
+lamina parts,shape,existing,,leaf_apex_shape,,,,,Also leaf_base_shape.,
+petals,size,existing,,flower_petal_length,,,,,,
+leaves,colour,existing,,leaf_surface_colour,,,,,,
+stems,size,existing,,stem_diameter,,,,,Trunk diameter may fit plant_diameter_breast_height.,
+seeds,count,existing,,seeds_per_fruit,,,,,Some counts are per carpel.,
+fruit stalk,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,,
+male flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,
+female flowers,count,existing,,flowers_per_inflorescence,,,,,Sex-specific; check how to record.,
+cupules,size,ignore,,,,,,,Fagaceae only.,
+cupules,indumentum,ignore,,,,,,,Fagaceae only.,
+cupules wall,texture,ignore,,,,,,,Fagaceae only.,
+cupules,count,ignore,,,,,,,Fagaceae only.,
+fruits scar,size,ignore,,,,,,,Fagaceae only.,
+edge,count,ignore,,,,,,,Fagaceae cupule scales.,
+syncarps,size,ignore,,,,,,,Annonaceae and Pandanaceae only.,
+receptacle,indumentum,ignore,,,,,,,Too family-specific.,
+disc,indumentum,ignore,,,,,,,Too fine-grained.,
+pistillode,size,ignore,,,,,,,Too fine-grained.,
+lateral veins,size,ignore,,,,,,,Vein spacing; rarely given.,
+fruits,count,ignore,,,,,,,"Wording is lobes per fruit, not fruit count.",
+leaf pleats,armature,ignore,,,,,,,Pandanaceae only.,
+fruit calyx,size,propose,easy,fruit_length,fruit_wing_length,numeric (cm),draft,,"Dipterocarp fruit wings (enlarged calyx lobes); main dispersal character (Ashton_2004 q1, #171).",
+fruit calyx,count,propose,easy,flower_perianth_parts_count,fruit_wing_count,numeric ({count}),draft,,Number of wing-like calyx lobes (#171).,
+buttresses,size,propose,easy,plant_height,buttress_height,numeric (m),draft,,Buttress height (#171).,
+buttress,size,propose,easy,plant_height,buttress_height,numeric (m),draft,,,
+resin,colour,propose,medium,,exudate_colour,categorical,draft,,Dammar or resin colour (#171).,
+exudate,colour,propose,medium,,exudate_colour,categorical,draft,,,
+latex,colour,propose,easy,bark_colour,latex_colour,categorical,draft,,"Priority request (user, 2026-12-07). Latex is the defining character of Sapotaceae (Chai_2002) and common in Moraceae (Kochummen_2000) and Aglaia (Meliaceae, Mabberley_2007): white, creamy or yellowish. Levels as bark_colour.",yes
+latex,description,propose,easy,,latex_presence,categorical (latex_absent / latex_present),draft,,"Priority request (user, 2026-12-07), with latex_colour. Presence or absence of latex in bark, leaves or fruit. Shows 0 taxa because this wording is pooled as free text (organ latex, character description): Sapotaceae 'Latex present' (Chai_2002, p. 203), Parartocarpus 'latex abundant' (Kochummen_2000), Diospyros 'without latex' (DeKok_2023).",yes
+aril,colour,propose,medium,flower_colour,aril_colour,categorical,draft,,Aril colour (DeWilde_2018 q6; #177).,
+arillode,colour,propose,medium,flower_colour,aril_colour,categorical,draft,,,
+male flower anther locules,count,propose,easy,flower_fertile_stamens_count,flower_anther_locule_count,numeric ({count}),draft,,Myristicaceae anther locules (DeWilde_2018 q3; #177).,
+fruit,shape,propose,medium,seed_shape,fruit_shape,categorical,draft,,Needs a level set.,
+monocarps,count,propose,easy,seeds_per_fruit,fruit_monocarp_count,numeric ({count}),draft,,Monocarps per apocarpous fruit (Turner_2014 q1; #183).,
+monocarp stipe,size,propose,easy,pedicel_length,fruit_monocarp_stipe_length,numeric (mm),draft,,Stipe of each monocarp (Turner_2014 q1; #183).,
+petiole,size,propose,easy,petiole_length,petiole_thickness,numeric (mm),draft,,"Unmapped petiole sizes are mostly thickness (Turner_2014, 115 taxa; #183); check for lengths missed.",
+leaflet glands,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,Leguminosae (Hou_2000; #188).,
+leaflets,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,,
+leaflet,glands,propose,medium,,leaflet_glands,categorical (absent / present),draft,,,
+valves,texture,propose,medium,,fruit_valve_texture,categorical,draft,,Pod valve texture; twisting during dehiscence (Hou_2000; #188).,
+fruits,armature,propose,medium,,fruit_spines,categorical (absent / present),draft,,Sindora pods (Hou_2000; #188).,
+twigs,size,propose,easy,branch_terminal_twig_length,branch_terminal_twig_diameter,numeric (mm),draft,,"Twig diameter, often near the apex. stem_diameter is at the plant base.",
+fruiting pedicels,size,propose,easy,pedicel_length,fruit_pedicel_length,numeric (mm),draft,,The skill keeps fruiting pedicels apart from flower pedicels (Turner_2014).,
+pedicels,indumentum,propose,easy,stem_hairs,pedicel_hairs,categorical (glabrous / hairy),draft,,,
+bracts,indumentum,propose,easy,fruit_surface_hairs,flower_bract_hairs,categorical (glabrous / hairy),draft,,Includes bracteoles.,
+calyx,indumentum,propose,easy,fruit_surface_hairs,flower_sepal_hairs,categorical (glabrous / hairy),draft,,,
+outer petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,
+inner petals,indumentum,propose,easy,fruit_surface_hairs,flower_petal_hairs,categorical (glabrous / hairy),draft,,,
+sepals,count,propose,easy,flower_perianth_parts_count,flower_sepal_count,numeric ({count}),draft,,flower_perianth_parts_count counts all perianth parts together.,
+leaf intercostal venation,venation,propose,hard,,leaf_tertiary_venation_pattern,categorical,draft,,,
+leaf blade,texture,propose,medium,,leaf_texture,categorical,draft,,,
+leaf midrib,venation,propose,medium,,leaf_midrib_upper_surface,categorical,draft,,,
+bracteoles,persistence,propose,medium,,bract_persistence,categorical,draft,,,
+pedicels,size,existing,,pedicel_length,,,,,Flower pedicels; check why these stayed unmapped.,
+male flower pedicel,size,existing,,pedicel_length,,,,,Sex-specific; check how to record.,
+peduncle,size,existing,,inflorescence_peduncle_length,,,,,,
+bracts,size,existing,,flower_bract_length,,,,,,
+bracteoles,size,existing,,flower_bract_length,,,,,Check entity_measured.,
+inflorescences,size,existing,,inflorescence_length,,,,,Some rows are shapes; check.,
+inflorescences,count,existing,,flowers_per_inflorescence,,,,,Some rows count branches.,
+fruits,size,existing,,fruit_width,,,,,Example is a diameter; lengths go to fruit_length.,
+nuts,size,existing,,fruit_width,,,,,The dipterocarp nut is the fruit (Ashton_2004).,
+bark,colour,existing,,bark_colour,,,,,,
+petals,colour,existing,,flower_colour,,,,,,
+stamens,count,existing,,flower_fertile_stamens_count,,,,,Some are whorl counts (flower_androecium_structural_whorls_count).,
+leaf blade,indumentum,existing,,leaf_hairs_adult_leaves,,,,,,
+midrib,indumentum,existing,,leaf_hairs_adult_leaves,,,,,Hairs on the midrib only; decide whether they count as leaf hairs.,
+twigs,colour,ignore,,,,,,,Mostly dried-specimen colour; revisit with a dried-colour context (Turner_2014 question 2).,
+petiole,colour,ignore,,,,,,,Mostly dried-specimen colour.,
+monocarps,colour,ignore,,,,,,,Mostly dried-specimen colour.,
+indumentum,indumentum,ignore,,,,,,,Hair type with no organ.,
+flowers,indumentum,ignore,,,,,,,Organ too vague; organ-specific hair traits are requested instead.,
+leaves,venation,ignore,,,,,,,Vein relief and visibility; see leaf_midrib_upper_surface and leaf_tertiary_venation_pattern.,
+leaf blade,venation,ignore,,,,,,,Same as leaves | venation.,
+female inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.,
+male inflorescences,count,ignore,,,,,,,Branching order of the inflorescence.,
+branchlets,count,ignore,,,,,,,Example counts flowers per branch; one dataset.,
+fruit calyx,indumentum,ignore,,,,,,,Dipterocarp wing hairs; one family.,
+syconia,size,ignore,,,,,,,Ficus only; as syncarps.,
+flowers apex,indumentum,ignore,,,,,,,Too fine-grained.,
+male flower bud,shape,ignore,,,,,,,Too fine-grained.,
+male flower lobes,size,ignore,,,,,,,Myristicaceae perianth lobe thickness.,
+male flower androphore,size,ignore,,,,,,,Myristicaceae only.,
+dots,glands,ignore,,,,,,,Too family-specific.,
+connective,indumentum,ignore,,,,,,,Too fine-grained.,
