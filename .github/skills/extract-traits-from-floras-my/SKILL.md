@@ -349,13 +349,13 @@ invent an unprinted character.
   with a species name.
 - Keys to subspecies, varieties or other infraspecific ranks remain keys and
   are not trait evidence. Their labels establish parentage only.
-
 - A **forma** heading ("forma sarawakensis W.J. de Wilde", in a "Key to
   forms") is a formal infraspecific rank: segment it with its own header
   (`taxon_rank = forma`, name as printed "Knema percoriacea forma
   sarawakensis"; alignment writes "f."), score it like a variety and let it
   inherit from the species. It is not an informal form merged into the
   species with a `form` context (provisional, DeWilde_2000 question 2).
+
 ### Vouchers and figures
 
 - Type details follow `Type:` and can include collector, number or `s.n.`,
@@ -889,8 +889,8 @@ Bespoke checklist (decisions that changed per family):
   and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
   `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
   `leaf_stipule_presence = stipule_absent` and a described stipule ->
-  `stipule_present` (alternatives such as "present or absent" not scored); sepal
-  whorls described apart ("outer sepals ..., inner sepals ...") ->
+  `stipule_present` (alternatives such as "present or absent" not scored);
+  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
   `inner sepals`, as the petal whorls of Turner_2014.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
