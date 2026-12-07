@@ -130,11 +130,7 @@ grab_len <- function(x) {
 grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
-hair_re <- paste0(
-  "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsut|pilose|",
-  "villous|sericeous|velutinous|woolly|puberul|setose|strigose|lanate|",
-  "indumentum|scurfy|felty|velvety"
-)
+hair_re <- flora_hair_re
 # chunks that only qualify the hairs of the clause before ("powdery",
 # "dense, rusty brown", "easily rubbed off")
 hair_adj_re <- paste0(
@@ -145,10 +141,7 @@ hair_adj_re <- paste0(
   "off|rusty|brown|brownish|grey|greyish|pale|whitish|white|yellowish|",
   "reddish|golden|red|dark|light|buff|fulvous)[ -]?)+$"
 )
-age_re <- paste0(
-  "glabrescent|when young|young|initially|at first|becoming|soon|",
-  "when mature|with age|later|older|shed"
-)
+age_re <- flora_age_re
 # colour markings and tinges are not the ground colour (standing rule)
 marking_re <- "tinge|tinged|suffused|flushed|patch|spot|blotch|stripe|wart|variegat|marks|dots"
 # comparisons with another taxon or flower sex are not scored
@@ -156,82 +149,10 @@ compare_re <- "\\b(than in|as in|like (that|those) of|similar to|differs|unlike)
 
 # ---- organs ---------------------------------------------------------------------
 
-# Sentence organs (the description order of the FPM guide)
-sent_organs <- tribble(
-  ~organ            , ~re                                                                                                                              ,
-  "habit"           , "^((small|medium|medium-sized|big|large|slender|usually a|or|to|and) )*(trees?|treelets?|shrubs?)\\b|^(dioecious|monoecious)\\b" ,
-  "bark"            , "^bark"                                                                                                                          ,
-  "twigs"           , "^(young |older )?twigs?"                                                                                                        ,
-  "leaves"          , "^leaves|^leaf\\b(?! buds?)"                                                                                                     ,
-  "inflorescences"  , "^(male |female )?inflorescences?"                                                                                               ,
-  "infructescences" , "^infructescences?"                                                                                                              ,
-  "male flowers"    , "^male (flowers?|buds?)\\b"                                                                                                      ,
-  "female flowers"  , "^female (flowers?|buds?)\\b"                                                                                                    ,
-  "flowers"         , "^flowers?\\b"                                                                                                                   ,
-  "fruits"          , "^fruits?\\b"                                                                                                                    ,
-  "seeds"           , "^seeds?\\b"
-)
-# Piece and chunk labels inside a sentence
-part_organs <- tribble(
-  ~organ                  , ~re                                                                                                                                                          ,
-  "bole"                  , "^bole\\b"                                                                                                                                                   ,
-  "buttresses"            , "^((often|sometimes|occasionally|occasional|mostly) )?((with|without|with or without) )?((a few|few) )?((small|short|low|weak|thick|plank|steep) )*buttress" ,
-  "stilt roots"           , "^((often|sometimes|occasionally|mostly) )?((with|without|with or without) )?((a few|few) )?((small|short|low|weak) )*stilt[ -]roots"                        ,
-  "crown"                 , "^crown\\b"                                                                                                                                                  ,
-  "sapwood"               , "^sapwood"                                                                                                                                                   ,
-  "bark"                  , "^(outer )?bark"                                                                                                                                             ,
-  "lenticels"             , "^lenticels?\\b"                                                                                                                                             ,
-  "petiole"               , "^petioles?\\b"                                                                                                                                              ,
-  "lamina"                , "^lamina\\b"                                                                                                                                                 ,
-  "upper surface"         , "^upper (leaf )?surface\\b"                                                                                                                                  ,
-  "lower surface"         , "^lower (leaf )?surface\\b"                                                                                                                                  ,
-  "base"                  , "^bases?\\b"                                                                                                                                                 ,
-  "margin"                , "^margins?\\b"                                                                                                                                               ,
-  "apex"                  , "^(apex|apices)\\b"                                                                                                                                          ,
-  "midrib"                , "^midribs?\\b"                                                                                                                                               ,
-  "lateral veins"         , "^lateral (leaf )?veins?\\b"                                                                                                                                 ,
-  "interarching veins"    , "^interarching veins\\b"                                                                                                                                     ,
-  "intercostal veins"     , "^(intercostal|secondary|tertiary) (venation|veins)|^venation\\b|^reticulation\\b|^veins\\b"                                                                 ,
-  "dots"                  , "^dots\\b"                                                                                                                                                   ,
-  "leaf bud"              , "^leaf buds?\\b"                                                                                                                                             ,
-  "male inflorescences"   , "^(in )?male inflorescences?\\b|^in male\\b"                                                                                                                 ,
-  "female inflorescences" , "^(in )?female inflorescences?\\b|^in female\\b"                                                                                                             ,
-  "peduncle"              , "^peduncles?\\b"                                                                                                                                             ,
-  "short shoot"           , "^short shoots?\\b"                                                                                                                                          ,
-  "basal cataphylls"      , "^basal cataphylls?\\b"                                                                                                                                      ,
-  "bracts"                , "^bracts?\\b"                                                                                                                                                ,
-  "bracteole"             , "^bracteoles?\\b"                                                                                                                                            ,
-  "pedicel"               , "^pedicels?\\b"                                                                                                                                              ,
-  "bud"                   , "^(male |female )?buds?\\b"                                                                                                                                  ,
-  "perianth"              , "^perianths?\\b"                                                                                                                                             ,
-  "lobes"                 , "^lobes\\b"                                                                                                                                                  ,
-  "tube"                  , "^tube\\b"                                                                                                                                                   ,
-  "androecium"            , "^androecium\\b"                                                                                                                                             ,
-  "staminal disc"         , "^staminal disc\\b"                                                                                                                                          ,
-  "synandrium"            , "^synandrium\\b"                                                                                                                                             ,
-  "androphore"            , "^androphore\\b"                                                                                                                                             ,
-  "anther locules"        , "^(anther )?locules\\b"                                                                                                                                      ,
-  "anthers"               , "^anthers?\\b"                                                                                                                                               ,
-  "column"                , "^(central )?column\\b"                                                                                                                                      ,
-  "connective"            , "^connectives?\\b"                                                                                                                                           ,
-  "disc"                  , "^disc\\b"                                                                                                                                                   ,
-  "ovary"                 , "^ovar(y|ies)\\b"                                                                                                                                            ,
-  "style"                 , "^styles?\\b"                                                                                                                                                ,
-  "stigma"                , "^stigmas?\\b"                                                                                                                                               ,
-  "ovule"                 , "^ovules?\\b"                                                                                                                                                ,
-  "pericarp"              , "^pericarps?\\b"                                                                                                                                             ,
-  "aril"                  , "^arils?\\b"                                                                                                                                                 ,
-  "stalk"                 , "^stalks?\\b"                                                                                                                                                ,
-  "testa"                 , "^testa\\b"                                                                                                                                                  ,
-  "endosperm"             , "^endosperm\\b"                                                                                                                                              ,
-  "embryo"                , "^embryo\\b"                                                                                                                                                 ,
-  "cotyledons"            , "^cotyledons?\\b"
-)
-match_organ <- function(x, tab) {
-  x <- str_to_lower(str_remove(x, "^(and|or|but|the) "))
-  hit <- which(str_detect(x, tab$re))
-  if (length(hit)) tab$organ[hit[1]] else NA_character_
-}
+# Organ labels: flora_parse.R (flora_sent_organs, flora_part_organs)
+sent_organs <- flora_sent_organs
+part_organs <- flora_part_organs
+match_organ <- flora_match_organ
 
 split_clauses <- function(text) {
   sents <- flora_split_sentences(text)
@@ -339,8 +260,6 @@ cat_rows <- function(trait, x, em = NA_character_) {
   }
   flora_cat_rows(trait, x, dict, em)
 }
-# length, width and diameter of one organ ("bud ..., 1.5--1.6 mm long,
-# 1.3--1.4 mm wide"; "Male buds 1--1.5 mm diameter")
 size_rows <- function(
   len_trait,
   wid_trait,
@@ -348,33 +267,7 @@ size_rows <- function(
   em = NA_character_,
   notes = NA_character_
 ) {
-  out <- list()
-  if (!is.null(grab_dims(x))) {
-    return(dim_rows(c(len_trait, wid_trait), x, em = em))
-  }
-  l <- grab(x, "long")
-  if (!is.na(l) && !is.na(len_trait)) {
-    out[[1]] <- num_rows(len_trait, l, em = em, notes = notes, cq_text = x)
-  }
-  w <- grab(x, "(wide|broad)")
-  if (!is.na(w) && !is.na(wid_trait)) {
-    out[[2]] <- num_rows(wid_trait, w, em = em, notes = notes, cq_text = x)
-  }
-  d <- grab(x, "(in )?diam(eter|\\.)?")
-  if (!is.na(d) && !is.na(wid_trait)) {
-    dn <- paste(
-      c(notes[!is.na(notes)], "Diameter scored as width (skill step 4)."),
-      collapse = " "
-    )
-    out[[3]] <- num_rows(
-      wid_trait,
-      str_remove(d, "\\s?(in )?diam.*"),
-      em = em,
-      notes = dn,
-      cq_text = x
-    )
-  }
-  bind_rows(out)
+  flora_size_rows(len_trait, wid_trait, x, rng, em = em, notes = notes)
 }
 
 # ---- scorers --------------------------------------------------------------------
@@ -787,68 +680,7 @@ score_chunk <- function(cl) {
   out |> mutate(trait_value_raw = x)
 }
 
-# Leaf indumentum is stated per surface ("upper surface ..., glabrous, lower
-# surface early glabrescent"): hairy when a surface is hairy, glabrous when
-# both are; nothing when a surface is glabrescent or only young leaves are
-# described. Chunks of the lamina and surface pieces are read in order.
-leaf_hairs <- function(cl_leaf) {
-  ch <- cl_leaf |>
-    filter(
-      organ %in% c("lamina", "upper surface", "lower surface", "apex", "base")
-    )
-  if (!nrow(ch)) {
-    return(NULL)
-  }
-  surf <- rep(NA_character_, nrow(ch))
-  cur <- NA_character_
-  for (i in seq_len(nrow(ch))) {
-    lx <- str_to_lower(ch$text[i])
-    if (str_detect(lx, "^upper surface|\\babove\\b")) {
-      cur <- "upper"
-    }
-    if (str_detect(lx, "^lower surface|\\bbeneath\\b|\\bbelow\\b")) {
-      cur <- "lower"
-    }
-    if (str_detect(lx, "both surfaces")) {
-      cur <- "both"
-    }
-    surf[i] <- cur
-  }
-  lx <- str_to_lower(ch$text)
-  h <- str_detect(lx, paste0("glabr|", hair_re)) & !is.na(surf)
-  if (!any(h)) {
-    return(NULL)
-  }
-  hx <- lx[h]
-  hs <- surf[h]
-  # hair scars, hair bases and glabrescence are not a state of the adult surface
-  if (
-    any(str_detect(
-      hx,
-      paste0(age_re, "|scar|bases|except|\\bor\\b|sometimes|hedged")
-    )) ||
-      any(str_detect(hx, flora_qual_re)) ||
-      any(hedged(hx))
-  ) {
-    return(NULL)
-  }
-  hairy <- str_detect(hx, hair_re) &
-    !str_detect(hx, "^(upper surface |lower surface )?glabrous\\b")
-  raw <- paste(ch$text[h], collapse = ", ")
-  if (any(hairy)) {
-    return(list(
-      row = row("leaf_hairs_adult_leaves", "hairy", raw = raw),
-      ids = ch$id[h]
-    ))
-  }
-  if (any(hs == "both") || all(c("upper", "lower") %in% hs)) {
-    return(list(
-      row = row("leaf_hairs_adult_leaves", "glabrous", raw = raw),
-      ids = ch$id[h]
-    ))
-  }
-  NULL
-}
+leaf_hairs <- flora_leaf_hairs
 
 character_of <- function(x) {
   lx <- str_to_lower(flora_strip_specimens(x))
