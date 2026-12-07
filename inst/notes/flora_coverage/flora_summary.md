@@ -1,7 +1,7 @@
 # MYtraits coverage for taxonomists and botanists
 
 
-Generated 2026-12-07 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit 2a13652). Do not edit by hand.
+Generated 2026-12-07 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit eac1945). Do not edit by hand.
 
 MYtraits compiles plant trait data for Malaysia from two kinds of source. **Flora** data are characters transcribed from family treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak) and taxon descriptions, so each value describes a species from herbarium specimens. **Field-measured** data come from studies that measured plants in plots, gardens or nurseries. Taxon names are aligned with taxonAlign to the World Checklist of Vascular Plants (WCVP), restricted to taxa with GBIF records in Malaysia, Brunei and Singapore; a taxon is one aligned name, which may be a species, an infraspecific taxon, or a genus or family placeholder (`Genus sp. [...]`).
 
@@ -117,3 +117,35 @@ The 10 traits with the most field-measured taxa:
 | `leaf_dry_mass`           |        352 |          0 |        2 |
 | `leaf_Ca_per_dry_mass`    |        297 |          0 |        3 |
 | `leaf_K_per_dry_mass`     |        297 |          0 |        3 |
+
+## Flora treatments ranked by expected overlap gain
+
+The **expected gain** of a treatment is the number of field-measured taxa (species rank or below) that have no flora data, are in the treatment’s family, and come from a field dataset in the treatment’s region. Flora of Peninsular Malaysia (FPM) treatments count Peninsular field datasets; Tree Flora of Sabah and Sarawak (TFSS) treatments count Sabah and Sarawak field datasets. Treatments with older family concepts (TFSS Sterculiaceae, Ulmaceae and Leguminosae-Caesalpinioideae, FPM Apocynaceae subfamilies) are matched by genus. TFSS Malvaceae, in the narrow sense, is not matched.
+
+Treatments not yet extracted, with an expected gain of 3 or more:
+
+| Treatment                 | Pages | Text layer   | Expected gain | Gain per 100 pp |
+|:--------------------------|------:|:-------------|--------------:|----------------:|
+| TFSS Lecythidaceae (2002) |    36 | born_digital |             5 |            13.9 |
+| FPM Meliaceae (2013)      |   244 | born_digital |             4 |             1.6 |
+| TFSS Celastraceae (1995)  |    55 | born_digital |             3 |             5.5 |
+| TFSS Thymelaeaceae (2004) |    61 | born_digital |             3 |             4.9 |
+| TFSS Apocynaceae (2004)   |    71 | born_digital |             3 |             4.2 |
+| TFSS Polygalaceae (2007)  |    88 | born_digital |             3 |             3.4 |
+| TFSS Lamiaceae (2011)     |    98 | born_digital |             3 |             3.1 |
+
+- **Calibration:** in the treatments already extracted, 261 of 273 field taxa matched by family and region (96%) have flora data.
+- **289** field-measured taxa with no flora data fall in no FPM or TFSS treatment.
+
+Expected and actual gain of each wave ranked in advance. Both count field taxa with no flora data from datasets outside the wave. *Expected* counts those matched to the treatment by family and region. *Actual* counts those that now have flora data from the dataset, in any region. Datasets in one wave can share taxa.
+
+| Wave | Dataset        | Treatment                 | Expected | Actual |
+|-----:|:---------------|:--------------------------|---------:|-------:|
+|    4 | Ng_2002        | TFSS Ebenaceae (2002)     |       13 |     21 |
+|    4 | DeKok_2023     | FPM Ebenaceae (2023)      |       17 |     24 |
+|    4 | Mabberley_2007 | TFSS Meliaceae (2007)     |       29 |     34 |
+|    4 | Kochummen_1996 | TFSS Anacardiaceae (1996) |       11 |     14 |
+|    4 | Wilkie_2011    | TFSS Sterculiaceae (2011) |        7 |      8 |
+|    4 | Chai_2002      | TFSS Sapotaceae (2002)    |        9 |     12 |
+|    4 | DeWilde_2000   | TFSS Myristicaceae (2000) |        7 |      8 |
+|    4 | Ashton_2011    | TFSS Myrtaceae (2011)     |       24 |     29 |
