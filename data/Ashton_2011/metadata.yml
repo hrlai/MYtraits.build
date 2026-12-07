@@ -1,0 +1,1614 @@
+source:
+  dataset:
+    key: Ashton_2011
+    bibtype: InBook
+    year: 2011
+    author: P. S. Ashton
+    title: Myrtaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 7
+    editor: E. Soepadmo and L. G. Saw and R. C. K. Chung and R. Kiew
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 87--330
+    isbn: 978-967-5221-44-6
+    doi: 10.26525/TFSS7002
+contributors:
+  data_collectors:
+    - last_name: Ashton
+      given_name: P. S.
+      ORCID: .na
+      affiliation:
+        Arnold Arboretum, Harvard University Herbaria, Cambridge,
+        Massachusetts, U.S.A. and Royal Botanic Gardens, Kew, U.K.
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2011'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  description: |
+    Morphological traits of the tree Myrtaceae s.l. of Sabah and Sarawak
+    (14 genera, 197 named species, 37 subspecies and varieties), extracted
+    from the family treatment in the Tree Flora of Sabah and Sarawak. 170
+    of the species are Syzygium. The exotic genera Psidium and Eucalyptus
+    are described only in the key to tribes and genera; only their habit
+    is included.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/TFSS/Myrtaceae.pdf, PDF pages
+    8--250, printed 87--330; PDF 252--256 are colour plates) is
+    born-digital. Rows come from its text layer (flora_read_pdf_lines());
+    no routine image check was made. flora_layer_flags() flagged the
+    figure pages (low text: an image and its caption), the front matter
+    and the plates, which are not treatment text, and bad glyphs: the
+    layer prints the multiplication sign as U+0001 (446 times) or, in
+    italic sizes, as U+0003, which the keys also use for a half ('2 1/2x
+    as long'); U+0002 is a three-quarters sign and U+0004 an o-umlaut in
+    collector names. Page images of PDF 18, 28, 31, 34, 55 and 82 were
+    checked for these characters and for 'Seeds 12' (p. 110).
+    flora_read_pdf_lines() reads U+0001 and spaced U+0003 between numbers
+    as the sign. The volume has no printed page 125 (the text runs on from
+    p. 124 to p. 126). raw/segment_source.R segments the text; keys, the
+    couplets of the keys to subspecies and varieties, running heads, Table
+    1 and figure captions are dropped. raw/build_trait_data.R splits each
+    family, genus, species, subspecies and variety description into
+    sentences, ';' pieces and ',' clauses, assigns each clause to an organ
+    and scores configured traits. Every unscored clause stays in
+    raw/trait_data.csv as an unmapped row, as do the Distribution, Ecology,
+    Uses, Notes and vernacular-name paragraphs and the unlabelled
+    distribution and ecology of the infraspecific taxa (one row per
+    sentence). Unqualified single-level family and genus values are copied
+    to member species silent on the trait when every member that states the
+    trait agrees (trait_scoring_method inferred_from_family /
+    inferred_from_genus); statements naming a genus, species, 'some',
+    'most' or 'many' are not copied, and flower or fruit values are not
+    copied to species whose flowers or fruits are unknown. Subspecies and
+    varieties inherit the species values they are silent on
+    (inferred_from_species). Colours of dried specimens and young fruits
+    are not scored. Keys and figure captions are not trait evidence; type
+    and figure specimens are in raw/Ashton_2011_vouchers.csv.
+  original_file: |
+    Myrtaceae.pdf (Ashton 2011, Tree Flora of Sabah and Sarawak vol. 7, pp.
+    87--330)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    the columns added by flora_make_data(). Taxon names are as printed. All
+    197 named species with a heading are segmented (188 numbered; the nine
+    species that are the only one of their genus in Sabah and Sarawak are
+    unnumbered). 196 have their own description; Melaleuca cajuputi is
+    described through its one subspecies in Borneo (subsp. cumingiana,
+    scored at subspecies rank; 'doubtfully native in aseasonal areas such
+    as Borneo'). 17 species have a key to subspecies or varieties (37 taxa):
+    the couplets are dropped, 7 have a short description after their name
+    (scored at their rank) and all inherit the species values they are
+    silent on (question 8). Syzygium filiforme subsp. filiforme is not
+    recorded from Sabah or Sarawak and is not scored. Four Syzygium species
+    are only known in cultivation (S. aqueum, S. aromaticum, S. malaccense,
+    S. samarangense): scored with a note and no population region. The
+    eight unnamed Syzygium sp. A--H (pp. 302--305) are described but not
+    scored (Chai_2002 question 5); their text is kept as unmapped rows. The
+    12 names recorded from Borneo but not confirmed from Sabah and Sarawak
+    and the 4 names rejected for loss of types (pp. 306--308) are not
+    scored. The exotic genera Psidium (P. guajava planted and naturalised)
+    and Eucalyptus (planted on trial) are described only in the key to
+    tribes and genera (pp. 90--92); only their habit is scored, at genus
+    rank (raw/manual_rows.csv), and each annotation is kept as one unmapped
+    row. All are listed in raw/taxon_flags.csv. Species and infraspecific
+    description values have population region Sabah and Sarawak (TFSS
+    guide); copied and inherited values have none. Ecology statements
+    scored by hand: flower visitors of Syzygium malaccense (bats and birds,
+    'in Borneo') and S. pycnanthum (butterflies and other insects), and the
+    Syzygium genus pollinators (insects) and dispersers (birds, squirrels),
+    the last two at genus rank and not copied. Kevan & Lack's observations
+    of Decaspermum parviflorum pollination are from Sulawesi and are not
+    scored. Two printed values that may be misprints are not scored
+    (question 6). Of 16,427 rows in raw/trait_data.csv, 7,544 are mapped
+    (5,269 from the taxa's own descriptions and the hand rows, 562 copied
+    from the family, 455 from genera, 1,258 inherited by subspecies and
+    varieties) and 8,883 are unmapped: 7,725 description clauses, 1,156
+    sentences of Distribution, Ecology, Uses, Notes, vernacular names and
+    the infraspecific notes, and the 2 key annotations. The most frequent
+    unmapped characters are lateral vein inequality and number, leaf pits
+    and gland dots, twig colour and diameter, stamen number ('many') and
+    exsertion, calyx lobe persistence, anther form, ovary position text,
+    intercostal venation, flower bud shape and pseudostalk, and the
+    intramarginal vein's looping and distance from the margin (summary in
+    raw/unmapped_terms.csv). Type and figure specimens are in
+    raw/Ashton_2011_vouchers.csv (673 rows for 220 taxa, including types of
+    basionyms and synonyms and 61 rows from 24 figure captions; transcribed
+    in one pass and spot-checked only; 28 types with no status word printed
+    are 'type').
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark ground colour from the Bark sentence; colours after
+      'with' (patches, mottling), inner bark, sapwood and dried bark
+      not scored; compound colours score every word.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Bark surface from the Bark sentence ('smooth', 'flaky',
+      'fissured'); a change with age scores both states.
+  - var_in: bud_length
+    unit_in: unit
+    trait_name: bud_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud length ('Flowers: buds club-shaped, c. 4 mm long');
+      entity_measured flower bud; first dimension of L x W. Myrtaceae
+      descriptions measure the mature bud, not the open flower
+      (Ashton_2004).
+  - var_in: bud_width
+    unit_in: unit
+    trait_name: bud_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud width, a diameter or the second dimension of L x W
+      ('c. 3 mm diameter'); entity_measured flower bud.
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Syzygium genus Ecology 'The fruit, a berry, is bird and squirrel
+      dispersed' (p. 124), scored at genus rank and not copied down;
+      squirrels scored as rodents.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anthers 'dehiscing longitudinally' or 'by longitudinal slits';
+      'lateral slits' and alternatives not scored.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length ('anther c. 0.2 mm').
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract length ('bracts lanceolate, c. 3 mm long', 'to 4 x 2 mm');
+      bracts and bracteoles described together not scored.
+  - var_in: flower_bract_width
+    unit_in: unit
+    trait_name: flower_bract_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract width, second dimension of L x W.
+  - var_in: flower_bracteole_length
+    unit_in: unit
+    trait_name: flower_bracteole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bracteole length ('bracteoles c. 5 mm long').
+  - var_in: flower_bracteole_width
+    unit_in: unit
+    trait_name: flower_bracteole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bracteole width, second dimension of L x W.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flower or petal colour ('Flowers white', 'petals pink'); stamen,
+      anther and bud colours, markings and dried colours not scored.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen number ('stamens c. 25', 'stamens 15--30'); 'stamens many'
+      not scored.
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length ('filament c. 1.5 mm long'); exsertion not
+      scored.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'ovary inferior' or 'semi-inferior' (half_inferior) in genus and
+      species descriptions; alternatives not scored.
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules per locule ('each locule with 12--24 ovules', 'ovules
+      10--20 per locule'); one locule per carpel.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      '4--5-merous', else the petal number, else the calyx lobe number
+      ('calyx lobes 4'; Ashton_2011 question 5).
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'radially symmetrical' (family description), copied down.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length or the first dimension of L x W ('petals ... c. 7 mm
+      long'); petals are free.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width, second dimension of L x W or 'wide'.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fragrant flowers where stated.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Calyx lobe length or the first dimension of L x W ('calyx lobes
+      4, ... c. 5 x 5 mm'); entity_measured calyx lobe; the hypanthium
+      is not measured.
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Calyx lobe width, second dimension of L x W; entity_measured
+      calyx lobe.
+  - var_in: flower_stamen_length
+    unit_in: unit
+    trait_name: flower_stamen_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen length ('stamens many, c. 8 mm long'); 'exserting to 10
+      mm' (exsertion) not scored.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary locules counted as carpels ('ovary 2-locular');
+      placentation is axile in the family.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Flowers bisexual' (family, in Borneo) and genus statements;
+      copied down.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length ('style c. 12 mm long', 'style to 15 mm');
+      'exserting', 'extending' or comparisons not scored.
+  - var_in: flower_visitor
+    unit_in: .na
+    trait_name: flower_visitor
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hand rows from Ecology: Syzygium malaccense visited by bats and
+      birds (family Ecology, p. 88, 'in Borneo'), S. pycnanthum flowers
+      attracting butterflies and other insects (p. 270).
+  - var_in: flowers_per_inflorescence
+    unit_in: unit
+    trait_name: flowers_per_inflorescence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      '1--3-flowered' inflorescence or peduncle; alternatives not
+      scored.
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ripe fruit colour ('ripening purple or black'); young, unripe,
+      tinged, flushed and dried colours not scored.
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'capsule loculicidally dehiscent', 'indehiscent' from fruit
+      statements.
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'fleshy berry', 'dry' fruit statements.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length ('Fruits ellipsoid, c. 4 cm long'); young fruits and
+      calyx crowns not scored.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape from the fruit sentence ('spherical', 'ellipsoid',
+      'top-shaped'); young fruits not scored.
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit indumentum where only the fruit surface is described.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit surface ('smooth', 'ribbed', 'warty').
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Fruit a berry', 'capsule' in family, genus and species
+      descriptions.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit diameter or width ('c. 15 mm diameter'), scored as
+      fruit_width; young fruits and calyx crowns not scored.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length ('Inflorescences paniculate, terminal, c. 14
+      cm long'), or rachis length with entity_measured inflorescence
+      rachis (Ashton_2004).
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Peduncle length ('peduncles slender, c. 15 mm long').
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence kind and position ('paniculate', 'racemose',
+      'cymose', 'terminal', 'solitary'); 'terminal or axillary' and
+      other alternatives not scored.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex ('apex acuminate'); caudate, subcaudate and notched
+      have no level and are not scored.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement ('decussate', 'spirally arranged'); pits and
+      dots are not the leaf arrangement.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base before how it meets the petiole ('base wedge-shaped
+      tapering into petiole' -> cuneate).
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Leaves simple' (family description), copied down.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture from the first clause of the leaf sentence ('Leaves
+      thinly leathery', 'papery'); 'thin' not scored.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf hairs per surface ('glabrous above, densely hairy beneath'),
+      or the whole plant glabrous ('Parts glabrous'; Ashton_2011
+      question 3).
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      An intramarginal vein described in the leaf sentence
+      ('intramarginal vein 2--3 mm within margin, looped') -> present;
+      obscure or hedged ones not scored (Ashton_2011 question 4).
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Blade length, first dimension of L x W. Sizes printed as the
+      average then the range in brackets ('c. 40 x 11(18--45 x 6--16)
+      cm') give the average as a mean on a 'usually' row and the range
+      on 'extreme_range' rows (Ashton_2011 question 1).
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin ('margin entire').
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'margin recurved' (revolute), 'flat'.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Leaves opposite', 'alternate', mostly copied from the genus.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Blade shape ('blades narrowly elliptic'); compound shapes score
+      every word.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Blade width, second dimension of L x W; average and range as for
+      leaf_length (Ashton_2011 question 1).
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower pedicel length ('pedicel c. 1 mm'); fruiting pedicels not
+      scored.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length, with or without 'long' ('petioles stout, c. 6
+      mm'); thickness not scored.
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter in the habit sentence ('to 80 cm diameter'); 'to
+      30 m tall, 80 cm diameter' is a maximum; open bounds ('sometimes
+      exceeding 60 cm') not scored.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit from the first sentence ('Canopy tree', 'Shrub or small
+      tree'); canopy position is not scored. Psidium and Eucalyptus
+      (key annotations) by hand.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Height in the habit sentence ('to 30 m tall'); open bounds not
+      scored.
+  - var_in: pollination_vector_known
+    unit_in: .na
+    trait_name: pollination_vector_known
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Syzygium genus Ecology 'Pollination is by a range of insects' (p.
+      124), scored at genus rank and not copied down.
+  - var_in: root_system_type
+    unit_in: .na
+    trait_name: root_system_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'stilt roots' present (stilt_roots), 'without stilt roots'
+      (stilt_roots_absent).
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length or first dimension of L x W; winged seeds not
+      measured.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape ('kidney-shaped' -> reniform, 'ovoid').
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Testa or seed surface ('reticulate').
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed width or diameter.
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      'Seeds 1--2', '1-seeded' fruit; 'Seeds many' not scored. 'Seeds
+      12' (Osbornia) not scored (Ashton_2011 question 6).
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Buttresses present ('buttresses thin'); alternatives, 'hardly
+      buttressed' and 'unbuttressed' not scored.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twig indumentum ('Twigs ... glabrous', 'silvery-grey downy'), or
+      the whole plant glabrous ('Parts glabrous'; Ashton_2011 question
+      3); a change with age not scored.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twig cross-section ('round in cross-section' terete, '4-angled'
+      angular, '4-winged' winged); entity_measured twigs (Ashton_2011
+      question 7).
+substitutions:
+  - trait_name: bark_colour
+    find: 'blackish brown'
+    replace: 'black brown'
+  - trait_name: bark_colour
+    find: 'brownish grey'
+    replace: 'brown grey'
+  - trait_name: bark_colour
+    find: 'dark_brown'
+    replace: 'brown_dark'
+  - trait_name: bark_colour
+    find: 'dark_brown greyish brown'
+    replace: 'brown_dark grey brown'
+  - trait_name: bark_colour
+    find: 'green greyish brown'
+    replace: 'green grey brown'
+  - trait_name: bark_colour
+    find: 'greenish brown'
+    replace: 'green brown'
+  - trait_name: bark_colour
+    find: 'greenish yellow brown grey'
+    replace: 'green yellow brown grey'
+  - trait_name: bark_colour
+    find: 'grey brown whitish'
+    replace: 'grey brown white'
+  - trait_name: bark_colour
+    find: 'greyish'
+    replace: 'grey'
+  - trait_name: bark_colour
+    find: 'greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'greyish brown red'
+    replace: 'grey brown red'
+  - trait_name: bark_colour
+    find: 'greyish brown reddish'
+    replace: 'grey brown red'
+  - trait_name: bark_colour
+    find: 'greyish white'
+    replace: 'grey white'
+  - trait_name: bark_colour
+    find: 'pale_brown'
+    replace: 'brown_light'
+  - trait_name: bark_colour
+    find: 'pale_brown grey'
+    replace: 'brown_light grey'
+  - trait_name: bark_colour
+    find: 'reddish'
+    replace: 'red'
+  - trait_name: bark_colour
+    find: 'reddish brown'
+    replace: 'red brown'
+  - trait_name: bark_colour
+    find: 'white grey brown blackish'
+    replace: 'white grey brown black'
+  - trait_name: bark_colour
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: bark_colour
+    find: 'whitish brown'
+    replace: 'white brown'
+  - trait_name: bark_colour
+    find: 'whitish green'
+    replace: 'white green'
+  - trait_name: bark_colour
+    find: 'whitish greenish grey brown'
+    replace: 'white green grey brown'
+  - trait_name: bark_colour
+    find: 'whitish grey'
+    replace: 'white grey'
+  - trait_name: bark_colour
+    find: 'whitish grey brown'
+    replace: 'white grey brown'
+  - trait_name: bark_colour
+    find: 'whitish light_brown'
+    replace: 'white brown_light'
+  - trait_name: bark_colour
+    find: 'whitish pale_yellow-brown'
+    replace: 'white brown_light'
+  - trait_name: bark_colour
+    find: 'yellowish grey'
+    replace: 'yellow grey'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'fissured corky'
+    replace: 'furrowed corky'
+  - trait_name: bark_texture
+    find: 'fissured flaky'
+    replace: 'furrowed flaky'
+  - trait_name: bark_texture
+    find: 'flakes'
+    replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'rough fissured flaking'
+    replace: 'rough furrowed flaky'
+  - trait_name: bark_texture
+    find: 'rough flaking'
+    replace: 'rough flaky'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: bark_texture
+    find: 'smooth flaking flaky fissured'
+    replace: 'smooth flaky furrowed'
+  - trait_name: dispersers
+    find: 'birds squirrels'
+    replace: 'birds rodents'
+  - trait_name: flower_anther_dehiscence
+    find: 'dehiscing_longitudinally'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'cream'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'pink white'
+    replace: 'pink white_cream'
+  - trait_name: flower_colour
+    find: 'red'
+    replace: 'red_brown'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white cream'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white pink'
+    replace: 'white_cream pink'
+  - trait_name: flower_colour
+    find: 'white yellow'
+    replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow green'
+    replace: 'yellow_orange green'
+  - trait_name: flower_ovary_position
+    find: 'semi-inferior'
+    replace: 'half_inferior'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_scent_production
+    find: 'fragrant'
+    replace: 'scent_produced'
+  - trait_name: flower_structural_sex_type
+    find: 'male'
+    replace: 'unisexual'
+  - trait_name: flower_structural_sex_type
+    find: 'male bisexual'
+    replace: 'unisexual bisexual'
+  - trait_name: flower_visitor
+    find: 'bats birds'
+    replace: 'bat bird'
+  - trait_name: flower_visitor
+    find: 'butterflies insects'
+    replace: 'butterfly insect'
+  - trait_name: fruit_colour
+    find: 'bluish purple'
+    replace: 'blue purple'
+  - trait_name: fruit_colour
+    find: 'purplish'
+    replace: 'purple'
+  - trait_name: fruit_colour
+    find: 'purplish black'
+    replace: 'purple black'
+  - trait_name: fruit_colour
+    find: 'purplish red'
+    replace: 'purple red'
+  - trait_name: fruit_colour
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: fruit_dehiscence
+    find: 'dehisc loculicidal'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'loculicidal dehiscent'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'ellipsoid globose'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
+    find: 'ellipsoid spherical'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'oblong spherical'
+    replace: 'oblong globoid'
+  - trait_name: fruit_shape
+    find: 'ovoid spherical'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'spherical'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'spherical ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'spherical obovoid'
+    replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'spherical top-shaped'
+    replace: 'globoid obconical'
+  - trait_name: fruit_shape
+    find: 'top-shaped'
+    replace: 'obconical'
+  - trait_name: fruit_surface_texture
+    find: 'pimpled'
+    replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ribbed warty'
+    replace: 'ribbed bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ridged'
+    replace: 'ribbed'
+  - trait_name: fruit_surface_texture
+    find: 'smooth ridged'
+    replace: 'smooth ribbed'
+  - trait_name: fruit_surface_texture
+    find: 'warty'
+    replace: 'bumpy'
+  - trait_name: fruit_type
+    find: 'capsular'
+    replace: 'capsule'
+  - trait_name: inflorescence_type
+    find: 'cymose'
+    replace: 'cyme'
+  - trait_name: inflorescence_type
+    find: 'paniculate'
+    replace: 'panicle'
+  - trait_name: inflorescence_type
+    find: 'paniculate axillary'
+    replace: 'panicle axillary'
+  - trait_name: inflorescence_type
+    find: 'paniculate racemose'
+    replace: 'panicle raceme'
+  - trait_name: inflorescence_type
+    find: 'paniculate terminal'
+    replace: 'panicle terminal'
+  - trait_name: inflorescence_type
+    find: 'paniculate terminal axillary'
+    replace: 'panicle terminal axillary'
+  - trait_name: inflorescence_type
+    find: 'racemose'
+    replace: 'raceme'
+  - trait_name: inflorescence_type
+    find: 'racemose terminal'
+    replace: 'raceme terminal'
+  - trait_name: leaf_apex_shape
+    find: 'acumen'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'acuminate blunt'
+    replace: 'acuminate obtuse'
+  - trait_name: leaf_apex_shape
+    find: 'acute blunt'
+    replace: 'acute obtuse'
+  - trait_name: leaf_apex_shape
+    find: 'acute bluntly_acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'blunt'
+    replace: 'obtuse'
+  - trait_name: leaf_apex_shape
+    find: 'blunt acuminate'
+    replace: 'obtuse acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'bluntly_acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse acumen'
+    replace: 'obtuse acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse acute blunt acuminate'
+    replace: 'obtuse acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse bluntly_acuminate'
+    replace: 'obtuse acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse subacute'
+    replace: 'obtuse acute'
+  - trait_name: leaf_apex_shape
+    find: 'rounded bluntly_acuminate'
+    replace: 'rounded acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'subacute'
+    replace: 'acute'
+  - trait_name: leaf_apex_shape
+    find: 'subacute rounded'
+    replace: 'acute rounded'
+  - trait_name: leaf_base_shape
+    find: 'auriculate heart-shaped'
+    replace: 'auriculate cordate'
+  - trait_name: leaf_base_shape
+    find: 'broadly_wedge-shaped'
+    replace: 'cuneate'
+  - trait_name: leaf_base_shape
+    find: 'broadly_wedge-shaped obtuse'
+    replace: 'cuneate obtuse'
+  - trait_name: leaf_base_shape
+    find: 'broadly_wedge-shaped rounded'
+    replace: 'cuneate rounded'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped auriculate rounded'
+    replace: 'cordate auriculate rounded'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped broadly_wedge-shaped'
+    replace: 'cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped rounded'
+    replace: 'cordate rounded'
+  - trait_name: leaf_base_shape
+    find: 'narrowly_wedge-shaped'
+    replace: 'cuneate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse broadly_wedge-shaped'
+    replace: 'obtuse cuneate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse heart-shaped'
+    replace: 'obtuse cordate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse heart-shaped auriculate'
+    replace: 'obtuse cordate auriculate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse wedge-shaped'
+    replace: 'obtuse cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded heart-shaped'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded wedge-shaped'
+    replace: 'rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped'
+    replace: 'cuneate'
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped cordate cuneate'
+    replace: 'cuneate cordate'
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped rounded'
+    replace: 'cuneate rounded'
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped unequal'
+    replace: 'cuneate oblique'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'leathery papery'
+    replace: 'coriaceous chartaceous'
+  - trait_name: leaf_constitution
+    find: 'papery'
+    replace: 'chartaceous'
+  - trait_name: leaf_constitution
+    find: 'papery leathery'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intramarginal vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_margin_posture
+    find: 'flat recurved'
+    replace: 'flat revolute'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_margin_posture
+    find: 'recurved wavy'
+    replace: 'revolute undulate'
+  - trait_name: leaf_margin_posture
+    find: 'undulate recurved'
+    replace: 'undulate revolute'
+  - trait_name: leaf_margin_posture
+    find: 'wavy'
+    replace: 'undulate'
+  - trait_name: leaf_margin_posture
+    find: 'wavy recurved'
+    replace: 'undulate revolute'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic'
+    replace: 'widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic oblong'
+    replace: 'widely_elliptical oblong'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic obovate'
+    replace: 'widely_elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic orbicular obovate'
+    replace: 'widely_elliptical orbicular obovate'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic ovate'
+    replace: 'widely_elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate elliptic'
+    replace: 'widely_ovate elliptical'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate orbicular'
+    replace: 'widely_ovate orbicular'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate ovate lanceolate obovate'
+    replace: 'widely_ovate ovate lanceolate obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate'
+    replace: 'elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate oblanceolate'
+    replace: 'elliptical lanceolate oblanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate ovate'
+    replace: 'elliptical lanceolate ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic narrowly_oblong lanceolate'
+    replace: 'elliptical narrowly_oblong lanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic narrowly_obovate ovate lanceolate'
+    replace: 'elliptical narrowly_obovate ovate lanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblanceolate'
+    replace: 'elliptical oblanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong'
+    replace: 'elliptical oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong obovate'
+    replace: 'elliptical oblong obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate'
+    replace: 'elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate ovate'
+    replace: 'elliptical obovate ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate lanceolate'
+    replace: 'elliptical ovate lanceolate'
+  - trait_name: leaf_shape
+    find: 'lanceolate elliptic'
+    replace: 'lanceolate elliptical'
+  - trait_name: leaf_shape
+    find: 'narrow_elliptic oblanceolate'
+    replace: 'narrowly_elliptical oblanceolate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic'
+    replace: 'narrowly_elliptical'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic lanceolate'
+    replace: 'narrowly_elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic lanceolate elliptic ovate'
+    replace: 'narrowly_elliptical lanceolate elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic oblanceolate'
+    replace: 'narrowly_elliptical oblanceolate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic oblong'
+    replace: 'narrowly_elliptical oblong'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic oblong lanceolate'
+    replace: 'narrowly_elliptical oblong lanceolate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic obovate'
+    replace: 'narrowly_elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'oblanceolate obovate oblong elliptic'
+    replace: 'oblanceolate obovate oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic'
+    replace: 'oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate elliptic'
+    replace: 'obovate elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate elliptic lanceolate'
+    replace: 'obovate elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'obovate lanceolate oblong elliptic'
+    replace: 'obovate lanceolate oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate oblanceolate elliptic'
+    replace: 'obovate oblanceolate elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate oblong elliptic'
+    replace: 'obovate oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic'
+    replace: 'ovate elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic lanceolate'
+    replace: 'ovate elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'ovate lanceolate broadly_elliptic obovate'
+    replace: 'ovate lanceolate widely_elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'ovate lanceolate elliptic linear'
+    replace: 'ovate lanceolate elliptical linear'
+  - trait_name: leaf_shape
+    find: 'round ovate obovate oblong elliptic'
+    replace: 'orbicular ovate obovate oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'round rhomboid'
+    replace: 'orbicular rhomboidal'
+  - trait_name: plant_growth_form
+    find: 'shrub treelet'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'shrubs treelets'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'shrubs trees'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'tree treelet'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'treelet'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'treelet shrub'
+    replace: 'tree shrub'
+  - trait_name: plant_growth_form
+    find: 'treelet tree'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: plant_growth_form
+    find: 'trees treelets shrubs'
+    replace: 'tree shrub'
+  - trait_name: pollination_vector_known
+    find: 'insects'
+    replace: 'insect'
+  - trait_name: root_system_type
+    find: 'stilt roots'
+    replace: 'stilt_roots'
+  - trait_name: root_system_type
+    find: 'without stilt roots'
+    replace: 'stilt_roots_absent'
+  - trait_name: seed_shape
+    find: 'kidney-shaped'
+    replace: 'reniform'
+  - trait_name: seed_surface_texture
+    find: 'reticulate'
+    replace: 'netted'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+  - trait_name: stem_base_form
+    find: 'buttresses'
+    replace: 'buttressed'
+  - trait_name: stem_base_form
+    find: 'fluted buttress'
+    replace: 'fluted buttressed'
+  - trait_name: stem_base_form
+    find: 'fluted buttresses'
+    replace: 'fluted buttressed'
+  - trait_name: stem_shape
+    find: '4-angled'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: '4-angled winged'
+    replace: 'angular winged'
+  - trait_name: stem_shape
+    find: '4-angular'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: '4-winged'
+    replace: 'winged'
+  - trait_name: stem_shape
+    find: '4-winged round_in_cross-section'
+    replace: 'winged terete'
+  - trait_name: stem_shape
+    find: '4-winged rounded_in_cross-section'
+    replace: 'winged terete'
+  - trait_name: stem_shape
+    find: 'compressed'
+    replace: 'flattened'
+  - trait_name: stem_shape
+    find: 'compressed angular'
+    replace: 'flattened angular'
+  - trait_name: stem_shape
+    find: 'compressed quadrangular'
+    replace: 'flattened angular'
+  - trait_name: stem_shape
+    find: 'flattened round_in_cross-section'
+    replace: 'flattened terete'
+  - trait_name: stem_shape
+    find: 'quadrangular'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: 'quadrangular round_in_cross-section'
+    replace: 'angular terete'
+  - trait_name: stem_shape
+    find: 'round_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_at_first_quadrangular_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_bluntly_angled_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_elliptic_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_quadrangular_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_slightly_quadrangular_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_somewhat_angular_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_or_weakly_4-angular_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_then_becoming_4-ridged_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_to_compressed_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'round_to_obscurely_angled_in_cross-section'
+    replace: 'terete'
+  - trait_name: stem_shape
+    find: 'rounded_in_cross-section'
+    replace: 'terete'
+taxonomic_updates:
+  - find: Syzygium barringtonioides var. barringtonioides
+    replace: Syzygium barringtonioides
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium castaneum subsp. castaneum
+    replace: Syzygium castaneum
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium claviflorum subsp. claviflorum
+    replace: Syzygium claviflorum
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium eugeniforme
+    replace: Syzygium eugeniiforme
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium garcinifolium
+    replace: Syzygium garciniifolium
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium garcinifolium var. garcinifolium
+    replace: Syzygium garciniifolium
+    reason: Fuzzy match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium garcinifolium var. patentinervium
+    replace: Syzygium garciniifolium var. patentinervium
+    reason: Fuzzy match of taxon name to a synonymous canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: variety
+  - find: Syzygium houttuyniifolium
+    replace: Syzygium houttuyniifolia
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium monticolum
+    replace: Syzygium monticola
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Syzygium pycnanthum var. pycnanthum
+    replace: Syzygium pycnanthum
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1: |
+    Average then range. Ashton prints many sizes as the average followed
+    by the range in brackets ("blades narrowly elliptic, c. 40 x 11(18--45
+    x 6--16) cm"; "petioles (5--)8(--12) mm long"), as the Syzygium genus
+    notes explain (p. 130: "the average leaf blade size is quoted, then
+    size range in parentheses"). The average is scored as a mean on a
+    'usually' row and the bracketed range as a minimum and maximum on
+    'extreme_range' rows (the flora_hand() tri() convention). About 110
+    leaf blade sizes and a few petiole, bud and fruit sizes are affected.
+    Confirm, or decide whether the bracketed full range should be a plain
+    minimum and maximum without a commonness qualifier.
+  question2: |
+    Dimension pairs. In "a x b" sizes the first dimension is scored as the
+    length and the second as the width (leaf blade, calyx lobe, petal,
+    bract, bud). Confirm.
+  question3: |
+    "Parts glabrous". 96 species descriptions say only "Parts glabrous."
+    (the whole plant). It is scored as stem_hairs = glabrous and
+    leaf_hairs_adult_leaves = glabrous on those species. "Young parts
+    glabrous", "Exposed living parts ... hairy" and other whole-plant or
+    multi-organ indumentum sentences stay unmapped (skill open question on
+    indumentum sentences listing several organs, #171). Confirm the
+    "Parts glabrous" mapping.
+  question4: |
+    Intramarginal vein. Almost every Myrtaceae leaf description has an
+    intramarginal vein piece ("intramarginal vein 2--3 mm within margin,
+    looped"; "intramarginal veins 1(or 3), 3--6 mm within margin"). When
+    it is described and not obscure, absent or hedged, it is scored as
+    leaf_intramarginal_vein = intramarginal_vein_present (143 taxa). Its
+    distance from the margin is not scored as
+    leaf_intramarginal_vein_position (close_to_margin or
+    remote_from_margin) because the treatment gives no threshold; the
+    distance stays unmapped. Confirm presence, and decide whether a
+    distance (e.g. "c. 1 mm within margin") should give a position level.
+  question5: |
+    Calyx lobe number as merism. Syzygium descriptions count the calyx
+    lobes ("calyx lobes 4") but not the petals, which are free and often
+    fall as a cap. When neither "N-merous" nor a petal number is printed,
+    the calyx lobe number is scored as flower_perianth_merism (as Ng_2002
+    question 2 and Wilkie_2011 question 2 for flowers whose petals are not
+    counted); "calyx lobes 4 or 5" and "4(or 5)" are not scored. The
+    Osbornia genus (apetalous, "petals 0") is scored from its "subequally
+    8-lobed" hypanthium. Confirm.
+  question6: |
+    Possible misprints. Two printed values may be misprints whose intended
+    value is not certain; they are not scored and stay unmapped. (a) The
+    Osbornia genus description (p. 110, PDF 31; page image checked) prints
+    "Seeds 12, obovoid", while its ovary is "imperfectly 1--2-locular"
+    (seeds_per_fruit; 1--2?). (b) Syzygium fossiramulosum (p. 209) is a
+    "Subcanopy tree to 8 m tall, c. 12 mm diameter"
+    (plant_diameter_breast_height; 12 cm?). Decide the value to score for
+    each, or leave them unscored.
+  question7: |
+    Twig cross-section as stem shape. Twig sentences give the cross-section
+    ("Twigs c. 3 mm diameter apically, stout, round in cross-section";
+    "prominently narrowly 4-winged"; "4-angled"). These are scored as
+    stem_shape (terete, angular, winged, flattened; 'hardly winged' not
+    scored) with entity_measured = twigs, since stem_shape is the
+    cross-section of a stem or branch. "4-ribbed" and "elliptic in
+    cross-section" have no level and stay unmapped. Confirm.
+  question8: |
+    Infraspecific taxa in keys. 17 species have a "Key to subspecies" or
+    "Key to varieties" after the species description (37 taxa; Melaleuca
+    cajuputi has one subspecies and is described through it). For most
+    of them the key couplet is the only description that tells the
+    subspecies apart ("Leaves broadly ovate, 0.8--4 x 0.4--0.8 cm;
+    venation obscure. Inflorescences ... to 2.5 cm long", S. bankense
+    subsp. bankense p. 175); text after the subspecies name is
+    nomenclature, distribution and ecology, and only 7 have a short
+    description there (scored at their rank). Following the formal
+    grammar (keys are not trait evidence) and Ng_2002 question 1, the
+    couplets are not scored and the species values are inherited. Decide
+    whether couplet text that is the only description of an infraspecific
+    taxon may be scored at its rank. Deferred to a cross-family decision
+    after Wave 4 (#262).
+  question9: |
+    Anthers opening by lateral slits. Three genera have anthers "opening
+    by lateral slits" (Rhodomyrtus p. 118), "dehiscing along lateral
+    slits" (Rhodamnia p. 112) or "versatile with 2 locules opening by
+    lateral slits" (Melaleuca p. 107). flower_anther_dehiscence has the
+    levels longitudinal_slit, short_apical_slits and poricidal. The shared
+    dictionary read any "slits" as short_apical_slits; a row now blocks
+    "lateral slits", so these stay unmapped. Are lateral slits a form of
+    longitudinal_slit (full-length slits on the sides of the anther), or
+    something else?

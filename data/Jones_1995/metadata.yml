@@ -576,6 +576,9 @@ traits:
     replicates: .na
     methods: 'Unqualified glabrous or hairy statement for the twigs or branchlets.'
 substitutions:
+  - trait_name: seed_shape
+    find: 'ovoid kidney-shaped'
+    replace: 'ovoid reniform'
   - trait_name: bark_colour
     find: 'dark_brown'
     replace: 'brown_dark'

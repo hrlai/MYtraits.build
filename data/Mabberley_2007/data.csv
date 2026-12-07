@@ -3548,6 +3548,7 @@ Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,flower,flower_petal_l
 Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,flower,flower_petal_length,x,7--10 mm long,10,10,maximum,mm,"Description, p.156",146,156,,Mabberley_2007,10,inferred_from_species
 Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,,dispersal_appendage,x,aril basal,aril,aril,mode,,"Description, p.158",148,158,,Mabberley_2007,aril,inferred_from_species
 Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,,fruit_colour,x,red,red,red,mode,,"Description, p.158",148,158,,Mabberley_2007,red,inferred_from_species
+Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,top-shaped,top-shaped,obconical,mode,,"Description, p.158",148,158,,Mabberley_2007,top-shaped,inferred_from_species
 Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.158",148,158,,Mabberley_2007,glabrous,inferred_from_species
 Dysoxylum cauliflorum,species,species,,,Sabah and Sarawak,,,seed_colour,x,testa black,black,black,mode,,"Description, p.158",148,158,,Mabberley_2007,black,inferred_from_species
 Dysoxylum cauliflorum,species,species,,usually,Sabah and Sarawak,,flower,flower_fertile_stamens_count,x,anthers (6--)8 at base of notches between lobes,8,8,mean,{count},"Description, p.158",148,158,Anther number scored as stamen number (anthers of the staminal tube).,Mabberley_2007,8,inferred_from_species

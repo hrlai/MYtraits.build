@@ -669,6 +669,9 @@ traits:
     methods: |
       Twigs hairy or glabrous from the twig sentence; scales, glabrescent and young twigs not scored.
 substitutions:
+  - trait_name: fruit_shape
+    find: 'top-shaped'
+    replace: 'obconical'
   - trait_name: bark_colour
     find: 'brown green pale_brown grey'
     replace: 'brown green brown_light grey'

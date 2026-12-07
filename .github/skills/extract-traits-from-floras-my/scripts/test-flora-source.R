@@ -58,6 +58,12 @@ tryCatch(
       l$t[1] == "Leaves 5\u201312 \u00d7",
       l$t[2] == "(2\u2013)3 cm; Kok\u0001"
     )
+    # U+0003 is the multiplication sign of italic sizes in TFSS vol. 7 and
+    # also its "1/2" ("2\u00bdx as long", keys); only a spaced sign between
+    # numbers is the multiplication sign (Ashton_2011)
+    flora_pdf_text <- \(...) "Leaves 1.5\u20139 \u0003 0.5\u20135 cm, 2\u0003x"
+    l <- flora_read_pdf_lines(pdf, "^Leaves")
+    stopifnot(l$t == "Leaves 1.5\u20139 \u00d7 0.5\u20135 cm, 2\u0003x")
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)

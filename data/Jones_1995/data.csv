@@ -148,7 +148,7 @@ Maclurodendron,genus,species,genus,,,,leaf,leaf_margin,x,margin entire,entire,en
 Maclurodendron,genus,species,genus,,,,,leaf_phyllotaxis,x,Leaves opposite,opposite,opposite,mode,,"Genus description, p.380",36,380,,Jones_1995,opposite,inferred_from_genus
 Maclurodendron,genus,species,genus,,,,,plant_growth_form,x,Small to medium-sized trees,trees,tree,mode,,"Genus description, p.380",36,380,,Jones_1995,trees,inferred_from_genus
 Maclurodendron,genus,species,genus,,,,,seed_colour,x,dark brown to black,brown black,red_brown black,mode,,"Genus description, p.380",36,380,,Jones_1995,brown black,inferred_from_genus
-Maclurodendron,genus,species,genus,,,,,seed_shape,x,Seeds ovoid to kidney-shaped,ovoid,ovoid,mode,,"Genus description, p.380",36,380,,Jones_1995,ovoid,inferred_from_genus
+Maclurodendron,genus,species,genus,,,,,seed_shape,x,Seeds ovoid to kidney-shaped,ovoid kidney-shaped,ovoid reniform,mode,,"Genus description, p.380",36,380,,Jones_1995,ovoid kidney-shaped,inferred_from_genus
 Maclurodendron,genus,species,genus,,,,,seed_surface_reflectivity,x,shiny,shiny,shiny,mode,,"Genus description, p.380",36,380,,Jones_1995,shiny,inferred_from_genus
 Maclurodendron,genus,species,genus,,,,,sex_type,x,dioecious,dioecious,dioecious,mode,,"Genus description, p.380",36,380,,Jones_1995,dioecious,inferred_from_genus
 Maclurodendron,genus,species,genus,,,,,stem_hairs,x,Young branchlets hairy,hairy,hairy,mode,,"Genus description, p.380",36,380,,Jones_1995,hairy,inferred_from_genus
