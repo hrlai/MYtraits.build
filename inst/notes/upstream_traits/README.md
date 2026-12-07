@@ -58,10 +58,11 @@ cheapest, largest gains:
 2. **New traits with simple levels**: `propose`, tier `easy`, no template.
 3. **Not requested yet**: tiers `medium` and `hard`, listed for information.
 
-A summary table and the five largest clones ("quick wins") come first. Flora
-wording, datasets and template definitions sit in a collapsed "Evidence"
-section. Once any row has `status = sent`, unsent requests are marked
-**new**.
+A summary table comes first, then the requests with `high_priority = yes`
+("priority requests", marked **priority** in the tables) and the five
+largest clones ("quick wins"). Flora wording, datasets and template
+definitions sit in a collapsed "Evidence" section. Once any row has
+`status = sent`, unsent requests are marked **new**.
 
 ## Update cycle
 
@@ -112,6 +113,7 @@ as in `unmapped_pooled.csv`. Each key appears once.
 | `status` | blank, `draft`, `sent`, `accepted`, `rejected` | `accepted` and `rejected` rows leave the request. |
 | `sent_date` | YYYY-MM-DD | When the request was sent. |
 | `notes` | text | Shown in the request for proposals. Quote it if it has a comma. |
+| `high_priority` | `yes` or blank | `yes` lists a `propose` row under "Priority requests", whatever its taxon count. For characters we want added first. |
 
 ### Choosing a decision
 
@@ -147,6 +149,7 @@ It stops when:
 - `decision` is not `existing`, `propose` or `ignore`;
 - a `propose` row has no valid `tier` or no `proposed_name`;
 - `status` is not blank, `draft`, `sent`, `accepted` or `rejected`;
+- `high_priority` is not blank or `yes`;
 - a `template_trait` is not in `config/traits.yml`;
 - a proposal's `proposed_type` (first word) differs from its template's
   type.
