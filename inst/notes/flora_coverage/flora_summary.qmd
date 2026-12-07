@@ -38,7 +38,7 @@ traits <- db$traits |>
                      "Flora", "Field")
   ) |>
   left_join(
-    db$taxa |> select(taxon_name, taxon_rank, family),
+    db$taxa |> select(taxon_name, taxon_rank, genus, family),
     by = "taxon_name"
   )
 
@@ -87,20 +87,28 @@ overview <- bind_rows(
 # treatment listed in the flora metadata; a treatment counts as ingested when
 # a flora dataset in the database cites it (source title = family, source
 # booktitle = flora).
-flora_treatments <- read_csv(
+flora_metadata <- read_csv(
   ".github/skills/extract-traits-from-floras-my/assets/myflora_metadata.csv",
   show_col_types = FALSE
 ) |>
-  filter(category %in% c("Angiosperms", "Ferns and Lycophytes", "Gymnosperms")) |>
+  filter(category %in% c("Angiosperms", "Ferns and Lycophytes", "Gymnosperms"))
+
+flora_treatments <- flora_metadata |>
   distinct(flora, family, category)
 
-flora_ingested <- unique(traits$dataset_id[traits$source == "Flora"]) |>
+flora_sources <- unique(traits$dataset_id[traits$source == "Flora"]) |>
   map(\(id) {
     src <- yaml::read_yaml(file.path("data", id, "metadata.yml"))$source$dataset
-    tibble(flora = str_extract(src$booktitle, "^[^,]+"), family = src$title)
+    tibble(
+      dataset_id = id,
+      flora = str_extract(src$booktitle, "^[^,]+"),
+      family = src$title
+    )
   }) |>
-  list_rbind() |>
-  distinct() |>
+  list_rbind()
+
+flora_ingested <- flora_sources |>
+  distinct(flora, family) |>
   mutate(ingested = TRUE)
 
 unmatched <- anti_join(flora_ingested, flora_treatments, by = c("flora", "family"))
@@ -195,6 +203,188 @@ top_field <- trait_coverage |>
   arrange(desc(`Field taxa`)) |>
   slice_head(n = 10) |>
   select(Trait, `Field taxa`, `Flora taxa`, Datasets)
+
+# Treatments ranked by expected overlap gain ------------------------------
+
+# Hand-kept: most field datasets give no coordinates, so each one's region
+# is read from its paper. Every field dataset must be listed (checked below).
+field_regions <- tribble(
+  ~dataset_id,        ~region,
+  "Iida_2011",        "Peninsula",
+  "Numata_2000",      "Peninsula",
+  "Wright_2024",      "Peninsula",
+  "Wright_2024_2",    "Peninsula",
+  # No site given; assumed Pasoh, not verified.
+  "Baltzer_2009",     "Peninsula",
+  "Thomas_1995",      "Peninsula",
+  "Thomas_1995_2",    "Peninsula",
+  "Bartholomew_2022", "Borneo",
+  "Both_2019",        "Borneo",
+  "Both_2019_2",      "Borneo",
+  "Both_2021",        "Borneo",
+  "Burslem_2022",     "Borneo",
+  "Burslem_2022_2",   "Borneo",
+  "Carle_2025",       "Borneo",
+  "Inagawa_2023",     "Borneo",
+  "Kaye_2013",        "Borneo",
+  "Smith_2016",       "Borneo",
+  "Sterck_2001",      "Borneo"
+)
+
+# FPM treats Peninsular field taxa; TFSS treats Sabah and Sarawak (Borneo).
+floras <- tribble(
+  ~flora_name,                       ~flora, ~region,
+  "Flora of Peninsular Malaysia",    "FPM",  "Peninsula",
+  "Tree Flora of Sabah and Sarawak", "TFSS", "Borneo"
+)
+
+# Hand-kept: these treatments use family concepts older or narrower than
+# WCVP's, so field taxa are matched to them by genus, not by family.
+treatment_genera <- list(
+  "TFSS Sterculiaceae" = c(
+    "Sterculia", "Heritiera", "Pterospermum", "Pterygota", "Scaphium",
+    "Pterocymbium"
+  ),
+  "TFSS Ulmaceae" = c("Gironniera", "Trema", "Celtis"),
+  # Genera treated by Hou_2000.
+  "TFSS Leguminosae-Caesalpinioideae" = c(
+    "Afzelia", "Cassia", "Copaifera", "Crudia", "Cynometra", "Dialium",
+    "Intsia", "Koompassia", "Leucostegane", "Peltophorum", "Saraca",
+    "Sindora", "Sympetalandra", "Uittienia"
+  ),
+  "FPM Apocynaceae Subfam. Rauvolfioideae" = c(
+    "Alstonia", "Dyera", "Hunteria", "Kopsia"
+  ),
+  "FPM Apocynaceae Subfam. Apocynoideae" = "Kibatalia"
+) |>
+  enframe("genus_treatment", "genus") |>
+  unnest(genus) |>
+  mutate(flora = word(genus_treatment))
+# TFSS Malvaceae (1996) is Malvaceae in the narrow sense: matching it on WCVP
+# Malvaceae would credit it with Bombacaceae, Sterculiaceae and Tiliaceae.
+genus_only <- "TFSS Malvaceae"
+
+treatments <- flora_metadata |>
+  inner_join(floras, by = c(flora = "flora_name")) |>
+  mutate(treatment = paste(flora.y, family)) |>
+  select(treatment, flora = flora.y, family, year, pages, text_layer)
+stopifnot(!anyDuplicated(treatments$treatment))
+
+# Extracted treatments, matched as in the progress table above.
+extracted <- flora_sources |>
+  inner_join(floras, by = c(flora = "flora_name")) |>
+  transmute(dataset_id, treatment = paste(flora.y, family))
+
+field <- traits |>
+  filter(
+    source == "Field",
+    taxon_rank %in% c("species", "subspecies", "variety", "form")
+  ) |>
+  left_join(field_regions, by = "dataset_id") |>
+  distinct(taxon_name, genus, family, region)
+stopifnot(!anyNA(field$region))
+
+# One row per field taxon and region, with the treatment it falls in (NA if
+# none in the metadata).
+field_matched <- field |>
+  left_join(floras |> select(region, flora), by = "region") |>
+  left_join(treatment_genera, by = c("flora", "genus")) |>
+  mutate(
+    treatment = coalesce(genus_treatment, paste(flora, family)),
+    treatment = if_else(
+      treatment %in% setdiff(treatments$treatment, genus_only),
+      treatment, NA
+    ),
+    has_flora = taxon_name %in% taxa_by_source$Flora
+  )
+
+treatment_gain <- field_matched |>
+  filter(!is.na(treatment)) |>
+  summarise(
+    matched = n_distinct(taxon_name),
+    with_flora = n_distinct(taxon_name[has_flora]),
+    gain = n_distinct(taxon_name[!has_flora]),
+    .by = treatment
+  ) |>
+  right_join(treatments, by = "treatment") |>
+  left_join(extracted, by = "treatment") |>
+  mutate(across(c(matched, with_flora, gain), \(x) coalesce(x, 0L)))
+
+ranking <- treatment_gain |>
+  filter(is.na(dataset_id), gain >= 3) |>
+  mutate(per_page = round(100 * gain / pages, 1)) |>
+  arrange(desc(gain), desc(per_page)) |>
+  transmute(
+    Treatment = paste0(flora, " ", family, " (", year, ")"),
+    Pages = pages,
+    `Text layer` = text_layer,
+    `Expected gain` = gain,
+    `Gain per 100 pp` = per_page
+  )
+
+calibration <- field_matched |>
+  filter(treatment %in% extracted$treatment) |>
+  summarise(
+    matched = n_distinct(taxon_name),
+    with_flora = n_distinct(taxon_name[has_flora])
+  )
+n_untreated <- field_matched |>
+  summarise(
+    untreated = all(is.na(treatment)) & !any(has_flora),
+    .by = taxon_name
+  ) |>
+  with(sum(untreated))
+
+# Hand-kept: flora datasets of each wave ranked in advance. Add a wave's
+# datasets once its PRs are merged. A wave's expected gain counts only flora
+# data from datasets outside that wave and later ones.
+waves <- tribble(
+  ~dataset_id,      ~wave,
+  "Ng_2002",        4,
+  "DeKok_2023",     4,
+  "Mabberley_2007", 4,
+  "Kochummen_1996", 4,
+  "Wilkie_2011",    4,
+  "Chai_2002",      4,
+  "DeWilde_2000",   4,
+  "Ashton_2011",    4
+) |>
+  left_join(extracted, by = "dataset_id")
+stopifnot(!anyNA(waves$treatment))
+
+flora_by_dataset <- traits |>
+  filter(source == "Flora") |>
+  distinct(dataset_id, taxon_name)
+field_names <- unique(field$taxon_name)
+
+wave_gain <- waves |>
+  mutate(
+    before = map(wave, \(w) {
+      later <- waves$dataset_id[waves$wave >= w]
+      unique(flora_by_dataset$taxon_name[
+        flora_by_dataset$dataset_id %notin% later
+      ])
+    }),
+    expected = map2_int(treatment, before, \(t, b) {
+      n_distinct(setdiff(
+        field_matched$taxon_name[field_matched$treatment %in% t], b
+      ))
+    }),
+    actual = map2_int(dataset_id, before, \(d, b) {
+      flora_by_dataset$taxon_name[flora_by_dataset$dataset_id == d] |>
+        intersect(field_names) |>
+        setdiff(b) |>
+        length()
+    })
+  ) |>
+  left_join(treatments, by = "treatment") |>
+  transmute(
+    Wave = wave,
+    Dataset = dataset_id,
+    Treatment = paste0(flora, " ", family, " (", year, ")"),
+    Expected = expected,
+    Actual = actual
+  )
 ```
 
 Generated `r format(Sys.Date())` by
@@ -282,4 +472,34 @@ The 10 traits with the most field-measured taxa:
 
 ```{r}
 knitr::kable(top_field, align = c("l", rep("r", 3)))
+```
+
+## Flora treatments ranked by expected overlap gain
+
+The **expected gain** of a treatment is the number of field-measured taxa
+(species rank or below) that have no flora data, are in the treatment's
+family, and come from a field dataset in the treatment's region. Flora of
+Peninsular Malaysia (FPM) treatments count Peninsular field datasets; Tree
+Flora of Sabah and Sarawak (TFSS) treatments count Sabah and Sarawak field
+datasets. Treatments with older family concepts (TFSS Sterculiaceae,
+Ulmaceae and Leguminosae-Caesalpinioideae, FPM Apocynaceae subfamilies) are
+matched by genus. TFSS Malvaceae, in the narrow sense, is not matched.
+
+Treatments not yet extracted, with an expected gain of 3 or more:
+
+```{r}
+knitr::kable(ranking, align = c("l", "r", "l", "r", "r"))
+```
+
+- **Calibration:** in the treatments already extracted, `r fmt(calibration$with_flora)` of `r fmt(calibration$matched)` field taxa matched by family and region (`r round(100 * calibration$with_flora / calibration$matched)`%) have flora data.
+- **`r fmt(n_untreated)`** field-measured taxa with no flora data fall in no FPM or TFSS treatment.
+
+Expected and actual gain of each wave ranked in advance. Both count field
+taxa with no flora data from datasets outside the wave. *Expected* counts
+those matched to the treatment by family and region. *Actual* counts those
+that now have flora data from the dataset, in any region. Datasets in one
+wave can share taxa.
+
+```{r}
+knitr::kable(wave_gain, align = c("r", "l", "l", "r", "r"))
 ```
