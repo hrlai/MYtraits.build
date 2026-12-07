@@ -162,19 +162,19 @@ compare_re <- "\\b(than in|as in|like (that|those) of|similar to|differs|unlike)
 
 # Sentence organs (the description order of the FPM guide)
 sent_organs <- tribble(
-  ~organ            , ~re                                                                                                                              ,
+  ~organ            , ~re                                                                                                                                                     ,
   "habit"           , "^((small|medium|medium-sized|big|large|slender|usually a|or|to|and) )*(trees?|treelets?|shrubs?)\\b|^(dioecious|monoecious)\\b|^(stem|stilt roots)\\b" ,
   # "Bark of twig not flaky" (H. xanthina subsp. macrophylla) is twig bark
-  "twigs"           , "^(young |older )?twigs?|^bark of (the )?twigs?"                                                                                 ,
-  "bark"            , "^bark"                                                                                                                          ,
-  "leaf bud"        , "^(terminal )?leaf buds?"                                                                                                        ,
-  "leaves"          , "^leaves|^leaf\\b(?! buds?)"                                                                                                     ,
-  "inflorescences"  , "^(male |female )?inflorescences?"                                                                                               ,
-  "infructescences" , "^infructescences?"                                                                                                              ,
-  "male flowers"    , "^male (flowers?|buds?)\\b"                                                                                                      ,
-  "female flowers"  , "^female (flowers?|buds?)\\b"                                                                                                    ,
-  "flowers"         , "^flowers?\\b"                                                                                                                   ,
-  "fruits"          , "^fruits?\\b"                                                                                                                    ,
+  "twigs"           , "^(young |older )?twigs?|^bark of (the )?twigs?"                                                                                                        ,
+  "bark"            , "^bark"                                                                                                                                                 ,
+  "leaf bud"        , "^(terminal )?leaf buds?"                                                                                                                               ,
+  "leaves"          , "^leaves|^leaf\\b(?! buds?)"                                                                                                                            ,
+  "inflorescences"  , "^(male |female )?inflorescences?"                                                                                                                      ,
+  "infructescences" , "^infructescences?"                                                                                                                                     ,
+  "male flowers"    , "^male (flowers?|buds?)\\b"                                                                                                                             ,
+  "female flowers"  , "^female (flowers?|buds?)\\b"                                                                                                                           ,
+  "flowers"         , "^flowers?\\b"                                                                                                                                          ,
+  "fruits"          , "^fruits?\\b"                                                                                                                                           ,
   "seeds"           , "^seeds?\\b"
 )
 # Piece and chunk labels inside a sentence
@@ -431,11 +431,15 @@ score_chunk <- function(cl) {
       # occasionally with stilt roots" (family) do not make trees rare
       gf_words <- words |>
         str_remove_all(paste0(
-          "\\b((", paste(flora_qual_words, collapse = "|"), ") )?",
+          "\\b((",
+          paste(flora_qual_words, collapse = "|"),
+          ") )?",
           "(dioecious|monoecious|paroecious)( or)?\\b"
         )) |>
         str_remove(paste0(
-          "\\s(", paste(flora_qual_words, collapse = "|"), ") with\\b.*$"
+          "\\s(",
+          paste(flora_qual_words, collapse = "|"),
+          ") with\\b.*$"
         ))
       add(cat_rows("plant_growth_form", gf_words))
       add(cat_rows("sex_type", lx))
@@ -545,7 +549,9 @@ score_chunk <- function(cl) {
         add(num_rows("petiole_length", l, cq_text = x))
       }
       w <- grab(x, "(wide|broad)")
-      if (!is.na(w)) add(num_rows("petiole_width", w, cq_text = x))
+      if (!is.na(w)) {
+        add(num_rows("petiole_width", w, cq_text = x))
+      }
       # "petiole 0.6--1.5 cm long, 0.1--0.3 cm thick" (TFSS): a terete
       # petiole's thickness is its width (Coode_2018, Kochummen_1995)
       th <- grab(x, "thick")
@@ -793,9 +799,7 @@ score_chunk <- function(cl) {
       core <- str_squish(str_remove(lx, "^fruits?\\b"))
       piece <- str_to_lower(cl$piece_text)
       add(cat_rows("fruit_dehiscence", lx))
-      if (
-        !hairs_chunk && !str_detect(lx, "infructescence|together|panicle")
-      ) {
+      if (!hairs_chunk && !str_detect(lx, "infructescence|together|panicle")) {
         add(size_rows("fruit_length", "fruit_width", x))
       }
       # "glabrous", "red or brownish tomentose"; not "tomentose or early
@@ -1494,8 +1498,8 @@ flags <- taxa |>
     )
   ) |>
   bind_rows(tribble(
-    ~taxon_name                                    , ~taxon_rank , ~status         , ~n_mapped_rows , ~flag                                                                                                                                                                      ,
-    "Knema latericia subsp. ridleyi forma nana"    , "forma"     , "remark only"   , 0L             , "Named in a remark under subsp. ridleyi (printed 420) that compares it with the subspecies and with K. minima; no description, so not scored (comparison kept as unmapped Distribution text).",
-    "Myristica fragrans"                           , "species"   , "cultivated"    , 0L             , "Nutmeg; named only in the family Uses paragraph (printed 336); no description or habit statement, so not scored."
+    ~taxon_name                                 , ~taxon_rank , ~status       , ~n_mapped_rows , ~flag                                                                                                                                                                                          ,
+    "Knema latericia subsp. ridleyi forma nana" , "forma"     , "remark only" , 0L             , "Named in a remark under subsp. ridleyi (printed 420) that compares it with the subspecies and with K. minima; no description, so not scored (comparison kept as unmapped Distribution text)." ,
+    "Myristica fragrans"                        , "species"   , "cultivated"  , 0L             , "Nutmeg; named only in the family Uses paragraph (printed 336); no description or habit statement, so not scored."
   ))
 write_csv(flags, file.path(raw_dir, "taxon_flags.csv"), na = "")

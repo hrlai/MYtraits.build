@@ -23,7 +23,24 @@ source(".github/skills/extract-traits-from-floras-my/scripts/flora_segment.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 
 pdf_file <- "inst/extdata/myflora/pdf/TFSS/Myristicaceae.pdf"
-plate_pages <- c(13, 18, 37, 42, 60, 63, 67, 94, 96, 103, 105, 107, 117, 120, 127, 144)
+plate_pages <- c(
+  13,
+  18,
+  37,
+  42,
+  60,
+  63,
+  67,
+  94,
+  96,
+  103,
+  105,
+  107,
+  117,
+  120,
+  127,
+  144
+)
 genera <- c("Endocomia", "Gymnacranthera", "Horsfieldia", "Knema", "Myristica")
 gen_re <- paste(genera, collapse = "|")
 
@@ -117,7 +134,9 @@ headers <- list(
         TRUE ~ "forma"
       )
     },
-    block = \(x, sp) paste(sp, str_extract(x, "(subsp\\.|var\\.|forma) [a-z-]+"))
+    block = \(x, sp) {
+      paste(sp, str_extract(x, "(subsp\\.|var\\.|forma) [a-z-]+"))
+    }
   )
 )
 
