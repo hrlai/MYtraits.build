@@ -9,15 +9,15 @@
 
 | Priority | What it takes | Traits | Taxa |
 |----|----|---:|---:|
-| **1. Clone** an existing trait | Copy an APD trait to another organ: same type, units and levels | 29 | 8682 |
+| **1. Clone** an existing trait | Copy an APD trait to another organ: same type, units and levels | 30 | 10382 |
 | **2. New trait**, simple levels | New definition; levels are obvious | 2 | 33 |
-| 3\. Later, for discussion | New levels or a new vocabulary; no action now | 14 | 2996 |
+| 3\. Later, for discussion | New levels or a new vocabulary; no action now | 15 | 3768 |
 
 **Priority requests** (please consider these first, whatever their taxon count; marked **priority** below): `latex_colour`, `latex_presence`.
 
-**Quick wins** (clones with most taxa): `leaf_lateral_vein_pairs_count` (1146), `branch_terminal_twig_diameter` (620), `petiole_hairs` (607), `bark_inner_colour` (566), `flower_ovary_hairs` (453).
+**Quick wins** (clones with most taxa): `leaf_lateral_vein_pairs_count` (1606), `branch_terminal_twig_diameter` (1001), `bark_inner_colour` (715), `petiole_hairs` (644), `sapwood_colour` (522).
 
-*Taxa* counts taxon descriptions that state the character; a taxon described in two floras counts twice. *Families* counts plant families. Counts come from 34 flora datasets.
+*Taxa* counts taxon descriptions that state the character; a taxon described in two floras counts twice. *Families* counts plant families. Counts come from 36 flora datasets.
 
 The same list as a table, [`requests.csv`](requests.csv). In R:
 
@@ -31,35 +31,36 @@ Each new trait copies an APD trait for another organ. Type, units and levels sta
 
 | Copy this APD trait | New trait | Taxa | Families | Example (dataset, printed page) |
 |----|----|---:|---:|----|
-| `fruit_surface_hairs`<br>categorical: glabrous / hairy | `flower_ovary_hairs` | 453 | 12 | "villous or glabrous" (Chai_2002, p. 210) |
+| `fruit_surface_hairs`<br>categorical: glabrous / hairy | `flower_ovary_hairs` | 456 | 14 | "villous or glabrous" (Chai_2002, p. 210) |
 |  | `flower_sepal_hairs` | 423 | 12 | "hairy outside" (Turner_2014, p. 80) |
-|  | `flower_petal_hairs` | 387 | 9 | "outside with scales like that of the twigs" (Mabberley_2007, p. 47) |
-|  | `flower_style_hairs` | 193 | 7 | "glabrous" (Ashton_2004, p. 75) |
+|  | `flower_petal_hairs` | 390 | 10 | "outside with scales like that of the twigs" (Mabberley_2007, p. 47) |
+|  | `flower_style_hairs` | 311 | 12 | "glabrous" (Ashton_2004, p. 75) |
+|  | `flower_bract_hairs` | 156 | 11 | "bracteoles hairy outside" (Nooteboom_2010, p. 225) |
 |  | `flower_filament_hairs` | 154 | 9 | "filaments short and villous" (Chai_2002, p. 234) |
-|  | `flower_bract_hairs` | 149 | 10 | "bracteoles hairy outside" (Nooteboom_2010, p. 225) |
-| `stem_hairs`<br>categorical: glabrous / hairy | `petiole_hairs` | 607 | 15 | "reddish-brown tomentose" (Chai_2002, p. 207) |
-|  | `inflorescence_hairs` | 314 | 13 | "Inflorescences densely covered with brown stellate hairs" (Mabberley_2007, p. 38) |
+|  | `flower_anther_hairs` | 131 | 6 | "hairy" (Chai_2002, p. 206) |
+| `leaflet_count`<br>numeric, {count} | `leaf_lateral_vein_pairs_count` | 1606 | 18 | "lateral veins 8--22 pairs" (Ashton_2004, p. 73) |
+| `stem_hairs`<br>categorical: glabrous / hairy | `petiole_hairs` | 644 | 16 | "reddish-brown tomentose" (Chai_2002, p. 207) |
+|  | `inflorescence_hairs` | 360 | 14 | "Inflorescences densely covered with brown stellate hairs" (Mabberley_2007, p. 38) |
 |  | `pedicel_hairs` | 236 | 7 | "pedicels glabrous or pubescent" (Turner_2014, p. 177) |
 |  | `stipule_hairs` | 190 | 6 | "reddish-brown tomentose outside" (Chai_2002, p. 207) |
-| `leaflet_count`<br>numeric, {count} | `leaf_lateral_vein_pairs_count` | 1146 | 17 | "lateral veins 8--22 pairs" (Ashton_2004, p. 73) |
-| `petiole_length`<br>numeric, cm | `stipule_length` | 417 | 6 | "Stipules to 5 x 0.8 cm" (Ashton_2004, p. 92) |
-|  | `leaf_acumen_length` | 235 | 8 | "acumen c. 10 mm long" (Soepadmo_2000, p. 8) |
-|  | `petiole_thickness` | 217 | 10 | "0.5--1 mm thick" (Turner_2014, p. 12) |
-|  | `petiolule_length` | 212 | 4 | "petiolules 0--0.5 cm long" (Mabberley_2007, p. 38) |
-| `bark_colour`<br>categorical, 11 levels | `bark_inner_colour` | 566 | 10 | "inner bark yellow-brown" (Mabberley_2007, p. 37) |
-|  | `sapwood_colour` | 444 | 12 | "Sapwood pale yellowish brown" (Mabberley_2007, p. 37) |
+| `bark_colour`<br>categorical, 11 levels | `bark_inner_colour` | 715 | 12 | "inner bark yellow-brown" (Mabberley_2007, p. 37) |
+|  | `sapwood_colour` | 522 | 13 | "Sapwood pale yellowish brown" (Mabberley_2007, p. 37) |
 |  | `latex_colour` **priority** | 60 | 3 | "latex white" (Mabberley_2007, p. 37) |
-| `branch_terminal_twig_length`<br>numeric, mm | `branch_terminal_twig_diameter` | 620 | 11 | "Twigs c. 3 mm diameter apically" (Ashton_2004, p. 92) |
-| `flower_perianth_parts_count`<br>numeric, {count} | `fruit_wing_count` | 216 | 2 | "5-merous" (Ashton_2004, p. 63) |
-|  | `flower_petal_count` | 165 | 8 | "petals absent or 2--6" (Adema_1996, p. 263) |
-|  | `flower_sepal_count` | 79 | 6 | "sepals (2--)3(--4)" (Turner_2014, p. 1) |
+| `petiole_length`<br>numeric, cm | `stipule_length` | 417 | 6 | "Stipules to 5 x 0.8 cm" (Ashton_2004, p. 92) |
+|  | `leaf_acumen_length` | 332 | 9 | "to 15 mm long" (Ashton_2011, p. 97) |
+|  | `petiole_thickness` | 254 | 11 | "0.5--1 mm thick" (Turner_2014, p. 12) |
+|  | `petiolule_length` | 212 | 4 | "petiolules 0--0.5 cm long" (Mabberley_2007, p. 38) |
+| `branch_terminal_twig_length`<br>numeric, mm | `branch_terminal_twig_diameter` | 1001 | 12 | "Twigs c. 3 mm diameter apically" (Ashton_2004, p. 92) |
+| `flower_perianth_parts_count`<br>numeric, {count} | `flower_sepal_count` | 224 | 11 | "shallowly to deeply 3--5(--6)-lobed" (Mabberley_2007, p. 25) |
+|  | `fruit_wing_count` | 216 | 2 | "5-merous" (Ashton_2004, p. 63) |
+|  | `flower_petal_count` | 167 | 9 | "petals absent or 2--6" (Adema_1996, p. 263) |
 | `pedicel_length`<br>numeric, mm | `fruit_pedicel_length` | 326 | 7 | "on c. 0.3 cm stalks" (Ng_2002, p. 40) |
 |  | `fruit_monocarp_stipe_length` | 111 | 1 | "stipes 3--10 mm long" (Turner_2014, p. 12) |
 | `fruit_length`<br>numeric, mm | `fruit_wing_length` | 403 | 2 | "calyx tube to 1.2 cm diameter" (Ashton_2004, p. 73) |
 | `flower_fertile_stamens_count`<br>numeric, {count} | `flower_staminodes_count` | 105 | 6 | "staminodes 6--12 or absent" (Soepadmo_2000, p. 1) |
 |  | `flower_anther_locule_count` | 35 | 1 | "anther locules 12--20" (DeWilde_2018, p. 151) |
 | `seeds_per_fruit`<br>numeric, {count}/{count} | `fruit_monocarp_count` | 128 | 1 | "with 1–many seeds arranged in 1 or more rows" (Turner_2014, p. 2) |
-| `plant_height`<br>numeric, m | `buttress_height` | 91 | 9 | "1 m out and 4 cm thick" (Mabberley_2007, p. 38) |
+| `plant_height`<br>numeric, m | `buttress_height` | 97 | 11 | "1 m out and 4 cm thick" (Mabberley_2007, p. 38) |
 
 ## 2. New traits with simple levels
 
@@ -74,17 +75,18 @@ These need new levels or a new vocabulary. We list them so you can see what is c
 
 | Trait | Needs | Taxa | Families | Notes |
 |----|----|---:|---:|----|
-| `leaf_tertiary_venation_pattern` | new vocabulary | 1019 | 14 | Needs a vocabulary, e.g. scalariform / reticulate. |
-| `leaf_texture` | new levels | 876 | 16 | Needs levels, e.g. membranous / chartaceous / coriaceous. |
-| `stipule_persistence` | new levels | 275 | 4 | Caducous / persistent. |
-| `leaf_midrib_upper_surface` | new levels | 257 | 12 | Raised / flat / sunken above. |
-| `bract_persistence` | new levels | 228 | 7 | Caducous / persistent. |
+| `leaf_tertiary_venation_pattern` | new vocabulary | 1255 | 15 | Needs a vocabulary, e.g. scalariform / reticulate. |
+| `leaf_texture` | new levels | 1019 | 17 | Needs levels, e.g. membranous / chartaceous / coriaceous. |
+| `leaf_midrib_upper_surface` | new levels | 354 | 13 | Raised / flat / sunken above. |
+| `bract_persistence` | new levels | 315 | 8 | Caducous / persistent. |
+| `stipule_persistence` | new levels | 276 | 5 | Caducous / persistent. |
+| `leaf_glands` | new levels | 206 | 5 | Gland dots (Myrtaceae, Rutaceae) and basal glands (Chrysobalanaceae); see leaflet_glands. |
 | `fruit_wall_texture` | new levels | 120 | 3 | Needs levels, e.g. coriaceous / woody. |
 | `fruit_mesocarp_texture` | new vocabulary | 49 | 3 |  |
 | `inflorescence_position` | new levels | 47 | 2 | Axillary / terminal / cauliflorous. |
 | `fruit_endocarp_texture` | new vocabulary | 41 | 2 |  |
 | `exudate_colour` | new levels | 32 | 2 | Dammar or resin colour (#171). |
-| `aril_colour` | new levels | 29 | 3 | Aril colour (DeWilde_2018 q6; \#177). |
+| `aril_colour` | new levels | 31 | 3 | Aril colour (DeWilde_2018 q6; \#177). |
 | `leaflet_glands` | new levels | 10 | 1 | Leguminosae (Hou_2000; \#188). |
 | `fruit_valve_texture` | new levels | 8 | 0 | Pod valve texture; twisting during dehiscence (Hou_2000; \#188). |
 | `fruit_spines` | new levels | 5 | 1 | Sindora pods (Hou_2000; \#188). |
@@ -102,35 +104,36 @@ These requests are now on the austraits.build `develop` branch. Thank you.
 
 | Trait | Flora wording (organ \| character) | Datasets | Template definition | Notes |
 |----|----|----|----|----|
-| `flower_ovary_hairs` | ovary \| indumentum | Adema_1996; Ashton_2004; Chai_2002; Coode_2018; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
+| `flower_ovary_hairs` | ovary \| indumentum | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; Coode_2018; DeWilde_2000; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
 | `flower_sepal_hairs` | sepals \| indumentum; calyx \| indumentum | Adema_1996; Ashton_2004; Chai_2002; Coode_2018; Hou_2000; Jones_1995; Kochummen_1995; Kochummen_1996; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
-| `flower_petal_hairs` | petals \| indumentum; outer petals \| indumentum; inner petals \| indumentum | Adema_1996; Ashton_2004; Coode_2018; Hou_2000; Jones_1995; Kochummen_1995; Kochummen_1996; Mabberley_2007; Prance_1995; Prance_2012; Turner_2014 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
-| `flower_style_hairs` | style \| indumentum | Adema_1996; Ashton_2004; Hou_2000; Jones_1995; Kochummen_1996; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
+| `flower_petal_hairs` | petals \| indumentum; outer petals \| indumentum; inner petals \| indumentum | Adema_1996; Ashton_2004; Ashton_2011; Coode_2018; Hou_2000; Jones_1995; Kochummen_1995; Kochummen_1996; Mabberley_2007; Prance_1995; Prance_2012; Turner_2014 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
+| `flower_style_hairs` | style \| indumentum; styles \| indumentum | Adema_1996; Ashton_2004; Chai_2002; DeWilde_2000; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
+| `flower_bract_hairs` | bracts \| indumentum | Adema_1996; Ashton_2011; Chai_2002; DeWilde_2000; DeWilde_2018; Hou_2000; Kochummen_1996; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. | Includes bracteoles. |
 | `flower_filament_hairs` | filaments \| indumentum | Adema_1996; Ashton_2004; Chai_2002; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Prance_1995; Prance_2012; Soepadmo_2000 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
-| `flower_bract_hairs` | bracts \| indumentum | Adema_1996; Chai_2002; DeWilde_2018; Hou_2000; Kochummen_1996; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. | Includes bracteoles. |
-| `petiole_hairs` | petiole \| indumentum; rachis \| indumentum | Adema_1996; Ashton_2004; Berhaman_1995; Chai_2002; DeKok_2023; DeWilde_2018; Hou_2000; Jaman_2020; Jones_1995; Kochummen_2000; Mabberley_2007; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Variable describing whether plant stems have hairs (trichomes). | Includes the rachis of compound leaves. |
-| `inflorescence_hairs` | inflorescences \| indumentum | Adema_1996; Ashton_2004; Chai_2002; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Variable describing whether plant stems have hairs (trichomes). |  |
+| `flower_anther_hairs` | anthers \| indumentum | Adema_1996; Ashton_2004; Chai_2002; Hou_2000; Mabberley_2007; Prance_1995; Prance_2012; Wilkie_2011 | Surface hairiness of a mature fruit, including vestiture (trichome cover) and bristles. |  |
+| `leaf_lateral_vein_pairs_count` | leaf lateral veins \| count; lateral veins \| count; leaflet lateral veins \| count; veins \| count | Adema_1996; Ashton_2004; Ashton_2011; Berhaman_1995; Chai_2002; Coode_2018; DeKok_2023; DeWilde_2000; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Lim_2010; Mabberley_2007; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | The count of leaflets that comprise a single leaf . | Pairs of secondary veins. |
+| `petiole_hairs` | petiole \| indumentum; rachis \| indumentum | Adema_1996; Ashton_2004; Ashton_2011; Berhaman_1995; Chai_2002; DeKok_2023; DeWilde_2000; DeWilde_2018; Hou_2000; Jaman_2020; Jones_1995; Kochummen_2000; Mabberley_2007; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Variable describing whether plant stems have hairs (trichomes). | Includes the rachis of compound leaves. |
+| `inflorescence_hairs` | inflorescences \| indumentum | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; DeWilde_2000; DeWilde_2018; Hou_2000; Jones_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Variable describing whether plant stems have hairs (trichomes). |  |
 | `pedicel_hairs` | pedicels \| indumentum | Adema_1996; Ashton_2004; Chai_2002; Jones_1995; Kochummen_1996; Mabberley_2007; Turner_2014 | Variable describing whether plant stems have hairs (trichomes). |  |
 | `stipule_hairs` | stipules \| indumentum | Ashton_2004; Chai_2002; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Variable describing whether plant stems have hairs (trichomes). |  |
-| `leaf_lateral_vein_pairs_count` | leaf lateral veins \| count; lateral veins \| count; veins \| count | Adema_1996; Ashton_2004; Berhaman_1995; Chai_2002; Coode_2018; DeKok_2023; DeWilde_2018; Jones_1995; Kochummen_1996; Kochummen_2000; Lim_2010; Mabberley_2007; Ng_2002; Nooteboom_2010; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | The count of leaflets that comprise a single leaf . | Pairs of secondary veins. |
-| `stipule_length` | stipules \| size | Ashton_2004; CampbellGasis_1996; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. | Width often given too. |
-| `leaf_acumen_length` | leaf acumen \| size | Ashton_2004; Chai_2002; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Soepadmo_2000 | Length of the petiole from the leaf base to the leaf axil. | Length of the drip tip. |
-| `petiole_thickness` | petiole \| size | Adema_1996; Ashton_2004; Chai_2002; DeWilde_2018; Jones_1995; Kochummen_2000; Mabberley_2007; Soepadmo_2000; Turner_2014; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. | Unmapped petiole sizes are mostly thickness (Turner_2014, 115 taxa; \#183); check for lengths missed. |
-| `petiolule_length` | petiolules \| size | Adema_1996; Hou_2000; Jones_1995; Mabberley_2007; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. |  |
-| `bark_inner_colour` | inner bark \| colour | Adema_1996; Ashton_2004; Chai_2002; DeKok_2023; Hou_2000; Kochummen_1996; Kochummen_2000; Mabberley_2007; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | The dominant colour of the bark. | Slash colour of tree floras; levels as bark_colour. |
-| `sapwood_colour` | sapwood \| colour | Adema_1996; Ashton_2004; Chai_2002; DeKok_2023; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011; Yao_2010 | The dominant colour of the bark. | Slash colour of tree floras; levels as bark_colour. |
+| `bark_inner_colour` | inner bark \| colour | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; DeKok_2023; DeWilde_2000; Hou_2000; Kochummen_1996; Kochummen_2000; Mabberley_2007; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | The dominant colour of the bark. | Slash colour of tree floras; levels as bark_colour. |
+| `sapwood_colour` | sapwood \| colour | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; DeKok_2023; DeWilde_2000; DeWilde_2018; Hou_2000; Kochummen_1995; Kochummen_1996; Kochummen_2000; Mabberley_2007; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011; Yao_2010 | The dominant colour of the bark. | Slash colour of tree floras; levels as bark_colour. |
 | `latex_colour` | latex \| colour | Chai_2002; Kochummen_2000; Mabberley_2007 | The dominant colour of the bark. | Priority request (user, 2026-12-07). Latex is the defining character of Sapotaceae (Chai_2002) and common in Moraceae (Kochummen_2000) and Aglaia (Meliaceae, Mabberley_2007): white, creamy or yellowish. Levels as bark_colour. |
-| `branch_terminal_twig_diameter` | twigs \| size | Adema_1996; Ashton_2004; Chai_2002; DeWilde_2018; Kochummen_1996; Kochummen_2000; Mabberley_2007; Ng_2002; Nooteboom_2010; Turner_2014; Wilkie_2011 | Length of the terminal twig, the length of stem beyond the final branching node. | Twig diameter, often near the apex. stem_diameter is at the plant base. |
+| `stipule_length` | stipules \| size | Ashton_2004; CampbellGasis_1996; Hou_2000; Kochummen_2000; Prance_1995; Prance_2012; Soepadmo_2000; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. | Width often given too. |
+| `leaf_acumen_length` | leaf acumen \| size | Ashton_2004; Ashton_2011; Chai_2002; Kochummen_1996; Kochummen_2000; Mabberley_2007; Nooteboom_2010; Prance_1995; Soepadmo_2000 | Length of the petiole from the leaf base to the leaf axil. | Length of the drip tip. |
+| `petiole_thickness` | petiole \| size | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; DeWilde_2000; DeWilde_2018; Jones_1995; Kochummen_2000; Mabberley_2007; Soepadmo_2000; Turner_2014; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. | Unmapped petiole sizes are mostly thickness (Turner_2014, 115 taxa; \#183); check for lengths missed. |
+| `petiolule_length` | petiolules \| size | Adema_1996; Hou_2000; Jones_1995; Mabberley_2007; Wilkie_2011 | Length of the petiole from the leaf base to the leaf axil. |  |
+| `branch_terminal_twig_diameter` | twigs \| size; twigs \| count | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; DeWilde_2000; DeWilde_2018; Kochummen_1996; Kochummen_2000; Mabberley_2007; Ng_2002; Nooteboom_2010; Turner_2014; Wilkie_2011 | Length of the terminal twig, the length of stem beyond the final branching node. | Twig diameter, often near the apex. stem_diameter is at the plant base. Twig diameter read as a count. |
+| `flower_sepal_count` | calyx \| count; sepals \| count | Adema_1996; Ashton_2004; Ashton_2011; Chai_2002; Hou_2000; Jones_1995; Kochummen_1996; Mabberley_2007; Nooteboom_2010; Prance_1995; Prance_2012; Turner_2014; Wilkie_2011 | The total number of perianth parts, including sepals, petals, or any form of tepal. | Calyx lobe counts. flower_perianth_parts_count counts all perianth parts together. |
 | `fruit_wing_count` | fruit calyx \| count | Ashton_2004; DeKok_2023; Ng_2002 | The total number of perianth parts, including sepals, petals, or any form of tepal. | Number of wing-like calyx lobes (#171). |
-| `flower_petal_count` | petals \| count | Adema_1996; Ashton_2004; Hou_2000; Jones_1995; Kiew_2015; Kochummen_1996; Mabberley_2007; Prance_1995; Prance_2012; Turner_2014 | The total number of perianth parts, including sepals, petals, or any form of tepal. | flower_perianth_parts_count counts all perianth parts together. |
-| `flower_sepal_count` | sepals \| count | Adema_1996; Ashton_2004; Chai_2002; Jones_1995; Prance_2012; Turner_2014 | The total number of perianth parts, including sepals, petals, or any form of tepal. | flower_perianth_parts_count counts all perianth parts together. |
+| `flower_petal_count` | petals \| count | Adema_1996; Ashton_2004; Ashton_2011; Hou_2000; Jones_1995; Kiew_2015; Kochummen_1996; Mabberley_2007; Prance_1995; Prance_2012; Turner_2014 | The total number of perianth parts, including sepals, petals, or any form of tepal. | flower_perianth_parts_count counts all perianth parts together. |
 | `fruit_pedicel_length` | fruit stalk \| size; fruiting pedicels \| size | Adema_1996; Chai_2002; Coode_2018; DeKok_2023; Kochummen_1996; Ng_2002; Turner_2014; Wilkie_2011 | Length of the pedicel, the stalk supporting a single flower. | The skill keeps fruiting pedicels apart from flower pedicels (Turner_2014). |
 | `fruit_monocarp_stipe_length` | monocarp stipe \| size | Turner_2014 | Length of the pedicel, the stalk supporting a single flower. | Stipe of each monocarp (Turner_2014 q1; \#183). |
 | `fruit_wing_length` | fruit calyx \| size | Ashton_2004; DeKok_2023; Ng_2002 | Linear dimension from the base to the apex of a fresh fruit, even if this is not the longest dimension. | Dipterocarp fruit wings (enlarged calyx lobes); main dispersal character (Ashton_2004 q1, \#171). |
 | `flower_staminodes_count` | staminodes \| count | Chai_2002; Jones_1995; Prance_1995; Prance_2012; Soepadmo_2000; Turner_2014; Wilkie_2011 | Count of fertile stamens in bisexual or male flowers; does not score female flowers. |  |
 | `flower_anther_locule_count` | male flower anther locules \| count | DeWilde_2018 | Count of fertile stamens in bisexual or male flowers; does not score female flowers. | Myristicaceae anther locules (DeWilde_2018 q3; \#177). |
 | `fruit_monocarp_count` | monocarps \| count | Turner_2014 | Number of seeds produced per fruit. | Monocarps per apocarpous fruit (Turner_2014 q1; \#183). |
-| `buttress_height` | buttresses \| size; buttress \| size | Ashton_2004; Berhaman_1995; Chai_2002; Hou_2000; Kochummen_2000; Mabberley_2007; NorEzzawanis_2010_2; Prance_2012; Pungga_1996; Soepadmo_2000; Wilkie_2011 | Maximum vertical height of the vegetative shoot system for a taxon in a given location. | Buttress height (#171). |
+| `buttress_height` | buttresses \| size; buttress \| size | Ashton_2004; Ashton_2011; Berhaman_1995; Chai_2002; DeWilde_2000; Hou_2000; Kochummen_2000; Mabberley_2007; NorEzzawanis_2010_2; Prance_2012; Pungga_1996; Soepadmo_2000; Wilkie_2011 | Maximum vertical height of the vegetative shoot system for a taxon in a given location. | Buttress height (#171). |
 | `leaf_domatia` | domatia \| presence | Coode_2018 |  |  |
 | `latex_presence` | latex \| description |  |  | Priority request (user, 2026-12-07), with latex_colour. Presence or absence of latex in bark, leaves or fruit. Shows 0 taxa because this wording is pooled as free text (organ latex, character description): Sapotaceae 'Latex present' (Chai_2002, p. 203), Parartocarpus 'latex abundant' (Kochummen_2000), Diospyros 'without latex' (DeKok_2023). |
 
