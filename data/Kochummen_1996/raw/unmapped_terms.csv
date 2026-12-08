@@ -3,8 +3,8 @@ section,text,115,Anacardiaceae,"About 70 genera with c. 600 species, distributed
 leaf intercostal venation,venation,80,Androtium astylum,intercostal veins reticulate,5
 leaf lateral veins,count,79,Androtium astylum,lateral veins 5--13 pairs,5
 leaf lateral veins,description,76,Androtium astylum,visible on both surfaces,5
-fruits,description,74,Campnosperma,solid or hollow septum,13
 leaf intercostal venation,description,73,Buchanania insignis,visible on both surfaces,12
+fruits,description,67,Campnosperma,solid or hollow septum,13
 leaf midrib,description,65,Mangifera,midrib raised above,32
 petals,description,58,Anacardiaceae,imbricate or valvate,1
 inner bark,colour,52,Anacardiaceae,inner bark reddish,1
@@ -104,11 +104,11 @@ fruits,persistence,6,Anacardiaceae,sometimes subtended by persistent enlarged ca
 habit,armature,6,Semecarpus,often spiny when young with irritant creamy or black sap,72
 leaf papillae,description,6,Melanochyla castaneifolia,very faint to obscure,54
 leaf rachis,description,6,Koordersiodendron pinnatum,rachis not swollen at base,32
-leaflets,indumentum,6,Dracontomelon dao,Leaflets glabrous or sparsely hairy below,18
 ovary,size,6,Parishia insignis,c. 1.5 mm diameter,61
 flowers,count,5,Mangifera,4-or 5-merous,32
 leaf petiole,size,5,Buchanania sessifolia,petioles absent or 1.5--3 cm long,12
 leaf surface,indumentum,5,Melanochyla elmeri,upper surface glabrous,55
+leaflets,indumentum,5,Dracontomelon dao,Leaflets glabrous or sparsely hairy below,18
 anthers,count,4,Anacardiaceae,2-locular with 4 pollen sacs,1
 calyx lobes,colour,4,Mangifera magnifica,sepals yellowish white or with red tinge when fresh,42
 fruit stalk,description,4,Gluta laxiflora,stalks obscure,26

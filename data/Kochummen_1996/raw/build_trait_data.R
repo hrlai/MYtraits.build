@@ -815,7 +815,7 @@ leaf_hairs <- function(pieces, em) {
           ")[a-z]* (or|to) [a-z -]*glabr|",
           change_re,
           "|except|midrib|vein|domatia|margin|petiole|base|when|dry|",
-          "^or |\\bbut\\b|usually|sometimes|rarely|often|almost|subglabrous|",
+          "^or |\\bbut\\b|usually|sometimes|rarely|often|almost|",
           "mostly|only"
         )
       )) ||

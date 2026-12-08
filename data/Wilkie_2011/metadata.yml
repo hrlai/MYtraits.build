@@ -33,6 +33,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the tree Sterculiaceae s.l. of Sabah and Sarawak
     (11 genera, 48 species), extracted from the family treatment in the Tree
@@ -208,6 +209,16 @@ traits:
       Flower colour from the first piece of the flower sentence ('Flowers
       white'); colours of anthers, the calyx inside or outside, colour
       changes, dried flowers and male or female flower sentences not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -888,6 +899,21 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow'
     replace: 'yellow_orange'
+  - trait_name: flower_colour_detailed
+    find: 'green pinkish red'
+    replace: 'green pink red'
+  - trait_name: flower_colour_detailed
+    find: 'green reddish'
+    replace: 'green red'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish'
+    replace: 'pink'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish green'
+    replace: 'pink green'
+  - trait_name: flower_colour_detailed
+    find: 'reddish'
+    replace: 'red'
   - trait_name: flower_perianth_symmetry
     find: 'radially_symmetrical'
     replace: 'actinomorphic_general'
@@ -912,6 +938,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'globose obovoid'
     replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
   - trait_name: fruit_surface_hairs
     find: 'hairs'
     replace: 'hairy'
@@ -946,6 +975,15 @@ substitutions:
     find: 'axillary racemose paniculate'
     replace: 'axillary raceme panicle'
   - trait_name: inflorescence_type
+    find: 'axillary sub-terminal panicle'
+    replace: 'axillary terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'axillary sub-terminal paniculate'
+    replace: 'axillary terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'axillary sub-terminal paniculate racemose'
+    replace: 'axillary terminal panicle raceme'
+  - trait_name: inflorescence_type
     find: 'axillary terminal cymose solitary'
     replace: 'axillary terminal cyme solitary'
   - trait_name: inflorescence_type
@@ -963,6 +1001,27 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'racemose paniculate'
     replace: 'raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'sub-terminal axillary panicle'
+    replace: 'terminal axillary panicle'
+  - trait_name: inflorescence_type
+    find: 'sub-terminal axillary raceme'
+    replace: 'terminal axillary raceme'
+  - trait_name: inflorescence_type
+    find: 'sub-terminal panicle'
+    replace: 'terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'sub-terminal raceme'
+    replace: 'terminal raceme'
+  - trait_name: inflorescence_type
+    find: 'sub-terminal racemose paniculate'
+    replace: 'terminal raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'terminal sub-terminal axillary panicle'
+    replace: 'terminal axillary panicle'
+  - trait_name: inflorescence_type
+    find: 'terminal sub-terminal panicle raceme'
+    replace: 'terminal panicle raceme'
   - trait_name: leaf_apex_shape
     find: 'acumen'
     replace: 'acuminate'
@@ -1003,8 +1062,20 @@ substitutions:
     find: 'cordate asymmetric'
     replace: 'cordate oblique'
   - trait_name: leaf_base_shape
+    find: 'cordate sub-cordate truncate'
+    replace: 'cordate truncate'
+  - trait_name: leaf_base_shape
     find: 'rounded cordate asymmetric'
     replace: 'rounded cordate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded sub-cordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'sub-acute'
+    replace: 'acute'
+  - trait_name: leaf_base_shape
+    find: 'sub-cordate'
+    replace: 'cordate'
   - trait_name: leaf_base_shape
     find: 'truncate cordate asymmetric'
     replace: 'truncate cordate oblique'
@@ -1075,7 +1146,13 @@ substitutions:
     find: 'elliptic round'
     replace: 'elliptical orbicular'
   - trait_name: leaf_shape
+    find: 'elliptic sub-ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
     find: 'narrowly_elliptic broadly_elliptic ovate elliptic orbicular'
+    replace: 'narrowly_elliptical widely_elliptical ovate elliptical orbicular'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic broadly_elliptic ovate elliptic sub-orbicular'
     replace: 'narrowly_elliptical widely_elliptical ovate elliptical orbicular'
   - trait_name: leaf_shape
     find: 'narrowly_elliptic elliptic oblanceolate'
@@ -1150,11 +1227,20 @@ substitutions:
     find: 'ellipsoid globose'
     replace: 'ellipsoid globoid'
   - trait_name: seed_shape
+    find: 'ellipsoid sub-ellipsoid'
+    replace: 'ellipsoid'
+  - trait_name: seed_shape
     find: 'globose'
     replace: 'globoid'
   - trait_name: seed_shape
     find: 'globose ellipsoid'
     replace: 'globoid ellipsoid'
+  - trait_name: seed_shape
+    find: 'sub-ellipsoid'
+    replace: 'ellipsoid'
+  - trait_name: seed_shape
+    find: 'sub-ellipsoid ellipsoid'
+    replace: 'ellipsoid'
   - trait_name: stem_base_form
     find: 'buttresses'
     replace: 'buttressed'

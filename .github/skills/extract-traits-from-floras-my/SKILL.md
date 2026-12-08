@@ -773,11 +773,11 @@ Bespoke checklist (decisions that changed per family):
 - **Dictionary row order is priority.** Within a trait, `flora_score_cat()`
   tries rows from top to bottom, and each match blanks out the text it used.
   A general row therefore claims text inside compound or prefixed words
-  (`acute` in `rounded-acute`, `terminal` in `subterminal`) before a later row
-  sees it. Insert the specific row **above** the general one; do not append it.
-  If a specific term has no level, give it a blank `level` so it only blocks
-  the general row. Use `\b` or a lookbehind such as `(?<!sub)` in new general
-  rows. The same holds for word lists a build script tests itself: an
+  (`acute` in `rounded-acute`) before a later row sees it. Insert the specific
+  row **above** the general one; do not append it. If a specific term has no
+  level, give it a blank `level` so it only blocks the general row. Use `\b`
+  in new general rows; a "sub" prefix needs no lookbehind (**"Sub" terms**,
+  below). The same holds for word lists a build script tests itself: an
   unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
   textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
 - **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
@@ -802,7 +802,7 @@ Bespoke checklist (decisions that changed per family):
   ferns.
 - **Mapping misfits** (record every one as a metadata question):
   `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`;
-  `subglabrous` -> `glabrous`; fruit, seed or bud "diameter" -> `fruit_width` /
+  fruit, seed or bud "diameter" -> `fruit_width` /
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
   corolla (or corolla tube) length -> `flower_length` with
   `entity_measured = corolla`, only when the flower itself is not measured
@@ -935,6 +935,24 @@ Bespoke checklist (decisions that changed per family):
   Exception (user, 2026-11-02): "greenish white" and "yellowish white" flower
   colours are white only (`white_cream`); a blank seed row above the white
   row blocks the green or yellow word.
+- **Detailed flower colour** (#270). `flora_finalise()` adds a
+  `flower_colour_detailed` row after each `flower_colour` row, scored from
+  the same colour terms with the shared dictionary (cream -> `cream`, not
+  `white_cream`). Do not score it in a build script. A new colour word needs
+  a row for both traits.
+- **"Sub" terms** (user, 2026-12-08, #270; the AusTraits sister rule). A
+  "sub" term ("nearly") takes the trait's own sub- level if it has one
+  (`subshrub`, `subglaucous`), else its semi- level (`semi_deciduous`), else
+  the base level: subopposite -> `opposite`, subcordate -> `cordate`,
+  subglabrous -> `glabrous`. The source word stays in `trait_value`, and the
+  clause reaches the database as the row's measurement remark (step 10), so
+  "rarely subopposite" stays apart from "usually opposite" (#273); add no
+  note. `flora_score_cat()` does this itself: a term no dictionary row
+  matches is scored again with its "sub" prefix masked (`flora_sub_re`). Add
+  a row only for an own sub- or semi- level, above the base row. Words where
+  "sub" does not mean "nearly" (subulate, suberose, subtending, subcanopy)
+  are skipped by `flora_sub_re`; add a new one there. "Nearly entire" and
+  "nearly globose" are not "sub" terms and stay unscored.
 - **Colour markings and tinges are not the colour** (user, 2026-10-30). Score
   only the ground colour. Stripes, spots, blotches, veins, "-tinged",
   "suffused", "flushed" and part-of-organ colours ("basally reddish", "red
@@ -1137,7 +1155,11 @@ Bespoke checklist (decisions that changed per family):
   the parser. A commonness word earlier in the piece also qualifies the
   unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
   universal); set the row's `piece_qualified` column to TRUE and
-  `flora_copy_down()` bars it. Chunks before the word stay unqualified: "Leaves
+  `flora_copy_down()` bars it. A qualified row that adds no level is not an
+  alternative: Syzygium "leaves opposite, rarely subopposite or partially in
+  3s" scores `opposite` twice, so its `usually` row is copied (user,
+  2026-12-08, #273; the unscored "in 3s" does not stop it). Chunks before
+  the word stay unqualified: "Leaves
   simple, entire, alternate, usually distichous" copies simple, entire and
   alternate (provisional, DeWilde_2018 question 11). Most specific rank wins
   (group, genus, family), counting every row that states the trait: when that
@@ -1300,7 +1322,9 @@ from the other source, then check:
   the work, the missing fields and where you looked in a `metadata.yml`
   question and under the PR notes.
 - `dataset`: `data_is_long_format: yes`, `basis_of_record: preserved_specimen`,
-  `life_stage: adult`, `entity_type: species`, and a `sampling_strategy`
+  `life_stage: adult`, `entity_type: species`,
+  `measurement_remarks: trait_value_raw` (the printed clause, the only place
+  the database keeps the source's own words; #273), and a `sampling_strategy`
   describing the extraction. For a born-digital source, state that rows came
   from the PDF text layer, which pages were image-checked and why (step 2
   flags); this alone does not make the dataset provisional. For a

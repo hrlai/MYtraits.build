@@ -189,6 +189,21 @@ flora_negation_re <- "\\b(without|not|no|non|never|lacking|neither|nor)\\b"
 flora_varies_re <- "\\b(with or without|without or with)\\b"
 # Levels that mean absence stay scorable after a negation word.
 flora_absence_level_re <- "absent|glabrous"
+# A "sub" prefix meaning "nearly" (#270, sister rule, user 2026-12-08): a term
+# no dictionary row matches is scored again without it, so subopposite ->
+# opposite. Own sub- and semi- levels (subglaucous, subshrub) have their own
+# rows, which match first. The lookahead skips words where "sub" is not
+# "nearly" (subulate, suberose, subsp., substrate, subtending, subcanopy).
+flora_sub_re <- paste0(
+  "(?i)(?<![a-z])sub-?(?=[a-z])(?!(ulate|er(ose|ous|in)|sp\\b|spec|strat|",
+  "tend|ject|sequ|gen|fam|trop|montane|alpine|sect|canopy|terranean|merged|",
+  "epiderm|divid|unit|class|group|ordin|stant|mit))"
+)
+# x with each "sub" prefix of flora_sub_re masked by "~" of the same length, so
+# match positions still index the original text.
+.flora_sub_mask <- function(x) {
+  str_replace_all(x, flora_sub_re, \(m) strrep("~", nchar(m)))
+}
 
 # ---- numbers ------------------------------------------------------------------------
 
@@ -413,49 +428,71 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
     }
     q <- str_match(ch, flora_qual_re)[, 2]
     work <- ch
-    for (k in seq_along(d)) {
-      repeat {
-        loc <- str_locate(work, regex(names(d)[k], ignore_case = TRUE))
-        if (is.na(loc[1, 1])) {
-          break
-        }
-        # an empty match would loop forever
-        if (loc[1, 2] < loc[1, 1]) {
-          stop("Dictionary term_regex matches empty text: ", names(d)[k])
-        }
-        level <- d[[k]]
-        varies <- FALSE
-        if (
-          !is.null(negation_re) &&
-            level != "" &&
-            !str_detect(level, flora_absence_level_re)
-        ) {
-          before <- str_remove(str_sub(ch, 1, loc[1, 1] - 1), "^.*\\bbut\\b")
-          varies <- str_detect(
-            before,
-            regex(flora_varies_re, ignore_case = TRUE)
-          )
-          before <- str_remove_all(
-            before,
-            regex(flora_varies_re, ignore_case = TRUE)
-          )
-          if (str_detect(before, regex(negation_re, ignore_case = TRUE))) {
-            level <- ""
-            varies <- FALSE
+    # pass 2 scores what is left with "sub" prefixes masked (flora_sub_re);
+    # `shown` is `work` unmasked, for the source term
+    for (pass in 1:2) {
+      shown <- work
+      if (pass == 2) {
+        work <- .flora_sub_mask(work)
+        if (work == shown) break
+      }
+      for (k in seq_along(d)) {
+        repeat {
+          loc <- str_locate(work, regex(names(d)[k], ignore_case = TRUE))
+          if (is.na(loc[1, 1])) {
+            break
           }
+          # the term includes its "sub" prefix, also when a row without a word
+          # boundary matched inside "subcordate" in pass 1
+          masked <- .flora_sub_mask(shown)
+          while (
+            loc[1, 1] > 1 &&
+              str_sub(masked, loc[1, 1] - 1, loc[1, 1] - 1) == "~"
+          ) {
+            loc[1, 1] <- loc[1, 1] - 1
+          }
+          # an empty match would loop forever
+          if (loc[1, 2] < loc[1, 1]) {
+            stop("Dictionary term_regex matches empty text: ", names(d)[k])
+          }
+          level <- d[[k]]
+          varies <- FALSE
+          if (
+            !is.null(negation_re) &&
+              level != "" &&
+              !str_detect(level, flora_absence_level_re)
+          ) {
+            before <- str_remove(str_sub(ch, 1, loc[1, 1] - 1), "^.*\\bbut\\b")
+            varies <- str_detect(
+              before,
+              regex(flora_varies_re, ignore_case = TRUE)
+            )
+            before <- str_remove_all(
+              before,
+              regex(flora_varies_re, ignore_case = TRUE)
+            )
+            if (str_detect(before, regex(negation_re, ignore_case = TRUE))) {
+              level <- ""
+              varies <- FALSE
+            }
+          }
+          out[[length(out) + 1]] <- tibble(
+            ci = ci,
+            pos = loc[1, 1],
+            term = str_sub(shown, loc[1, 1], loc[1, 2]),
+            level = level,
+            cq = q,
+            varies = varies
+          )
+          str_sub(work, loc[1, 1], loc[1, 2]) <- strrep(
+            "#",
+            loc[1, 2] - loc[1, 1] + 1
+          )
+          str_sub(shown, loc[1, 1], loc[1, 2]) <- strrep(
+            "#",
+            loc[1, 2] - loc[1, 1] + 1
+          )
         }
-        out[[length(out) + 1]] <- tibble(
-          ci = ci,
-          pos = loc[1, 1],
-          term = str_sub(work, loc[1, 1], loc[1, 2]),
-          level = level,
-          cq = q,
-          varies = varies
-        )
-        str_sub(work, loc[1, 1], loc[1, 2]) <- strrep(
-          "#",
-          loc[1, 2] - loc[1, 1] + 1
-        )
       }
     }
   }
@@ -677,6 +714,9 @@ flora_term_level <- function(trait, term, dict) {
   d <- dict[[trait]]
   t <- str_replace_all(term, "_", " ")
   hit <- which(str_detect(t, paste0("(?i)", names(d))))
+  if (!length(hit)) {
+    hit <- which(str_detect(.flora_sub_mask(t), paste0("(?i)", names(d))))
+  }
   if (length(hit)) d[[hit[1]]] else ""
 }
 

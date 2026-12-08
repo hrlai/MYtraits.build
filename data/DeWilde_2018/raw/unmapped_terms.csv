@@ -104,7 +104,6 @@ stalk,description,13,Horsfieldia superba,stalk stout,180
 bark,colour,12,Myristicaceae,Bark and wood exuding a watery pink or red sap on cutting,127
 male flower lobes,description,12,Endocomia,spreading or recurved at anthesis,131
 male flower staminal disc,shape,12,Knema conferta,circular or more-or-less triangular,193
-leaf base,description,11,Horsfieldia macilenta,(rounded to short),162
 apex,indumentum,10,Horsfieldia brachiata,glabrous,151
 leaf upper surface,indumentum,10,Endocomia canarioides,glabrous,133
 perianth,indumentum,10,Endocomia canarioides,perianth outside with more-or-less sparse greyish hairs 0.1(--0.2) mm long,133
@@ -119,6 +118,7 @@ male flower lobes,count,8,Endocomia canarioides,0.2(--0.3) mm thick,133
 male flower synandrium,shape,8,Endocomia,globose or short-ellipsoid,132
 stalk,count,8,Horsfieldia crassifolia,stalk 2--5(--7) mm long,154
 female flower pedicel,description,7,Horsfieldia flocculosa,pedicel stoutish,156
+leaf base,description,7,Horsfieldia macilenta,(rounded to short),162
 male flower,description,7,Horsfieldia,reniform,145
 male flower androecium,count,7,Horsfieldia flocculosa,1.2--1.5(--2) mm long,156
 male flower androphore,count,7,Horsfieldia crassifolia,androphore 0.2(--0.3) mm long,154

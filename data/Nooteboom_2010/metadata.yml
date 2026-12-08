@@ -28,6 +28,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Symplocaceae of Peninsular Malaysia (one
     genus, Symplocos: 22 species, 7 with infraspecific taxa), extracted from
@@ -157,6 +158,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Flower (corolla) colour as printed; ''greenish white'' scored white only (standing rule).'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -437,6 +448,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow green'
     replace: 'yellow_orange green'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
   - trait_name: flower_perianth_symmetry
     find: 'actinomorphic'
     replace: 'actinomorphic_general'
@@ -461,6 +475,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'axillary spikes'
     replace: 'axillary spike'
+  - trait_name: inflorescence_type
+    find: 'raceme panicle subterminal terminal'
+    replace: 'raceme panicle terminal'
   - trait_name: leaf_arrangement
     find: 'distichously'
     replace: 'distichous'

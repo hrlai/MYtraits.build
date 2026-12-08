@@ -1,31 +1,31 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Acronychia pedunculata,species,accepted,33,
 Burkillanthus malaccensis,species,accepted,35,
-Citrus halimii,species,accepted,37,
+Citrus halimii,species,accepted,39,
 Citrus macroptera,species,accepted,0,No species description: the single local variety carries the description.
 Citrus macroptera var. macroptera,variety,accepted,28,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
 Clausena calciphila,species,accepted,35,
 Clausena excavata,species,accepted,0,No species description: the single local variety carries the description.
-Clausena excavata var. excavata,variety,accepted,37,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
-Glycosmis chlorosperma,species,accepted,33,
-Glycosmis chlorosperma var. bidiensis,variety,accepted,30,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
-Glycosmis chlorosperma var. chlorosperma,variety,accepted,32,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
-Glycosmis chlorosperma var. elmeri,variety,accepted,34,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
+Clausena excavata var. excavata,variety,accepted,38,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
+Glycosmis chlorosperma,species,accepted,34,
+Glycosmis chlorosperma var. bidiensis,variety,accepted,31,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
+Glycosmis chlorosperma var. chlorosperma,variety,accepted,33,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
+Glycosmis chlorosperma var. elmeri,variety,accepted,35,Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.
 Glycosmis cyanocarpa,species,accepted,0,No species description: the single local variety carries the description.
 Glycosmis cyanocarpa var. platyphylla,variety,accepted,35,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
 Glycosmis lanceolata,species,accepted,27,
 Glycosmis longisepala,species,accepted,26,
-Glycosmis macrantha,species,accepted,31,
+Glycosmis macrantha,species,accepted,32,
 Glycosmis sapindoides,species,accepted,0,No species description: the single local variety carries the description.
 Glycosmis sapindoides var. sapindoides,variety,accepted,30,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
-Glycosmis superba,species,accepted,26,
+Glycosmis superba,species,accepted,27,
 Lunasia amara,species,accepted,0,No species description: the single local variety carries the description.
 Lunasia amara var. amara,variety,accepted,31,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
 Maclurodendron parviflorum,species,accepted,30,
 Maclurodendron porteri,species,accepted,36,
 Maclurodendron pubescens,species,accepted,32,
 Melicope accedens,species,accepted,39,
-Melicope bonwickii,species,accepted,39,
+Melicope bonwickii,species,accepted,41,
 Melicope clemensiae,species,accepted,34,
 Melicope confusa,species,accepted,38,
 Melicope denhamii,species,accepted,31,
@@ -38,20 +38,20 @@ Melicope lunu-ankenda,species,accepted,40,
 Melicope sororia,species,accepted,41,
 Melicope subunifoliolata,species,accepted,42,
 Melicope triphylla,species,accepted,36,
-Merope angulata,species,accepted,32,
-Merrillia caloxylon,species,accepted,28,
+Merope angulata,species,accepted,34,
+Merrillia caloxylon,species,accepted,29,
 Micromelum minutum,species,accepted,0,No species description: the single local variety carries the description.
-Micromelum minutum var. minutum,variety,accepted,32,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
-Monanthocitrus oblanceolata,species,accepted,30,
+Micromelum minutum var. minutum,variety,accepted,33,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
+Monanthocitrus oblanceolata,species,accepted,31,
 Murraya paniculata,species,accepted,0,No species description: the single local variety carries the description.
-Murraya paniculata var. paniculata,variety,accepted,35,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
+Murraya paniculata var. paniculata,variety,accepted,36,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
 Pleiospermium latialatum,species,accepted,29,
 Pleiospermium longisepalum,species,accepted,32,
-Severinia disticha,species,accepted,36,
+Severinia disticha,species,accepted,38,
 Severinia paniculata,species,accepted,31,
-Tetractomia tetrandrum,species,accepted,37,
-Zanthoxylum avicennae,species,accepted,33,
-Zanthoxylum myriacanthum,species,accepted,37,
+Tetractomia tetrandrum,species,accepted,38,
+Zanthoxylum avicennae,species,accepted,34,
+Zanthoxylum myriacanthum,species,accepted,39,
 Toddalia,genus,annotation only,1,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."
 Luvunga,genus,annotation only,1,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."
 Paramignya,genus,annotation only,2,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."

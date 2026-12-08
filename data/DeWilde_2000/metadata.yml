@@ -29,6 +29,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological and phenological traits of the Myristicaceae of Sabah and
     Sarawak (5 genera, 110 species, 25 subspecies, 20 varieties and 2
@@ -200,6 +201,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Colour of the perianth or flowers when stated for the whole flower; colours after an ''inside'' or ''outside'' clause (perianth inside) are not scored, as their ownership is unclear.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -359,7 +370,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Shape of the leaf base; ''subcordate'' and ''subcuneate'' not scored.'
+    methods: 'Shape of the leaf base; ''subcordate'' and ''subcuneate'' scored as cordate and cuneate (#270).'
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -745,6 +756,9 @@ substitutions:
     find: 'acute acuminate acumen'
     replace: 'acute acuminate'
   - trait_name: leaf_apex_shape
+    find: 'acute acuminate subobtuse'
+    replace: 'acute acuminate obtuse'
+  - trait_name: leaf_apex_shape
     find: 'blunt'
     replace: 'obtuse'
   - trait_name: leaf_apex_shape
@@ -768,6 +782,60 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: 'subacute blunt obtuse rounded'
     replace: 'acute obtuse rounded'
+  - trait_name: leaf_apex_shape
+    find: 'subobtuse'
+    replace: 'obtuse'
+  - trait_name: leaf_apex_shape
+    find: 'subobtuse acute acuminate'
+    replace: 'obtuse acute acuminate'
+  - trait_name: leaf_base_shape
+    find: 'attenuate rounded subcordate'
+    replace: 'attenuate rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'attenuate subcordate'
+    replace: 'attenuate cordate'
+  - trait_name: leaf_base_shape
+    find: 'attenuate subobtuse'
+    replace: 'attenuate obtuse'
+  - trait_name: leaf_base_shape
+    find: 'cordate subcuneate'
+    replace: 'cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse rounded subtruncate'
+    replace: 'obtuse rounded truncate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subattenuate'
+    replace: 'rounded attenuate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subattenuate'
+    replace: 'attenuate'
+  - trait_name: leaf_base_shape
+    find: 'subattenuate rounded cordate'
+    replace: 'attenuate rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subattenuate rounded subcordate'
+    replace: 'attenuate rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate attenuate'
+    replace: 'cordate attenuate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate cuneate'
+    replace: 'cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded attenuate'
+    replace: 'cordate rounded attenuate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded cuneate'
+    replace: 'cordate rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subrounded attenuate'
+    replace: 'rounded attenuate'
   - trait_name: leaf_margin_posture
     find: 'plane'
     replace: 'flat'
@@ -798,6 +866,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'elliptic oblong ovate lanceolate'
     replace: 'elliptical oblong ovate lanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong sublanceolate'
+    replace: 'elliptical oblong lanceolate'
   - trait_name: leaf_shape
     find: 'elliptic obovate lanceolate'
     replace: 'elliptical obovate lanceolate'

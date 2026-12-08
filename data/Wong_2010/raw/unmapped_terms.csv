@@ -12,7 +12,6 @@ median leaves,size,12,Selaginella alutacia,with arista often 1/2 to 2/3 lamina l
 plant,size,10,Selaginella alutacia,small,55
 basal stem leaves,arrangement,7,Selaginella argentea,ascending and appressed to the stem surface,56
 lateral leaves,indumentum,5,Selaginella alutacia,ciliate at least at the base,55
-axillary leaves,shape,3,Selaginella argentea,subcordate to subauriculate,56
 median leaves,indumentum,3,Selaginella alutacia,median leaves ciliolate at least at the base,55
 plant,arrangement,3,Selaginella cuprea,ascending stems loosely bunched together or intertwined,58
 axillary leaves,indumentum,2,Selaginella frondosa,ciliolate at the base,62
@@ -24,7 +23,6 @@ strobilus,count,2,Selaginella stipulata,strobilus 2--3,83
 all leaves,shape,1,Selaginella argentea,all leaves with distinct pale margin,56
 axillary leaves (main stem),size,1,Selaginella stipulata,axillary leaves along the main stem conspicuously larger than laterals,83
 basal stem leaves,indumentum,1,Selaginella pubescens,the base sometimes minutely ciliolate,75
-basal stem leaves,shape,1,Selaginella argentea,subauriculate with short-ciliate bases,56
 genus,branching,1,Selaginella,"Shoot system basically dichotomous, mostly with anisotomous branching and inconspicuously to recognisably zigzag main stems formed by sympodial series of shorter and more robust branches of repeate...",49
 genus,description,1,Selaginella,"Plants herbaceous, differentiated into stems, roots and leaves, with only primary growth (no vascular cambium)",49
 genus,shape,1,Selaginella,"sporophylls ligulate, either all similar and arranged spirally or in four rows giving a radially symmetrical cylindric-quadrangular strobilus, or in four rows with the upper-plane sporophylls longe...",49

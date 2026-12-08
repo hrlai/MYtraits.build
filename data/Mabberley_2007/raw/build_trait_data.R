@@ -310,7 +310,8 @@ hair_state <- function(x) {
     return(NA_character_)
   }
   hairs <- str_detect(lx, hair_re)
-  glab <- str_detect(lx, "(?<!sub)glabrous\\b")
+  # subglabrous counts as glabrous (#270)
+  glab <- str_detect(lx, "glabrous\\b")
   # "scales or hairs": either indumentum
   if (
     hairs &&
@@ -334,7 +335,7 @@ hair_state <- function(x) {
 # Leaf indumentum, read per chunk of a leaf or leaflet piece (Turner_2014
 # rule): hairy when a surface is hairy, glabrous when only glabrous surfaces
 # are named. Not scored: hairs named only on the midrib or veins, scales (no
-# hair level), "hairs simple" (hair type), subglabrous, alternatives and
+# hair level), "hairs simple" (hair type), alternatives and
 # changes with age.
 leaf_hair_state <- function(x) {
   lx <- str_to_lower(flora_drop_asides(x))

@@ -37,6 +37,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological and phenological traits of the Fagaceae of Sabah and
     Sarawak (4 genera, 100 species: Castanopsis 21, Lithocarpus 61, Quercus
@@ -630,6 +631,9 @@ substitutions:
     find: 'acute acuminate acumen'
     replace: 'acute acuminate'
   - trait_name: leaf_base_shape
+    find: 'acute rounded subcordate'
+    replace: 'acute rounded cordate'
+  - trait_name: leaf_base_shape
     find: 'asymmetric'
     replace: 'oblique'
   - trait_name: leaf_base_shape
@@ -644,6 +648,12 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'rounded acute attenuate asymmetric'
     replace: 'rounded acute attenuate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate acute'
+    replace: 'rounded cordate acute'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
   - trait_name: leaf_margin
     find: 'entire denticulate serrulate crenate'
     replace: 'entire toothed toothed_serrate toothed_crenate'
@@ -776,6 +786,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'ovate lanceolate elliptic'
     replace: 'ovate lanceolate elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate suborbicular'
+    replace: 'ovate orbicular'
   - trait_name: plant_growth_form
     find: 'shrubs'
     replace: 'shrub'
