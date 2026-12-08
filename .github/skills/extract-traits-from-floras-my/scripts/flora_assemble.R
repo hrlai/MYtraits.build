@@ -113,6 +113,8 @@ flora_trait_data_cols <- c(
 # description to member taxa that are silent on the trait. Rules (user rules,
 # written down in the notes and used by Coode_2018, Lim_2010 and Yao_2010):
 #   - only value_type == "mode", no commonness word, exactly one mapped level,
+#     except a `usually` row whose qualified siblings in the block add no
+#     level ("leaves opposite, rarely subopposite": both `opposite`; #273),
 #     unless the row has single_term = TRUE: one printed term mapped to
 #     several levels ("tree ferns" -> fern palmoid; Jaman_2020), whose
 #     levels must then all be scored by every member that scores the trait;
@@ -154,15 +156,36 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   if ("piece_text" %notin% names(higher_rows)) {
     higher_rows$piece_text <- NA_character_
   }
-  # rows of one trait from one comma-list piece, counted over every row
+  # A qualified row that adds no level is no alternative ("leaves opposite,
+  # rarely subopposite": `usually` + `rarely`, both `opposite`; Syzygium,
+  # Ashton_2011, #273): the `usually` row then counts as unqualified.
+  same_level <- higher_rows |>
+    filter(!is.na(trait), value_type == "mode") |>
+    summarise(
+      .one_level = n_distinct(coalesce(trait_value_clean, "")) == 1 &
+        n_distinct(coalesce(cq, "")) > 1,
+      .by = c(block, trait, entity_measured)
+    )
+  higher_rows <- higher_rows |>
+    left_join(same_level, by = c("block", "trait", "entity_measured")) |>
+    mutate(
+      cq = if_else(
+        cq %in% "usually" & coalesce(.one_level, FALSE),
+        NA_character_,
+        cq
+      ),
+      .one_level = NULL
+    )
+  # levels of one trait from one comma-list piece, counted over every row
   # scored from it (own_rows can hold rows the caller kept out of
-  # higher_rows, such as statements naming a genus)
+  # higher_rows, such as statements naming a genus); rows of one level are
+  # not alternatives (#273)
   list_rows <- bind_rows(
     higher_rows |>
-      select(block, trait, entity_measured, piece_text, trait_value_raw),
+      select(block, trait, entity_measured, piece_text, trait_value_clean),
     if ("piece_text" %in% names(own_rows)) {
       own_rows |>
-        select(block, trait, entity_measured, piece_text, trait_value_raw)
+        select(block, trait, entity_measured, piece_text, trait_value_clean)
     }
   ) |>
     filter(

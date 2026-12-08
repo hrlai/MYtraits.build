@@ -237,6 +237,41 @@ acc$add(tibble(x = numeric()))
 stopifnot(identical(bind_rows(acc$rows())$x, c(1, 2)))
 
 # flower_colour_detailed twin of each flower_colour row (#270)
+# "leaves opposite, rarely subopposite": the rarely row adds no level, so the
+# usually row is copied; a rarely row with another level stops it (#273)
+piece <- "leaves opposite, rarely subopposite or partially in 3s"
+h9 <- tibble(
+  block = "G",
+  rank = "genus",
+  value_type = "mode",
+  cq = c("usually", "rarely"),
+  trait = "leaf_phyllotaxis",
+  trait_value = c("opposite", "subopposite"),
+  trait_value_clean = "opposite",
+  trait_value_raw = c("leaves opposite", "rarely subopposite"),
+  entity_measured = NA_character_,
+  piece_text = piece,
+  pdf_page = 1,
+  printed_page = 1
+)
+own9 <- tibble(
+  block = "s1",
+  trait = "leaf_phyllotaxis",
+  trait_value_clean = "opposite",
+  entity_measured = NA_character_
+)
+o9 <- flora_copy_down(h9, own9, mem)
+stopifnot(
+  setequal(o9$block, c("s2", "s3")),
+  all(o9$trait_value_clean == "opposite"),
+  all(o9$trait_value_raw == "leaves opposite")
+)
+h10 <- mutate(h9, trait_value_clean = c("opposite", "alternate"))
+stopifnot(
+  nrow(flora_copy_down(h10, own9, mem)) == 0,
+  # a printed "usually" with no sibling row stays qualified
+  nrow(flora_copy_down(h9[1, ], own9, mem)) == 0
+)
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 fc <- tibble(
   taxon_name = c("A", "A", "B"),
