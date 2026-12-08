@@ -219,6 +219,10 @@ stopifnot(
     "up to 45 m tall (rarely more)",
   flora_norm("100 cm (or more) diameter") == "100 cm diameter (or more)"
 )
+# a figure dash (U+2012) between digits is a range (FPM fern volumes)
+stopifnot(
+  flora_norm("Lamina (8–)26‒30 × 3.5‒8 cm") == "Lamina (8–)26–30 × 3.5–8 cm"
+)
 # shared grabber: two or three dimensions (Hou_2000)
 g2 <- flora_grab_dims("Leaflets 5–9 × 2–3 cm, glabrous")
 g3 <- flora_grab_dims("Pods (4–)6–8 × c. 3 × 0.5 cm")
