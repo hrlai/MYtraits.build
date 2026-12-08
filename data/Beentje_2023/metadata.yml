@@ -521,6 +521,9 @@ substitutions:
     find: stilt/prop roots
     replace: stilt_roots prop_roots
   - trait_name: seed_shape
+    find: 'ellipsoid subfusiform'
+    replace: 'ellipsoid fusiform'
+  - trait_name: seed_shape
     find: ellipsoid-flattened
     replace: ellipsoid_flattened
   - trait_name: stem_growth_habit

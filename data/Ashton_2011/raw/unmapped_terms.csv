@@ -16,9 +16,9 @@ leaf intramarginal vein,description,170,Rhodamnia,unlobed,112
 twigs,size,167,Baeckea frutescens,Twigs c. 0.5 mm diameter apically,94
 leaves,colour,159,Decaspermum parviflorum,drying rust-brown and wrinkling,97
 rachis,description,127,Decaspermum parviflorum,rachis very slender,97
-fruits,description,118,Myrtaceae,or a rim following their loss,88
 leaves,description,118,Myrtaceae,without stipules or stipules rudimentary,87
 petiole,description,118,Myrtaceae,the petiole without knee,87
+fruits,description,117,Myrtaceae,or a rim following their loss,88
 inflorescences,description,112,Myrtaceae,usually terminal or axillary,87
 rachis,count,106,Syzygium acuminatissimum,2--3x-branched,165
 leaf acumen,size,97,Decaspermum parviflorum,to 15 mm long,97
@@ -189,7 +189,6 @@ leaf base,size,1,Baeckea frutescens,base tapering into c. 1 mm indistinct petiol
 leaf blade,colour,1,Myrtaceae,variously senescing coppery red or yellow then drying grey-,87
 leaf bud,description,1,Whiteodendron,terminal leaf bud falcate,325
 leaf venation,colour,1,Syzygium georgeae,drying blackish,212
-leaves,count,1,Syzygium,rarely subopposite or partially in 3s,123
 leaves,persistence,1,Xanthomyrtus,with minute fugaceous stipules,327
 midrib,description,1,Decaspermum vitis-idaea,midrib beneath,99
 ovules,count,1,Baeckea,ovules 2 or many per locule,94

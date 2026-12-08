@@ -36,7 +36,6 @@ disc,indumentum,14,Clausena,glabrous,369
 leaflets,count,14,Clausena,usually 5--9(--31),369
 anthers,glands,13,Rutaceae,often gland-tipped,351
 embryo,description,12,Rutaceae,embryo straight or curved,351
-margin,description,12,Acronychia,articulated at the base,358
 buds,indumentum,11,Glycosmis chlorosperma,minutely hairy,373
 fruit wall,indumentum,11,Melicope accedens,endocarp glabrous,386
 funiculus,size,11,Melicope accedens,funiculus 0.3--1.5 mm long.,386
@@ -45,10 +44,11 @@ branches,description,10,Burkillanthus,drooping in older trees,361
 pulp,description,10,Burkillanthus,pulp-vesicles sessile,361
 buds,description,9,Clausena,buds small,369
 inflorescences,count,9,Acronychia,or 1-to few-flowered,358
-inflorescences,description,9,Acronychia,subcorymbose,358
+margin,description,9,Acronychia,articulated at the base,358
 twigs,description,9,Citrus,Young twigs angular,362
 bole,size,8,Acronychia pedunculata,bole to 23 m tall,358
 calyx,description,8,Citrus,calyx cup-like,362
+inflorescences,description,8,Micromelum,often very large,398
 margin,indumentum,8,Clausena calciphila,margin ciliate,370
 ovary,glands,8,Burkillanthus,glandular on upper half,361
 twigs,indumentum,8,Glycosmis,Shoot tips and young inflorescences densely hairy,371

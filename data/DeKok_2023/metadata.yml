@@ -168,6 +168,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Corolla or flower colour of male or female flowers (entity_measured); "greenish white" and "yellowish white" as white only; immature corollas not scored.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -295,7 +305,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Fruit shape from the Fruits sentence; "depressed globose" and "subglobose" have no level and are not scored.'
+    methods: 'Fruit shape from the Fruits sentence; "depressed globose" has no level and is not scored; "subglobose" is scored as globoid (#270).'
   - var_in: fruit_surface_hairs
     unit_in: .na
     trait_name: fruit_surface_hairs
@@ -578,6 +588,15 @@ substitutions:
   - trait_name: flower_colour
     find: yellow green
     replace: yellow_orange green
+  - trait_name: flower_colour_detailed
+    find: 'pinkish'
+    replace: 'pink'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy'
+    replace: 'white cream'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy yellow brown'
+    replace: 'white cream yellow brown'
   - trait_name: flower_perianth_symmetry
     find: actinomorphic
     replace: actinomorphic_general
@@ -632,6 +651,21 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: acumen
     replace: acuminate
+  - trait_name: leaf_base_shape
+    find: 'cuneate attenuate subcordate'
+    replace: 'cuneate attenuate cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate cuneate'
+    replace: 'cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded cuneate'
+    replace: 'cordate rounded cuneate'
   - trait_name: leaf_glaucousness
     find: not glaucous
     replace: not_glaucous

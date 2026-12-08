@@ -244,6 +244,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Colour of the perianth or flowers when stated for the whole flower; colours after an ''inside'' or ''outside'' clause (perianth inside) are not scored, as their ownership is unclear.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -435,7 +445,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Shape of the leaf base; ''subcordate'' and ''subcuneate'' not scored.'
+    methods: 'Shape of the leaf base; ''subcordate'' and ''subcuneate'' scored as cordate and cuneate (#270).'
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -728,6 +738,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'creamy'
     replace: 'white_cream'
+  - trait_name: flower_colour_detailed
+    find: 'creamy'
+    replace: 'cream'
   - trait_name: flower_scent_production
     find: 'fragrant'
     replace: 'scent_produced'
@@ -785,6 +798,45 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: 'subacute obtuse rounded'
     replace: 'acute obtuse rounded'
+  - trait_name: leaf_apex_shape
+    find: 'subobtuse acute'
+    replace: 'obtuse acute'
+  - trait_name: leaf_apex_shape
+    find: 'subobtuse acute acuminate'
+    replace: 'obtuse acute acuminate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate rounded cordate subtruncate'
+    replace: 'cuneate rounded cordate truncate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate rounded subcordate'
+    replace: 'cuneate rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate subcordate'
+    replace: 'cuneate cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcuneate'
+    replace: 'rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subtruncate cuneate'
+    replace: 'rounded truncate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate cuneate'
+    replace: 'cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded cuneate'
+    replace: 'cordate rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate rounded'
+    replace: 'cuneate rounded'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate rounded subcordate'
+    replace: 'cuneate rounded cordate'
   - trait_name: leaf_shape
     find: 'elliptic'
     replace: 'elliptical'

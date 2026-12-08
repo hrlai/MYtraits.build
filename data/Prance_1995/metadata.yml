@@ -148,6 +148,16 @@ traits:
     replicates: .na
     methods: |
       Petal colour ('petals white', 'blue or white'); a tinge ('white-tinged pink') is not scored. Stamen colour is unmapped.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -300,7 +310,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Inflorescence kind (raceme, panicle, cyme, corymb) and position (terminal, axillary) from the first inflorescence clause; position and kind are scored separately so a qualifier on the position ('axillary or rarely terminal racemes') does not qualify the kind. 'subterminal' has no level.
+      Inflorescence kind (raceme, panicle, cyme, corymb) and position (terminal, axillary) from the first inflorescence clause; position and kind are scored separately so a qualifier on the position ('axillary or rarely terminal racemes') does not qualify the kind. 'subterminal' scored as terminal (#270).
   - var_in: leaf_apex_shape
     unit_in: .na
     trait_name: leaf_apex_shape
@@ -318,7 +328,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      From the 'at base' clause; subcordate and subcuneate have no level and are not scored.
+      From the 'at base' clause; subcordate and subcuneate scored as cordate and cuneate (#270).
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -372,7 +382,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Blade shape words; compound shapes ('oblong-lanceolate') score both levels; subovate has no level.
+      Blade shape words; compound shapes ('oblong-lanceolate') score both levels; subovate scored as ovate (#270).
   - var_in: leaf_stomatal_position
     unit_in: .na
     trait_name: leaf_stomatal_position
@@ -482,6 +492,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'white bluish'
     replace: 'white_cream blue_purple'
+  - trait_name: flower_colour_detailed
+    find: 'white bluish'
+    replace: 'white blue'
   - trait_name: flower_perianth_symmetry
     find: 'actinomorphic zygomorphic'
     replace: 'actinomorphic_general zygomorphic'
@@ -491,6 +504,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'raceme racemose axillary'
     replace: 'raceme axillary'
+  - trait_name: inflorescence_type
+    find: 'raceme terminal subterminal'
+    replace: 'raceme terminal'
   - trait_name: inflorescence_type
     find: 'racemose paniculate cymose'
     replace: 'raceme panicle cyme'
@@ -503,6 +519,18 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: 'rounded blunt acuminate'
     replace: 'rounded obtuse acuminate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate subcuneate'
+    replace: 'rounded cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcuneate'
+    replace: 'rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate'
+    replace: 'cuneate'
   - trait_name: leaf_shape
     find: 'broadly_ovate'
     replace: 'widely_ovate'
@@ -525,8 +553,17 @@ substitutions:
     find: 'elliptic oblong ovate'
     replace: 'elliptical oblong ovate'
   - trait_name: leaf_shape
+    find: 'elliptic subovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic subovate oblong lanceolate'
+    replace: 'elliptical ovate oblong lanceolate'
+  - trait_name: leaf_shape
     find: 'oblong elliptic'
     replace: 'oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic subovate'
+    replace: 'oblong elliptical ovate'
   - trait_name: leaf_shape
     find: 'oblong lanceolate elliptic'
     replace: 'oblong lanceolate elliptical'

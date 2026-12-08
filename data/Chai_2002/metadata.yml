@@ -198,6 +198,16 @@ traits:
     methods: |
       Flower or corolla colour ('Flowers pale yellow', 'corolla white to
       creamy'); colours of hairs, anthers or dried flowers not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_diameter
     unit_in: unit
     trait_name: flower_diameter
@@ -910,6 +920,9 @@ substitutions:
     find: 'dehiscing_laterally extrorse'
     replace: 'latrorse extrorse'
   - trait_name: flower_anther_orientation
+    find: 'dehiscing_laterally subextrorse'
+    replace: 'latrorse extrorse'
+  - trait_name: flower_anther_orientation
     find: 'extrorse laterally_dehiscent'
     replace: 'extrorse latrorse'
   - trait_name: flower_anther_orientation
@@ -945,6 +958,15 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow white'
     replace: 'yellow_orange white_cream'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy'
+    replace: 'white cream'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: flower_colour_detailed
+    find: 'whitish green'
+    replace: 'white green'
   - trait_name: flower_perianth_symmetry
     find: 'radially_symmetrical'
     replace: 'actinomorphic_general'
@@ -991,6 +1013,9 @@ substitutions:
     find: 'globose ellipsoid'
     replace: 'globoid ellipsoid'
   - trait_name: fruit_shape
+    find: 'globose ellipsoid subglobose'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
     find: 'globose ovoid'
     replace: 'globoid ovoid'
   - trait_name: fruit_shape
@@ -1000,6 +1025,9 @@ substitutions:
     find: 'oblong ovoid globose'
     replace: 'oblong ovoid globoid'
   - trait_name: fruit_shape
+    find: 'obovoid subglobose'
+    replace: 'obovoid globoid'
+  - trait_name: fruit_shape
     find: 'ovoid globose'
     replace: 'ovoid globoid'
   - trait_name: fruit_shape
@@ -1008,6 +1036,21 @@ substitutions:
   - trait_name: fruit_shape
     find: 'ovoid globose obovoid'
     replace: 'ovoid globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'ovoid subglobose'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'subconical'
+    replace: 'conical'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'subglobose globose'
+    replace: 'globoid'
   - trait_name: fruit_surface_hairs
     find: 'pilose'
     replace: 'hairy'
@@ -1044,6 +1087,12 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: 'rounded acuminate blunt'
     replace: 'rounded acuminate obtuse'
+  - trait_name: leaf_apex_shape
+    find: 'rounded subobtuse acute obtuse acuminate'
+    replace: 'rounded obtuse acute acuminate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate truncate subcordate oblique'
+    replace: 'cuneate truncate cordate oblique'
   - trait_name: leaf_base_shape
     find: 'rounded asymmetric'
     replace: 'rounded oblique'
@@ -1051,11 +1100,17 @@ substitutions:
     find: 'unequal rounded'
     replace: 'oblique rounded'
   - trait_name: leaf_constitution
+    find: 'chartaceous subcoriaceous'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_constitution
     find: 'membranaceous'
     replace: 'membranous'
   - trait_name: leaf_constitution
     find: 'membranaceous chartaceous'
     replace: 'membranous chartaceous'
+  - trait_name: leaf_constitution
+    find: 'membranaceous subcoriaceous'
+    replace: 'membranous coriaceous'
   - trait_name: leaf_intramarginal_vein
     find: 'diminishing towards leaf margin'
     replace: 'intramarginal_vein_absent'
@@ -1083,6 +1138,12 @@ substitutions:
   - trait_name: leaf_margin_posture
     find: 'wavy recurved'
     replace: 'undulate revolute'
+  - trait_name: leaf_phyllotaxis
+    find: 'opposite subopposite'
+    replace: 'opposite'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite'
+    replace: 'opposite'
   - trait_name: leaf_shape
     find: 'broadly_elliptic'
     replace: 'widely_elliptical'

@@ -174,6 +174,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Tepal colour scored as flower colour: genus description (female tepals green, brown or red) and male-flower tepals of three species.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_gynoecium_placentation
     unit_in: .na
     trait_name: flower_gynoecium_placentation

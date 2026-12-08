@@ -167,6 +167,16 @@ traits:
     methods: |
       Flower or petal colour ('Flowers white', 'petals pinkish'); hairs, marks
       and colour on drying excluded.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -315,7 +325,7 @@ traits:
     replicates: .na
     methods: |
       Fruit shape words ('globose', 'ellipsoid'; 'lentiform' as lenticular);
-      near-shapes ('sublentiform') not scored.
+      near-shapes ('sublentiform') scored as the base shape (#270).
   - var_in: fruit_surface_hairs
     unit_in: .na
     trait_name: fruit_surface_hairs
@@ -750,6 +760,18 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow'
     replace: 'yellow_orange'
+  - trait_name: flower_colour_detailed
+    find: 'creamy yellow'
+    replace: 'cream yellow'
+  - trait_name: flower_colour_detailed
+    find: 'green creamy'
+    replace: 'green cream'
+  - trait_name: flower_colour_detailed
+    find: 'reddish pinkish'
+    replace: 'red pink'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
   - trait_name: flower_perianth_symmetry
     find: 'radially_symmetrical'
     replace: 'actinomorphic_general'
@@ -778,11 +800,17 @@ substitutions:
     find: 'ellipsoid pyriform'
     replace: 'ellipsoid obovoid'
   - trait_name: fruit_shape
+    find: 'ellipsoid subglobose'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
     find: 'globose'
     replace: 'globoid'
   - trait_name: fruit_shape
     find: 'globose ellipsoid'
     replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'globose subglobose'
+    replace: 'globoid'
   - trait_name: fruit_shape
     find: 'lentiform'
     replace: 'lenticular'
@@ -792,6 +820,15 @@ substitutions:
   - trait_name: fruit_shape
     find: 'reniform globose cylindrical'
     replace: 'reniform globoid cylindrical'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose oblong'
+    replace: 'globoid oblong'
+  - trait_name: fruit_shape
+    find: 'sublentiform'
+    replace: 'lenticular'
   - trait_name: fruit_surface_texture
     find: 'rugose'
     replace: 'wrinkled'
@@ -810,6 +847,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'terminal racemose panicle'
     replace: 'terminal raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'terminal subterminal raceme'
+    replace: 'terminal raceme'
   - trait_name: leaf_apex_shape
     find: 'acute blunt'
     replace: 'acute obtuse'
@@ -835,8 +875,17 @@ substitutions:
     find: 'obtuse asymmetric'
     replace: 'obtuse oblique'
   - trait_name: leaf_base_shape
+    find: 'obtuse subcordate'
+    replace: 'obtuse cordate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse subcordate asymmetric'
+    replace: 'obtuse cordate oblique'
+  - trait_name: leaf_base_shape
     find: 'unequal'
     replace: 'oblique'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous coriaceous'
+    replace: 'coriaceous'
   - trait_name: leaf_lamina_division
     find: 'imparipinnate'
     replace: 'pinnately_compound'

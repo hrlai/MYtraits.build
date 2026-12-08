@@ -163,6 +163,16 @@ traits:
     replicates: .na
     methods: |
       Living flower or petal colour from the Flowers sentence; outer and inner petals kept apart in entity_measured. Colours on drying, of hairs, of one surface and markings (streaks, stripes, marks) are not scored; compound colours score every word.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -704,6 +714,18 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow red'
     replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
+  - trait_name: flower_colour_detailed
+    find: 'creamy yellow'
+    replace: 'cream yellow'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish yellow'
+    replace: 'pink yellow'
+  - trait_name: flower_colour_detailed
+    find: 'red reddish brown'
+    replace: 'red brown'
   - trait_name: flower_orientation
     find: 'nodding pendulous'
     replace: 'down'
@@ -777,6 +799,9 @@ substitutions:
     find: 'acute cuneate obtuse rounded asymmetric cordate auriculate'
     replace: 'acute cuneate obtuse rounded oblique cordate auriculate'
   - trait_name: leaf_base_shape
+    find: 'acute cuneate obtuse rounded asymmetric subcordate cordate auriculate'
+    replace: 'acute cuneate obtuse rounded oblique cordate auriculate'
+  - trait_name: leaf_base_shape
     find: 'asymmetric'
     replace: 'oblique'
   - trait_name: leaf_base_shape
@@ -792,11 +817,26 @@ substitutions:
     find: 'cuneate rounded unequal'
     replace: 'cuneate rounded oblique'
   - trait_name: leaf_base_shape
+    find: 'oblique subcordate'
+    replace: 'oblique cordate'
+  - trait_name: leaf_base_shape
     find: 'obtuse rounded unequal'
     replace: 'obtuse rounded oblique'
   - trait_name: leaf_base_shape
     find: 'obtuse unequal'
     replace: 'obtuse oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded obtuse subcordate'
+    replace: 'rounded obtuse cordate'
+  - trait_name: leaf_base_shape
+    find: 'subauriculate asymmetric'
+    replace: 'auriculate oblique'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate auriculate'
+    replace: 'cordate auriculate'
   - trait_name: leaf_base_shape
     find: 'unequal'
     replace: 'oblique'
@@ -914,6 +954,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'oblong elliptic obovate'
     replace: 'oblong elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic sublanceolate'
+    replace: 'oblong elliptical lanceolate'
   - trait_name: leaf_shape
     find: 'oblong oblanceolate elliptic'
     replace: 'oblong oblanceolate elliptical'

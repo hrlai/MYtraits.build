@@ -164,6 +164,16 @@ traits:
     replicates: .na
     methods: |
       Petal or corolla colour from the flower sentence; colours outside or inside only, in bud, on drying or of hairs not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_diameter
     unit_in: unit
     trait_name: flower_diameter
@@ -352,7 +362,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Fruit shape from the fruit sentence ('ovoid or obovoid'); 'depressed globose' and 'subglobose' have no level (dictionary).
+      Fruit shape from the fruit sentence ('ovoid or obovoid'); 'depressed globose' has no level (dictionary); 'subglobose' scored as globoid (#270).
   - var_in: fruit_surface_hairs
     unit_in: .na
     trait_name: fruit_surface_hairs
@@ -469,7 +479,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaflets (entity_measured leaflet) or leaves hairy when a surface is hairy, glabrous when only glabrous surfaces are named; hairs only on the midrib or veins, scales (no hair level; question 2), subglabrous, alternatives and changes with age not scored.
+      Leaflets (entity_measured leaflet) or leaves hairy when a surface is hairy, glabrous when only glabrous surfaces are named; hairs only on the midrib or veins, scales (no hair level; question 2), alternatives and changes with age not scored.
   - var_in: leaf_lamina_division
     unit_in: .na
     trait_name: leaf_lamina_division
@@ -1434,6 +1444,192 @@ substitutions:
   - trait_name: stem_base_form
     find: 'fluted buttress'
     replace: 'fluted buttressed'
+  - trait_name: fruit_shape
+    find: 'subspherical'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate asymmetric'
+    replace: 'rounded cordate oblique'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: fruit_shape
+    find: 'subglobose obovoid'
+    replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid obovoid'
+    replace: 'globoid ellipsoid obovoid'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous coriaceous'
+    replace: 'coriaceous'
+  - trait_name: fruit_shape
+    find: 'ellipsoid subglobose'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: leaf_base_shape
+    find: 'cuneate subrounded asymmetric'
+    replace: 'cuneate rounded oblique'
+  - trait_name: leaf_base_shape
+    find: 'subcordate cuneate asymmetric'
+    replace: 'cordate cuneate oblique'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: fruit_shape
+    find: 'obovoid subglobose'
+    replace: 'obovoid globoid'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcuneate asymmetric'
+    replace: 'rounded cuneate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate cuneate asymmetric'
+    replace: 'rounded cordate cuneate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate cuneate'
+    replace: 'rounded cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate subcordate asymmetric'
+    replace: 'cuneate cordate oblique'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white pinkish'
+    replace: 'cream white pink'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
+  - trait_name: leaf_apex_shape
+    find: 'subacute subacuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_shape
+    find: 'lanceolate elliptic subfalcate'
+    replace: 'lanceolate elliptical falcate'
+  - trait_name: flower_colour_detailed
+    find: 'reddish'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish'
+    replace: 'pink'
+  - trait_name: leaf_base_shape
+    find: 'attenuate subtruncate'
+    replace: 'attenuate truncate'
+  - trait_name: leaf_shape
+    find: 'elliptic suboblong'
+    replace: 'elliptical oblong'
+  - trait_name: flower_colour_detailed
+    find: 'creamy pink'
+    replace: 'cream pink'
+  - trait_name: leaf_base_shape
+    find: 'obtuse subacute'
+    replace: 'obtuse acute'
+  - trait_name: leaf_base_shape
+    find: 'rounded unequal'
+    replace: 'rounded oblique'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric cuneate subcordate'
+    replace: 'oblique cuneate cordate'
+  - trait_name: leaf_base_shape
+    find: 'subacute asymmetric'
+    replace: 'acute oblique'
+  - trait_name: inflorescence_type
+    find: 'paniculate subspicate'
+    replace: 'panicle spike'
+  - trait_name: flower_colour_detailed
+    find: 'creamy green yellow'
+    replace: 'cream green yellow'
+  - trait_name: leaf_constitution
+    find: 'chartaceous subcoriaceous'
+    replace: 'chartaceous coriaceous'
+  - trait_name: flower_colour_detailed
+    find: 'white pinkish'
+    replace: 'white pink'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate subfalcate'
+    replace: 'elliptical ovate falcate'
+  - trait_name: inflorescence_type
+    find: 'subaxillary'
+    replace: 'axillary'
+  - trait_name: leaf_phyllotaxis
+    find: 'opposite subopposite'
+    replace: 'opposite'
+  - trait_name: flower_colour_detailed
+    find: 'green creamy white'
+    replace: 'green cream white'
+  - trait_name: leaf_apex_shape
+    find: 'acute subacuminate'
+    replace: 'acute acuminate'
+  - trait_name: inflorescence_type
+    find: 'subspicate axillary'
+    replace: 'spike axillary'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric acute subcuneate'
+    replace: 'oblique acute cuneate'
+  - trait_name: leaf_base_shape
+    find: 'obtuse subcordate asymmetric'
+    replace: 'obtuse cordate oblique'
+  - trait_name: flower_colour_detailed
+    find: 'creamy pinkish white'
+    replace: 'cream pink white'
+  - trait_name: leaf_compoundness
+    find: 'subparipinnate'
+    replace: 'compound'
+  - trait_name: leaf_lamina_division
+    find: 'subparipinnate'
+    replace: 'pinnately_compound'
+  - trait_name: flower_colour_detailed
+    find: 'creamy yellow'
+    replace: 'cream yellow'
+  - trait_name: inflorescence_type
+    find: 'subspicate'
+    replace: 'spike'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate'
+    replace: 'cuneate'
+  - trait_name: fruit_shape
+    find: 'subpyriform'
+    replace: 'obovoid'
+  - trait_name: leaf_apex_shape
+    find: 'subacuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic oblong subelliptic suborbicular'
+    replace: 'narrowly_elliptical oblong elliptical orbicular'
+  - trait_name: inflorescence_type
+    find: 'subcorymb cyme axillary'
+    replace: 'corymb cyme axillary'
+  - trait_name: leaf_base_shape
+    find: 'acute subcuneate'
+    replace: 'acute cuneate'
+  - trait_name: flower_colour_detailed
+    find: 'creamy green pinkish'
+    replace: 'cream green pink'
+  - trait_name: fruit_shape
+    find: 'subglobose pyriform'
+    replace: 'globoid obovoid'
+  - trait_name: flower_colour_detailed
+    find: 'yellow green pinkish'
+    replace: 'yellow green pink'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy'
+    replace: 'white cream'
+  - trait_name: inflorescence_type
+    find: 'subcorymb cyme'
+    replace: 'corymb cyme'
+  - trait_name: flower_colour_detailed
+    find: 'white reddish'
+    replace: 'white red'
+  - trait_name: flower_colour_detailed
+    find: 'yellow creamy'
+    replace: 'yellow cream'
+  - trait_name: leaf_arrangement
+    find: 'subdecussate'
+    replace: 'decussate'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric obtuse subcordate acute cuneate'
+    replace: 'oblique obtuse cordate acute cuneate'
 taxonomic_updates:
   - find: Dysoxylum mollissimum subsp. mollissimum
     replace: Dysoxylum mollissimum

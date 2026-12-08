@@ -432,6 +432,9 @@ substitutions:
   - trait_name: seed_shape
     find: 'flattened_ovoid'
     replace: 'ovoid_flattened'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite'
+    replace: 'opposite'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:
@@ -441,8 +444,8 @@ questions:
     Confirm conifer cones should use the fruit traits.
   question4:
     Some source terms have no allowed value and are left unmapped (they reach
-    excluded_data) -- leaf phyllotaxis subopposite, petiole shape flattened,
-    seed shape oblique obovate. Leaf base decurrent and leaf apex attenuate are
+    excluded_data) -- petiole shape flattened, seed shape oblique obovate
+    (subopposite is opposite since issue 270). Leaf base decurrent and leaf apex attenuate are
     dropped from compound values (attenuate decurrent -> attenuate; attenuate
     acute -> acute). Consider adding decurrent (leaf_base_shape) and attenuate
     (leaf_apex_shape).

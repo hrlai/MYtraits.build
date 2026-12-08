@@ -1,27 +1,27 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
-Diospyros adenophora,species,accepted,62,
-Diospyros andamanica,species,accepted,63,
-Diospyros apiculata,species,accepted,62,
-Diospyros areolata,species,accepted,60,"Some organs unknown (corolla, seeds): no values for them copied down or inherited."
-Diospyros argentea,species,accepted,65,
+Diospyros adenophora,species,accepted,63,
+Diospyros andamanica,species,accepted,64,
+Diospyros apiculata,species,accepted,63,
+Diospyros areolata,species,accepted,61,"Some organs unknown (corolla, seeds): no values for them copied down or inherited."
+Diospyros argentea,species,accepted,66,
 Diospyros bejaudii,species,accepted,57,
-Diospyros bibracteata,species,accepted,51,Some organs unknown (female flowers): no values for them copied down or inherited.
-Diospyros blumutensis,species,accepted,37,Some organs unknown (flowers): no values for them copied down or inherited.
+Diospyros bibracteata,species,accepted,52,Some organs unknown (female flowers): no values for them copied down or inherited.
+Diospyros blumutensis,species,accepted,38,Some organs unknown (flowers): no values for them copied down or inherited.
 Diospyros borneensis,species,accepted,60,Some organs unknown (seeds): no values for them copied down or inherited.
 Diospyros brandisiana,species,accepted,61,
-Diospyros buxifolia,species,accepted,69,
-Diospyros cauliflora,species,accepted,70,
-Diospyros clavigera,species,accepted,54,Some organs unknown (female flowers): no values for them copied down or inherited.
+Diospyros buxifolia,species,accepted,70,
+Diospyros cauliflora,species,accepted,72,
+Diospyros clavigera,species,accepted,55,Some organs unknown (female flowers): no values for them copied down or inherited.
 Diospyros confertiflora,species,accepted,59,
 Diospyros conformis,species,accepted,44,Some organs unknown (male inflorescences): no values for them copied down or inherited.
 Diospyros daemona,species,accepted,47,Some organs unknown (female flowers): no values for them copied down or inherited.
-Diospyros dictyoneura,species,accepted,48,
-Diospyros diepenhorstii,species,accepted,64,
-Diospyros ellipsoidea,species,accepted,58,
+Diospyros dictyoneura,species,accepted,49,
+Diospyros diepenhorstii,species,accepted,65,
+Diospyros ellipsoidea,species,accepted,59,
 Diospyros ferrea,species,accepted,0,One variety in Peninsular Malaysia: the description is under that variety (variety rank).
 Diospyros ferrea var. ferrea,variety,accepted,64,Variety with its own description; silent traits inherited from the species.
 Diospyros foxworthyi,species,accepted,57,Some organs unknown (corolla): no values for them copied down or inherited.
-Diospyros frutescens,species,accepted,66,
+Diospyros frutescens,species,accepted,68,
 Diospyros gambleana,species,accepted,33,"Some organs unknown (corolla, female inflorescences): no values for them copied down or inherited."
 Diospyros graciliflora,species,accepted,56,
 Diospyros hasseltii,species,accepted,55,
@@ -31,12 +31,12 @@ Diospyros johorensis,species,accepted,34,Some organs unknown (female inflorescen
 Diospyros kingii,species,accepted,43,"Some organs unknown (corolla, female inflorescences): no values for them copied down or inherited."
 Diospyros kurzii,species,accepted,60,
 Diospyros lanceifolia,species,accepted,0,One variety in Peninsular Malaysia: the description is under that variety (variety rank).
-Diospyros lanceifolia var. lanceifolia,variety,accepted,62,Variety with its own description; silent traits inherited from the species.
-Diospyros latisepala,species,accepted,63,
-Diospyros longipilosa,species,accepted,54,Some organs unknown (corolla): no values for them copied down or inherited.
-Diospyros maingayi,species,accepted,59,
+Diospyros lanceifolia var. lanceifolia,variety,accepted,63,Variety with its own description; silent traits inherited from the species.
+Diospyros latisepala,species,accepted,64,
+Diospyros longipilosa,species,accepted,55,Some organs unknown (corolla): no values for them copied down or inherited.
+Diospyros maingayi,species,accepted,60,
 Diospyros montana,species,accepted,66,
-Diospyros nutans,species,accepted,62,
+Diospyros nutans,species,accepted,65,
 Diospyros oblonga,species,accepted,43,Some organs unknown (seeds): no values for them copied down or inherited.
 Diospyros oblonga var. chikusensis,variety,accepted,45,Variety with its own description; silent traits inherited from the species.
 Diospyros oblonga var. helferi,variety,accepted,46,Variety with its own description; silent traits inherited from the species.
@@ -44,33 +44,33 @@ Diospyros oblonga var. nurii,variety,accepted,45,Variety with its own descriptio
 Diospyros oblonga var. oblonga,variety,accepted,43,Variety with its own description; silent traits inherited from the species.
 Diospyros pauciflora,species,accepted,43,Some organs unknown (female flowers): no values for them copied down or inherited.
 Diospyros penangiana,species,accepted,42,Some organs unknown (male inflorescences): no values for them copied down or inherited.
-Diospyros pendula,species,accepted,68,
-Diospyros peregrina,species,accepted,67,
+Diospyros pendula,species,accepted,69,
+Diospyros peregrina,species,accepted,69,
 Diospyros pyrrhocarpa,species,accepted,65,
 Diospyros ridleyi,species,accepted,51,
 Diospyros rigida,species,accepted,40,"Some organs unknown (male inflorescences, female flowers, seeds): no values for them copied down or inherited."
-Diospyros rufa,species,accepted,69,
+Diospyros rufa,species,accepted,70,
 Diospyros scortechinii,species,accepted,58,Some organs unknown (corolla): no values for them copied down or inherited.
 Diospyros selangorensis,species,accepted,34,"Some organs unknown (male inflorescences, female flowers): no values for them copied down or inherited."
 Diospyros siamang,species,accepted,50,Some organs unknown (corolla): no values for them copied down or inherited.
-Diospyros singaporensis,species,accepted,69,
-Diospyros styraciformis,species,accepted,49,
-Diospyros subrhomboidea,species,accepted,71,
-Diospyros sumatrana,species,accepted,73,
+Diospyros singaporensis,species,accepted,71,
+Diospyros styraciformis,species,accepted,51,
+Diospyros subrhomboidea,species,accepted,72,
+Diospyros sumatrana,species,accepted,74,
 Diospyros tahanensis,species,accepted,59,
-Diospyros toposia,species,accepted,58,
-Diospyros toposioides,species,accepted,62,
+Diospyros toposia,species,accepted,59,
+Diospyros toposioides,species,accepted,64,
 Diospyros transitoria,species,accepted,41,Some organs unknown (corolla): no values for them copied down or inherited.
-Diospyros tristis,species,accepted,48,"Some organs unknown (male flowers, corolla): no values for them copied down or inherited."
-Diospyros truncata,species,accepted,67,
+Diospyros tristis,species,accepted,49,"Some organs unknown (male flowers, corolla): no values for them copied down or inherited."
+Diospyros truncata,species,accepted,69,
 Diospyros undulata,species,accepted,57,Only var. cratericalyx occurs in Peninsular Malaysia; the description is printed under the species and scored at species rank.
 Diospyros undulata var. cratericalyx,variety,accepted,58,Single local variety with no description of its own; species values inherited.
 Diospyros variegata,species,accepted,49,Some organs unknown (seeds): no values for them copied down or inherited.
 Diospyros venosa,species,accepted,58,Some organs unknown (seeds): no values for them copied down or inherited.
 Diospyros venosa var. olivacea,variety,accepted,55,Variety with its own description; silent traits inherited from the species.
 Diospyros venosa var. venosa,variety,accepted,58,Variety with its own description; silent traits inherited from the species.
-Diospyros wallichii,species,accepted,69,Some organs unknown (seeds): no values for them copied down or inherited.
-Diospyros yeobi,species,accepted,51,Some organs unknown (female flowers): no values for them copied down or inherited.
+Diospyros wallichii,species,accepted,71,Some organs unknown (seeds): no values for them copied down or inherited.
+Diospyros yeobi,species,accepted,52,Some organs unknown (female flowers): no values for them copied down or inherited.
 Diospyros eriantha,species,excluded,0,Excluded Names (p. 116): not Ebenaceae or doubtful; not scored.
 Diospyros glomerulata,species,excluded,0,Excluded Names (p. 116): not Ebenaceae or doubtful; not scored.
 Diospyros hierniana,species,excluded,0,Excluded Names (p. 116): not Ebenaceae or doubtful; not scored.

@@ -203,7 +203,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Fruit shape from the Fruits sentence; 'depressed globose' and 'subglobose' have no level and are not scored (question 5).
+      Fruit shape from the Fruits sentence; 'depressed globose' has no level and is not scored (question 5); 'subglobose' is scored as globoid (#270).
   - var_in: fruit_surface_hairs
     unit_in: .na
     trait_name: fruit_surface_hairs
@@ -284,7 +284,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaf texture ('chartaceous', 'coriaceous', 'membranous') from the first Leaves piece; 'subcoriaceous' and 'subchartaceous' not scored.
+      Leaf texture ('chartaceous', 'coriaceous', 'membranous') from the first Leaves piece; 'subcoriaceous' and 'subchartaceous' scored as coriaceous and chartaceous (#270).
   - var_in: leaf_glaucousness
     unit_in: .na
     trait_name: leaf_glaucousness
@@ -616,6 +616,30 @@ substitutions:
   - trait_name: leaf_intramarginal_vein_position
     find: 'close to_margin'
     replace: 'close_to_margin'
+  - trait_name: leaf_base_shape
+    find: 'cuneate rounded subcordate'
+    replace: 'cuneate rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate cuneate'
+    replace: 'rounded cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded cuneate'
+    replace: 'cordate rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate cordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate rounded subcordate attenuate'
+    replace: 'cuneate rounded cordate attenuate'
+  - trait_name: leaf_base_shape
+    find: 'rounded cuneate subcordate'
+    replace: 'rounded cuneate cordate'
 taxonomic_updates:
   - find: Diospyros brainiana
     replace: Diospyros sp. [Diospyros brainiana; Ng_2002]
@@ -703,8 +727,9 @@ questions:
     Confirm the negative score; elsewhere a negation only blocks the
     glaucous rows.
   question5: |
-    Fruit shapes with no level. "depressed globose", "depressed ovoid" and
-    "subglobose" have no fruit_shape level and are not scored, so an
+    Fruit shapes with no level. "depressed globose" and "depressed ovoid"
+    have no fruit_shape level and are not scored ("subglobose" is globoid
+    since #270), so an
     alternative such as "globose or depressed-globose" (D. daemona) keeps
     only globoid. Confirm, or ask for a level (oblate or depressed_globose)
     upstream.

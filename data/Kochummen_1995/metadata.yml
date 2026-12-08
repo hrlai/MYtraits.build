@@ -175,6 +175,16 @@ traits:
     replicates: .na
     methods: |
       Colour of the flowers or petals as stated; calyx colour is not scored. Extracted from the family and genus and species descriptions (trait scoring method).
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -408,7 +418,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaflet base shape; unequal or asymmetric bases scored as oblique; subcordate has no level. Extracted from the genus and species descriptions (trait scoring method).
+      Leaflet base shape; unequal or asymmetric bases scored as oblique; subcordate scored as cordate (#270). Extracted from the genus and species descriptions (trait scoring method).
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -716,6 +726,21 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow reddish'
     replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'creamy'
+    replace: 'cream'
+  - trait_name: flower_colour_detailed
+    find: 'reddish'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'scarlet'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: flower_colour_detailed
+    find: 'yellow reddish'
+    replace: 'yellow red'
   - trait_name: flower_nectar_production
     find: 'nectariferous'
     replace: 'nectar_produced'
@@ -774,6 +799,9 @@ substitutions:
     find: 'spikes racemes thyrses'
     replace: 'spike raceme panicle'
   - trait_name: inflorescence_type
+    find: 'subracemose'
+    replace: 'raceme'
+  - trait_name: inflorescence_type
     find: 'terminal axillary thyrsoid'
     replace: 'terminal axillary panicle'
   - trait_name: inflorescence_type
@@ -782,6 +810,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'terminal thyrsoid panicle'
     replace: 'terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'terminal thyrsoid subracemose'
+    replace: 'terminal panicle raceme'
   - trait_name: inflorescence_type
     find: 'thyrsoid'
     replace: 'panicle'
@@ -807,6 +838,9 @@ substitutions:
     find: 'cuneate rounded unequal'
     replace: 'cuneate rounded oblique'
   - trait_name: leaf_base_shape
+    find: 'cuneate subcordate'
+    replace: 'cuneate cordate'
+  - trait_name: leaf_base_shape
     find: 'cuneate unequal'
     replace: 'cuneate oblique'
   - trait_name: leaf_base_shape
@@ -815,6 +849,12 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'rounded cuneate unequal'
     replace: 'rounded cuneate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate cuneate'
+    replace: 'rounded cordate cuneate'
   - trait_name: leaf_base_shape
     find: 'unequal'
     replace: 'oblique'
@@ -854,6 +894,9 @@ substitutions:
   - trait_name: leaf_margin
     find: 'entire dentate serrate'
     replace: 'entire toothed_dentate toothed_serrate'
+  - trait_name: leaf_margin
+    find: 'sub-entire toothed'
+    replace: 'entire toothed'
   - trait_name: leaf_margin_posture
     find: 'curled_inwards'
     replace: 'involute'

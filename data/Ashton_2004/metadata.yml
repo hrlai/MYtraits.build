@@ -197,6 +197,16 @@ traits:
     replicates: .na
     methods: |
       Petal (corolla) colour from the Flowers sentence; parts of the petal (base, stripe, tinge, outside in bud) and hairs excluded; compound colours score every word.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -535,6 +545,12 @@ substitutions:
     find: 'dark_brown blackish'
     replace: 'brown_dark black'
   - trait_name: bark_colour
+    find: 'greenish'
+    replace: 'green'
+  - trait_name: bark_colour
+    find: 'greenish grey pale_brown'
+    replace: 'green grey brown_light'
+  - trait_name: bark_colour
     find: 'grey pale_brown'
     replace: 'grey brown_light'
   - trait_name: bark_colour
@@ -571,6 +587,9 @@ substitutions:
     find: 'yellowish brown'
     replace: 'yellow brown'
   - trait_name: bark_colour
+    find: 'yellowish brown greenish'
+    replace: 'yellow brown green'
+  - trait_name: bark_colour
     find: 'yellowish reddish brown'
     replace: 'yellow red brown'
   - trait_name: bark_texture
@@ -591,6 +610,9 @@ substitutions:
   - trait_name: bark_texture
     find: 'flakes'
     replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'flakes smooth'
+    replace: 'flaky smooth'
   - trait_name: bark_texture
     find: 'flaking'
     replace: 'flaky'
@@ -687,6 +709,18 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow red'
     replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'cream purplish'
+    replace: 'cream purple'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish yellow'
+    replace: 'pink yellow'
+  - trait_name: flower_colour_detailed
+    find: 'purplish'
+    replace: 'purple'
+  - trait_name: flower_colour_detailed
+    find: 'purplish red'
+    replace: 'purple red'
   - trait_name: flower_orientation
     find: 'nodding'
     replace: 'down'
@@ -727,8 +761,14 @@ substitutions:
     find: 'racemose terminal axillary'
     replace: 'raceme terminal axillary'
   - trait_name: inflorescence_type
+    find: 'subcymose'
+    replace: 'cyme'
+  - trait_name: inflorescence_type
     find: 'terminal cymose'
     replace: 'terminal cyme'
+  - trait_name: inflorescence_type
+    find: 'terminal subterminal axillary'
+    replace: 'terminal axillary'
   - trait_name: leaf_apex_shape
     find: 'acumen'
     replace: 'acuminate'
@@ -763,10 +803,25 @@ substitutions:
     find: 'subacute acuminate acumen'
     replace: 'acute acuminate'
   - trait_name: leaf_base_shape
+    find: 'cuneate subcordate'
+    replace: 'cuneate cordate'
+  - trait_name: leaf_base_shape
     find: 'cuneate unequal'
     replace: 'cuneate oblique'
   - trait_name: leaf_base_shape
+    find: 'obtuse subcordate'
+    replace: 'obtuse cordate'
+  - trait_name: leaf_base_shape
     find: 'obtuse unequal'
+    replace: 'obtuse oblique'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate obtuse cuneate'
+    replace: 'cordate obtuse cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subobtuse unequal'
     replace: 'obtuse oblique'
   - trait_name: leaf_base_shape
     find: 'unequal'
@@ -781,6 +836,9 @@ substitutions:
     find: 'unequal cuneate obtuse'
     replace: 'oblique cuneate obtuse'
   - trait_name: leaf_base_shape
+    find: 'unequal cuneate subcordate'
+    replace: 'oblique cuneate cordate'
+  - trait_name: leaf_base_shape
     find: 'unequal obtuse'
     replace: 'oblique obtuse'
   - trait_name: leaf_base_shape
@@ -789,8 +847,17 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'unequal obtuse cuneate'
     replace: 'oblique obtuse cuneate'
+  - trait_name: leaf_base_shape
+    find: 'unequal obtuse subcordate'
+    replace: 'oblique obtuse cordate'
+  - trait_name: leaf_base_shape
+    find: 'unequal subcordate'
+    replace: 'oblique cordate'
   - trait_name: leaf_margin_posture
     find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_margin_posture
+    find: 'subrevolute'
     replace: 'revolute'
   - trait_name: leaf_margin_posture
     find: 'wavy'
@@ -813,6 +880,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'broadly_obovate oblong'
     replace: 'widely_obovate oblong'
+  - trait_name: leaf_shape
+    find: 'broadly_obovate suborbicular'
+    replace: 'widely_obovate orbicular'
   - trait_name: leaf_shape
     find: 'broadly_ovate'
     replace: 'widely_ovate'
@@ -837,6 +907,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'broadly_ovate ovate elliptic'
     replace: 'widely_ovate ovate elliptical'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate suborbicular'
+    replace: 'widely_ovate orbicular'
   - trait_name: leaf_shape
     find: 'elliptic'
     replace: 'elliptical'
