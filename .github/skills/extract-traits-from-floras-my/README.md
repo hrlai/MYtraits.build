@@ -8,17 +8,32 @@ of Sabah and Sarawak (TFSS) into one dataset, `data/<Author_Year>/`.
 README lists the commands, in order, and links each step to the part of
 `SKILL.md` that explains its decisions. It does not repeat the rules.
 
+This guide assumes you work in an IDE such as RStudio, Positron or VS Code.
+You copy a family's scripts from the closest example, edit them there and
+run them from the editor. Working from a terminal also works:
+`uvr run <file.R>` runs any script below in the project library.
+
+AusTraits has a sister skill for Australian floras,
+[`extract-traits-from-floras`](https://github.com/traitecoevo/austraits.build/tree/develop/.claude/skills/extract-traits-from-floras)
+in `austraits.build`. The two have drifted apart for good reasons: its
+sources are mostly web fact sheets and Australian flora treatments, ours are
+long family treatments of a tropical flora. It is a sister, not upstream: do
+not copy its rules here without checking them against `SKILL.md`. Where the
+two differ, see [AusTraits and MYtraits
+conventions](#austraits-and-mytraits-conventions).
+
 ## Setup
 
-- Install the packages from the lockfile: `uvr sync`. See "Environment" in
+- uvr is the package manager: it installs the packages pinned in `uvr.lock` into
+  the project library, for the R version in `.r-version`. Run `uvr sync` once in
+  a terminal, and again whenever `uvr.lock` changes. See "Environment" in
   [`.github/copilot-instructions.md`](../../copilot-instructions.md).
 
-- Start R in the repository root, so that `.Rprofile` runs. It links the uvr
-  library, loads `traits.build` and sets a UTF-8 locale. If it warns that it
-  could not, set `LANG=C.UTF-8` first: under the C locale R reads only part
-  of `config/traits.yml` and gives no error.
-
-- Run scripts with `uvr run <file.R>`. `Rscript` may not be on `PATH`.
+- Open the repository root as the IDE's project, so that R starts there and
+  runs `.Rprofile`. It links the uvr library, loads `traits.build` and sets
+  a UTF-8 locale. If it warns that it could not, set `LANG=C.UTF-8` first:
+  under the C locale R reads only part of `config/traits.yml` and gives no
+  error.
 
 - PDFs go in `inst/extdata/myflora/pdf/FPM/<Family>.pdf` and
   `inst/extdata/myflora/pdf/TFSS/<Family>.pdf`. `flora_fetch()` puts them
@@ -113,8 +128,8 @@ copies family and genus values down, and writes `raw/trait_data.csv`,
 taxa needs no segmenter: write the rows with `flora_hand()`
 (`scripts/flora_hand.R`; `data/Yao_2010`).
 
-```bash
-uvr run data/<ID>/raw/build_trait_data.R
+```r
+source("data/<ID>/raw/build_trait_data.R")
 ```
 
 Values from Ecology, Notes and other later sections go in
@@ -140,10 +155,11 @@ Decisions: [step 9](SKILL.md#9-datacsv-g).
 ### 6. Write `metadata.yml`
 
 Copy the closest example's `metadata.yml` and edit it by hand. Keep no
-generator script. Then register the dataset in `build.R`:
+generator script. Then register the dataset: this regenerates `build.R` and
+`remake.yml` with `traits.build::build_setup_pipeline()`.
 
-```bash
-uvr run .github/scripts/setup_pipeline.R
+```r
+source(".github/scripts/setup_pipeline.R")
 ```
 
 Decisions: [step 10](SKILL.md#10-metadatayml-b).
@@ -155,8 +171,26 @@ source(file.path(S, "flora_qa.R"))
 qa <- flora_qa("<ID>")
 ```
 
-Read every table it prints. Decisions:
-[step 11](SKILL.md#11-qa-and-build-checks-g).
+It reads `raw/trait_data.csv` (and `data.csv` and `metadata.yml`, once they
+exist), writes nothing, and prints one table per check:
+
+- traits not in `config/traits.yml`;
+- duplicate keys, which fail the test in step 8, and different values for
+  the same key;
+- numeric ranges per trait and unit: min above max, mixed units, and values
+  outside the trait's allowed range after unit conversion;
+- every categorical term next to the level it was mapped to, levels the
+  build would exclude, and the same value scored at two ranks;
+- flowering and fruiting calendars that are not 12 months long;
+- leftovers: number ranges with a hyphen or en dash, numbers with no unit;
+- measurement misses: a clause with an organ and a number but no numeric row;
+- the unmapped share, and the rows copied down from each rank;
+- coverage of the core traits per taxon;
+- contexts, traits and sources used in `data.csv` but missing from
+  `metadata.yml`.
+
+Read every table. Most catch format slips; the term table is where misread
+terms show. Decisions: [step 11](SKILL.md#11-qa-and-build-checks-g).
 
 ### 8. Test the dataset
 
@@ -164,12 +198,22 @@ Read every table it prints. Decisions:
 flora_dataset_test("<ID>") # from flora_qa.R
 ```
 
-It prints the number of failed tests and their messages, without the long
-progress log of `traits.build::dataset_test()`.
+It runs `traits.build::dataset_test()`, the same test every dataset must
+pass. That checks that `data.csv` and `metadata.yml` read without error and
+hold only allowed characters, and that `metadata.yml` matches the schema:
+sources, contributors, dataset fields, contexts and locations. It also checks
+that every trait, in `traits:` and `substitutions:`, is in
+`config/traits.yml`, and that substitutions are well formed. It does not check
+that values are allowed levels: step 9 does. The wrapper prints only the
+number of failed tests and their messages, without the long progress log.
 
 ### 9. Process the dataset
 
-The same calls as in `build.R`:
+From here on the dataset is handled by `traits.build`, like any other
+dataset; nothing below is flora-specific. `build.R` is generated by
+`traits.build` (step 6), and these are its calls for one dataset. The full
+build then updates taxonomy with `dataset_update_taxonomy()` and joins the
+datasets with `traits.use::bind_databases()`.
 
 ```r
 schema <- get_schema()
@@ -255,19 +299,21 @@ botanists in
 
 ## AusTraits and MYtraits conventions
 
-MYtraits started from the AusTraits flora skills. Where the two differ:
+Where the sister skill (linked at the top) and this one differ. Neither
+column is the reference for the other.
 
-| Topic | AusTraits | MYtraits (rule in `SKILL.md`) |
+| Topic | AusTraits sister skill | MYtraits (rule in `SKILL.md`) |
 | --- | --- | --- |
-| Names | APC / APNI, aligned with APCalign | Kept as printed; aligned afterwards with taxonAlign (step 11) |
-| Seasons | Southern-hemisphere seasons | Aseasonal tropics: months only as printed (standing rules) |
+| Names | Not in the skill; AusTraits aligns to the APC with APCalign | Kept as printed; aligned afterwards with taxonAlign (step 11) |
+| Seasons | Season words become months (tropical wet season: Nov to Apr) | Aseasonal tropics: months only as printed (standing rules) |
 | Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics (step 4) |
 | Fire | Many fire traits | None; other cues kept (standing rules) |
-| Ecology text | Habitat and soil scored | Altitude and habitat have no trait: unmapped (step 6) |
-| Regions | Australian state | The treatment's scope (standing rules, "Regions") |
-| Candidate traits | Every character a candidate trait | No invented traits: unmapped rows (standing rules) |
-| Infrageneric groups, excluded species | Rare | Common; group copy-down, excluded species flagged (steps 3 to 5) |
-| Data shape | Wide, via `convert-raw-data-file-into-data-csv` | Long `data.csv` from `flora_make_data()` (step 9) |
+| Ecology text | Habitat read for substrate and water plants; kept as `habitat_description` | Altitude and habitat have no trait: unmapped (step 6) |
+| Regions | Every region's values kept, on `population_region` rows | The treatment's scope; values for elsewhere dropped (standing rules, "Regions") |
+| Typical values | Some scored as `inferred` when the text is silent | Never: only what the text states (standing rules) |
+| Candidate traits | Scored in `data.csv` under descriptive names not yet in `traits.yml` | No placeholder traits here: unmapped rows, proposed to the AusTraits Plant Dictionary maintainers as upstream trait requests (standing rules; [upstream trait requests](SKILL.md#upstream-trait-requests)) |
+| Infrageneric groups, excluded species | No rules | Common; group copy-down, excluded species flagged (steps 3 to 5) |
+| Data shape | `raw/build_data_csv.R` writes `data.csv`, wide (some datasets now long) | Long `data.csv` from `flora_make_data()` (step 9) |
 
 ## Glossary
 
