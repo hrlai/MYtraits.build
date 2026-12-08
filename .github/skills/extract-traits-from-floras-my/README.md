@@ -315,6 +315,7 @@ column is the reference for the other.
 | Infrageneric groups, excluded species | No rules | Common; group copy-down, excluded species flagged (steps 3 to 5) |
 | Data shape | `raw/build_data_csv.R` writes `data.csv`, wide (some datasets now long) | Long `data.csv` from `flora_make_data()` (step 9) |
 | Derived values | Some traits worked out from others (`plant_height_type`; woodiness and life history from growth form) | Never: only what the text states (standing rules; #268) |
+| Compound colours | Head colour only, also in `flower_colour_detailed` | Every colour word; `flower_colour_detailed` from the `flower_colour` terms (step 4; #270) |
 | Copy-down | Majority veto; hedged group statements copied with their hedge word | Every member that scores the trait must agree; hedges never copied (step 5) |
 
 ### Comparing again

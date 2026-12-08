@@ -235,4 +235,30 @@ acc$add(NULL)
 acc$add(tibble(x = numeric()))
 (\() acc$add(tibble(x = 2)))()
 stopifnot(identical(bind_rows(acc$rows())$x, c(1, 2)))
+
+# flower_colour_detailed twin of each flower_colour row (#270)
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
+fc <- tibble(
+  taxon_name = c("A", "A", "B"),
+  trait = c("flower_colour", "leaf_shape", "flower_colour"),
+  trait_value = c("cream pinkish", "ovate", "blue_purple"),
+  trait_value_clean = c("white_cream pink", "ovate", "blue_purple"),
+  trait_value_raw = c("petals cream to pinkish", "ovate", "deep purple-blue")
+)
+tw <- flora_colour_detailed(fc)
+stopifnot(
+  identical(
+    tw$trait,
+    c(
+      "flower_colour",
+      "flower_colour_detailed",
+      "leaf_shape",
+      "flower_colour",
+      "flower_colour_detailed"
+    )
+  ),
+  identical(tw$trait_value_clean[2], "cream pink"),
+  # a coarse level as the term is read from the raw text (Hughes_2013)
+  identical(tw$trait_value_clean[5], "purple blue")
+)
 cat("ok\n")

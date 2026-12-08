@@ -424,6 +424,7 @@ flora_merge_duplicate_keys <- function(d) {
 flora_finalise <- function(rows, traits, source_default = NA_character_) {
   tn <- names(traits)
   rows |>
+    flora_colour_detailed() |>
     mutate(
       entity_type = "species",
       in_traits.yml = if_else(!is.na(trait) & trait %in% tn, "x", ""),
@@ -439,6 +440,48 @@ flora_finalise <- function(rows, traits, source_default = NA_character_) {
       notes = flora_vein_count_note(notes, trait_value_raw)
     ) |>
     select(any_of(flora_trait_data_cols))
+}
+
+# Each flower_colour row gets a flower_colour_detailed row after it, scored
+# from the same colour terms with the shared dictionary, so the two traits
+# cannot disagree (#270). A hand row whose term is a coarse level
+# ("white_cream", Hughes_2013) is scored from its raw text instead.
+flora_colour_detailed <- function(
+  rows,
+  dict = flora_load_dict(
+    ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
+  )
+) {
+  fc <- which(rows$trait %in% "flower_colour")
+  if (!length(fc)) {
+    return(rows)
+  }
+  coarse <- "^((white_cream|yellow_orange|red_brown|blue_purple)( |$))+$"
+  twins <- map(fc, \(i) {
+    r <- rows[i, ]
+    txt <- if (isTRUE(str_detect(r$trait_value, coarse))) {
+      r$trait_value_raw
+    } else {
+      str_replace_all(r$trait_value, "_", " ")
+    }
+    s <- flora_cat_rows("flower_colour_detailed", txt, dict, negation_re = NULL)
+    if (is.null(s)) {
+      return(NULL)
+    }
+    mutate(
+      r,
+      trait = "flower_colour_detailed",
+      trait_value = paste(s$trait_value, collapse = " "),
+      trait_value_clean = paste(
+        unique(unlist(str_split(s$trait_value_clean, " "))),
+        collapse = " "
+      )
+    )
+  })
+  keep <- !map_lgl(twins, is.null)
+  out <- bind_rows(rows, bind_rows(twins[keep]))
+  # each twin sorts just after its flower_colour row
+  out[order(c(seq_len(nrow(rows)), fc[keep] + 0.5)), ]
 }
 
 # A vein clause that gives a number of veins ("lateral veins 6--10 pairs",
