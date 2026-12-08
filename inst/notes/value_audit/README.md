@@ -12,17 +12,31 @@ and the flora PDFs (#151). It is not yet a tool for outside reviewers.
    (`flora_fetch()`, see the flora skill). PDFs live in
    `inst/extdata/myflora/pdf/`.
 
-3. From the repository root, start the app:
+3. From the repository root, start the app in a terminal:
 
    ```bash
    uvr run inst/notes/value_audit/run.R
    ```
 
+   Or from the R console of an IDE (Positron, RStudio). Open the repository as
+   the project or workspace, so that the working directory is the root and
+   `.Rprofile` links the uvr library. Then run:
+
+   ```r
+   source("inst/notes/value_audit/run.R")
+   ```
+
+   This is the same as
+   `shiny::runApp("inst/notes/value_audit", port = 8765, launch.browser = FALSE)`.
+   Do not use the IDE's *Run App* button: it opens the app in the IDE's viewer,
+   which has no Firefox PDF viewer.
+
 4. Open <http://127.0.0.1:8765> in **Firefox**. Its built-in PDF viewer reads
    the `#page=` and `#search=` parts of the address, which the app uses.
    Other browsers are untested.
 
-5. Stop the app with `Ctrl+C` in the terminal.
+5. Stop the app with `Ctrl+C` in the terminal, or `Esc` (the stop button) in
+   the IDE console.
 
 ## Review a dataset
 
