@@ -477,7 +477,9 @@ misreads; image checking is for scans.
     "lla." for "11a.") and garbled map frames and compass letters
     (Nooteboom_2010, 22 OCR pages). Parenthetical extremes ("(0.5}-1",
     "(--6)") and collector numbers ("SFNJ 1332" for SFN 11332) are the
-    usual victims elsewhere in the text (Yao_2010).
+    usual victims elsewhere in the text (Yao_2010). Check units and month
+    names too: "mm" read as "m" gives a plausible size for some organs,
+    and "Julv" or "Mav" drops a month (AusTraits sister skill, book scans).
 
 - Keep errors visible in the draft. Record repairs in `raw/source_fixes.csv`
   (`pattern, replacement, page, reason`) and apply them with
@@ -1500,8 +1502,12 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   rebuild the datasets where `flora_unmapped_find()` matches the new terms,
   as a quick check; the full rebuild is still required before the PR.
   `git diff --stat data/` must show no changes outside the current family;
-  explain any intended change in the commit, otherwise revert. Report datasets
-  that could not be rebuilt (for example a missing local PDF).
+  explain any intended change in the commit, otherwise revert. A new or
+  widened dictionary term also matches family and genus text, and
+  copy-down then spreads it to every member: read each added row with
+  `rank_scored_from` set before accepting the diff (the AusTraits sister
+  skill copied a habitat word to 505 Grevillea species this way). Report
+  datasets that could not be rebuilt (for example a missing local PDF).
 - In PR and issue bodies, give the plain term first, then the code name in
   backticks on first use, and link the glossary once (README "Plain terms in
   writing"). Use the glossary's pairings; add a missing term there.
@@ -1519,7 +1525,9 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
 (`grep -n provisional SKILL.md`), not listed here.
 
 - **Hedged statements.** Confirm whether accepted Yao_2010 hedges should
-  remain scored; default for new families is not scored.
+  remain scored; default for new families is not scored. Another option:
+  score them with the hedge word as a `scoring_certainty` context, as the
+  AusTraits sister skill does ("probably bird-pollinated").
 - **Kiew_2015 questions 4, 17, 18 and 19** settle the aquatic,
   cultivated-plant and pollinator rules in step 4.
 - **Values per subspecies inside a species clause** ("10--15 x 6--10 cm
@@ -1535,7 +1543,9 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
   question 10; "Twigs, buds and stipules with dense rusty stellate hairs",
   Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into
   `stem_hairs` and `leaf_hairs_adult_leaves` when the organ is listed and the
-  hairs are persistent, or keep unmapped (#171). A sentence for the whole
+  hairs are persistent, or keep unmapped (#171). The AusTraits sister
+  skill copies such a sentence into each listed organ's sentence and
+  reads only hairs from it (Chinnock_2007_2). A sentence for the whole
   plant, "Parts glabrous." (96 Ashton_2011 species), is scored as
   `stem_hairs` and `leaf_hairs_adult_leaves` = glabrous; "Young parts
   glabrous" and "Exposed living parts ... hairy" stay unmapped
@@ -1552,7 +1562,9 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
   primates, elephants, squirrels) is not scored; Nooteboom_2010 question 5
   scored "eaten by birds" as `dispersers = birds`. Options: eating is not
   dispersal unless the text says the animal disperses the seed, or a named
-  eater is a disperser (#177; user, 2026-11-06: decide later).
+  eater is a disperser (#177; user, 2026-11-06: decide later). The
+  AusTraits sister skill scores "fruit eaten by X" as `dispersers` X plus
+  `endozoochory`, and "seeds eaten by X" alone as a seed predator.
 - **"As in var. X"** in an infraspecific description ("Inflorescences and
   flowers as in var. brandiana", S. crassipes var. crassipes p. 240,
   Nooteboom_2010 question 9). Now the species values are inherited.
