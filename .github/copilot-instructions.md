@@ -270,6 +270,10 @@ unless requested.
   inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
   generated. Reports for other audiences get their own `<audience>_summary`
   file here.
+- `inst/notes/value_audit/`: Shiny app to check flora `data.csv` rows
+  against the source PDF (#151). Run with
+  `uvr run inst/notes/value_audit/run.R`; read its `README.md`. Its
+  `marks.csv` is git-ignored for now.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference
