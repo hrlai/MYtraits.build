@@ -314,6 +314,24 @@ column is the reference for the other.
 | Candidate traits | Scored in `data.csv` under descriptive names not yet in `traits.yml` | No placeholder traits here: unmapped rows, proposed to the AusTraits Plant Dictionary maintainers as upstream trait requests (standing rules; [upstream trait requests](SKILL.md#upstream-trait-requests)) |
 | Infrageneric groups, excluded species | No rules | Common; group copy-down, excluded species flagged (steps 3 to 5) |
 | Data shape | `raw/build_data_csv.R` writes `data.csv`, wide (some datasets now long) | Long `data.csv` from `flora_make_data()` (step 9) |
+| Derived values | Some traits worked out from others (`plant_height_type`; woodiness and life history from growth form) | Never: only what the text states (standing rules; #268) |
+| Copy-down | Majority veto; hedged group statements copied with their hedge word | Every member that scores the trait must agree; hedges never copied (step 5) |
+
+### Comparing again
+
+The sister skill keeps changing. Its useful general items were checked in
+[#268](https://github.com/hrlai/MYtraits.build/issues/268). Last compared:
+`traitecoevo/austraits.build@d908635` (2026-11-26).
+
+After each wave of datasets, list the sister files changed since then:
+
+```bash
+gh api repos/traitecoevo/austraits.build/compare/d908635...develop --jq '.files[] | select(.filename | startswith(".claude/skills/extract-traits-from-floras/")) | .filename'
+```
+
+If any changed, read the diff (`.patch` in the same output) and check each
+new item against `SKILL.md` and its standing rules, as in #268. Then update
+the commit above.
 
 ## Glossary
 
