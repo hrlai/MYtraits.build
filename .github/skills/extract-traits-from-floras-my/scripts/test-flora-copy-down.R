@@ -270,7 +270,20 @@ h10 <- mutate(h9, trait_value_clean = c("opposite", "alternate"))
 stopifnot(
   nrow(flora_copy_down(h10, own9, mem)) == 0,
   # a printed "usually" with no sibling row stays qualified
-  nrow(flora_copy_down(h9[1, ], own9, mem)) == 0
+  nrow(flora_copy_down(h9[1, ], own9, mem)) == 0,
+  # two unqualified clauses of one level in a comma list ending in "or" still
+  # count as alternatives: their wording may name an unscored one (Madhuca,
+  # Chai_2002: "anthers extrorse, laterally or extrorsely dehiscent")
+  nrow(flora_copy_down(
+    mutate(
+      h9,
+      cq = NA_character_,
+      trait_value_raw = c("leaves opposite", "in pseudowhorls or opposite")
+    ),
+    own9,
+    mem
+  )) ==
+    0
 )
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 fc <- tibble(

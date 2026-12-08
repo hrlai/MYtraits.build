@@ -173,19 +173,21 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
         cq %in% "usually" & coalesce(.one_level, FALSE),
         NA_character_,
         cq
-      ),
-      .one_level = NULL
+      )
     )
-  # levels of one trait from one comma-list piece, counted over every row
+  # rows of one trait from one comma-list piece, counted over every row
   # scored from it (own_rows can hold rows the caller kept out of
-  # higher_rows, such as statements naming a genus); rows of one level are
-  # not alternatives (#273)
+  # higher_rows, such as statements naming a genus). The qualified rows of a
+  # one-level block above are not counted; unqualified clauses are, as their
+  # wording may name an unscored alternative ("laterally or extrorsely
+  # dehiscent", Madhuca, Chai_2002)
   list_rows <- bind_rows(
     higher_rows |>
-      select(block, trait, entity_measured, piece_text, trait_value_clean),
+      filter(!(coalesce(.one_level, FALSE) & !is.na(cq))) |>
+      select(block, trait, entity_measured, piece_text, trait_value_raw),
     if ("piece_text" %in% names(own_rows)) {
       own_rows |>
-        select(block, trait, entity_measured, piece_text, trait_value_clean)
+        select(block, trait, entity_measured, piece_text, trait_value_raw)
     }
   ) |>
     filter(
@@ -196,6 +198,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     distinct() |>
     count(block, trait, entity_measured, piece_text, name = "n_rows") |>
     filter(n_rows > 1)
+  higher_rows$.one_level <- NULL
   in_list <- higher_rows |>
     left_join(
       list_rows,
