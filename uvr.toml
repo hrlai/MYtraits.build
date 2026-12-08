@@ -2,6 +2,7 @@
 name = "MYtraits.build"
 
 [dependencies]
+bslib = "*"
 ellmer = "*"
 hexSticker = "*"
 pdftools = "*"
@@ -9,6 +10,7 @@ readxl = "*"
 rgbif = "*"
 rlang = "*"
 sf = "*"
+shiny = "*"
 stringr = "*"
 testthat = "*"
 tidyr = "*"
