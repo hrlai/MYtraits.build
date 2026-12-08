@@ -30,6 +30,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Cibotiaceae (Cibotium, one species) of Peninsular Malaysia.
   basis_of_record: preserved_specimen

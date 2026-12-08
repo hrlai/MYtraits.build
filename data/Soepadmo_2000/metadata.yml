@@ -37,6 +37,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological and phenological traits of the Fagaceae of Sabah and
     Sarawak (4 genera, 100 species: Castanopsis 21, Lithocarpus 61, Quercus

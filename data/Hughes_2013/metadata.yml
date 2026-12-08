@@ -26,6 +26,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Morphological descriptions, distribution and ecology of Memecylaceae in
     Peninsular Malaysia.

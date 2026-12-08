@@ -29,6 +29,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological and phenological traits of the Myristicaceae of Sabah and
     Sarawak (5 genera, 110 species, 25 subspecies, 20 varieties and 2

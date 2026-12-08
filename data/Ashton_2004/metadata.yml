@@ -29,6 +29,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Dipterocarpaceae of Sabah and Sarawak (9
     genera, 267 species: Anisoptera 5, Cotylelobium 3, Dipterocarpus 39,

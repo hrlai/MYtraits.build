@@ -33,6 +33,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Meliaceae of Sabah and Sarawak (15 genera,
     126 accepted species and 15 subspecies), extracted from the family

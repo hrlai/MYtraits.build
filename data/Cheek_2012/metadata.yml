@@ -65,6 +65,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Nepenthaceae (Nepenthes, ten species and three named hybrids) of
     Peninsular Malaysia.

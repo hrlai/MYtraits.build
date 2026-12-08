@@ -30,6 +30,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Selaginellaceae (Selaginella, 29 species and six varieties) of Peninsular
     Malaysia.

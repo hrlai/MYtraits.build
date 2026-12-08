@@ -40,6 +40,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Pandanaceae (Benstonea, Freycinetia and Pandanus; 45 native species,
     three cultivated species and two species not accepted as native) of

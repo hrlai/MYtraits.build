@@ -28,6 +28,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits and dispersal of the native tree and shrub Rutaceae
     of Sabah and Sarawak (17 genera, 43 species), extracted from the family

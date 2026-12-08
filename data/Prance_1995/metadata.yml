@@ -29,6 +29,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Chrysobalanaceae of Sabah and Sarawak (6
     genera, 15 species: Atuna 3, Kostermanthus 1, Licania 1, Maranthes 1,

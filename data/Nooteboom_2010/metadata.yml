@@ -28,6 +28,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Symplocaceae of Peninsular Malaysia (one
     genus, Symplocos: 22 species, 7 with infraspecific taxa), extracted from

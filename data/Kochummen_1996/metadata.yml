@@ -29,6 +29,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological, phenological, pollination and dispersal traits of the
     Anacardiaceae of Sabah and Sarawak (18 genera, 95 species and 2

@@ -51,6 +51,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     To describe the morphology, distribution and ecology of the Elaeocarpaceae
     of Peninsular Malaysia, represented by Elaeocarpus (36 species including a

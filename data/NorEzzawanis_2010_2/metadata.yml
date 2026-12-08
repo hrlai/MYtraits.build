@@ -37,6 +37,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     To describe the morphology, distribution and ecology of the Casuarinaceae
     of Peninsular Malaysia, represented by one genus (Casuarina) with one

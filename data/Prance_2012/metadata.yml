@@ -44,6 +44,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Chrysobalanaceae of Peninsular Malaysia (6
     genera, 14 species and 5 subspecies: Atuna 4, Kostermanthus 2, Licania 1,
