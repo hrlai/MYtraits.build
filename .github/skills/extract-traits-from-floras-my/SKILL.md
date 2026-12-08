@@ -1157,8 +1157,8 @@ Bespoke checklist (decisions that changed per family):
   universal); set the row's `piece_qualified` column to TRUE and
   `flora_copy_down()` bars it. A qualified row that adds no level is not an
   alternative: Syzygium "leaves opposite, rarely subopposite or partially in
-  3s" scores `opposite` twice, so its `usually` row is copied (#273; the
-  unscored "in 3s" does not stop it, to be confirmed in #272). Chunks before
+  3s" scores `opposite` twice, so its `usually` row is copied (user,
+  2026-12-08, #273; the unscored "in 3s" does not stop it). Chunks before
   the word stay unqualified: "Leaves
   simple, entire, alternate, usually distichous" copies simple, entire and
   alternate (provisional, DeWilde_2018 question 11). Most specific rank wins
