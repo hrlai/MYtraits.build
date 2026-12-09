@@ -287,7 +287,9 @@ before starting a task it covers, and follow it over the general guidance here.
   Sarawak) into a `data/<id>/` dataset (single taxon-description papers are a
   rare side case).
   Its `README.md` is the human guide: commands in order, examples to copy and a
-  glossary. Before editing the skill, read its "Changing this skill" section.
+  glossary. Its `references/scoring_rules.md` holds the scoring rules (step
+  4), written for curators too. Before editing the skill, read its "Changing
+  this skill" section.
   `.github/prompts/extract-flora.md` is the issue template for one family.
 
 Only skills listed here are maintained. Ignore other folders in

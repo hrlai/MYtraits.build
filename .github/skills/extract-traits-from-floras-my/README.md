@@ -4,8 +4,10 @@ This folder holds the `extract-traits-from-floras-my` skill. It turns one
 family treatment of the Flora of Peninsular Malaysia (FPM) or the Tree Flora
 of Sabah and Sarawak (TFSS) into one dataset, `data/<Author_Year>/`.
 
-[`SKILL.md`](SKILL.md) is written for agents. It holds every rule. This
-README lists the commands, in order, and links each step to the part of
+[`SKILL.md`](SKILL.md) is written for agents. It and
+[`references/scoring_rules.md`](references/scoring_rules.md), the scoring
+rules written to be read alone by curators and botanists, hold every rule.
+This README lists the commands, in order, and links each step to the part of
 `SKILL.md` that explains its decisions. It does not repeat the rules.
 
 This guide assumes you work in an IDE such as RStudio, Positron or VS Code.
@@ -135,7 +137,8 @@ source("data/<ID>/raw/build_trait_data.R")
 Values from Ecology, Notes and other later sections go in
 `raw/manual_rows.csv`. Type and figure specimens go in
 `raw/<ID>_vouchers.csv`, by hand. Decisions: steps
-[4](SKILL.md#4-parse-descriptions-b-with-g-helpers),
+[4](SKILL.md#4-parse-descriptions-b-with-g-helpers) (its
+[scoring rules](references/scoring_rules.md)),
 [5](SKILL.md#5-higher-rank-values-g-with-user-rules),
 [6](SKILL.md#6-unmapped-records-g-format-b-content),
 [7](SKILL.md#7-assemble-rawtrait_datacsv-g) and
@@ -302,11 +305,11 @@ botanists in
 Where the sister skill (linked at the top) and this one differ. Neither
 column is the reference for the other.
 
-| Topic | AusTraits sister skill | MYtraits (rule in `SKILL.md`) |
+| Topic | AusTraits sister skill | MYtraits (rule in `SKILL.md` or `references/scoring_rules.md`) |
 | --- | --- | --- |
 | Names | Not in the skill; AusTraits aligns to the APC with APCalign | Kept as printed; aligned afterwards with taxonAlign (step 11) |
 | Seasons | Season words become months (tropical wet season: Nov to Apr) | Aseasonal tropics: months only as printed (standing rules) |
-| Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics (step 4) |
+| Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics ([scoring rules](references/scoring_rules.md#habit-and-life-form)) |
 | Fire | Many fire traits | None; other cues kept (standing rules) |
 | Ecology text | Habitat read for substrate and water plants; kept as `habitat_description` | Altitude and habitat have no trait: unmapped (step 6) |
 | Regions | Every region's values kept, on `population_region` rows | The treatment's scope; values for elsewhere dropped (standing rules, "Regions") |
@@ -396,7 +399,8 @@ term, the wording here is the same.
   recorded in the dataset's `metadata.yml` (`questions:`, cited as
   `<ID> question N` or `<ID> qN`).
 - **Provisional**: how we score the case for now, until you answer. In
-  `SKILL.md`, a rule marked `provisional (<ID> question N)`.
+  `SKILL.md` and `references/scoring_rules.md`, a rule marked
+  `provisional (<ID> question N)`.
 - **Standing rule**: a rule the owner has decided (`SKILL.md`, "Standing
   rules (user decisions)"). Agents do not change it.
 - **Regression check**: after a change to the shared scripts or dictionary,
