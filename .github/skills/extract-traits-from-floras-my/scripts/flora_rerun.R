@@ -108,3 +108,23 @@ flora_rebuild <- function(
   }) |>
     list_rbind()
 }
+
+# From the shell (repository root), with no IDs for every flora dataset:
+# uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R -- <id> [<id> ...]
+# Prints git diff --stat for each dataset; exits 1 if a build fails.
+if (sys.nframe() == 0L) {
+  ids <- commandArgs(trailingOnly = TRUE)
+  if (length(ids) == 0L) {
+    ids <- flora_ids()
+  }
+  # IDs reach git as arguments: allow only dataset-ID characters
+  stopifnot(str_detect(ids, "^[A-Za-z0-9_]+$"))
+  res <- flora_rebuild(ids)
+  for (id in ids) {
+    cat("\n##", id, "\n")
+    system2("git", c("diff", "--stat", "--", file.path("data", id)))
+  }
+  if (any(res$result != "ok")) {
+    quit(status = 1L)
+  }
+}

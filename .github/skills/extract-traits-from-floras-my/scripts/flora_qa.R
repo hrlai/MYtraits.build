@@ -388,5 +388,21 @@ flora_dataset_test <- function(id) {
       }
     })
   })
+  attr(res, "n_failed") <- length(failed)
   invisible(res)
+}
+
+# From the shell (repository root); needs no PDF:
+# uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_qa.R -- <id>
+# Runs flora_qa() and flora_dataset_test(); exits 1 if a test fails.
+if (sys.nframe() == 0L) {
+  id <- commandArgs(trailingOnly = TRUE)
+  if (length(id) != 1L) {
+    stop("give one dataset ID")
+  }
+  flora_qa(id)
+  res <- flora_dataset_test(id)
+  if (attr(res, "n_failed") > 0L) {
+    quit(status = 1L)
+  }
 }
