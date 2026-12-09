@@ -1061,7 +1061,11 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
   `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning processed
   datasets for a new trait"). It runs `workers` builds at once (default: cores
-  minus one; lower it if memory runs short). A change to `SKILL.md` or
+  minus one; lower it if memory runs short). From the shell:
+  `uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R`
+  (append `-- <id> ...` for some datasets) prints `git diff --stat` per
+  dataset and exits non-zero if a build fails; `flora_qa.R -- <id>` runs QA
+  and the dataset test the same way. A change to `SKILL.md` or
   `references/` alone needs no rebuild. For a dictionary-only change, first
   rebuild the datasets where `flora_unmapped_find()` matches the new terms, as a
   quick check; the full rebuild is still required before the PR.

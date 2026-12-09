@@ -11,3 +11,18 @@ bad <- suppressMessages(flora_rebuild("No_such_dataset"))
 stopifnot(nrow(bad) == 1, bad$result != "ok")
 # with the script's error message
 stopifnot(str_detect(bad$result, "No_such_dataset"))
+# the shell entry exits non-zero when a build fails, and refuses odd IDs
+rscript <- file.path(R.home("bin"), "Rscript")
+entry <- file.path(
+  ".github/skills/extract-traits-from-floras-my/scripts",
+  "flora_rerun.R"
+)
+run <- \(...) {
+  suppressWarnings(system2(
+    rscript,
+    c(entry, ...),
+    stdout = FALSE,
+    stderr = FALSE
+  ))
+}
+stopifnot(run("No_such_dataset") != 0, run("a;b") != 0)

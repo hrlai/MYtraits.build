@@ -266,6 +266,20 @@ flora_rebuild(c("DeKok_2023", "Ng_2002")) # default: every flora dataset
 Then check `git diff --stat data/`. See
 [Changing this skill](SKILL.md#changing-this-skill).
 
+From the shell, the same rebuild prints `git diff --stat` for each dataset
+and exits non-zero if a build fails (no IDs: every flora dataset):
+
+```sh
+uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R -- DeKok_2023 Ng_2002
+```
+
+**QA and test from the shell.** Steps 7 and 8 in one command, without an R
+session or the PDF. It exits non-zero if a test fails:
+
+```sh
+uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_qa.R -- <ID>
+```
+
 **Search unmapped text** across every flora dataset, without the PDFs:
 
 ```r
