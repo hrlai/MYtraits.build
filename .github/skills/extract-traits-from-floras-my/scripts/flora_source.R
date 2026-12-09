@@ -11,6 +11,7 @@ suppressPackageStartupMessages(library(tidyverse))
 # stats::filter and stats::lag would otherwise mask the dplyr verbs.
 filter <- dplyr::filter
 lag <- dplyr::lag
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_fetch.R")
 
 # `text_layer` comes from assets/myflora_metadata.csv (built from page images
 # and text by a script not in the repository; add rows by hand): scanned_ocr
@@ -204,6 +205,8 @@ flora_read_pdf_lines <- function(
   drop_pages = NULL,
   soft_hyphen = NULL
 ) {
+  # warns if the PDF is not the one pinned in myflora_metadata.csv
+  flora_md5_check(file)
   pg <- flora_pdf_text(file) |>
     str_replace_all("\\x{037E}", ";") |>
     str_replace_all("([\\d)]\\s*)\\x{0001}(?=\\s*[\\d(])", "\\1\u00d7") |>

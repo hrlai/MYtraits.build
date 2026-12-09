@@ -36,8 +36,9 @@ flora_unmapped_find <- function(pattern, ids = flora_ids()) {
 
 # Rebuild raw/trait_data.csv and data.csv for each dataset, `workers` builds
 # at a time. A failure (most often a missing local PDF) is reported, not
-# fatal. Check `git diff --stat data/` afterwards: only intended changes may
-# remain.
+# fatal. A build that read a PDF whose MD5 differs from
+# assets/myflora_metadata.csv reports "ok; <warning>". Check
+# `git diff --stat data/` afterwards: only intended changes may remain.
 flora_rebuild <- function(
   ids = flora_ids(),
   workers = max(1L, parallel::detectCores() - 1L, na.rm = TRUE)
@@ -91,7 +92,13 @@ flora_rebuild <- function(
       tryCatch(
         {
           flora_make_data(id, traits)
-          "ok"
+          # a changed source PDF (flora_md5_check()) builds but is flagged
+          changed <- grepv(
+            "myflora_metadata.csv says",
+            read_lines(logs[[id]])
+          ) |>
+            str_squish()
+          paste(c("ok", changed), collapse = "; ")
         },
         error = \(e) conditionMessage(e)
       )

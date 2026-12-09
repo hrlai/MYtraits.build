@@ -77,9 +77,9 @@ Coode_2018 one.
 
 | Script | Does |
 | --- | --- |
-| `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min |
+| `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min; `flora_md5_check(path)` warns when the PDF differs from its pinned `md5` |
 | `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer; `flora_read_pdf_lines()` caches the layer in `inst/extdata/myflora/text/` by PDF checksum (`flora_pdf_text()`) |
-| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
+| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`), the page counts behind it and the `md5` of the PDF the datasets were built from; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
 | `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
@@ -341,6 +341,14 @@ family, guided by the checklist).
   only when the file is missing. Fetch one family per conversation. If
   `flora_fetch()` fails, stop and report to the user; do not retry, call it
   again, or try another family. The FRIM server has broken down before.
+- The `md5` column of `assets/myflora_metadata.csv` pins the PDF each dataset
+  was built from (`tools::md5sum()`). `flora_fetch()` and
+  `flora_read_pdf_lines()` warn when the local file's MD5 differs, and
+  `flora_rebuild()` reports it as `ok; <warning>`; a blank `md5` is reported
+  as a message. On a mismatch, stop and tell the user: FRIM may have replaced
+  the PDF. The copy a dataset was built from stays canonical. When you
+  start a dataset from a PDF with a blank `md5`, fill it in the same PR.
+  Never commit the PDF itself.
 - Sources are `inst/extdata/myflora/pdf/FPM/<Family>.pdf` and
   `inst/extdata/myflora/pdf/TFSS/<Family>.pdf`. If both treat a family, extract
   each as a separate dataset under its own author/year citation; never merge

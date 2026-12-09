@@ -72,7 +72,12 @@ pdf <- flora_fetch("Ebenaceae", "FPM") # or "TFSS"
 ```
 
 It downloads only when the file is missing, and tries at most once per 10
-minutes. If it fails, stop and try later. Look up the PDF's `text_layer`
+minutes. If it fails, stop and try later. It warns if the file's MD5
+checksum differs from the `md5` column of the metadata table: then your PDF
+is not the one the existing datasets were built from, so ask before going
+on. A blank `md5` is only reported; fill it with
+`tools::md5sum(pdf)` when you build a dataset from that PDF. Look up the
+PDF's `text_layer`
 (`born_digital` or `scanned_ocr`) in
 [`assets/myflora_metadata.csv`](assets/myflora_metadata.csv). Decisions:
 [step 1](SKILL.md#1-choose-the-source-and-check-the-text-layer-g).
