@@ -430,7 +430,7 @@ checksum = "md5:196b1c5e8adafec4b5bb9123864b52b4"
 
 [[package]]
 name = "data.table"
-version = "1.18.6-4.4.4.1"
+version = "1.18.6-4.1"
 source = "cran"
 raw_version = "1.18.6.1"
 url = "https://cran.r-project.org/src/contrib/data.table_1.18.6.1.tar.gz"
@@ -1877,7 +1877,7 @@ requires = [
 
 [[package]]
 name = "taxonAlign.dataprep"
-version = "0.0.0-4.4.4.9000"
+version = "0.0.0-4.9000"
 source = "git:https://github.com/traitecoevo/taxonAlign.dataprep.git"
 checksum = "git:ffa7bc0a0081948860c0bac7b67ad2c424642613"
 requires = [
@@ -2132,7 +2132,7 @@ requires = [
 
 [[package]]
 name = "urltools"
-version = "1.7.3-4.4.4.1"
+version = "1.7.3-4.1"
 source = "cran"
 raw_version = "1.7.3.1"
 url = "https://cran.r-project.org/src/contrib/urltools_1.7.3.1.tar.gz"
