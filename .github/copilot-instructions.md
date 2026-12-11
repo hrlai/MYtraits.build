@@ -274,6 +274,10 @@ unless requested.
   structure, local build and reading the database with `traits.use`. Not
   linked from `README.qmd`; shared by direct link. Update it when the build
   commands or the database tables change.
+- `inst/notes/value_audit/`: Shiny app to check flora `data.csv` rows
+  against the source PDF (#151). Run with
+  `uvr run inst/notes/value_audit/run.R`; read its `README.md`. Its
+  `marks.csv` holds the verdicts and is committed.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference

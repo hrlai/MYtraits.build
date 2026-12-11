@@ -58,6 +58,8 @@ explains the data model and each step in detail.
   rebuild `config/taxon_list.csv`.
 - [Flora extraction guide](../../../.github/skills/extract-traits-from-floras-my/README.md):
   how a flora family treatment becomes a dataset.
+- [Value audit](../value_audit/README.md): a Shiny app to check flora values
+  against the source PDF.
 - [Agent instructions](../../../.github/copilot-instructions.md): the full
   conventions for this repository, written for AI agents but useful to
   contributors.
