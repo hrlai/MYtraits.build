@@ -163,6 +163,121 @@ trait_info <- local({
   traits$traits$elements
 })
 
+# Per PDF page: its letters and digits in lower case, and the line of each.
+# Matching on these alone ignores hyphens, line breaks and spacing.
+index_pdf <- function(pdf) {
+  map(pdftools::pdf_text(pdf), \(pg) {
+    chars <- strsplit(pg, "")[[1]]
+    keep <- grepl("[[:alnum:]]", chars)
+    list(
+      text = paste(tolower(chars[keep]), collapse = ""),
+      line = cumsum(chars == "\n")[keep] + 1L
+    )
+  })
+}
+
+# Line on pdf_page where each row's clause starts; NA when not found (no text
+# layer, or a transcription that differs from it).
+# shortcut: pdf_text() keeps the page layout, so two-column pages interleave
+# lines; switch to flora_read_pdf_lines() if such a flora is audited.
+clause_lines <- function(d, pages) {
+  key <- gsub("[^[:alnum:]]", "", tolower(d$trait_value_raw))
+  map2_int(key, d$pdf_page, \(k, p) {
+    if (is.na(k) || k == "" || is.na(p) || p > length(pages)) {
+      return(NA_integer_)
+    }
+    # A shorter key as fallback: source fixes reword clauses after a few words.
+    at <- regexpr(substr(k, 1, 30), pages[[p]]$text, fixed = TRUE)
+    if (at < 0) {
+      at <- regexpr(substr(k, 1, 15), pages[[p]]$text, fixed = TRUE)
+    }
+    if (at < 0) NA_integer_ else pages[[p]]$line[at]
+  })
+}
+
+# Reading order: page, line, then within one clause min, max, extreme min,
+# extreme max.
+value_type_order <- c("minimum", "maximum", "mean", "mode")
+order_rows <- function(d) {
+  arrange(
+    d,
+    pdf_page,
+    pdf_line,
+    taxon_name,
+    trait,
+    coalesce(commonness_qualifier == "extreme_range", FALSE),
+    match(value_type, value_type_order),
+    row_number
+  )
+}
+
+# The value (after substitution) against traits.yml; NULL when it passes.
+value_problem <- function(r, info) {
+  if (is.null(info)) {
+    return(NULL)
+  }
+  v <- strsplit(coalesce(r$substituted, r$value), " ")[[1]]
+  if (identical(info$type, "categorical")) {
+    bad <- setdiff(v, names(info$allowed_values_levels))
+    if (length(bad) > 0) {
+      return(paste("Not a traits.yml level:", paste(bad, collapse = ", ")))
+    }
+    return(NULL)
+  }
+  # Other types (e.g. flowering_time's month string) are not checked.
+  if (!identical(info$type, "numeric")) {
+    return(NULL)
+  }
+  x <- suppressWarnings(as.numeric(v))
+  if (anyNA(x)) {
+    return("Not a number")
+  }
+  # Different units go through unit_conversions.csv; check only same units.
+  if (
+    identical(r$unit, info$units) &&
+      any(x < info$allowed_values_min | x > info$allowed_values_max)
+  ) {
+    return(sprintf(
+      "Outside traits.yml range %s to %s %s",
+      info$allowed_values_min,
+      info$allowed_values_max,
+      info$units
+    ))
+  }
+  NULL
+}
+
+# Definition and allowed values, in a popover opened from the trait name.
+trait_popover <- function(r, info) {
+  v <- strsplit(coalesce(r$substituted, r$value), " ")[[1]]
+  allowed <- if (identical(info$type, "categorical")) {
+    lv <- info$allowed_values_levels
+    tags$dl(
+      class = "levels",
+      !!!imap(lv, \(desc, nm) {
+        tagList(
+          tags$dt(class = if (nm %in% v) "hit", nm),
+          tags$dd(desc)
+        )
+      })
+    )
+  } else {
+    tags$p(sprintf(
+      "%s to %s %s",
+      info$allowed_values_min,
+      info$allowed_values_max,
+      info$units
+    ))
+  }
+  popover(
+    tags$a(href = "#", class = "trait-link", r$trait),
+    tags$p(tags$strong(info$label), tags$br(), info$description),
+    if (!is.null(info$comments)) tags$p(class = "text-muted", info$comments),
+    allowed,
+    title = paste(r$trait, "·", info$type)
+  )
+}
+
 # First words of the verbatim clause, for the viewer's phrase search.
 search_phrase <- function(raw, n_words) {
   if (is.na(raw) || n_words == 0) {
@@ -199,12 +314,28 @@ Shiny.addCustomMessageHandler('copy_text', function(txt) {
 
 ui <- page_sidebar(
   title = "MYtraits value audit",
-  theme = bs_theme(version = 5),
+  # The browser fetches the font; offline it falls back to the system font.
+  theme = bs_theme(
+    version = 5,
+    base_font = font_collection(
+      font_google("Fira Sans", local = FALSE),
+      "system-ui",
+      "sans-serif"
+    )
+  ),
   fillable = TRUE,
   tags$head(
     tags$script(HTML(key_js)),
     tags$style(HTML(
-      ".clause { font-size: 1.15rem; background: #fff8d6; padding: .5rem; }
+      ".row-pane { font-size: .85rem; }
+       .clause { font-size: 1rem; background: #fff8d6; padding: .5rem; }
+       .trait-link { text-decoration: underline dotted; color: inherit; }
+       .value-problem { color: #b02a37; font-weight: 500; }
+       .popover { --bs-popover-max-width: 28rem; }
+       .popover-body { max-height: 60vh; overflow-y: auto; font-size: .8rem; }
+       .levels dt { font-weight: 500; }
+       .levels dt.hit { background: #fff8d6; }
+       .levels dd { margin-bottom: .3rem; }
        .row-table th { padding-right: .75rem; font-weight: 500;
                        white-space: nowrap; vertical-align: top; }
        .queue { font-size: .85rem; max-height: 12rem; overflow-y: auto; }
@@ -253,6 +384,7 @@ ui <- page_sidebar(
   layout_columns(
     col_widths = c(5, 7),
     card(
+      class = "row-pane",
       card_header(textOutput("progress")),
       # The row scrolls; verdicts and comment stay in view in the footer.
       card_body(
@@ -337,38 +469,56 @@ server <- function(input, output, session) {
     list(name = input$pdf, md5 = md5)
   })
 
+  # The dataset's rows, with the line of each clause in the open PDF.
+  rows <- reactive({
+    d <- ds()$data
+    d$pdf_line <- NA_integer_
+    if (isTruthy(input$pdf)) {
+      d$pdf_line <- clause_lines(d, index_pdf(file.path(pdf_root, input$pdf)))
+    }
+    d
+  })
+
   reviewed <- reactive({
     m <- marks()
     m$fingerprint[m$dataset == input$dataset]
   })
 
+  queue_done <- function() {
+    sum(rows()$fingerprint[queue()] %in% reviewed())
+  }
+
   observeEvent(input$dataset, queue(integer()))
 
   observeEvent(input$build, {
-    d <- ds()$data
+    d <- rows()
     if (input$skip_reviewed) {
       d <- filter(d, fingerprint %notin% reviewed())
     }
     if (input$mode == "random") {
-      rows <- sample_rows(d, input$n, input$seed, input$k)
+      picked <- sample_rows(d, input$n, input$seed, input$k)
       queue_seed(as.integer(input$seed))
     } else {
-      rows <- d$row_number
+      picked <- d$row_number
       queue_seed(NA_integer_)
     }
-    # Order by page so a passage is read once for several rows.
-    d <- filter(ds()$data, row_number %in% rows) |>
-      arrange(pdf_page, row_number)
+    # Reading order, so a passage is read once for several rows.
+    d <- order_rows(filter(d, row_number %in% picked))
     queue(d$row_number)
     pos(1L)
-    if (length(rows) == 0) {
+    if (length(picked) == 0) {
       showNotification("No rows to review.", type = "warning")
+    } else if (!isTruthy(input$pdf)) {
+      showNotification(
+        "No PDF open: rows are in page order only, not line order.",
+        type = "warning"
+      )
     }
   })
 
   current <- reactive({
     req(length(queue()) > 0)
-    filter(ds()$data, row_number == queue()[pos()])
+    rows()[queue()[pos()], ]
   })
 
   # Move the viewer to the row's page and search the clause.
@@ -406,7 +556,14 @@ server <- function(input, output, session) {
   })
 
   move <- function(step) {
-    pos(min(max(1L, pos() + step), length(queue())))
+    n <- length(queue())
+    if (step > 0 && pos() == n) {
+      showNotification(
+        sprintf("End of queue: %d of %d rows marked.", queue_done(), n),
+        type = "warning"
+      )
+    }
+    pos(min(max(1L, pos() + step), n))
   }
   observeEvent(input$nxt, move(1L))
   observeEvent(input$prev, move(-1L))
@@ -457,9 +614,19 @@ server <- function(input, output, session) {
         mark
       )
     }
+    was_done <- queue_done()
     write_csv(mark, marks_path, na = "")
     marks(read_marks())
-    move(1L)
+    n <- length(queue())
+    if (queue_done() == n && was_done < n) {
+      showModal(modalDialog(
+        title = "Queue complete",
+        sprintf("All %d rows in this queue are marked.", n),
+        easyClose = TRUE
+      ))
+    } else {
+      move(1L)
+    }
   }
   walk(seq_along(verdicts), \(i) {
     observeEvent(input[[paste0("v", i)]], save_verdict(i))
@@ -470,13 +637,13 @@ server <- function(input, output, session) {
     if (length(queue()) == 0) {
       return("Pick a dataset, open its PDF, then build a queue.")
     }
-    q <- filter(ds()$data, row_number %in% queue())
-    done <- sum(q$fingerprint %in% reviewed())
+    done <- queue_done()
     sprintf(
-      "Row %d of %d · %d marked · %s",
+      "Row %d of %d · %d marked%s · %s",
       pos(),
       length(queue()),
       done,
+      if (done == length(queue())) " · complete" else "",
       input$dataset
     )
   })
@@ -489,10 +656,11 @@ server <- function(input, output, session) {
     ]
     info <- trait_info[[r$trait]]
     trait_label <- if (is.null(info)) {
-      tags$span(r$trait, " (not in traits.yml)")
+      tags$span(class = "value-problem", r$trait, " (not in traits.yml)")
     } else {
-      tooltip(tags$span(r$trait), info$label)
+      trait_popover(r, info)
     }
+    problem <- value_problem(r, info)
     rank <- r$taxon_rank
     if (r$copy_down) {
       rank <- paste0(rank, " (scored from ", r$rank_scored_from, ")")
@@ -508,6 +676,10 @@ server <- function(input, output, session) {
         field("Rank", rank),
         field("Trait", trait_label),
         field("Value", paste(r$value, coalesce(r$unit, ""))),
+        field(
+          "traits.yml",
+          if (!is.null(problem)) tags$span(class = "value-problem", problem)
+        ),
         field("After substitution", r$substituted),
         field("Value type", r$value_type),
         field("Qualifier", r$commonness_qualifier),
@@ -515,7 +687,12 @@ server <- function(input, output, session) {
         field("Section", r$source_section),
         field(
           "Page",
-          sprintf("PDF %s · printed %s", r$pdf_page, r$printed_page)
+          sprintf(
+            "PDF %s%s · printed %s",
+            r$pdf_page,
+            if (is.na(r$pdf_line)) "" else paste(" line", r$pdf_line),
+            r$printed_page
+          )
         ),
         field("Notes", r$notes)
       )
@@ -524,7 +701,7 @@ server <- function(input, output, session) {
 
   output$queue <- renderUI({
     req(length(queue()) > 0)
-    d <- ds()$data[queue(), ]
+    d <- rows()[queue(), ]
     done <- d$fingerprint %in% reviewed()
     div(
       class = "queue",

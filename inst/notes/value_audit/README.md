@@ -55,8 +55,16 @@ and the flora PDFs (#151). It is not yet a tool for outside reviewers.
      of its rows if it has fewer.
    - *All rows*: every row of `data.csv`.
    - *Skip rows already reviewed* drops rows that already have a mark.
-5. **Build queue**. Rows are sorted by PDF page, so one passage serves
-   several rows.
+5. **Build queue**. Rows are in reading order: PDF page, then the line
+   where the clause starts in the PDF text layer, so one passage serves
+   several rows. The rows of one numeric clause run minimum, maximum,
+   extreme minimum, extreme maximum. Rows whose clause is not found in the
+   text layer (scanned PDFs) go last on their page. With no PDF open, rows
+   are in page order only.
+
+When every row in the queue has a mark, the app says so and the header
+reads *complete*. **Next** on the last row says how many rows are still
+unmarked; find them under **Queue** (no ✓).
 
 For each row, the PDF moves to `pdf_page` and searches for the first words of
 the verbatim clause (`trait_value_raw`, the yellow box). Read the passage,
@@ -84,9 +92,16 @@ hyphens, a clause over two lines).
   page.
 
 The card also shows the value after the dataset's `metadata.yml`
-substitutions, the trait label from `config/traits.yml` (hover over the
-trait), and, under **Dataset questions**, the `questions:` from
+substitutions and, under **Dataset questions**, the `questions:` from
 `metadata.yml`. Cite a question in a comment as `question3`.
+
+Click the trait name for its `config/traits.yml` entry: label, definition,
+comments, and the allowed levels (the row's levels highlighted) or range. A
+red *traits.yml* line appears only when the value fails that check: a level
+not in `traits.yml`, or a number outside the range when the units match.
+
+Only scored rows (`data.csv`) are in the queue. Unscored clauses stay in
+`raw/trait_data.csv` with a blank `trait` and are not reviewed here.
 
 ## Marks
 
