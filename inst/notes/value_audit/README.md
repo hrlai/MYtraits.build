@@ -10,7 +10,8 @@ and the flora PDFs (#151). It is not yet a tool for outside reviewers.
 
 2. Download the PDF of the treatment to review, if you do not have it yet
    (`flora_fetch()`, see the flora skill). PDFs live in
-   `inst/extdata/myflora/pdf/`.
+   `inst/extdata/myflora/pdf/FPM/` and `.../TFSS/`. The app lists the PDFs in
+   that folder and serves them from disk: nothing is uploaded or copied.
 
 3. From the repository root, start the app in a terminal:
 
@@ -42,8 +43,11 @@ and the flora PDFs (#151). It is not yet a tool for outside reviewers.
 
 1. **Dataset**: pick a flora dataset (any `data/<id>/` whose `data.csv` has a
    `pdf_page` column).
-2. **Source PDF**: open the treatment's PDF. The app does not check that it is
-   the right PDF: `pdf_name` and `pdf_md5` are saved with each mark.
+2. **Source PDF**: picked for you when the dataset's `metadata.yml` cites
+   the PDF path, or when `<FPM|TFSS>/<title>.pdf` exists; otherwise pick it.
+   Restart the app to list a PDF downloaded after it started. The app does
+   not check that it is the right PDF: `pdf_name` and `pdf_md5` are saved
+   with each mark.
 3. **Reviewer**: your name, saved with each mark.
 4. **Rows**:
    - *Random N*: N rows drawn with the seed shown. With k above 0, each
@@ -103,4 +107,5 @@ Marks go to `marks.csv` in this folder. It is git-ignored for now.
 - Only tested in headless Chromium, which has no PDF viewer. Firefox's
   handling of `#page`, `#search` and a change of address has not been tested.
 - Substitutions are matched on the whole value only.
-- The app does not check that the PDF matches the dataset.
+- The app does not check that the PDF matches the dataset; the guess above
+  is a convenience.

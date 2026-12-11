@@ -20,6 +20,8 @@ filter <- dplyr::filter
 app_dir <- getwd()
 root <- normalizePath(file.path(app_dir, "..", "..", ".."))
 marks_path <- file.path(app_dir, "marks.csv")
+# Served to the browser as is: no upload, no copy (flora_fetch() writes here).
+pdf_root <- file.path(root, "inst", "extdata", "myflora", "pdf")
 
 verdicts <- c(
   correct = "Correct",
@@ -62,6 +64,22 @@ list_datasets <- function() {
     "pdf_page" %in% names(read_csv(f, n_max = 0, show_col_types = FALSE))
   })
   sort(basename(dirname(files[keep])))
+}
+
+# PDFs under pdf_root, as paths relative to it (e.g. "TFSS/Dipterocarpaceae.pdf").
+list_pdfs <- function() {
+  sort(list.files(pdf_root, "\\.pdf$", recursive = TRUE, ignore.case = TRUE))
+}
+
+# Guess a dataset's PDF: the path its metadata.yml cites, else
+# <FPM|TFSS>/<title>.pdf. "" when no such file is on disk.
+guess_pdf <- function(id, pdfs) {
+  yml <- readLines(file.path(root, "data", id, "metadata.yml"), warn = FALSE)
+  cited <- regmatches(yml, regexpr("(?<=myflora/pdf/)[^ ,)]+\\.pdf", yml, perl = TRUE))
+  title <- sub("^\\s*title:\\s*", "", grep("^\\s*title:", yml, value = TRUE))
+  flora <- if (any(grepl("Sabah and Sarawak", yml))) "TFSS" else "FPM"
+  hits <- intersect(c(cited, paste0(flora, "/", title, ".pdf")), pdfs)
+  if (length(hits) > 0) hits[1] else ""
 }
 
 read_dataset <- function(id) {
@@ -194,7 +212,7 @@ ui <- page_sidebar(
   sidebar = sidebar(
     width = 300,
     selectInput("dataset", "Dataset", choices = c("", list_datasets())),
-    fileInput("pdf", "Source PDF", accept = ".pdf"),
+    selectInput("pdf", "Source PDF", choices = c("", list_pdfs())),
     textInput("reviewer", "Reviewer"),
     radioButtons(
       "mode",
@@ -279,9 +297,15 @@ ui <- page_sidebar(
 )
 
 server <- function(input, output, session) {
-  pdf_dir <- file.path(tempdir(), "value_audit_pdf")
-  dir.create(pdf_dir, showWarnings = FALSE)
-  addResourcePath("auditpdf", pdf_dir)
+  if (dir.exists(pdf_root)) {
+    addResourcePath("auditpdf", pdf_root)
+  } else {
+    showNotification(
+      paste("No PDFs: download them into", pdf_root, "with flora_fetch()."),
+      type = "error",
+      duration = NULL
+    )
+  }
 
   ds <- reactive({
     req(input$dataset)
@@ -293,11 +317,21 @@ server <- function(input, output, session) {
   queue_seed <- reactiveVal(NA_integer_)
   reload_n <- reactiveVal(0L)
 
+  observeEvent(input$dataset, {
+    req(input$dataset)
+    pdfs <- list_pdfs()
+    updateSelectInput(
+      session,
+      "pdf",
+      choices = c("", pdfs),
+      selected = guess_pdf(input$dataset, pdfs)
+    )
+  })
+
   pdf_file <- reactive({
     req(input$pdf)
-    md5 <- unname(tools::md5sum(input$pdf$datapath))
-    file.copy(input$pdf$datapath, file.path(pdf_dir, paste0(md5, ".pdf")))
-    list(name = input$pdf$name, md5 = md5)
+    md5 <- unname(tools::md5sum(file.path(pdf_root, input$pdf)))
+    list(name = input$pdf, md5 = md5)
   })
 
   reviewed <- reactive({
@@ -355,7 +389,7 @@ server <- function(input, output, session) {
     }
     session$sendCustomMessage(
       "set_pdf",
-      paste0("auditpdf/", f$md5, ".pdf", query, frag)
+      paste0("auditpdf/", URLencode(f$name), query, frag)
     )
   })
 
