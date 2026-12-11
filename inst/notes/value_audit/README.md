@@ -90,7 +90,7 @@ trait), and, under **Dataset questions**, the `questions:` from
 
 ## Marks
 
-Marks go to `marks.csv` in this folder. It is git-ignored for now.
+Marks go to `marks.csv` in this folder. Commit it with the review.
 
 - One line per verdict. Marking a row again adds a line; the latest line wins.
 - `row_number` is the row in `data.csv` at the time of review.

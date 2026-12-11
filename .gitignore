@@ -77,6 +77,3 @@ rsconnect/
 
 # Word files rendered from questions.qmd for reviewers; sent by email.
 /inst/notes/flora_questions/*.docx
-
-# Value audit marks (inst/notes/value_audit); not committed yet (#151).
-/inst/notes/value_audit/marks.csv
