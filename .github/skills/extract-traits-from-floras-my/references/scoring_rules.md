@@ -1,0 +1,504 @@
+# Scoring rules for flora descriptions
+
+These rules decide how a clause of a flora description becomes a trait
+value, a mapped row, or an unmapped row. They are step 4 of the
+[`SKILL.md`](../SKILL.md) workflow, kept here so botanists and curators can
+read them without the agent procedure. The commands are in the
+[README](../README.md).
+
+How to read a rule:
+
+- **(user, date)**: the project owner decided it.
+- **provisional (`<ID>` question N)**: the current treatment, awaiting an
+  answer to question N in `data/<ID>/metadata.yml`. The open questions are
+  ranked for reviewers in `inst/notes/flora_questions/questions.md`.
+- A dataset ID alone (`Coode_2018`) names the family that showed the case.
+- "Step N" is a workflow step in `SKILL.md`. Standing rules (such as
+  "Regions") are the owner's decisions in `SKILL.md`, "Standing rules (user
+  decisions)"; they apply before any rule here.
+
+Rules that are not about one clause stay in `SKILL.md`: when family and
+genus values are copied down to species (step 5), the format of an unmapped
+row (step 6), and the undecided cases ("Open questions for the user").
+
+## Reading a clause
+
+- **Clause subject owns the character.** "Twigs with hairy terminal buds": the
+  hairs are on the buds. "Capsules yellowish, inside of valves red": only the
+  first colour is the fruit colour. "Seeds enclosed in a red arillode": not
+  seed colour. "Beginning to flower at 4.5 m tall" is not plant height.
+  "Pedicels 1--3 cm long (elongating to 5 cm in fruit)": the aside is separate.
+  "Fruits (immature) ellipsoid, 2--3.5 cm long" is not the mature fruit:
+  keep its size and shape unmapped (Prance_2012, Atuna penangiana).
+  "Flowers with receptacle turbinate-campanulate, 4--10 mm long": the length
+  is the receptacle's (hypanthium), not `flower_length`; score
+  `flower_length` only when the flower itself is measured ("Flowers c. 2 mm
+  long"; Prance_1995).
+  A size chunk with no organ label of its own belongs to the clause before
+  it: in "Fruits ..., hairs rusty brown, powdery, 0.1--0.3 mm long" and
+  "leaf bud ..., hairs appressed, 0.1 mm long" the length is the hairs',
+  not the fruit's or bud's. Do not score an unlabelled number that follows
+  a hair, stalk, base or apex clause in the same piece (DeWilde_2018:
+  Myristica fruits and leaf buds, 25 false sizes before the fix). The same
+  holds for an inflorescence axis "with long ... hairs, 1--4 mm long"
+  (Nooteboom_2010, S. crassipes).
+- **Comparisons.** In any section, drop sentences and clauses that compare
+  taxa ("differs from ...", "similar to ...", "unlike ...") or name another
+  binomial before scoring, so another taxon's characters are not attributed
+  to this one. Keep them as unmapped rows.
+- **Labelled runs.** In "base attenuate, sometimes rounded, margin entire,
+  apex ...", unlabelled alternatives belong to the last label until the next
+  label or measurement (Lim_2010). TFSS often puts the label last ("rounded,
+  subcordate or subcuneate at base, acuminate at apex"): the unlabelled
+  alternatives before an "at base" or "at apex" chunk belong to it
+  (Prance_1995). Carry a label only over alternatives of its own
+  character. In fruit, calyx and corolla pieces "apex" names one chunk:
+  "Fruits globose, ..., apex depressed, smooth, glabrous" puts smooth and
+  glabrous on the fruit, not its apex, while a "tube" or "lobes" label
+  carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
+  hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
+  fruit colours unmapped (DeKok_2023). Some TFSS leaf sentences put the
+  blade in an unlabelled piece after the texture piece ("Leaves
+  chartaceous, upper surface ..., lower surface ...; elliptic to oblong,
+  12--32 x 4--13 cm, base rounded"): read an unlabelled later piece of the
+  leaf sentence as the blade, or its shape is lost (DeWilde_2000, 104
+  species).
+- **Comma lists of alternatives.** "Twigs glabrous, pubescent or
+  tomentose" lists three states of one character; the first chunk is not a
+  state of its own. A chunk parser scores it as glabrous unless it checks
+  the piece: score one chunk only when no other chunk of the piece gives
+  an alternative for the same character, or when each later alternative
+  carries a commonness word ("Twigs appressed long-hairy, rarely
+  glabrous"). Otherwise keep the piece unmapped (Nooteboom_2010: 3 false
+  "glabrous" twigs before the fix).
+- **Adjacent organs.** Parse explicit organ shifts; young and mature bark
+  separately; seed cones under fruit traits with `entity_measured = seed cone`
+  (confirm per family, see Lim_2010 question 3). A compound fruiting head is
+  not a fruit: the Casuarinaceae cone (Pungga_1996), the Pandanaceae and
+  Artocarpus syncarp and the Ficus fig (syconium) stay unmapped, and the
+  fruitlet (samara, drupe, berry, achene) is the fruit. Provisional
+  (Beentje_2023 questions 1 and 2; Kochummen_2000 question 1): ripe syncarp
+  or syconium colour ("Syconia ... ripening orange to red") ->
+  `fruit_colour` with `entity_measured = syncarp` or `syconium`; syncarp and
+  syconium sizes stay unmapped; a phalange of fused drupes -> `fruit_length`
+  / `fruit_width` with `entity_measured = phalange`.
+  An apocarpous fruit of free, often stalked monocarps (Annonaceae) is
+  scored on the monocarp: size, ripe colour, indumentum, wall thickness and
+  seeds per monocarp (`seeds_per_fruit`) with `entity_measured = monocarp`;
+  the number of monocarps and the monocarp stipe stay unmapped
+  (provisional, Turner_2014 question 1). Free follicles from one flower
+  (Sterculia, Scaphium) and the free samaroid carpels of Heritiera are
+  scored the same way, with `entity_measured = follicle` or `fruit carpel`;
+  "samaroid" gives `fruit_type = samara`, and the nut and wing of a samaroid
+  carpel stay unmapped (provisional, Wilkie_2011 question 1).
+- **Parentheses.** Drop non-extreme asides before splitting
+  (`flora_drop_asides()`); never split on a comma inside parentheses. Keep each
+  dropped aside as an unmapped row. FPM genus descriptions put states from
+  outside the region in `(elsewhere ...)` asides ("lamina lower surface glabrous
+  (elsewhere with an arachnoid indumentum)"); they are out of scope (Regions
+  rule), so never score them (Prance_2012, Maranthes and Parinari). An
+  out-of-region aside can also introduce the next word: in "yellowish or (in New
+  Guinea) bright red" (Endocomia, DeWilde_2018) dropping the aside alone leaves
+  "yellowish or bright red", so drop the alternative it governs with it. An
+  aside that is a rarer state ("Fruit a fleshy drupe (rarely dry)") is a
+  commonness alternative: rewrite it as ", rarely dry" first. Count "(" and ")"
+  in every Description paragraph first: a missing ")" makes the rest of the
+  paragraph one aside, and nothing after it is split or scored. Repair it in
+  `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
+- **Hedges.** Do not score hedged claims by default. `flora_hedge_re` catches
+  common words, not every hedge; inspect wording such as "suggest" and
+  "more-or-less" too. Ask before scoring an exception, then record the wording,
+  taxon, trait and decision in `metadata.yml` `questions:`.
+  A query inside an extreme ("2--4(--?5) cm") hedges only the extreme: score
+  the typical range and drop the extreme (provisional, Beentje_2023
+  question 11).
+- **Ambiguous sentences.** "glossy above, sparsely minutely pubescent,
+  subglabrous beneath": score one reading, flag it.
+
+## Numbers and commonness
+
+- **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
+  "c. a--b" and "to a--b" are minimum a + maximum b, "to X" is a maximum
+  (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10 before
+  2026-10, and "c. a--b" a mean of a before 2026-12). A hyphen between digits
+  reads as a range dash (`flora_norm()`). Missing units (Coode_2018 *E. fraseri*
+  lamina "14--18.5 x (7--)9--12") go in `source_fixes.csv` with the page. A
+  habit height may lack "tall" or "high" ("Tree to 20 m, usually smaller",
+  Prance_1995 p. 158): on the first habit chunk only, match the number with
+  "(tall|high)" optional, not required.
+  A size printed as the average then the range in brackets ("c. 40 x
+  11(18--45 x 6--16) cm", "c. 12(6--20) mm"; the Syzygium genus notes say
+  so, Ashton_2011 p. 130) is the average as a mean on a `usually` row and
+  the range on `extreme_range` rows, as `tri()`: rewrite it to "(18--)c.
+  40(--45) x (6--)c. 11(--16) cm" before parsing (provisional, Ashton_2011
+  question 1).
+- **Dimension pairs `L x W`.** First dimension is length (state the assumption
+  in a metadata question). Score the length trait; if no width trait exists,
+  write the width as an unmapped row ("candidate flower_sepal_width").
+- **Commonness rows.** Any commonness word splits the trait into rows (`usually`
+  for the unqualified value). Several equal-weight values stay in one
+  space-delimited cell in text order. Parenthetical extremes `(a--)b--c(--d)` go
+  on `extreme_range` rows with the typical range on `usually` rows
+  (`flora_hand()`: `ext()`; `tri()` is for a typical mean, `rng()` for a plain
+  range). `commonness_qualifier` holds the printed commonness word in lower case
+  (`less commonly`, not a near-synonym such as `less often`). The parser's word
+  list is `flora_qual_words` in `flora_parse.R`. Add a new printed word there
+  rather than recoding it to an existing word. The context has no fixed level
+  list. Hand rows may use a printed word the list lacks (Kiew_2010: `most`,
+  `a few`, `predominately`). Add such a word to the list only when a parser
+  meets it: broad words such as `most` also match "at most".
+- **Dictionary row order is priority.** Within a trait, `flora_score_cat()`
+  tries rows from top to bottom, and each match blanks out the text it used.
+  A general row therefore claims text inside compound or prefixed words
+  (`acute` in `rounded-acute`, `terminal` in `subterminal`) before a later row
+  sees it. Insert the specific row **above** the general one; do not append it.
+  If a specific term has no level, give it a blank `level` so it only blocks
+  the general row. Use `\b` or a lookbehind such as `(?<!sub)` in new general
+  rows. The same holds for word lists a build script tests itself: an
+  unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
+  textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
+
+## Organs and mapping misfits
+
+- **Organ vocabulary.** Trees: bole, buttresses, stilt roots, bark, twigs,
+  buds, stipules, domatia, racemes, stamens, staminodes, stones. Conifers:
+  pollen cones, seed cones, sporophylls, cone scales, wings. Ferns: see the
+  fern note below. Leafless photosynthetic shoots (Casuarinaceae
+  "needle-shaped twigs"): score `plant_photosynthetic_organ = cladode`, and put
+  the segment (internode or article) length and thickness in `leaf_length` and
+  `leaf_width` with `entity_measured = cladode`. Do not put scale-leaf size in
+  leaf traits, and do not score `leaf_length_type` (Pungga_1996).
+  Fagaceae: the acorn or nut is the fruit; the cupule that holds it is not,
+  and has no trait (Soepadmo_2000 question 3).
+- **Unisexual flowers.** Male and female flowers as `entity_measured`;
+  staminode lengths are not fertile-stamen lengths (Coode_2018 question 1).
+- **Trunk and stem heights** (provisional, Beentje_2023 question 5). A
+  height printed for the trunk or stem rather than the plant ("Shrubs.
+  Trunk to 2--3 m tall", "Shrubs with stems 30--60 cm tall") is
+  `plant_height` with `entity_measured = trunk` or `stem`, as for tree
+  ferns.
+- **Mapping misfits** (record every one as a metadata question):
+  `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`;
+  `subglabrous` -> `glabrous`; fruit, seed or bud "diameter" -> `fruit_width` /
+  `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
+  corolla (or corolla tube) length -> `flower_length` with
+  `entity_measured = corolla`, only when the flower itself is not measured
+  (user, 2026-10-30; `corolla tube` when only the tube is measured). The
+  lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
+  mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm") -> lobe length as
+  `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it
+  replaced `flower_petal_length` here, DeKok_2023 question 4), with
+  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`). Lobe width
+  has no corolla-lobe trait: `flower_petal_width` with the same
+  `entity_measured` (provisional, Chai_2002 question 3); `actinomorphic` ->
+  `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
+  when placentation is axile or not stated. A 1-locular ovary with parietal
+  placentation has several fused carpels: count stigma lobes, placentas or fruit
+  valves when the text gives them, otherwise leave carpels unscored
+  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
+  flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
+  valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
+  colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
+  lobes and asks again (question 1). Provisional (Prance_2012 questions 2, 3 and
+  7): receptacle tube (hypanthium) length -> `flower_tube_length` with
+  `entity_measured = receptacle tube`; mesocarp thickness ->
+  `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
+  a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
+  `{dimensionless}`. Provisional (Soepadmo_2000 question 10): "lateral
+  veins ..., forming an angle of 40--60 degrees with the midrib" ->
+  `leaf_secondary_vein_angle` (unit `deg`); vein number has no trait.
+  Provisional (Ashton_2004 questions 1--5): a winged fruit whose wings are the
+  persistent calyx lobes (Dipterocarpaceae) is measured on the nut: "Nuts ovoid,
+  to 3 x 2 cm" -> `fruit_length` / `fruit_width` with `entity_measured = nut`;
+  wing (calyx lobe) sizes stay unmapped as a candidate trait. A named
+  connectival appendage ->
+  `flower_anther_connective_extension = present_general`. Inflorescence "rachis
+  to 8 cm long" -> `inflorescence_length` with
+  `entity_measured = inflorescence rachis`; an "axis 2--6 cm long" the same way
+  with `entity_measured = inflorescence axis`, but not an axis length "in fruit"
+  (Nooteboom_2010 question 4). Leaf (terminal) and flower bud sizes ->
+  `bud_length` / `bud_width` with `entity_measured = leaf bud` or `flower bud`.
+  Crown shape ("crown hemispherical, dense") -> `plant_canopy_form`. Provisional
+  (DeWilde_2018 questions 3--7): fused anthers of a synandrium ("synandrium ...
+  with 2--6 completely fused anthers", "anthers 7--11") ->
+  `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
+  stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
+  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
+  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
+  divided into 4 lobes") -> `flower_perianth_merism` with
+  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
+  is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
+  or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
+  5", "corolla ... divided into 5 lobes") -> `flower_perianth_merism`, calyx
+  lobe number then unmapped; anthers of a staminal tube ("anthers 8--10") ->
+  `flower_fertile_stamens_count`, one stamen per anther, antherodes not counted.
+  `leaf_intramarginal_vein` follows the treatment's own key where it defines the
+  term: lateral veins "joining to form an intramarginal vein" -> present (with
+  `leaf_intramarginal_vein_position` from "close to" or "at a distance from" the
+  margin), "(arching and) diminishing toward the margin" -> absent;
+  "intramarginal vein-loops" and hedged statements stay unmapped. "not
+  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
+  unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
+  `bud_length` / `bud_width` with `entity_measured = male flower bud` or
+  `female flower bud`, as for Ashton_2004. Any stated aril ->
+  `dispersal_appendage = aril`; aril colour has no trait. Pericarp thickness ->
+  `fruit_wall_thickness`. A perianth colour after an "inside" clause ("inside
+  glabrous, greenish creamy") stays unmapped: its surface is unclear. A calyx
+  printed as a whole and by its lobes ("calyx glabrous, 1.5--2.5 mm long, lobes
+  1--1.5 mm long", or by tube and lobes) -> calyx lobe length as
+  `flower_sepal_length` with `entity_measured = calyx lobe`
+  (`<sex> flower calyx lobe` in unisexual flowers); the whole calyx or tube
+  length stays unmapped (Nooteboom_2010 question 2; confirmed by DeKok_2023, 164
+  rows). Provisional (Nooteboom_2010 question 8): the hypanthium enclosing an
+  inferior ovary ("hypanthium ... 1--1.5 mm high, completely covering the
+  fruit", Symplocaceae) stays unmapped; it is not the free receptacle tube of
+  Prance_2012. Provisional (Turner_2014 questions 4, 6 and 7): petal whorls
+  described apart ("outer petals ...; inner petals ...") ->
+  `flower_petal_length` and `flower_colour` with
+  `entity_measured = outer petals` or `inner petals`; fruiting pedicels stay
+  unmapped (flower pedicels -> `pedicel_length`); seed "c. 4 mm thick" ->
+  `seed_height` (the shortest dimension), seed diameter -> `seed_width`.
+  Provisional (Hou_2000 questions 1 and 2): compound leaves. The leaf sentence
+  is the whole leaf: "Leaves 10--14 cm long" -> `leaf_length` with
+  `entity_measured = compound leaf`; "each with 3--5 pairs of leaflets"
+  (paripinnate) -> `leaflet_count` with `unit = pairs`, as for fern pinna pairs;
+  "each with 2--4 leaflets" -> `leaflet_count` `{count}`; bipinnate "pinnae 5--9
+  pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count` with
+  `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..." sentence
+  is the leaflet: shape, base, apex and hairs on the leaf traits with
+  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`. The
+  same holds for a "blades" piece inside the leaf sentence of a compound leaf.
+  Lateral leaflets "on each side of rachis" ("lateral leaflets 9--12(--17) on
+  each side of rachis") -> `leaflet_count` with `unit = pairs` and
+  `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
+  leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
+  rachis" together is not `petiole_length`. Petiole thickness ("petiole 0.6--1.5
+  cm long, 0.1--0.3 cm thick") -> `petiole_width`, as the petiole is terete
+  (Coode_2018, Kochummen_1995, DeWilde_2000). A size "including the wing" is
+  scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
+  the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
+  (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
+  stomatal crypts" -> `leaf_stomatal_position = encrypted`; "without stomatal
+  crypts" has no level and stays unmapped. Provisional (Chai_2002 questions 1
+  and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
+  `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
+  `leaf_stipule_presence = stipule_absent` and a described stipule ->
+  `stipule_present` (alternatives such as "present or absent" not scored);
+  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
+  `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
+  `inner sepals`, as the petal whorls of Turner_2014. Provisional
+  (Ashton_2011 question 7): twig cross-section ("round in cross-section",
+  "4-angled", "narrowly 4-winged") -> `stem_shape` (terete, angular, winged,
+  flattened) with `entity_measured = twigs`; the dictionary rows block
+  "hardly winged"; "4-ribbed" stays unmapped.
+- **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
+  Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
+  `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;
+  not scored when a surface is glabrescent. Hairs confined to stomatal
+  crypts or cavities ("stomatal crypts filled with grey lanate pubescence
+  beneath", Parinari) do not make a surface hairy: leave that surface
+  unscored and the clause unmapped.
+- **Glabrescent** ("becoming glabrous") describes a change with age, not a
+  state: never score it, keep it unmapped (user decision, 2026-10, Jutta_2012).
+  The shared dictionary blocks it for leaf, stem and fruit hairs. Coode_2018
+  scored it as glabrous on 5 rows with its own parser; do not follow that.
+- **Compound colours and shapes score every word.** Score each colour word in
+  text order: "greyish brown" -> `grey brown`, "reddish brown" -> `red brown`,
+  "greyish to reddish brown" -> `grey red brown`. Use a single level only when
+  the trait has one for the compound (bark `brown_light`, `brown_dark`). A
+  hyphenated or "X to Y" shape scores both levels: "rounded-acute" -> `rounded
+  acute`. This matches Adema_1996 and Kochummen_1995; the AusTraits fact-sheet
+  extractions instead scored only the head colour of a hyphenated compound.
+  Exception (user, 2026-11-02): "greenish white" and "yellowish white" flower
+  colours are white only (`white_cream`); a blank seed row above the white
+  row blocks the green or yellow word.
+- **Colour markings and tinges are not the colour** (user, 2026-10-30). Score
+  only the ground colour. Stripes, spots, blotches, veins, "-tinged",
+  "suffused", "flushed" and part-of-organ colours ("basally reddish", "red
+  at the tip") stay in `trait_value_raw` and an unmapped row.
+  Colours of dried specimens ("drying black", "grey-brown when dry") are
+  herbarium colours, not the living colour: never score them for any
+  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
+  thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
+  dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
+  (DeWilde_2000, 115 false rows before the fix). The fruit colour is the
+  ripe colour: "green ripening red" ->
+  red (provisional, Turner_2014 question 2; DeWilde_2018 and
+  Kochummen_1995 already drop the dried part).
+- **Unarmed twigs** (provisional, DeKok_2023 question 3). "Twigs ...,
+  without spines" -> `plant_physical_defence_structures = absent` with
+  `entity_measured = twigs`; "unarmed" plants -> `absent` as in Hou_2000. A
+  qualified higher-rank statement ("Twigs rarely with spines") is not
+  scored.
+- **Rosette** scores both `stem_growth_habit = rosette` and
+  `leaf_arrangement = rosette` wherever either is described (user,
+  2026-10-30).
+
+## Habit and life form
+
+- **Growth form wording** (user, 2026-10-30). A commonness word qualifies a
+  form only when it governs the form noun ("tree or rarely a shrub"), not
+  another adjective ("rarely dioecious shrub"). The same holds for any trait
+  (user, 2026-11-02): a commonness word qualifies only the word it governs.
+  "Inflorescences axillary or rarely terminal racemes" (Prance_1995 p. 169)
+  scores the position (`usually` axillary, `rarely` terminal) and the kind
+  (raceme, unqualified, so on the `usually` row) separately. Pandanus and other
+  palm-like trees and shrubs score `palmoid` after the printed noun
+  (`tree palmoid`), as AusTraits scores Arecaceae. Provisional
+  (Kochummen_2000 question 4): "strangler" -> `plant_growth_substrate =
+  hemiepiphyte` and "epiphyte" -> `epiphyte`, next to the growth form ("tree,
+  up to 15 m tall, or strangler" scores tree and hemiepiphyte); "with free
+  hanging aerial roots" -> `root_system_type = aerial_roots`, "without ..."
+  -> `aerial_roots_absent`, "without or with" not scored.
+- **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
+  goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
+  of climbing stems is not `stem_diameter` (measured at the plant base):
+  keep it unmapped. Tendrils that support the stems are
+  `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
+  (Freycinetia) is `adventitious_roots` (user, 2026-10-30). "Vine" ->
+  `climber_herbaceous` unless stated woody; "liana" or "woody climber" ->
+  `climber_woody`; drop the generic `climber` when a specific one is
+  scored. A qualified climbing habit is a growth-form alternative: "shrub,
+  rarely climbing" -> shrub `usually` + climber `rarely` ("climbing",
+  "scandent" and "twining" count; "scrambling" alone does not).
+- **Clumping is not clonality** (user, 2026-10-30). "Clustering",
+  "clump-forming", "forming thickets" stay unmapped unless the text names a
+  spreading organ (stolons, suckers, a spreading rhizome); then score
+  `vegetative_reproduction_ability` and `clonal_spread_mechanism`.
+- **Parasites and plants without chlorophyll** (user, 2026-10-30;
+  confirmed by Balanophoraceae, Kiew_2010). Score `parasitic` (`holoparasitic`,
+  `root_parasitic`, ...) only when the text states parasitism ("root
+  parasite", "parasitic on roots"). "Lacking chlorophyll", "non-green",
+  "achlorophyllous", "without ... chlorophyll" -> `plant_photosynthetic_organ =
+  non-photosynthetic_plant`. The height of an emerging inflorescence or
+  scape is `plant_height_reproductive`, not `plant_height`. Named hosts stay
+  unmapped rows. Provisional (Kiew_2010 questions 1--3): "root parasites
+  without ... chlorophyll" scores `root_parasitic`, not `holoparasitic`,
+  since the word is not printed; scale leaves (bracts) on a leafless
+  flowering shoot get no leaf trait; the dimensions of a "flowering
+  tuber-branch" (the stalk from the subterranean tuber) and of the tuber
+  itself stay unmapped, not `plant_height_reproductive` or
+  `storage_organ`, until those questions are answered. Nectar or smell
+  stated for an inflorescence goes to `flower_nectar_production` /
+  `flower_scent_production` with the inflorescence in `entity_measured`
+  (provisional, Kiew_2010 question 7).
+- **Aquatic plants** (Kiew_2015, mappings pending its question 4). Whole-plant
+  position in the water ("submerged aquatic herb", "floating") goes in
+  `stem_growth_habit` (`submerged`, `floating`, `emergent`), and the habitat in
+  `plant_growth_substrate` (`aquatic_rooted`, `aquatic_floating`,
+  `semiaquatic` for marsh plants). Leaf position alone ("leaves floating",
+  "submerged or just above the water surface") has no trait: keep it
+  unmapped as `leaf | position in water (candidate trait)`. A rhizome in the
+  habit statement is `stem_growth_habit` `rhizomatous`. Use
+  `clonal_spread_mechanism` (`rhizome`, `stolon`, `stem_tuber`) only when the
+  text says the structure spreads or propagates the plant ("propagate
+  vegetatively by runners"). Do not score `storage_organ` from "fleshy
+  rhizome". Do not copy `plant_growth_substrate` down when a member differs
+  (aquatic genus with a marsh species); ask instead.
+- **Ferns** (user, 2026-10-30, after the AusTraits fern rules; confirmed on 21
+  Cyatheaceae species, Jaman_2020). Stipe -> `petiole_length`; frond or lamina
+  -> leaf traits; pinnae, pinnules and segments -> leaflet traits. Name the
+  division in `entity_measured` (`lamina`, `primary pinnae`, `pinnules`,
+  `segments`, ...), as Wong_2010 names leaf kinds; do not add a `leaf_type`
+  context. Pinna pairs stay as stated in `leaflet_count` with `unit = pairs`
+  (`config/unit_conversions.csv` doubles them); counts of single pinnae use
+  `{count}`. Tree ferns -> `plant_growth_form = fern palmoid`, other ferns (no
+  trunk, Cibotium) -> `fern`; trunk height -> `plant_height` with
+  `entity_measured = trunk`. "1-pinnate" ->
+  `leaf_lamina_division = pinnately_compound`, "2-pinnate" -> `bipinnate`,
+  "3-pinnate" -> `tripinnate`, "pinnatifid" / "bipinnatifid" as printed; expand
+  "2--3-pinnate" to both. Sori, indusia, scales and spores have no trait: keep
+  them unmapped. NorEzzawanis_2010 (Cibotiaceae) was rebuilt to these rules
+  (Jaman_2020 question 10). Provisional (NorEzzawanis_2010 question 1):
+  "tripinnatifid" has no level; score `bipinnate` (bipinnate with pinnatifid
+  pinnules) and `leaf_compoundness = compound`. Provisional (Jaman_2020
+  questions 1--5): trunk diameter -> `stem_diameter`, fronds in the crown ->
+  `leaf_count`; hairs (not scales) on the costa, costules, costulets or veins ->
+  `leaf_hairs_adult_leaves` with `entity_measured = pinna axes and veins`
+  (rachis hairs, hairs on scales and glabrescent axes not scored); pinnule lobes
+  cut almost to the costule are segments, shallower lobes stay unmapped; reduced
+  basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
+  apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
+  NorEzzawanis_2010 also applies questions 2 and 3.
+- **Lycophytes** (Selaginellaceae, Wong_2010; provisional, Wong_2010
+  questions 2, 3 and 8). Score every leaf kind (lateral, median, axillary,
+  main-stem and basal stem leaves) into the leaf traits and name it in
+  `entity_measured`. Lateral and median leaves in four rows (heterophylly)
+  are `leaf_heterophylly = anisophyllous`. "Suberect" ("arched ascending")
+  is `stem_growth_habit = decumbent`. Rhizophores, strobilus symmetry,
+  sporophylls, arista length and spores have no trait: keep them unmapped.
+
+## Sections other than the Description
+
+- **Ecology, Distribution, Notes, Phenology** paragraphs require a reviewed
+  pass. Use `raw/manual_rows.csv` when manual rows help; it has the same columns
+  as `trait_data.csv`. Each row needs the source clause and page; set
+  `population_region` when stated and `source_id` when citing another work.
+  Exclude observations outside the treatment's scope and values borrowed from
+  another FPM or TFSS treatment. In Lim_2010, the Borneo measurements cited from
+  Yii_1995 (TFSS) are not scored; the source text remains in the transcription.
+  For TFSS observations stated only as Borneo, apply the unresolved-locality
+  rule (standing rule "Regions"). Any paragraph (species, genus or family
+  Reproductive biology, Ecology) that reports an observation on a named species,
+  or cites another work for it, is scored on that species' own rows, not copied
+  down, with the cited work as `source_id` and a blank `population_region`
+  unless a place is stated (user, 2026-11-02, after Cheek_2012 question 9 and
+  Prance_2012). A cited observation printed in both the FPM and the TFSS
+  treatment is scored in both datasets, each with the cited `source_id`. When
+  the cited work is the counterpart treatment itself, the passage is borrowed
+  (standing rule "Regional counterparts") even if it names other species:
+  DeKok_2023's Reproductive biology cites "Ng, 2002: 32" and restates Ng's D.
+  ismailii and D. kaki as D. insidiosa and D. discolor; it stays unmapped
+  (provisional, DeKok_2023 question 7).
+- **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
+  species Ecology ends "Collected in flower from March to July and fruit
+  from July to April" (also "in May", "between December and August"). Score
+  the months as printed in `flowering_time` and `fruiting_time`, a range
+  across the year end wrapping round, with a note that they are months of
+  collections (Kiew_2015 did the same). "Fruiting all year round" is every
+  month (standing rule "Tropical, aseasonal").
+- **Cues** (user, 2026-10-30). Fire is out of scope, other cues are not.
+  Stated triggers of flowering or germination (rain, a dry spell, floods,
+  temperature, gregarious or mast flowering) go to `flowering_cues` /
+  `germination_cues` where a level fits, with the clause in
+  `trait_value_raw`. Hedged cues and cues with no level stay unmapped.
+  Nursery treatments (scarification, soaking) are not cues.
+- **Pollinators** (Kiew_2015, pending its questions 17 and 18). Insects seen on
+  flowers are `flower_visitor`. A pollinator stated without a hedge goes to
+  `pollination_vector_known` or `pollination_syndrome`, as the text supports
+  (user, 2026-10-30). A hedged pollinator ("suggesting bee pollination",
+  "possibly beetle-pollinated") is a hedge: unmapped by default.
+  `pollination_vector_possible` is the trait for an approved exception; record
+  the wording in `questions:`. Self-pollination and cleistogamy go to
+  `breeding_system` (`autogamy`, `cleistogamy`).
+- **Cultivated plants of native taxa** (Kiew_2015, pending its question 19;
+  whole cultivated and not-native taxa follow the standing rule). Score an
+  observation on cultivated plants only when it is within the treatment's
+  region, and say "cultivated" in `notes` and the
+  trait's `methods` (Kiew_2015 Trigona bees on cultivated *Nymphaea
+  nouchali*). Keep cultivation outside the region, in aquaria or at an
+  unstated place unmapped (for example "In cultivation, it flowers in July").
+  Do not score uses or the origin of cultivated populations.
+
+## Taxa not scored
+
+- **Excluded and incompletely known species** are not scored; list them in
+  `taxon_flags.csv`. This holds for a fully described species printed without a
+  name ("*Pouteria* sp. 1", Chai_2002 question 5): its label matches no name in
+  the taxonomic reference, so its values could only sit at genus rank, and no
+  other dataset can share it. Its description stays as unmapped rows, so it can
+  be scored if the species is named. Cultivated and not-native taxa are scored
+  (standing rule) and listed there too.
+- **Named hybrids** (provisional, Cheek_2012 question 1). A "Named Hybrids"
+  section after the species gets its own segmenter status (a `section`
+  header with `status`, like "Excluded Species"). Hybrid descriptions that
+  only compare the parents ("Intermediate between ..., like N. gracilis it
+  has ...") stay unmapped sentence rows; hybrids are not copy-down members.
+  List them in `taxon_flags.csv` as `named hybrid`.
+
+## Before asking a mapping question
+
+- **Australian precedent.** For a family that also grows in Australia, check
+  how the AusTraits flora datasets score it (`ABRS_2023`, `NHNSW_2023`,
+  `NTH_2023`, `RBGV_2023` in traitecoevo/austraits.build) before asking a
+  mapping question.

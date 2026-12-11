@@ -2115,7 +2115,7 @@ requires = ["xfun"]
 name = "traits.build"
 version = "3.0.0-4.9000"
 source = "git:https://github.com/traitecoevo/traits.build.git"
-checksum = "git:294b1e69e2d189cce849a3b8edbfecac2d74944b"
+checksum = "git:fc8886ed99e2eb934cb434aab956c8fdd7c0777d"
 requires = [
     "crayon",
     "git2r",
@@ -2128,6 +2128,7 @@ requires = [
     "styler",
     "testthat",
     "tibble",
+    "vctrs",
     "whisker",
     "yaml",
     "lifecycle",

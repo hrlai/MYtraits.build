@@ -37,7 +37,11 @@ library(tidyr)
 filter <- dplyr::filter
 
 dir_out <- "inst/notes/flora_questions"
-skill_path <- ".github/skills/extract-traits-from-floras-my/SKILL.md"
+# Skill files whose rules can cite a question.
+skill_paths <- file.path(
+  ".github/skills/extract-traits-from-floras-my",
+  c("SKILL.md", "references/scoring_rules.md")
+)
 audiences <- c("taxonomist", "apd", "dataset_curator")
 statuses <- c("open", "sent", "answered", "withdrawn")
 # A single-dataset question affecting this many rows or more ranks tier 3.
@@ -142,7 +146,7 @@ stopifnot(
 #| include: false
 # Rules in the skill that cite a question: they stay provisional until it is
 # answered.
-skill_cites <- parse_cites(read_lines(skill_path)) |>
+skill_cites <- parse_cites(unlist(map(skill_paths, read_lines))) |>
   group_by(dataset_id, q_num) |>
   summarise(
     skill_lines = paste(sort(unique(row)), collapse = ", "),

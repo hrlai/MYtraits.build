@@ -33,9 +33,29 @@ tryCatch(
       graphics::plot.new()
     }
     grDevices::dev.off()
+    # the made-up PDF is not the pinned one: warn, still return the path
+    reported <- function(expr) {
+      tryCatch(expr, message = conditionMessage, warning = conditionMessage)
+    }
     stopifnot(
-      flora_fetch("Cycadaceae", "FPM", dest = dest) == pdf,
+      grepl(
+        "myflora_metadata.csv says [0-9a-f]{32}",
+        reported(flora_fetch("Cycadaceae", "FPM", dest = dest))
+      ),
+      suppressWarnings(flora_fetch("Cycadaceae", "FPM", dest = dest)) == pdf,
       !file.exists(file.path(dest, ".last_fetch"))
+    )
+
+    # md5 check alone: match is silent, blank is reported, unlisted is skipped
+    hash <- unname(tools::md5sum(pdf))
+    one <- data.frame(filename = "pdf/FPM/Cycadaceae.pdf", md5 = hash)
+    blank <- transform(one, md5 = "")
+    other <- file.path(dest, "other.pdf")
+    file.copy(pdf, other)
+    stopifnot(
+      reported(flora_md5_check(pdf, one)) == hash,
+      grepl("no md5", reported(flora_md5_check(pdf, blank))),
+      reported(flora_md5_check(other, blank)) == hash
     )
 
     writeLines("earlier attempt", file.path(dest, ".last_fetch"))

@@ -19,10 +19,6 @@ after each unless the user requests a pause. Process a large family in one
 run; stop partway only when the prompt or the user asks for a pause
 (Soepadmo_2000 processed 100 species in one run).
 
-- **Branch.** A prompt that names a branch after the dataset ID applies to
-  local work. Cloud agent sessions (Claude Code on the web, Copilot) are pinned
-  to a harness-assigned branch such as `claude/happy-bardeen-tk22fm`: use it,
-  note it in the PR, and do not treat it as an "existing branch" stop.
 - **Do not run `build.R`** unless the user or the prompt asks (for example
   an overlap check). Per-dataset checks (`dataset_test()`,
   `dataset_process()`; step 11) are enough.
@@ -72,61 +68,7 @@ Hughes was transcribed from page images before its PDF was found to be
 born-digital; born-digital sources no longer need that (step 2).
 NorEzzawanis_2010 was too, and was rebuilt from the text layer in 2026-11.
 
-## Resumable scanned-source review
-
-Source `.github/skills/extract-traits-from-floras-my/scripts/flora_review.R`
-from the repository root. This is the small prepare/next/status interface for a
-`scanned_ocr` family (step 1); born-digital families do not use it. The
-extraction and source reconciliation steps below still apply.
-
-Each treatment gets its own dataset ID and verified PDF page range. Never
-infer boundaries or printed-page numbers from another volume. The user can say
-"continue <id>" in a new chat; read only its `raw/review_handoff.md`, manifest,
-and next batch, not old chat history.
-
-- On first preparation, get the PDF with `flora_fetch()` (step 1), then
-  confirm PDF, ID, treatment boundaries, and a
-  **persistent** image directory outside the repository, by convention
-  `../myflora_review/<id>`. Call
-  `flora_review_prepare(id, pdf, pages, image_dir)`. It writes
-  `raw/page_manifest.csv` and `raw/review_batches.csv` only once. Create the
-  empty persistent image directory before preparing the queue. Do not use a
-  disposable session scratch folder; images need to survive new chats.
-  A reclaimed cloud container loses this directory and the uncommitted queue
-  files below, so "continue <id>" cannot resume there. Finish a cloud review
-  in one session (Kiew_2010).
-  `pages` need not be contiguous: include plate or figure pages printed
-  elsewhere in the volume (e.g. `c(8:12, 22)`).
-- Never commit `raw/page_manifest.csv`, `raw/review_batches.csv`,
-  `raw/review_handoff.md` or the page images. They are local review state; the
-  manifest holds local paths. Record what was image-checked in `metadata.yml`
-  (`sampling_strategy` and `notes`).
-- When the task is done (every batch `verified`, step 11 QA passes, and
-  `metadata.yml` records the image-checked pages), delete the three review
-  files from `raw/`. Keep them while any page or batch may be reopened.
-- On "continue", call `flora_review_next(id)` and
-  `flora_review_render_next(id)` if its images are missing. Render only that
-  batch, not the whole treatment. `flora_review_status(id)` summarizes the
-  queue. Save a short next-chat snapshot with `flora_review_handoff(id)` after
-  each batch. A read-only `next` call never advances review status. Use
-  `flora_review_update()` to save page checks and batch decisions; never edit
-  CSV state by hand.
-- Check OCR text against page images and put **only image-checked text** into
-  `raw/<Family>_transcription.txt` with `@page <pdf> <printed>` at each page
-  turn. Every queued page needs exactly one marker, including a figure-only page
-  (follow it with a `#` comment line); `flora_review_next()` rejects a checked
-  page without one. Track image-checked printed-page mapping, transcription,
-  headings, section boundaries, clauses and vouchers separately per page in the
-  manifest. Record unresolved decisions in page `notes` or batch `blocker` (the
-  handoff shows the blocker). Review the notes of the active batch when
-  resuming; statuses are `not_started`, `in_review`, `blocked`, `verified`.
-  Update flags only after completing the named check. Mark a batch `verified`
-  only after every check is true on every page, no blocker remains, and its
-  boundary is reconciled with the adjacent batch. Set `boundary_checked = TRUE`
-  when this is complete. The queue rejects inconsistent verified flags.
-- Rendering and OCR drafting are not verification. QA passing is not source
-  reconciliation. The queue records progress; it does not implement
-  transcription, OCR, segmentation, trait extraction, or vouchers for you.
+## Shared scripts
 
 Shared code lives in `scripts/` (sourced from the repository root, never
 copied into the dataset folder). Do not copy a whole parser from a previous
@@ -135,9 +77,9 @@ Coode_2018 one.
 
 | Script | Does |
 | --- | --- |
-| `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min |
+| `scripts/flora_fetch.R` | `flora_fetch(family, flora)`: local path of one MyFlora PDF; downloads it once from FRIM if missing, no retry, at most one attempt per 10 min; `flora_md5_check(path)` warns when the PDF differs from its pinned `md5` |
 | `scripts/flora_source.R` | PDF text-layer check, born-digital page flags, render pages, read transcription, number comparison transcription vs layer; `flora_read_pdf_lines()` caches the layer in `inst/extdata/myflora/text/` by PDF checksum (`flora_pdf_text()`) |
-| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`) and the page counts behind it; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
+| `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`), the page counts behind it and the `md5` of the PDF the datasets were built from; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
 | `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
@@ -147,6 +89,15 @@ Coode_2018 one.
 | `scripts/flora_qa.R` | `flora_qa(id)` tables; `flora_dataset_test(id)` |
 | `scripts/flora_rerun.R` | `flora_unmapped_find(pattern)` across datasets; `flora_rebuild(ids, workers)` reruns builds in parallel |
 | `assets/flora_dictionary.csv` | shared term regex to level rows, loaded by every dictionary-based family parser; `source` names the datasets that added each row; grow it, do not fork it |
+
+The scripts are tested by `scripts/test-flora-*.R` and by rebuilding every
+dataset built with them ("Changing this skill"). They are read-only with
+respect to `data/`, apart from `flora_make_data()`, which writes
+`data/<id>/data.csv`.
+
+## Agent notes
+
+For agents only; people can skip this section.
 
 **Running R.** `Rscript` is not on the shell `PATH`. From the repository root,
 run a script with `uvr run <file.R>`; for a one-liner use
@@ -163,10 +114,19 @@ not, set `LANG=C.UTF-8` first. Under the C locale
 `yaml::read_yaml("config/traits.yml")` stops at the first non-ASCII character
 and silently returns about 190 of the 684 traits.
 
-The scripts are tested by `scripts/test-flora-*.R` and by rebuilding every
-dataset built with them ("Changing this skill"). They are read-only with
-respect to `data/`, apart from `flora_make_data()`, which writes
-`data/<id>/data.csv`.
+- **Branch.** A prompt that names a branch after the dataset ID applies to
+  local work. Cloud agent sessions (Claude Code on the web, Copilot) are pinned
+  to a harness-assigned branch such as `claude/happy-bardeen-tk22fm`: use it,
+  note it in the PR, and do not treat it as an "existing branch" stop.
+- **Editorial guides.** Do not report the missing guides as a blocker.
+- **Scanned-source review across chats** (step 2). The user can say "continue
+  <id>" in a new chat; read only its `raw/review_handoff.md`, manifest, and next
+  batch, not old chat history. A reclaimed cloud container loses the image
+  directory and the uncommitted queue files, so "continue <id>" cannot resume
+  there. Finish a cloud review in one session (Kiew_2010).
+- **Vouchers** (step 8) can be done by a cheaper model.
+- **The editor reformats R files on save** (air). Exact-match edits fail after
+  a save: re-read the lines and edit by line number, or rewrite the file.
 
 ## Standing rules (user decisions)
 
@@ -179,8 +139,8 @@ respect to `data/`, apart from `flora_make_data()`, which writes
   2006); TFSS guidance is *Guide to Preparing and Editing Manuscripts*
   (Soepadmo & Wong, 1995). Do not use one guide to interpret the other flora.
   The guides are not in the repository; "Formal flora treatment grammar"
-  below is their digest and is the operative version. Do not report the
-  missing guides as a blocker. If the user supplies a guide and it disagrees
+  below is their digest and is the operative version. If the user supplies a
+  guide and it disagrees
   with the digest, follow the guide and tell the user so the digest can be
   corrected.
 - **Names as printed.** Do not match to a taxonomic backbone during extraction;
@@ -255,8 +215,6 @@ respect to `data/`, apart from `flora_make_data()`, which writes
   text columns are written `a--b`.
 - **Mapped and unmapped records live together** in `raw/trait_data.csv`.
 - **Metadata is edited by hand** (see step 10); no generator scripts kept.
-- **The editor reformats R files on save** (air). Exact-match edits fail after
-  a save: re-read the lines and edit by line number, or rewrite the file.
 
 ## Formal flora treatment grammar (primary source context)
 
@@ -383,6 +341,14 @@ family, guided by the checklist).
   only when the file is missing. Fetch one family per conversation. If
   `flora_fetch()` fails, stop and report to the user; do not retry, call it
   again, or try another family. The FRIM server has broken down before.
+- The `md5` column of `assets/myflora_metadata.csv` pins the PDF each dataset
+  was built from (`tools::md5sum()`). `flora_fetch()` and
+  `flora_read_pdf_lines()` warn when the local file's MD5 differs, and
+  `flora_rebuild()` reports it as `ok; <warning>`; a blank `md5` is reported
+  as a message. On a mismatch, stop and tell the user: FRIM may have replaced
+  the PDF. The copy a dataset was built from stays canonical. When you
+  start a dataset from a PDF with a blank `md5`, fill it in the same PR.
+  Never commit the PDF itself.
 - Sources are `inst/extdata/myflora/pdf/FPM/<Family>.pdf` and
   `inst/extdata/myflora/pdf/TFSS/<Family>.pdf`. If both treat a family, extract
   each as a separate dataset under its own author/year citation; never merge
@@ -486,6 +452,57 @@ misreads; image checking is for scans.
   `flora_apply_fixes()` using printed pages. The transcription fed to the
   segmenter must already have correct headings and page markers: this helper
   does not repair them or edit the file.
+
+#### Resumable scanned-source review
+
+Source `.github/skills/extract-traits-from-floras-my/scripts/flora_review.R`
+from the repository root. This is the small prepare/next/status interface for a
+`scanned_ocr` family (step 1); born-digital families do not use it. The
+extraction and source reconciliation steps below still apply.
+
+Each treatment gets its own dataset ID and verified PDF page range. Never
+infer boundaries or printed-page numbers from another volume.
+
+- On first preparation, get the PDF with `flora_fetch()` (step 1), then
+  confirm PDF, ID, treatment boundaries, and a
+  **persistent** image directory outside the repository, by convention
+  `../myflora_review/<id>`. Call
+  `flora_review_prepare(id, pdf, pages, image_dir)`. It writes
+  `raw/page_manifest.csv` and `raw/review_batches.csv` only once. Create the
+  empty persistent image directory before preparing the queue. Do not use a
+  disposable session scratch folder; images need to survive new chats.
+  `pages` need not be contiguous: include plate or figure pages printed
+  elsewhere in the volume (e.g. `c(8:12, 22)`).
+- Never commit `raw/page_manifest.csv`, `raw/review_batches.csv`,
+  `raw/review_handoff.md` or the page images. They are local review state; the
+  manifest holds local paths. Record what was image-checked in `metadata.yml`
+  (`sampling_strategy` and `notes`).
+- When the task is done (every batch `verified`, step 11 QA passes, and
+  `metadata.yml` records the image-checked pages), delete the three review
+  files from `raw/`. Keep them while any page or batch may be reopened.
+- On "continue", call `flora_review_next(id)` and
+  `flora_review_render_next(id)` if its images are missing. Render only that
+  batch, not the whole treatment. `flora_review_status(id)` summarizes the
+  queue. Save a short next-chat snapshot with `flora_review_handoff(id)` after
+  each batch. A read-only `next` call never advances review status. Use
+  `flora_review_update()` to save page checks and batch decisions; never edit
+  CSV state by hand.
+- Check OCR text against page images and put **only image-checked text** into
+  `raw/<Family>_transcription.txt` with `@page <pdf> <printed>` at each page
+  turn. Every queued page needs exactly one marker, including a figure-only page
+  (follow it with a `#` comment line); `flora_review_next()` rejects a checked
+  page without one. Track image-checked printed-page mapping, transcription,
+  headings, section boundaries, clauses and vouchers separately per page in the
+  manifest. Record unresolved decisions in page `notes` or batch `blocker` (the
+  handoff shows the blocker). Review the notes of the active batch when
+  resuming; statuses are `not_started`, `in_review`, `blocked`, `verified`.
+  Update flags only after completing the named check. Mark a batch `verified`
+  only after every check is true on every page, no blocker remains, and its
+  boundary is reconciled with the adjacent batch. Set `boundary_checked = TRUE`
+  when this is complete. The queue rejects inconsistent verified flags.
+- Rendering and OCR drafting are not verification. QA passing is not source
+  reconciliation. The queue records progress; it does not implement
+  transcription, OCR, segmentation, trait extraction, or vouchers for you.
 
 ### 3. Segment the treatment (G engine, B headings)
 
@@ -652,469 +669,12 @@ file, and read that file: substrate and parasitism
 (`fragrant|scent|odour|pollinat|visit`), and comparisons
 (`differs|similar|unlike|resembl`).
 
-Bespoke checklist (decisions that changed per family):
-
-- **Organ vocabulary.** Trees: bole, buttresses, stilt roots, bark, twigs,
-  buds, stipules, domatia, racemes, stamens, staminodes, stones. Conifers:
-  pollen cones, seed cones, sporophylls, cone scales, wings. Ferns: see the
-  fern note below. Leafless photosynthetic shoots (Casuarinaceae
-  "needle-shaped twigs"): score `plant_photosynthetic_organ = cladode`, and put
-  the segment (internode or article) length and thickness in `leaf_length` and
-  `leaf_width` with `entity_measured = cladode`. Do not put scale-leaf size in
-  leaf traits, and do not score `leaf_length_type` (Pungga_1996).
-  Fagaceae: the acorn or nut is the fruit; the cupule that holds it is not,
-  and has no trait (Soepadmo_2000 question 3).
-- **Clause subject owns the character.** "Twigs with hairy terminal buds": the
-  hairs are on the buds. "Capsules yellowish, inside of valves red": only the
-  first colour is the fruit colour. "Seeds enclosed in a red arillode": not
-  seed colour. "Beginning to flower at 4.5 m tall" is not plant height.
-  "Pedicels 1--3 cm long (elongating to 5 cm in fruit)": the aside is separate.
-  "Fruits (immature) ellipsoid, 2--3.5 cm long" is not the mature fruit:
-  keep its size and shape unmapped (Prance_2012, Atuna penangiana).
-  "Flowers with receptacle turbinate-campanulate, 4--10 mm long": the length
-  is the receptacle's (hypanthium), not `flower_length`; score
-  `flower_length` only when the flower itself is measured ("Flowers c. 2 mm
-  long"; Prance_1995).
-  A size chunk with no organ label of its own belongs to the clause before
-  it: in "Fruits ..., hairs rusty brown, powdery, 0.1--0.3 mm long" and
-  "leaf bud ..., hairs appressed, 0.1 mm long" the length is the hairs',
-  not the fruit's or bud's. Do not score an unlabelled number that follows
-  a hair, stalk, base or apex clause in the same piece (DeWilde_2018:
-  Myristica fruits and leaf buds, 25 false sizes before the fix). The same
-  holds for an inflorescence axis "with long ... hairs, 1--4 mm long"
-  (Nooteboom_2010, S. crassipes).
-- **Comparisons.** In any section, drop sentences and clauses that compare
-  taxa ("differs from ...", "similar to ...", "unlike ...") or name another
-  binomial before scoring, so another taxon's characters are not attributed
-  to this one. Keep them as unmapped rows.
-- **Labelled runs.** In "base attenuate, sometimes rounded, margin entire,
-  apex ...", unlabelled alternatives belong to the last label until the next
-  label or measurement (Lim_2010). TFSS often puts the label last ("rounded,
-  subcordate or subcuneate at base, acuminate at apex"): the unlabelled
-  alternatives before an "at base" or "at apex" chunk belong to it
-  (Prance_1995). Carry a label only over alternatives of its own
-  character. In fruit, calyx and corolla pieces "apex" names one chunk:
-  "Fruits globose, ..., apex depressed, smooth, glabrous" puts smooth and
-  glabrous on the fruit, not its apex, while a "tube" or "lobes" label
-  carries on after it ("lobes elliptic, 3--4 x 2--3 mm, apex acute, densely
-  hairy outside"). Carrying "apex" left 43 fruit surfaces and most ripe
-  fruit colours unmapped (DeKok_2023). Some TFSS leaf sentences put the
-  blade in an unlabelled piece after the texture piece ("Leaves
-  chartaceous, upper surface ..., lower surface ...; elliptic to oblong,
-  12--32 x 4--13 cm, base rounded"): read an unlabelled later piece of the
-  leaf sentence as the blade, or its shape is lost (DeWilde_2000, 104
-  species).
-- **Comma lists of alternatives.** "Twigs glabrous, pubescent or
-  tomentose" lists three states of one character; the first chunk is not a
-  state of its own. A chunk parser scores it as glabrous unless it checks
-  the piece: score one chunk only when no other chunk of the piece gives
-  an alternative for the same character, or when each later alternative
-  carries a commonness word ("Twigs appressed long-hairy, rarely
-  glabrous"). Otherwise keep the piece unmapped (Nooteboom_2010: 3 false
-  "glabrous" twigs before the fix).
-- **Adjacent organs.** Parse explicit organ shifts; young and mature bark
-  separately; seed cones under fruit traits with `entity_measured = seed cone`
-  (confirm per family, see Lim_2010 question 3). A compound fruiting head is
-  not a fruit: the Casuarinaceae cone (Pungga_1996), the Pandanaceae and
-  Artocarpus syncarp and the Ficus fig (syconium) stay unmapped, and the
-  fruitlet (samara, drupe, berry, achene) is the fruit. Provisional
-  (Beentje_2023 questions 1 and 2; Kochummen_2000 question 1): ripe syncarp
-  or syconium colour ("Syconia ... ripening orange to red") ->
-  `fruit_colour` with `entity_measured = syncarp` or `syconium`; syncarp and
-  syconium sizes stay unmapped; a phalange of fused drupes -> `fruit_length`
-  / `fruit_width` with `entity_measured = phalange`.
-  An apocarpous fruit of free, often stalked monocarps (Annonaceae) is
-  scored on the monocarp: size, ripe colour, indumentum, wall thickness and
-  seeds per monocarp (`seeds_per_fruit`) with `entity_measured = monocarp`;
-  the number of monocarps and the monocarp stipe stay unmapped
-  (provisional, Turner_2014 question 1). Free follicles from one flower
-  (Sterculia, Scaphium) and the free samaroid carpels of Heritiera are
-  scored the same way, with `entity_measured = follicle` or `fruit carpel`;
-  "samaroid" gives `fruit_type = samara`, and the nut and wing of a samaroid
-  carpel stay unmapped (provisional, Wilkie_2011 question 1).
-- **Unisexual flowers.** Male and female flowers as `entity_measured`;
-  staminode lengths are not fertile-stamen lengths (Coode_2018 question 1).
-- **Dimension pairs `L x W`.** First dimension is length (state the assumption
-  in a metadata question). Score the length trait; if no width trait exists,
-  write the width as an unmapped row ("candidate flower_sepal_width").
-- **Hedges.** Do not score hedged claims by default. `flora_hedge_re` catches
-  common words, not every hedge; inspect wording such as "suggest" and
-  "more-or-less" too. Ask before scoring an exception, then record the wording,
-  taxon, trait and decision in `metadata.yml` `questions:`.
-  A query inside an extreme ("2--4(--?5) cm") hedges only the extreme: score
-  the typical range and drop the extreme (provisional, Beentje_2023
-  question 11).
-- **Parentheses.** Drop non-extreme asides before splitting
-  (`flora_drop_asides()`); never split on a comma inside parentheses. Keep each
-  dropped aside as an unmapped row. FPM genus descriptions put states from
-  outside the region in `(elsewhere ...)` asides ("lamina lower surface glabrous
-  (elsewhere with an arachnoid indumentum)"); they are out of scope (Regions
-  rule), so never score them (Prance_2012, Maranthes and Parinari). An
-  out-of-region aside can also introduce the next word: in "yellowish or (in New
-  Guinea) bright red" (Endocomia, DeWilde_2018) dropping the aside alone leaves
-  "yellowish or bright red", so drop the alternative it governs with it. An
-  aside that is a rarer state ("Fruit a fleshy drupe (rarely dry)") is a
-  commonness alternative: rewrite it as ", rarely dry" first. Count "(" and ")"
-  in every Description paragraph first: a missing ")" makes the rest of the
-  paragraph one aside, and nothing after it is split or scored. Repair it in
-  `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
-- **Commonness rows.** Any commonness word splits the trait into rows (`usually`
-  for the unqualified value). Several equal-weight values stay in one
-  space-delimited cell in text order. Parenthetical extremes `(a--)b--c(--d)` go
-  on `extreme_range` rows with the typical range on `usually` rows
-  (`flora_hand()`: `ext()`; `tri()` is for a typical mean, `rng()` for a plain
-  range). `commonness_qualifier` holds the printed commonness word in lower case
-  (`less commonly`, not a near-synonym such as `less often`). The parser's word
-  list is `flora_qual_words` in `flora_parse.R`. Add a new printed word there
-  rather than recoding it to an existing word. The context has no fixed level
-  list. Hand rows may use a printed word the list lacks (Kiew_2010: `most`,
-  `a few`, `predominately`). Add such a word to the list only when a parser
-  meets it: broad words such as `most` also match "at most".
-- **Dictionary row order is priority.** Within a trait, `flora_score_cat()`
-  tries rows from top to bottom, and each match blanks out the text it used.
-  A general row therefore claims text inside compound or prefixed words
-  (`acute` in `rounded-acute`, `terminal` in `subterminal`) before a later row
-  sees it. Insert the specific row **above** the general one; do not append it.
-  If a specific term has no level, give it a blank `level` so it only blocks
-  the general row. Use `\b` or a lookbehind such as `(?<!sub)` in new general
-  rows. The same holds for word lists a build script tests itself: an
-  unbounded colour list matched "red" in "fissured" and "covered", so 26 bark
-  textures went unscored (DeKok_2023); wrap such lists in `\b(...)\b`.
-- **Numbers.** A range is minimum + maximum, a single or "c." value is a mean,
-  "c. a--b" and "to a--b" are minimum a + maximum b, "to X" is a maximum
-  (`flora_num_rows()`; Hughes_2013 "to 10--15 m tall" was a maximum of 10 before
-  2026-10, and "c. a--b" a mean of a before 2026-12). A hyphen between digits
-  reads as a range dash (`flora_norm()`). Missing units (Coode_2018 *E. fraseri*
-  lamina "14--18.5 x (7--)9--12") go in `source_fixes.csv` with the page. A
-  habit height may lack "tall" or "high" ("Tree to 20 m, usually smaller",
-  Prance_1995 p. 158): on the first habit chunk only, match the number with
-  "(tall|high)" optional, not required.
-  A size printed as the average then the range in brackets ("c. 40 x
-  11(18--45 x 6--16) cm", "c. 12(6--20) mm"; the Syzygium genus notes say
-  so, Ashton_2011 p. 130) is the average as a mean on a `usually` row and
-  the range on `extreme_range` rows, as `tri()`: rewrite it to "(18--)c.
-  40(--45) x (6--)c. 11(--16) cm" before parsing (provisional, Ashton_2011
-  question 1).
-- **Trunk and stem heights** (provisional, Beentje_2023 question 5). A
-  height printed for the trunk or stem rather than the plant ("Shrubs.
-  Trunk to 2--3 m tall", "Shrubs with stems 30--60 cm tall") is
-  `plant_height` with `entity_measured = trunk` or `stem`, as for tree
-  ferns.
-- **Mapping misfits** (record every one as a metadata question):
-  `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`;
-  `subglabrous` -> `glabrous`; fruit, seed or bud "diameter" -> `fruit_width` /
-  `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
-  corolla (or corolla tube) length -> `flower_length` with
-  `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30; `corolla tube` when only the tube is measured). The
-  lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
-  mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm") -> lobe length as
-  `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it
-  replaced `flower_petal_length` here, DeKok_2023 question 4), with
-  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`). Lobe width
-  has no corolla-lobe trait: `flower_petal_width` with the same
-  `entity_measured` (provisional, Chai_2002 question 3); `actinomorphic` ->
-  `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
-  when placentation is axile or not stated. A 1-locular ovary with parietal
-  placentation has several fused carpels: count stigma lobes, placentas or fruit
-  valves when the text gives them, otherwise leave carpels unscored
-  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
-  flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
-  valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
-  colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
-  lobes and asks again (question 1). Provisional (Prance_2012 questions 2, 3 and
-  7): receptacle tube (hypanthium) length -> `flower_tube_length` with
-  `entity_measured = receptacle tube`; mesocarp thickness ->
-  `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
-  a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
-  `{dimensionless}`. Provisional (Soepadmo_2000 question 10): "lateral
-  veins ..., forming an angle of 40--60 degrees with the midrib" ->
-  `leaf_secondary_vein_angle` (unit `deg`); vein number has no trait.
-  Provisional (Ashton_2004 questions 1--5): a winged fruit whose wings are the
-  persistent calyx lobes (Dipterocarpaceae) is measured on the nut: "Nuts ovoid,
-  to 3 x 2 cm" -> `fruit_length` / `fruit_width` with `entity_measured = nut`;
-  wing (calyx lobe) sizes stay unmapped as a candidate trait. A named
-  connectival appendage ->
-  `flower_anther_connective_extension = present_general`. Inflorescence "rachis
-  to 8 cm long" -> `inflorescence_length` with
-  `entity_measured = inflorescence rachis`; an "axis 2--6 cm long" the same way
-  with `entity_measured = inflorescence axis`, but not an axis length "in fruit"
-  (Nooteboom_2010 question 4). Leaf (terminal) and flower bud sizes ->
-  `bud_length` / `bud_width` with `entity_measured = leaf bud` or `flower bud`.
-  Crown shape ("crown hemispherical, dense") -> `plant_canopy_form`. Provisional
-  (DeWilde_2018 questions 3--7): fused anthers of a synandrium ("synandrium ...
-  with 2--6 completely fused anthers", "anthers 7--11") ->
-  `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
-  stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
-  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
-  divided into 4 lobes") -> `flower_perianth_merism` with
-  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
-  is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
-  or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
-  5", "corolla ... divided into 5 lobes") -> `flower_perianth_merism`, calyx
-  lobe number then unmapped; anthers of a staminal tube ("anthers 8--10") ->
-  `flower_fertile_stamens_count`, one stamen per anther, antherodes not counted.
-  `leaf_intramarginal_vein` follows the treatment's own key where it defines the
-  term: lateral veins "joining to form an intramarginal vein" -> present (with
-  `leaf_intramarginal_vein_position` from "close to" or "at a distance from" the
-  margin), "(arching and) diminishing toward the margin" -> absent;
-  "intramarginal vein-loops" and hedged statements stay unmapped. "not
-  subglaucous below" -> `leaf_glaucousness = not_glaucous`. The closed bud of a
-  unisexual flower that opens by splitting ("bud ... 1.5--1.6 mm long") ->
-  `bud_length` / `bud_width` with `entity_measured = male flower bud` or
-  `female flower bud`, as for Ashton_2004. Any stated aril ->
-  `dispersal_appendage = aril`; aril colour has no trait. Pericarp thickness ->
-  `fruit_wall_thickness`. A perianth colour after an "inside" clause ("inside
-  glabrous, greenish creamy") stays unmapped: its surface is unclear. A calyx
-  printed as a whole and by its lobes ("calyx glabrous, 1.5--2.5 mm long, lobes
-  1--1.5 mm long", or by tube and lobes) -> calyx lobe length as
-  `flower_sepal_length` with `entity_measured = calyx lobe`
-  (`<sex> flower calyx lobe` in unisexual flowers); the whole calyx or tube
-  length stays unmapped (Nooteboom_2010 question 2; confirmed by DeKok_2023, 164
-  rows). Provisional (Nooteboom_2010 question 8): the hypanthium enclosing an
-  inferior ovary ("hypanthium ... 1--1.5 mm high, completely covering the
-  fruit", Symplocaceae) stays unmapped; it is not the free receptacle tube of
-  Prance_2012. Provisional (Turner_2014 questions 4, 6 and 7): petal whorls
-  described apart ("outer petals ...; inner petals ...") ->
-  `flower_petal_length` and `flower_colour` with
-  `entity_measured = outer petals` or `inner petals`; fruiting pedicels stay
-  unmapped (flower pedicels -> `pedicel_length`); seed "c. 4 mm thick" ->
-  `seed_height` (the shortest dimension), seed diameter -> `seed_width`.
-  Provisional (Hou_2000 questions 1 and 2): compound leaves. The leaf sentence
-  is the whole leaf: "Leaves 10--14 cm long" -> `leaf_length` with
-  `entity_measured = compound leaf`; "each with 3--5 pairs of leaflets"
-  (paripinnate) -> `leaflet_count` with `unit = pairs`, as for fern pinna pairs;
-  "each with 2--4 leaflets" -> `leaflet_count` `{count}`; bipinnate "pinnae 5--9
-  pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count` with
-  `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..." sentence
-  is the leaflet: shape, base, apex and hairs on the leaf traits with
-  `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`. The
-  same holds for a "blades" piece inside the leaf sentence of a compound leaf.
-  Lateral leaflets "on each side of rachis" ("lateral leaflets 9--12(--17) on
-  each side of rachis") -> `leaflet_count` with `unit = pairs` and
-  `entity_measured = lateral leaflets`; the terminal leaflet of an imparipinnate
-  leaf is not counted (provisional, Mabberley_2007 question 1). "petiole and
-  rachis" together is not `petiole_length`. Petiole thickness ("petiole 0.6--1.5
-  cm long, 0.1--0.3 cm thick") -> `petiole_width`, as the petiole is terete
-  (Coode_2018, Kochummen_1995, DeWilde_2000). A size "including the wing" is
-  scored with a note (Hou_2000 question 4). A Leguminosae subfamily treatment is
-  the family rank: `taxon_rank = subfamily`, scored `inferred_from_family`
-  (Hou_2000 question 7). Provisional (Prance_1995 question 2): leaves "with
-  stomatal crypts" -> `leaf_stomatal_position = encrypted`; "without stomatal
-  crypts" has no level and stays unmapped. Provisional (Chai_2002 questions 1
-  and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
-  `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
-  `leaf_stipule_presence = stipule_absent` and a described stipule ->
-  `stipule_present` (alternatives such as "present or absent" not scored);
-  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
-  `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014. Provisional
-  (Ashton_2011 question 7): twig cross-section ("round in cross-section",
-  "4-angled", "narrowly 4-winged") -> `stem_shape` (terete, angular, winged,
-  flattened) with `entity_measured = twigs`; the dictionary rows block
-  "hardly winged"; "4-ribbed" stays unmapped.
-- **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
-  Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
-  `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;
-  not scored when a surface is glabrescent. Hairs confined to stomatal
-  crypts or cavities ("stomatal crypts filled with grey lanate pubescence
-  beneath", Parinari) do not make a surface hairy: leave that surface
-  unscored and the clause unmapped.
-- **Glabrescent** ("becoming glabrous") describes a change with age, not a
-  state: never score it, keep it unmapped (user decision, 2026-10, Jutta_2012).
-  The shared dictionary blocks it for leaf, stem and fruit hairs. Coode_2018
-  scored it as glabrous on 5 rows with its own parser; do not follow that.
-- **Compound colours and shapes score every word.** Score each colour word in
-  text order: "greyish brown" -> `grey brown`, "reddish brown" -> `red brown`,
-  "greyish to reddish brown" -> `grey red brown`. Use a single level only when
-  the trait has one for the compound (bark `brown_light`, `brown_dark`). A
-  hyphenated or "X to Y" shape scores both levels: "rounded-acute" -> `rounded
-  acute`. This matches Adema_1996 and Kochummen_1995; the AusTraits fact-sheet
-  extractions instead scored only the head colour of a hyphenated compound.
-  Exception (user, 2026-11-02): "greenish white" and "yellowish white" flower
-  colours are white only (`white_cream`); a blank seed row above the white
-  row blocks the green or yellow word.
-- **Colour markings and tinges are not the colour** (user, 2026-10-30). Score
-  only the ground colour. Stripes, spots, blotches, veins, "-tinged",
-  "suffused", "flushed" and part-of-organ colours ("basally reddish", "red
-  at the tip") stay in `trait_value_raw` and an unmapped row.
-  Colours of dried specimens ("drying black", "grey-brown when dry") are
-  herbarium colours, not the living colour: never score them for any
-  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
-  thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
-  dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
-  (DeWilde_2000, 115 false rows before the fix). The fruit colour is the
-  ripe colour: "green ripening red" ->
-  red (provisional, Turner_2014 question 2; DeWilde_2018 and
-  Kochummen_1995 already drop the dried part).
-- **Australian precedent.** For a family that also grows in Australia, check
-  how the AusTraits flora datasets score it (`ABRS_2023`, `NHNSW_2023`,
-  `NTH_2023`, `RBGV_2023` in traitecoevo/austraits.build) before asking a
-  mapping question.
-- **Ambiguous sentences.** "glossy above, sparsely minutely pubescent,
-  subglabrous beneath": score one reading, flag it.
-- **Ecology, Distribution, Notes, Phenology** paragraphs require a reviewed
-  pass. Use `raw/manual_rows.csv` when manual rows help; it has the same columns
-  as `trait_data.csv`. Each row needs the source clause and page; set
-  `population_region` when stated and `source_id` when citing another work.
-  Exclude observations outside the treatment's scope and values borrowed from
-  another FPM or TFSS treatment. In Lim_2010, the Borneo measurements cited from
-  Yii_1995 (TFSS) are not scored; the source text remains in the transcription.
-  For TFSS observations stated only as Borneo, apply the unresolved-locality
-  rule above. Any paragraph (species, genus or family Reproductive biology,
-  Ecology) that reports an observation on a named species, or cites another work
-  for it, is scored on that species' own rows, not copied down, with the cited
-  work as `source_id` and a blank `population_region` unless a place is stated
-  (user, 2026-11-02, after Cheek_2012 question 9 and Prance_2012). A cited
-  observation printed in both the FPM and the TFSS treatment is scored in both
-  datasets, each with the cited `source_id`. When the cited work is the
-  counterpart treatment itself, the passage is borrowed (standing rule
-  "Regional counterparts") even if it names other species: DeKok_2023's
-  Reproductive biology cites "Ng, 2002: 32" and restates Ng's D. ismailii
-  and D. kaki as D. insidiosa and D. discolor; it stays unmapped
-  (provisional, DeKok_2023 question 7).
-- **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
-  species Ecology ends "Collected in flower from March to July and fruit
-  from July to April" (also "in May", "between December and August"). Score
-  the months as printed in `flowering_time` and `fruiting_time`, a range
-  across the year end wrapping round, with a note that they are months of
-  collections (Kiew_2015 did the same). "Fruiting all year round" is every
-  month (standing rule "Tropical, aseasonal").
-- **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
-  goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
-  of climbing stems is not `stem_diameter` (measured at the plant base):
-  keep it unmapped. Tendrils that support the stems are
-  `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
-  (Freycinetia) is `adventitious_roots` (user, 2026-10-30). "Vine" ->
-  `climber_herbaceous` unless stated woody; "liana" or "woody climber" ->
-  `climber_woody`; drop the generic `climber` when a specific one is
-  scored. A qualified climbing habit is a growth-form alternative: "shrub,
-  rarely climbing" -> shrub `usually` + climber `rarely` ("climbing",
-  "scandent" and "twining" count; "scrambling" alone does not).
-- **Growth form wording** (user, 2026-10-30). A commonness word qualifies a
-  form only when it governs the form noun ("tree or rarely a shrub"), not
-  another adjective ("rarely dioecious shrub"). The same holds for any trait
-  (user, 2026-11-02): a commonness word qualifies only the word it governs.
-  "Inflorescences axillary or rarely terminal racemes" (Prance_1995 p. 169)
-  scores the position (`usually` axillary, `rarely` terminal) and the kind
-  (raceme, unqualified, so on the `usually` row) separately. Pandanus and other
-  palm-like trees and shrubs score `palmoid` after the printed noun
-  (`tree palmoid`), as AusTraits scores Arecaceae. Provisional
-  (Kochummen_2000 question 4): "strangler" -> `plant_growth_substrate =
-  hemiepiphyte` and "epiphyte" -> `epiphyte`, next to the growth form ("tree,
-  up to 15 m tall, or strangler" scores tree and hemiepiphyte); "with free
-  hanging aerial roots" -> `root_system_type = aerial_roots`, "without ..."
-  -> `aerial_roots_absent`, "without or with" not scored.
-- **Clumping is not clonality** (user, 2026-10-30). "Clustering",
-  "clump-forming", "forming thickets" stay unmapped unless the text names a
-  spreading organ (stolons, suckers, a spreading rhizome); then score
-  `vegetative_reproduction_ability` and `clonal_spread_mechanism`.
-- **Unarmed twigs** (provisional, DeKok_2023 question 3). "Twigs ...,
-  without spines" -> `plant_physical_defence_structures = absent` with
-  `entity_measured = twigs`; "unarmed" plants -> `absent` as in Hou_2000. A
-  qualified higher-rank statement ("Twigs rarely with spines") is not
-  scored.
-- **Rosette** scores both `stem_growth_habit = rosette` and
-  `leaf_arrangement = rosette` wherever either is described (user,
-  2026-10-30).
-- **Parasites and plants without chlorophyll** (user, 2026-10-30;
-  confirmed by Balanophoraceae, Kiew_2010). Score `parasitic` (`holoparasitic`,
-  `root_parasitic`, ...) only when the text states parasitism ("root
-  parasite", "parasitic on roots"). "Lacking chlorophyll", "non-green",
-  "achlorophyllous", "without ... chlorophyll" -> `plant_photosynthetic_organ =
-  non-photosynthetic_plant`. The height of an emerging inflorescence or
-  scape is `plant_height_reproductive`, not `plant_height`. Named hosts stay
-  unmapped rows. Provisional (Kiew_2010 questions 1--3): "root parasites
-  without ... chlorophyll" scores `root_parasitic`, not `holoparasitic`,
-  since the word is not printed; scale leaves (bracts) on a leafless
-  flowering shoot get no leaf trait; the dimensions of a "flowering
-  tuber-branch" (the stalk from the subterranean tuber) and of the tuber
-  itself stay unmapped, not `plant_height_reproductive` or
-  `storage_organ`, until those questions are answered. Nectar or smell
-  stated for an inflorescence goes to `flower_nectar_production` /
-  `flower_scent_production` with the inflorescence in `entity_measured`
-  (provisional, Kiew_2010 question 7).
-- **Cues** (user, 2026-10-30). Fire is out of scope, other cues are not.
-  Stated triggers of flowering or germination (rain, a dry spell, floods,
-  temperature, gregarious or mast flowering) go to `flowering_cues` /
-  `germination_cues` where a level fits, with the clause in
-  `trait_value_raw`. Hedged cues and cues with no level stay unmapped.
-  Nursery treatments (scarification, soaking) are not cues.
-- **Aquatic plants** (Kiew_2015, mappings pending its question 4). Whole-plant
-  position in the water ("submerged aquatic herb", "floating") goes in
-  `stem_growth_habit` (`submerged`, `floating`, `emergent`), and the habitat in
-  `plant_growth_substrate` (`aquatic_rooted`, `aquatic_floating`,
-  `semiaquatic` for marsh plants). Leaf position alone ("leaves floating",
-  "submerged or just above the water surface") has no trait: keep it
-  unmapped as `leaf | position in water (candidate trait)`. A rhizome in the
-  habit statement is `stem_growth_habit` `rhizomatous`. Use
-  `clonal_spread_mechanism` (`rhizome`, `stolon`, `stem_tuber`) only when the
-  text says the structure spreads or propagates the plant ("propagate
-  vegetatively by runners"). Do not score `storage_organ` from "fleshy
-  rhizome". Do not copy `plant_growth_substrate` down when a member differs
-  (aquatic genus with a marsh species); ask instead.
-- **Cultivated plants of native taxa** (Kiew_2015, pending its question 19;
-  whole cultivated and not-native taxa follow the standing rule). Score an
-  observation on cultivated plants only when it is within the treatment's
-  region, and say "cultivated" in `notes` and the
-  trait's `methods` (Kiew_2015 Trigona bees on cultivated *Nymphaea
-  nouchali*). Keep cultivation outside the region, in aquaria or at an
-  unstated place unmapped (for example "In cultivation, it flowers in July").
-  Do not score uses or the origin of cultivated populations.
-- **Pollinators** (Kiew_2015, pending its questions 17 and 18). Insects seen on
-  flowers are `flower_visitor`. A pollinator stated without a hedge goes to
-  `pollination_vector_known` or `pollination_syndrome`, as the text supports
-  (user, 2026-10-30). A hedged pollinator ("suggesting bee pollination",
-  "possibly beetle-pollinated") is a hedge: unmapped by default.
-  `pollination_vector_possible` is the trait for an approved exception; record
-  the wording in `questions:`. Self-pollination and cleistogamy go to
-  `breeding_system` (`autogamy`, `cleistogamy`).
-- **Excluded and incompletely known species** are not scored; list them in
-  `taxon_flags.csv`. This holds for a fully described species printed without a
-  name ("*Pouteria* sp. 1", Chai_2002 question 5): its label matches no name in
-  the taxonomic reference, so its values could only sit at genus rank, and no
-  other dataset can share it. Its description stays as unmapped rows, so it can
-  be scored if the species is named. Cultivated and not-native taxa are scored
-  (standing rule) and listed there too.
-- **Named hybrids** (provisional, Cheek_2012 question 1). A "Named Hybrids"
-  section after the species gets its own segmenter status (a `section`
-  header with `status`, like "Excluded Species"). Hybrid descriptions that
-  only compare the parents ("Intermediate between ..., like N. gracilis it
-  has ...") stay unmapped sentence rows; hybrids are not copy-down members.
-  List them in `taxon_flags.csv` as `named hybrid`.
-- **Ferns** (user, 2026-10-30, after the AusTraits fern rules; confirmed on 21
-  Cyatheaceae species, Jaman_2020). Stipe -> `petiole_length`; frond or lamina
-  -> leaf traits; pinnae, pinnules and segments -> leaflet traits. Name the
-  division in `entity_measured` (`lamina`, `primary pinnae`, `pinnules`,
-  `segments`, ...), as Wong_2010 names leaf kinds; do not add a `leaf_type`
-  context. Pinna pairs stay as stated in `leaflet_count` with `unit = pairs`
-  (`config/unit_conversions.csv` doubles them); counts of single pinnae use
-  `{count}`. Tree ferns -> `plant_growth_form = fern palmoid`, other ferns (no
-  trunk, Cibotium) -> `fern`; trunk height -> `plant_height` with
-  `entity_measured = trunk`. "1-pinnate" ->
-  `leaf_lamina_division = pinnately_compound`, "2-pinnate" -> `bipinnate`,
-  "3-pinnate" -> `tripinnate`, "pinnatifid" / "bipinnatifid" as printed; expand
-  "2--3-pinnate" to both. Sori, indusia, scales and spores have no trait: keep
-  them unmapped. NorEzzawanis_2010 (Cibotiaceae) was rebuilt to these rules
-  (Jaman_2020 question 10). Provisional (NorEzzawanis_2010 question 1):
-  "tripinnatifid" has no level; score `bipinnate` (bipinnate with pinnatifid
-  pinnules) and `leaf_compoundness = compound`. Provisional (Jaman_2020
-  questions 1--5): trunk diameter -> `stem_diameter`, fronds in the crown ->
-  `leaf_count`; hairs (not scales) on the costa, costules, costulets or veins ->
-  `leaf_hairs_adult_leaves` with `entity_measured = pinna axes and veins`
-  (rachis hairs, hairs on scales and glabrescent axes not scored); pinnule lobes
-  cut almost to the costule are segments, shallower lobes stay unmapped; reduced
-  basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
-  apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
-  NorEzzawanis_2010 also applies questions 2 and 3.
-- **Lycophytes** (Selaginellaceae, Wong_2010; provisional, Wong_2010
-  questions 2, 3 and 8). Score every leaf kind (lateral, median, axillary,
-  main-stem and basal stem leaves) into the leaf traits and name it in
-  `entity_measured`. Lateral and median leaves in four rows (heterophylly)
-  are `leaf_heterophylly = anisophyllous`. "Suberect" ("arched ascending")
-  is `stem_growth_habit = decumbent`. Rhizophores, strobilus symmetry,
-  sporophylls, arista length and spores have no trait: keep them unmapped.
+**Scoring rules.** The bespoke checklist (decisions that changed per family,
+the mapping misfits, and the user decision or question behind each) is in
+[`references/scoring_rules.md`](references/scoring_rules.md), grouped by
+topic. Read the whole file before writing a parser or hand rows; the
+standing rules above apply first. Change it as for this file ("Changing this
+skill").
 
 ### 5. Higher-rank values (G, with user rules)
 
@@ -1245,7 +805,7 @@ regex from `notes`).
 `raw/<Author_Year>_vouchers.csv`: types, types of synonyms and figure
 specimens, transcribed by hand; citations are too irregular for regex
 (`holotype?`, `n.v.`, barcode ranges, mixed sheets, `s.n.`). This is a separate
-pass and can be done by a cheaper model. Columns:
+pass. Columns:
 `taxon_name, specimen_status, institution_code, catalog_number, collector,
 record_number, collection_date, locality, state, country, source_section,
 notes`. Use one `specimen_status` vocabulary across datasets:
@@ -1478,11 +1038,15 @@ merge each family PR before starting a branch that depends on its changes.
 
 This skill is evolving family by family toward a general, stable workflow for
 all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
+`references/`,
 `scripts/` and `assets/` here when the family exposes a gap or an error.
 
 - Each change should make the next family easier, not just this one. Put
   family-specific handling in that family's `raw/` files (build script,
   heading configuration, `source_fixes.csv`).
+- Put a scoring rule (how a clause becomes a value or an unmapped row) in
+  `references/scoring_rules.md` under its topic, and a note for agents only
+  under "Agent notes". Keep every other rule in `SKILL.md`.
 - Prefer generalising or merging an existing rule over adding a new one. Remove
   or rewrite a rule that a new family contradicts, and say so in the commit.
 - Do not change a standing rule (user decision). Propose the change in the PR.
@@ -1495,19 +1059,23 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   and the change. Dictionary additions get their own commit.
 - After changing `scripts/` or `assets/`, run `scripts/test-flora-*.R`, then
   rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
-  `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning
-  processed datasets for a new trait"). It runs `workers` builds at once
-  (default: cores minus one; lower it if memory runs short). A change to
-  `SKILL.md` alone needs no rebuild. For a dictionary-only change, first
-  rebuild the datasets where `flora_unmapped_find()` matches the new terms,
-  as a quick check; the full rebuild is still required before the PR.
+  `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning processed
+  datasets for a new trait"). It runs `workers` builds at once (default: cores
+  minus one; lower it if memory runs short). From the shell:
+  `uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R`
+  (append `-- <id> ...` for some datasets) prints `git diff --stat` per
+  dataset and exits non-zero if a build fails; `flora_qa.R -- <id>` runs QA
+  and the dataset test the same way. A change to `SKILL.md` or
+  `references/` alone needs no rebuild. For a dictionary-only change, first
+  rebuild the datasets where `flora_unmapped_find()` matches the new terms, as a
+  quick check; the full rebuild is still required before the PR.
   `git diff --stat data/` must show no changes outside the current family;
-  explain any intended change in the commit, otherwise revert. A new or
-  widened dictionary term also matches family and genus text, and
-  copy-down then spreads it to every member: read each added row with
-  `rank_scored_from` set before accepting the diff (the AusTraits sister
-  skill copied a habitat word to 505 Grevillea species this way). Report
-  datasets that could not be rebuilt (for example a missing local PDF).
+  explain any intended change in the commit, otherwise revert. A new or widened
+  dictionary term also matches family and genus text, and copy-down then spreads
+  it to every member: read each added row with `rank_scored_from` set before
+  accepting the diff (the AusTraits sister skill copied a habitat word to 505
+  Grevillea species this way). Report datasets that could not be rebuilt (for
+  example a missing local PDF).
 - In PR and issue bodies, give the plain term first, then the code name in
   backticks on first use, and link the glossary once (README "Plain terms in
   writing"). Use the glossary's pairings; add a missing term there.
@@ -1522,7 +1090,7 @@ raised them are closed. When a family meets one of these cases, apply the
 current treatment, record a metadata question, and raise the decision in
 the PR. When the user decides, change the rule and delete the item here.
 Rules marked `provisional (<ID> question N)` are tracked by that marker
-(`grep -n provisional SKILL.md`), not listed here.
+(`grep -n provisional SKILL.md references/scoring_rules.md`), not listed here.
 
 - **Hedged statements.** Confirm whether accepted Yao_2010 hedges should
   remain scored; default for new families is not scored. Another option:

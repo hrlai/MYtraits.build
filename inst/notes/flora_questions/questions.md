@@ -5,7 +5,7 @@
 
 <img src="../../figures/logo.png" alt="MYtraits logo" width="120" />
 
-*Updated 2026-12-07.*
+*Updated 2026-12-09.*
 
 **Thank you for helping the MYtraits project.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Your answers decide how we score these cases, in the floras done so far and in every flora we add later.
 
@@ -148,6 +148,19 @@ Floras: Ashton_2004 (Dipterocarpaceae). Rows affected: 308.
 
 </details>
 
+### `secondary_vein_angle`
+
+**Where a flora gives the angle between the lateral veins and the midrib (such as 40-60 degrees), may we record it as the secondary vein angle?**
+
+Floras: Chai_2002, DeWilde_2000, DeWilde_2018, Soepadmo_2000, Wilkie_2011 (Fagaceae, Myristicaceae, Sapotaceae, Sterculiaceae). Rows affected: 275.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Soepadmo_2000 q10** (Fagaceae): New mapping: "forming an angle of 40--60 degrees with the midrib" -\> leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c. 45" as a mean). Lateral vein number ("6--10 pairs") has no trait and is unmapped. Confirm the angle mapping.
+
+</details>
+
 ### `outer_inner_petals`
 
 **Annonaceae have outer and inner petals described separately. Should their size and colour be recorded separately for each whorl, as we do now?**
@@ -158,19 +171,6 @@ Floras: Turner_2014 (Annonaceae). Rows affected: 270.
 <summary>The question this item covers</summary>
 
 - **Turner_2014 q4** (Annonaceae): Outer and inner petals. Annonaceae have two petal whorls described separately ("outer petals ovate-lanceolate, c. 18 x 9 mm; inner petals ... slightly smaller"). flower_petal_length and flower_colour carry entity_measured = outer petals or inner petals (about 270 length rows); petals described together have none. Confirm this split.
-
-</details>
-
-### `secondary_vein_angle`
-
-**Where a flora gives the angle between the lateral veins and the midrib (such as 40-60 degrees), may we record it as the secondary vein angle?**
-
-Floras: Chai_2002, DeWilde_2018, Soepadmo_2000, Wilkie_2011 (Fagaceae, Myristicaceae, Sapotaceae, Sterculiaceae). Rows affected: 260.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Soepadmo_2000 q10** (Fagaceae): New mapping: "forming an angle of 40--60 degrees with the midrib" -\> leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c. 45" as a mean). Lateral vein number ("6--10 pairs") has no trait and is unmapped. Confirm the angle mapping.
 
 </details>
 
@@ -1071,4 +1071,4 @@ Scope and data-format choices we make ourselves; no reply needed.
 
 </details>
 
-*44 newer question(s) are not yet sorted and are not shown above.*
+*62 newer question(s) are not yet sorted and are not shown above.*

@@ -4,8 +4,10 @@ This folder holds the `extract-traits-from-floras-my` skill. It turns one
 family treatment of the Flora of Peninsular Malaysia (FPM) or the Tree Flora
 of Sabah and Sarawak (TFSS) into one dataset, `data/<Author_Year>/`.
 
-[`SKILL.md`](SKILL.md) is written for agents. It holds every rule. This
-README lists the commands, in order, and links each step to the part of
+[`SKILL.md`](SKILL.md) is written for agents. It and
+[`references/scoring_rules.md`](references/scoring_rules.md), the scoring
+rules written to be read alone by curators and botanists, hold every rule.
+This README lists the commands, in order, and links each step to the part of
 `SKILL.md` that explains its decisions. It does not repeat the rules.
 
 This guide assumes you work in an IDE such as RStudio, Positron or VS Code.
@@ -70,7 +72,12 @@ pdf <- flora_fetch("Ebenaceae", "FPM") # or "TFSS"
 ```
 
 It downloads only when the file is missing, and tries at most once per 10
-minutes. If it fails, stop and try later. Look up the PDF's `text_layer`
+minutes. If it fails, stop and try later. It warns if the file's MD5
+checksum differs from the `md5` column of the metadata table: then your PDF
+is not the one the existing datasets were built from, so ask before going
+on. A blank `md5` is only reported; fill it with
+`tools::md5sum(pdf)` when you build a dataset from that PDF. Look up the
+PDF's `text_layer`
 (`born_digital` or `scanned_ocr`) in
 [`assets/myflora_metadata.csv`](assets/myflora_metadata.csv). Decisions:
 [step 1](SKILL.md#1-choose-the-source-and-check-the-text-layer-g).
@@ -135,7 +142,8 @@ source("data/<ID>/raw/build_trait_data.R")
 Values from Ecology, Notes and other later sections go in
 `raw/manual_rows.csv`. Type and figure specimens go in
 `raw/<ID>_vouchers.csv`, by hand. Decisions: steps
-[4](SKILL.md#4-parse-descriptions-b-with-g-helpers),
+[4](SKILL.md#4-parse-descriptions-b-with-g-helpers) (its
+[scoring rules](references/scoring_rules.md)),
 [5](SKILL.md#5-higher-rank-values-g-with-user-rules),
 [6](SKILL.md#6-unmapped-records-g-format-b-content),
 [7](SKILL.md#7-assemble-rawtrait_datacsv-g) and
@@ -258,6 +266,20 @@ flora_rebuild(c("DeKok_2023", "Ng_2002")) # default: every flora dataset
 Then check `git diff --stat data/`. See
 [Changing this skill](SKILL.md#changing-this-skill).
 
+From the shell, the same rebuild prints `git diff --stat` for each dataset
+and exits non-zero if a build fails (no IDs: every flora dataset):
+
+```sh
+uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R -- DeKok_2023 Ng_2002
+```
+
+**QA and test from the shell.** Steps 7 and 8 in one command, without an R
+session or the PDF. It exits non-zero if a test fails:
+
+```sh
+uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_qa.R -- <ID>
+```
+
 **Search unmapped text** across every flora dataset, without the PDFs:
 
 ```r
@@ -302,11 +324,11 @@ botanists in
 Where the sister skill (linked at the top) and this one differ. Neither
 column is the reference for the other.
 
-| Topic | AusTraits sister skill | MYtraits (rule in `SKILL.md`) |
+| Topic | AusTraits sister skill | MYtraits (rule in `SKILL.md` or `references/scoring_rules.md`) |
 | --- | --- | --- |
 | Names | Not in the skill; AusTraits aligns to the APC with APCalign | Kept as printed; aligned afterwards with taxonAlign (step 11) |
 | Seasons | Season words become months (tropical wet season: Nov to Apr) | Aseasonal tropics: months only as printed (standing rules) |
-| Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics (step 4) |
+| Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics ([scoring rules](references/scoring_rules.md#habit-and-life-form)) |
 | Fire | Many fire traits | None; other cues kept (standing rules) |
 | Ecology text | Habitat read for substrate and water plants; kept as `habitat_description` | Altitude and habitat have no trait: unmapped (step 6) |
 | Regions | Every region's values kept, on `population_region` rows | The treatment's scope; values for elsewhere dropped (standing rules, "Regions") |
@@ -396,7 +418,8 @@ term, the wording here is the same.
   recorded in the dataset's `metadata.yml` (`questions:`, cited as
   `<ID> question N` or `<ID> qN`).
 - **Provisional**: how we score the case for now, until you answer. In
-  `SKILL.md`, a rule marked `provisional (<ID> question N)`.
+  `SKILL.md` and `references/scoring_rules.md`, a rule marked
+  `provisional (<ID> question N)`.
 - **Standing rule**: a rule the owner has decided (`SKILL.md`, "Standing
   rules (user decisions)"). Agents do not change it.
 - **Regression check**: after a change to the shared scripts or dictionary,

@@ -66,3 +66,18 @@ stopifnot(
   identical(written$source_id, c(rep(id, 4), "Other_1999", id))
 )
 cat("ok\n")
+# the shell entry passes on a committed dataset; needs no PDF
+rscript <- file.path(R.home("bin"), "Rscript")
+entry <- file.path(
+  ".github/skills/extract-traits-from-floras-my/scripts",
+  "flora_qa.R"
+)
+run <- \(...) {
+  suppressWarnings(system2(
+    rscript,
+    c(entry, ...),
+    stdout = FALSE,
+    stderr = FALSE
+  ))
+}
+stopifnot(run("Jones_1995") == 0, run() != 0)
