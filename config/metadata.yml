@@ -1,6 +1,10 @@
 metadata:
   title: 'MYtraits: a living trait database for the Malaysia flora'
-  description: "Work in progress"
+  description: "Work in progress, not yet ready for general use. Many values
+    await checking by local experts or verification against their sources.
+    Please contact Hao Ran Lai (https://github.com/hrlai) before using MYtraits.
+    MYtraits strongly encourages users to collaborate with local researchers in
+    Malaysia, to uphold the capacity-building spirit of the project."
   version: "0.0.1"
   doi: unknown
   geo_location:

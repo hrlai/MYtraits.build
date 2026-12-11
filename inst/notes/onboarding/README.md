@@ -10,6 +10,18 @@ Zenodo record and no DOI, so you build the database on your own computer from
 this repository. Please do not share the database or these notes beyond the
 project team.
 
+## Before you use MYtraits
+
+MYtraits is not yet ready for general use. Many values still await checking
+by local experts, and some are pending verification against their sources. If
+you would like to use MYtraits, please contact Hao Ran Lai
+([GitHub](https://github.com/hrlai),
+[ORCID](https://orcid.org/0000-0001-6871-0146)) first. We can then tell you
+which parts of the database are ready for your purpose.
+
+MYtraits strongly encourages its users to collaborate with local researchers
+in Malaysia, to uphold the capacity-building spirit of the project.
+
 Read these in order:
 
 1. [Structure](01-structure.md): what is where in this repository, and how a

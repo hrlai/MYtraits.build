@@ -95,5 +95,10 @@ MYtraits.
 - Flora values describe a species from herbarium specimens. Field values
   come from measured plants. Check `basis_of_record` and `value_type` before
   you pool them.
-- Ask before you share the database, or results from it, outside the project
-  team.
+- Contact Hao Ran Lai before you use MYtraits in an analysis or a publication,
+  and before you share the database or results from it outside the project team.
+  Many values still await checking by local experts, and some are pending
+  verification. See
+  [Before you use MYtraits](README.md#before-you-use-mytraits).
+- Work with local researchers in Malaysia where you can. MYtraits strongly
+  encourages this, to uphold the capacity-building spirit of the project.
