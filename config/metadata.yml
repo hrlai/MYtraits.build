@@ -1,6 +1,10 @@
 metadata:
   title: 'MYtraits: a living trait database for the Malaysia flora'
-  description: "Work in progress"
+  description: "Work in progress, not yet ready for general use. Many values
+    await checking by local experts or verification against their sources.
+    Please contact Hao Ran Lai (https://github.com/hrlai) before using MYtraits.
+    MYtraits strongly encourages users to collaborate with local researchers in
+    Malaysia, to uphold the capacity-building spirit of the project."
   version: "0.0.1"
   doi: unknown
   geo_location:
@@ -25,15 +29,16 @@ metadata:
   publication_year: 2025
   publication_date: unknown
   license:
-    rights: CC-BY-4.0    
+    rights: CC-BY-NC-ND-4.0
     rights_holder: Lai, Hao Ran
-    rights_URI: https://creativecommons.org/licenses/by/4.0/
-    description: Under this license, the material can be copied and redistributed 
-      in any medium or format. It can be remixed, transformed, and built upon for 
-      any purpose, even commercially. Re-users must give appropriate credit, 
-      provide a link to the license, and indicate if changes were made. Re-users 
-      may not apply legal terms or technological measures that legally restrict 
-      others from doing anything the license permits.
+    rights_URI: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    description: Under this license, the material can be copied and
+      redistributed in any medium or format for noncommercial purposes only.
+      Re-users must give appropriate credit, provide a link to the license,
+      and indicate if changes were made. If re-users remix, transform, or
+      build upon the material, they may not distribute the modified material.
+      Re-users may not apply legal terms or technological measures that
+      legally restrict others from doing anything the license permits.
   funding_reference:
   - funder_name: unknown
     award_IRI: unknown

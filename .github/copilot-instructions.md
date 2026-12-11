@@ -270,6 +270,10 @@ unless requested.
   inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
   generated. Reports for other audiences get their own `<audience>_summary`
   file here.
+- `inst/notes/onboarding/`: hand-written guide for collaborators: repository
+  structure, local build and reading the database with `traits.use`. Not
+  linked from `README.qmd`; shared by direct link. Update it when the build
+  commands or the database tables change.
 - `inst/notes/value_audit/`: Shiny app to check flora `data.csv` rows
   against the source PDF (#151). Run with
   `uvr run inst/notes/value_audit/run.R`; read its `README.md`. Its
