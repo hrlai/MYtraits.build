@@ -75,8 +75,11 @@ list_pdfs <- function() {
 # <FPM|TFSS>/<title>.pdf. "" when no such file is on disk.
 guess_pdf <- function(id, pdfs) {
   yml <- readLines(file.path(root, "data", id, "metadata.yml"), warn = FALSE)
-  cited <- regmatches(yml, regexpr("(?<=myflora/pdf/)[^ ,)]+\\.pdf", yml, perl = TRUE))
-  title <- sub("^\\s*title:\\s*", "", grep("^\\s*title:", yml, value = TRUE))
+  cited <- regmatches(
+    yml,
+    regexpr("(?<=myflora/pdf/)[^ ,)]+\\.pdf", yml, perl = TRUE)
+  )
+  title <- sub("^\\s*title:\\s*", "", grepv("^\\s*title:", yml))
   flora <- if (any(grepl("Sabah and Sarawak", yml))) "TFSS" else "FPM"
   hits <- intersect(c(cited, paste0(flora, "/", title, ".pdf")), pdfs)
   if (length(hits) > 0) hits[1] else ""
