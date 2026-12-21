@@ -28,6 +28,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits and dispersal of the native tree and shrub Rutaceae
     of Sabah and Sarawak (17 genera, 43 species), extracted from the family
@@ -167,6 +168,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Flower or petal colour (entity_measured petals) as stated.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_diameter
     unit_in: unit
     trait_name: flower_diameter
@@ -342,7 +353,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Position and type terms from the Inflorescences clause; pseudoterminal and subcorymbose have no level.'
+    methods: 'Position and type terms from the Inflorescences clause; pseudoterminal has no level; subcorymbose scored as corymb (#270).'
   - var_in: leaf_apex_shape
     unit_in: .na
     trait_name: leaf_apex_shape
@@ -406,7 +417,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Leaf or leaflet margin (entity_measured); subentire and sinuate have no level.'
+    methods: 'Leaf or leaflet margin (entity_measured); subentire scored as entire (#270); sinuate has no level.'
   - var_in: leaf_phenology
     unit_in: .na
     trait_name: leaf_phenology
@@ -924,6 +935,36 @@ substitutions:
   - trait_name: stem_hairs
     find: 'glabrous velvety'
     replace: 'glabrous hairy'
+  - trait_name: inflorescence_type
+    find: 'axillary paniculate subcorymb'
+    replace: 'axillary panicle corymb'
+  - trait_name: flower_colour_detailed
+    find: 'green whitish'
+    replace: 'green white'
+  - trait_name: leaf_margin
+    find: 'subentire crenate'
+    replace: 'entire toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'subentire subcrenulate'
+    replace: 'entire toothed_crenate'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: leaf_margin
+    find: 'subentire'
+    replace: 'entire'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate obtuse subcordate'
+    replace: 'cuneate obtuse cordate'
+  - trait_name: leaf_shape
+    find: 'oblong oblanceolate subelliptic'
+    replace: 'oblong oblanceolate elliptical'
+  - trait_name: flower_colour_detailed
+    find: 'purplish'
+    replace: 'purple'
+  - trait_name: leaf_margin
+    find: 'subentire dentate'
+    replace: 'entire toothed_dentate'
 taxonomic_updates:
   - find: Citrus macroptera var. macroptera
     replace: Citrus macroptera

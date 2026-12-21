@@ -45,6 +45,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     To describe the morphology, distribution and ecology of the Nymphaeaceae
     of Peninsular Malaysia, represented by Barclaya (3 species) and Nymphaea
@@ -178,6 +179,16 @@ traits:
     replicates: .na
     methods: |
       Petal colour (Nymphaea) or corolla-tube colour (Barclaya); Barclaya corolla-lobe colours by series are not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_diameter
     unit_in: unit
     trait_name: flower_diameter
@@ -677,6 +688,12 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow pink red blue white'
     replace: 'yellow_orange pink red_brown blue_purple white_cream'
+  - trait_name: flower_colour_detailed
+    find: 'red purplish green yellow'
+    replace: 'red purple green yellow'
+  - trait_name: flower_colour_detailed
+    find: 'violet pink red pinkish maroon brown'
+    replace: 'violet pink red maroon brown'
   - trait_name: flower_gynoecium_placentation
     find: 'lamellar'
     replace: 'laminar'

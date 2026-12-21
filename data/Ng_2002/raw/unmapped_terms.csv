@@ -25,7 +25,6 @@ fruit calyx,count,18,Diospyros andamanica,remaining small and 3-lobed,40
 leaf midrib,indumentum,16,Diospyros andamanica,groove often filled with hairs,40
 male inflorescences,count,16,Diospyros andamanica,each bearing 6--30 or more flowers,40
 fruit calyx,venation,13,Diospyros britanno-borneensis,unveined,47
-leaf base,description,13,Diospyros dictyoneura,base subcordate,55
 leaves,description,13,Diospyros discocalyx,not bullate,56
 male flower calyx,description,13,Diospyros borneensis,Male flowers with calyx shaped like a cone with truncate top,45
 male flower corolla,description,13,Diospyros areolata,corolla cylindric,41
@@ -40,6 +39,7 @@ male flower corolla,size,9,Diospyros cauliflora,corolla less than 0.2 cm long,48
 fruit calyx,indumentum,8,Diospyros alatella,velvety,40
 leaf blade,description,8,Diospyros clementium,parallel-sided,49
 male flower calyx,count,8,Diospyros coriacea,mouth fringed by 4--5 small valvate teeth,51
+leaf base,description,7,Diospyros kurzii,base mostly slightly attennuate,69
 male and female inflorescences and flowers,presence,7,Diospyros brainiana,Male and female inflorescences and flowers unknown,45
 male flower calyx,size,7,Diospyros borneensis,c. 0.7 cm long,45
 female inflorescences,count,6,Diospyros foxworthyi,each bearing 1–several flowers,63

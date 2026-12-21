@@ -1,15 +1,15 @@
 taxon_name,taxon_rank,status,n_rows,flag
-Canarium apertum,species,accepted,50,
+Canarium apertum,species,accepted,51,
 Canarium asperum,species,accepted,0,Species heading only; the description belongs to its one infraspecific taxon in the region (subsp. asperum var. asperum).
 Canarium asperum subsp. asperum var. asperum,variety,accepted,40,Only infraspecific taxon in the region; its description is the local description of the species (TFSS guide).
 Canarium caudatum,species,accepted,41,
 Canarium caudatum forma auriculiferum,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Canarium caudatum forma caudatum,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Canarium decumanum,species,accepted,46,
-Canarium denticulatum,species,accepted,43,
+Canarium denticulatum,species,accepted,44,
 Canarium denticulatum subsp. denticulatum,subspecies,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Canarium denticulatum subsp. kostermansii,subspecies,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
-Canarium dichotomum,species,accepted,47,
+Canarium dichotomum,species,accepted,48,
 Canarium divergens,species,accepted,47,
 Canarium fusco-calycinum,species,accepted,44,
 Canarium grandifolium,species,accepted,46,
@@ -22,7 +22,7 @@ Canarium littorale forma littorale,forma,accepted,1,"Infraspecific annotation un
 Canarium littorale forma pruinosum,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Canarium littorale forma rufum,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Canarium megalanthum,species,accepted,46,
-Canarium merrillii,species,accepted,46,
+Canarium merrillii,species,accepted,47,
 Canarium odontophyllum,species,accepted,48,
 Canarium patentinervium,species,accepted,43,
 Canarium pilosum,species,accepted,45,
@@ -32,7 +32,7 @@ Canarium pseudodecumanum,species,accepted,48,
 Canarium pseudopatentinervium,species,accepted,42,
 Canarium pseudopimela,species,accepted,52,
 Canarium sarawakanum,species,accepted,53,
-Dacryodes costata,species,accepted,54,
+Dacryodes costata,species,accepted,55,
 Dacryodes elmeri,species,accepted,35,
 Dacryodes expansa,species,accepted,41,
 Dacryodes incurvata,species,accepted,47,
@@ -54,11 +54,11 @@ Garuga floribunda var. floribunda,variety,accepted,38,Only infraspecific taxon i
 Haplolobus beccarii,species,accepted,34,
 Haplolobus bintuluensis,species,accepted,43,
 Haplolobus inaequifolius,species,accepted,46,
-Haplolobus kapitensis,species,accepted,44,
+Haplolobus kapitensis,species,accepted,45,
 Haplolobus leenhoutsii,species,accepted,46,
 Haplolobus sarawakanus,species,accepted,39,
 Protium connarifolium,species,accepted,30,
-Santiria apiculata,species,accepted,39,
+Santiria apiculata,species,accepted,40,
 Santiria apiculata var. apiculata,variety,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Santiria apiculata var. pilosa,variety,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Santiria conferta,species,accepted,41,
@@ -66,13 +66,13 @@ Santiria dacryodifolia,species,accepted,45,
 Santiria grandiflora,species,accepted,46,
 Santiria griffithii,species,accepted,52,
 Santiria impressinervis,species,accepted,42,
-Santiria kalkmaniana,species,accepted,57,
+Santiria kalkmaniana,species,accepted,58,
 Santiria laevigata,species,accepted,45,
 Santiria laevigata forma glabrifolia,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Santiria laevigata forma laevigata,forma,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."
 Santiria megaphylla,species,accepted,38,
 Santiria mollis,species,accepted,49,
-Santiria nigricans,species,accepted,46,
+Santiria nigricans,species,accepted,47,
 Santiria oblongifolia,species,accepted,46,
 Santiria rubiginosa,species,accepted,43,
 Santiria rubiginosa var. latipetiolata,variety,accepted,1,"Infraspecific annotation under a species description (key lead, nomenclature, distribution); no description; species values not inherited."

@@ -463,14 +463,7 @@ cat_rows <- function(trait, x, em = NA_character_, notes = NA_character_) {
 }
 
 # level of one matched source term (as written by flora_score_cat())
-term_level <- function(trait, term) {
-  d <- dict[[trait]]
-  t <- str_replace_all(term, "_", " ")
-  hit <- which(map_lgl(names(d), \(re) {
-    str_detect(t, regex(re, ignore_case = TRUE))
-  }))
-  if (length(hit)) d[[hit[1]]] else ""
-}
+term_level <- function(trait, term) flora_term_level(trait, term, dict)
 
 # A chunk that is only an indumentum statement, with alternatives and an
 # optional surface: "glabrous to finely hairy", "sparsely hairy below".

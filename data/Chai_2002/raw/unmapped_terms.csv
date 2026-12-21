@@ -28,7 +28,7 @@ leaf bud,indumentum,66,Palaquium,glabrous to variously hairy,271
 seeds,description,66,Sapotaceae,often laterally compressed,203
 leaf lateral veins,count,63,Aulandra beccarii,lateral veins 9--15 pairs,207
 inflorescences,description,62,Sapotaceae,Inflorescences fasciculate,203
-fruits,description,61,Diploknema,not constricted between seeds,213
+fruits,description,58,Diploknema,not constricted between seeds,213
 twigs,size,54,Chrysophyllum roxburghii,1--4 mm thick,211
 stipules,persistence,53,Sapotaceae,caducous,203
 anthers,indumentum,50,Aulandra,hairy,206
@@ -46,8 +46,8 @@ pericarp,description,32,Chrysophyllum,pericarp thin,210
 outer sepals,indumentum,29,Payena,densely to sparsely hairy,312
 leaves,texture,27,Madhuca barbata,subcoriaceous,227
 inner sepals,indumentum,26,Aulandra longifolia,glabrous,208
-leaves,description,26,Madhuca,well-spaced along twigs,221
 inner sepals,description,25,Madhuca,inner sepals imbricate,221
+leaves,description,25,Madhuca,well-spaced along twigs,221
 leaf acumen,size,23,Chrysophyllum cainito,acumen to 8 mm long,210
 leaf base,description,22,Aulandra longifolia,decurrent,208
 leaves,colour,22,Madhuca barbata,drying pale yellowish brown,227

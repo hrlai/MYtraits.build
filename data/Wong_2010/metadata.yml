@@ -30,6 +30,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description:
     Selaginellaceae (Selaginella, 29 species and six varieties) of Peninsular
     Malaysia.
@@ -104,7 +105,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Base of lateral, median, axillary and basal stem leaves; an auricle or auriculate fold scored as auriculate. Exauriculate, subcordate and subauriculate not scored.'
+    methods: 'Base of lateral, median, axillary and basal stem leaves; an auricle or auriculate fold scored as auriculate. Exauriculate not scored; subcordate and subauriculate scored as cordate and auriculate (#270).'
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -136,7 +137,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Margins of lateral and median leaves; denticulate and dentate scored as toothed_dentate. Subentire is not scored; ciliate and ciliolate margins have no level and are unmapped.'
+    methods: 'Margins of lateral and median leaves; denticulate and dentate scored as toothed_dentate. Subentire is scored as entire (#270); ciliate and ciliolate margins have no level and are unmapped.'
   - var_in: leaf_shape
     unit_in: .na
     trait_name: leaf_shape
@@ -266,7 +267,7 @@ substitutions:
     replace: toothed_dentate
   - trait_name: leaf_margin
     find: dentate subentire
-    replace: toothed_dentate
+    replace: toothed_dentate entire
   - trait_name: leaf_margin
     find: denticulate
     replace: toothed_dentate
@@ -275,13 +276,13 @@ substitutions:
     replace: toothed_dentate
   - trait_name: leaf_margin
     find: denticulate subentire
-    replace: toothed_dentate
+    replace: toothed_dentate entire
   - trait_name: leaf_margin
     find: entire subentire
     replace: entire
   - trait_name: leaf_shape
     find: broadly_ovate suborbicular
-    replace: widely_ovate
+    replace: widely_ovate orbicular
   - trait_name: leaf_shape
     find: elliptic
     replace: elliptical
@@ -299,7 +300,7 @@ substitutions:
     replace: ovate elliptical
   - trait_name: leaf_shape
     find: ovate suborbicular
-    replace: ovate
+    replace: ovate orbicular
   - trait_name: leaf_surface_colour
     find: grey-green
     replace: grey_green
@@ -339,6 +340,15 @@ substitutions:
   - trait_name: stem_growth_habit
     find: suberect stoloniferous
     replace: decumbent stoloniferous
+  - trait_name: leaf_base_shape
+    find: 'subcordate subauriculate'
+    replace: 'cordate auriculate'
+  - trait_name: leaf_base_shape
+    find: 'subauriculate'
+    replace: 'auriculate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
 taxonomic_updates:
   - find: Selaginella alutacia
     replace: Selaginella alutacea

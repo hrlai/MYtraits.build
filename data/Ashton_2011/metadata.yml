@@ -31,6 +31,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the tree Myrtaceae s.l. of Sabah and Sarawak
     (14 genera, 197 named species, 37 subspecies and varieties), extracted
@@ -260,6 +261,16 @@ traits:
     methods: |
       Flower or petal colour ('Flowers white', 'petals pink'); stamen,
       anther and bud colours, markings and dried colours not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -1037,6 +1048,9 @@ substitutions:
     find: 'spherical top-shaped'
     replace: 'globoid obconical'
   - trait_name: fruit_shape
+    find: 'subspherical'
+    replace: 'globoid'
+  - trait_name: fruit_shape
     find: 'top-shaped'
     replace: 'obconical'
   - trait_name: fruit_surface_texture
@@ -1081,6 +1095,12 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'racemose terminal'
     replace: 'raceme terminal'
+  - trait_name: inflorescence_type
+    find: 'subterminal'
+    replace: 'terminal'
+  - trait_name: inflorescence_type
+    find: 'subterminal axillary'
+    replace: 'terminal axillary'
   - trait_name: leaf_apex_shape
     find: 'acumen'
     replace: 'acuminate'
@@ -1092,6 +1112,9 @@ substitutions:
     replace: 'acute obtuse'
   - trait_name: leaf_apex_shape
     find: 'acute bluntly_acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'acute subacuminate'
     replace: 'acute acuminate'
   - trait_name: leaf_apex_shape
     find: 'blunt'
@@ -1112,11 +1135,20 @@ substitutions:
     find: 'obtuse bluntly_acuminate'
     replace: 'obtuse acuminate'
   - trait_name: leaf_apex_shape
+    find: 'obtuse subacuminate'
+    replace: 'obtuse acuminate'
+  - trait_name: leaf_apex_shape
     find: 'obtuse subacute'
     replace: 'obtuse acute'
   - trait_name: leaf_apex_shape
     find: 'rounded bluntly_acuminate'
     replace: 'rounded acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'rounded subacuminate'
+    replace: 'rounded acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'subacuminate'
+    replace: 'acuminate'
   - trait_name: leaf_apex_shape
     find: 'subacute'
     replace: 'acute'
@@ -1178,6 +1210,9 @@ substitutions:
     find: 'wedge-shaped rounded'
     replace: 'cuneate rounded'
   - trait_name: leaf_base_shape
+    find: 'wedge-shaped subcordate cordate cuneate'
+    replace: 'cuneate cordate'
+  - trait_name: leaf_base_shape
     find: 'wedge-shaped unequal'
     replace: 'cuneate oblique'
   - trait_name: leaf_constitution
@@ -1213,6 +1248,9 @@ substitutions:
   - trait_name: leaf_margin_posture
     find: 'wavy recurved'
     replace: 'undulate revolute'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite'
+    replace: 'opposite'
   - trait_name: leaf_shape
     find: 'broadly_elliptic'
     replace: 'widely_elliptical'
@@ -1342,6 +1380,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'round rhomboid'
     replace: 'orbicular rhomboidal'
+  - trait_name: leaf_shape
+    find: 'subobovate elliptic lanceolate'
+    replace: 'obovate elliptical lanceolate'
   - trait_name: plant_growth_form
     find: 'shrub treelet'
     replace: 'shrub tree'

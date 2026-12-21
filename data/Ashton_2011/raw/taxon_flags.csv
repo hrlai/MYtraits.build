@@ -3,16 +3,16 @@ Baeckea frutescens,species,accepted,19,Only species of its genus in Sabah and Sa
 Decaspermum parviflorum,species,accepted,31,
 Decaspermum vitis-idaea,species,accepted,35,
 Eugenia reinwardtiana,species,accepted,32,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Leptospermum javanicum,species,accepted,39,
-Leptospermum recurvum,species,accepted,28,
+Leptospermum javanicum,species,accepted,40,
+Leptospermum recurvum,species,accepted,29,
 Melaleuca cajuputi,species,accepted,0,Described through its one subspecies in Borneo (subsp. cumingiana); no species-rank rows.
 Melaleuca cajuputi subsp. cumingiana,subspecies,accepted,10,The only subspecies in Borneo: its description is scored at subspecies rank; doubtfully native in Borneo (Distribution).
 Osbornia octodonta,species,accepted,25,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Rhodamnia cinerea,species,accepted,31,
-Rhodamnia mulleri,species,accepted,30,
-Rhodamnia uniflora,species,accepted,26,
-Rhodomyrtus tomentosa,species,accepted,31,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Seorsus taxifolius,species,accepted,28,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Rhodamnia cinerea,species,accepted,32,
+Rhodamnia mulleri,species,accepted,31,
+Rhodamnia uniflora,species,accepted,27,
+Rhodomyrtus tomentosa,species,accepted,32,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Seorsus taxifolius,species,accepted,29,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Syzygium acuminatissimum,species,accepted,33,
 Syzygium adenophyllum,species,accepted,32,
 Syzygium aegiceroides,species,not confirmed in Sabah and Sarawak,0,Name recorded from Borneo by Merrill & Perry (1939) but not confirmed from Sabah and Sarawak (pp. 306--308); not scored.
@@ -31,9 +31,9 @@ Syzygium bankense,species,accepted,27,
 Syzygium bankense subsp. bankense,subspecies,accepted,27,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium bankense subsp. perparvifolium,subspecies,accepted,27,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium baramense,species,accepted,30,
-Syzygium barringtonioides,species,accepted,34,
-Syzygium barringtonioides var. barringtonioides,variety,accepted,34,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium barringtonioides var. quadrisepalum,variety,accepted,39,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
+Syzygium barringtonioides,species,accepted,35,
+Syzygium barringtonioides var. barringtonioides,variety,accepted,35,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium barringtonioides var. quadrisepalum,variety,accepted,40,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
 Syzygium beccarii,species,accepted,36,
 Syzygium bicostatum,species,accepted,34,
 Syzygium biniflorum,species,accepted,33,
@@ -41,7 +41,7 @@ Syzygium blumei,species,not confirmed in Sabah and Sarawak,0,Name recorded from 
 Syzygium borneense,species,accepted,37,
 Syzygium brachypodum,species,accepted,28,
 Syzygium brachyrachis,species,accepted,26,
-Syzygium bujangii,species,accepted,31,
+Syzygium bujangii,species,accepted,32,
 Syzygium calyptrocalyx,species,accepted,28,
 Syzygium capitatum,species,accepted,36,
 Syzygium caryophylliflorum,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
@@ -57,28 +57,28 @@ Syzygium christmannii,species,accepted,29,
 Syzygium claviflorum,species,accepted,31,
 Syzygium claviflorum subsp. claviflorum,subspecies,accepted,31,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium claviflorum subsp. tavaiense,subspecies,accepted,31,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium cleistocalyx,species,accepted,25,
+Syzygium cleistocalyx,species,accepted,26,
 Syzygium confertum,species,accepted,34,
 Syzygium conglobatum,species,accepted,27,
 Syzygium conicum,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
 Syzygium cornuflorum,species,accepted,29,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium creaghii,species,accepted,27,
-Syzygium crypteronioides,species,accepted,28,Description says 'Fruits unknown': no values for those organs copied down.
+Syzygium crypteronioides,species,accepted,29,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium cuneiforme,species,accepted,31,
-Syzygium curtisii,species,accepted,34,
+Syzygium curtisii,species,accepted,36,
 Syzygium dasyphyllum,species,accepted,29,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium durifolium,species,accepted,26,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium elliptilimbum,species,accepted,34,
+Syzygium elliptilimbum,species,accepted,35,
 Syzygium elopurae,species,accepted,31,
 Syzygium erythranthum,species,accepted,27,
-Syzygium eugeniforme,species,accepted,13,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium faciflorum,species,accepted,25,
+Syzygium eugeniforme,species,accepted,14,Description says 'Fruits unknown': no values for those organs copied down.
+Syzygium faciflorum,species,accepted,26,
 Syzygium fastigiatum,species,accepted,37,
 Syzygium filiforme,species,accepted,38,
 Syzygium filiforme subsp. filiforme,subspecies,accepted,0,"Subspecies not recorded from Sabah or Sarawak (Thailand to Java; Brunei only in Borneo): not scored, nothing inherited."
 Syzygium filiforme subsp. paraiense,subspecies,accepted,38,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium flagrimonte,species,accepted,21,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium formosum,species,accepted,32,
+Syzygium formosum,species,accepted,33,
 Syzygium fossiramulosum,species,accepted,18,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
 Syzygium fulvotomentosum,species,accepted,23,
 Syzygium fusticuliferum,species,accepted,26,
@@ -94,14 +94,14 @@ Syzygium grande,species,accepted,37,
 Syzygium griffithii,species,accepted,33,
 Syzygium havilandii,species,accepted,30,
 Syzygium hirtum,species,accepted,31,
-Syzygium hoseanum,species,accepted,34,
-Syzygium houttuynii,species,accepted,31,
+Syzygium hoseanum,species,accepted,35,
+Syzygium houttuynii,species,accepted,32,
 Syzygium houttuyniifolium,species,accepted,26,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium hypsipetes,species,accepted,24,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium idrisii,species,accepted,35,
-Syzygium iliasii,species,accepted,31,Description says 'Fruits unknown': no values for those organs copied down.
+Syzygium iliasii,species,accepted,32,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium imperiale,species,accepted,27,
-Syzygium incarnatum,species,accepted,37,
+Syzygium incarnatum,species,accepted,38,
 Syzygium inophyllum,species,accepted,35,
 Syzygium jaherii,species,accepted,21,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium jambos,species,accepted,35,
@@ -126,7 +126,7 @@ Syzygium leucoxylon,species,accepted,32,
 Syzygium longiflorum,species,accepted,34,
 Syzygium lunduense,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium macromyrtus,species,accepted,27,
-Syzygium maingayi,species,accepted,33,
+Syzygium maingayi,species,accepted,34,
 Syzygium malaccense,species,accepted,39,"Only known in cultivation in Sabah and Sarawak: scored, rows noted, no regional scope. Cultivated, not native: 'In Borneo commonly planted in village orchards' (pp. 124, 241)."
 Syzygium medium,species,accepted,27,
 Syzygium monticolum,species,accepted,32,
@@ -136,12 +136,12 @@ Syzygium multibracteolatum,species,accepted,32,
 Syzygium myrtifolium,species,accepted,26,
 Syzygium myrtilloides,species,accepted,27,
 Syzygium myrtillus,species,accepted,22,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
-Syzygium napiforme,species,accepted,37,
+Syzygium napiforme,species,accepted,38,
 Syzygium neriifolium,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium nervosum,species,accepted,32,
-Syzygium nigricans,species,accepted,37,
-Syzygium nigricans subsp. nigricans,subspecies,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium nigricans subsp. phaeophyllum,subspecies,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium nigricans,species,accepted,38,
+Syzygium nigricans subsp. nigricans,subspecies,accepted,38,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium nigricans subsp. phaeophyllum,subspecies,accepted,38,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium nigropunctatum,species,accepted,24,
 Syzygium nummularium,species,accepted,18,
 Syzygium oblanceolatum,species,accepted,31,
@@ -151,11 +151,11 @@ Syzygium oblatum,species,accepted,34,
 Syzygium odoardoi,species,accepted,20,
 Syzygium oligomyrum,species,accepted,31,
 Syzygium ovale,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
-Syzygium pachyphyllum,species,accepted,35,
+Syzygium pachyphyllum,species,accepted,36,
 Syzygium pachysepalum,species,accepted,33,
 Syzygium palawanense,species,accepted,34,
 Syzygium pallidilimbum,species,not confirmed in Sabah and Sarawak,0,Name recorded from Borneo by Merrill & Perry (1939) but not confirmed from Sabah and Sarawak (pp. 306--308); not scored.
-Syzygium paludosum,species,accepted,29,Description says 'Fruits unknown': no values for those organs copied down.
+Syzygium paludosum,species,accepted,30,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium panzeri,species,accepted,23,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium papillosum,species,not confirmed in Sabah and Sarawak,0,Name recorded from Borneo by Merrill & Perry (1939) but not confirmed from Sabah and Sarawak (pp. 306--308); not scored.
 Syzygium paradoxum,species,accepted,30,
@@ -215,25 +215,25 @@ Syzygium syzygioides,species,accepted,35,
 Syzygium tawahense,species,accepted,35,
 Syzygium taytayense,species,accepted,34,
 Syzygium tenellum,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
-Syzygium tenuicaudatum,species,accepted,33,
+Syzygium tenuicaudatum,species,accepted,34,
 Syzygium tenuilimbum,species,accepted,31,
 Syzygium tessellatum,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
-Syzygium treubii,species,accepted,31,
+Syzygium treubii,species,accepted,32,
 Syzygium tubiflorum,species,accepted,24,
 Syzygium ultramaficum,species,accepted,27,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium urceolatum,species,accepted,36,
 Syzygium urceolatum subsp. kuchingense,subspecies,accepted,36,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium urceolatum subsp. palembanicum,subspecies,accepted,36,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium urceolatum subsp. urceolatum,subspecies,accepted,36,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium valdecoriaceum,species,accepted,38,
+Syzygium valdecoriaceum,species,accepted,39,
 Syzygium valdevenosum,species,accepted,30,
 Syzygium valentissimum,species,accepted,26,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium velutinum,species,accepted,30,
 Syzygium villamilii,species,accepted,27,
 Syzygium villiferum,species,accepted,26,
-Syzygium viridifolium,species,accepted,33,
+Syzygium viridifolium,species,accepted,34,
 Syzygium zeylanicum,species,accepted,31,
-Tristaniopsis anomala,species,accepted,39,
+Tristaniopsis anomala,species,accepted,40,
 Tristaniopsis beccarii,species,accepted,45,
 Tristaniopsis bilocularis,species,accepted,48,
 Tristaniopsis elliptica,species,accepted,43,
@@ -243,17 +243,17 @@ Tristaniopsis kinabaluensis subsp. silamensis,subspecies,accepted,33,Infraspecif
 Tristaniopsis merguensis,species,accepted,42,
 Tristaniopsis merguensis subsp. merguensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis merguensis subsp. tavaiensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis microcarpa,species,accepted,40,
-Tristaniopsis microcarpa subsp. corymbosa,subspecies,accepted,40,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis microcarpa subsp. microcarpa,subspecies,accepted,40,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Tristaniopsis microcarpa,species,accepted,41,
+Tristaniopsis microcarpa subsp. corymbosa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Tristaniopsis microcarpa subsp. microcarpa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis obovata,species,accepted,47,
 Tristaniopsis pentandra,species,accepted,41,
 Tristaniopsis rubiginosa,species,accepted,33,
 Tristaniopsis whiteana,species,accepted,44,
 Tristaniopsis whiteana subsp. monostemon,subspecies,accepted,44,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis whiteana subsp. whiteana,subspecies,accepted,48,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
-Uromyrtus sarawakensis,species,accepted,37,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Whiteodendron moultonianum,species,accepted,37,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Uromyrtus sarawakensis,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Whiteodendron moultonianum,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Xanthomyrtus flavida,species,accepted,44,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Xanthomyrtus flavida subsp. flavida,subspecies,accepted,53,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
 Xanthomyrtus flavida subsp. moultonii,subspecies,accepted,52,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."

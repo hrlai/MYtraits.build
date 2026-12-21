@@ -69,7 +69,6 @@ leaves,glands,4,Atuna,with a pair of glands on midrib at or near base of lower s
 carpel,count,3,Atuna,carpel bilocular with 1 ovule in each loculus,157
 carpel,description,3,Chrysobalanaceae,carpel unilocular with two ovules or bilocular with one ovule in each locule,155
 flowers,description,3,Chrysobalanaceae,markedly perigynous,155
-leaf base,description,3,Atuna racemosa,subcordate or subcuneate at base,160
 leaf blade,indumentum,3,Atuna racemosa,sometimes sparsely strigose beneath on lower portion when young,160
 stamens,colour,3,Chrysobalanaceae,all fertile or some without anthers and then often reduced to small staminodes,155
 bark,colour,2,Atuna cordata,mottled white,158
@@ -107,6 +106,7 @@ inflorescences,size,1,Parinari oblongifolia,7--12 cm broad,178
 inner bark,description,1,Maranthes corymbosa,thin,168
 lateral veins,indumentum,1,Atuna cordata,prominulous and glabrous beneath,158
 leaf acumen,count,1,Maranthes corymbosa,the acumen 8--20 (--30) mm long,168
+leaf base,description,1,Parastemon grandifructus,slightly canaliculate,171
 leaf blade,venation,1,Kostermanthus heteropetalus,minutely papillose on venation of both surfaces giving a bead-like appearance,163
 leaves,persistence,1,Maranthes,with dense caducous cobweb-like indumentum when young,167
 leaves,venation,1,Atuna,often with minute papillae on venation giving beaded appearance,157

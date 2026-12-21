@@ -36,6 +36,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological and phenological traits of the Sapindaceae of Sabah and
     Sarawak (21 genera, 60 species, 19 infraspecific taxa), extracted from the
@@ -163,6 +164,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Flower or petal colour (entity_measured petals) as stated in the Flowers or petals clause.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_diameter
     unit_in: unit
     trait_name: flower_diameter
@@ -1027,6 +1038,60 @@ substitutions:
   - trait_name: seed_shape
     find: 'subglobose ellipsoid'
     replace: 'globoid ellipsoid'
+  - trait_name: leaf_margin
+    find: 'subentire'
+    replace: 'entire'
+  - trait_name: fruit_type
+    find: 'subdrupaceous'
+    replace: 'drupe'
+  - trait_name: bark_texture
+    find: 'papery flakes'
+    replace: 'papery flaky'
+  - trait_name: leaf_arrangement
+    find: 'spiral subdecussate'
+    replace: 'spiral decussate'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white reddish'
+    replace: 'cream white red'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy yellow green pink'
+    replace: 'white cream yellow green pink'
+  - trait_name: leaf_base_shape
+    find: 'obtuse subcordate'
+    replace: 'obtuse cordate'
+  - trait_name: flower_colour_detailed
+    find: 'creamy yellow pink red'
+    replace: 'cream yellow pink red'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric subcordate acute'
+    replace: 'oblique cordate acute'
+  - trait_name: seed_shape
+    find: 'subglobose subellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: flower_colour_detailed
+    find: 'pink whitish'
+    replace: 'pink white'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate asymmetric'
+    replace: 'rounded cordate oblique'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric acute rounded subcordate'
+    replace: 'oblique acute rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate'
+    replace: 'cordate'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: flower_colour_detailed
+    find: 'green whitish yellow brown'
+    replace: 'green white yellow brown'
+  - trait_name: seed_shape
+    find: 'subellipsoid'
+    replace: 'ellipsoid'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric acute rounded attenuate subcordate'
+    replace: 'oblique acute rounded attenuate cordate'
 taxonomic_updates:
   - find: Dimocarpus longan subsp. longan var. longan
     replace: Dimocarpus longan subsp. longan

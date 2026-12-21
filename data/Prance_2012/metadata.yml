@@ -44,6 +44,7 @@ dataset:
   trait_name: trait
   value: value
   source_id: source_id
+  measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Chrysobalanaceae of Peninsular Malaysia (6
     genera, 14 species and 5 subspecies: Atuna 4, Kostermanthus 2, Licania 1,
@@ -191,6 +192,16 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: 'Petal colour (''petals white'', ''petals blue or white''); tinges and markings not scored; filament and style colours unmapped.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour, scored from the same colour words as
+      flower_colour (every word, in text order; cream as cream).
   - var_in: flower_fertile_stamens_count
     unit_in: unit
     trait_name: flower_fertile_stamens_count
@@ -382,7 +393,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Leaf base (''base rounded to subcordate''); subcordate and subcuneate have no level and are not scored; ''round'' scored as rounded.'
+    methods: 'Leaf base (''base rounded to subcordate''); subcordate and subcuneate scored as cordate and cuneate (#270); ''round'' scored as rounded.'
   - var_in: leaf_compoundness
     unit_in: .na
     trait_name: leaf_compoundness
@@ -508,6 +519,9 @@ substitutions:
     find: 'brown greyish'
     replace: 'brown grey'
   - trait_name: bark_colour
+    find: 'greenish brown greyish'
+    replace: 'green brown grey'
+  - trait_name: bark_colour
     find: 'grey light_brown'
     replace: 'grey brown_light'
   - trait_name: bark_colour
@@ -543,6 +557,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'white purple'
     replace: 'white_cream blue_purple'
+  - trait_name: flower_colour_detailed
+    find: 'white bluish'
+    replace: 'white blue'
   - trait_name: flower_perianth_symmetry
     find: 'actinomorphic'
     replace: 'actinomorphic_general'
@@ -570,6 +587,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'racemose paniculate cymose'
     replace: 'raceme panicle cyme'
+  - trait_name: inflorescence_type
+    find: 'subterminal raceme panicle'
+    replace: 'terminal raceme panicle'
   - trait_name: leaf_apex_shape
     find: 'acuminate acumen'
     replace: 'acuminate'
@@ -582,6 +602,21 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'round'
     replace: 'rounded'
+  - trait_name: leaf_base_shape
+    find: 'round subcuneate'
+    replace: 'rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate subcuneate'
+    replace: 'rounded cordate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded subcuneate'
+    replace: 'cordate rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subcuneate'
+    replace: 'cuneate'
   - trait_name: leaf_shape
     find: 'broadly_elliptic'
     replace: 'widely_elliptical'
@@ -606,6 +641,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'elliptic round'
     replace: 'elliptical orbicular'
+  - trait_name: leaf_shape
+    find: 'elliptic subovate'
+    replace: 'elliptical ovate'
   - trait_name: leaf_shape
     find: 'narrowly_elliptic'
     replace: 'narrowly_elliptical'

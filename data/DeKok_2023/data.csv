@@ -43,6 +43,7 @@ Diospyros adenophora,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,F
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.22",23,22,,DeKok_2023,black,inferred_from_species
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured,smooth fissured,smooth furrowed,mode,,"Description, p.22",23,22,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,pinkish,pinkish,pink,mode,,"Description, p.22",23,22,,DeKok_2023,pinkish,inferred_from_species
+Diospyros adenophora,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,pinkish,pinkish,pink,mode,,"Description, p.22",23,22,,DeKok_2023,pinkish,inferred_from_species
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.22",23,22,,DeKok_2023,salver-form,inferred_from_species
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,,fruit_colour,x,blue,blue,blue,mode,,"Description, p.22",23,22,,DeKok_2023,blue,inferred_from_species
 Diospyros adenophora,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ellipsoid,globose ellipsoid,globoid ellipsoid,mode,,"Description, p.22",23,22,,DeKok_2023,globose ellipsoid,inferred_from_species
@@ -105,6 +106,7 @@ Diospyros andamanica,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,F
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,bark_colour,x,greyish-black,greyish black,grey black,mode,,"Description, p.24",25,24,,DeKok_2023,greyish black,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.24",25,24,,DeKok_2023,smooth,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.24",25,24,,DeKok_2023,white,inferred_from_species
+Diospyros andamanica,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.24",25,24,,DeKok_2023,white,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.24",25,24,,DeKok_2023,urceolate,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.24",25,24,,DeKok_2023,salver-form,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from March to August and fruit from July to August.,flower from March to August and,nnyyyyyynnnn,mode,,"Ecology, p.24",25,24,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnyyyyyynnnn,inferred_from_species
@@ -115,7 +117,7 @@ Diospyros andamanica,species,species,,,Peninsular Malaysia,,,fruiting_time,x,Col
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,female inflorescence,inflorescence_type,x,Female inflorescences axillary on young twigs,axillary,axillary,mode,,"Description, p.24",25,24,,DeKok_2023,axillary,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences axillary on young twigs,axillary,axillary,mode,,"Description, p.24",25,24,,DeKok_2023,axillary,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.24",25,24,,DeKok_2023,acute acuminate,inferred_from_species
-Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded,rounded,mode,,"Description, p.24",25,24,,DeKok_2023,rounded,inferred_from_species
+Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded subcordate,rounded cordate,mode,,"Description, p.24",25,24,,DeKok_2023,rounded subcordate,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,chartaceous,chartaceous,chartaceous,mode,,"Description, p.24",25,24,,DeKok_2023,chartaceous,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.24",25,24,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros andamanica,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.24",25,24,,DeKok_2023,elliptic lanceolate,inferred_from_species
@@ -168,10 +170,11 @@ Diospyros apiculata,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,bark_colour,x,grey to black,grey black,grey black,mode,,"Description, p.25",26,25,,DeKok_2023,grey black,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured or cracked,smooth fissured,smooth furrowed,mode,,"Description, p.25",26,25,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.25",26,25,,DeKok_2023,white,inferred_from_species
+Diospyros apiculata,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.25",26,25,,DeKok_2023,white,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-shaped,salver-shaped,salverform,mode,,"Description, p.25",26,25,,DeKok_2023,salver-shaped,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences axillary on young twigs,axillary,axillary,mode,,"Description, p.25",26,25,,DeKok_2023,axillary,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.25",26,25,,DeKok_2023,acute acuminate,inferred_from_species
-Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,rounded to cuneate,rounded cuneate,rounded cuneate,mode,,"Description, p.25",26,25,,DeKok_2023,rounded cuneate,inferred_from_species
+Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate | rounded to cuneate,subcordate rounded cuneate,cordate rounded cuneate,mode,,"Description, p.25",26,25,,DeKok_2023,subcordate rounded cuneate,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,membranous,membranous,membranous,mode,,"Description, p.25",26,25,,DeKok_2023,membranous,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous,not glaucous,not_glaucous,mode,,"Description, p.25",26,25,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros apiculata,species,species,,,Peninsular Malaysia,,,leaf_shape,x,ovate | elliptic to lanceolate,ovate elliptic lanceolate,ovate elliptical lanceolate,mode,,"Description, p.25",26,25,,DeKok_2023,ovate elliptic lanceolate,inferred_from_species
@@ -230,6 +233,7 @@ Diospyros areolata,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fru
 Diospyros areolata,species,species,,,Peninsular Malaysia,,,bark_colour,x,blackish grey or brown,blackish grey brown,black grey brown,mode,,"Description, p.27",28,27,,DeKok_2023,blackish grey brown,inferred_from_species
 Diospyros areolata,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.27",28,27,,DeKok_2023,smooth,inferred_from_species
 Diospyros areolata,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.27",28,27,,DeKok_2023,white,inferred_from_species
+Diospyros areolata,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.27",28,27,,DeKok_2023,white,inferred_from_species
 Diospyros areolata,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.27",28,27,,DeKok_2023,urceolate,inferred_from_species
 Diospyros areolata,species,species,,,Peninsular Malaysia,,,fruit_colour,x,yellow,yellow,yellow,mode,,"Description, p.27",28,27,,DeKok_2023,yellow,inferred_from_species
 Diospyros areolata,species,species,,,Peninsular Malaysia,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.27",28,27,,DeKok_2023,ellipsoid,inferred_from_species
@@ -290,12 +294,13 @@ Diospyros argentea,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fru
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,bark_colour,x,black to brown,black brown,black brown,mode,,"Description, p.28",29,28,,DeKok_2023,black brown,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,bark_texture,x,fissured to cracked,fissured,furrowed,mode,,"Description, p.28",29,28,,DeKok_2023,fissured,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white to creamy white,white creamy,white_cream,mode,,"Description, p.28",29,28,,DeKok_2023,white creamy,inferred_from_species
+Diospyros argentea,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white to creamy white,white creamy,white cream,mode,,"Description, p.28",29,28,,DeKok_2023,white creamy,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,fruit_colour,x,yellow,yellow,yellow,mode,,"Description, p.28",29,28,,DeKok_2023,yellow,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,fruit_shape,x,slightly ellipsoid to globose,ellipsoid globose,ellipsoid globoid,mode,,"Description, p.28",29,28,,DeKok_2023,ellipsoid globose,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,grooved,grooved,grooved,mode,,"Description, p.28",29,28,,DeKok_2023,grooved,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,female inflorescence,inflorescence_type,x,Female inflorescences axillary on young wood,axillary,axillary,mode,,"Description, p.28",29,28,,DeKok_2023,axillary,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate to slightly apiculate,acuminate apiculate,acuminate apiculate,mode,,"Description, p.28",29,28,,DeKok_2023,acuminate apiculate,inferred_from_species
-Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,rounded to broad cuneate,rounded cuneate,rounded cuneate,mode,,"Description, p.28",29,28,,DeKok_2023,rounded cuneate,inferred_from_species
+Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate | rounded to broad cuneate,subcordate rounded cuneate,cordate rounded cuneate,mode,,"Description, p.28",29,28,,DeKok_2023,subcordate rounded cuneate,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,coriaceous,coriaceous,coriaceous,mode,,"Description, p.28",29,28,,DeKok_2023,coriaceous,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.28",29,28,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros argentea,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.28",29,28,,DeKok_2023,elliptic lanceolate,inferred_from_species
@@ -411,6 +416,7 @@ Diospyros bibracteata,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.31",32,31,,DeKok_2023,black,inferred_from_species
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.31",32,31,,DeKok_2023,smooth,inferred_from_species
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,green,green,green,mode,,"Description, p.31",32,31,,DeKok_2023,green,inferred_from_species
+Diospyros bibracteata,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,green,green,green,mode,,"Description, p.31",32,31,,DeKok_2023,green,inferred_from_species
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,,fruit_colour,x,black,black,black,mode,,"Description, p.31",32,31,,DeKok_2023,black,inferred_from_species
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.31",32,31,,DeKok_2023,globose,inferred_from_species
 Diospyros bibracteata,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.31",32,31,,DeKok_2023,smooth,inferred_from_species
@@ -461,6 +467,7 @@ Diospyros blumutensis,species,species,genus,,Peninsular Malaysia,,male flower,fl
 Diospyros blumutensis,species,species,genus,,Peninsular Malaysia,,female flower,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,superior,inferred_from_genus
 Diospyros blumutensis,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros blumutensis,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellowish green,yellow green,yellow_orange green,mode,,"Description, p.33",34,33,,DeKok_2023,yellow green,inferred_from_species
+Diospyros blumutensis,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellowish green,yellow green,yellow green,mode,,"Description, p.33",34,33,,DeKok_2023,yellow green,inferred_from_species
 Diospyros blumutensis,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.33",34,33,,DeKok_2023,salver-form,inferred_from_species
 Diospyros blumutensis,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences in leaf axils,axillary,axillary,mode,,"Description, p.33",34,33,,DeKok_2023,axillary,inferred_from_species
 Diospyros blumutensis,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.33",34,33,,DeKok_2023,acuminate,inferred_from_species
@@ -621,6 +628,7 @@ Diospyros buxifolia,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,,bark_colour,x,greyish black,greyish black,grey black,mode,,"Description, p.37",38,37,,DeKok_2023,greyish black,inferred_from_species
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to slightly fissured,smooth fissured,smooth furrowed,mode,,"Description, p.37",38,37,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,greenish,green,green,mode,,"Description, p.37",38,37,,DeKok_2023,green,inferred_from_species
+Diospyros buxifolia,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,greenish,green,green,mode,,"Description, p.37",38,37,,DeKok_2023,green,inferred_from_species
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower between January and June and in fruit from July to November.,flower between January and June and in,yyyyyynnnnnn,mode,,"Ecology, p.37",38,37,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,yyyyyynnnnnn,inferred_from_species
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,,fruit_colour,x,purple,purple,purple,mode,,"Description, p.37",38,37,,DeKok_2023,purple,inferred_from_species
 Diospyros buxifolia,species,species,,,Peninsular Malaysia,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.37",38,37,,DeKok_2023,ellipsoid,inferred_from_species
@@ -690,6 +698,7 @@ Diospyros cauliflora,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,F
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,,bark_colour,x,blackish-grey,blackish grey,black grey,mode,,"Description, p.38",39,38,,DeKok_2023,blackish grey,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,,bark_texture,x,fissured to cracked,fissured,furrowed,mode,,"Description, p.38",39,38,,DeKok_2023,fissured,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.38",39,38,,DeKok_2023,white,inferred_from_species
+Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.38",39,38,,DeKok_2023,white,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.38",39,38,,DeKok_2023,urceolate,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.38",39,38,,DeKok_2023,acuminate,inferred_from_species
 Diospyros cauliflora,species,species,,rarely,Peninsular Malaysia,,,leaf_base_shape,x,rarely rounded,rounded,rounded,mode,,"Description, p.38",39,38,,DeKok_2023,rounded,inferred_from_species
@@ -722,6 +731,7 @@ Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower corolla 
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower corolla lobe,flower_corolla_lobe_length,x,0.6--1 mm,0.6,0.6,minimum,mm,"Description, p.38",39,38,Dimension 1 of '0.6--1 × 0.5--1.3 mm' interpreted as length. DeKok_2023 question 4,DeKok_2023,0.6,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,male flower corolla lobe,flower_corolla_lobe_length,x,0.6--1 mm,1,1,maximum,mm,"Description, p.38",39,38,Dimension 1 of '0.6--1 × 0.5--1.3 mm' interpreted as length. DeKok_2023 question 4,DeKok_2023,1,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,white to pale yellow,white yellow,white_cream yellow_orange,mode,,"Description, p.39",40,39,,DeKok_2023,white yellow,inferred_from_species
+Diospyros cauliflora,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,white to pale yellow,white yellow,white yellow,mode,,"Description, p.39",40,39,,DeKok_2023,white yellow,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.39",40,39,,DeKok_2023,urceolate,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from March to July and fruit from May to October.,flower from March to July and,nnyyyyynnnnn,mode,,"Ecology, p.39",40,39,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnyyyyynnnnn,inferred_from_species
 Diospyros cauliflora,species,species,,,Peninsular Malaysia,,,fruit_colour,x,black or dark blue,black blue,black blue,mode,,"Description, p.39",40,39,,DeKok_2023,black blue,inferred_from_species
@@ -759,6 +769,7 @@ Diospyros clavigera,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.40",41,40,,DeKok_2023,black,inferred_from_species
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured,smooth fissured,smooth furrowed,mode,,"Description, p.40",41,40,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white or greenish white,white,white_cream,mode,,"Description, p.40",41,40,,DeKok_2023,white,inferred_from_species
+Diospyros clavigera,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white or greenish white,white,white,mode,,"Description, p.40",41,40,,DeKok_2023,white,inferred_from_species
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.40",41,40,,DeKok_2023,salver-form,inferred_from_species
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from April and May and fruit from May to September.,flower from April and May and,nnnyynnnnnnn,mode,,"Ecology, p.40",41,40,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnnyynnnnnnn,inferred_from_species
 Diospyros clavigera,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.40",41,40,,DeKok_2023,globose,inferred_from_species
@@ -916,7 +927,7 @@ Diospyros daemona,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Frui
 Diospyros daemona,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.44",45,44,,DeKok_2023,salver-form,inferred_from_species
 Diospyros daemona,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.44",45,44,,DeKok_2023,smooth,inferred_from_species
 Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to shortly acuminate,acute acuminate,acute acuminate,mode,,"Description, p.44",45,44,,DeKok_2023,acute acuminate,inferred_from_species
-Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,rounded to cuneate,rounded cuneate,rounded cuneate,mode,,"Description, p.44",45,44,,DeKok_2023,rounded cuneate,inferred_from_species
+Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate | rounded to cuneate,subcordate rounded cuneate,cordate rounded cuneate,mode,,"Description, p.44",45,44,,DeKok_2023,subcordate rounded cuneate,inferred_from_species
 Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,membranous to chartaceous,membranous chartaceous,membranous chartaceous,mode,,"Description, p.44",45,44,,DeKok_2023,membranous chartaceous,inferred_from_species
 Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.44",45,44,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros daemona,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.44",45,44,,DeKok_2023,elliptic lanceolate,inferred_from_species
@@ -964,11 +975,12 @@ Diospyros dictyoneura,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,bark_colour,x,black to brown,black brown,black brown,mode,,"Description, p.45",46,45,,DeKok_2023,black brown,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.45",46,45,,DeKok_2023,smooth,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellowish white,white,white_cream,mode,,"Description, p.45",46,45,,DeKok_2023,white,inferred_from_species
+Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellowish white,white,white,mode,,"Description, p.45",46,45,,DeKok_2023,white,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.45",46,45,,DeKok_2023,salver-form,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ellipsoid,globose ellipsoid,globoid ellipsoid,mode,,"Description, p.45",46,45,,DeKok_2023,globose ellipsoid,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.45",46,45,,DeKok_2023,smooth,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.45",46,45,,DeKok_2023,acute acuminate,inferred_from_species
-Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate to cuneate,cuneate,cuneate,mode,,"Description, p.45",46,45,,DeKok_2023,cuneate,inferred_from_species
+Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate to cuneate,subcordate cuneate,cordate cuneate,mode,,"Description, p.45",46,45,,DeKok_2023,subcordate cuneate,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,membranous to chartaceous,membranous chartaceous,membranous chartaceous,mode,,"Description, p.45",46,45,,DeKok_2023,membranous chartaceous,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.45",46,45,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros dictyoneura,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.45",46,45,,DeKok_2023,elliptic lanceolate,inferred_from_species
@@ -1012,7 +1024,7 @@ Diospyros diepenhorstii,species,species,genus,,Peninsular Malaysia,,,fruit_type,
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,bark_colour,x,grey to black,grey black,grey black,mode,,"Description, p.46",47,46,,DeKok_2023,grey black,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.46",47,46,,DeKok_2023,smooth,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex obtuse | acute to acuminate,obtuse acute acuminate,obtuse acute acuminate,mode,,"Description, p.46",47,46,,DeKok_2023,obtuse acute acuminate,inferred_from_species
-Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded,rounded,mode,,"Description, p.46",47,46,,DeKok_2023,rounded,inferred_from_species
+Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded subcordate,rounded cordate,mode,,"Description, p.46",47,46,,DeKok_2023,rounded subcordate,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,chartaceous to coriaceous,chartaceous coriaceous,chartaceous coriaceous,mode,,"Description, p.46",47,46,,DeKok_2023,chartaceous coriaceous,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.46",47,46,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_shape,x,obovate to elliptic,obovate elliptic,obovate elliptical,mode,,"Description, p.46",47,46,,DeKok_2023,obovate elliptic,inferred_from_species
@@ -1029,6 +1041,7 @@ Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_length,x,12
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_width,x,4--14 cm,4,4,minimum,cm,"Description, p.46",47,46,Dimension 2 of '12.5--50 × 4--14 cm' interpreted as width.,DeKok_2023,4,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,leaf_width,x,4--14 cm,14,14,maximum,cm,"Description, p.46",47,46,Dimension 2 of '12.5--50 × 4--14 cm' interpreted as width.,DeKok_2023,14,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white | creamy yellow to brownish,white creamy yellow brown,white_cream yellow_orange red_brown,mode,,"Description, p.47",48,47,,DeKok_2023,white creamy yellow brown,inferred_from_species
+Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white | creamy yellow to brownish,white creamy yellow brown,white cream yellow brown,mode,,"Description, p.47",48,47,,DeKok_2023,white creamy yellow brown,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.47",48,47,,DeKok_2023,urceolate,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.47",48,47,,DeKok_2023,urceolate,inferred_from_species
 Diospyros diepenhorstii,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from February to April and fruit from May to July.,flower from February to April and,nyyynnnnnnnn,mode,,"Ecology, p.47",48,47,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyynnnnnnnn,inferred_from_species
@@ -1076,13 +1089,14 @@ Diospyros ellipsoidea,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.48",49,48,,DeKok_2023,black,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to cracked or fissured,smooth fissured,smooth furrowed,mode,,"Description, p.48",49,48,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.48",49,48,,DeKok_2023,yellow,inferred_from_species
+Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.48",49,48,,DeKok_2023,yellow,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.48",49,48,,DeKok_2023,salver-form,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,fruit_colour,x,red,red,red,mode,,"Description, p.48",49,48,,DeKok_2023,red,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.48",49,48,,DeKok_2023,ellipsoid,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.48",49,48,,DeKok_2023,smooth,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,fruiting_time,x,Collected in fruit from February to September.,fruit from February to September,nyyyyyyyynnn,mode,,"Ecology, p.48",49,48,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyyyyyyynnn,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.48",49,48,,DeKok_2023,acuminate,inferred_from_species
-Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded,rounded,mode,,"Description, p.48",49,48,,DeKok_2023,rounded,inferred_from_species
+Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded subcordate,rounded cordate,mode,,"Description, p.48",49,48,,DeKok_2023,rounded subcordate,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,thinly coriaceous,coriaceous,coriaceous,mode,,"Description, p.48",49,48,,DeKok_2023,coriaceous,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.48",49,48,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros ellipsoidea,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lanceolate,lanceolate,lanceolate,mode,,"Description, p.48",49,48,,DeKok_2023,lanceolate,inferred_from_species
@@ -1200,7 +1214,9 @@ Diospyros frutescens,species,species,,,Peninsular Malaysia,,leaf bud,bud_length,
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,,petiole_length,x,5--20 mm long,5,5,minimum,mm,"Description, p.52",53,52,,DeKok_2023,5,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,,petiole_length,x,5--20 mm long,20,20,maximum,mm,"Description, p.52",53,52,,DeKok_2023,20,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.53",54,53,,DeKok_2023,white,inferred_from_species
+Diospyros frutescens,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.53",54,53,,DeKok_2023,white,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.53",54,53,,DeKok_2023,white,inferred_from_species
+Diospyros frutescens,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.53",54,53,,DeKok_2023,white,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.53",54,53,,DeKok_2023,urceolate,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from March to July; fruiting from May to September.,flower from March to July,nnyyyyynnnnn,mode,,"Ecology, p.53",54,53,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnyyyyynnnnn,inferred_from_species
 Diospyros frutescens,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ellipsoid,globose ellipsoid,globoid ellipsoid,mode,,"Description, p.53",54,53,,DeKok_2023,globose ellipsoid,inferred_from_species
@@ -1651,6 +1667,7 @@ Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower,flower_p
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower calyx lobe,flower_sepal_length,x,3.4--6 mm,3.4,3.4,minimum,mm,"Description, p.66",67,66,Dimension 1 of '3.4--6 × 1.2--1.6 mm' interpreted as length.,DeKok_2023,3.4,inferred_from_species
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower calyx lobe,flower_sepal_length,x,3.4--6 mm,6,6,maximum,mm,"Description, p.66",67,66,Dimension 1 of '3.4--6 × 1.2--1.6 mm' interpreted as length.,DeKok_2023,6,inferred_from_species
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,cream-coloured to yellow,cream yellow,white_cream yellow_orange,mode,,"Description, p.67",68,67,,DeKok_2023,cream yellow,inferred_from_species
+Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,cream-coloured to yellow,cream yellow,cream yellow,mode,,"Description, p.67",68,67,,DeKok_2023,cream yellow,inferred_from_species
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.67",68,67,,DeKok_2023,urceolate,inferred_from_species
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ovoid,globose ovoid,globoid ovoid,mode,,"Description, p.67",68,67,,DeKok_2023,globose ovoid,inferred_from_species
 Diospyros latisepala,species,species,,,Peninsular Malaysia,,male flower corolla tube,flower_length,x,c. 5 mm long,5,5,mean,mm,"Description, p.67",68,67,,DeKok_2023,5,inferred_from_species
@@ -1690,6 +1707,7 @@ Diospyros longipilosa,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.68",69,68,,DeKok_2023,black,inferred_from_species
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.68",69,68,,DeKok_2023,smooth,inferred_from_species
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.68",69,68,,DeKok_2023,yellow,inferred_from_species
+Diospyros longipilosa,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.68",69,68,,DeKok_2023,yellow,inferred_from_species
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.68",69,68,,DeKok_2023,salver-form,inferred_from_species
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,,fruit_colour,x,red,red,red,mode,,"Description, p.68",69,68,,DeKok_2023,red,inferred_from_species
 Diospyros longipilosa,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ellipsoid,globose ellipsoid,globoid ellipsoid,mode,,"Description, p.68",69,68,,DeKok_2023,globose ellipsoid,inferred_from_species
@@ -1743,6 +1761,7 @@ Diospyros maingayi,species,species,genus,,Peninsular Malaysia,,female flower,flo
 Diospyros maingayi,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros maingayi,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to cracked,smooth,smooth,mode,,"Description, p.70",71,70,,DeKok_2023,smooth,inferred_from_species
 Diospyros maingayi,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.70",71,70,,DeKok_2023,yellow,inferred_from_species
+Diospyros maingayi,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.70",71,70,,DeKok_2023,yellow,inferred_from_species
 Diospyros maingayi,species,species,,,Peninsular Malaysia,,,fruit_colour,x,orange to yellow,orange yellow,orange yellow,mode,,"Description, p.70",71,70,,DeKok_2023,orange yellow,inferred_from_species
 Diospyros maingayi,species,species,,,Peninsular Malaysia,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.70",71,70,,DeKok_2023,ellipsoid,inferred_from_species
 Diospyros maingayi,species,species,,,Peninsular Malaysia,,,fruit_surface_hairs,x,very sparsely hairy,hairy,hairy,mode,,"Description, p.70",71,70,,DeKok_2023,hairy,inferred_from_species
@@ -1869,7 +1888,9 @@ Diospyros nutans,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,bark_colour,x,dark brown to black,dark_brown black,brown_dark black,mode,,"Description, p.73",74,73,,DeKok_2023,dark_brown black,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured,smooth fissured,smooth furrowed,mode,,"Description, p.73",74,73,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,pale yellow,yellow,yellow_orange,mode,,"Description, p.73",74,73,,DeKok_2023,yellow,inferred_from_species
+Diospyros nutans,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,pale yellow,yellow,yellow,mode,,"Description, p.73",74,73,,DeKok_2023,yellow,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,pale yellow to greenish,yellow green,yellow_orange green,mode,,"Description, p.73",74,73,,DeKok_2023,yellow green,inferred_from_species
+Diospyros nutans,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,pale yellow to greenish,yellow green,yellow green,mode,,"Description, p.73",74,73,,DeKok_2023,yellow green,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.73",74,73,,DeKok_2023,salver-form,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.73",74,73,,DeKok_2023,salver-form,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.73",74,73,,DeKok_2023,ellipsoid,inferred_from_species
@@ -1879,6 +1900,7 @@ Diospyros nutans,species,species,,,Peninsular Malaysia,,female inflorescence,inf
 Diospyros nutans,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences axillary in leaf axils on young twigs,axillary,axillary,mode,,"Description, p.73",74,73,,DeKok_2023,axillary,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.73",74,73,,DeKok_2023,acuminate,inferred_from_species
 Diospyros nutans,species,species,,rarely,Peninsular Malaysia,,,leaf_base_shape,x,rarely only rounded,rounded,rounded,mode,,"Description, p.73",74,73,,DeKok_2023,rounded,inferred_from_species
+Diospyros nutans,species,species,,usually,Peninsular Malaysia,,,leaf_base_shape,x,base subcordate,subcordate,cordate,mode,,"Description, p.73",74,73,,DeKok_2023,subcordate,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,coriaceous,coriaceous,coriaceous,mode,,"Description, p.73",74,73,,DeKok_2023,coriaceous,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous beneath,not glaucous,not_glaucous,mode,,"Description, p.73",74,73,,DeKok_2023,not glaucous,inferred_from_species
 Diospyros nutans,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.73",74,73,,DeKok_2023,elliptic lanceolate,inferred_from_species
@@ -1934,7 +1956,7 @@ Diospyros oblonga,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,female inflorescence,inflorescence_type,x,Female inflorescences in leaf axils on young twigs,axillary,axillary,mode,,"Description, p.76",77,76,,DeKok_2023,axillary,inferred_from_species
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences in leaf axils on young twigs,axillary,axillary,mode,,"Description, p.76",77,76,,DeKok_2023,axillary,inferred_from_species
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate or rounded,acute acuminate rounded,acute acuminate rounded,mode,,"Description, p.76",77,76,,DeKok_2023,acute acuminate rounded,inferred_from_species
-Diospyros oblonga,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate to attenuate or subcordate,cuneate attenuate,cuneate attenuate,mode,,"Description, p.76",77,76,,DeKok_2023,cuneate attenuate,inferred_from_species
+Diospyros oblonga,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate to attenuate or subcordate,cuneate attenuate subcordate,cuneate attenuate cordate,mode,,"Description, p.76",77,76,,DeKok_2023,cuneate attenuate subcordate,inferred_from_species
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,chartaceous to membranous,chartaceous membranous,chartaceous membranous,mode,,"Description, p.76",77,76,,DeKok_2023,chartaceous membranous,inferred_from_species
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.76",77,76,,DeKok_2023,elliptic lanceolate,inferred_from_species
 Diospyros oblonga,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,small to big trees,trees,tree,mode,,"Description, p.76",77,76,,DeKok_2023,trees,inferred_from_species
@@ -2059,6 +2081,7 @@ Diospyros pendula,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Frui
 Diospyros pendula,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.82",83,82,,DeKok_2023,black,inferred_from_species
 Diospyros pendula,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to finely fissured,smooth fissured,smooth furrowed,mode,,"Description, p.82",83,82,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros pendula,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.82",83,82,,DeKok_2023,white,inferred_from_species
+Diospyros pendula,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.82",83,82,,DeKok_2023,white,inferred_from_species
 Diospyros pendula,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.82",83,82,,DeKok_2023,salver-form,inferred_from_species
 Diospyros pendula,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.82",83,82,,DeKok_2023,salver-form,inferred_from_species
 Diospyros pendula,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from April to June and fruit from February to December,flower from April to June and,nnnyyynnnnnn,mode,,"Ecology, p.82",83,82,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnnyyynnnnnn,inferred_from_species
@@ -2127,10 +2150,12 @@ Diospyros peregrina,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.83",84,83,,DeKok_2023,black,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.83",84,83,,DeKok_2023,smooth,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.83",84,83,,DeKok_2023,white,inferred_from_species
+Diospyros peregrina,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.83",84,83,,DeKok_2023,white,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.83",84,83,,DeKok_2023,urceolate,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences in leaf axils of young twigs,axillary,axillary,mode,,"Description, p.83",84,83,,DeKok_2023,axillary,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex rounded to acuminate,rounded acuminate,rounded acuminate,mode,,"Description, p.83",84,83,,DeKok_2023,rounded acuminate,inferred_from_species
-Diospyros peregrina,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base pointed to rounded,rounded,rounded,mode,,"Description, p.83",84,83,,DeKok_2023,rounded,inferred_from_species
+Diospyros peregrina,species,species,,rarely,Peninsular Malaysia,,,leaf_base_shape,x,rarely subcordate,subcordate,cordate,mode,,"Description, p.83",84,83,,DeKok_2023,subcordate,inferred_from_species
+Diospyros peregrina,species,species,,usually,Peninsular Malaysia,,,leaf_base_shape,x,base pointed to rounded,rounded,rounded,mode,,"Description, p.83",84,83,,DeKok_2023,rounded,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,chartaceous to coriaceous,chartaceous coriaceous,chartaceous coriaceous,mode,,"Description, p.83",84,83,,DeKok_2023,chartaceous coriaceous,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic to oblanceolate,elliptic oblanceolate,elliptical oblanceolate,mode,,"Description, p.83",84,83,,DeKok_2023,elliptic oblanceolate,inferred_from_species
 Diospyros peregrina,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,small to big trees,trees,tree,mode,,"Description, p.83",84,83,,DeKok_2023,trees,inferred_from_species
@@ -2313,7 +2338,7 @@ Diospyros rigida,species,species,,,Peninsular Malaysia,,,fruit_colour,x,light ye
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.87",88,87,,DeKok_2023,globose,inferred_from_species
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.87",88,87,,DeKok_2023,smooth,inferred_from_species
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex obtuse to acuminate,obtuse acuminate,obtuse acuminate,mode,,"Description, p.87",88,87,,DeKok_2023,obtuse acuminate,inferred_from_species
-Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded,rounded,mode,,"Description, p.87",88,87,,DeKok_2023,rounded,inferred_from_species
+Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base rounded to subcordate,rounded subcordate,rounded cordate,mode,,"Description, p.87",88,87,,DeKok_2023,rounded subcordate,inferred_from_species
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,coriaceous,coriaceous,coriaceous,mode,,"Description, p.87",88,87,,DeKok_2023,coriaceous,inferred_from_species
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_hairs_adult_leaves,x,"lamina coriaceous, glabrous above, densely hairy beneath",hairy,hairy,mode,,"Description, p.87",88,87,,DeKok_2023,hairy,inferred_from_species
 Diospyros rigida,species,species,,,Peninsular Malaysia,,,leaf_shape,x,elliptic,elliptic,elliptical,mode,,"Description, p.87",88,87,,DeKok_2023,elliptic,inferred_from_species
@@ -2360,6 +2385,7 @@ Diospyros rufa,species,species,,,Peninsular Malaysia,,leaf bud,bud_length,x,5--9
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--1.7 cm long,1,1,minimum,cm,"Description, p.88",89,88,,DeKok_2023,1,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--1.7 cm long,1.7,1.7,maximum,cm,"Description, p.88",89,88,,DeKok_2023,1.7,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,red,red,red_brown,mode,,"Description, p.89",90,89,,DeKok_2023,red,inferred_from_species
+Diospyros rufa,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,red,red,red,mode,,"Description, p.89",90,89,,DeKok_2023,red,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.89",90,89,,DeKok_2023,salver-form,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.89",90,89,,DeKok_2023,salver-form,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from July to September and fruit from June to April.,flower from July to September and,nnnnnnyyynnn,mode,,"Ecology, p.89",90,89,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnnnnnyyynnn,inferred_from_species
@@ -2560,7 +2586,9 @@ Diospyros singaporensis,species,species,genus,,Peninsular Malaysia,,female flowe
 Diospyros singaporensis,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured,smooth fissured,smooth furrowed,mode,,"Description, p.93",94,93,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,cream-coloured,cream,white_cream,mode,,"Description, p.93",94,93,,DeKok_2023,cream,inferred_from_species
+Diospyros singaporensis,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,cream-coloured,cream,cream,mode,,"Description, p.93",94,93,,DeKok_2023,cream,inferred_from_species
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.93",94,93,,DeKok_2023,white,inferred_from_species
+Diospyros singaporensis,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.93",94,93,,DeKok_2023,white,inferred_from_species
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.93",94,93,,DeKok_2023,salver-form,inferred_from_species
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.93",94,93,,DeKok_2023,globose,inferred_from_species
 Diospyros singaporensis,species,species,,,Peninsular Malaysia,,male inflorescence,inflorescence_type,x,Male inflorescences in leaf axils on young twigs,axillary,axillary,mode,,"Description, p.93",94,93,,DeKok_2023,axillary,inferred_from_species
@@ -2635,10 +2663,12 @@ Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,plant_height,x,6
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,7--30 cm,7,7,minimum,cm,"Description, p.95",96,95,,DeKok_2023,7,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,7--30 cm,30,30,maximum,cm,"Description, p.95",96,95,,DeKok_2023,30,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.96",97,96,,DeKok_2023,white,inferred_from_species
+Diospyros styraciformis,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.96",97,96,,DeKok_2023,white,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.96",97,96,,DeKok_2023,salver-form,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower in April and fruit between March to May.,flower in April and,nnnynnnnnnnn,mode,,"Ecology, p.96",97,96,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnnynnnnnnnn,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,fruiting_time,x,Collected in flower in April and fruit between March to May.,fruit between March to May,nnyyynnnnnnn,mode,,"Ecology, p.96",97,96,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnyyynnnnnnn,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.96",97,96,,DeKok_2023,acute acuminate,inferred_from_species
+Diospyros styraciformis,species,species,,rarely,Peninsular Malaysia,,,leaf_base_shape,x,base attenuate to rarely subcordate,subcordate,cordate,mode,,"Description, p.96",97,96,,DeKok_2023,subcordate,inferred_from_species
 Diospyros styraciformis,species,species,,usually,Peninsular Malaysia,,,leaf_base_shape,x,base attenuate to rarely subcordate,attenuate,attenuate,mode,,"Description, p.96",97,96,,DeKok_2023,attenuate,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,thinly coriaceous,coriaceous,coriaceous,mode,,"Description, p.96",97,96,,DeKok_2023,coriaceous,inferred_from_species
 Diospyros styraciformis,species,species,,,Peninsular Malaysia,,,leaf_glaucousness,x,not glaucous,not glaucous,not_glaucous,mode,,"Description, p.96",97,96,,DeKok_2023,not glaucous,inferred_from_species
@@ -2678,6 +2708,7 @@ Diospyros subrhomboidea,species,species,genus,,Peninsular Malaysia,,female flowe
 Diospyros subrhomboidea,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to fissured,smooth fissured,smooth furrowed,mode,,"Description, p.97",98,97,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.97",98,97,,DeKok_2023,white,inferred_from_species
+Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.97",98,97,,DeKok_2023,white,inferred_from_species
 Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.97",98,97,,DeKok_2023,salver-form,inferred_from_species
 Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.97",98,97,,DeKok_2023,salver-form,inferred_from_species
 Diospyros subrhomboidea,species,species,,,Peninsular Malaysia,,,fruit_colour,x,white,white,white,mode,,"Description, p.97",98,97,,DeKok_2023,white,inferred_from_species
@@ -2750,6 +2781,7 @@ Diospyros sumatrana,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.99",100,99,,DeKok_2023,black,inferred_from_species
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.99",100,99,,DeKok_2023,smooth,inferred_from_species
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.99",100,99,,DeKok_2023,yellow,inferred_from_species
+Diospyros sumatrana,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.99",100,99,,DeKok_2023,yellow,inferred_from_species
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.99",100,99,,DeKok_2023,salver-form,inferred_from_species
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.99",100,99,,DeKok_2023,salver-form,inferred_from_species
 Diospyros sumatrana,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from February to October and fruit from April to December,flower from February to October and,nyyyyyyyyynn,mode,,"Ecology, p.99",100,99,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyyyyyyyynn,inferred_from_species
@@ -2898,6 +2930,7 @@ Diospyros toposia,species,species,,,Peninsular Malaysia,,,leaf_length,x,7--34 cm
 Diospyros toposia,species,species,,,Peninsular Malaysia,,,leaf_width,x,2.4--11 cm,2.4,2.4,minimum,cm,"Description, p.101",102,101,Dimension 2 of '7--34 × 2.4--11 cm' interpreted as width.,DeKok_2023,2.4,inferred_from_species
 Diospyros toposia,species,species,,,Peninsular Malaysia,,,leaf_width,x,2.4--11 cm,11,11,maximum,cm,"Description, p.101",102,101,Dimension 2 of '7--34 × 2.4--11 cm' interpreted as width.,DeKok_2023,11,inferred_from_species
 Diospyros toposia,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.102",103,102,,DeKok_2023,yellow,inferred_from_species
+Diospyros toposia,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.102",103,102,,DeKok_2023,yellow,inferred_from_species
 Diospyros toposia,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.102",103,102,,DeKok_2023,urceolate,inferred_from_species
 Diospyros toposia,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.102",103,102,,DeKok_2023,urceolate,inferred_from_species
 Diospyros toposia,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from June to August and fruit from July to December.,flower from June to August and,nnnnnyyynnnn,mode,,"Ecology, p.102",103,102,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nnnnnyyynnnn,inferred_from_species
@@ -2940,7 +2973,9 @@ Diospyros toposioides,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,,bark_colour,x,black to grey,black grey,black grey,mode,,"Description, p.103",104,103,,DeKok_2023,black grey,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to finely fissured,smooth fissured,smooth furrowed,mode,,"Description, p.103",104,103,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,cream-coloured,cream,white_cream,mode,,"Description, p.103",104,103,,DeKok_2023,cream,inferred_from_species
+Diospyros toposioides,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,cream-coloured,cream,cream,mode,,"Description, p.103",104,103,,DeKok_2023,cream,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow,yellow,yellow_orange,mode,,"Description, p.103",104,103,,DeKok_2023,yellow,inferred_from_species
+Diospyros toposioides,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow,yellow,yellow,mode,,"Description, p.103",104,103,,DeKok_2023,yellow,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,female flower,flower_scent_production,x,fragrant,fragrant,scent_produced,mode,,"Description, p.103",104,103,,DeKok_2023,fragrant,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.103",104,103,,DeKok_2023,urceolate,inferred_from_species
 Diospyros toposioides,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.103",104,103,,DeKok_2023,urceolate,inferred_from_species
@@ -3043,6 +3078,7 @@ Diospyros tristis,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Frui
 Diospyros tristis,species,species,,,Peninsular Malaysia,,,bark_colour,x,grey to black,grey black,grey black,mode,,"Description, p.105",106,105,,DeKok_2023,grey black,inferred_from_species
 Diospyros tristis,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.105",106,105,,DeKok_2023,smooth,inferred_from_species
 Diospyros tristis,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.105",106,105,,DeKok_2023,white,inferred_from_species
+Diospyros tristis,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.105",106,105,,DeKok_2023,white,inferred_from_species
 Diospyros tristis,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.105",106,105,,DeKok_2023,globose,inferred_from_species
 Diospyros tristis,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.105",106,105,,DeKok_2023,smooth,inferred_from_species
 Diospyros tristis,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.105",106,105,,DeKok_2023,acuminate,inferred_from_species
@@ -3118,7 +3154,9 @@ Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower,flower_per
 Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower calyx lobe,flower_sepal_length,x,0.5--0.7 mm long,0.5,0.5,minimum,mm,"Description, p.106",107,106,,DeKok_2023,0.5,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower calyx lobe,flower_sepal_length,x,0.5--0.7 mm long,0.7,0.7,maximum,mm,"Description, p.106",107,106,,DeKok_2023,0.7,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,cream-coloured | pale yellow,cream yellow,white_cream yellow_orange,mode,,"Description, p.107",108,107,,DeKok_2023,cream yellow,inferred_from_species
+Diospyros truncata,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,cream-coloured | pale yellow,cream yellow,cream yellow,mode,,"Description, p.107",108,107,,DeKok_2023,cream yellow,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.107",108,107,,DeKok_2023,white,inferred_from_species
+Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.107",108,107,,DeKok_2023,white,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,urceolate,urceolate,urceolate,mode,,"Description, p.107",108,107,,DeKok_2023,urceolate,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-shaped,salver-shaped,salverform,mode,,"Description, p.107",108,107,,DeKok_2023,salver-shaped,inferred_from_species
 Diospyros truncata,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from February to April and fruit from March to September.,flower from February to April and,nyyynnnnnnnn,mode,,"Ecology, p.107",108,107,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyynnnnnnnn,inferred_from_species
@@ -3322,6 +3360,7 @@ Diospyros wallichii,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fr
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,bark_colour,x,grey,grey,grey,mode,,"Description, p.113",114,113,,DeKok_2023,grey,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.113",114,113,,DeKok_2023,smooth,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,cream-coloured to white,cream white,white_cream,mode,,"Description, p.113",114,113,,DeKok_2023,cream white,inferred_from_species
+Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,cream-coloured to white,cream white,cream white,mode,,"Description, p.113",114,113,,DeKok_2023,cream white,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.113",114,113,,DeKok_2023,salver-form,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.113",114,113,,DeKok_2023,acute acuminate,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cordate to rounded or cuneate,cordate rounded cuneate,cordate rounded cuneate,mode,,"Description, p.113",114,113,,DeKok_2023,cordate rounded cuneate,inferred_from_species
@@ -3356,6 +3395,7 @@ Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower corolla l
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower,flower_fertile_stamens_count,x,stamens 12--18,12,12,minimum,{count},"Description, p.113",114,113,,DeKok_2023,12,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,male flower,flower_fertile_stamens_count,x,stamens 12--18,18,18,maximum,{count},"Description, p.113",114,113,,DeKok_2023,18,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,female flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.114",115,114,,DeKok_2023,white,inferred_from_species
+Diospyros wallichii,species,species,,,Peninsular Malaysia,,female flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.114",115,114,,DeKok_2023,white,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,female flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.114",115,114,,DeKok_2023,salver-form,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from February to September and fruit from February to October.,flower from February to September and,nyyyyyyyynnn,mode,,"Ecology, p.114",115,114,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyyyyyyynnn,inferred_from_species
 Diospyros wallichii,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to ellipsoid,globose ellipsoid,globoid ellipsoid,mode,,"Description, p.114",115,114,,DeKok_2023,globose ellipsoid,inferred_from_species
@@ -3390,6 +3430,7 @@ Diospyros yeobi,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit 
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,,bark_colour,x,grey,grey,grey,mode,,"Description, p.115",116,115,,DeKok_2023,grey,inferred_from_species
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.115",116,115,,DeKok_2023,smooth,inferred_from_species
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,male flower,flower_colour,x,yellow-green,yellow green,yellow_orange green,mode,,"Description, p.115",116,115,,DeKok_2023,yellow green,inferred_from_species
+Diospyros yeobi,species,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,yellow-green,yellow green,yellow green,mode,,"Description, p.115",116,115,,DeKok_2023,yellow green,inferred_from_species
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.115",116,115,,DeKok_2023,salver-form,inferred_from_species
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,,flowering_time,x,Collected in flower from February to May and fruit in April.,flower from February to May and,nyyyynnnnnnn,mode,,"Ecology, p.115",116,115,"Months of the flowering or fruiting collections, as printed.",DeKok_2023,nyyyynnnnnnn,inferred_from_species
 Diospyros yeobi,species,species,,,Peninsular Malaysia,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.115",116,115,,DeKok_2023,globose,inferred_from_species
@@ -3506,6 +3547,7 @@ Diospyros lanceifolia var. lanceifolia,variety,species,genus,,Peninsular Malaysi
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,,bark_colour,x,brown,brown,brown,mode,,"Description, p.65",66,65,,DeKok_2023,brown,inferred_from_species
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,,bark_texture,x,smooth or finely fissured,smooth fissured,smooth furrowed,mode,,"Description, p.65",66,65,,DeKok_2023,smooth fissured,inferred_from_species
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,male flower,flower_colour,x,white,white,white_cream,mode,,"Description, p.65",66,65,,DeKok_2023,white,inferred_from_species
+Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,male flower,flower_colour_detailed,x,white,white,white,mode,,"Description, p.65",66,65,,DeKok_2023,white,inferred_from_species
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,female flower,flower_shape,x,slightly urceolate,urceolate,urceolate,mode,,"Description, p.65",66,65,,DeKok_2023,urceolate,inferred_from_species
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,male flower,flower_shape,x,salver-form,salver-form,salverform,mode,,"Description, p.65",66,65,,DeKok_2023,salver-form,inferred_from_species
 Diospyros lanceifolia var. lanceifolia,variety,species,,,Peninsular Malaysia,,,fruit_shape,x,globose to oblong,globose oblong,globoid oblong,mode,,"Description, p.65",66,65,,DeKok_2023,globose oblong,inferred_from_species

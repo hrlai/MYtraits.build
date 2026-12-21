@@ -64,6 +64,7 @@ Pentaphylax euryoides,species,species,,,,,,flower_bract_length,x,"bracts and bra
 Pentaphylax euryoides,species,species,,,,,,pedicel_length,x,pedicels to 1 mm,1,1,maximum,mm,"Description, p.162",9,162,,
 Pentaphylax euryoides,species,species,,,,,,bud_width,x,"buds light green to green, globular, to 2 mm diameter",2,2,maximum,mm,"Description, p.162",9,162,,
 Pentaphylax euryoides,species,species,,,,,petals,flower_colour,x,"petals white to pale green, sometimes tinged reddish",white to pale green,white_cream green,mode,,"Description, p.162",9,162,Tinge ('sometimes tinged reddish') not scored.,
+Pentaphylax euryoides,species,species,,,,,petals,flower_colour_detailed,x,"petals white to pale green, sometimes tinged reddish",white green,white green,mode,,"Description, p.162",9,162,Tinge ('sometimes tinged reddish') not scored.,
 Pentaphylax euryoides,species,species,,usually,,,,flower_sepal_length,x,"sepals deltoid, (0.5)--1 x c. 1 mm",1,1,maximum,mm,"Description, p.162",9,162,'(0.5)--1': length read as 1 mm with extreme 0.5; first dimension taken as length.,
 Pentaphylax euryoides,species,species,,extreme_range,,,,flower_sepal_length,x,"sepals deltoid, (0.5)--1 x c. 1 mm",0.5,0.5,minimum,mm,"Description, p.162",9,162,,
 Pentaphylax euryoides,species,species,,usually,,,,flower_petal_length,x,"petals ... obovate to oblong, c. 2--3 x (0.5)--1.5 mm",2,2,minimum,mm,"Description, p.162",9,162,c.,

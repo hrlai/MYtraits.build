@@ -66,6 +66,12 @@ term_level <- function(trait, term) {
   hit <- which(map_lgl(names(d), \(re) {
     str_detect(t, regex(re, ignore_case = TRUE))
   }))
+  # a "sub" term takes the base level (#270), as in flora_term_level()
+  if (!length(hit)) {
+    hit <- which(map_lgl(names(d), \(re) {
+      str_detect(.flora_sub_mask(t), regex(re, ignore_case = TRUE))
+    }))
+  }
   if (length(hit)) d[[hit[1]]] else NA_character_
 }
 score <- function(txt, tr) {

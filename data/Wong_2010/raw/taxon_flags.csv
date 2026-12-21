@@ -1,7 +1,7 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Selaginella alutacia,species,accepted,12,
-Selaginella argentea,species,accepted,16,
-Selaginella caulescens,species,accepted,17,
+Selaginella argentea,species,accepted,18,
+Selaginella caulescens,species,accepted,18,
 Selaginella ciliaris,species,accepted,16,
 Selaginella cuprea,species,accepted,15,
 Selaginella curtisii,species,accepted,16,
@@ -15,7 +15,7 @@ Selaginella longiaristata,species,accepted,11,
 Selaginella mayeri,species,accepted,15,
 Selaginella minutifolia,species,accepted,15,
 Selaginella morganii,species,accepted,19,
-Selaginella ornata,species,accepted,16,
+Selaginella ornata,species,accepted,17,
 Selaginella padangensis,species,accepted,19,
 Selaginella plana,species,accepted,19,
 Selaginella polita,species,accepted,16,
@@ -24,7 +24,7 @@ Selaginella repanda,species,accepted,16,
 Selaginella ridleyi,species,accepted,15,
 Selaginella rivalis,species,accepted,15,
 Selaginella roxburghii,species,accepted,4,No species description: the varieties carry the descriptions; only genus copy-down rows.
-Selaginella roxburghii var. roxburghii,variety,accepted,16,
+Selaginella roxburghii var. roxburghii,variety,accepted,17,
 Selaginella roxburghii var. strigosa,variety,accepted,5,Differential description only; typical-variety values not inherited (Wong_2010 question 7).
 Selaginella scabrida,species,accepted,14,
 Selaginella selangorensis,species,accepted,4,No species description: the varieties carry the descriptions; only genus copy-down rows.

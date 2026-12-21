@@ -81,6 +81,21 @@ stopifnot(
   clean("arachnoid when young", "stem_hairs") == "hairy"
 )
 
+# a "sub" term takes its own sub- level, else the base level (#270)
+sub_rows <- flora_cat_rows("leaf_base_shape", "rounded to subcordate", seed)
+stopifnot(
+  clean("Leaves subopposite", "leaf_phyllotaxis") == "opposite",
+  clean("sub-entire", "leaf_margin") == "entire",
+  clean("subglaucous below", "leaf_glaucousness") == "subglaucous",
+  clean("not subglaucous below", "leaf_glaucousness") == "",
+  clean("subcoriaceous", "leaf_constitution") == "coriaceous",
+  sub_rows$trait_value == "rounded subcordate",
+  sub_rows$trait_value_clean == "rounded cordate",
+  flora_term_level("leaf_shape", "suborbicular", seed) == "orbicular",
+  # "sub" not meaning "nearly" is left alone
+  is.null(flora_score_cat("suberose", "bark_texture", seed))
+)
+
 # negation blocks the aril, wing and glaucous rows (Hou_2000, Turner_2014)
 stopifnot(
   is.null(flora_cat_rows("dispersal_appendage", "seeds without aril", seed)),

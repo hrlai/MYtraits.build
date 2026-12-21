@@ -697,7 +697,11 @@ skill").
   the parser. A commonness word earlier in the piece also qualifies the
   unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
   universal); set the row's `piece_qualified` column to TRUE and
-  `flora_copy_down()` bars it. Chunks before the word stay unqualified: "Leaves
+  `flora_copy_down()` bars it. A qualified row that adds no level is not an
+  alternative: Syzygium "leaves opposite, rarely subopposite or partially in
+  3s" scores `opposite` twice, so its `usually` row is copied (user,
+  2026-12-08, #273; the unscored "in 3s" does not stop it). Chunks before
+  the word stay unqualified: "Leaves
   simple, entire, alternate, usually distichous" copies simple, entire and
   alternate (provisional, DeWilde_2018 question 11). Most specific rank wins
   (group, genus, family), counting every row that states the trait: when that
@@ -860,7 +864,9 @@ from the other source, then check:
   the work, the missing fields and where you looked in a `metadata.yml`
   question and under the PR notes.
 - `dataset`: `data_is_long_format: yes`, `basis_of_record: preserved_specimen`,
-  `life_stage: adult`, `entity_type: species`, and a `sampling_strategy`
+  `life_stage: adult`, `entity_type: species`,
+  `measurement_remarks: trait_value_raw` (the printed clause, the only place
+  the database keeps the source's own words; #273), and a `sampling_strategy`
   describing the extraction. For a born-digital source, state that rows came
   from the PDF text layer, which pages were image-checked and why (step 2
   flags); this alone does not make the dataset provisional. For a

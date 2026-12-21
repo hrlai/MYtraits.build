@@ -113,6 +113,8 @@ flora_trait_data_cols <- c(
 # description to member taxa that are silent on the trait. Rules (user rules,
 # written down in the notes and used by Coode_2018, Lim_2010 and Yao_2010):
 #   - only value_type == "mode", no commonness word, exactly one mapped level,
+#     except a `usually` row whose qualified siblings in the block add no
+#     level ("leaves opposite, rarely subopposite": both `opposite`; #273),
 #     unless the row has single_term = TRUE: one printed term mapped to
 #     several levels ("tree ferns" -> fern palmoid; Jaman_2020), whose
 #     levels must then all be scored by every member that scores the trait;
@@ -154,11 +156,34 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   if ("piece_text" %notin% names(higher_rows)) {
     higher_rows$piece_text <- NA_character_
   }
+  # A qualified row that adds no level is no alternative ("leaves opposite,
+  # rarely subopposite": `usually` + `rarely`, both `opposite`; Syzygium,
+  # Ashton_2011, #273): the `usually` row then counts as unqualified.
+  same_level <- higher_rows |>
+    filter(!is.na(trait), value_type == "mode") |>
+    summarise(
+      .one_level = n_distinct(coalesce(trait_value_clean, "")) == 1 &
+        n_distinct(coalesce(cq, "")) > 1,
+      .by = c(block, trait, entity_measured)
+    )
+  higher_rows <- higher_rows |>
+    left_join(same_level, by = c("block", "trait", "entity_measured")) |>
+    mutate(
+      cq = if_else(
+        cq %in% "usually" & coalesce(.one_level, FALSE),
+        NA_character_,
+        cq
+      )
+    )
   # rows of one trait from one comma-list piece, counted over every row
   # scored from it (own_rows can hold rows the caller kept out of
-  # higher_rows, such as statements naming a genus)
+  # higher_rows, such as statements naming a genus). The qualified rows of a
+  # one-level block above are not counted; unqualified clauses are, as their
+  # wording may name an unscored alternative ("laterally or extrorsely
+  # dehiscent", Madhuca, Chai_2002)
   list_rows <- bind_rows(
     higher_rows |>
+      filter(!(coalesce(.one_level, FALSE) & !is.na(cq))) |>
       select(block, trait, entity_measured, piece_text, trait_value_raw),
     if ("piece_text" %in% names(own_rows)) {
       own_rows |>
@@ -173,6 +198,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     distinct() |>
     count(block, trait, entity_measured, piece_text, name = "n_rows") |>
     filter(n_rows > 1)
+  higher_rows$.one_level <- NULL
   in_list <- higher_rows |>
     left_join(
       list_rows,
@@ -424,6 +450,7 @@ flora_merge_duplicate_keys <- function(d) {
 flora_finalise <- function(rows, traits, source_default = NA_character_) {
   tn <- names(traits)
   rows |>
+    flora_colour_detailed() |>
     mutate(
       entity_type = "species",
       in_traits.yml = if_else(!is.na(trait) & trait %in% tn, "x", ""),
@@ -439,6 +466,48 @@ flora_finalise <- function(rows, traits, source_default = NA_character_) {
       notes = flora_vein_count_note(notes, trait_value_raw)
     ) |>
     select(any_of(flora_trait_data_cols))
+}
+
+# Each flower_colour row gets a flower_colour_detailed row after it, scored
+# from the same colour terms with the shared dictionary, so the two traits
+# cannot disagree (#270). A hand row whose term is a coarse level
+# ("white_cream", Hughes_2013) is scored from its raw text instead.
+flora_colour_detailed <- function(
+  rows,
+  dict = flora_load_dict(
+    ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
+  )
+) {
+  fc <- which(rows$trait %in% "flower_colour")
+  if (!length(fc)) {
+    return(rows)
+  }
+  coarse <- "^((white_cream|yellow_orange|red_brown|blue_purple)( |$))+$"
+  twins <- map(fc, \(i) {
+    r <- rows[i, ]
+    txt <- if (isTRUE(str_detect(r$trait_value, coarse))) {
+      r$trait_value_raw
+    } else {
+      str_replace_all(r$trait_value, "_", " ")
+    }
+    s <- flora_cat_rows("flower_colour_detailed", txt, dict, negation_re = NULL)
+    if (is.null(s)) {
+      return(NULL)
+    }
+    mutate(
+      r,
+      trait = "flower_colour_detailed",
+      trait_value = paste(s$trait_value, collapse = " "),
+      trait_value_clean = paste(
+        unique(unlist(str_split(s$trait_value_clean, " "))),
+        collapse = " "
+      )
+    )
+  })
+  keep <- !map_lgl(twins, is.null)
+  out <- bind_rows(rows, bind_rows(twins[keep]))
+  # each twin sorts just after its flower_colour row
+  out[order(c(seq_len(nrow(rows)), fc[keep] + 0.5)), ]
 }
 
 # A vein clause that gives a number of veins ("lateral veins 6--10 pairs",

@@ -235,4 +235,78 @@ acc$add(NULL)
 acc$add(tibble(x = numeric()))
 (\() acc$add(tibble(x = 2)))()
 stopifnot(identical(bind_rows(acc$rows())$x, c(1, 2)))
+
+# flower_colour_detailed twin of each flower_colour row (#270)
+# "leaves opposite, rarely subopposite": the rarely row adds no level, so the
+# usually row is copied; a rarely row with another level stops it (#273)
+piece <- "leaves opposite, rarely subopposite or partially in 3s"
+h9 <- tibble(
+  block = "G",
+  rank = "genus",
+  value_type = "mode",
+  cq = c("usually", "rarely"),
+  trait = "leaf_phyllotaxis",
+  trait_value = c("opposite", "subopposite"),
+  trait_value_clean = "opposite",
+  trait_value_raw = c("leaves opposite", "rarely subopposite"),
+  entity_measured = NA_character_,
+  piece_text = piece,
+  pdf_page = 1,
+  printed_page = 1
+)
+own9 <- tibble(
+  block = "s1",
+  trait = "leaf_phyllotaxis",
+  trait_value_clean = "opposite",
+  entity_measured = NA_character_
+)
+o9 <- flora_copy_down(h9, own9, mem)
+stopifnot(
+  setequal(o9$block, c("s2", "s3")),
+  all(o9$trait_value_clean == "opposite"),
+  all(o9$trait_value_raw == "leaves opposite")
+)
+h10 <- mutate(h9, trait_value_clean = c("opposite", "alternate"))
+stopifnot(
+  nrow(flora_copy_down(h10, own9, mem)) == 0,
+  # a printed "usually" with no sibling row stays qualified
+  nrow(flora_copy_down(h9[1, ], own9, mem)) == 0,
+  # two unqualified clauses of one level in a comma list ending in "or" still
+  # count as alternatives: their wording may name an unscored one (Madhuca,
+  # Chai_2002: "anthers extrorse, laterally or extrorsely dehiscent")
+  nrow(flora_copy_down(
+    mutate(
+      h9,
+      cq = NA_character_,
+      trait_value_raw = c("leaves opposite", "in pseudowhorls or opposite")
+    ),
+    own9,
+    mem
+  )) ==
+    0
+)
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
+fc <- tibble(
+  taxon_name = c("A", "A", "B"),
+  trait = c("flower_colour", "leaf_shape", "flower_colour"),
+  trait_value = c("cream pinkish", "ovate", "blue_purple"),
+  trait_value_clean = c("white_cream pink", "ovate", "blue_purple"),
+  trait_value_raw = c("petals cream to pinkish", "ovate", "deep purple-blue")
+)
+tw <- flora_colour_detailed(fc)
+stopifnot(
+  identical(
+    tw$trait,
+    c(
+      "flower_colour",
+      "flower_colour_detailed",
+      "leaf_shape",
+      "flower_colour",
+      "flower_colour_detailed"
+    )
+  ),
+  identical(tw$trait_value_clean[2], "cream pink"),
+  # a coarse level as the term is read from the raw text (Hughes_2013)
+  identical(tw$trait_value_clean[5], "purple blue")
+)
 cat("ok\n")
