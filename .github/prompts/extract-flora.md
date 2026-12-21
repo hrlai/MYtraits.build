@@ -10,7 +10,8 @@ name. Leave no <...> placeholder unfilled.
 
 Extract traits from one Malaysian flora family treatment using the
 `extract-traits-from-floras-my` skill. Load the skill first and follow it,
-including its standing rules and its "Changing this skill" section.
+including its standing rules, its scoring rules
+(`references/scoring_rules.md`) and its "Changing this skill" section.
 
 ## Source
 
@@ -61,7 +62,7 @@ family. Confirm the text layer in `assets/myflora_metadata.csv` and with
 ## Improving the skill
 
 Part of the job is improving the skill for future families. You may edit
-`SKILL.md`, `scripts/` and `assets/` under
+`SKILL.md`, `references/`, `scripts/` and `assets/` under
 `.github/skills/extract-traits-from-floras-my/`, following the skill's
 "Changing this skill" section. In short:
 

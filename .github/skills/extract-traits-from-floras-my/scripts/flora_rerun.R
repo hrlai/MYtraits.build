@@ -36,8 +36,9 @@ flora_unmapped_find <- function(pattern, ids = flora_ids()) {
 
 # Rebuild raw/trait_data.csv and data.csv for each dataset, `workers` builds
 # at a time. A failure (most often a missing local PDF) is reported, not
-# fatal. Check `git diff --stat data/` afterwards: only intended changes may
-# remain.
+# fatal. A build that read a PDF whose MD5 differs from
+# assets/myflora_metadata.csv reports "ok; <warning>". Check
+# `git diff --stat data/` afterwards: only intended changes may remain.
 flora_rebuild <- function(
   ids = flora_ids(),
   workers = max(1L, parallel::detectCores() - 1L, na.rm = TRUE)
@@ -91,7 +92,13 @@ flora_rebuild <- function(
       tryCatch(
         {
           flora_make_data(id, traits)
-          "ok"
+          # a changed source PDF (flora_md5_check()) builds but is flagged
+          changed <- grepv(
+            "myflora_metadata.csv says",
+            read_lines(logs[[id]])
+          ) |>
+            str_squish()
+          paste(c("ok", changed), collapse = "; ")
         },
         error = \(e) conditionMessage(e)
       )
@@ -100,4 +107,24 @@ flora_rebuild <- function(
     tibble(dataset_id = id, result = msg)
   }) |>
     list_rbind()
+}
+
+# From the shell (repository root), with no IDs for every flora dataset:
+# uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R -- <id> [<id> ...]
+# Prints git diff --stat for each dataset; exits 1 if a build fails.
+if (sys.nframe() == 0L) {
+  ids <- commandArgs(trailingOnly = TRUE)
+  if (length(ids) == 0L) {
+    ids <- flora_ids()
+  }
+  # IDs reach git as arguments: allow only dataset-ID characters
+  stopifnot(str_detect(ids, "^[A-Za-z0-9_]+$"))
+  res <- flora_rebuild(ids)
+  for (id in ids) {
+    cat("\n##", id, "\n")
+    system2("git", c("diff", "--stat", "--", file.path("data", id)))
+  }
+  if (any(res$result != "ok")) {
+    quit(status = 1L)
+  }
 }

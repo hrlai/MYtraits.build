@@ -9,6 +9,50 @@
 #      flora_fetch("Cycadaceae", "FPM")
 # or:  uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_fetch.R -- Cycadaceae FPM
 # Run from the repository root.
+#
+# The md5 column of assets/myflora_metadata.csv pins the PDF each dataset was
+# built from. flora_fetch() checks it for a new or an existing file and warns
+# on a mismatch; a blank md5 is allowed and reported. A mismatch means FRIM
+# has replaced the PDF, or the local copy is not the one the datasets used.
+
+.flora_meta_file <- function() {
+  ".github/skills/extract-traits-from-floras-my/assets/myflora_metadata.csv"
+}
+
+# Check a local PDF against the md5 column of `meta`. A file not listed in the
+# table (no FPM/ or TFSS/ folder, e.g. a test PDF) is not checked. Returns
+# the file's MD5 invisibly.
+flora_md5_check <- function(
+  path,
+  meta = utils::read.csv(.flora_meta_file())
+) {
+  key <- regmatches(path, regexpr("(FPM|TFSS)/[^/\\\\]+$", path))
+  row <- match(paste0("pdf/", key), meta$filename)
+  hash <- unname(tools::md5sum(path))
+  if (length(row) == 0 || is.na(row)) {
+    return(invisible(hash))
+  }
+  want <- meta$md5[row]
+  if (is.null(want) || is.na(want) || want == "") {
+    message(
+      path,
+      ": no md5 in myflora_metadata.csv; add this file's MD5 ",
+      hash,
+      " if a dataset is built from it"
+    )
+  } else if (hash != want) {
+    warning(
+      path,
+      " has MD5 ",
+      hash,
+      ", myflora_metadata.csv says ",
+      want,
+      ": not the PDF the datasets were built from",
+      call. = FALSE
+    )
+  }
+  invisible(hash)
+}
 
 .flora_fetch_url <- function(filename) {
   paste0("https://myflora.frim.gov.my/PDF/", sub("^pdf/", "", filename))
@@ -19,9 +63,7 @@ flora_fetch <- function(
   flora = NULL,
   dest = "inst/extdata/myflora/pdf"
 ) {
-  meta <- utils::read.csv(
-    ".github/skills/extract-traits-from-floras-my/assets/myflora_metadata.csv"
-  )
+  meta <- utils::read.csv(.flora_meta_file())
   hit <- meta[meta$family == family, ]
   if (!is.null(flora)) {
     hit <- hit[startsWith(hit$filename, paste0("pdf/", flora, "/")), ]
@@ -57,6 +99,7 @@ flora_fetch <- function(
         "; not downloading again"
       )
     }
+    flora_md5_check(path, meta)
     return(path)
   }
 
@@ -112,6 +155,7 @@ flora_fetch <- function(
     ))
   }
   file.rename(part, path)
+  flora_md5_check(path, meta)
   path
 }
 

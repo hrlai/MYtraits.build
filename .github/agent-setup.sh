@@ -20,7 +20,7 @@ fi
 # uvr CLI, linked onto the default PATH so later agent shells find it.
 # The installer is taken from the same tag as the binary. bump-deps.yml moves
 # UVR_VERSION to the latest release; keep it on one line of its own.
-UVR_VERSION=v0.4.8
+UVR_VERSION=v0.4.9
 curl -fsSL "https://raw.githubusercontent.com/nbafrank/uvr/${UVR_VERSION}/install.sh" |
   UVR_VERSION="$UVR_VERSION" sh
 $SUDO ln -sf "$HOME/.local/bin/uvr" /usr/local/bin/uvr
@@ -32,28 +32,15 @@ for bin in R Rscript; do
     "/usr/local/bin/$bin"
 done
 # Packages come as P3M Linux binaries; uvr installs the system libraries they
-# link against (from uvr.lock) instead of a hand-kept apt list.
-# uvr 0.4.8 checks system libraries only for packages it downloads, so with a
-# warm ~/.uvr (CI cache hit) it installs none. Keep the apt list uvr chose on
-# a cold run in ~/.uvr, so it is cached with the packages, and replay it.
-sysdeps="$HOME/.uvr/apt-packages.txt"
-if [ -s "$sysdeps" ]; then
-  $SUDO apt-get update -qq
-  xargs $SUDO apt-get install -y -qq < "$sysdeps"
-fi
-sync_log=$(mktemp)
+# link against (from uvr.lock) instead of a hand-kept apt list. Since uvr
+# 0.4.9, --install-system-deps also checks packages already in the library or
+# the package cache, so a warm ~/.uvr (CI cache hit) still gets its libraries.
 # Retry: CRAN downloads sometimes fail with a transient 503.
 for attempt in 1 2 3; do
-  UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps 2>&1 |
-    tee -a "$sync_log" && break
+  UVR_UNATTENDED=1 uvr sync --frozen --install-system-deps && break
   [ "$attempt" -lt 3 ] || exit 1
   sleep $((attempt * 15))
 done
-pkgs=$(sed -e 's/\x1b\[[0-9;]*m//g' -n -e 's/.*apt-get install -y //p' \
-  "$sync_log" | tail -n 1)
-if [ -n "$pkgs" ]; then
-  echo "$pkgs" > "$sysdeps"
-fi
 
 # Quarto CLI, for rendering README.qmd and other .qmd pages. The tarball
 # bundles its own pandoc and deno, so no apt packages are needed.

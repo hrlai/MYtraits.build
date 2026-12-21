@@ -75,8 +75,8 @@ Inputs:
   preserved_specimen`): the `questions:` blocks.
 - `data/*/raw/trait_data.csv`: rows whose `notes` cite a question, and the
   families in each dataset.
-- `.github/skills/extract-traits-from-floras-my/SKILL.md`: rules that cite a
-  question.
+- `.github/skills/extract-traits-from-floras-my/SKILL.md` and its
+  `references/scoring_rules.md`: rules that cite a question.
 - `themes.csv` and `decisions.csv`.
 
 The render stops on a typo in the hand files: a question that no longer
@@ -119,7 +119,8 @@ An *ask* is a theme, or an `apd` or `dataset_curator` question with no
 theme. Open and sent asks are
 ranked in tiers, then by rows affected:
 
-1. A skill rule cites one of its questions (`SKILL.md`, usually
+1. A skill rule cites one of its questions (`SKILL.md` or
+   `references/scoring_rules.md`, usually
    `provisional (<ID> question N)`): the answer changes how every later
    flora is scored.
 2. It spans two or more floras: its questions come from several datasets,

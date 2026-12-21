@@ -270,6 +270,15 @@ unless requested.
   inst/notes/flora_coverage/flora_summary.qmd`. Output `flora_summary.md` is
   generated. Reports for other audiences get their own `<audience>_summary`
   file here.
+- `inst/notes/onboarding/`: hand-written guide for collaborators who only
+  build and read the database: `README.md` (local build) and
+  `read-and-use.md` (`traits.use`). Not linked from `README.qmd`; shared by
+  direct link. Update it when the build commands or the database tables
+  change.
+- `inst/notes/value_audit/`: Shiny app to check flora `data.csv` rows
+  against the source PDF (#151). Run with
+  `uvr run inst/notes/value_audit/run.R`; read its `README.md`. Its
+  `marks.csv` holds the verdicts and is committed.
 - `inst/notes/taxonomy/`: how to align names and rebuild
   `config/taxon_list.csv`. Read its `README.md` first.
 - `inst/taxonomy/`: the taxonomic reference
@@ -287,7 +296,9 @@ before starting a task it covers, and follow it over the general guidance here.
   Sarawak) into a `data/<id>/` dataset (single taxon-description papers are a
   rare side case).
   Its `README.md` is the human guide: commands in order, examples to copy and a
-  glossary. Before editing the skill, read its "Changing this skill" section.
+  glossary. Its `references/scoring_rules.md` holds the scoring rules (step
+  4), written for curators too. Before editing the skill, read its "Changing
+  this skill" section.
   `.github/prompts/extract-flora.md` is the issue template for one family.
 
 Only skills listed here are maintained. Ignore other folders in
