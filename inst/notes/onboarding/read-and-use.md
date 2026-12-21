@@ -1,4 +1,4 @@
-# 3. Read and use
+# Read and use MYtraits
 
 ## Load the database
 
