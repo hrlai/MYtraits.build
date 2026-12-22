@@ -2,7 +2,6 @@ organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,63,Caesalpinioideae,Predominantly tropical plants comprising about 160 genera and over 2000 species,120
 fruits,description,54,Caesalpinioideae,Fruit variable,119
 calyx lobes,description,41,Caesalpinioideae,usually imbricate,119
-flowers,description,36,Caesalpinioideae,rarely sessile,119
 bracts,description,32,Caesalpinioideae,bracts and bracteoles usually present,119
 seeds,description,29,Caesalpinioideae,Seeds varying in form,119
 stipules,description,29,Caesalpinioideae,Stipules usually present,119
@@ -12,7 +11,7 @@ leaflet lateral veins,count,26,Sindora,usually more than 20 per side,166
 leaflets,indumentum,26,Cynometra,entire and mostly glabrous,140
 ovary,indumentum,26,Crudia,ovary densely hairy,131
 petals,description,26,Caesalpinioideae,often unequal,119
-leaflets,description,22,Afzelia,shortly petiolulate,124
+leaflets,description,21,Afzelia,shortly petiolulate,124
 bracts,persistence,20,Caesalpinioideae,often caducous,119
 inflorescences,indumentum,20,Dialium,usually hairy,144
 petiolules,size,20,Afzelia rhomboidea,petiolules 1.5--4.5 mm long,124
@@ -50,7 +49,7 @@ filaments,description,9,Crudia,filaments slightly equal or unequal in length,131
 filaments,indumentum,9,Cynometra,usually glabrous,140
 leaflet intercostal venation,venation,9,Crudia,intercostal venation often faintly,131
 leaflet lateral veins,description,9,Koompassia,very slender,153
-leaves,description,9,Caesalpinioideae,petiolate,119
+flowers,description,8,Caesalpinioideae,rarely sessile,119
 fruits,count,8,Afzelia,2-valved,124
 inner bark,texture,8,Crudia velutina,laminated,138
 stigma,description,8,Caesalpinioideae,stigma large or small,119
@@ -66,6 +65,7 @@ bark,colour,6,Crudia caudata,red-brown but inside dull yellow,134
 calyx lobes,armature,6,Sindora,outer surface often with spiny outgrowths,166
 fruits,colour,6,Sindora affinis,with scattered,168
 fruits,venation,6,Sympetalandra,prominently veined,176
+leaves,description,6,Caesalpinioideae,petiolate,119
 bole,description,5,Dialium,bole columnar,144
 habit,description,5,Crudia,rarely scramblers,131
 leaflet intercostal venation,description,5,Koompassia,often obscure or indistinct,153
