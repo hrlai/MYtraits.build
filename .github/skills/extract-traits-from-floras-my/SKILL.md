@@ -1052,8 +1052,9 @@ Completion requires the source reconciliation in step 11, not just
 - Two local families at once need a worktree each, with junctions to the main
   clone's library and PDFs. From the worktree:
   `cmd /c mklink /J .uvr <main clone>\.uvr`, and the same for
-  `inst\extdata\myflora`. Remove both junctions with `cmd /c rmdir <link>`
-  before removing the worktree, or the originals can be deleted.
+  `inst\extdata\myflora` (create `inst\extdata` first). Remove both junctions
+  with `cmd /c rmdir <link>` before removing the worktree, or the originals can
+  be deleted.
 - Merge in the parent issue's order. When one merges, each open family PR of
   the round merges `origin/main`, keeps both sets of dictionary rows,
   regenerates `build.R` and `config/taxon_list.csv`, reruns its own build and
