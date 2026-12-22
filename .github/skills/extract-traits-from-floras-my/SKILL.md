@@ -1072,12 +1072,13 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   datasets for a new trait"). It runs `workers` builds at once (default: cores
   minus one; lower it if memory runs short). From the shell:
   `uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R`
-  (append `-- <id> ...` for some datasets) prints `git diff --stat` per
-  dataset and exits non-zero if a build fails; `flora_qa.R -- <id>` runs QA
-  and the dataset test the same way. A change to `SKILL.md` or
-  `references/` alone needs no rebuild. For a dictionary-only change, first
-  rebuild the datasets where `flora_unmapped_find()` matches the new terms, as a
-  quick check; the full rebuild is still required before the PR.
+  (append `-- <id> ...` for some datasets) prints `git diff --stat` and the
+  count of added and removed copied-down rows (`rank_scored_from` set) by trait,
+  against `HEAD`, per dataset, and exits non-zero if a build fails;
+  `flora_qa.R -- <id>` runs QA and the dataset test the same way. A change to
+  `SKILL.md` or `references/` alone needs no rebuild. For a dictionary-only
+  change, first rebuild the datasets where `flora_unmapped_find()` matches the
+  new terms, as a quick check; the full rebuild is still required before the PR.
   `git diff --stat data/` must show no changes outside the current family;
   explain any intended change in the commit, otherwise revert. A new or widened
   dictionary term also matches family and genus text, and copy-down then spreads

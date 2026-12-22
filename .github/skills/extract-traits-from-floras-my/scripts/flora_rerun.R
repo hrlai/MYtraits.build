@@ -109,9 +109,43 @@ flora_rebuild <- function(
     list_rbind()
 }
 
+# Added and removed rows, by trait, among rows with `rank_scored_from` set
+# (copied down from a family, genus or group, or inherited from a species). A
+# changed row counts once as added and once as removed. make.unique() keeps
+# repeated rows apart, so setdiff() counts each of them.
+flora_copied_diff <- function(old, new) {
+  lines <- map(list(removed = old, added = new), \(d) {
+    d <- filter(d, !is.na(rank_scored_from), rank_scored_from != "own")
+    set_names(
+      coalesce(d$trait, "(unmapped)"),
+      make.unique(do.call(paste, c(d, sep = "\t")))
+    )
+  })
+  added <- lines$added[setdiff(names(lines$added), names(lines$removed))]
+  removed <- lines$removed[setdiff(names(lines$removed), names(lines$added))]
+  tibble(trait = sort(unique(c(added, removed)))) |>
+    mutate(
+      added = map_int(trait, \(t) sum(added == t)),
+      removed = map_int(trait, \(t) sum(removed == t))
+    )
+}
+
+# flora_copied_diff() of one dataset: raw/trait_data.csv against HEAD. All rows
+# of a dataset that is not in HEAD yet count as added.
+flora_copied_report <- function(id) {
+  file <- file.path("data", id, "raw", "trait_data.csv")
+  read <- \(f) read_csv(f, col_types = cols(.default = "c"), na = "")
+  new <- read(file)
+  head_file <- tempfile(fileext = ".csv")
+  on.exit(unlink(head_file))
+  status <- system2("git", c("show", paste0("HEAD:", file)), stdout = head_file)
+  flora_copied_diff(if (status == 0) read(head_file) else new[0, ], new)
+}
+
 # From the shell (repository root), with no IDs for every flora dataset:
 # uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R -- <id> [<id> ...]
-# Prints git diff --stat for each dataset; exits 1 if a build fails.
+# Prints git diff --stat and the changed copied-down rows (flora_copied_diff())
+# for each dataset; exits 1 if a build fails.
 if (sys.nframe() == 0L) {
   ids <- commandArgs(trailingOnly = TRUE)
   if (length(ids) == 0L) {
@@ -123,6 +157,13 @@ if (sys.nframe() == 0L) {
   for (id in ids) {
     cat("\n##", id, "\n")
     system2("git", c("diff", "--stat", "--", file.path("data", id)))
+    if (file.exists(file.path("data", id, "raw", "trait_data.csv"))) {
+      copied <- flora_copied_report(id)
+      cat("Copied-down rows changed:", if (!nrow(copied)) "none", "\n")
+      if (nrow(copied)) {
+        print(as.data.frame(copied), row.names = FALSE)
+      }
+    }
   }
   if (any(res$result != "ok")) {
     quit(status = 1L)
