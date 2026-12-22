@@ -43,14 +43,13 @@ leaves,colour,19,Artocarpus corneri,drying reddish brown to chocolate-brown,194
 inflorescences peduncle,size,18,Artocarpus anisophyllus,peduncle 5--6.5 cm long,191
 filaments,description,17,Moraceae,filaments free or united,181
 syncarps peduncle,indumentum,17,Artocarpus elasticus,hairy,197
-female flowers,description,16,Moraceae,Female (pistillate) flowers without staminodes (rudimentary stamens),181
 syconia,colour,16,Ficus albipila,Syconia paired or solitary,257
 syncarps,colour,16,Parartocarpus,covered with closely set spine-like connate processes,318
 fruits,description,15,Moraceae,with the persistent perianth becoming enlarged,181
 habit,description,14,Moraceae,bole (if present) with or without buttresses,181
 inflorescences peduncle,indumentum,14,Artocarpus annulatus,hairy,194
+female flowers,description,13,Moraceae,Female (pistillate) flowers without staminodes (rudimentary stamens),181
 female inflorescences,description,13,Antiaris,sessile or pedunculate,185
-male flowers,description,13,Antiaris,Male flowers sessile,185
 bristles,size,12,Ficus androchaete,up to 1.5 mm long,258
 latex,colour,12,Antiaris,sap creamy white and watery,185
 male inflorescences,description,12,Antiaris,pedunculate,185
@@ -62,6 +61,7 @@ syconia surface,description,11,Ficus aurata,surface strongly wrinkled on drying,
 leaf apex,description,10,Artocarpus annulatus,apex cuspidate,192
 male inflorescences peduncle,size,10,Antiaris toxicaria,c. 1.5 x 0.1 cm,185
 syncarps,texture,10,Artocarpus,Syncarp (multiple fruit) fleshy,188
+male flowers,description,9,Antiaris,Male flowers sessile,185
 stamens,description,9,Artocarpus,exserted,188
 fruits,texture,8,Moraceae,"simple and often enclosed in an urn-shaped receptacle (syconium, in Ficus) or united into a large fleshy compound structure called syncarp (= multiple fruit)",181
 female inflorescences,count,7,Antiaris,Female inflorescences 1(--2)-flowered,185
