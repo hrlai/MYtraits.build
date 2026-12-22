@@ -299,15 +299,64 @@ before starting a task it covers, and follow it over the general guidance here.
   glossary. Its `references/scoring_rules.md` holds the scoring rules (step
   4), written for curators too. Before editing the skill, read its "Changing
   this skill" section.
-  `.github/prompts/extract-flora.md` is the issue template for one family.
+  `.github/prompts/extract-flora.md` is the issue template for one family, or
+  for a bundle of small families that share a PR.
 
 Only skills listed here are maintained. Ignore other folders in
 `.github/skills/`.
 
+## Working With the Maintainer
+
+The maintainer often replies from a phone. Keep work moving without waiting.
+
+### Messages
+
+- Fit one phone screen: the result, then what you need from them, then what
+  happens next. Put detail in the issue or PR and link it.
+- Explain each issue, rule or question in a few plain words, with a short
+  example. Nobody should have to open a link or know a code name to answer.
+
+### Decisions
+
+- Use the ask-user tool for a decision they can make quickly, and batch related
+  questions. Each stands alone: one line of context, a short real example, your
+  recommendation first, and the rows or datasets each option affects. Offer
+  "Defer" when deferring is safe.
+- Without that tool (for example in a cloud run), post a numbered list that can
+  be answered like "1a 2b".
+- Do not ask about routine or easily reversed choices. Use the default, record
+  it and continue.
+- With no answer yet, continue with work that does not depend on it.
+
+### Deferring
+
+- Mark what cannot be decided now as **DEFER**, with the reason, the treatment
+  used meanwhile, what would settle it (the maintainer, a botanist,
+  AusTraits/APD or later data) and where it is tracked.
+- Give every deferred item a home before the session ends: an existing issue
+  if one fits, otherwise a new one.
+
+### Issues and docs
+
+- Open, edit and comment on issues in this repository without asking. Search
+  for duplicates first and group small related items. Ask before closing one.
+- When a decision or a merged PR makes an issue or doc out of date, update it
+  in the same session. Doc changes go in a PR.
+
+### Issue and PR text
+
+- Start a PR body with a summary of 5 lines or fewer: what changed, whether it
+  is safe to merge, decisions needed, items deferred. The full report follows.
+- Write one line per paragraph or bullet. GitHub shows hard line breaks in
+  issue and PR bodies.
+- After opening a PR, check CI and fix failures the PR caused, without being
+  asked.
+
 ## Git
 
 - Work on a branch, never on `main`. For a new dataset, name the branch
-  exactly as the dataset ID.
+  exactly as the dataset ID. For several datasets in one PR, use the branch name
+  in the issue.
 - Run `git fetch origin` and branch from `origin/main`, not local `main`.
 - Before opening a PR, run `git fetch origin`. If
   `git rev-list --count HEAD..origin/main` is more than 0, merge
