@@ -765,6 +765,9 @@ The format is fixed so `unmapped_terms.csv` can be compared across datasets:
   "12--18 per side", "with 8 lateral veins") is `count`, not `venation`.
   `flora_finalise()` applies this to every dataset, so a generator may pass
   `venation` for the whole vein clause.
+- A lone organ-group label ("Flowers" from "Flowers: buds ...") is not a clause:
+  drop it with `flora_label_only()`, but keep an organ named in a comma list
+  ("Twig, petiole and leaf bud pubescent").
 - Pass a generator's character hint as the character, not as `<detail>`
   under `description`, so a single-character hint gets its own summary row.
   A clause naming several characters keeps one row with `description`: it is

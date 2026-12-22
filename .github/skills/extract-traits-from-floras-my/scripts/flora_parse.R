@@ -143,6 +143,23 @@ flora_split_pieces <- function(x, sep = c(",", ";")) {
   str_squish(out)[nzchar(str_squish(out))]
 }
 
+# TRUE for a chunk that is only an organ-group label: "Flowers" from
+# "Flowers: buds ...; calyx ..." (#263). Filter the unmapped rows with it, after
+# the organ is carried to the following chunks. The label must be a whole ";"
+# piece: in a comma list ("Inflorescence, petiole and leaf bud pubescent") the
+# noun says which organs the character applies to, so it stays an unmapped row.
+flora_label_only <- function(text, piece_text) {
+  text == piece_text &
+    str_detect(text, "^[A-Z]") &
+    str_detect(
+      str_to_lower(text),
+      paste0(
+        "^((male|female|bisexual) )?(leaves|leaflets|flowers?|fruits?|seeds?",
+        "|inflorescences?|infructescences?)$"
+      )
+    )
+}
+
 # Remove parenthetical asides that are not measurement extremes, e.g.
 # "(including acumen)", "(possibly more, petals strongly incurved)". Asides are
 # kept in attr(, "asides") so a hedge can still go in `notes`.
