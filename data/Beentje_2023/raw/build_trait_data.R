@@ -756,7 +756,7 @@ parse_description <- function(p) {
   # a scored chunk keeps its other characters as an unmapped row when they
   # carry information the scorer did not use (sizes of unscored organs)
   unmapped <- cl |>
-    filter(!scored) |>
+    filter(!scored, !flora_label_only(text, piece_text)) |>
     transmute(
       trait = NA_character_,
       trait_value_raw = text,
