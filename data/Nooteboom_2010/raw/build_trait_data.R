@@ -691,7 +691,6 @@ parse_description <- function(p) {
   cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
   cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
   scored <- map_lgl(cl$rows, \(r) !is.null(r) && nrow(r) > 0)
-  label_only <- str_detect(str_to_lower(cl$text), "^(leaves|flowers|fruits)$")
   mapped <- cl |>
     filter(scored) |>
     select(id, sentence, piece, pdf_page, printed_page, rows) |>
@@ -707,7 +706,7 @@ parse_description <- function(p) {
     ungroup() |>
     select(-sentence, -piece)
   unmapped <- cl |>
-    filter(!scored, !hair_done, !label_only) |>
+    filter(!scored, !hair_done, !flora_label_only(text, piece_text)) |>
     transmute(
       trait = NA_character_,
       trait_value_raw = text,
