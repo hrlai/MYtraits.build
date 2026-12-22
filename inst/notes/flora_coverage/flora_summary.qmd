@@ -246,6 +246,10 @@ treatment_genera <- list(
     "Pterocymbium"
   ),
   "TFSS Ulmaceae" = c("Gironniera", "Trema", "Celtis"),
+  # WCVP Cornaceae, Nyssaceae and Lythraceae.
+  "TFSS Alangiaceae" = "Alangium",
+  "TFSS Cornaceae" = "Mastixia",
+  "TFSS Sonneratiaceae" = c("Duabanga", "Sonneratia"),
   # Genera treated by Hou_2000.
   "TFSS Leguminosae-Caesalpinioideae" = c(
     "Afzelia", "Cassia", "Copaifera", "Crudia", "Cynometra", "Dialium",
