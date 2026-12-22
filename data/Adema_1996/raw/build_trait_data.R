@@ -1091,7 +1091,8 @@ parse_description <- function(p) {
     ) |>
     filter(
       map_lgl(rows, \(r) is.null(r) || !nrow(r)) |
-        (dup_of != "" & id %notin% mapped$id)
+        (dup_of != "" & id %notin% mapped$id),
+      !flora_label_only(text, piece_text)
     ) |>
     transmute(
       trait = NA_character_,
