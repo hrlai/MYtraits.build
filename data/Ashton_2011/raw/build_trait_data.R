@@ -1264,13 +1264,8 @@ parse_description <- function(p, score = TRUE, why = NA_character_) {
     select(organ, sent_organ, aside, pdf_page, printed_page) |>
     unnest(aside)
   unmapped <- bind_rows(
-    # a bare label ("Flowers" before "Flowers: buds ...") is not a clause
     cl |>
-      filter(
-        !scored,
-        !hair_done,
-        !str_detect(text, "^(Flowers?|Fruits?|Seeds?|Leaves|Inflorescences?)$")
-      ) |>
+      filter(!scored, !hair_done, !flora_label_only(text, piece_text)) |>
       mutate(aside = NA_character_),
     asides |> mutate(text = aside)
   ) |>
