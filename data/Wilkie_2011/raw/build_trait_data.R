@@ -1239,7 +1239,9 @@ parse_description <- function(p, leaf_kind, fruit_em_par) {
     select(organ, sent_organ, aside, pdf_page, printed_page) |>
     unnest(aside)
   unmapped <- bind_rows(
-    cl |> filter(!scored, !hair_done) |> mutate(aside = NA_character_),
+    cl |>
+      filter(!scored, !hair_done, !flora_label_only(text, piece_text)) |>
+      mutate(aside = NA_character_),
     asides |> mutate(text = aside)
   ) |>
     transmute(
