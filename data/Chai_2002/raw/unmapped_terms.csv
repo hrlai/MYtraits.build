@@ -6,7 +6,6 @@ petiole,description,110,Sapotaceae,petiole rarely bearing a pair of minute stipe
 twigs,description,110,Aulandra beccarii,Twigs stout,207
 leaf lateral veins,description,109,Aulandra beccarii,impressed above,207
 ovary,indumentum,109,Chrysophyllum,villous or glabrous,210
-flowers,description,107,Sapotaceae,(plants monoecious or dioecious),203
 leaf midrib,description,106,Aulandra beccarii,midrib prominently crested on both sides,207
 leaf intercostal venation,description,102,Madhuca,or a combination of these,221
 ovary,description,102,Sapotaceae,each locule with one anatropous to hemianatropous ovule,203
@@ -27,7 +26,7 @@ leaf lateral veins,venation,71,Chrysophyllum,lateral veins dense and numerous,21
 leaf bud,indumentum,66,Palaquium,glabrous to variously hairy,271
 seeds,description,66,Sapotaceae,often laterally compressed,203
 leaf lateral veins,count,63,Aulandra beccarii,lateral veins 9--15 pairs,207
-inflorescences,description,62,Sapotaceae,Inflorescences fasciculate,203
+inflorescences,description,60,Sapotaceae,Inflorescences fasciculate,203
 fruits,description,58,Diploknema,not constricted between seeds,213
 twigs,size,54,Chrysophyllum roxburghii,1--4 mm thick,211
 stipules,persistence,53,Sapotaceae,caducous,203
@@ -71,6 +70,7 @@ leaf lateral veins,indumentum,13,Palaquium stellatum,rusty stellate-tomentose on
 fruits,indumentum,12,Madhuca engkikiana,densely brownish-tomentose,238
 fruit persistent calyx or style,size,11,Payena acuminata,persistent outer sepals 5--9 x 4--5 mm,315
 pericarp,texture,11,Madhuca,woody or fleshy,221
+flowers,description,10,Sapotaceae,(plants monoecious or dioecious),203
 inner bark,description,10,Madhuca markleeana,granular,246
 disk,description,9,Aulandra,disk (nectary) absent,206
 fruit persistent calyx or style,persistence,9,Eberhardtia,persistent,215

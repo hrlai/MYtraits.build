@@ -66,7 +66,6 @@ seeds,description,12,Pandanaceae,"Seeds free (Freycinetia, Sararanga) or insepar
 endocarp,texture,11,Pandanaceae,endocarp fibrous,117
 leaves,count,11,Freycinetia,in 3-spiralled ranks,155
 body,description,10,Benstonea alticola,body ellipsoid,132
-inflorescences,description,9,Pandanaceae,inflorescences terminal or terminating lateral shoots,117
 leaf base,colour,9,Benstonea herbacea,base amplexicaul and partly dark purple,142
 male inflorescences,colour,9,Benstonea nana,pollen white,145
 pleats,description,9,Pandanus amaryllifolius,flattened,212
@@ -74,6 +73,7 @@ stems,armature,9,Benstonea atrocarpa,thorny,134
 stigmas,count,9,Freycinetia,stigma solitary or up to 12 per berry,155
 styles,texture,9,Benstonea herbacea,bony,142
 endocarp,colour,8,Benstonea elostigma,pale brown,138
+inflorescences,description,8,Pandanaceae,inflorescences terminal or terminating lateral shoots,117
 leaf pleats,description,8,Benstonea affinis,sometimes very few or even absent,131
 male inflorescence spikes,colour,8,Benstonea alticola,yellow,132
 styles,colour,8,Benstonea ornata,style yellowish brown,147

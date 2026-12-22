@@ -977,7 +977,7 @@ parse_description <- function(p, score = TRUE) {
     select(-sentence, -piece)
   scored[cl$id %in% dup_size & cl$id %notin% mapped$id] <- FALSE
   unmapped <- cl |>
-    filter(!scored, !hair_done) |>
+    filter(!scored, !hair_done, !flora_label_only(text, piece_text)) |>
     transmute(
       trait = NA_character_,
       trait_value_raw = text,

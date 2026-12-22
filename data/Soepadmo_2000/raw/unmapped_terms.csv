@@ -24,7 +24,6 @@ fruits base,description,75,Quercus,base flat,95
 fruits apex,description,74,Quercus,apex depressed,95
 leaf acumen,size,74,Castanopsis borneensis,acumen c. 10 mm long,8
 sapwood,colour,72,Castanopsis acuminatissima,Sapwood yellowish,7
-female flowers,description,67,Fagaceae,Female flowers sessile,1
 fruits wall,texture,67,Castanopsis,wall woody,4
 inner bark,description,65,Castanopsis,inner bark granular or fibrous,4
 lateral veins,venation,63,Lithocarpus andersonii,lateral veins thin,37
@@ -33,13 +32,14 @@ cupules wall,texture,59,Lithocarpus andersonii,wall woody,37
 fruits,indumentum,59,Quercus,glabrous and shining or densely tomentose,95
 cupules wall,description,58,Fagaceae,external wall muricate,2
 pistillode,description,58,Fagaceae,pistillode absent or present,1
+female flowers,description,55,Fagaceae,Female flowers sessile,1
 edge,description,52,Quercus,edge of lamellae entire,95
 male flowers,count,51,Fagaceae,Male flowers solitary or in dichasial clusters of 3--7(--30) along the rachis,1
 fruits scar,description,50,Lithocarpus andersonii,scar deeply concave,37
 fruits scar,size,50,Lithocarpus andersonii,0.8--1.3 cm diameter,37
 leaves,texture,50,Castanopsis hypophoenicea,rarely thick-coriaceous,19
 cupules,count,47,Fagaceae,at maturity indehiscent or splitting into 2--8 (or more) equal or unequal segments,2
-male flowers,description,47,Fagaceae,sessile,1
+male flowers,description,44,Fagaceae,sessile,1
 appendages,description,40,Castanopsis,spines branched or unbranched,4
 lamellae,description,37,Lithocarpus andersonii,lamellae distinct,37
 petiole,indumentum,37,Castanopsis acuminatissima,glabrous,7
@@ -66,11 +66,11 @@ leaves,indumentum,15,Castanopsis motleyana,glabrous above,24
 ovary,description,15,Fagaceae,ovary inferior,1
 buds,size,14,Quercus argentata,2--3 x 2--2.5 mm,99
 cupules stalk,size,14,Castanopsis clemensii,stalk c. 0.5 cm long,12
-female inflorescences,description,14,Fagaceae,Female,1
 ovary,size,14,Quercus argentata,0.8--1 mm across,99
 sapwood,description,14,Quercus,Sapwood of various colour,95
 bracts,indumentum,13,Quercus,bracts and bracteoles densely tomentose or minutely hairy,95
 cupules base,indumentum,13,Quercus chrysotricha,pubescent on both surfaces,100
+female inflorescences,description,13,Fagaceae,Female,1
 styles,indumentum,13,Castanopsis,densely hairy at the base,4
 female inflorescences,indumentum,12,Quercus argentata,densely hairy,99
 female inflorescences,count,11,Quercus elmeri,Female inflorescences 3--4-flowered,101

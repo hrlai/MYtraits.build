@@ -353,6 +353,20 @@ stopifnot(
   flora_match_organ("blades elliptic", flora_part_organs) == "lamina",
   is.na(flora_match_organ("elliptic", flora_part_organs))
 )
+# a label-only piece is not a clause; an organ in a comma list is kept (#263)
+stopifnot(identical(
+  flora_label_only(
+    c("Flowers", "Male flowers", "Inflorescence", "twig", "Flowers white"),
+    c(
+      "Flowers",
+      "Male flowers",
+      "Inflorescence, twig and petiole pubescent",
+      "twig",
+      "Flowers white"
+    )
+  ),
+  c(TRUE, TRUE, FALSE, FALSE, FALSE)
+))
 # size: a dimension pair wins; a diameter is scored as width with a note
 s <- flora_size_rows("fruit_length", "fruit_width", "fruit 2–3 × 1 cm")
 stopifnot(identical(unique(s$trait), c("fruit_length", "fruit_width")))

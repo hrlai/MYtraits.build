@@ -7,7 +7,6 @@ petiole,indumentum,46,Sterculiaceae,glabrous to densely stellate hairy,331
 sapwood,colour,45,Firmiana,Sapwood white,337
 inner bark,colour,44,Firmiana,inner bark pale brown-yellow,337
 calyx,description,42,Firmiana,calyx with a more or less developed tube (Bornean species) with nectary disc at base inside,337
-flowers,description,42,Firmiana,Flowers often brightly coloured,337
 calyx lobes,description,41,Sterculiaceae,lobes often more or less united at base,331
 inflorescences,indumentum,39,Scaphium,with sparse to dense stellate hairs,378
 twigs,description,38,Heritiera,Twigs slender,340
@@ -19,6 +18,7 @@ petiole,description,34,Sterculiaceae,petioles often long and with pulvinus,331
 styles,description,34,Sterculiaceae,styles simple or divided into lobes,331
 leaf base,description,31,Leptonychia,symmetric,359
 androgynophore,size,30,Firmiana malayana,exserted by up to 5 mm,339
+flowers,description,29,Firmiana,Flowers often brightly coloured,337
 leaf surface,colour,28,Pterospermum,green,369
 buttresses,description,26,Sterculiaceae,buttresses present,331
 calyx,size,26,Heritiera albiflora,c. 5 mm long,342
@@ -44,7 +44,6 @@ seeds,description,16,Commersonia,Seeds many,334
 styles,indumentum,16,Leptonychia caudata,with sparse simple hairs,361
 stigma,count,15,Leptonychia,stigma 2--5-lobed,359
 twigs,colour,14,Scaphium,Twigs pale brown to brown,378
-leaves,description,13,Pterospermum,often heteromorphic (sapling leaves often peltate or lobed),369
 calyx,count,12,Sterculiaceae,calyx 3--5-lobed,331
 flowers,indumentum,12,Firmiana,covered with stellate hairs,337
 fruits,texture,12,Sterculiaceae,woody to spongy-fibrous,331
@@ -112,6 +111,7 @@ leaf basal veins,size,3,Heritiera globosa,becoming obvious about 1--2 mm from ba
 leaf blade,size,3,Heritiera borneensis,(3--)8--10 x 2--5 cm,345
 leaflets,description,3,Heritiera albiflora,leaflets usually of unequal size,342
 leaves,count,3,Scaphium,(that of saplings often with 5 or more deep lobes),378
+leaves,description,3,Pterospermum,often heteromorphic (sapling leaves often peltate or lobed),369
 rachis,description,3,Scaphium longipetiolatum,angular-striate,383
 styles,count,3,Leptonychia,style 1,359
 calyx,persistence,2,Pterocymbium,calyx persistent,365

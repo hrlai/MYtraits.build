@@ -1,12 +1,11 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,96,Sapindaceae,"About 150 genera with c. 2000 species, widespread in tropical and subtropical regions of the world, especially well represented in South America",264
-flowers,description,65,Sapindaceae,in female flowers present as staminodes with non-opening anthers,263
 sepals,description,64,Sapindaceae,rarely more,263
 inflorescences,description,62,Sapindaceae,pseudoterminal,263
 leaflets,texture,62,Ganophyllum,Leaflets herbaceous to stiffly parchment-like,289
 fruits,description,57,Alectryon,Fruits sessile or short-stalked,271
 lateral veins,description,57,Alectryon glaber,ending free or in marginal teeth,273
-leaflets,description,56,Sapindaceae,Leaflets alternate to opposite,263
+leaflets,description,55,Sapindaceae,Leaflets alternate to opposite,263
 petals,description,55,Sapindaceae,free,263
 petiolules,size,55,Alectryon glaber,petiolules 1--8 mm long,273
 leaflets,indumentum,54,Alectryon,Leaflets variably hairy to glabrous,271
@@ -23,6 +22,7 @@ disc,description,36,Sapindaceae,disc complete or interrupted,263
 lateral veins,venation,36,Alectryon,lateral veins ending free or the upper ones looping and joining near the margin,271
 petiole,description,35,Arytera,petioles subterete,276
 bracts,description,34,Sapindaceae,bracts and bracteoles present,263
+flowers,description,33,Sapindaceae,in female flowers present as staminodes with non-opening anthers,263
 fruit wall,texture,33,Cubilia,fruit wall coriaceous,279
 ovary,description,32,Sapindaceae,lobed or not,263
 petiolules,description,32,Arytera,petiolules usually consisting of pulvinus only,276
@@ -42,8 +42,8 @@ anthers,indumentum,25,Arytera,anthers pilose or glabrous,276
 petal blade,size,25,Arytera litoralis,claw 0.1--0.4 mm long,277
 cymules,description,24,Guioa,cymules in cincinnate to dichasial clusters,295
 petal scales,description,24,Sapindaceae,scales crested or not,263
-seeds,description,24,Sapindaceae,sometimes compressed,263
 fruits,indumentum,23,Allophylus,mostly almost glabrous when ripe,273
+seeds,description,23,Sapindaceae,sometimes compressed,263
 stigma,description,23,Alectryon,stigma grooved or with reflexed lobes,271
 petiole,size,22,Alectryon glaber,(0.5--)1--2 mm thick,271
 petal blade,description,21,Mischocarpus,without crest,329
@@ -53,7 +53,6 @@ ovules,count,20,Sapindaceae,ovules 1 or 2 per locule,263
 appendages,description,19,Nephelium,warty to spiny,333
 petal scales,indumentum,19,Lepisanthes,sometimes only represented by a hairy rim or a pair of small auricles,309
 hilum,description,18,Cubilia,hilum large,279
-leaves,description,18,Ganophyllum,leaves,289
 lobes,description,18,Arytera,the lobes distinctly recurved in fruit,276
 petal blade,indumentum,18,Trigonachras,claw densely ciliate,362
 anthers,description,17,Cubilia,anthers adnate,279
@@ -71,6 +70,7 @@ stamens,description,14,Sapindaceae,inserted within the disc,263
 embryo,description,13,Sapindaceae,embryo usually thick,263
 indumentum,description,13,Arytera,Indumentum of solitary,276
 inflorescences,colour,13,Guioa,usually few-flowered,295
+leaves,description,13,Ganophyllum,leaves,289
 anthers,colour,12,Mischocarpus,connective with a lighter coloured wart at the top,330
 appendages,size,12,Cubilia cubili,to 2 mm long,281
 filaments,description,12,Cubilia,filaments flattened,279

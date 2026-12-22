@@ -692,7 +692,7 @@ parse_description <- function(p) {
     ungroup() |>
     select(-sentence, -piece)
   unmapped <- cl |>
-    filter(!scored, !hair_done) |>
+    filter(!scored, !hair_done, !flora_label_only(text, piece_text)) |>
     transmute(
       trait = NA_character_,
       trait_value_raw = text,
