@@ -7,7 +7,6 @@ leaf lateral veins,count,153,Alphonsea borneensis,10--18 pairs,12
 leaves,colour,144,Hubera,not white or glaucous beneath,70
 twigs,indumentum,142,Annonaceae,medullary rays widening outwards generally obvious to the naked-eye as a stellate pattern in cross-section,1
 leaves,texture,141,Dasymaschalon,Leaves chartaceous to subcoriaceous,26
-flowers,description,136,Annonaceae,solitary,1
 fruiting pedicels,size,131,Trivalvaria,Fruiting pedicels short (rarely more than 1 cm long),184
 monocarps,count,128,Annonaceae,with 1–many seeds arranged in 1 or more rows,2
 inner petals,description,125,Alphonsea,inner petals smooth or wrinkled,11
@@ -35,16 +34,17 @@ outer petals,indumentum,62,Alphonsea havilandii,densely adpressed brown hairy ou
 inner petals,indumentum,61,Meiogyne,generally hairy (short-tomentose to densely villose) except for the grooved and warty (verrucose) lower part inside,80
 bracts,size,60,Alphonsea havilandii,c. 1.5 x 2 mm,12
 connective,description,53,Annonaceae,connective mostly with a truncate dilated apex,2
-leaves,description,52,Annonaceae,entire,1
 bracts,description,50,Alphonsea havilandii,medial bract broadly ovate,12
 carpels,indumentum,50,Neo-uvaria,hairy,121
 monocarps apex,description,50,Mitrephora,apex rounded,92
+leaves,description,49,Annonaceae,entire,1
 monocarps,indumentum,47,Alphonsea havilandii,covered with very short brown or golden brown hairs,13
 stigma,description,42,Annonaceae,stigma capitate,2
 leaf intercostal venation,description,41,Alphonsea borneensis,obscure above,12
 pedicels,description,39,Marsypopetalum,pedicels short and erect,78
 leaf midrib,venation,36,Phaeanthus,midrib and lateral veins furrowed or flush above,136
 stamens,description,36,Annonaceae,stamens hypogynous,2
+flowers,description,33,Annonaceae,solitary,1
 petiole,description,33,Popowia,petioles short,165
 petals,texture,31,Anaxagorea,petals fleshy,18
 indumentum,indumentum,29,Annonaceae,sometimes stellate hairs or more rarely scales,1
