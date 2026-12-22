@@ -8,16 +8,16 @@ description: Extract or resume trait data from Malaysian Flora family treatments
 People start from [`README.md`](README.md): the commands in order and a
 glossary of the terms used here.
 
-One family treatment becomes one dataset `data/<Author_Year>/`. Treat FPM
-and TFSS treatments as separate sources and datasets, even when they cover the
-same family: different authors require distinct source citations. Use each
-treatment's own author and year as its dataset ID; drop hyphens from the
-surname (`CampbellGasis_1996`), because `build_setup_pipeline()` turns the ID
-into R object names; if IDs collide, agree on
-distinct IDs before writing data. Process one family at a time; report results
-after each unless the user requests a pause. Process a large family in one
-run; stop partway only when the prompt or the user asks for a pause
-(Soepadmo_2000 processed 100 species in one run).
+One family treatment becomes one dataset `data/<Author_Year>/`. Treat FPM and
+TFSS treatments as separate sources and datasets, even when they cover the same
+family: different authors require distinct source citations. Use each
+treatment's own author and year as its dataset ID; drop hyphens from the surname
+(`CampbellGasis_1996`), because `build_setup_pipeline()` turns the ID into R
+object names; if IDs collide, agree on distinct IDs before writing data. Process
+one family at a time, also in a bundle of small families that share a PR; commit
+each before starting the next. Process a large family in one run; stop partway
+only when the prompt or the user asks for a pause (Soepadmo_2000 processed 100
+species in one run).
 
 - **Do not run `build.R`** unless the user or the prompt asks (for example
   an overlap check). Per-dataset checks (`dataset_test()`,
@@ -309,14 +309,24 @@ invent an unprinted character.
   Segment it at infraspecific rank and retain the species parent. Do not create
   a separate species-level morphological row merely because the heading starts
   with a species name.
-- Keys to subspecies, varieties or other infraspecific ranks remain keys and
-  are not trait evidence. Their labels establish parentage only.
-- A **forma** heading ("forma sarawakensis W.J. de Wilde", in a "Key to
-  forms") is a formal infraspecific rank: segment it with its own header
-  (`taxon_rank = forma`, name as printed "Knema percoriacea forma
-  sarawakensis"; alignment writes "f."), score it like a variety and let it
-  inherit from the species. It is not an informal form merged into the
-  species with a `form` context (provisional, DeWilde_2000 question 2).
+- **Described only inside a key: not scored** (user, 2026-12-07). A
+  subspecies, variety or form printed only in a "Key to varieties" (or
+  subspecies, or forms) under its species gets no trait rows: not from the
+  couplet, not from text after its name, and no values inherited from the
+  species. Keep each annotation as one unmapped `Infraspecific annotation` row
+  at its rank and list the taxon in `taxon_flags.csv` (as in Kochummen_2000).
+  A taxon with its own treatment after the key is scored as above. A
+  climbing variety annotated in a key to *species* still gets its habit
+  (standing rule).
+  **DEFER** (user, 2026-12-22): merged datasets that still score or inherit for
+  these taxa (Adema_1996, Ashton_2004, Ashton_2011, Chai_2002, DeWilde_2000,
+  Hou_2000, Jones_1995, Mabberley_2007, Ng_2002, Wilkie_2011) stay as they are;
+  #262 tracks their rebuild. Do not copy their parsers' handling of keys.
+- A **forma** ("forma sarawakensis W.J. de Wilde") is a formal infraspecific
+  rank (`taxon_rank = forma`, name as printed "Knema percoriacea forma
+  sarawakensis"; alignment writes "f."). Treat it like a variety. It is not an
+  informal form merged into the species with a `form` context (provisional,
+  DeWilde_2000 question 2).
 
 ### Vouchers and figures
 
@@ -627,15 +637,8 @@ had 60 species-level headings, and contained infraspecific headings.
   entirely (Adema_1996 Cardiospermum and Dodonaea had no flag): list every name
   after a dot leader in the keys and check each is in `taxon_flags.csv`.
   Annotations in a key to varieties or subspecies under a species description
-  are a separate case, treated three ways so far: unmapped (Kochummen_1995,
-  Kochummen_2000), scored at variety rank (Jones_1995) and inherited
-  (Ashton_2004); Kochummen_2000 question 3 asks for one rule. The rule,
-  confirmed by three families (Ng_2002 question 1, Mabberley_2007 question 4,
-  Chai_2002 *Isonandra lanceolata* p. 220), follows Jones_1995: couplet lines
-  dropped, the description after each variety or subspecies name scored at that
-  rank, silent traits inherited from the species. The unlabelled distribution
-  and ecology lines of these taxa get a label in `post_blocks` (`dist_start`,
-  `eco_start` in the segmenters).
+  are a separate case: kept as unmapped rows, not scored ("Infraspecific
+  taxa").
 - Segment with `flora_segment()` rather than flattening all treatment pages into
   one text string and slicing between species matches. Its line/page provenance
   and section handling preserve page turns and permit clauses in Ecology or
@@ -723,7 +726,8 @@ skill").
   When the statement names no alternative, set `single_term = TRUE` on that
   higher-rank row: it is then copied when every member that scores the trait
   includes all its levels (provisional, Jaman_2020 question 7).
-- Use `flora_inherit_infraspecific()` for `subsp.`/`var.` silent on a trait.
+- Use `flora_inherit_infraspecific()` for `subsp.`/`var.` silent on a trait,
+  except taxa described only inside a key ("Infraspecific taxa").
 - Monogeneric family: both family and genus are copied down
   (`rank_scored_from` = `genus` or `family`; Yao_2010). If the family has no
   description of its own, ignore the family rank: the genus and species
@@ -1031,17 +1035,39 @@ a genus or group statement use that `rank_scored_from`; never copy hedged
 statements. Extent of occurrence, linear range and population size are not
 traits; mention them in the report.
 
-## Parallel processing
+## Rounds and parallel processing
 
-Only after the shared scripts and dictionary are stable. One family per agent,
-one branch per family; issue per family with family, flora (FPM or TFSS),
-dataset id and these
-standing rules. Completion requires the source reconciliation in step 11, not
-just `dataset_test()` passing; attach QA tables and a summary of unmapped terms
-and questions. Start with small families to grow the dictionary, merge
-dictionary additions centrally, and keep `config/traits.yml` changes out of
-family branches. Family branches may change this skill (next section), so
-merge each family PR before starting a branch that depends on its changes.
+A wave runs as short rounds: a few family PRs, then one follow-up PR, then the
+next round. The parent issue lists the rounds and the merge order.
+
+**Family PRs.** One agent and one branch per issue, from
+`.github/prompts/extract-flora.md`. Treatments of 45 pages or fewer share an
+issue and a PR: up to four, about 100 pages together (user, 2026-12-22).
+Completion requires the source reconciliation in step 11, not just
+`dataset_test()` passing.
+
+- Families in one round can run in parallel. Each extraction needs only its own
+  PDF, so it can run in the cloud. Work that rebuilds other datasets
+  (`scripts/`, the dictionary) needs every PDF, so it runs locally.
+- Two local families at once need a worktree each, with junctions to the main
+  clone's library and PDFs. From the worktree:
+  `cmd /c mklink /J .uvr <main clone>\.uvr`, and the same for
+  `inst\extdata\myflora`. Remove both junctions with `cmd /c rmdir <link>`
+  before removing the worktree, or the originals can be deleted.
+- Merge in the parent issue's order. When one merges, each open family PR of
+  the round merges `origin/main`, keeps both sets of dictionary rows,
+  regenerates `build.R` and `config/taxon_list.csv`, reruns its own build and
+  says so in its summary.
+
+**Follow-up PR.** After the round's families merge, one local session works
+through their "Skill issues not fixed": fix what is general, run the full
+`flora_rebuild()`, and give everything left a home (**DEFER**: this file's open
+questions, an issue, or a `metadata.yml` question). It then updates the next
+round's issues with what changed.
+
+**Next round.** Start it when the follow-up PR merges. If this round's PRs wait
+only for review, start the next round's families anyway from `origin/main` and
+merge `main` before opening their PRs. Keep at most two rounds open.
 
 ## Changing this skill
 
@@ -1063,6 +1089,9 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   that dataset's `metadata.yml`, until a second family confirms it; then drop
   the marker in a `confirmed` change.
 - Never edit `config/traits.yml` from a family branch.
+- In a wave, leave changes to `scripts/` to the round's follow-up PR, unless no
+  workaround in `raw/` is possible: parallel families would conflict, and each
+  change costs a full rebuild.
 - Commit each logical change separately from data commits, with the prefix
   `skill:`. The commit body states the problem, the evidence (taxon and page)
   and the change. Dictionary additions get their own commit.
@@ -1091,15 +1120,18 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   writing"). Use the glossary's pairings; add a missing term there.
 - List every change in the PR under "Skill changes made" (file, change, kind:
   `new`, `generalised`, `confirmed` or `removed`, reason, evidence, regression
-  result) and unfixed problems under "Skill issues not fixed".
+  result) and unfixed problems under "Skill issues not fixed". Explain each
+  unfixed problem in a few plain words with one short example from the flora, so
+  the user can decide without opening another page.
 
 ## Open questions for the user
 
-This is the register of undecided skill questions; the GitHub issues that
-raised them are closed. When a family meets one of these cases, apply the
-current treatment, record a metadata question, and raise the decision in
-the PR. When the user decides, change the rule and delete the item here.
-Rules marked `provisional (<ID> question N)` are tracked by that marker
+This is the register of undecided skill questions; the GitHub issues that raised
+them are closed. Every item is a **DEFER**. When a family meets one of these
+cases, apply the current treatment, record a metadata question, and list it
+under "Deferred" in the PR; do not stop to ask. When the user decides, change
+the rule and delete the item here. Rules marked `provisional (<ID> question N)`
+are tracked by that marker
 (`grep -n provisional SKILL.md references/scoring_rules.md`), not listed here.
 
 - **Hedged statements.** Confirm whether accepted Yao_2010 hedges should
@@ -1116,18 +1148,18 @@ Rules marked `provisional (<ID> question N)` are tracked by that marker
 - **One piece giving two sizes for two forms** (Shorea ovalis p. 302,
   Ashton_2004). Now the first size is scored. Options: first size, both
   as separate observations with a `form` context, or unmapped (#171).
-- **Indumentum sentences listing several organs** ("Twig, inflorescence,
-  petiole and leaf bud persistently pubescent", about 700 Ashton_2004 rows,
-  question 10; "Twigs, buds and stipules with dense rusty stellate hairs",
-  Pterospermum p. 368, Wilkie_2011). Now unmapped. Options: split into
-  `stem_hairs` and `leaf_hairs_adult_leaves` when the organ is listed and the
-  hairs are persistent, or keep unmapped (#171). The AusTraits sister
-  skill copies such a sentence into each listed organ's sentence and
-  reads only hairs from it (Chinnock_2007_2). A sentence for the whole
-  plant, "Parts glabrous." (96 Ashton_2011 species), is scored as
-  `stem_hairs` and `leaf_hairs_adult_leaves` = glabrous; "Young parts
-  glabrous" and "Exposed living parts ... hairy" stay unmapped
-  (provisional, Ashton_2011 question 3).
+- **Indumentum sentences listing several organs** ("Twig, inflorescence, petiole
+  and leaf bud persistently pubescent", about 700 Ashton_2004 rows, question 10;
+  "Twigs, buds and stipules with dense rusty stellate hairs", Pterospermum p.
+  368, Wilkie_2011). Now unmapped. Options: split into `stem_hairs` and
+  `leaf_hairs_adult_leaves` when the organ is listed and the hairs are
+  persistent, or keep unmapped (#171). The AusTraits sister skill copies such a
+  sentence into each listed organ's sentence and reads only hairs from it
+  (Chinnock_2007_2). **DEFER** (user, 2026-12-22): ask the botanists first; wave
+  5 leaves these sentences unmapped. A sentence for the whole plant, "Parts
+  glabrous." (96 Ashton_2011 species), is scored as `stem_hairs` and
+  `leaf_hairs_adult_leaves` = glabrous; "Young parts glabrous" and "Exposed
+  living parts ... hairy" stay unmapped (provisional, Ashton_2011 question 3).
 - **Caudate, cuspidate and tapering** have no level: `leaf_apex_shape`
   lacks caudate and cuspidate, and a "tapering" base may be cuneate or
   attenuate (Sterculia cuspidata, S. stipulata, Wilkie_2011). Now
