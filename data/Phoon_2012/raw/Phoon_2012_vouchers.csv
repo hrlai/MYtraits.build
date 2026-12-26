@@ -1,0 +1,58 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Anacolosa frutescens,holotype,L,L0038937,Blume,2168,,"Java, Mt Salak",,Indonesia,"Type, p.301",Type of the basionym Stemonurus frutescens Blume (printed 'fructescens').
+Anacolosa frutescens,isotype,L,L0038938–L0038940,Blume,2168,,"Java, Mt Salak",,Indonesia,"Type, p.301",Type of the basionym Stemonurus frutescens Blume (printed 'fructescens').
+Anacolosa frutescens,isotype,P,,Blume,2168,,"Java, Mt Salak",,Indonesia,"Type, p.301",Type of the basionym Stemonurus frutescens Blume (printed 'fructescens').
+Anacolosa frutescens,isotype,U,,Blume,2168,,"Java, Mt Salak",,Indonesia,"Type, p.301",Type of the basionym Stemonurus frutescens Blume (printed 'fructescens').
+Anacolosa frutescens,holotype,L,L0038934,Maingay,386,,Melaka,Melaka,Malaysia,"Type, p.301",Type of the synonym Anacolosa heptandra Maingay ex Mast.
+Anacolosa frutescens,isotype,L,L0038935–L0038936,Maingay,386,,Melaka,Melaka,Malaysia,"Type, p.301",Type of the synonym Anacolosa heptandra Maingay ex Mast.
+Anacolosa frutescens,isotype,P,,Maingay,386,,Melaka,Melaka,Malaysia,"Type, p.301",Type of the synonym Anacolosa heptandra Maingay ex Mast.
+Erythropalum scandens,holotype,L,L0039042,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.304",Type of the accepted name.
+Erythropalum scandens,isotype,L,L0039043–L0039045,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.304",Type of the accepted name.
+Erythropalum scandens,isotype,P,,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.304",Type of the accepted name.
+Erythropalum scandens,syntype,P,,Griffith,s.n.,1836-02-17,Tanintharyi [Tenasserim],,Myanmar,"Type, p.304",Type of the synonym Modeccopsis vaga Griff. (Erythropalum vagum).
+Harmandia mekongensis,holotype,P,,Harmand,1322,,Attopeu,,Laos,"Type, p.307",Type of the accepted name; the printed flower description is taken from this gathering.
+Harmandia mekongensis,isotype,BM,,Harmand,1322,,Attopeu,,Laos,"Type, p.307",Type of the accepted name; the printed flower description is taken from this gathering.
+Harmandia mekongensis,isotype,L,,Harmand,1322,,Attopeu,,Laos,"Type, p.307",Type of the accepted name; the printed flower description is taken from this gathering.
+Harmandia mekongensis,isotype,P,,Harmand,1322,,Attopeu,,Laos,"Type, p.307",Type of the accepted name; the printed flower description is taken from this gathering.
+Harmandia mekongensis,figure specimen,,,Harmand,1322,,,,Laos,"Figure caption, p.308",Fig. 3 C–E
+Harmandia mekongensis,figure specimen,,,FRI,23829,,,,,"Figure caption, p.308","Fig. 3 A, B, F & G; series code"
+Harmandia mekongensis,figure specimen,,,Strugnell,16498,,,,,"Figure caption, p.308",Fig. 3 H
+Harmandia mekongensis,lectotype,CAL,,King's Coll.,7896,,Gopeng,Perak,Malaysia,"Type, p.307",Type of the synonym Harmandia kunstleri King.
+Harmandia mekongensis,isolectotype,BM,,King's Coll.,7896,,Gopeng,Perak,Malaysia,"Type, p.307",Type of the synonym Harmandia kunstleri King.
+Ochanostachys amentacea,holotype,K,K000501138,Maingay,384,,Melaka,Melaka,Malaysia,"Type, p.310",Type of the accepted name; printed 'holotype' with 'isolectotypes'.
+Ochanostachys amentacea,isolectotype,K,K000501139–K000501140,Maingay,384,,Melaka,Melaka,Malaysia,"Type, p.310",Type of the accepted name; printed 'holotype' with 'isolectotypes'.
+Ochanostachys amentacea,isolectotype,P,,Maingay,384,,Melaka,Melaka,Malaysia,"Type, p.310",Type of the accepted name; printed 'holotype' with 'isolectotypes'.
+Olax imbricata,holotype,CAL,,Roxburgh,s.n.,,Chittagong,,Bangladesh,"Type, p.313",Type of the accepted name.
+Olax imbricata,isotype,BM,,Roxburgh,s.n.,,Chittagong,,Bangladesh,"Type, p.313",Type of the accepted name.
+Olax imbricata,holotype,K,,Wall. Cat.,6779,,"W Peninsula, Courtallum",,India,"Type, p.313",Type of the synonym Olax wightiana Wall. ex Wight & Arn.; also cited as Herb. Wight 424.
+Olax imbricata,isotype,P,,Wall. Cat.,6779,,"W Peninsula, Courtallum",,India,"Type, p.313",Type of the synonym Olax wightiana Wall. ex Wight & Arn.; also cited as Herb. Wight 424.
+Olax imbricata,type,K,,Helfer,662 (798),,"Tanintharyi [Tenasserim], Mergui",,Myanmar,"Type, p.313",Type of the synonym Olax merguensis Planch. ex Mast.; printed without a type status.
+Olax imbricata,type,P,,Helfer,662 (798),,"Tanintharyi [Tenasserim], Mergui",,Myanmar,"Type, p.313",Type of the synonym Olax merguensis Planch. ex Mast.; printed without a type status.
+Olax imbricata,figure specimen,,,Gardette,EG 2200,,,,,"Figure caption, p.315",Fig. 5 A & F
+Olax imbricata,figure specimen,,,SAN,127072,,,,,"Figure caption, p.315",Fig. 5 B–E; series code
+Olax scandens,holotype,BM,,Roxburgh,s.n.,,India,,India,"Type, p.316",Type of the accepted name.
+Olax scandens,figure specimen,,,Gardette,EG 1686,,,,,"Figure caption, p.315",Fig. 5 G & H
+Scorodocarpus borneensis,holotype,FI,,Beccari,PB 1581,,Mt Matang,Sarawak,Malaysia,"Type, p.317",Type of the basionym Ximenia borneensis Baill.
+Scorodocarpus borneensis,isotype,P,,Beccari,PB 1581,,Mt Matang,Sarawak,Malaysia,"Type, p.317",Type of the basionym Ximenia borneensis Baill.
+Scorodocarpus borneensis,isotype,W,,Beccari,PB 1581,,Mt Matang,Sarawak,Malaysia,"Type, p.317",Type of the basionym Ximenia borneensis Baill.
+Strombosia ceylanica,holotype,K,K000501145,Gardner,s.n.,,Hantane,,Sri Lanka,"Type, p.321",Type of the accepted name.
+Strombosia ceylanica,isotype,BM,,Gardner,s.n.,,Hantane,,Sri Lanka,"Type, p.321",Type of the accepted name.
+Strombosia ceylanica,isotype,K,K000501146,Gardner,s.n.,,Hantane,,Sri Lanka,"Type, p.321",Type of the accepted name.
+Strombosia ceylanica,lectotype,CAL,,King's Coll.,7824,,Batang Padang District,Perak,Malaysia,"Type, p.321",Type of the synonym Strombosia rotundifolia King.
+Strombosia ceylanica,isolectotype,BM,,King's Coll.,7824,,Batang Padang District,Perak,Malaysia,"Type, p.321",Type of the synonym Strombosia rotundifolia King.
+Strombosia ceylanica,isolectotype,K,,King's Coll.,7824,,Batang Padang District,Perak,Malaysia,"Type, p.321",Type of the synonym Strombosia rotundifolia King.
+Strombosia ceylanica,holotype,K,,Maingay,1019,,Singapore,,Singapore,"Type, p.321",Type of the synonym Anacolosa maingayi Mast. (Strombosia maingayi).
+Strombosia ceylanica,isotype,P,,Maingay,1019,,Singapore,,Singapore,"Type, p.321",Type of the synonym Anacolosa maingayi Mast. (Strombosia maingayi).
+Strombosia ceylanica var. macrophylla,holotype,KEP,,Mohd. Shah,MS 1954,,"Taman Negara, Ulu Sg. Sepia, Kuala Aur",Pahang,Malaysia,"Type, p.324",Printed 'Proposed type'; the variety was in press (Kew Bull.).
+Strombosia ceylanica var. macrophylla,isotype,SING,,Mohd. Shah,MS 1954,,"Taman Negara, Ulu Sg. Sepia, Kuala Aur",Pahang,Malaysia,"Type, p.324",Printed 'Proposed type'; the variety was in press (Kew Bull.).
+Strombosia ceylanica var. macrophylla,figure specimen,,,Mohd. Shah & Mohd. Noor,MS 1954,,,,,"Figure caption, p.323",Fig. 7 (whole figure)
+Strombosia javanica,holotype,L,L0038904,Blume,s.n.,,"W Java, Mt Salak",,Indonesia,"Type, p.325",Type of the accepted name.
+Strombosia javanica,isotype,K,,Blume,s.n.,,"W Java, Mt Salak",,Indonesia,"Type, p.325",Type of the accepted name.
+Strombosia javanica,isotype,L,L0038905–L0038911,Blume,s.n.,,"W Java, Mt Salak",,Indonesia,"Type, p.325",Type of the accepted name.
+Strombosia javanica,isotype,P,P00754938,Blume,s.n.,,"W Java, Mt Salak",,Indonesia,"Type, p.325",Type of the accepted name.
+Ximenia americana,holotype,BM,,Hort. Cliffort.,483,,tropical America,,,"Type, p.327",Type of the accepted name.
+Ximenia americana,type,K,,Griffith,s.n.,,Tg. Kling [Cling],Melaka,Malaysia,"Type, p.327",Type of the synonym Ximenia subscandens Griff.; printed without a type status.
+Ximenia americana,possible type,K,,Griffith,824,,Tg. Kling [Cling],Melaka,Malaysia,"Type, p.327",Synonym Ximenia subscandens Griff.: 'According to Sleumer (1980) possibly represented by Griffith 824'.
+Ximenia americana,possible type,L,,Griffith,824,,Tg. Kling [Cling],Melaka,Malaysia,"Type, p.327",Synonym Ximenia subscandens Griff.: 'According to Sleumer (1980) possibly represented by Griffith 824'.
+Ximenia americana,possible type,P,,Griffith,824,,Tg. Kling [Cling],Melaka,Malaysia,"Type, p.327",Synonym Ximenia subscandens Griff.: 'According to Sleumer (1980) possibly represented by Griffith 824'.
+Ximenia americana var. americana,figure specimen,,,FRI,34062,,,,,"Figure caption, p.328",Fig. 8 (whole figure); series code

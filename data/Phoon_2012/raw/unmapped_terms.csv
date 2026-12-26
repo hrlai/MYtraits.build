@@ -1,0 +1,106 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,18,Olacaceae,"Pantropical, 28 genera with about 176 species widely distributed in Africa, Asia and America. In Peninsular Malaysia represented by 8 genera and 11 species.",299
+leaf,venation,17,Olacaceae,"penniveined, occasionally 3--5-pliveined",299
+calyx,division,16,Olacaceae,"calyx small, usually cupular, 3--7-dentate or -lobed, usually connate at base",299
+petals,indumentum,13,Anacolosa,"glabrous or rarely puberulous outside, hairy inside",301
+style,shape,12,Olacaceae,"style when present conical, columnar or filiform",299
+fruit stalk,size,11,Anacolosa frutescens,"stalk slender, 1--7(--10) mm long, 1--2 mm diameter",303
+lateral veins,count,11,Anacolosa frutescens,"lateral veins 4--7 pairs, occasionally drying crinkly, flat above, prominent beneath, looping near margin",303
+lateral veins,surface,11,Anacolosa frutescens,"lateral veins 4--7 pairs, occasionally drying crinkly, flat above, prominent beneath, looping near margin",303
+midrib,surface,11,Anacolosa frutescens,"midrib flat or slightly sunken above, prominent beneath",303
+bracts,persistence,10,Anacolosa frutescens,bracts and bracteoles caducous,303
+disc,description,10,Olacaceae,"nectary cup-like or annular (elsewhere of free glands, or rarely accrescent and eventually covering the fruit)",299
+fruit,shape,10,Anacolosa frutescens,apex truncate or minutely emarginated; style base persistent,303
+fruit,texture,10,Olacaceae,endocarp crustaceous to woody,299
+leaf,size,10,Anacolosa frutescens,acumen 3--12 mm long,303
+leaf,surface,10,Olacaceae,occasionally with finely tuberculate surfaces,299
+petals,shape,10,Anacolosa frutescens,"lanceolate to ovate, inside lower part concave, upper part recurved",303
+style,description,10,Olacaceae,"homostylous, rarely heterostylous",299
+calyx,size,9,Anacolosa frutescens,"calyx cupular, shortly 6-dentate, 1--1.5 mm long, 1.5--2 mm diameter, sparsely puberulous",303
+plant,description,9,Olacaceae,"some hemiparasitic (Olax, Ximenia)",299
+seed,description,9,Olacaceae,"testa thin, endosperm copious, starchy and/or oily, embryo minute",299
+anthers,shape,8,Erythropalum scandens,"connective thick, anthers cordate, c. 0.5 mm long, glabrous",306
+calyx,persistence,8,Olacaceae,"calyx persistent, occasionally expanding and accrescent with fruit and becoming fleshy (Erythropalum, Olax and Strombosia) or expanding and recurved then forming a ‘skirt’ (Harmandia)",299
+leaf,shape,8,Anacolosa frutescens,"base narrowed, rarely rounded",303
+ovary,count,8,Olacaceae,"either 1-locular with 2--3(--7) ovules pendent from the apex of a central free placenta, or partially 3--5(--7)-locular at base, each locule with a single ovule hanging from the inner angle",299
+pedicel,indumentum,8,Anacolosa frutescens,"pedicels filiform, 2--5 mm long, sparsely puberulous",303
+petals,fusion,8,Olacaceae,"petals 3--6, free or connate at base, valvate, caducous",299
+twigs,size,8,Anacolosa frutescens,"Twigs whitish brown, 2--6 mm diameter, lenticellate",301
+bole,shape,7,Anacolosa frutescens,"Bole straight or crooked, to 20 cm diameter",301
+inflorescence,arrangement,7,Ochanostachys amentacea,in opposite well-spaced clusters,310
+ovary,shape,7,Erythropalum scandens,"conical, to 2 x 1 mm",306
+stamens,arrangement,7,Olacaceae,"stamens 4--15, epipetalous or occasionally episepalous",299
+twigs,shape,7,Anacolosa frutescens,"young twigs straight, smooth",301
+bracteoles,shape,6,Erythropalum scandens,"bracteoles triangular, minute, to 1 x 1 mm, usually caducous",304
+filaments,shape,6,Erythropalum scandens,"filaments terete, to 1 mm long, glabrous",306
+inflorescence,branching,6,Anacolosa,"Inflorescences sessile cymes or fascicles, never repeatedly dichotomous",301
+inner bark,colour,6,Anacolosa frutescens,"inner bark brown to deep red, soft, fibrous; cambium pink; sap none",301
+petiole,shape,6,Anacolosa frutescens,"petioles slender, becoming stout with age, 3--15 mm long, 1--3 mm diameter, not thickened",301
+sapwood,colour,6,Anacolosa frutescens,"sapwood pale brown, yellowish brown or white, hard",301
+twigs,surface,6,Harmandia mekongensis,"Twigs drying black, slender, 1--4(--6) mm diameter, shallowly fissured, lenticellate",307
+bark,texture,4,Harmandia mekongensis,"Bark grey-brown, scaly",307
+calyx,colour,4,Erythropalum scandens,"calyx yellow turning orange red to deep red, enlarging and covering the drupe almost entirely, splitting into 3--6 segments and recurved in the mature fruit",306
+filaments,indumentum,4,Anacolosa,"filaments flat, glabrous at base, hairy at apex",301
+fruit,colour,4,Harmandia mekongensis,glaucous green turning to purple-black with a waxy bloom when dry,309
+fruit,description,4,Anacolosa,"calyx not enlarging nor splitting in the fruit; nectary disc persistent, enlarging and surrounding the drupe; style persistent",301
+bark,surface,3,Anacolosa frutescens,"Bark grey to brown, smooth or with horizontal rings or lenticellate",301
+bole,size,3,Ochanostachys amentacea,"usually with short buttresses, to 46 cm tall, 10 cm thick",310
+disc,presence,3,Scorodocarpus borneensis,staminodes none; nectary none,318
+inflorescence,count,3,Anacolosa frutescens,Flowers in clusters of (2--)5--15 per fascicle,303
+inflorescence,indumentum,3,Olax imbricata,"Inflorescences racemes, (5--)10--15 mm long, usually branched, many-flowered, sparsely pubescent",313
+leaf,texture,3,Anacolosa frutescens,chartaceous or occasionally coriaceous when dried,303
+ovary,size,3,Anacolosa frutescens,"ovary base immersed into nectary disc, the exposed portion c. 2 mm tall, c. 1 mm diameter",303
+ovules,count,3,Erythropalum scandens,ovules 2 or 3 per locule,306
+plant,armature,3,Olacaceae,"occasionally with tendrils (Erythropalum) or thorns (Olax, Ximenia)",299
+plant,size,3,Anacolosa frutescens,Small tree to 15 m tall (in Borneo to 30 m),301
+staminodes,description,3,Olax,"staminodes 5, filaments terete, narrowed towards tip, glabrous",313
+staminodes,presence,3,Olacaceae,staminodes rarely present,299
+anthers,description,2,Anacolosa,"connective thick, anthers minute, staminodes none",301
+bole,presence,2,Anacolosa frutescens,buttresses none,301
+crown,shape,2,Anacolosa frutescens,"Crown monopodial, deep and broadly pyramidal, bushy",301
+filaments,fusion,2,Olax imbricata,"filaments flat, 2--3 mm long, not entirely adnate to the petals",314
+flower,description,2,Harmandia mekongensis,"Flowers unisexual, homostylous; pedicels filiform, 0.5--1 mm long, glabrous; calyx green, cupular, c. 0.5 mm long, c. 2 mm diameter, very shortly 4-dentate, glabrous; petals green, not splitting, c...",307
+flower bud,colour,2,Anacolosa frutescens,buds whitish green,303
+leaf,colour,2,Olax scandens,dark to yellowish green when dry,316
+petals,division,2,Olax imbricata,"petals 3, splitting entirely and appearing to be 5 or 6, white",314
+petiole,surface,2,Olax imbricata,"petioles slender, 3--8 mm long, 1.5--2(--3) mm diameter, glabrous, not thickened, shallowly grooved above when old",313
+plant,presence,2,Olax,tendrils none,312
+seed,shape,2,Harmandia mekongensis,Seed oblong to ellipsoid,309
+stamens,count,2,Olax,"stamens 8, epipetalous",313
+stigma,shape,2,Ximenia,"stigma small and capitate, inconspicuously lobed",326
+style,persistence,2,Strombosia ceylanica var. ceylanica,"style persistent, tiny",322
+anthers,count,1,Olacaceae,"locules 2(--1), splitting longitudinally",299
+anthers,indumentum,1,Anacolosa frutescens,"anthers ovoid, c. 0.5 mm long, hairy on top",303
+anthers,presence,1,Olacaceae,with or without a connective,299
+basal veins,count,1,Erythropalum scandens,"basal veins 1 or 2 pairs, long and upwardly extending to about one-third of lamina length, rarely up to halfway",304
+bole,description,1,Strombosia ceylanica var. ceylanica,"buttresses numerous, steep to equal, thin to thick",321
+bracteoles,indumentum,1,Strombosia ceylanica var. macrophylla,"with red lepidote scales, denser towards apex, usually caducous",324
+bracteoles,persistence,1,Ximenia americana var. americana,"bracteoles minute, to 1 x 1 mm, usually caducous",327
+bracteoles,size,1,Erythropalum scandens,"bracteoles lanceolate, to 1 x 1 mm, usually caducous",304
+calyx,shape,1,Olacaceae,"calyx small, usually cupular, 3--7-dentate or -lobed, usually connate at base",299
+crown,colour,1,Ochanostachys amentacea,"Crown dense, conical, silvery with drooping leaves",310
+crown,description,1,Strombosia ceylanica var. ceylanica,Crown dense and spreading or thin with few small branches at top,321
+crown,size,1,Scorodocarpus borneensis,"Crown dense, rounded, small but occasionally big",317
+disc,persistence,1,Erythropalum scandens,nectary persistent but not enlarging,306
+female flower,description,1,Harmandia mekongensis,"Female flowers: petals 6--8; staminodial tube without anthers; ovary superior, conical, c. 1 mm long, completely 1-locular, style shortly conical, c. 0.5 mm long, stigma shortly 3-lobed (Laos, Harm...",307
+flower,count,1,Olacaceae,3--7-merous,299
+flower bud,shape,1,Strombosia ceylanica var. macrophylla,"Flower buds green, ovoid, c. 1 x 1 mm",324
+fruit,arrangement,1,Ochanostachys amentacea,"Fruit pendulous on a slender stalk; stalk (1.5--) 2--3(--8) mm long, 2--3 mm diameter",310
+fruit,size,1,Ochanostachys amentacea,"pericarp thin, often tuberculate when mature",310
+fruit,surface,1,Strombosia javanica,"drupes green ripening yellowish green, cream or yellow, glaucous when fresh",325
+inflorescence,description,1,Anacolosa frutescens,on small woody bracteolate axes,303
+inflorescence,size,1,Strombosia ceylanica var. macrophylla,Inflorescences sessile,324
+inner bark,presence,1,Ochanostachys amentacea,"latex milky white, in tiny droplets, sticky and slow appearing",310
+leaf,arrangement,1,Olax scandens,Leaves almost distichous,316
+male flower,description,1,Harmandia mekongensis,"Male flowers: petals 4; stamens 4, epipetalous, filaments glabrous, 1--1.5 mm long, connate into a tube with free anthers on top, connective thick, anthers cordate, c. 0.5 mm long (Laos, Harmand 13...",307
+ovules,description,1,Olacaceae,"ovule anatropous, usually 2 or 1 integuments, or without an integument (parasitic species)",299
+peduncle,indumentum,1,Strombosia javanica,"peduncles 5--10 mm long, puberulous",325
+petals,persistence,1,Olacaceae,"petals 3--6, free or connate at base, valvate, caducous",299
+petiole,indumentum,1,Olax scandens,"petioles slender, 4--12 mm long, 1--2 mm diameter, coppery puberulous, not thickened, when old not grooved above",316
+plant,arrangement,1,Olax scandens,"scandent branches pendulous, often thorny, on old wood long and curved like a rhinoceros horn",316
+stem,colour,1,Erythropalum scandens,"Stems whitish brown or green to brownish green, 2--10 mm diameter, slender, occasionally branched, lenticellate",304
+stem,size,1,Erythropalum scandens,"Stems whitish brown or green to brownish green, 2--10 mm diameter, slender, occasionally branched, lenticellate",304
+stigma,division,1,Olacaceae,"stigma minute, shortly 3--5-lobed",299
+tendrils,description,1,Erythropalum scandens,"Tendrils axillary, simple, 1--3 mm diameter, becoming woody, thickened distally, narrowed again at tip, glabrous, smooth or lenticellate",304
+twigs,colour,1,Anacolosa frutescens,"Twigs whitish brown, 2--6 mm diameter, lenticellate",301
+twigs,indumentum,1,Olax imbricata,"Twigs to 8 mm diameter, shallowly fissured, lenticellate, glabrescent",313
