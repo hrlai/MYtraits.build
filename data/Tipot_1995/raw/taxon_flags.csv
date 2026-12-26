@@ -1,0 +1,16 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Olacaceae,family,accepted,20,
+Anacolosa,genus,accepted,13,
+Anacolosa frutescens,species,accepted,38,
+Harmandia,genus,accepted,14,Monotypic genus.
+Harmandia mekongensis,species,accepted,38,
+Ochanostachys,genus,accepted,12,Monotypic genus.
+Ochanostachys amentacea,species,accepted,41,
+Scorodocarpus,genus,accepted,14,Monotypic genus.
+Scorodocarpus borneensis,species,accepted,47,
+Strombosia,genus,accepted,13,
+Strombosia javanica,species,accepted,44,
+Strombosia ceylanica,species,accepted,42,
+Erythropalum scandens,species,key annotation,2,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
+Ximenia americana,species,key annotation,1,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
+Olax imbricata,species,key annotation,1,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."

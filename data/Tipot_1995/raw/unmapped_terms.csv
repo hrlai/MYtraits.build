@@ -1,0 +1,75 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,15,Olacaceae,"Pantropical, 27 genera with c. 170 species. In Sabah and Sarawak, represented by 8 genera with 9 species of trees, shrubs and climbers.",271
+calyx,shape,10,Olacaceae,"calyx often cup-like, shortly 3--7-lobed or dentate",271
+fruit,texture,10,Olacaceae,exocarp thin or fleshy,271
+leaf,venation,8,Olacaceae,pinnately veined with the lateral veins rather distant,271
+calyx,division,7,Olacaceae,"calyx often cup-like, shortly 3--7-lobed or dentate",271
+seed,description,7,Olacaceae,with thin testa and abundant endosperm,271
+inflorescence,arrangement,6,Anacolosa,in axillary cymes or fascicles,274
+inner bark,colour,6,Anacolosa frutescens,inner bark reddish,274
+lateral veins,count,6,Anacolosa frutescens,"lateral veins 5--7 pairs, ascending, rather distant, lowest pair close to the base, faint on upper surface, conspicuous and slightly raised below",275
+lateral veins,surface,6,Anacolosa frutescens,"lateral veins 5--7 pairs, ascending, rather distant, lowest pair close to the base, faint on upper surface, conspicuous and slightly raised below",275
+leaf,surface,6,Olacaceae,when dry often with parchment-like and/or finely tuberculate surface,271
+petals,fusion,6,Olacaceae,"petals 3--7, free or joined below",271
+petals,indumentum,6,Anacolosa frutescens,"petals 6, ovate-lanceolate, glabrous or rarely puberulous outside, 2--3 x 1--1.5 mm",275
+sapwood,colour,6,Anacolosa frutescens,Sapwood yellow to pale red,274
+style,shape,6,Anacolosa,style short and thickened at base,274
+anthers,shape,5,Anacolosa,anthers ovoid,274
+bole,shape,5,Ochanostachys amentacea,bole straight to (often) rather poorly formed,278
+calyx,persistence,5,Olacaceae,sometimes accrescent,271
+disc,description,5,Anacolosa,"disc hypogenous, fused with the ovary-wall, 6-denticulate or furrowed",274
+leaf,colour,5,Anacolosa frutescens,brownish and dull in dry state,275
+ovary,count,5,Anacolosa,"ovary superior, incompletely 2(--3)-celled below, 1-celled above",274
+ovules,count,4,Anacolosa,"ovules 2(--3), unitegmic, pendant",274
+petals,shape,4,Anacolosa frutescens,"petals 6, ovate-lanceolate, glabrous or rarely puberulous outside, 2--3 x 1--1.5 mm",275
+calyx,size,3,Anacolosa frutescens,c. 3 mm in diameter,275
+filaments,fusion,3,Harmandia,filaments fused into a tube with the free anthers on top,275
+fruit,description,3,Anacolosa,"Fruit a drupe, surrounded by the enlarged disc, tipped by the remains of the style, seated on the small persistent calyx",274
+ovary,arrangement,3,Anacolosa,placentation central,274
+ovary,shape,3,Harmandia,"ovary pyramidal, 1-celled",275
+petiole,shape,3,Ochanostachys amentacea,"stalk slender, 1.5--2.5 cm, with a faint, darker, 5 mm, apical knee",278
+style,size,3,Harmandia mekongensis,"ovary conical, tapering to a short style",277
+twigs,colour,3,Anacolosa frutescens,Twigs greyish brown or whitish,274
+bark,texture,2,Ochanostachys amentacea,"shedding off into thin, irregular scales, exposing lighter coloured patches, giving a dippled appearance",278
+filaments,size,2,Anacolosa,filaments short,274
+fruit,shape,2,Strombosia javanica,"apex truncate, crowned by the remains of the calyx, disc and style",284
+fruit,size,2,Harmandia mekongensis,"endocarp woody, c. 0.5 mm thick",277
+fruit stalk,size,2,Ochanostachys amentacea,on a slender peduncle of c. 2 mm,278
+inflorescence,count,2,Anacolosa frutescens,Flowers in axillary clusters of 5--15,275
+inflorescence,size,2,Harmandia,"Inflorescences short, axillary racemes",275
+plant,description,2,Scorodocarpus,Garlic-smelling tree,278
+stamens,arrangement,2,Harmandia,"stamens 4, epipetalous",275
+stamens,fusion,2,Scorodocarpus,"stamens 8--10, in pairs, joined halfway down, and attached to the base of petal",281
+staminodes,description,2,Harmandia,staminodal tube without anthers,275
+twigs,shape,2,Harmandia mekongensis,"Twigs slender, dark brown to black, striate and slightly zig-zag",277
+anthers,indumentum,1,Anacolosa frutescens,anthers hairy,275
+bark,size,1,Harmandia mekongensis,"Bark thin, pale brown to whitish, flaky",277
+bark,surface,1,Anacolosa frutescens,"Bark smooth to papery or mottled, greenish grey",274
+bole,branching,1,Strombosia ceylanica,"bole straight, closely branched, sometimes buttressed",284
+bole,presence,1,Scorodocarpus,without buttresses,278
+bole,size,1,Scorodocarpus borneensis,"bole straight, to 25 m",281
+calyx,colour,1,Harmandia mekongensis,with an enlarged pale red and fleshy calyx below,277
+calyx,indumentum,1,Anacolosa frutescens,glabrous or pale rusty-puberulous,275
+crown,shape,1,Strombosia javanica,crown dense and narrow,284
+crown,size,1,Scorodocarpus borneensis,"crown small, dense",281
+disc,presence,1,Olacaceae,disc present,271
+filaments,indumentum,1,Strombosia javanica,filaments ciliate at the apex,284
+filaments,shape,1,Strombosia,"filaments flat, with simple hairs",283
+inflorescence,indumentum,1,Scorodocarpus borneensis,"Inflorescences racemose, to 4 cm, rusty to greyish puberulous",281
+inner bark,presence,1,Ochanostachys amentacea,"inner bark finely fibrous, yellowish brown, with discrete droplets of white latex",278
+leaf,shape,1,Harmandia mekongensis,apex pointed,277
+ovary,colour,1,Scorodocarpus borneensis,"ovary yellowish green, tapering toward the thickish white style",281
+ovary,indumentum,1,Ochanostachys amentacea,"ovary depressed ovoid, striate, glabrous",278
+ovary,surface,1,Strombosia javanica,ovary deeply 5-furrowed lengthwise,284
+ovules,arrangement,1,Ochanostachys,"ovules bitegmic, pendulous",277
+petals,arrangement,1,Scorodocarpus borneensis,"woolly inside, reflexed",281
+petals,texture,1,Anacolosa,"petals (5--)6(--7), inserted on the margin of the cupular disc, fused in the lower part, fleshy and concave below",274
+pistillode,description,1,Harmandia,ovary rudimentary,275
+pistillode,presence,1,Harmandia mekongensis,pistillodes present,277
+stamens,count,1,Olacaceae,stamens as many or twice the number of petals,271
+stigma,division,1,Olacaceae,stigma 3--5-lobed,271
+stigma,shape,1,Strombosia,"stigmas subglobular, obscurely 3--5-lobed",283
+style,colour,1,Scorodocarpus borneensis,"ovary yellowish green, tapering toward the thickish white style",281
+style,count,1,Olacaceae,style usually 1,271
+style,description,1,Olacaceae,rarely heterostylus,271
+style,persistence,1,Strombosia ceylanica,apex with the persistent tiny style,284

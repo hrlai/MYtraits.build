@@ -1,0 +1,24 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Anacolosa frutescens,holotype,L,,Blume,2168,,Java,,,"Type, p.274",Type of the basionym Stemonurus frutescens Blume. Number printed in quotation marks. Country not printed.
+Anacolosa frutescens,isotype,P,,Blume,2168,,Java,,,"Type, p.274",Type of the basionym Stemonurus frutescens Blume. Number printed in quotation marks. Country not printed.
+Anacolosa frutescens,isotype,U,,Blume,2168,,Java,,,"Type, p.274",Type of the basionym Stemonurus frutescens Blume. Number printed in quotation marks. Country not printed.
+Anacolosa frutescens,figure specimen,,,,S. 29191,,,,,"Fig. 1, p.272",Fig. 1 (whole figure). Collector not printed.
+Harmandia mekongensis,holotype,P,,Harmand,1322,,SE Laos,,Laos,"Type, p.277",
+Harmandia mekongensis,isotype,BM,,Harmand,1322,,SE Laos,,Laos,"Type, p.277",
+Harmandia mekongensis,isotype,K,,Harmand,1322,,SE Laos,,Laos,"Type, p.277",
+Harmandia mekongensis,isotype,L,,Harmand,1322,,SE Laos,,Laos,"Type, p.277",
+Harmandia mekongensis,isotype,SING,,Harmand,1322,,SE Laos,,Laos,"Type, p.277",
+Harmandia mekongensis,figure specimen,,,,SAN 107911,,Keningau,Sabah,,"Fig. 2, p.276","Fig. 2 (whole figure). Locality from the Distribution paragraph, p.277. Collector not printed."
+Ochanostachys amentacea,lectotype,K,,Maingay,384,,Malacca,,,"Type, p.278",Country not printed.
+Ochanostachys amentacea,isolectotype,P,,Maingay,384,,Malacca,,,"Type, p.278",Country not printed.
+Ochanostachys amentacea,figure specimen,,,,SAN 61173,,,,,"Fig. 3, p.279",Fig. 3 (whole figure). Collector not printed.
+Scorodocarpus borneensis,holotype,FI,,Beccari,PB 1581,,Mt. Matang,Sarawak,,"Type, p.281",Type of the basionym Ximenia borneensis Baill. Country not printed.
+Scorodocarpus borneensis,isotype,P,,Beccari,PB 1581,,Mt. Matang,Sarawak,,"Type, p.281",Type of the basionym Ximenia borneensis Baill. Country not printed.
+Scorodocarpus borneensis,isotype,W,,Beccari,PB 1581,,Mt. Matang,Sarawak,,"Type, p.281",Type of the basionym Ximenia borneensis Baill. Country not printed.
+Scorodocarpus borneensis,figure specimen,,,,S. 36079,,,,,"Fig. 4, p.280",Fig. 4 (whole figure). Also cited in the Uses paragraph (p.283) for fruits boiled and eaten. Collector not printed.
+Strombosia javanica,holotype,L,,Blume,s.n.,,"West Java, Mt. Salak",,,"Type, p.283",Country not printed.
+Strombosia javanica,isotype,K,,Blume,s.n.,,"West Java, Mt. Salak",,,"Type, p.283",Country not printed.
+Strombosia javanica,isotype,P,,Blume,s.n.,,"West Java, Mt. Salak",,,"Type, p.283",Country not printed.
+Strombosia javanica,figure specimen,,,,S. 34250,,"Mt. Gading, Lundu",Sarawak,,"Fig. 5, p.282","Fig. 5 (whole figure). Locality from the Distribution paragraph, p.284. Collector not printed."
+Strombosia ceylanica,holotype,K,,Gardner,s.n.,,"Ceylon, Hantane",,Ceylon,"Type, p.284",
+Strombosia ceylanica,isotype,BM,,Gardner,s.n.,,"Ceylon, Hantane",,Ceylon,"Type, p.284",
