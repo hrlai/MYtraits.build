@@ -1,0 +1,1141 @@
+source:
+  dataset:
+    key: Pinard_2002
+    bibtype: InBook
+    year: 2002
+    author: M. A. Pinard
+    title: Lecythidaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 4
+    editor: E. Soepadmo and L. G. Saw and R. C. K. Chung
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 101--128
+    isbn: 983-2181-27-5
+    doi: 10.26525/TFSS4003
+contributors:
+  data_collectors:
+    - last_name: Pinard
+      given_name: Michelle A.
+      ORCID: .na
+      affiliation: Department of Agriculture and Forestry, University of Aberdeen, United Kingdom
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2002'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Lecythidaceae of Sabah and Sarawak (2
+    genera, 23 species), extracted from the family treatment in the Tree
+    Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/TFSS/Lecythidaceae.pdf, PDF pages
+    8--35, printed 101--128) is born-digital. Rows come from its text
+    layer (flora_read_pdf_lines()); no page image was checked.
+    flora_layer_flags() flagged only the front and back matter and the
+    four figure pages (low text: an image and its caption), and no bad
+    glyphs inside the treatment. raw/segment_source.R segments the text;
+    keys, running heads, the author's address and figure captions are
+    dropped. raw/build_trait_data.R splits each family, genus, species and
+    infraspecific description into sentences, ';' pieces and ',' clauses,
+    assigns each clause to an organ and scores configured traits. Every
+    unscored clause stays in raw/trait_data.csv as an unmapped row, as do
+    the Distribution, Ecology, Uses, Notes, Taxonomy and vernacular-name
+    paragraphs (one row per sentence). Unqualified single-level family and
+    genus values are copied to member taxa silent on the trait when every
+    member that states the trait agrees (trait_scoring_method
+    inferred_from_family / inferred_from_genus); fruit and seed values are
+    not copied to Barringtonia havilandii ('Fruits unknown') nor seed
+    values to B. pendula ('Seeds unknown'). Dried and young states and
+    immature fruits (B. sarawakensis) are not scored. Keys and captions
+    are not trait evidence; type and figure specimens are in
+    raw/Pinard_2002_vouchers.csv.
+  original_file: |
+    Lecythidaceae.pdf (Pinard 2002, Tree Flora of Sabah and Sarawak vol.
+    4, pp. 101--128)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R)
+    with the columns added by flora_make_data(). Taxon names are as
+    printed. All 23 accepted species are segmented (Barringtonia 20,
+    Planchonia 3), matching the family's "2 genera with 23 species" (p.
+    101). Barringtonia acutangula and B. gigantostachya have no
+    description of their own: their one infraspecific taxon in the region
+    (subsp. acutangula, var. megistophylla) carries it and is scored at
+    its own rank, so the species has no rows of its own
+    (raw/taxon_flags.csv). Family and genus descriptions are kept as
+    family- and genus-rank records as well as copied to member taxa.
+    Species and infraspecific description values have population region
+    Sabah and Sarawak (TFSS guide); copied values have none. The one
+    observation in the later sections is the water-dispersed fruit of B.
+    asiatica (raw/manual_rows.csv); statements on dispersal in the
+    Barringtonia and B. macrostachya Ecology are hedged ('perhaps',
+    'presumably') and unmapped. Of 2,693 rows in raw/trait_data.csv, 1,667
+    are mapped (1,372 from the taxa's own descriptions, 112 copied from
+    the family, 183 from genera) and 1,026 are unmapped: 853 description
+    clauses and 173 sentences of the later sections. The most frequent
+    unmapped characters are the hypanthium, calyx lobe shape and
+    splitting, disk, twig thickness, rachis thickness and surface, lateral
+    vein number, staminal tube length, cataphylls and inner bark (summary
+    in raw/unmapped_terms.csv). Type and figure specimens are in
+    raw/Pinard_2002_vouchers.csv (63 type rows for 22 taxa and 10 rows
+    from the figure captions); B. macrocarpa and B. macrostachya are
+    typified by a description and have none. All taxon names match WCVP
+    exactly, so taxonomic_updates is empty.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark ground colour from the Bark sentence; colours after
+      'with' and in mottled clauses, inner bark and sapwood not scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Bark surface from the Bark sentence ('smooth', 'fissured',
+      'flaky'); scaly, cracked, pitted and dippled bark not scored.
+  - var_in: bark_thickness
+    unit_in: unit
+    trait_name: bark_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Thickness in the Bark sentence, before the inner bark is described
+      (Planchonia valida, 'Bark grey-brown, 2--6 mm thick'; question 4).
+  - var_in: bud_length
+    unit_in: unit
+    trait_name: bud_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud length, first dimension of 'L x W' ('buds 7--12 x 7--12
+      mm') or 'c. 8 mm long'; entity_measured flower bud.
+  - var_in: bud_width
+    unit_in: unit
+    trait_name: bud_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud width, second dimension of 'L x W' or the diameter
+      ('buds c. 10 mm diameter'); entity_measured flower bud.
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Barringtonia asiatica, 'water-dispersed fruits' in the Ecology
+      paragraph (raw/manual_rows.csv); hedged dispersal statements not
+      scored.
+  - var_in: flower_androecium_structural_whorls_count
+    unit_in: unit
+    trait_name: flower_androecium_structural_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamen whorls ('stamens in 4(--5) whorls'), sterile
+      innermost whorls included (question 4).
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'anthers basifixed' in the family and genus descriptions.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'dehiscing along a longitudinal suture' in the family description.
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'latrorse' in the Barringtonia description.
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract length, first dimension of 'L x W'; cataphylls at the base
+      of the inflorescence are not scored (question 7).
+  - var_in: flower_bract_width
+    unit_in: unit
+    trait_name: flower_bract_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract width, second dimension of 'L x W'.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour; staminal tube, filament and calyx colours not
+      scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour in detail; only colours with their own level.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'filaments fused at base into a tube' in the family and genus
+      descriptions (question 4).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the free part of the filaments (Planchonia grandis,
+      'free filaments to 30 mm long'); entity_measured free filament.
+      Staminal tube length not scored.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'placentation axial' in the family description.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position from the family and genus descriptions ('ovary
+      inferior').
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules per locule ('ovules 2--4(--5) per locule'); one locule per
+      carpel.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal number ('petals 4'; Mabberley_2007 question 3) or
+      '4--8-merous' (family).
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Flowers radially symmetrical' (Planchonia); for the family
+      'radially (all Bornean species) or bilaterally symmetrical' is
+      scored as radial.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length, first dimension of 'L x W'.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal outline ('elliptic', 'obovate to elliptic'); obtuse, convex
+      and fimbriate not scored (question 4).
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width, second dimension of 'L x W'.
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Calyx lobes 'connate in bud' or 'free in bud'; entity_measured
+      calyx lobe (question 2).
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Calyx lobe length, first dimension of 'L x W'; for lobes joined in
+      bud, the size of the segments they split into; entity_measured
+      calyx lobe. Later growth not scored.
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Calyx lobe width, second dimension of 'L x W'; entity_measured
+      calyx lobe.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary locules counted as carpels ('ovary 3(--4)-loculed');
+      placentation axile.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'bisexual' in the family description.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length; later growth ('increasing to 65 mm') not scored
+      (questions 3 and 9).
+  - var_in: flower_style_shape
+    unit_in: .na
+    trait_name: flower_style_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'style filiform'; slender not scored.
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'pericarp fibrous' (Planchonia); entity_measured pericarp
+      (question 4).
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit or pericarp stated as fleshy.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length, first dimension of 'L x W'; immature fruits not
+      scored.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape with a level ('ovoid', 'fusiform'); tetragonous,
+      angled, winged, musiform and pear-shaped fruits not scored
+      (question 11).
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit stated as glabrous.
+  - var_in: fruit_surface_reflectivity
+    unit_in: .na
+    trait_name: fruit_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit 'dull' (Barringtonia scortechinii) or pericarp 'mostly
+      shiny' (B. reticulata; question 4).
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit surface ('rugose', '4-ribbed', 'with 8 ridges', 'warty').
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Fruits drupaceous' (Barringtonia), 'fibrous berries' (Planchonia)
+      and the family alternatives.
+  - var_in: fruit_wall_thickness
+    unit_in: unit
+    trait_name: fruit_wall_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pericarp thickness; entity_measured pericarp; the first of two
+      thicknesses (Barringtonia reticulata, on the sides).
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width, second dimension of 'L x W', or the diameter of a
+      globose fruit.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the inflorescence rachis (entity_measured inflorescence
+      rachis), or of the spike itself (Planchonia grandis).
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Kind ('racemose', 'spicate') and position ('terminal', 'axillary')
+      of the inflorescence; 'borne on leafless older twigs' and
+      'lateral' not scored.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex from the apex clause; cuspidate, caudate, emarginate and
+      mucronate not scored.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement ('clustered at ends of twigs', 'tufted',
+      'spirally arranged'; question 5).
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base from the base clause; decurrent and emarginate not
+      scored.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'simple' in the family description.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture from the Leaves sentence ('chartaceous',
+      'subcoriaceous').
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'sometimes glaucous beneath' (Barringtonia pendula).
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves stated as glabrous, or 'usually glabrous but sometimes
+      hairy beneath'; 'glabrous or hairy beneath' not scored.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade length, first dimension of 'L x W'.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin from the margin clause; serrate-crenulate scores both
+      states; 'almost entire' not scored.
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin 'revolute'; 'revolute when dry' not scored.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Leaves in two or more whorls at ends of twigs' (Barringtonia
+      macrocarpa; question 5).
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf blade shape; compound shapes score both parts.
+  - var_in: leaf_stipule_length
+    unit_in: unit
+    trait_name: leaf_stipule_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stipule length (Planchonia valida; Chai_2002 question 1).
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules described (present) or 'lacking' (absent); 'absent or
+      rudimentary' not scored (Chai_2002 question 1).
+  - var_in: leaf_stipule_width
+    unit_in: unit
+    trait_name: leaf_stipule_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stipule width (Planchonia valida; Chai_2002 question 1).
+  - var_in: leaf_surface_reflectivity
+    unit_in: .na
+    trait_name: leaf_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf surface 'glossy' or 'dull'; entity_measured adaxial or
+      abaxial surface when stated.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade width, second dimension of 'L x W'.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pedicel length, including 'hypanthium ... extending into pedicels
+      3--17 mm long'; a pseudopedicel (narrow base of the hypanthium)
+      and growth in fruit not scored.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length.
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole diameter or thickness.
+  - var_in: plant_canopy_form
+    unit_in: .na
+    trait_name: plant_canopy_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'crown round with spreading branches' (Barringtonia scortechinii).
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter in the habit sentence.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Growth form in the habit sentence.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height in the habit sentence.
+  - var_in: seed_colour
+    unit_in: .na
+    trait_name: seed_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Testa or seed coat colour.
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length, 'c. 3 cm long' or the first dimension of 'L x W'.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape with a level; oblong, trigonous and compressed seeds
+      not scored.
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed surface 'grooved', 'fissured' (as grooved; question 6) or '5
+      ribbed'.
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed width, second dimension of 'L x W'.
+  - var_in: seedling_germination_location
+    unit_in: .na
+    trait_name: seedling_germination_location
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'germination hypogeal' (Barringtonia) or 'epigeal' (Planchonia).
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seeds per fruit ('4--11-seeded', 'Seeds 6'); '3--more-seeded'
+      gives a minimum.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Bole or trunk base with buttresses or fluted; ribbed and swollen
+      bases not scored.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twigs stated as glabrous.
+substitutions:
+  - trait_name: bark_colour
+    find: 'brown greenish yellow greyish'
+    replace: 'brown green yellow grey'
+  - trait_name: bark_colour
+    find: 'brown grey reddish'
+    replace: 'brown grey red'
+  - trait_name: bark_colour
+    find: 'brown reddish'
+    replace: 'brown red'
+  - trait_name: bark_colour
+    find: 'brown reddish grey greenish'
+    replace: 'brown red grey green'
+  - trait_name: bark_colour
+    find: 'grey greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'grey greyish green dark_brown'
+    replace: 'grey green brown_dark'
+  - trait_name: bark_colour
+    find: 'greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'pale_brown'
+    replace: 'brown_light'
+  - trait_name: bark_colour
+    find: 'reddish brown'
+    replace: 'red brown'
+  - trait_name: bark_colour
+    find: 'reddish brown grey black'
+    replace: 'red brown grey black'
+  - trait_name: bark_colour
+    find: 'yellowish grey'
+    replace: 'yellow grey'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'flakes'
+    replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'flakes fissured'
+    replace: 'flaky furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: dispersal_syndrome
+    find: 'water-dispersed'
+    replace: 'hydrochory'
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinal_suture'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'fused'
+    replace: 'connate'
+  - trait_name: flower_gynoecium_placentation
+    find: 'axial'
+    replace: 'axile'
+  - trait_name: flower_ovary_position
+    find: 'inferior half-inferior'
+    replace: 'inferior half_inferior'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_petal_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: flower_petal_shape
+    find: 'elliptic suborbicular'
+    replace: 'elliptical orbicular'
+  - trait_name: flower_petal_shape
+    find: 'obovate elliptic'
+    replace: 'obovate elliptical'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'ovoid subglobular'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_surface_texture
+    find: 'ridged rugose'
+    replace: 'ribbed wrinkled'
+  - trait_name: fruit_surface_texture
+    find: 'rugose ribbed'
+    replace: 'wrinkled ribbed'
+  - trait_name: fruit_surface_texture
+    find: 'warty'
+    replace: 'bumpy'
+  - trait_name: fruit_type
+    find: 'berries'
+    replace: 'berry'
+  - trait_name: fruit_type
+    find: 'berries drupe capsule'
+    replace: 'berry drupe capsule'
+  - trait_name: fruit_type
+    find: 'drupaceous'
+    replace: 'drupe'
+  - trait_name: inflorescence_type
+    find: 'axillary terminal spikes raceme'
+    replace: 'axillary terminal spike raceme'
+  - trait_name: inflorescence_type
+    find: 'racemose'
+    replace: 'raceme'
+  - trait_name: inflorescence_type
+    find: 'racemose spicate'
+    replace: 'raceme spike'
+  - trait_name: inflorescence_type
+    find: 'racemose spicate terminal'
+    replace: 'raceme spike terminal'
+  - trait_name: inflorescence_type
+    find: 'racemose terminal'
+    replace: 'raceme terminal'
+  - trait_name: inflorescence_type
+    find: 'racemose terminal axillary'
+    replace: 'raceme terminal axillary'
+  - trait_name: inflorescence_type
+    find: 'spicate'
+    replace: 'spike'
+  - trait_name: inflorescence_type
+    find: 'spicate spike'
+    replace: 'spike'
+  - trait_name: inflorescence_type
+    find: 'spicate terminal'
+    replace: 'spike terminal'
+  - trait_name: inflorescence_type
+    find: 'terminal spikes raceme'
+    replace: 'terminal spike raceme'
+  - trait_name: leaf_arrangement
+    find: 'tufted'
+    replace: 'clustered'
+  - trait_name: leaf_constitution
+    find: 'chartaceous subcoriaceous'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous chartaceous'
+    replace: 'coriaceous chartaceous'
+  - trait_name: leaf_margin
+    find: 'crenulate'
+    replace: 'toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'crenulate serrate entire'
+    replace: 'toothed_crenate toothed_serrate entire'
+  - trait_name: leaf_margin
+    find: 'entire crenulate'
+    replace: 'entire toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'entire serrate crenulate'
+    replace: 'entire toothed_serrate toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'serrate crenulate'
+    replace: 'toothed_serrate toothed_crenate'
+  - trait_name: leaf_phyllotaxis
+    find: 'whorls'
+    replace: 'whorled'
+  - trait_name: leaf_shape
+    find: 'broadly_obovate oblong'
+    replace: 'widely_obovate oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic narrow_elliptic obovate'
+    replace: 'elliptical narrowly_elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate oblong'
+    replace: 'elliptical obovate oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate oblong'
+    replace: 'elliptical ovate oblong'
+  - trait_name: leaf_shape
+    find: 'obovate elliptic'
+    replace: 'obovate elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate elliptic lanceolate linear'
+    replace: 'obovate elliptical lanceolate linear'
+  - trait_name: leaf_stipule_presence
+    find: 'lacking'
+    replace: 'stipule_absent'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules'
+    replace: 'stipule_present'
+  - trait_name: leaf_surface_reflectivity
+    find: 'glossy'
+    replace: 'shiny'
+  - trait_name: plant_canopy_form
+    find: 'round spreading'
+    replace: 'rounded spreading'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: seed_colour
+    find: 'brown'
+    replace: 'red_brown'
+  - trait_name: seed_shape
+    find: 'ovoid spindle-shaped'
+    replace: 'ovoid fusiform'
+  - trait_name: seed_shape
+    find: 'ovoid subglobular'
+    replace: 'ovoid globoid'
+  - trait_name: seed_surface_texture
+    find: 'fissured'
+    replace: 'grooved'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    Hypanthium. The hypanthium encloses the inferior ovary ("hypanthium
+    tetragonous, 6--8 x 4--7 mm", Barringtonia curranii p. 109). Its size
+    is given for 20 taxa and stays unmapped, after the rule from
+    Nooteboom_2010 question 8. config/traits.yml has had
+    flower_hypanthium_length and flower_hypanthium_diameter since
+    2026-12-02. Decide whether hypanthium sizes should now be scored on
+    them, here and in the earlier datasets that leave a hypanthium or
+    receptacle tube unmapped (mainly Ashton_2011; also Nooteboom_2010,
+    Prance_1995, Prance_2012, Hou_2000).
+  question2: |
+    Calyx lobes in bud. Barringtonia calyx lobes are "connate in bud,
+    rupturing into 2--3 equal ... lobes" or "free in bud" (20 taxa; the
+    character that separates the two sections of the genus, p. 103). They
+    are scored as flower_sepal_fusion = connate or free with
+    entity_measured = calyx lobe. In the open flower the joined lobes have
+    split. Confirm, or keep the bud state unmapped.
+  question3: |
+    Style of B. reticulata. The text gives "style 40--60 cm long" (p.
+    120), read as 40--60 mm: the petals are 17--20 mm long and the styles
+    of the other species 10--135 mm. The fix is in raw/source_fixes.csv;
+    the printed value is lost from measurement_remarks. Confirm.
+  question4: |
+    First use of new traits. These traits were added to config/traits.yml
+    on 2026-12-02 and no other flora dataset uses them:
+    flower_androecium_structural_whorls_count ("stamens in 3--4 whorls",
+    21 taxa; the sterile inner whorl is counted), flower_petal_shape
+    ("petals ... elliptic"), flower_filament_fusion_categorical
+    ("filaments fused at base into a tube" = connate, copied from genus
+    and family), fruit_constitution ("pericarp fibrous"),
+    fruit_surface_reflectivity ("dull") and bark_thickness ("Bark
+    grey-brown, 2--6 mm thick", P. valida). Confirm the mappings, and
+    whether earlier datasets should be rebuilt to score them.
+  question5: |
+    Leaves at the ends of twigs. "Leaves tufted at ends of twigs" (B.
+    hallieri p. 111, B. havilandii p. 112) is scored as leaf_arrangement =
+    clustered, like "clustered at ends of twigs" in the other species, as
+    the key to genera uses the two words as alternatives; crowded and
+    fasciculate both list tufted as a synonym. "Leaves in two or more
+    whorls at ends of twigs" (B. macrocarpa p. 115) is scored as
+    leaf_phyllotaxis = whorled, though these may be false whorls of
+    spirally arranged leaves (the family description says spirally
+    arranged). Confirm both.
+  question6: |
+    Fissured seeds. "Seeds ovoid, deeply fissured" (8 taxa) is scored as
+    seed_surface_texture = grooved. Confirm.
+  question7: |
+    Cataphylls. The bracts at the base of the inflorescence are measured
+    apart from the flower bracts ("Cataphylls triangular, 5--7 x 3--4 mm",
+    12 taxa) and stay unmapped. Decide whether they should be scored as
+    flower_bract_length and flower_bract_width with entity_measured =
+    cataphyll.
+  question8: |
+    Numbers that look wrong in print, kept as printed. B. sarcostachys
+    leaves "2--100 x 4.5--15 cm" (p. 122; perhaps 20--100 cm); B. pendula
+    rachis "(2--)3.2--4.1(--11) cm long" for a pendulous spike (p. 116;
+    perhaps dm or a lost digit); B. sarawakensis petals "c. 6 x 8 mm",
+    shorter than the calyx lobes and wider than long (p. 121); B.
+    scortechinii petals "12--18 x 7--10 mm", the same as its calyx lobes
+    (p. 124). Decide for each: keep, correct or exclude.
+  question9: |
+    Style of B. asiatica. "style 9--13.5 cm long" (p. 108) is above the
+    100 mm limit of flower_style_length, so the maximum (135 mm) is
+    excluded at build and the minimum (90 mm) is kept. Decide whether to
+    raise the limit upstream.
+  question10: |
+    Sizes with no dimension named. "buds 8--15 mm" (B. gigantostachya var.
+    megistophylla p. 110) and "calyx lobes ..., suborbicular, 12--18 mm"
+    (B. pendula p. 116) do not say length or diameter and stay unmapped.
+    Decide whether a single size should be read as the length.
+  question11: |
+    Fruit angles and wings. Barringtonia fruits are described by their
+    angles and wings ("Fruits tetragonous", "sharply 3--4-gonous", "with 8
+    distinct wings"; 12 taxa). No fruit_shape level fits angled fruits.
+    The wings are ridges of the fruit wall, not wings that carry the
+    fruit, so dispersal_appendage = wings is not scored. Confirm.
