@@ -42,10 +42,13 @@ dataset:
     Trait values were transcribed by hand (raw/build_trait_data.R) from the
     text layer of the 2007 electronic version of the treatment, clause by
     clause, from the family, genus and species descriptions and the
-    Silviculture paragraph. The electronic version is retyped text with
-    embedded fonts; every page with a description was compared with a page
-    render, where all range dashes are present. Pages 273 (key) and 285 were
-    not compared. No scan of the 1995 print was available. Every clause was
+    Silviculture paragraph. The electronic version is retyped text (fonts
+    not embedded, no scan). All 15 pages of the treatment (pp. 271--285, PDF
+    pages 7--21) were compared with page renders: every range and
+    measurement agrees with the text layer and no dash is missing, so there
+    is no raw/source_fixes.csv. The renders come from the same electronic
+    file, so a slip made when the 1995 print was retyped would not show;
+    all ranges ascend and none looks run together. Every clause was
     also checked by script to be a verbatim part of the text layer. Keys
     were not used, except the habit of the three species described only in
     the key to genera; figure captions were used for vouchers only. Each
@@ -870,8 +873,10 @@ questions:
   question3: |
     Strombosia ceylanica (p. 284) is printed "40 m tall, 60 cm diameter"
     without "to", unlike every other species. Both are scored as means with
-    a note (plant_height, plant_diameter_breast_height). Should they be
-    maximum values?
+    a note (plant_height, plant_diameter_breast_height). The page image of
+    the 2007 electronic version reads the same, so nothing was lost in the
+    text layer; only the 1995 print can show whether "to" was dropped in
+    retyping. Should they be maximum values?
   question4: |
     Harmandia mekongensis (p. 277) has the pericarp printed under "Seeds:"
     ("Seeds: pericarp fleshy, c. 0.5 mm thick; endocarp woody"). It is
