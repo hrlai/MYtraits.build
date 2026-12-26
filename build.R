@@ -201,6 +201,10 @@ Sterck_2001_config <- dataset_configure("data/Sterck_2001/metadata.yml", definit
 Sterck_2001_raw <- dataset_process("data/Sterck_2001/data.csv", Sterck_2001_config, schema, resource_metadata, unit_conversions)
 Sterck_2001 <- dataset_update_taxonomy(Sterck_2001_raw, taxon_list)
 
+SyahidaEmiza_2013_config <- dataset_configure("data/SyahidaEmiza_2013/metadata.yml", definitions)
+SyahidaEmiza_2013_raw <- dataset_process("data/SyahidaEmiza_2013/data.csv", SyahidaEmiza_2013_config, schema, resource_metadata, unit_conversions)
+SyahidaEmiza_2013 <- dataset_update_taxonomy(SyahidaEmiza_2013_raw, taxon_list)
+
 Thomas_1995_config <- dataset_configure("data/Thomas_1995/metadata.yml", definitions)
 Thomas_1995_raw <- dataset_process("data/Thomas_1995/data.csv", Thomas_1995_config, schema, resource_metadata, unit_conversions)
 Thomas_1995 <- dataset_update_taxonomy(Thomas_1995_raw, taxon_list)
@@ -286,6 +290,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Smith_2016,
   Soepadmo_2000,
   Sterck_2001,
+  SyahidaEmiza_2013,
   Thomas_1995,
   Thomas_1995_2,
   Tipot_1995,

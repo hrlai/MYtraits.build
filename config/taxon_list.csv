@@ -1015,7 +1015,10 @@ Freycinetia rigidifolia,Freycinetia rigidifolia,species,accepted,WCVP,,Freycinet
 Freycinetia sumatrana,Freycinetia sumatrana,species,accepted,WCVP,,Freycinetia,Pandanaceae,Freycinetia sumatrana,,,,Freycinetia sumatrana Hemsl.,306444,306094,WCVP_family_Pandanaceae,urn:lsid:ipni.org:names:670618-1,306444,accepted
 Friesodielsia,Friesodielsia,genus,accepted,WCVP,,Friesodielsia,Annonaceae,,,,,Friesodielsia Steenis,2814656,2814656,WCVP_family_Annonaceae,urn:lsid:ipni.org:names:2031-1,2814656,accepted
 Gaertnera oblanceolata,Gaertnera oblanceolata,species,accepted,WCVP,,Gaertnera,Rubiaceae,Gaertnera oblanceolata,,,,Gaertnera oblanceolata King & Gamble,85006,84930,WCVP_family_Rubiaceae,urn:lsid:ipni.org:names:749392-1,85006,accepted
+Galearia,Galearia,genus,accepted,WCVP,,Galearia,Pandaceae,,,,,Galearia Zoll. & Moritzi,85202,85202,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:331620-2,85202,accepted
+Galearia aristifera,Galearia aristifera,species,accepted,WCVP,,Galearia,Pandaceae,Galearia aristifera,,,,Galearia aristifera Miq.,85205,85202,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:349131-1,85205,accepted
 Galearia fulva,Galearia fulva,species,accepted,WCVP,,Galearia,Pandaceae,Galearia fulva,,,,Galearia fulva (Tul.) Miq.,85219,85202,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:349139-1,85219,accepted
+Galearia maingayi,Galearia maingayi,species,accepted,WCVP,,Galearia,Pandaceae,Galearia maingayi,,,,Galearia maingayi Hook.f.,85226,85202,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:349146-1,85226,accepted
 Ganophyllum,Ganophyllum,genus,accepted,WCVP,,Ganophyllum,Sapindaceae,,,,,Ganophyllum Blume,2816642,2816642,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:5138-1,2816642,accepted
 Ganophyllum falcatum,Ganophyllum falcatum,species,accepted,WCVP,,Ganophyllum,Sapindaceae,Ganophyllum falcatum,,,,Ganophyllum falcatum Blume,2816644,2816642,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:128047-1,2816644,accepted
 Garcinia benthamiana,Garcinia benthamiana,species,accepted,WCVP,,Garcinia,Clusiaceae,Garcinia benthamiana,,,,Garcinia benthamiana (Planch. & Triana) Pipoly,2896195,2816651,WCVP_family_Clusiaceae,urn:lsid:ipni.org:names:77100471-1,2896195,accepted
@@ -1747,6 +1750,7 @@ Microcos fibrocarpa,Microcos fibrocarpa,species,accepted,WCVP,,Microcos,Malvacea
 Microcos lanceolata,Microcos lanceolata,species,accepted,WCVP,,Microcos,Malvaceae,Microcos lanceolata,,,,Microcos lanceolata (Miq.) Burret,2507645,2507521,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:834828-1,2507645,accepted
 Microcos blattaefolia,Microcos latifolia,species,accepted,WCVP,,Microcos,Malvaceae,Microcos latifolia,,,,Microcos latifolia Burret,2507658,2507521,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:834830-1,2507513,synonym
 Microcos latifolia,Microcos latifolia,species,accepted,WCVP,,Microcos,Malvaceae,Microcos latifolia,,,,Microcos latifolia Burret,2507658,2507521,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:834830-1,2507658,accepted
+Microdesmis,Microdesmis,genus,accepted,WCVP,,Microdesmis,Pandaceae,,,,,Microdesmis Planch.,127055,127055,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:15666-1,127055,accepted
 Microdesmis caseariifolia,Microdesmis caseariifolia,species,accepted,WCVP,,Microdesmis,Pandaceae,Microdesmis caseariifolia,,,,Microdesmis caseariifolia Planch. ex Hook.,127058,127055,WCVP_family_Pandaceae,urn:lsid:ipni.org:names:352290-1,127058,accepted
 Micromelum,Micromelum,genus,accepted,WCVP,,Micromelum,Rutaceae,,,,,Micromelum Blume,2510025,2510025,WCVP_family_Rutaceae,urn:lsid:ipni.org:names:331771-2,2510025,accepted
 Micromelum minutum var. minutum,Micromelum minutum var. minutum,variety,accepted,WCVP,,Micromelum,Rutaceae,Micromelum minutum,Micromelum minutum var. minutum,,,Micromelum minutum var. minutum,3259772,2510025,WCVP_family_Rutaceae,urn:lsid:ipni.org:names:77226867-1,3259772,accepted
@@ -1946,6 +1950,7 @@ Palaquium tenuipetiolatum,Palaquium tenuipetiolatum,species,accepted,WCVP,,Palaq
 Palaquium vexillatum,Palaquium vexillatum,species,accepted,WCVP,,Palaquium,Sapotaceae,Palaquium vexillatum,,,,Palaquium vexillatum P.Royen,145859,145644,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:788439-1,145859,accepted
 Palaquium walsurifolium,Palaquium walsurifolium,species,accepted,WCVP,,Palaquium,Sapotaceae,Palaquium walsurifolium,,,,Palaquium walsurifolium Pierre ex Dubard,145864,145644,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:788444-1,145864,accepted
 Palaquium xanthochymum,Palaquium xanthochymum,species,accepted,WCVP,,Palaquium,Sapotaceae,Palaquium xanthochymum,,,,Palaquium xanthochymum (de Vriese) Pierre ex Burck,145867,145644,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:788447-1,145867,accepted
+Pandaceae,Pandaceae,family,accepted,WCVP,,,Pandaceae,,,,,Pandaceae,WCVP_family_Pandaceae,,WCVP_family_Pandaceae,,WCVP_family_Pandaceae,accepted
 Pandanaceae,Pandanaceae,family,accepted,WCVP,,,Pandanaceae,,,,,Pandanaceae,WCVP_family_Pandanaceae,,WCVP_family_Pandanaceae,,WCVP_family_Pandanaceae,accepted
 Pandanus,Pandanus,genus,accepted,WCVP,,Pandanus,Pandanaceae,,,,,Pandanus Parkinson,284125,284125,WCVP_family_Pandanaceae,urn:lsid:ipni.org:names:31599-1,284125,accepted
 Pandanus albifrons,Pandanus albifrons,species,accepted,WCVP,,Pandanus,Pandanaceae,Pandanus albifrons,,,,Pandanus albifrons B.C.Stone,285413,284125,WCVP_family_Pandanaceae,urn:lsid:ipni.org:names:902688-1,285413,accepted

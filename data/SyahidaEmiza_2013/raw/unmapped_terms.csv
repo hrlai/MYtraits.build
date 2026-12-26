@@ -1,0 +1,83 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+inflorescence,arrangement,7,Pandaceae,"Inflorescences axillary fascicles (Microdesmis), or terminal (Galearia) or cauliflorous racemes to panicles (Galearia and Panda)",339
+section,text,7,Pandaceae,"Old World tropics, 3 genera and 18 species: Galearia (5 species in SE Asia, Malesia to the Solomon Is.); Microdesmis (10 species in tropical Africa and Asia) and Panda Pierre (1 species in tropical...",339
+calyx,division,6,Pandaceae,"calyx cup-shaped at base, (4--)5-lobed",339
+leaf,venation,6,Pandaceae,"hairs simple, venation pinnate",339
+petals,indumentum,6,Galearia,"petals (4--)5, free, valvate, fleshy, of two types either convex or cucullate with thickened midrib inside glabrous or sometimes apex hairy, apex often hook-like; or more-or-less straight, tomentel...",340
+petiole,shape,6,Galearia,"petioles short, round in cross-section, flat or channelled above, subglabrous to hairy, slightly pulvinate",340
+stipule,shape,6,Galearia,"Stipules triangular, elongate or narrow, often thick, hairy outside, glabrous inside (except G. aristifera), entire or with side-lobes (in G. aristifera), caducous to late caducous",340
+calyx,indumentum,5,Galearia aristifera,"calyx 5-lobed, basal part cup-shaped, densely puberulous especially on outer surface",342
+fruit,texture,5,Pandaceae,mesocarp fleshy or woody; endocarp stony,339
+leaf,indumentum,5,Pandaceae,"hairs simple, venation pinnate",339
+pedicel,indumentum,5,Galearia,"Male flowers usually in groups; pedicel hairy, terete; petals late caducous",340
+stigma,division,5,Pandaceae,"styles short or absent; stigmas simple, bifid or lacerated",339
+stipule,persistence,5,Galearia,"Stipules triangular, elongate or narrow, often thick, hairy outside, glabrous inside (except G. aristifera), entire or with side-lobes (in G. aristifera), caducous to late caducous",340
+bracts,indumentum,4,Galearia,"Bracts elongate or minute and triangular, completely hairy or glabrous inside; bracteoles similar to bracts but smaller",340
+inflorescence,indumentum,4,Galearia,"Inflorescences terminal (to cauliflorous in G. celebica), single, sometimes very long, pendulous, racemes to panicles, flowers in cymose fascicles or female inflorescence often solitary, subglabrou...",340
+lateral veins,count,4,Galearia aristifera,"lateral veins 5--7 pairs, intercostal venation reticulate, prominent beneath, hirsute especially along midrib of both surfaces, lateral veins and intercostal venation beneath",342
+leaf,colour,4,Galearia,drying green to brown,340
+midrib,surface,4,Galearia aristifera,"midrib and lateral veins sunken above, prominent beneath",342
+petiole,indumentum,4,Galearia,"petioles short, round in cross-section, flat or channelled above, subglabrous to hairy, slightly pulvinate",340
+pistillode,size,4,Galearia aristifera,"pistillode c. 0.5 mm long, pubescent especially on the top",342
+seed,shape,4,Pandaceae,"Seeds compressed, lacking obturators; cotyledons thin, flat, oily (Panda); endosperm copious",339
+stamens,size,4,Galearia aristifera,"the longer whorl c. 0.5 mm long, the shorter whorl half the length of the longer whorl",342
+stipule,indumentum,4,Galearia,"Stipules triangular, elongate or narrow, often thick, hairy outside, glabrous inside (except G. aristifera), entire or with side-lobes (in G. aristifera), caducous to late caducous",340
+twigs,shape,4,Galearia aristifera,"Twigs terete, tawny tomentum",342
+bracts,shape,3,Galearia,"Bracts elongate or minute and triangular, completely hairy or glabrous inside; bracteoles similar to bracts but smaller",340
+filaments,shape,3,Galearia aristifera,"filaments slender, glabrous",342
+fruit,count,3,Galearia,"often ridged or 3--5-angled, hairy or glabrescent, 1--5-locular",341
+fruit stalk,size,3,Galearia fulva,stalk to 1.2 cm long,344
+inner bark,colour,3,Galearia fulva,inner bark pink granular or yellow to brown andsoft,344
+ovary,indumentum,3,Galearia,"ovary ovoid, 2--5-locular, hirsute",341
+ovary,shape,3,Pandaceae,"ovary ovoid, superior",339
+sapwood,colour,3,Galearia fulva,"Sapwood yellowish, soft",344
+stamens,arrangement,3,Pandaceae,"stamens 5 in one series (Panda) or 10 in two series (Microdesmis) or (8 or) 10 or 15 in a single or two series (Galearia), often unequal in length, outer whorl stamens alternating with petals, inne...",339
+twigs,colour,3,Galearia fulva,"Twigs terete, usually pale brown to greyish yellow to brown or rusty-hairy to glabrescent",344
+anthers,count,2,Pandaceae,"anther 2-locular, locules parallel, dehiscing longitudinally",339
+anthers,shape,2,Pandaceae,"connective often thick, some species with apical appendage",339
+bark,surface,2,Galearia fulva,"outer bark greenish-brown, smooth sometimes with uneven surface, patchy dippled, shallowly fissured",344
+bole,shape,2,Galearia fulva,"bole straight, to 0.5 m diameter, with buttress to 1.5 m high",344
+bole,size,2,Galearia fulva,"bole straight, to 0.5 m diameter, with buttress to 1.5 m high",344
+bracts,size,2,Pandaceae,bracts and bracteoles minute,339
+calyx,persistence,2,Galearia,"calyx persistent; petals early caducous, straight, slightly cucullate or cucullate, glabrous to hairy",341
+calyx,shape,2,Pandaceae,"calyx cup-shaped at base, (4--)5-lobed",339
+filaments,indumentum,2,Galearia,"filaments thick, free or adnate to each other and the pistillode, glabrous or hairy",341
+fruit,shape,2,Pandaceae,"Fruit a drupe without a columella, tiny (Microdesmis) or large (Panda), laterally compressed or rounded (Galearia), surface often irregular",339
+lateral veins,surface,2,Galearia aristifera,"lateral veins 5--7 pairs, intercostal venation reticulate, prominent beneath, hirsute especially along midrib of both surfaces, lateral veins and intercostal venation beneath",342
+leaf,description,2,Galearia,Leaves distichous without axillary buds,340
+leaf,shape,2,Galearia,"laminas asymmetric, one side broader, chartaceous to coriaceous",340
+leaf,surface,2,Galearia,"upper surface smooth, glabrous to hairy on midrib, lower surface smooth, generally more hairy",340
+ovules,description,2,Pandaceae,"ovule single per locule, pendulous, anatropous or orthotropous",339
+petals,arrangement,2,Pandaceae,"petals 5, free, valvate (Galearia) or imbricate (Panda and Microdesmis), longer than sepals, more-or-less straight to strongly convex (cucullate)",339
+petals,shape,2,Pandaceae,"petals 5, free, valvate (Galearia) or imbricate (Panda and Microdesmis), longer than sepals, more-or-less straight to strongly convex (cucullate)",339
+pistillode,shape,2,Galearia,"pistillode columnar to obovoid, glabrous to hairy",341
+stamens,count,2,Pandaceae,"stamens 5 in one series (Panda) or 10 in two series (Microdesmis) or (8 or) 10 or 15 in a single or two series (Galearia), often unequal in length, outer whorl stamens alternating with petals, inne...",339
+style,description,2,Pandaceae,"styles short or absent; stigmas simple, bifid or lacerated",339
+bark,colour,1,Microdesmis caseariifolia,"outer bark grey to light yellow to dark brown or blackish, smooth sometimes with white patches",349
+bracts,persistence,1,Galearia aristifera,"Flowers clustered in axils of long, narrow and persistent bracts",342
+branches,arrangement,1,Pandaceae,Branches plagiotrophic,339
+branches,description,1,Galearia,leafy shoots each bearing a bud in its axil,340
+disc,presence,1,Pandaceae,disc absent,339
+female flower,description,1,Galearia aristifera,Female flowers and fruits unknown,342
+flower,colour,1,Microdesmis caseariifolia,usually yellow (to white to greenish or orangish),349
+flower,indumentum,1,Galearia fulva,"greenish, densely pilose",344
+flower,size,1,Microdesmis,Bracts minute. Flowers minute with short pedicels,348
+flower bud,indumentum,1,Microdesmis caseariifolia,"buds densely puberulous, 1--1.5 mm diameter",349
+fruit,arrangement,1,Microdesmis caseariifolia,"Drupes pendent, warty or sometimes smooth",349
+fruit,colour,1,Microdesmis caseariifolia,endocarp dark brown,349
+fruit,indumentum,1,Galearia,"often ridged or 3--5-angled, hairy or glabrescent, 1--5-locular",341
+fruit,size,1,Galearia maingayi,"2.5--3 cm long, 2.8--3 cm diameter when dry",347
+fruit,surface,1,Pandaceae,"Fruit a drupe without a columella, tiny (Microdesmis) or large (Panda), laterally compressed or rounded (Galearia), surface often irregular",339
+inflorescence,count,1,Microdesmis,"in male many flowered, or in female with fewer or a single flower",348
+leaf,presence,1,Galearia,"base asymmetric, flat to recurved, without glands",340
+leaf,size,1,Microdesmis caseariifolia,apex with acumen to 1 cm long,349
+ovary,count,1,Pandaceae,"(2--)3--4-locular (Panda), 2--5-locular (Galearia and Microdesmis)",339
+pedicel,size,1,Galearia fulva,"with pedicels c. 2 mm long, c. 2 mm thick, elongating in fruit",344
+petals,persistence,1,Galearia,"Male flowers usually in groups; pedicel hairy, terete; petals late caducous",340
+pistillode,presence,1,Pandaceae,pistillode present,339
+plant,description,1,Galearia aristifera,"Small tree or woody straggling shrub, 6(--12) m tall",342
+seed,description,1,Pandaceae,"Seeds compressed, lacking obturators; cotyledons thin, flat, oily (Panda); endosperm copious",339
+seed,presence,1,Microdesmis,"Seeds compressed ovoid, without fleshy appendages",348
+seed,size,1,Galearia fulva,"Seeds narrowly oblong, slightly flattened, c. 1 mm long",344
+stipule,arrangement,1,Pandaceae,"Stipules small, one often inserted higher than the other",339
+twigs,indumentum,1,Microdesmis caseariifolia,"Twigs terete, green, puberulous when young",349
