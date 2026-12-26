@@ -1,0 +1,74 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Barringtonia acutangula,lectotype,BM,,Hermann,Herb. Hermann 190,,Ceylon,,Sri Lanka,"Type, p.106",type of basionym Eugenia acutangula; lectotypified by Payens (1967); country inferred (Ceylon)
+Barringtonia ashtonii,holotype,L,,Kostermans,5289,,"Borneo, Kalimantan",Kalimantan,Indonesia,"Type, p.107",country inferred (Kalimantan)
+Barringtonia ashtonii,isotype,BO,,Kostermans,5289,,"Borneo, Kalimantan",Kalimantan,Indonesia,"Type, p.107",country inferred (Kalimantan)
+Barringtonia asiatica,holotype,LINN,,Osbeck,s.n.,,"Prinsen Is., off W Java",Java,Indonesia,"Type, p.108",type of basionym Mammea asiatica; country inferred (Java)
+Barringtonia asiatica,isotype,S,,Osbeck,s.n.,,"Prinsen Is., off W Java",Java,Indonesia,"Type, p.108",type of basionym Mammea asiatica; country inferred (Java)
+Barringtonia conoidea,holotype,K,,Griffith,Kew Distr. No. 2423,,Malaya,,Malaysia,"Type, p.109",country inferred (Malaya)
+Barringtonia conoidea,isotype,P,,Griffith,Kew Distr. No. 2423,,Malaya,,Malaysia,"Type, p.109",country inferred (Malaya)
+Barringtonia curranii,isotype,K,,Curran,3596,,Palawan,Palawan,Philippines,"Type, p.109",no holotype cited
+Barringtonia gigantostachya,lectotype,L,,Koorders,5403,,Java,Java,Indonesia,"Type, p.110",lectotypified by Payens (1967); country inferred (Java)
+Barringtonia gigantostachya var. megistophylla,holotype,,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,BM,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,BO,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,BRI,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,K,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,L,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,P,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,SING,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia gigantostachya var. megistophylla,isotype,U,,Elmer,21823,,"Borneo, Sabah, Tawau",Sabah,Malaysia,"Type, p.110",type of basionym B. megistophylla; holotype lost
+Barringtonia hallieri,holotype,L,,Hallier,3067,,"Borneo, Kalimantan, W Kutai",Kalimantan,Indonesia,"Type, p.111",country inferred (Kalimantan)
+Barringtonia havilandii,holotype,SING,,Haviland,2935,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.111",
+Barringtonia havilandii,isotype,K,,Haviland,2935,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.111",
+Barringtonia havilandii,isotype,SAR,,Haviland,2935,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.111",
+Barringtonia lanceolata,holotype,K,,Haviland,2933,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.112",type of basionym Careya lanceolata
+Barringtonia lanceolata,isotype,SAR,,Haviland,2933,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.112",type of basionym Careya lanceolata
+Barringtonia lanceolata,holotype,L,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,isotype,A,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,isotype,K,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,isotype,SAN,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,isotype,SAR,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,isotype,SING,,"Othman, Jugah & Anyie",S 31858,,"Borneo, Sarawak, Ulu Sg. Tutoh",Sarawak,Malaysia,"Type, p.112",type of synonym B. pseudoglomerata
+Barringtonia lanceolata,figure specimen,,,,SAN 17288,,,,,"Fig. 1, p.113",A-C
+Barringtonia lanceolata,figure specimen,,,,SAN 94948,,,,,"Fig. 1, p.113",D
+Barringtonia lanceolata,figure specimen,,,,SAN 116597,,,,,"Fig. 1, p.113",E
+Barringtonia longisepala,holotype,L,,Sam,SAN 26364,,"Borneo, Sabah, Sandakan",Sabah,Malaysia,"Type, p.114",
+Barringtonia longisepala,isotype,K,,Sam,SAN 26364,,"Borneo, Sabah, Sandakan",Sabah,Malaysia,"Type, p.114",
+Barringtonia longisepala,isotype,SAN,,Sam,SAN 26364,,"Borneo, Sabah, Sandakan",Sabah,Malaysia,"Type, p.114",
+Barringtonia pendula,isotype,W,,Griffith,s.n.,,Mergui,,Myanmar,"Type, p.116",type of basionym Careya pendula; isotype n.v. (not seen by the author); no holotype cited
+Barringtonia pterita,isotype,K,,Ramos,BS 15121,,Luzon,Luzon,Philippines,"Type, p.117",no holotype cited
+Barringtonia pterita,isotype,US,,Ramos,BS 15121,,Luzon,Luzon,Philippines,"Type, p.117",no holotype cited
+Barringtonia racemosa,syntype,BM,,Hermann,Herb. Hermann 212,,,,,"Type, p.117",type of basionym Eugenia racemosa; no locality cited
+Barringtonia racemosa,syntype,BM,,Hermann,Herb. Hermann 213,,,,,"Type, p.117",type of basionym Eugenia racemosa; no locality cited
+Barringtonia racemosa,syntype,BM,,Hermann,Herb. Hermann 339,,,,,"Type, p.117",type of basionym Eugenia racemosa; no locality cited
+Barringtonia racemosa,figure specimen,,,,SAN 80585,,,,,"Fig. 2, p.118",A-B
+Barringtonia racemosa,figure specimen,,,,SAN 126092,,,,,"Fig. 2, p.118",C
+Barringtonia reticulata,holotype,L,,Korthals,s.n.,,"Borneo, Kalimantan",Kalimantan,Indonesia,"Type, p.119",type of basionym Stravadium reticulatum; = RHL Sheet Nos. 898204205-898204207; country inferred (Kalimantan)
+Barringtonia reticulata,isotype,U,,Korthals,s.n.,,"Borneo, Kalimantan",Kalimantan,Indonesia,"Type, p.119",type of basionym Stravadium reticulatum; = RHL Sheet Nos. 898204205-898204207; country inferred (Kalimantan)
+Barringtonia revoluta,holotype,PNH,,Curran,3507,,Palawan,Palawan,Philippines,"Type, p.120",destroyed (PNH with a dagger in the text)
+Barringtonia revoluta,isotype,K,,Curran,3507,,Palawan,Palawan,Philippines,"Type, p.120",
+Barringtonia revoluta,isotype,L,,Curran,3507,,Palawan,Palawan,Philippines,"Type, p.120",
+Barringtonia sarawakensis,holotype,L,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,A,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,BO,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,K,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,SAN,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,SAR,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarawakensis,isotype,SING,,Soepadmo & Chai,S 28183,,"Borneo, Sarawak, Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.121",
+Barringtonia sarcostachys,holotype,L,,Praetorius,s.n.,,Sumatra,Sumatra,Indonesia,"Type, p.122",type of basionym Stravadium sarcostachys; = RHL Sheet Nos. 898294176-898294181; country inferred (Sumatra)
+Barringtonia sarcostachys,isotype,BO,,Praetorius,s.n.,,Sumatra,Sumatra,Indonesia,"Type, p.122",type of basionym Stravadium sarcostachys; = RHL Sheet Nos. 898294176-898294181; country inferred (Sumatra)
+Barringtonia sarcostachys,figure specimen,,,Stevens et al.,419,,,,,"Fig. 3, p.123",A-B
+Barringtonia sarcostachys,figure specimen,,,,SAN 108903,,,,,"Fig. 3, p.123",C-D
+Barringtonia sarcostachys,figure specimen,,,,SAN A 3527,,,,,"Fig. 3, p.123",E
+Barringtonia scortechinii,lectotype,K,,King's Collector,3854,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.124",lectotypified by Payens (1967)
+Barringtonia scortechinii,isolectotype,BM,,King's Collector,3854,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.124",lectotypified by Payens (1967)
+Barringtonia scortechinii,isolectotype,P,,King's Collector,3854,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.124",lectotypified by Payens (1967)
+Planchonia brevistipitata,holotype,BO,,Amdjah,256,,"Borneo, Kalimantan, Berau, Sedalir",Kalimantan,Indonesia,"Type, p.125",country inferred (Kalimantan)
+Planchonia brevistipitata,isotype,L,,Amdjah,256,,"Borneo, Kalimantan, Berau, Sedalir",Kalimantan,Indonesia,"Type, p.125",country inferred (Kalimantan)
+Planchonia brevistipitata,figure specimen,,,,SAN 64340,,,,,"Fig. 4, p.126",A and D
+Planchonia brevistipitata,figure specimen,,,,S 43541,,,,,"Fig. 4, p.126",B-C; the Distribution paragraph (p. 127) cites S 43451: one of the two numbers is probably a misprint
+Planchonia grandis,holotype,K,,Ridley,6423,,Singapore,,Singapore,"Type, p.127",
+Planchonia grandis,isotype,BO,,Ridley,6423,,Singapore,,Singapore,"Type, p.127",
+Planchonia grandis,isotype,CAL,,Ridley,6423,,Singapore,,Singapore,"Type, p.127",
+Planchonia grandis,isotype,SING,,Ridley,6423,,Singapore,,Singapore,"Type, p.127",
+Planchonia valida,holotype,L,,Blume,233,,Java,Java,Indonesia,"Type, p.128",type of basionym Pirigara valida; country inferred (Java)
