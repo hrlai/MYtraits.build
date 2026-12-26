@@ -1098,14 +1098,14 @@ questions:
     whether earlier datasets should be rebuilt to score them.
   question5: |
     Leaves at the ends of twigs. "Leaves tufted at ends of twigs" (B.
-    hallieri p. 111, B. havilandii p. 112) is scored as leaf_arrangement =
-    clustered, like "clustered at ends of twigs" in the other species, as
-    the key to genera uses the two words as alternatives; crowded and
-    fasciculate both list tufted as a synonym. "Leaves in two or more
-    whorls at ends of twigs" (B. macrocarpa p. 115) is scored as
-    leaf_phyllotaxis = whorled, though these may be false whorls of
-    spirally arranged leaves (the family description says spirally
-    arranged). Confirm both.
+    havilandii p. 112; "towards ends", B. hallieri p. 111) is scored as
+    leaf_arrangement = clustered, like "clustered at ends of twigs" in the
+    other species, as the key to genera uses the two words as
+    alternatives; crowded and fasciculate both list tufted as a synonym.
+    "Leaves in two or more whorls at ends of twigs" (B. macrocarpa p. 115)
+    is scored as leaf_phyllotaxis = whorled, though these may be false
+    whorls of spirally arranged leaves (the family description says
+    spirally arranged). Confirm both.
   question6: |
     Fissured seeds. "Seeds ovoid, deeply fissured" (8 taxa) is scored as
     seed_surface_texture = grooved. Confirm.
