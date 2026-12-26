@@ -44,7 +44,8 @@ conventions](#austraits-and-mytraits-conventions).
 
 - **Never commit PDFs or page images.** Pre-commit refuses them.
 
-- Work on a branch named as the dataset ID, from `origin/main`:
+- Work on a branch named as the dataset ID (or as the issue says, when small
+  families share a PR), from `origin/main`:
 
   ```bash
   git fetch origin
