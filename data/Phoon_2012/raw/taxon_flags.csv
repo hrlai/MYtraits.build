@@ -1,22 +1,22 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
-Olacaceae,family,accepted,27,Family Distribution says 11 species; 10 accepted species headings are printed.
-Anacolosa,genus,accepted,17,
-Anacolosa frutescens,species,accepted,64,
-Erythropalum scandens,species,accepted,72,
+Olacaceae,family,accepted,29,Family Distribution says 11 species; 10 accepted species headings are printed.
+Anacolosa,genus,accepted,19,
+Anacolosa frutescens,species,accepted,67,
+Erythropalum scandens,species,accepted,75,
 Harmandia mekongensis,species,accepted,51,Flower description taken from a Laos specimen (p. 309); kept unmapped.
-Ochanostachys amentacea,species,accepted,85,
-Olax,genus,accepted,13,
-Olax imbricata,species,accepted,60,
-Olax scandens,species,accepted,74,
-Scorodocarpus borneensis,species,accepted,77,
-Strombosia,genus,accepted,16,
-Strombosia ceylanica,species,accepted,24,Species description plus two varieties with their own descriptions.
-Strombosia ceylanica var. ceylanica,variety,accepted,66,
-Strombosia ceylanica var. macrophylla,variety,accepted,46,Described as new in 'Kew Bull. (in press)'; mature flowers unknown.
-Strombosia javanica,species,accepted,64,
-Ximenia,genus,accepted,12,
+Ochanostachys amentacea,species,accepted,88,
+Olax,genus,accepted,15,
+Olax imbricata,species,accepted,63,
+Olax scandens,species,accepted,77,
+Scorodocarpus borneensis,species,accepted,79,
+Strombosia,genus,accepted,17,
+Strombosia ceylanica,species,accepted,26,Species description plus two varieties with their own descriptions.
+Strombosia ceylanica var. ceylanica,variety,accepted,69,
+Strombosia ceylanica var. macrophylla,variety,accepted,49,Described as new in 'Kew Bull. (in press)'; mature flowers unknown.
+Strombosia javanica,species,accepted,67,
+Ximenia,genus,accepted,14,
 Ximenia americana,species,accepted,2,No species description; its one local variety (var. americana) carries it.
-Ximenia americana var. americana,variety,accepted,77,
+Ximenia americana var. americana,variety,accepted,80,
 Erythropalum,genus,accepted,0,Monotypic genus; no genus description.
 Harmandia,genus,accepted,0,Monotypic genus; no genus description.
 Ochanostachys,genus,accepted,0,Monotypic genus; no genus description.

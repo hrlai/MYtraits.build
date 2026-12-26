@@ -135,6 +135,16 @@ male <- "male flower"
 female <- "female flower"
 stigma_note <- "Carpel number from the stigma lobes (placentation not axile)."
 
+# Flower traits added to traits.yml in December 2026 (issue #290).
+petal_shape <- function(term, clean = term, em = NA) {
+  k("flower_petal_shape", term, clean, em = em)
+}
+petal_fusion <- function(term, clean) k("flower_petal_fusion", term, clean)
+style_shape <- function(term) k("flower_style_shape", term, term)
+filament_fusion <- function(term, clean, em = NA) {
+  k("flower_filament_fusion_categorical", term, clean, em = em)
+}
+
 family <- taxon(
   "Olacaceae",
   "family",
@@ -175,7 +185,7 @@ family <- taxon(
   C(
     "petals 3--7, free or joined below",
     n("flower_perianth_merism", "3--7"),
-    "petals | fusion"
+    petal_fusion("free joined", "free connate")
   ),
   C(
     "stamens as many or twice the number of petals",
@@ -225,7 +235,7 @@ anacolosa <- taxon(
   C(
     "petals (5--)6(--7), inserted on the margin of the cupular disc, fused in the lower part, fleshy and concave below",
     n("flower_perianth_merism", "(5--)6(--7)"),
-    "petals | fusion",
+    petal_fusion("fused", "connate"),
     "petals | texture"
   ),
   C(
@@ -317,7 +327,7 @@ anacolosa_frutescens <- taxon(
     "petals 6, ovate-lanceolate, glabrous or rarely puberulous outside, 2--3 x 1--1.5 mm",
     n("flower_perianth_merism", "6"),
     lw("flower_petal", "2--3 x 1--1.5 mm"),
-    "petals | shape",
+    petal_shape("ovate lanceolate", "ovate lanceolate"),
     "petals | indumentum"
   ),
   C("stamens 6", n("flower_fertile_stamens_count", "6")),
@@ -362,7 +372,7 @@ harmandia <- taxon(
   C(
     "connate to an urceolate tube at base, free at the upper part",
     k("flower_shape"),
-    "petals | fusion"
+    petal_fusion("connate", "connate")
   ),
   C("disc extra-staminal, annular", "disc | description"),
   C(
@@ -372,7 +382,7 @@ harmandia <- taxon(
   ),
   C(
     "filaments fused into a tube with the free anthers on top",
-    "filaments | fusion"
+    filament_fusion("fused", "connate", em = male)
   ),
   C("ovary rudimentary", "pistillode | description"),
   C("staminodal tube without anthers", "staminodes | description"),
@@ -382,7 +392,7 @@ harmandia <- taxon(
     "placentation basal",
     k("flower_gynoecium_placentation", "basal", "basal", em = female)
   ),
-  C("style short-conical", "style | shape"),
+  C("style short-conical", style_shape("conical")),
   C(
     "stigma 3, sessile",
     n(
@@ -460,12 +470,12 @@ harmandia_mekongensis <- taxon(
     "petals c. 2 mm, connate below, forming an urceolate corolla",
     v("flower_petal_length", "c. 2 mm"),
     k("flower_shape"),
-    "petals | fusion"
+    petal_fusion("connate", "connate")
   ),
   C("stamens 4", n("flower_fertile_stamens_count", "4", em = male)),
   C(
     "filaments connate to a fleshy tube, c. 1.5 mm",
-    "filaments | fusion",
+    filament_fusion("connate", "connate", em = male),
     "filaments | size | staminal tube"
   ),
   C(
@@ -534,7 +544,7 @@ ochanostachys <- taxon(
     n("flower_fertile_stamens_count", "8--15"),
     "stamens | arrangement | epipetalous"
   ),
-  C("filaments joined at base", "filaments | fusion"),
+  C("filaments joined at base", filament_fusion("joined", "connate")),
   C("anthers globular to subglobular", "anthers | shape"),
   C(
     "disc hypogynous, fleshy, rather inconspicuous",
@@ -642,7 +652,7 @@ ochanostachys_amentacea <- taxon(
     "petals (3--)4(--5), ovate to ovate-oblong, c. 2.5 x 1.5 mm",
     n("flower_perianth_merism", "(3--)4(--5)"),
     lw("flower_petal", "c. 2.5 x 1.5 mm"),
-    "petals | shape"
+    petal_shape("ovate oblong", "ovate oblong")
   ),
   C(
     "ovary depressed ovoid, striate, glabrous",
@@ -690,14 +700,14 @@ scorodocarpus <- taxon(
   C(
     "stamens 8--10, in pairs, joined halfway down, and attached to the base of petal",
     n("flower_fertile_stamens_count", "8--10"),
-    "stamens | fusion"
+    filament_fusion("joined attached", "connate adnate")
   ),
   C(
     "ovary superior, imperfectly 3--4-celled",
     k("flower_ovary_position"),
     "ovary | count | cells of an incompletely septate ovary"
   ),
-  C("style elongate conical", "style | shape"),
+  C("style elongate conical", style_shape("conical")),
   C(
     "stigma 3--4-lobed",
     n("flower_structural_carpels_count", "3--4", note = stigma_note)
@@ -862,13 +872,13 @@ strombosia <- taxon(
   C(
     "petals 5, free, inner parts hairy",
     n("flower_perianth_merism", "5"),
-    "petals | fusion",
+    petal_fusion("free", "free"),
     "petals | indumentum"
   ),
   C(
     "stamens 5, adnate to the petals",
     n("flower_fertile_stamens_count", "5"),
-    "stamens | fusion"
+    filament_fusion("adnate", "adnate")
   ),
   C("filaments flat, with simple hairs", "filaments | shape"),
   C("anthers dorsifixed", k("flower_anther_attachment")),
@@ -972,7 +982,7 @@ strombosia_javanica <- taxon(
     k("flower_colour", "greenish white"),
     lw("flower_petal", "8--10 x 2--3 mm"),
     "petals | indumentum",
-    "petals | shape"
+    petal_shape("ovate lanceolate", "ovate lanceolate")
   ),
   C("filaments ciliate at the apex", "filaments | indumentum"),
   C(
@@ -1088,7 +1098,7 @@ strombosia_ceylanica <- taxon(
     "petals 5, greenish white, oblong, hairy inside, glabrous outside",
     n("flower_perianth_merism", "5"),
     k("flower_colour", "greenish white"),
-    "petals | shape",
+    petal_shape("oblong", "oblong"),
     "petals | indumentum"
   ),
   C("anthers ovate", "anthers | shape"),
@@ -1100,7 +1110,7 @@ strombosia_ceylanica <- taxon(
   C(
     "style filiform, 2--4 mm",
     v("flower_style_length", "2--4 mm"),
-    "style | shape"
+    style_shape("filiform")
   ),
   C(
     "Fruits roundish to subglobose",

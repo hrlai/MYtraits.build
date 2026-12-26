@@ -10,10 +10,8 @@ inner bark,colour,6,Anacolosa frutescens,inner bark reddish,274
 lateral veins,count,6,Anacolosa frutescens,"lateral veins 5--7 pairs, ascending, rather distant, lowest pair close to the base, faint on upper surface, conspicuous and slightly raised below",275
 lateral veins,surface,6,Anacolosa frutescens,"lateral veins 5--7 pairs, ascending, rather distant, lowest pair close to the base, faint on upper surface, conspicuous and slightly raised below",275
 leaf,surface,6,Olacaceae,when dry often with parchment-like and/or finely tuberculate surface,271
-petals,fusion,6,Olacaceae,"petals 3--7, free or joined below",271
 petals,indumentum,6,Anacolosa frutescens,"petals 6, ovate-lanceolate, glabrous or rarely puberulous outside, 2--3 x 1--1.5 mm",275
 sapwood,colour,6,Anacolosa frutescens,Sapwood yellow to pale red,274
-style,shape,6,Anacolosa,style short and thickened at base,274
 anthers,shape,5,Anacolosa,anthers ovoid,274
 bole,shape,5,Ochanostachys amentacea,bole straight to (often) rather poorly formed,278
 calyx,persistence,5,Olacaceae,sometimes accrescent,271
@@ -21,13 +19,12 @@ disc,description,5,Anacolosa,"disc hypogenous, fused with the ovary-wall, 6-dent
 leaf,colour,5,Anacolosa frutescens,brownish and dull in dry state,275
 ovary,count,5,Anacolosa,"ovary superior, incompletely 2(--3)-celled below, 1-celled above",274
 ovules,count,4,Anacolosa,"ovules 2(--3), unitegmic, pendant",274
-petals,shape,4,Anacolosa frutescens,"petals 6, ovate-lanceolate, glabrous or rarely puberulous outside, 2--3 x 1--1.5 mm",275
 calyx,size,3,Anacolosa frutescens,c. 3 mm in diameter,275
-filaments,fusion,3,Harmandia,filaments fused into a tube with the free anthers on top,275
 fruit,description,3,Anacolosa,"Fruit a drupe, surrounded by the enlarged disc, tipped by the remains of the style, seated on the small persistent calyx",274
 ovary,arrangement,3,Anacolosa,placentation central,274
 ovary,shape,3,Harmandia,"ovary pyramidal, 1-celled",275
 petiole,shape,3,Ochanostachys amentacea,"stalk slender, 1.5--2.5 cm, with a faint, darker, 5 mm, apical knee",278
+style,shape,3,Anacolosa,style short and thickened at base,274
 style,size,3,Harmandia mekongensis,"ovary conical, tapering to a short style",277
 twigs,colour,3,Anacolosa frutescens,Twigs greyish brown or whitish,274
 bark,texture,2,Ochanostachys amentacea,"shedding off into thin, irregular scales, exposing lighter coloured patches, giving a dippled appearance",278
@@ -39,7 +36,6 @@ inflorescence,count,2,Anacolosa frutescens,Flowers in axillary clusters of 5--15
 inflorescence,size,2,Harmandia,"Inflorescences short, axillary racemes",275
 plant,description,2,Scorodocarpus,Garlic-smelling tree,278
 stamens,arrangement,2,Harmandia,"stamens 4, epipetalous",275
-stamens,fusion,2,Scorodocarpus,"stamens 8--10, in pairs, joined halfway down, and attached to the base of petal",281
 staminodes,description,2,Harmandia,staminodal tube without anthers,275
 twigs,shape,2,Harmandia mekongensis,"Twigs slender, dark brown to black, striate and slightly zig-zag",277
 anthers,indumentum,1,Anacolosa frutescens,anthers hairy,275
@@ -63,6 +59,7 @@ ovary,indumentum,1,Ochanostachys amentacea,"ovary depressed ovoid, striate, glab
 ovary,surface,1,Strombosia javanica,ovary deeply 5-furrowed lengthwise,284
 ovules,arrangement,1,Ochanostachys,"ovules bitegmic, pendulous",277
 petals,arrangement,1,Scorodocarpus borneensis,"woolly inside, reflexed",281
+petals,fusion,1,Ochanostachys,"petals 4--5, almost free",277
 petals,texture,1,Anacolosa,"petals (5--)6(--7), inserted on the margin of the cupular disc, fused in the lower part, fleshy and concave below",274
 pistillode,description,1,Harmandia,ovary rudimentary,275
 pistillode,presence,1,Harmandia mekongensis,pistillodes present,277

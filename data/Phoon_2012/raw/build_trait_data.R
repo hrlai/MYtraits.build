@@ -161,6 +161,16 @@ veins <- c("lateral veins | count", "lateral veins | surface | relief")
 incomplete <- "ovary | count | cells of an incompletely septate ovary"
 laos <- "from a Laos specimen (Harmand 1322), outside the region"
 
+# Flower traits added to traits.yml in December 2026 (issue #290).
+petal_shape <- function(term, clean = term, em = NA) {
+  k("flower_petal_shape", term, clean, em = em)
+}
+petal_fusion <- function(term, clean) k("flower_petal_fusion", term, clean)
+style_shape <- function(term) k("flower_style_shape", term, term)
+filament_fusion <- function(term, clean, em = NA) {
+  k("flower_filament_fusion_categorical", term, clean, em = em)
+}
+
 family <- taxon(
   "Olacaceae",
   "family",
@@ -227,7 +237,7 @@ family <- taxon(
   C(
     "petals 3--6, free or connate at base, valvate, caducous",
     n("flower_perianth_merism", "3--6"),
-    "petals | fusion",
+    petal_fusion("free connate", "free connate"),
     "petals | persistence"
   ),
   C(
@@ -270,7 +280,12 @@ family <- taxon(
   ),
   C(
     "style when present conical, columnar or filiform",
-    "style | shape"
+    k(
+      "flower_style_shape",
+      "conical filiform",
+      "conical filiform"
+    ),
+    "style | shape | columnar has no level"
   ),
   C("stigma minute, shortly 3--5-lobed", "stigma | division"),
   C(
@@ -311,7 +326,7 @@ anacolosa <- taxon(
   C(
     "petals (5--)6(--7), not splitting, connate at base",
     n("flower_perianth_merism", "(5--)6(--7)"),
-    "petals | fusion"
+    petal_fusion("connate", "connate")
   ),
   C(
     "glabrous or rarely puberulous outside, hairy inside",
@@ -339,7 +354,7 @@ anacolosa <- taxon(
     "base immersed into nectary disc, partially 2(--3)-locular at base",
     incomplete
   ),
-  C("style short conical", "style | shape"),
+  C("style short conical", style_shape("conical")),
   C("stigma shortly 2(--3)-lobed", stigma("2(--3)")),
   C("placentation free-central", free_central),
   C(
@@ -470,7 +485,7 @@ anacolosa_frutescens <- taxon(
   C("petals 6", n("flower_perianth_merism", "6")),
   C(
     "lanceolate to ovate, inside lower part concave, upper part recurved",
-    "petals | shape"
+    petal_shape("lanceolate ovate", "lanceolate ovate")
   ),
   C("c. 3 x 2 mm", lw("flower_petal", "c. 3 x 2 mm")),
   C(
@@ -495,7 +510,7 @@ anacolosa_frutescens <- taxon(
   C(
     "style short conical, c. 2 mm long",
     v("flower_style_length", "c. 2 mm"),
-    "style | shape"
+    style_shape("conical")
   ),
   C("stigma shortly 2(--3)-lobed", stigma("2(--3)")),
   C(
@@ -647,8 +662,8 @@ erythropalum_scandens <- taxon(
     "petals 5, ovate, c. 2 x 2 mm, thin, not splitting, connate at base, apex incurved",
     n("flower_perianth_merism", "5"),
     lw("flower_petal", "c. 2 x 2 mm"),
-    "petals | shape",
-    "petals | fusion"
+    petal_shape("ovate", "ovate"),
+    petal_fusion("connate", "connate")
   ),
   P(306),
   C(
@@ -692,7 +707,7 @@ erythropalum_scandens <- taxon(
   C(
     "style short, conical, less than 0.5 mm long",
     v("flower_style_length", "less than 0.5 mm"),
-    "style | shape"
+    style_shape("conical")
   ),
   C("stigma minutely 3-lobed", stigma("3")),
   C(
@@ -1039,8 +1054,8 @@ ochanostachys_amentacea <- taxon(
   C(
     "ovate or elliptic, 2--3 x 1--1.5 mm, not splitting, slightly connate at base",
     lw("flower_petal", "2--3 x 1--1.5 mm"),
-    "petals | shape",
-    "petals | fusion"
+    petal_shape("ovate elliptic", "ovate elliptical"),
+    petal_fusion("connate", "connate")
   ),
   C(
     "glabrous outside, scarcely hairy inside, margin minutely ciliate",
@@ -1073,7 +1088,7 @@ ochanostachys_amentacea <- taxon(
     ovary_size("c. 2 x 2 mm"),
     "ovary | shape"
   ),
-  C("style short terete", "style | shape"),
+  C("style short terete", style_shape("terete")),
   C("stigma minutely 3-lobed", stigma("3")),
   C("ovule 1 per locule", ovule_1),
   C("placentation basal", basal),
@@ -1163,7 +1178,8 @@ olax <- taxon(
   C(
     "petals 3, entirely or distal half splitting and appearing to be 6 (rarely 5), free or connate in pairs",
     n("flower_perianth_merism", "3"),
-    "petals | fusion"
+    petal_fusion("free connate", "free connate"),
+    "petals | division | splitting"
   ),
   C("puberulous outside, glabrous inside", "petals | indumentum"),
   C(
@@ -1188,7 +1204,7 @@ olax <- taxon(
     "completely 1-locular or partially 3-locular at base",
     incomplete
   ),
-  C("style terete", "style | shape"),
+  C("style terete", style_shape("terete")),
   C("stigma shortly 3-lobed", stigma("3")),
   C("placentation free-central", free_central),
   C(
@@ -1285,14 +1301,14 @@ olax_imbricata <- taxon(
   C(
     "oblong, 6--12 x c. 2 mm, sparsely hairy inside",
     lw("flower_petal", "6--12 x c. 2 mm"),
-    "petals | shape",
+    petal_shape("oblong", "oblong"),
     "petals | indumentum"
   ),
   C("fertile stamens 3", n("flower_fertile_stamens_count", "3")),
   C(
     "filaments flat, 2--3 mm long, not entirely adnate to the petals",
     v("flower_filament_length", "2--3 mm"),
-    "filaments | fusion"
+    filament_fusion("adnate", "adnate")
   ),
   C(
     "anthers oblong, c. 2 mm long, glabrous",
@@ -1315,7 +1331,7 @@ olax_imbricata <- taxon(
   C(
     "style terete, c. 3 mm long",
     v("flower_style_length", "c. 3 mm"),
-    "style | shape"
+    style_shape("terete")
   ),
   C("stigma shortly 3-lobed", stigma("3")),
   C("ovules 3", "ovules | count"),
@@ -1476,7 +1492,7 @@ olax_scandens <- taxon(
   C(
     "oblong, 3--6(--7) x 1--2 mm",
     lw("flower_petal", "3--6(--7) x 1--2 mm"),
-    "petals | shape"
+    petal_shape("oblong", "oblong")
   ),
   C(
     "puberulous outside, glabrous inside, apex incurved",
@@ -1490,7 +1506,7 @@ olax_scandens <- taxon(
   C(
     "filaments terete, c. 2 mm long, entirely adnate to the petals",
     v("flower_filament_length", "c. 2 mm"),
-    "filaments | fusion"
+    filament_fusion("adnate", "adnate")
   ),
   C(
     "anthers oblong, c. 2 mm long, glabrous",
@@ -1655,13 +1671,13 @@ scorodocarpus_borneensis <- taxon(
     "petals white, 4--5, not splitting, connate at the base",
     k("flower_colour"),
     n("flower_perianth_merism", "4--5"),
-    "petals | fusion"
+    petal_fusion("connate", "connate")
   ),
   C("glabrous outside, woolly inside", "petals | indumentum"),
   C(
     "narrowly oblong, 4--10 x 1--2 mm diameter, apex reflexed",
     lw("flower_petal", "4--10 x 1--2 mm"),
-    "petals | shape"
+    petal_shape("oblong", "oblong")
   ),
   C(
     "stamens 8--10 with 2 per petal, epipetalous",
@@ -1765,7 +1781,7 @@ strombosia <- taxon(
   C(
     "petals (4--)5, not splitting, free",
     n("flower_perianth_merism", "(4--)5"),
-    "petals | fusion"
+    petal_fusion("free", "free")
   ),
   C("glabrous outside, hairy inside", "petals | indumentum"),
   C(
@@ -1842,7 +1858,7 @@ strombosia_ceylanica <- taxon(
   ),
   C("stamens (4--)5", n("flower_fertile_stamens_count", "(4--)5")),
   C("nectary present", "disc | presence"),
-  C("style terete, stigma minute", "style | shape"),
+  C("style terete, stigma minute", style_shape("terete")),
   C(
     "calyx enlarging and covering the drupe almost entirely",
     "calyx | persistence | in fruit"
@@ -1950,7 +1966,7 @@ var_ceylanica <- taxon(
   C(
     "petals oblong, 3--5 x c. 1 mm",
     lw("flower_petal", "3--5 x c. 1 mm"),
-    "petals | shape"
+    petal_shape("oblong", "oblong")
   ),
   C("stamens (4--)5", n("flower_fertile_stamens_count", "(4--)5")),
   C(
@@ -2067,7 +2083,7 @@ var_macrophylla <- taxon(
     "flower bud | shape"
   ),
   C("calyx deeply 5-lobed", "calyx | division"),
-  C("petals lanceolate", "petals | shape"),
+  C("petals lanceolate", petal_shape("lanceolate", "lanceolate")),
   C("stamens 5", n("flower_fertile_stamens_count", "5")),
   C("filaments filiform, anthers oblong", "anthers | shape"),
   C("nectary disc present", "disc | presence"),
@@ -2199,7 +2215,7 @@ strombosia_javanica <- taxon(
   C(
     "lanceolate, 8--10 x 2--3 mm",
     lw("flower_petal", "8--10 x 2--3 mm"),
-    "petals | shape"
+    petal_shape("lanceolate", "lanceolate")
   ),
   C(
     "glabrous outside, densely hairy inside",
@@ -2227,7 +2243,7 @@ strombosia_javanica <- taxon(
   C(
     "style terete 4--10 mm",
     v("flower_style_length", "4--10 mm"),
-    "style | shape"
+    style_shape("terete")
   ),
   C("ovule 1 per locule", ovule_1),
   C(
@@ -2298,7 +2314,7 @@ ximenia <- taxon(
   C(
     "petals 4, not splitting, free",
     n("flower_perianth_merism", "4"),
-    "petals | fusion"
+    petal_fusion("free", "free")
   ),
   C("glabrous outside, hairy inside", "petals | indumentum"),
   C(
@@ -2316,7 +2332,7 @@ ximenia <- taxon(
   ),
   C("ovary superior", k("flower_ovary_position")),
   C("partially (3--)4-locular at base", incomplete),
-  C("style filiform", "style | shape"),
+  C("style filiform", style_shape("filiform")),
   C(
     "stigma small and capitate, inconspicuously lobed",
     "stigma | shape"
@@ -2459,7 +2475,7 @@ var_americana <- taxon(
   C(
     "lanceolate, 5--6(--8) x 1--2 mm",
     lw("flower_petal", "5--6(--8) x 1--2 mm"),
-    "petals | shape"
+    petal_shape("lanceolate", "lanceolate")
   ),
   C("glabrous outside, white hairy inside", "petals | indumentum"),
   C("stamens 8", n("flower_fertile_stamens_count", "8")),
@@ -2481,7 +2497,7 @@ var_americana <- taxon(
   C(
     "style filiform, c. 2 mm long",
     v("flower_style_length", "c. 2 mm"),
-    "style | shape"
+    style_shape("filiform")
   ),
   C("stigma small capitate", "stigma | shape"),
   C("ovule 1 in each locule", ovule_1),

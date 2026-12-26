@@ -76,7 +76,7 @@ dataset:
     clause with no trait in config/traits.yml stays in raw/trait_data.csv as
     an unmapped record (summary in raw/unmapped_terms.csv): vein number and
     relief, pellucid dots, twig form, inner bark and sapwood colour, trunk
-    shape, garlic smell, calyx, disc, petal fusion, pistil shape, fruit
+    shape, garlic smell, calyx, disc, ovary shape, fruit
     stalk, endocarp, endosperm and embryo, and the Distribution, Ecology,
     Uses and Taxonomy paragraphs (raw/section_text.csv). Type and figure
     specimens are listed in raw/Tipot_1995_vouchers.csv.
@@ -163,6 +163,16 @@ traits:
     replicates: .na
     methods: |
       Stamen number; staminodes are not counted.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Whether the stamen filaments are free, joined to each other (connate) or
+      joined to the petals or pistillode (adnate).
   - var_in: flower_gynoecium_placentation
     unit_in: .na
     trait_name: flower_gynoecium_placentation
@@ -221,6 +231,16 @@ traits:
     replicates: .na
     methods: |
       Radially symmetrical flowers scored as actinomorphic_general.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Whether petals are free or joined to each other; joined at the base only
+      is scored as connate.
   - var_in: flower_petal_length
     unit_in: unit
     trait_name: flower_petal_length
@@ -230,6 +250,17 @@ traits:
     replicates: .na
     methods: |
       Petal length; first dimension of 'L x W' read as length.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal shape, by sex of the flower where the source gives it (entity
+      measured); compound terms such as ovate-lanceolate give both shapes,
+      oval is scored as elliptical and cucullate as hooded.
   - var_in: flower_petal_width
     unit_in: unit
     trait_name: flower_petal_width
@@ -277,6 +308,15 @@ traits:
     replicates: .na
     methods: |
       Style length.
+  - var_in: flower_style_shape
+    unit_in: .na
+    trait_name: flower_style_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Style shape as stated; columnar has no level and stays unmapped.
   - var_in: fruit_colour
     unit_in: .na
     trait_name: fruit_colour
@@ -676,6 +716,15 @@ substitutions:
   - trait_name: flower_colour_detailed
     find: 'white creamy'
     replace: 'white cream'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'fused'
+    replace: 'connate'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'joined'
+    replace: 'connate'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'joined attached'
+    replace: 'connate adnate'
   - trait_name: flower_gynoecium_placentation
     find: 'free basal'
     replace: 'basal'
@@ -688,6 +737,12 @@ substitutions:
   - trait_name: flower_perianth_symmetry
     find: 'radially_symmetrical'
     replace: 'actinomorphic_general'
+  - trait_name: flower_petal_fusion
+    find: 'free joined'
+    replace: 'free connate'
+  - trait_name: flower_petal_fusion
+    find: 'fused'
+    replace: 'connate'
   - trait_name: fruit_shape
     find: 'globose'
     replace: 'globoid'
@@ -831,3 +886,8 @@ questions:
     Fresh leaf colours are scored by leaf surface (leaf_surface_colour, 4
     rows): "deep green" as dark_green, "yellowish green beneath" as
     green_yellow. Confirm the two mappings.
+  question7: |
+    Petal shape, petal fusion, style shape, filament fusion and number of
+    stamen whorls are traits added to traits.yml in December 2026 and used
+    here as in Pinard_2002 (issue #290). Petals or filaments joined only at
+    the base are scored as connate. Confirm the mappings.
