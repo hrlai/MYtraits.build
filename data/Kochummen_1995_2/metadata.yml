@@ -298,17 +298,6 @@ traits:
     methods: |
       'ovules 2 in each cell'; ovules per ovary cell scored as ovules per
       carpel.
-  - var_in: flower_perianth_fusion_categorical
-    unit_in: .na
-    trait_name: flower_perianth_fusion_categorical
-    entity_type: species
-    value_type: value_type
-    basis_of_value: expert_score
-    replicates: .na
-    methods: |
-      Petals 'free', 'united at base' as fused at base, 'united half-way'
-      or 'to more than half' as partially fused; calyx fusion is not
-      scored.
   - var_in: flower_perianth_merism
     unit_in: unit
     trait_name: flower_perianth_merism
@@ -328,6 +317,18 @@ traits:
     methods: |
       'flowers regular' in the family description, copied to described
       species.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petals 'free'; 'united at base', 'united half-way' or 'to more than
+      half the length' as connate. Wording about petals only is not
+      scored as perianth fusion (maintainer, 2026-12-26, issue #290);
+      'free or united' and calyx fusion are not scored.
   - var_in: flower_petal_length
     unit_in: unit
     trait_name: flower_petal_length
@@ -925,21 +926,21 @@ substitutions:
   - trait_name: flower_ovary_position
     find: 'superior semi-inferior'
     replace: 'superior half_inferior'
-  - trait_name: flower_perianth_fusion_categorical
-    find: 'petals_free'
-    replace: 'perianth_parts_unfused'
-  - trait_name: flower_perianth_fusion_categorical
-    find: 'united_at_base'
-    replace: 'perianth_parts_fused_at_base'
-  - trait_name: flower_perianth_fusion_categorical
-    find: 'united_half-way'
-    replace: 'perianth_parts_partially_fused'
-  - trait_name: flower_perianth_fusion_categorical
-    find: 'united_to_more_than_half'
-    replace: 'perianth_parts_partially_fused'
   - trait_name: flower_perianth_symmetry
     find: 'regular'
     replace: 'actinomorphic_general'
+  - trait_name: flower_petal_fusion
+    find: 'petals_free'
+    replace: 'free'
+  - trait_name: flower_petal_fusion
+    find: 'united_at_base'
+    replace: 'connate'
+  - trait_name: flower_petal_fusion
+    find: 'united_half-way'
+    replace: 'connate'
+  - trait_name: flower_petal_fusion
+    find: 'united_to_more_than_half'
+    replace: 'connate'
   - trait_name: flower_petal_shape
     find: 'elliptic oblong'
     replace: 'elliptical oblong'

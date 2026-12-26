@@ -49,10 +49,11 @@ dict$flower_perianth_symmetry <- c(
   dict$flower_perianth_symmetry,
   "\\bregular\\b" = "actinomorphic_general"
 )
-dict$flower_perianth_fusion_categorical <- c(
-  dict$flower_perianth_fusion_categorical,
-  "united at base" = "perianth_parts_fused_at_base",
-  "united (half-way|to more than half)" = "perianth_parts_partially_fused"
+# Petal-only wording is petal fusion (maintainer, 2026-12-26, #290); the shared
+# dictionary still sends "petals free" to the perianth trait.
+dict$flower_petal_fusion <- c(
+  "^petals free" = "free",
+  "united (at base|half-way|to more than half)" = "connate"
 )
 dict$flower_petal_shape <- c(
   "\\boblong\\b" = "oblong",
@@ -528,7 +529,7 @@ score_chunk <- function(cl) {
       # "petals free or united" (Microtropis) varies
       if (!str_detect(lx, "\\bor\\b|staminal|corolla")) {
         add(cat_rows(
-          "flower_perianth_fusion_categorical",
+          "flower_petal_fusion",
           if (lx == "free") "petals free" else lx
         ))
       }
