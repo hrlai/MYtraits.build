@@ -106,7 +106,8 @@ dataset:
     scored by hand: flower visitors of Syzygium malaccense (bats and birds,
     'in Borneo') and S. pycnanthum (butterflies and other insects), and the
     Syzygium genus pollinators (insects) and dispersers (birds, squirrels),
-    the last two at genus rank and not copied. Kevan & Lack's observations
+    the last two at genus rank, the dispersers also copied to the species
+    (user, 2026-12-27). Kevan & Lack's observations
     of Decaspermum parviflorum pollination are from Sulawesi and are not
     scored. Two printed values that may be misprints are not scored
     (question 6). Of 16,427 rows in raw/trait_data.csv, 7,544 are mapped
@@ -193,8 +194,8 @@ traits:
     replicates: .na
     methods: |
       Syzygium genus Ecology 'The fruit, a berry, is bird and squirrel
-      dispersed' (p. 124), scored at genus rank and not copied down;
-      squirrels scored as rodents.
+      dispersed' (p. 124), scored at genus rank and copied to its species,
+      except those with fruits unknown; squirrels scored as rodents.
   - var_in: flower_anther_dehiscence
     unit_in: .na
     trait_name: flower_anther_dehiscence
@@ -1533,6 +1534,15 @@ substitutions:
   - trait_name: stem_shape
     find: '4-winged angled'
     replace: 'winged angular'
+  - trait_name: fruit_shape
+    find: 'round'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'round ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: leaf_base_shape
+    find: 'round broadly_wedge-shaped'
+    replace: 'rounded cuneate'
 taxonomic_updates:
   - find: Syzygium barringtonioides var. barringtonioides
     replace: Syzygium barringtonioides
