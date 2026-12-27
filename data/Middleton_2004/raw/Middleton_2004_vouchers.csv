@@ -1,0 +1,121 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Alstonia angustifolia,holotype,G-DC,,Wallich,1650,,Singapore,,Singapore,"Type, p.15",
+Alstonia angustifolia,isotype,G,,Wallich,1650,,Singapore,,Singapore,"Type, p.15",
+Alstonia angustifolia,isotype,K-W,,Wallich,1650,,Singapore,,Singapore,"Type, p.15",
+Alstonia angustifolia,figure specimen,,,,SAN 33809,,,,,"Figure caption, p.16",Fig. 1 A--E; collector not printed
+Alstonia angustifolia,figure specimen,,,,S 18867,,,,,"Figure caption, p.16",Fig. 1 F--H; collector not printed
+Alstonia angustiloba,holotype,L,,Blume,910,,Java,,Indonesia,"Type, p.17",
+Alstonia iwahigensis,lectotype,L,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,A,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,BO,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,G,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,HBG,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,MO,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,US,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,isolectotype,Z,,Elmer,13167,,"Palawan Is., Puerto Princesa, Mt. Pulgar",,Philippines,"Type, p.19","lectotype (Sidiyasa, 1998)"
+Alstonia iwahigensis,figure specimen,,,,SAN 72319,,,,,"Figure caption, p.18",Fig. 2 A--D; collector not printed
+Alstonia iwahigensis,figure specimen,,,,SAN 142617,,,,,"Figure caption, p.18",Fig. 2 E--G; collector not printed
+Alstonia macrophylla,holotype,K-W,,Wallich,1648,,Hort. Bot. Calcutta,,India,"Type, p.20",
+Alstonia pneumatophora,lectotype,L,,Endert,28E IP. 505,,"Palembang, Banyuasin",Sumatra,Indonesia,"Type, p.21","lectotype (Sidiyasa, 1998); printed 'Boschproefst. (Endert) 28E IP. 505'"
+Alstonia pneumatophora,isolectotype,BO,,Endert,28E IP. 505,,"Palembang, Banyuasin",Sumatra,Indonesia,"Type, p.21","lectotype (Sidiyasa, 1998); printed 'Boschproefst. (Endert) 28E IP. 505'"
+Alstonia pneumatophora,isolectotype,P,,Endert,28E IP. 505,,"Palembang, Banyuasin",Sumatra,Indonesia,"Type, p.21","lectotype (Sidiyasa, 1998); printed 'Boschproefst. (Endert) 28E IP. 505'"
+Alstonia pneumatophora,isolectotype,U,,Endert,28E IP. 505,,"Palembang, Banyuasin",Sumatra,Indonesia,"Type, p.21","lectotype (Sidiyasa, 1998); printed 'Boschproefst. (Endert) 28E IP. 505'"
+Alstonia scholaris,holotype,LINN,302.2,,,,,,,"Type, p.22",type of basionym Echites scholaris; collector and locality not printed
+Alstonia spatulata,holotype,L,RHL Sheet No. 898129143,Blume,s.n.,,Java,,Indonesia,"Type, p.23",printed '(= RHL Sheet No. 898129143)'
+Cerbera manghas,possible holotype,LINN,298.2,Osbeck,s.n.,,East India,,,"Type, p.24","status not printed; 'East India' as printed, country not inferred"
+Cerbera odollam,figure specimen,,,,SAN 80643,,,,,"Figure caption, p.26","Fig. 3 A--B, H; collector not printed"
+Cerbera odollam,figure specimen,,,Clemens,21214,,,,,"Figure caption, p.26",Fig. 3 C
+Cerbera odollam,figure specimen,,,,S 18575,,,,,"Figure caption, p.26",Fig. 3 D--G; collector not printed
+Cerbera odollam,figure specimen,,,,FA 8,,,,,"Figure caption, p.26",Fig. 3 I; collector not printed
+Dyera costulata,lectotype,U,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.28",type of basionym Alstonia costulata; lectotype designated here
+Dyera costulata,isolectotype,K,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.28",type of basionym Alstonia costulata; lectotype designated here
+Dyera costulata,isolectotype,L,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.28",type of basionym Alstonia costulata; lectotype designated here
+Dyera costulata,figure specimen,,,,S 37571,,,,,"Figure caption, p.29",Fig. 4 A; collector not printed
+Dyera costulata,figure specimen,,,,FMS 7999,,,,,"Figure caption, p.29",Fig. 4 B--F; collector not printed
+Dyera costulata,figure specimen,,,,KLU 1355,,,,,"Figure caption, p.29",Fig. 4 G--H; collector not printed
+Dyera polyphylla,lectotype,U,,Teijsmann,HB 3212,,"Bangka, Jebus",Sumatra,Indonesia,"Type, p.30",type of basionym Alstonia polyphylla; lectotype designated here
+Dyera polyphylla,isolectotype,L,,Teijsmann,HB 3212,,"Bangka, Jebus",Sumatra,Indonesia,"Type, p.30",type of basionym Alstonia polyphylla; lectotype designated here
+Kibatalia arborea,lectotype,L,RHL Sheet No. 25250255,Blume,s.n.,,"Bogor, Cihampea",Java,Indonesia,"Type, p.31","type of basionym Hasseltia arborea; lectotype (Rudjiman, 1986); printed '(= RHL Sheet No. 25250255)'"
+Kibatalia arborea,isolectotype,M,RHL Sheet No. 25250255,Blume,s.n.,,"Bogor, Cihampea",Java,Indonesia,"Type, p.31","type of basionym Hasseltia arborea; lectotype (Rudjiman, 1986); printed '(= RHL Sheet No. 25250255)'"
+Kibatalia arborea,isolectotype,W,RHL Sheet No. 25250255,Blume,s.n.,,"Bogor, Cihampea",Java,Indonesia,"Type, p.31","type of basionym Hasseltia arborea; lectotype (Rudjiman, 1986); printed '(= RHL Sheet No. 25250255)'"
+Kibatalia borneensis,holotype,K,,Lobb,s.n.,,,Sarawak,Malaysia,"Type, p.33",type of basionym Kickxia borneensis
+Kibatalia maingayi,lectotype,K,,Maingay,2948,,Malacca,Melaka,Malaysia,"Type, p.34","type of basionym Vallaris maingayi; lectotype (Rudjiman, 1986); printed '(= Kew Distr. 1084)'"
+Kibatalia maingayi,isolectotype,K,,Maingay,2948,,Malacca,Melaka,Malaysia,"Type, p.34","type of basionym Vallaris maingayi; lectotype (Rudjiman, 1986); printed '(= Kew Distr. 1084)'"
+Kibatalia maingayi,isolectotype,L,,Maingay,2948,,Malacca,Melaka,Malaysia,"Type, p.34","type of basionym Vallaris maingayi; lectotype (Rudjiman, 1986); printed '(= Kew Distr. 1084)'"
+Kibatalia maingayi,figure specimen,,,,S 15637,,,,,"Figure caption, p.32",Fig. 5 A--E; collector not printed
+Kibatalia maingayi,figure specimen,,,,FA 1306,,,,,"Figure caption, p.32",Fig. 5 F--G; collector not printed
+Kibatalia villosa,holotype,BO,,Rudjiman,266,,"S Kalimantan, Kuala Barito, Bambangin",Kalimantan,Indonesia,"Type, p.34",Borneo
+Kibatalia villosa,isotype,BO,,Rudjiman,266,,"S Kalimantan, Kuala Barito, Bambangin",Kalimantan,Indonesia,"Type, p.34",Borneo
+Kibatalia villosa,isotype,L,,Rudjiman,266,,"S Kalimantan, Kuala Barito, Bambangin",Kalimantan,Indonesia,"Type, p.34",Borneo
+Kibatalia villosa,isotype,WAG,,Rudjiman,266,,"S Kalimantan, Kuala Barito, Bambangin",Kalimantan,Indonesia,"Type, p.34",Borneo
+Kopsia arborea,holotype,L,RHL Sheet No. 898110313,Blume,s.n.,,Mt. Salak,Java,Indonesia,"Type, p.37",printed '(= RHL Sheet No. 898110313)'
+Kopsia dasyrachis,holotype,K,,Arsat,1211,,Lukan,Sabah,Malaysia,"Type, p.37",Borneo
+Kopsia pauciflora,holotype,K,,Maingay,Kew Distr. 1056,,Mt. Ophir,Johor,Malaysia,"Type, p.39",state printed 'Johore'
+Kopsia pauciflora,isotype,L,,Maingay,Kew Distr. 1056,,Mt. Ophir,Johor,Malaysia,"Type, p.39",state printed 'Johore'
+Kopsia pauciflora var. mitrephora,holotype,L,,Wood,SAN 16118,,"Lahad Datu district, path between Sg. Sabahan and Sg. Dok",Sabah,Malaysia,"Type, p.40",type of basionym Kopsia mitrephora; variety described only in the key to varieties
+Kopsia pauciflora var. mitrephora,isotype,BRI,,Wood,SAN 16118,,"Lahad Datu district, path between Sg. Sabahan and Sg. Dok",Sabah,Malaysia,"Type, p.40",type of basionym Kopsia mitrephora; variety described only in the key to varieties
+Kopsia pauciflora var. mitrephora,figure specimen,,,,SAN 4065,,,,,"Figure caption, p.38","Fig. 6 A, G; collector not printed"
+Kopsia pauciflora var. mitrephora,figure specimen,,,,SAN 89338,,,,,"Figure caption, p.38",Fig. 6 B--F; collector not printed
+Kopsia rajangensis,holotype,MO,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,A,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,BM,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,BO,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,K,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,NY,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia rajangensis,isotype,SAR,,Clemens & Clemens,21221,,"Kapit district, Upper Rajang R.",Sarawak,Malaysia,"Type, p.41",Borneo
+Kopsia sleeseniana,holotype,SING,,Haviland,3046,,Bintulu district,Sarawak,Malaysia,"Type, p.36",species described only in the key to species
+Kopsia sleeseniana,isotype,K,,Haviland,3046,,Bintulu district,Sarawak,Malaysia,"Type, p.36",species described only in the key to species
+Kopsia sleeseniana,isotype,L,,Haviland,3046,,Bintulu district,Sarawak,Malaysia,"Type, p.36",species described only in the key to species
+Kopsia sleeseniana,isotype,SAR,,Haviland,3046,,Bintulu district,Sarawak,Malaysia,"Type, p.36",species described only in the key to species
+Kopsia tenuis,holotype,K,,Ridley,s.n.,,Matang,Sarawak,Malaysia,"Type, p.41",Borneo
+Ochrosia ackeringae,holotype,L,RHL Sheet No. 898111113,Ackeringa,s.n.,,Bangka,Sumatra,Indonesia,"Type, p.43",type of basionym Lactaria ackeringae; printed '(= RHL Sheet No. 898111113)'
+Ochrosia glomerata,holotype,L,RHL Sheet No. 898111243,Zippelius,s.n.,,West Papua,,Indonesia,"Type, p.45",type of basionym Pseudochrosia glomerata; printed '(= RHL Sheet No. 898111243)'
+Ochrosia oppositifolia,figure specimen,,,,KN 651,,,,,"Figure caption, p.44",Fig. 7 A--F; collector not printed
+Ochrosia oppositifolia,figure specimen,,,,SAN 126254,,,,,"Figure caption, p.44",Fig. 7 G; collector not printed
+Rauvolfia sumatrana,neotype,K,,Diepenhorst,s.n.,,"W Sumatra, Pariaman",Sumatra,Indonesia,"Type, p.47","neotype (Markgraf, 1984)"
+Rauvolfia sumatrana,figure specimen,,,,SAN 89977,,,,,"Figure caption, p.48",Fig. 8 A; collector not printed
+Rauvolfia sumatrana,figure specimen,,,,S 65435,,,,,"Figure caption, p.48",Fig. 8 B--D; collector not printed
+Rauvolfia sumatrana,figure specimen,,,,S 34584,,,,,"Figure caption, p.48",Fig. 8 E--F; collector not printed
+Rauvolfia verticillata,lectotype,BM,,Loureiro,s.n.,,Canton,,China,"Type, p.49","type of basionym Dissolena verticillata; lectotype (Markgraf, 1984)"
+Rauvolfia verticillata,isolectotype,P,,Loureiro,s.n.,,Canton,,China,"Type, p.49","type of basionym Dissolena verticillata; lectotype (Markgraf, 1984)"
+Tabernaemontana antheonycta,holotype,L,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,A,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,BO,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,K,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,KEP,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,SAN,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,SAR,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana antheonycta,isotype,SING,,Sibat,S 23639,,"Balingian, Mt. Iju",Sarawak,Malaysia,"Type, p.53",Borneo
+Tabernaemontana corymbosa,holotype,K-W,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana corymbosa,isotype,BM,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana corymbosa,isotype,CGE,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana corymbosa,isotype,E,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana corymbosa,isotype,K,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana corymbosa,isotype,SING,,Wallich,1572,,,,,"Type, p.53",locality not printed
+Tabernaemontana divaricata,lectotype,BM,Herb. Hermann 1: 7,,,,,,,"Type, p.51","type of basionym Nerium divaricatum; lectotype (Leeuwenburg, 1984); species described only in the key to species"
+Tabernaemontana macrocarpa,neotype,L,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,isoneotype,BO,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,isoneotype,K,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,isoneotype,KEP,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,isoneotype,US,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,isoneotype,Z,,W.J. de Wilde,14396,,"Ketambe, Lau Alas Valley",Sumatra,Indonesia,"Type, p.54","neotype (Leeuwenberg, 1991)"
+Tabernaemontana macrocarpa,figure specimen,,,,S 23620,,,,,"Figure caption, p.55",Fig. 9 A--D; collector not printed
+Tabernaemontana macrocarpa,figure specimen,,,Hansen,1110,,,,,"Figure caption, p.55",Fig. 9 E
+Tabernaemontana pandacaqui,holotype,P-LA,,Sonnerat,s.n.,,"Luzon, near Manila",,Philippines,"Type, p.57",
+Tabernaemontana pandacaqui,isotype,P,,Sonnerat,s.n.,,"Luzon, near Manila",,Philippines,"Type, p.57",
+Tabernaemontana pauciflora,holotype,L,,Blume,73,,near Rompien,Java,Indonesia,"Type, p.58",
+Tabernaemontana pauciflora,figure specimen,,,,SAN 80500,,,,,"Figure caption, p.56",Fig. 10 A--F; collector not printed
+Tabernaemontana pauciflora,figure specimen,,,,S 31146,,,,,"Figure caption, p.56",Fig. 10 G; collector not printed
+Tabernaemontana rostrata,holotype,K-W,,Wallich,1578,,"Segaing, Irawaddy R.",,Myanmar,"Type, p.52",species described only in the key to species
+Tabernaemontana rostrata,isotype,BM,,Wallich,1578,,"Segaing, Irawaddy R.",,Myanmar,"Type, p.52",species described only in the key to species
+Tabernaemontana rostrata,isotype,G-DC,,Wallich,1578,,"Segaing, Irawaddy R.",,Myanmar,"Type, p.52",species described only in the key to species
+Tabernaemontana rostrata,isotype,K,,Wallich,1578,,"Segaing, Irawaddy R.",,Myanmar,"Type, p.52",species described only in the key to species
+Voacanga foetida,holotype,L,RHL Sheet No. 898112361,Blume,s.n.,,without locality,Java,Indonesia,"Type, p.59",type of basionym Orchipeda foetida; printed '(= RHL Sheet No. 898112361)'
+Voacanga foetida,isotype,MEL,RHL Sheet No. 898112361,Blume,s.n.,,without locality,Java,Indonesia,"Type, p.59",type of basionym Orchipeda foetida; printed '(= RHL Sheet No. 898112361)'
+Voacanga foetida,isotype,P,RHL Sheet No. 898112361,Blume,s.n.,,without locality,Java,Indonesia,"Type, p.59",type of basionym Orchipeda foetida; printed '(= RHL Sheet No. 898112361)'
+Voacanga foetida,isotype,U,RHL Sheet No. 898112361,Blume,s.n.,,without locality,Java,Indonesia,"Type, p.59",type of basionym Orchipeda foetida; printed '(= RHL Sheet No. 898112361)'
+Voacanga havilandii,holotype,K,,Haviland,593,,Kuching,Sarawak,Malaysia,"Type, p.61",Borneo
+Voacanga havilandii,isotype,SAR,,Haviland,593,,Kuching,Sarawak,Malaysia,"Type, p.61",Borneo
+Voacanga havilandii,figure specimen,,,,S 29303,,,,,"Figure caption, p.60",Fig. 11 A--B; collector not printed
+Voacanga havilandii,figure specimen,,,,S 18456,,,,,"Figure caption, p.60",Fig. 11 C--F; collector not printed
+Voacanga havilandii,figure specimen,,,,S 65623,,,,,"Figure caption, p.60",Fig. 11 G; collector not printed

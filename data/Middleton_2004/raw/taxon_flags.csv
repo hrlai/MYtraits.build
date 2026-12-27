@@ -1,0 +1,63 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Alstonia angustifolia,species,accepted,,62
+Alstonia angustiloba,species,accepted,,57
+Alstonia iwahigensis,species,accepted,,56
+Alstonia macrophylla,species,accepted,,58
+Alstonia pneumatophora,species,accepted,,56
+Alstonia scholaris,species,accepted,,71
+Alstonia spatulata,species,accepted,,64
+Cerbera manghas,species,accepted,,56
+Cerbera odollam,species,accepted,,53
+Dyera costulata,species,accepted,,68
+Dyera polyphylla,species,accepted,,66
+Kibatalia arborea,species,accepted,,65
+Kibatalia borneensis,species,accepted,,60
+Kibatalia maingayi,species,accepted,,69
+Kibatalia villosa,species,accepted,,60
+Kopsia arborea,species,accepted,,63
+Kopsia dasyrachis,species,accepted,,65
+Kopsia pauciflora,species,accepted,,64
+Kopsia rajangensis,species,accepted,,58
+Kopsia tenuis,species,accepted,,59
+Ochrosia ackeringae,species,accepted,,72
+Ochrosia glomerata,species,accepted,,72
+Ochrosia oppositifolia,species,accepted,,79
+Rauvolfia sumatrana,species,accepted,,67
+Rauvolfia verticillata,species,accepted,,69
+Tabernaemontana antheonycta,species,accepted,,57
+Tabernaemontana corymbosa,species,accepted,,60
+Tabernaemontana macrocarpa,species,accepted,,58
+Tabernaemontana pandacaqui,species,accepted,,54
+Tabernaemontana pauciflora,species,accepted,,57
+Voacanga foetida,species,accepted,,51
+Voacanga havilandii,species,accepted,,46
+Catharanthus,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Thevetia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Adenium,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Plumeria,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Nerium,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Allamanda,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Wrightia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Willughbeia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",2
+Alyxia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Anodendron,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Leuconotis,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Chilocarpus,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Parameria,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Baharuia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Urceola,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Strophanthus,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",2
+Aganosma,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Eucorymbia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Melodinus,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Parsonsia,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Epigynum,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Ichnocarpus,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Chonemorpha,genus,key annotation,"Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped.",1
+Kopsia sleeseniana,species,key annotation,"Species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",1
+Tabernaemontana divaricata,species,key annotation,"Species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",1
+Tabernaemontana rostrata,species,key annotation,"Species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",1
+Wrightia religiosa,species,key annotation,"Species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",1
+Kopsia pauciflora var. pauciflora,variety,key annotation,"Variety described only in the key to varieties (p. 40): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Kopsia pauciflora var. mitrephora,variety,key annotation,"Variety described only in the key to varieties (p. 40): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Vallariopsis,genus,key annotation,In the key to genera but not collected in Sabah or Sarawak: not scored.,0
