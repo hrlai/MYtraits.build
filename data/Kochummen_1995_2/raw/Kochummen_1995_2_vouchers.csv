@@ -1,0 +1,151 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Bhesa paniculata,possible holotype,BO,,Wallich,4336,,,Penang,Malaysia,"Type, p.112","status not printed; herbaria cited (BO, K)"
+Bhesa paniculata,possible holotype,K,,Wallich,4336,,,Penang,Malaysia,"Type, p.112","status not printed; herbaria cited (BO, K)"
+Bhesa paniculata,figure specimen,,,,SAN 79200,,,,,"Figure caption, p.110",Fig. 1 A; collector not printed
+Bhesa paniculata,figure specimen,,,,SAN 82521,,,,,"Figure caption, p.110",Fig. 1 E; collector not printed
+Bhesa robusta,possible holotype,K,,Roxburgh,Icones no. 2185,,,,,"Type, p.112",status not printed; type is an illustration; locality not printed
+Cassine viburnifolia,possible holotype,P,,,s.n.,,,,Philippines,"Type, p.113",status not printed; collector not printed (printed 'Sine coll.')
+Cassine viburnifolia,figure specimen,,,,SAN 61255,,,,,"Figure caption, p.115",Fig. 2 A; collector not printed
+Cassine viburnifolia,figure specimen,,,,SAN 38943,,,,,"Figure caption, p.115",Fig. 2 D; collector not printed
+Euonymus acuminifolius,possible holotype,BO,,Bünnemeijer,581,,"Sumatra, Ophir district, NW slopes of Mt. Talamau",,Indonesia,"Type, p.117",status not printed
+Euonymus castaneifolius,holotype,K,,Haviland,827,,Kuching,Sarawak,Malaysia,"Type, p.118",
+Euonymus castaneifolius,isotype,BO,,Haviland,827,,Kuching,Sarawak,Malaysia,"Type, p.118",
+Euonymus castaneifolius,figure specimen,,,,SAN 93113,,,,,"Figure caption, p.116",Fig. 3 A; caption spells 'castanaefolius'; collector not printed
+Euonymus castaneifolius,figure specimen,,,,S. 47567,,,,,"Figure caption, p.116",Fig. 3 E; caption spells 'castanaefolius'; collector not printed
+Euonymus cochinchinensis,holotype,P,,De Perry,4073,,"Cochinchina, Trans Province",,Vietnam,"Type, p.118",country not printed (Cochinchina)
+Euonymus cochinchinensis,isotype,K,,De Perry,4073,,"Cochinchina, Trans Province",,Vietnam,"Type, p.118",country not printed (Cochinchina)
+Euonymus glandulosus,holotype,UC,,Merrill,9547,,Palawan,,Philippines,"Type, p.119",
+Euonymus glandulosus,isotype,BO,,Merrill,9547,,Palawan,,Philippines,"Type, p.119",
+Euonymus glandulosus,isotype,K,,Merrill,9547,,Palawan,,Philippines,"Type, p.119",
+Euonymus javanicus,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.119",
+Euonymus javanicus,isotype,BO,,Blume,s.n.,,Java,,Indonesia,"Type, p.119",
+Euonymus javanicus,isotype,K,,Blume,s.n.,,Java,,Indonesia,"Type, p.119",
+Euonymus javanicus,isotype,SING,,Blume,s.n.,,Java,,Indonesia,"Type, p.119",
+Glyptopetalum palawanense,possible holotype,BO,,Forestry Bureau,29181,,Palawan,,Philippines,"Type, p.121","status not printed; herbaria cited (BO, K)"
+Glyptopetalum palawanense,possible holotype,K,,Forestry Bureau,29181,,Palawan,,Philippines,"Type, p.121","status not printed; herbaria cited (BO, K)"
+Glyptopetalum quadrangulare,lectotype,K,,King's collector,7106,,,Perak,Malaysia,"Type, p.122",
+Glyptopetalum quadrangulare,isolectotype,BO,,King's collector,7106,,,Perak,Malaysia,"Type, p.122",
+Glyptopetalum quadrangulare,figure specimen,,,,S. 16363,,,,,"Figure caption, p.120",Fig. 4 A; collector not printed
+Glyptopetalum quadrangulare,figure specimen,,,,S. 34185,,,,,"Figure caption, p.120",Fig. 4 B; collector not printed
+Kokoona coriacea,holotype,K,,Kunstler,4226,,,Perak,Malaysia,"Type, p.124",
+Kokoona coriacea,isotype,BO,,Kunstler,4226,,,Perak,Malaysia,"Type, p.124",
+Kokoona leucoclada,holotype,SAN,,Amin & Francis,SAN 129399,,Ranau,Sabah,Malaysia,"Type, p.125",
+Kokoona leucoclada,isotype,K,,Amin & Francis,SAN 129399,,Ranau,Sabah,Malaysia,"Type, p.125",
+Kokoona leucoclada,isotype,L,,Amin & Francis,SAN 129399,,Ranau,Sabah,Malaysia,"Type, p.125",
+Kokoona littoralis,holotype,K,,Maingay,396/2,,,Malacca,Malaysia,"Type, p.125",
+Kokoona littoralis,isotype,BO,,Maingay,396/2,,,Malacca,Malaysia,"Type, p.125",
+Kokoona littoralis var. bakoensis,holotype,SAR,,Ding Hou,534,,Kuching,Sarawak,Malaysia,"Type, p.127",variety described only in the key; no trait rows
+Kokoona littoralis var. bakoensis,isotype,L,,Ding Hou,534,,Kuching,Sarawak,Malaysia,"Type, p.127",variety described only in the key; no trait rows
+Kokoona littoralis var. longifolia,holotype,SAR,,Wright & Ismawi,S. 32289,,Limbang,Sarawak,Malaysia,"Type, p.127",variety described only in the key; no trait rows
+Kokoona littoralis var. longifolia,isotype,K,,Wright & Ismawi,S. 32289,,Limbang,Sarawak,Malaysia,"Type, p.127",variety described only in the key; no trait rows
+Kokoona ochracea,holotype,K,,Elmer,12881,,Palawan,,Philippines,"Type, p.127",
+Kokoona ochracea,isotype,BO,,Elmer,12881,,Palawan,,Philippines,"Type, p.127",
+Kokoona ovatolanceolata,holotype,FI,,Beccari,PB 3471,,,Sarawak,Malaysia,"Type, p.128",
+Kokoona ovatolanceolata,isotype,BO,,Beccari,PB 3471,,,Sarawak,Malaysia,"Type, p.128",
+Kokoona ovatolanceolata,isotype,K,,Beccari,PB 3471,,,Sarawak,Malaysia,"Type, p.128",
+Kokoona ovatolanceolata,figure specimen,,,,SAN A 1756,,,,,"Figure caption, p.126",Fig. 5 A; collector not printed
+Kokoona ovatolanceolata,figure specimen,,,Anderson,9291,1957-11-22,,,,"Figure caption, p.126","Fig. 5 B, C"
+Kokoona reflexa,holotype,K,,Maingay,383/2,,,Malacca,Malaysia,"Type, p.128",
+Kokoona reflexa,isotype,BO,,Maingay,383/2,,,Malacca,Malaysia,"Type, p.128",
+Kokoona sabahana,holotype,SAN,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,A,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,BO,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,K,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,L,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,OX,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,SAR,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Kokoona sabahana,isotype,SING,,Asik,SAN 129928,,Nabawan,Sabah,Malaysia,"Type, p.129",
+Lophopetalum beccarianum,holotype,FI,,Beccari,PB 2475,,,Sarawak,Malaysia,"Type, p.132",
+Lophopetalum beccarianum,isotype,BO,,Beccari,PB 2475,,,Sarawak,Malaysia,"Type, p.132",
+Lophopetalum beccarianum,isotype,K,,Beccari,PB 2475,,,Sarawak,Malaysia,"Type, p.132",
+Lophopetalum beccarianum,figure specimen,,,,SAN 16022,,,,,"Figure caption, p.133",Fig. 6 A; collector not printed
+Lophopetalum glabrum,holotype,U,,Rutten,83,,E Borneo,,Indonesia,"Type, p.132",country not printed (E Borneo)
+Lophopetalum glabrum,isotype,BO,,Rutten,83,,E Borneo,,Indonesia,"Type, p.132",country not printed (E Borneo)
+Lophopetalum glabrum,figure specimen,,,,SAN 91886,,,,,"Figure caption, p.133",Fig. 6 E; collector not printed
+Lophopetalum javanicum,lectotype,L,,Zollinger,3254,,Java,,Indonesia,"Type, p.134",
+Lophopetalum javanicum,isolectotype,BO,,Zollinger,3254,,Java,,Indonesia,"Type, p.134",
+Lophopetalum multinervium,holotype,FI,,Beccari,PB 3659,,,Sarawak,Malaysia,"Type, p.134",collector printed 'Beccarii'
+Lophopetalum multinervium,isotype,BO,,Beccari,PB 3659,,,Sarawak,Malaysia,"Type, p.134",collector printed 'Beccarii'
+Lophopetalum multinervium,isotype,K,,Beccari,PB 3659,,,Sarawak,Malaysia,"Type, p.134",collector printed 'Beccarii'
+Lophopetalum pachyphyllum,possible holotype,BO,,King's collector,7525,,,Perak,Malaysia,"Type, p.135","status not printed; herbaria cited (BO, K)"
+Lophopetalum pachyphyllum,possible holotype,K,,King's collector,7525,,,Perak,Malaysia,"Type, p.135","status not printed; herbaria cited (BO, K)"
+Lophopetalum pallidum,possible holotype,BO,,Maingay,1389,,,Malacca,Malaysia,"Type, p.135","status not printed; herbaria cited (BO, K)"
+Lophopetalum pallidum,possible holotype,K,,Maingay,1389,,,Malacca,Malaysia,"Type, p.135","status not printed; herbaria cited (BO, K)"
+Lophopetalum rigidum,possible holotype,BO,,Haviland,2236,,Kuching,Sarawak,Malaysia,"Type, p.136","status not printed; herbaria cited (BO, K)"
+Lophopetalum rigidum,possible holotype,K,,Haviland,2236,,Kuching,Sarawak,Malaysia,"Type, p.136","status not printed; herbaria cited (BO, K)"
+Lophopetalum sessilifolium,possible holotype,BO,,Haviland,1744,,Kuching,Sarawak,Malaysia,"Type, p.137","status not printed; herbaria cited (BO, K)"
+Lophopetalum sessilifolium,possible holotype,K,,Haviland,1744,,Kuching,Sarawak,Malaysia,"Type, p.137","status not printed; herbaria cited (BO, K)"
+Lophopetalum subovatum,possible holotype,BO,,Curtis,1501,,,Penang,Malaysia,"Type, p.137","status not printed; herbaria cited (BO, K)"
+Lophopetalum subovatum,possible holotype,K,,Curtis,1501,,,Penang,Malaysia,"Type, p.137","status not printed; herbaria cited (BO, K)"
+Lophopetalum wightianum,possible holotype,K,,Wight,Icon. t. 162,,"S India, Malabar",,India,"Type, p.138",status not printed; type cited by its illustration
+Microtropis argentea,holotype,SAR,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis argentea,isotype,E,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis argentea,isotype,K,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis argentea,isotype,KEP,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis argentea,isotype,L,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis argentea,isotype,SAN,,Lee,S. 39980,,Belaga,Sarawak,Malaysia,"Type, p.141",
+Microtropis borneensis,holotype,A,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis borneensis,isotype,B,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis borneensis,isotype,BO,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis borneensis,isotype,GE,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis borneensis,isotype,N,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis borneensis,isotype,UC,,Clemens,31742,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.141",
+Microtropis fascicularis,holotype,KEP,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,isotype,A,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,isotype,K,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,isotype,L,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,isotype,SAN,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,isotype,SAR,,Lee,S. 44277,,Lingga,Sarawak,Malaysia,"Type, p.142","also cited as figure specimen (Fig. 7 A, B)"
+Microtropis fascicularis,figure specimen,,,,S. 44277,,,,,"Figure caption, p.143","Fig. 7 A, B; holotype number; collector not printed"
+Microtropis fascicularis,figure specimen,,,,S. 36677,,,,,"Figure caption, p.143",Fig. 7 C; collector not printed
+Microtropis grandifolia,holotype,KEP,,Awa & Ilias,S. 47380,,Lundu,Sarawak,Malaysia,"Type, p.142",
+Microtropis grandifolia,isotype,K,,Awa & Ilias,S. 47380,,Lundu,Sarawak,Malaysia,"Type, p.142",
+Microtropis grandifolia,isotype,SAR,,Awa & Ilias,S. 47380,,Lundu,Sarawak,Malaysia,"Type, p.142",
+Microtropis grandifolia var. longipetiolatus,holotype,SAR,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis grandifolia var. longipetiolatus,isotype,K,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis grandifolia var. longipetiolatus,isotype,KEP,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis grandifolia var. longipetiolatus,isotype,L,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis grandifolia var. longipetiolatus,isotype,MO,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis grandifolia var. longipetiolatus,isotype,SAN,,Chai,S. 34033,,Lanjak Entimau,Sarawak,Malaysia,"Type, p.142",variety described only in the key; no trait rows
+Microtropis keningauensis,holotype,SAN,,Fidilis,SAN 118405,,Keningau,Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,holotype,A,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,B,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,BO,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,GE,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,K,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,L,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,N,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis kinabaluensis,isotype,UC,,Clemens,29518,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.144",
+Microtropis ovata,possible holotype,BM,,Clemens,40046,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.145","status not printed; herbaria cited (BM, BO)"
+Microtropis ovata,possible holotype,BO,,Clemens,40046,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.145","status not printed; herbaria cited (BM, BO)"
+Microtropis platyphylla,possible holotype,BO,,Loher,5779,,,,Philippines,"Type, p.145","status not printed; herbaria cited (BO, L)"
+Microtropis platyphylla,possible holotype,L,,Loher,5779,,,,Philippines,"Type, p.145","status not printed; herbaria cited (BO, L)"
+Microtropis rigida,holotype,FI,,Beccari,PB 1702,,,Sarawak,Malaysia,"Type, p.145",
+Microtropis rigida,isotype,BO,,Beccari,PB 1702,,,Sarawak,Malaysia,"Type, p.145",
+Microtropis rigida,isotype,K,,Beccari,PB 1702,,,Sarawak,Malaysia,"Type, p.145",
+Microtropis sabahensis,holotype,KEP,,Banang,SAN 51915,,,Sabah,Malaysia,"Type, p.146",
+Microtropis sabahensis,isotype,SAN,,Banang,SAN 51915,,,Sabah,Malaysia,"Type, p.146",
+Microtropis sarawakensis,holotype,KEP,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sarawakensis,isotype,K,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sarawakensis,isotype,L,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sarawakensis,isotype,MO,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sarawakensis,isotype,SAN,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sarawakensis,isotype,SAR,,Ilias,S. 36501,,,Sarawak,Malaysia,"Type, p.146",
+Microtropis sumatrana,possible holotype,A,,Rahmat,214,,Sumatra,,Indonesia,"Type, p.147","status not printed; herbaria cited (A, BO)"
+Microtropis sumatrana,possible holotype,BO,,Rahmat,214,,Sumatra,,Indonesia,"Type, p.147","status not printed; herbaria cited (A, BO)"
+Microtropis valida,holotype,K,,Curtis,1331,,,Perak,Malaysia,"Type, p.149",
+Microtropis valida,isotype,BO,,Curtis,1331,,,Perak,Malaysia,"Type, p.149",
+Microtropis wallichiana,possible holotype,BO,,Wight,528,,Ceylon,,Sri Lanka,"Type, p.149","status not printed; herbaria cited (BO, K)"
+Microtropis wallichiana,possible holotype,K,,Wight,528,,Ceylon,,Sri Lanka,"Type, p.149","status not printed; herbaria cited (BO, K)"
+Perrottetia alpestris,possible holotype,BO,,Blume,s.n.,,Java,,Indonesia,"Type, p.150","status not printed; herbaria cited (BO, L); type of the species; only subsp. philippinensis is treated"
+Perrottetia alpestris,possible holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.150","status not printed; herbaria cited (BO, L); type of the species; only subsp. philippinensis is treated"
+Perrottetia alpestris subsp. philippinensis,possible holotype,FI,,Beccari,PB 7770,,,Sarawak,Malaysia,"Type, p.150",status not printed
+Perrottetia alpestris subsp. philippinensis,figure specimen,,,,S. 34060,,,,,"Figure caption, p.148",Fig. 8 A; collector not printed
+Perrottetia alpestris subsp. philippinensis,figure specimen,,,,S. 43345,,,,,"Figure caption, p.148","Fig. 8 C, D; collector not printed"
+Sarawakodendron filamentosum,holotype,L,,Ding Hou,333,,,Sarawak,Malaysia,"Type, p.153",
+Sarawakodendron filamentosum,isotype,BO,,Ding Hou,333,,,Sarawak,Malaysia,"Type, p.153",
+Sarawakodendron filamentosum,isotype,SAR,,Ding Hou,333,,,Sarawak,Malaysia,"Type, p.153",
+Siphonodon celastrineus,possible holotype,BO,,Griffith,9019,,,Penang,Malaysia,"Type, p.154","status not printed; herbaria cited (BO, K)"
+Siphonodon celastrineus,possible holotype,K,,Griffith,9019,,,Penang,Malaysia,"Type, p.154","status not printed; herbaria cited (BO, K)"
+Siphonodon celastrineus,figure specimen,,,,SAN 55718,,,,,"Figure caption, p.152",Fig. 10 A; collector not printed
+Siphonodon celastrineus,figure specimen,,,,S. 39801,,,,,"Figure caption, p.152",Fig. 10 D; collector not printed

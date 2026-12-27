@@ -1,0 +1,56 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Bhesa paniculata,species,accepted,,46
+Bhesa robusta,species,accepted,,33
+Cassine viburnifolia,species,accepted,Only species of its genus in Sabah and Sarawak; heading unnumbered.,34
+Euonymus acuminifolius,species,accepted,,32
+Euonymus castaneifolius,species,accepted,,36
+Euonymus cochinchinensis,species,accepted,,35
+Euonymus glandulosus,species,accepted,,35
+Euonymus javanicus,species,accepted,,35
+Glyptopetalum palawanense,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,22
+Glyptopetalum quadrangulare,species,accepted,,31
+Kokoona coriacea,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,25
+Kokoona leucoclada,species,accepted,,29
+Kokoona littoralis,species,accepted,,40
+Kokoona ochracea,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,21
+Kokoona ovatolanceolata,species,accepted,,37
+Kokoona reflexa,species,accepted,,32
+Kokoona sabahana,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,27
+Lophopetalum beccarianum,species,accepted,,36
+Lophopetalum glabrum,species,accepted,,37
+Lophopetalum javanicum,species,accepted,,34
+Lophopetalum multinervium,species,accepted,,35
+Lophopetalum pachyphyllum,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,23
+Lophopetalum pallidum,species,accepted,,28
+Lophopetalum rigidum,species,accepted,,36
+Lophopetalum sessilifolium,species,accepted,,39
+Lophopetalum subovatum,species,accepted,,27
+Lophopetalum wightianum,species,accepted,,31
+Microtropis argentea,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,28
+Microtropis borneensis,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,22
+Microtropis fascicularis,species,accepted,,40
+Microtropis grandifolia,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,28
+Microtropis keningauensis,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,23
+Microtropis kinabaluensis,species,accepted,,39
+Microtropis ovata,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,24
+Microtropis platyphylla,species,accepted,,36
+Microtropis rigida,species,accepted,,37
+Microtropis sabahensis,species,accepted,Flowers or fruits unknown: no values for those organs copied down.,28
+Microtropis sarawakensis,species,accepted,,37
+Microtropis sumatrana,species,accepted,,35
+Microtropis valida,species,accepted,,35
+Microtropis wallichiana,species,accepted,,31
+Perrottetia alpestris subsp. philippinensis,subspecies,accepted,Only infraspecific taxon in Sabah and Sarawak: the description is scored at subspecies rank.,29
+Sarawakodendron filamentosum,species,accepted,Only species of its genus in Sabah and Sarawak; heading unnumbered.,41
+Siphonodon celastrineus,species,accepted,Only species of its genus in Sabah and Sarawak; heading unnumbered.,34
+Celastrus,genus,key annotation,"Climbing genus described only in the key to genera (pp. 108--109); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Loeseneriella,genus,key annotation,"Climbing genus described only in the key to genera (pp. 108--109); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Maytenus,genus,key annotation,"Climbing genus described only in the key to genera (pp. 108--109); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Reissantia,genus,key annotation,"Climbing genus described only in the key to genera (pp. 108--109); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Salacia,genus,key annotation,"Climbing genus described only in the key to genera (pp. 108--109); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Maytenus emarginatus,species,key annotation,"Named in the Maytenus annotation (p. 108), one collection from Sabah; no description; the genus habit is not copied to it (standing rule).",0
+Kokoona littoralis var. bakoensis,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Kokoona littoralis var. littoralis,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Kokoona littoralis var. longifolia,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Microtropis grandifolia var. grandifolia,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Microtropis grandifolia var. longipetiolatus,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
