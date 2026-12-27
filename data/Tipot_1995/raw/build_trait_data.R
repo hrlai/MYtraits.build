@@ -7,13 +7,11 @@
 #          described only in the key to genera).
 # Outputs: raw/trait_data.csv, raw/unmapped_terms.csv, raw/taxon_flags.csv
 # Run:     uvr run data/Tipot_1995/raw/build_trait_data.R
-#
-# "--" stands for the printed range dash and " x " for the multiplication
-# sign.
 
 source(
   ".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R"
 )
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_clauses.R")
 id <- "Tipot_1995"
 page_offset <- 264L # printed page minus pdf page
 raw_dir <- file.path("data", id, "raw")
@@ -22,111 +20,6 @@ dict <- flora_load_dict(
   ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
 )
 
-# ---- scorers -----------------------------------------------------------------
-# A taxon is a list of elements in text order: P() sets the printed page, S()
-# the section, C() is one verbatim clause with its scorers. A scorer is a
-# function of the clause that returns rows; a string "organ | character |
-# detail" keeps the clause unmapped. `src` is the cited work of a value the
-# flora takes from it.
-
-to_print <- function(x) {
-  str_replace_all(
-    x,
-    c("(?<=\\d|\\))--|--(?=\\d|\\))" = "\u2013", " x " = " \u00d7 ")
-  )
-}
-P <- function(page) structure(list(page), class = "page")
-S <- function(section) structure(list(section), class = "section")
-C <- function(raw, ..., src = NA_character_) {
-  structure(list(raw, list(...), src), class = "clause")
-}
-set_q <- function(r, q) if (is.null(q)) r else mutate(r, cq = q)
-add_note <- function(r, note) if (is.na(note)) r else mutate(r, notes = note)
-
-# Categorical: from the dictionary (scored on `x`, by default the clause), or
-# an explicit source term and level.
-k <- function(trait, x = NULL, clean = NULL, em = NA, q = NULL, note = NA) {
-  function(raw) {
-    r <- if (is.null(clean)) {
-      flora_cat_rows(trait, coalesce(x, raw), dict, em = as.character(em))
-    } else {
-      flora_row(trait, x, clean, em = as.character(em), raw = raw)
-    }
-    if (is.null(r)) {
-      stop("Not scored: ", trait, " in '", raw, "'")
-    }
-    r |> set_q(q) |> add_note(note)
-  }
-}
-# Numeric value with its unit, "to 30 m".
-v <- function(trait, x, em = NA, q = NULL, note = NA) {
-  function(raw) {
-    flora_value_rows(trait, to_print(x), em = as.character(em)) |>
-      set_q(q) |>
-      add_note(note)
-  }
-}
-# Length x width: "6--13 x 3--7 cm".
-lw <- function(organ, x, em = NA) {
-  function(raw) {
-    flora_dim_rows(
-      paste0(organ, c("_length", "_width")),
-      to_print(x),
-      flora_grab_dims,
-      em = as.character(em)
-    )
-  }
-}
-# Count: "4--5".
-n <- function(trait, x, em = NA, q = NULL, note = NA) {
-  function(raw) {
-    flora_count_rows(
-      trait,
-      to_print(x),
-      to_print(x),
-      em = as.character(em),
-      unit = traits[[trait]]$units
-    ) |>
-      set_q(q) |>
-      add_note(note)
-  }
-}
-
-as_scorers <- function(f) if (is.function(f)) list(f) else as.list(f)
-taxon <- function(name, rank, ..., region = NA_character_) {
-  page <- NA_integer_
-  section <- "Description"
-  out <- list()
-  for (e in list(...)) {
-    if (inherits(e, "page")) {
-      page <- as.integer(e[[1]])
-    } else if (inherits(e, "section")) {
-      section <- e[[1]]
-    } else {
-      raw <- to_print(e[[1]])
-      rows <- map_dfr(list_flatten(map(e[[2]], as_scorers)), \(f) {
-        if (is.function(f)) {
-          return(f(raw))
-        }
-        w <- str_split_1(f, "\\s*\\|\\s*")
-        flora_row(NA, NA, raw = raw) |>
-          mutate(notes = flora_unmapped_note(w[1], w[2], w[3]))
-      })
-      stopifnot(nrow(rows) > 0)
-      out[[length(out) + 1]] <- rows |>
-        mutate(
-          trait_value_raw = raw,
-          piece_text = raw,
-          source_section = section,
-          printed_page = page,
-          source_id = e[[3]]
-        )
-    }
-  }
-  bind_rows(out) |>
-    mutate(block = name, rank = rank, population_region = region, .before = 1)
-}
-
 # ---- descriptions ------------------------------------------------------------
 SS <- "Sabah and Sarawak"
 upper <- "upper surface"
@@ -134,16 +27,6 @@ lower <- "lower surface"
 male <- "male flower"
 female <- "female flower"
 stigma_note <- "Carpel number from the stigma lobes (placentation not axile)."
-
-# Flower traits added to traits.yml in December 2026 (issue #290).
-petal_shape <- function(term, clean = term, em = NA) {
-  k("flower_petal_shape", term, clean, em = em)
-}
-petal_fusion <- function(term, clean) k("flower_petal_fusion", term, clean)
-style_shape <- function(term) k("flower_style_shape", term, term)
-filament_fusion <- function(term, clean, em = NA) {
-  k("flower_filament_fusion_categorical", term, clean, em = em)
-}
 
 family <- taxon(
   "Olacaceae",
