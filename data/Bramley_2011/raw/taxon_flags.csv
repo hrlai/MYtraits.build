@@ -1,0 +1,87 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Callicarpa anomala,species,accepted,,53
+Callicarpa barbata,species,accepted,,44
+Callicarpa erioclona,species,accepted,,46
+Callicarpa fulvohirsuta,species,accepted,,45
+Callicarpa glabrifolia,species,accepted,,46
+Callicarpa havilandii,species,accepted,,50
+Callicarpa hispida,species,accepted,,51
+Callicarpa involucrata,species,accepted,,46
+Callicarpa kinabaluensis,species,accepted,,49
+Callicarpa longifolia,species,accepted,,45
+Callicarpa pentandra,species,accepted,,53
+Callicarpa saccata,species,accepted,,45
+Callicarpa scandens,species,accepted,,48
+Callicarpa stapfii,species,accepted,,42
+Callicarpa superposita,species,accepted,,48
+Callicarpa teneriflora,species,accepted,,41
+Clerodendrum adenophysum,species,accepted,,45
+Clerodendrum disparifolium,species,accepted,,37
+Gmelina elliptica,species,accepted,,56
+Gmelina uniflora,species,accepted,,63
+Premna oblongata,species,accepted,,55
+Premna odorata,species,accepted,,69
+Premna pallescens,species,accepted,,60
+Premna serratifolia,species,accepted,,67
+Premna trichostoma,species,accepted,,68
+Teijsmanniodendron ahernianum,species,accepted,,76
+Teijsmanniodendron bintuluense,species,accepted,,64
+Teijsmanniodendron bogoriense,species,accepted,,66
+Teijsmanniodendron bullatum,species,accepted,,56
+Teijsmanniodendron coriaceum,species,accepted,,65
+Teijsmanniodendron glabrum,species,accepted,,63
+Teijsmanniodendron havilandii,species,accepted,,58
+Teijsmanniodendron hollrungii,species,accepted,,68
+Teijsmanniodendron holophyllum,species,accepted,,56
+Teijsmanniodendron latiffii,species,accepted,,52
+Teijsmanniodendron obscurinerve,species,accepted,,49
+Teijsmanniodendron pteropodum,species,accepted,,76
+Teijsmanniodendron punctatum,species,accepted,,57
+Teijsmanniodendron renageorgeae,species,accepted,,45
+Teijsmanniodendron sarawakanum,species,accepted,,65
+Teijsmanniodendron simplicifolium,species,accepted,,64
+Teijsmanniodendron simplicioides,species,accepted,,64
+Teijsmanniodendron sinclairii,species,accepted,,63
+Teijsmanniodendron smilacifolium,species,accepted,,50
+Teijsmanniodendron subspicatum,species,accepted,,69
+Teijsmanniodendron unifoliolatum,species,accepted,,56
+Teijsmanniodendron zainudinii,species,accepted,,63
+Vitex flava,species,accepted,,53
+Vitex negundo,species,accepted,"Described only in the key to species, in full: scored like the numbered species (Bramley_2011 question 5).",68
+Vitex pinnata,species,accepted,,74
+Vitex quinata,species,accepted,,69
+Vitex trifolia,species,accepted,"Described only in the key to species, in full: scored like the numbered species (Bramley_2011 question 5).",64
+Vitex vestita,species,accepted,,63
+Peronema,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Petraeovitex,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Hosea,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Congea,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Sphenodesme,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Rotheca,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",2
+Volkameria,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",2
+Tectona,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Scutellaria,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Pogostemon,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Leucas,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Clinopodium,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Leonurus,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Gomphostemma,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Paraphlomis,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Anisomeles,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Hyptis,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Plectranthus,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Isodon,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Orthosiphon,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Platostoma,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Ocimum,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
+Callicarpa candicans,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",2
+Callicarpa clemensorum,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
+Callicarpa coriacea,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
+Gmelina asiatica,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",2
+Gmelina philippinensis,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
+Gmelina arborea,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
+Premna clavata,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",3
+Vitex trifolia subsp. trifolia,subspecies,key annotation,"Subspecies described only in a key (pp. 79--80): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Vitex trifolia subsp. litoralis,subspecies,key annotation,"Subspecies described only in a key (pp. 79--80): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Premna cauliflora,species,excluded,Excluded taxon (p. 49): Callicarpa stapfii.,0
+Premna tomentosa,species,doubtful,"Doubtful taxon (p. 49), not described: not scored.",0
