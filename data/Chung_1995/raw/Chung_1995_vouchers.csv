@@ -1,0 +1,61 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Mastixia cuspidata,lectotype,L,,Korthals,s.n.,,"Sumatra, West Coast",,Indonesia,"Type, p.201",Type of the accepted name.
+Mastixia cuspidata,isolectotype,U,,Korthals,s.n.,,"Sumatra, West Coast",,Indonesia,"Type, p.201",Type of the accepted name.
+Mastixia eugenioides,holotype,FI,,Beccari,PB 2033,,Mt. Matang,Sarawak,Malaysia,"Type, p.202",Type of the accepted name.
+Mastixia eugenioides,isotype,L,,Beccari,PB 2033,,Mt. Matang,Sarawak,Malaysia,"Type, p.202",Type of the accepted name.
+Mastixia glauca,holotype,L,,Hj. Bujang,S. 13481,,"1st Div., Kuching, G. Santubong East",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia glauca,isotype,K,,Hj. Bujang,S. 13481,,"1st Div., Kuching, G. Santubong East",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia glauca,isotype,SAR,,Hj. Bujang,S. 13481,,"1st Div., Kuching, G. Santubong East",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,holotype,A,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,BO,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,K,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,KEP,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,L,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,MEL,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,NY,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,SAN,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,SAR,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia macrocarpa,isotype,SING,,Benang,S. 24745,,"Miri, Bakam Road",Sarawak,Malaysia,"Type, p.203",Type of the accepted name.
+Mastixia pentandra,lectotype,L,,Blume,"s.n. (= Leiden no. 901, 169–375)",,Java,,Indonesia,"Type, p.204",Type of the species name; the species is represented by subsp. scortechinii.
+Mastixia pentandra,isolectotype,NY,,Blume,"s.n. (= Leiden no. 901, 169–375)",,Java,,Indonesia,"Type, p.204",Type of the species name; the species is represented by subsp. scortechinii.
+Mastixia pentandra,isolectotype,W,,Blume,"s.n. (= Leiden no. 901, 169–375)",,Java,,Indonesia,"Type, p.204",Type of the species name; the species is represented by subsp. scortechinii.
+Mastixia pentandra subsp. scortechinii,lectotype,K,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia pentandra subsp. scortechinii,isolectotype,BM,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia pentandra subsp. scortechinii,isolectotype,CAL,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia pentandra subsp. scortechinii,isolectotype,G,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia pentandra subsp. scortechinii,isolectotype,L,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia pentandra subsp. scortechinii,isolectotype,P,,Scortechini,1971,,Perak,Perak,Malaysia,"Type, p.204",Type of the basionym Mastixia scortechinii King. The number is printed 'Scortechini 1971'.
+Mastixia rostrata,lectotype,L,,Blume,"s.n. (= Leiden no. 901, 169–384)",,Java,,Indonesia,"Type, p.204",Type of the species name; the species is represented by subsp. caudatifolia.
+Mastixia rostrata subsp. caudatifolia,holotype,UC,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,A,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,BM,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,BO,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,GH,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,HBG,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,K,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,L,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,NY,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,P,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,SING,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,U,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,UC,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,isotype,US,,Elmer,21584,,"British North Borneo, Tawau, Elphinstone Prov.",Sabah,Malaysia,"Type, p.205",Type of the basionym Mastixia caudatifolia Merr. UC is printed for both holotype and isotype.
+Mastixia rostrata subsp. caudatifolia,figure specimen,,,,SAN 30572,,,,,"Fig. 1, p.207",Fig. 1 A-D. Collector not printed.
+Mastixia rostrata subsp. caudatifolia,figure specimen,,,,S. 36376,,,,,"Fig. 1, p.207",Fig. 1 E-G. Collector not printed.
+Mastixia trichotoma,lectotype,L,,Blume,s.n.,,"West Java, Mt. Salak",,Indonesia,"Type, p.205",Type of the accepted name.
+Mastixia trichotoma,isolectotype,BM,,Blume,s.n.,,"West Java, Mt. Salak",,Indonesia,"Type, p.205",Type of the accepted name.
+Mastixia trichotoma,isolectotype,W,,Blume,s.n.,,"West Java, Mt. Salak",,Indonesia,"Type, p.205",Type of the accepted name.
+Mastixia trichotoma var. maingayi,holotype,K,,Maingay,2680 (= Kew Distr. 711),,Singapore,,Singapore,"Key to varieties, p.206",Type of the basionym Mastixia maingayi Clarke.
+Mastixia trichotoma var. maingayi,isotype,BM,,Maingay,2680 (= Kew Distr. 711),,Singapore,,Singapore,"Key to varieties, p.206",Type of the basionym Mastixia maingayi Clarke.
+Mastixia trichotoma var. maingayi,isotype,GH,,Maingay,2680 (= Kew Distr. 711),,Singapore,,Singapore,"Key to varieties, p.206",Type of the basionym Mastixia maingayi Clarke.
+Mastixia trichotoma var. maingayi,isotype,L,,Maingay,2680 (= Kew Distr. 711),,Singapore,,Singapore,"Key to varieties, p.206",Type of the basionym Mastixia maingayi Clarke.
+Mastixia trichotoma var. korthalsiana,type,L,,Korthals,s.n.,,"E Borneo, Bandjermasin, G. Sakoembang",,Indonesia,"Key to varieties, p.206",Type of the basionym Mastixia korthalsiana Wangerin. Kind of type not printed.
+Mastixia trichotoma var. rhynchocarpa,lectotype,L,,Endert,4769,,"E Borneo, East Coast, near Long Hoet, 150 m",,Indonesia,"Key to varieties, p.208",Type of the accepted name.
+Mastixia trichotoma var. rhynchocarpa,isolectotype,A,,Endert,4769,,"E Borneo, East Coast, near Long Hoet, 150 m",,Indonesia,"Key to varieties, p.208",Type of the accepted name.
+Mastixia trichotoma var. rhynchocarpa,isolectotype,BO,,Endert,4769,,"E Borneo, East Coast, near Long Hoet, 150 m",,Indonesia,"Key to varieties, p.208",Type of the accepted name.
+Mastixia trichotoma var. rhynchocarpa,isolectotype,K,,Endert,4769,,"E Borneo, East Coast, near Long Hoet, 150 m",,Indonesia,"Key to varieties, p.208",Type of the accepted name.
+Mastixia trichotoma var. clarkeana,lectotype,K,,Scortechini,869,,Perak,Perak,Malaysia,"Key to varieties, p.208",Type of the basionym Mastixia clarkeana King.
+Mastixia trichotoma var. clarkeana,isolectotype,CAL,,Scortechini,869,,Perak,Perak,Malaysia,"Key to varieties, p.208",Type of the basionym Mastixia clarkeana King.
+Mastixia trichotoma var. clarkeana,isolectotype,G,,Scortechini,869,,Perak,Perak,Malaysia,"Key to varieties, p.208",Type of the basionym Mastixia clarkeana King.
+Mastixia trichotoma var. clarkeana,isolectotype,L,,Scortechini,869,,Perak,Perak,Malaysia,"Key to varieties, p.208",Type of the basionym Mastixia clarkeana King.
+Mastixia trichotoma var. clarkeana,isolectotype,P,,Scortechini,869,,Perak,Perak,Malaysia,"Key to varieties, p.208",Type of the basionym Mastixia clarkeana King.

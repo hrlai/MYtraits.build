@@ -1,0 +1,14 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Cornaceae,family,accepted,25,
+Mastixia,genus,accepted,20,
+Mastixia cuspidata,species,accepted,54,
+Mastixia eugenioides,species,accepted,54,
+Mastixia glauca,species,accepted,42,Fruits and seeds unknown.
+Mastixia macrocarpa,species,accepted,47,
+Mastixia pentandra subsp. scortechinii,subspecies,accepted,60,The only subspecies in Sabah and Sarawak; it carries the description of the species.
+Mastixia rostrata subsp. caudatifolia,subspecies,accepted,56,The only subspecies in Sabah and Sarawak; it carries the description of the species.
+Mastixia trichotoma,species,accepted,49,
+Mastixia trichotoma var. maingayi,variety,key annotation,0,Described only in the key to varieties; not scored and nothing inherited.
+Mastixia trichotoma var. korthalsiana,variety,key annotation,0,Described only in the key to varieties; not scored and nothing inherited.
+Mastixia trichotoma var. rhynchocarpa,variety,key annotation,0,Described only in the key to varieties; not scored and nothing inherited.
+Mastixia trichotoma var. clarkeana,variety,key annotation,0,Described only in the key to varieties; not scored and nothing inherited.
