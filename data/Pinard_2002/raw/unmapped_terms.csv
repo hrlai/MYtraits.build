@@ -1,0 +1,125 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,28,Lecythidaceae,"About 25 genera and 400 species, with pantropical distribution",101
+hypanthium,description,25,Barringtonia,hypanthium funnel-shaped,103
+rachis,size,23,Barringtonia ashtonii,0.5--3 mm diameter at base,107
+disk,description,22,Barringtonia,intrastaminal disk a thin or thick undulating ring around the base of style,103
+fruits,description,22,Barringtonia,winged or rounded,103
+petals,description,22,Barringtonia,imbricate,103
+sepals,description,22,Barringtonia,sepals generally chartaceous,103
+staminal tube,description,22,Lecythidaceae,the tube radially symmetrical (all Bornean species) or prolonged on one side into a strap-like structure with arches over the summit of the ovary,101
+twigs,description,22,Barringtonia ashtonii,Twigs slender,107
+twigs,size,22,Barringtonia ashtonii,2--5 mm diameter,107
+inflorescences,description,21,Barringtonia,rarely erect and short,103
+leaf lateral veins,count,21,Barringtonia ashtonii,lateral veins 7--12 pairs,107
+bracts,description,19,Planchonia,bracts and bracteoles subpersistent,125
+rachis,description,19,Barringtonia ashtonii,many-flowered,107
+rachis,indumentum,19,Barringtonia ashtonii,glabrous or sparsely covered with powdery granules,107
+sapwood,description,16,Barringtonia ashtonii,Sapwood whitish yellow,107
+hypanthium,indumentum,15,Barringtonia ashtonii,glabrous,107
+hypanthium,size,13,Barringtonia ashtonii,3--4 mm long,107
+sepals,division,13,Planchonia,calyx lobes imbricate in bud with gibbose margin between lobes,125
+cataphylls,description,12,Barringtonia ashtonii,Cataphylls triangular,107
+inner bark,description,12,Barringtonia ashtonii,inner bark brown,107
+seeds,description,12,Lecythidaceae,with leathery seed coats,101
+bark,description,10,Barringtonia ashtonii,scaly and dippled,107
+leaf lateral veins,description,10,Barringtonia conoidea,prominent beneath,109
+leaves base,description,9,Barringtonia,non-decurrent,103
+fruits apex,description,8,Barringtonia hallieri,apex truncate,111
+fruit layers,description,7,Planchonia,endocarp coriaceous,125
+fruits base,description,7,Barringtonia conoidea,base and apex gradually tapered,109
+leaves,description,7,Lecythidaceae,penniverved,101
+pedicels,size,7,Barringtonia conoidea,c. 1 mm diameter,109
+petiole,description,7,Barringtonia hallieri,swollen at base,111
+bole,description,6,Barringtonia asiatica,bole often crooked,108
+cataphylls,persistence,6,Barringtonia havilandii,caducous,112
+sepals,persistence,6,Planchonia,persistent,125
+articulation,description,5,Barringtonia,articulated at base near rachis,103
+pedicels,description,5,Barringtonia,often extending into a pedicel,103
+pericarp,description,5,Barringtonia asiatica,pericarp with thin,108
+flower buds,description,4,Planchonia,buds globular,125
+leaf intercostal venation,venation,4,Barringtonia revoluta,intercostal venation equally distinct on both sides,120
+leaf margin,description,4,Barringtonia conoidea,revolute when dry,109
+leaves apex,description,4,Planchonia,sometimes emarginate,124
+leaves wings,description,4,Barringtonia conoidea,slightly winged,109
+ovules,description,4,Lecythidaceae,ovules anatropous to apotropous,101
+testa,description,4,Barringtonia,membranaceous,103
+bracts,persistence,3,Barringtonia,bracts often early caducous,103
+embryo,presence,3,Lecythidaceae,endosperm scanty or absent,101
+fruits,presence,3,Planchonia,without pulp,125
+fruits wings,description,3,Barringtonia conoidea,wings 1.2--1.7 x 0.6--1.3 cm,109
+leaf midrib,venation,3,Barringtonia,midrib tends to be prominent on both sides of leaf,103
+ovary,description,3,Planchonia,ovary turbinate,125
+stamens,count,3,Lecythidaceae,stamens numerous,101
+bark,surface,2,Barringtonia asiatica,covered with diamond-shaped lenticels,108
+calyx,persistence,2,Barringtonia,calyx persistent,103
+disk,presence,2,Lecythidaceae,intrastaminal disc present or absent,101
+embryo,description,2,Barringtonia,embryo solid,103
+filaments,description,2,Planchonia,fusiform,125
+inflorescences,branching,2,Barringtonia,or borne on leafless older branches or stems,103
+leaf acumen,size,2,Planchonia brevistipitata,acumen to 2 cm long,127
+leaf lateral veins,venation,2,Planchonia grandis,lateral veins obscure,127
+leaf midrib,description,2,Planchonia,flattened above,124
+petals,fusion,2,Barringtonia,adnate to staminal tube at base,103
+petiole,arrangement,2,Barringtonia,petiole generally thickened at insertion,103
+pseudopedicel,size,2,Barringtonia havilandii,3--7 mm long,112
+sepals,fusion,2,Barringtonia,either connate or free in bud,103
+sepals,indumentum,2,Barringtonia macrostachya,glabrous,115
+stamens,description,2,Barringtonia,longer than petals,103
+stigma,division,2,Barringtonia,stigma knob-like or lobed,103
+stipules,description,2,Barringtonia,cauducous,103
+style,description,2,Barringtonia longisepala,increasing to 65 mm,114
+style,persistence,2,Barringtonia,persistent,103
+anthers,description,1,Barringtonia,2-loculed,103
+articulation,indumentum,1,Barringtonia hallieri,glabrous,111
+calyx,division,1,Lecythidaceae,calyx 4--8-lobed,101
+calyx,fusion,1,Lecythidaceae,free or fused to corolla,101
+cataphylls,indumentum,1,Barringtonia macrostachya,glabrous,115
+disk,indumentum,1,Barringtonia asiatica,glabrous,108
+flowers,description,1,Lecythidaceae,Flowers solitary or in spikes or racemes,101
+fruits,shape,1,Barringtonia,in cross-section angled,103
+fruits wings,size,1,Barringtonia pterita,wings 4--7 mm wide,117
+germination,description,1,Lecythidaceae,germination hypogeal for species without cotyledons,101
+habit,branching,1,Barringtonia reticulata,with drooping or straggling branches,119
+habit,presence,1,Barringtonia,generally without buttresses,103
+heartwood,colour,1,Planchonia valida,distinct from heartwood which is dark red with coloured bands,128
+heartwood,description,1,Barringtonia asiatica,heartwood not distinct from sapwood,108
+hypanthium,presence,1,Barringtonia racemosa,without angles or wings,119
+inflorescences,size,1,Barringtonia,unbranched and mostly pendulous and long,103
+inflorescences apex,description,1,Barringtonia lanceolata,apex rounded,112
+inflorescences wings,description,1,Barringtonia gigantostachya var. megistophylla,distinctly winged with the wings in pairs beneath flowers,110
+inner bark,colour,1,Barringtonia revoluta,redbrown to cream coloured,120
+leaf acumen,description,1,Planchonia valida,obtuse,128
+leaf intercostal venation,description,1,Planchonia brevistipitata,distinct beneath,127
+leaf intercostal venation,division,1,Planchonia valida,densely reticulate with the veinlets ending in a mucro near or at the tip of the tooth of the crenulation,128
+leaves,colour,1,Barringtonia reticulata,drying concolourous,120
+leaves,indumentum,1,Barringtonia acutangula subsp. acutangula,glabrous or hairy beneath,106
+leaves,persistence,1,Barringtonia,rarely also persistent proximally,103
+leaves,presence,1,Lecythidaceae,"usually without stipules (infrequently with minute, caducous stipules)",101
+leaves base,size,1,Planchonia,often extending down along the entire length of petiole,124
+ovary,fusion,1,Planchonia,adnate to calyx tube,125
+ovules,count,1,Planchonia,numerous,125
+ovules,size,1,Planchonia,horizontally inserted down the length of central placenta,125
+pedicels,indumentum,1,Barringtonia macrocarpa,glabrous,115
+pericarp,texture,1,Barringtonia,pericarp usually fleshy-leathery outside and woody or fibrous inside,103
+petals,division,1,Lecythidaceae,4--6-lobed,101
+petals,persistence,1,Planchonia,caducous,125
+petals,presence,1,Lecythidaceae,corolla usually present,101
+petals,texture,1,Barringtonia gigantostachya var. megistophylla,fleshy,110
+pseudopedicel,description,1,Barringtonia havilandii,often extending into a pseudopedicel,112
+pseudopedicel,indumentum,1,Barringtonia racemosa,covered with powdery granules or glabrous,119
+rachis,texture,1,Barringtonia sarcostachys,woody,122
+seeds,presence,1,Lecythidaceae,Seeds with or without cotyledons,101
+seeds apex,description,1,Barringtonia conoidea,apex pointed,109
+seeds base,description,1,Barringtonia conoidea,base rounded,109
+shoots,description,1,Barringtonia,Shoots with episodic growth,103
+stalk,size,1,Planchonia brevistipitata,with slender stalk of 2--3 mm long,127
+staminal tube,size,1,Planchonia valida,staminal tube c. 10 mm long,128
+stipules,persistence,1,Planchonia,caducous,124
+stipules,presence,1,Planchonia,Stipules absent or rudimentary,124
+style,size,1,Barringtonia,style usually as long as stamens,103
+twigs,surface,1,Planchonia valida,with distinct leaf scars and scattered lenticels,128
+twigs wings,description,1,Barringtonia gigantostachya var. megistophylla,distinctly winged,110
+twigs wings,size,1,Barringtonia gigantostachya var. megistophylla,wings 3--5 mm wide,110
+young fruit,description,1,Barringtonia sarawakensis,Immature fruits green,121
+young fruit apex,description,1,Barringtonia sarawakensis,apex truncate,121
+young twigs,description,1,Barringtonia,young twigs with prominent leaf scars,103

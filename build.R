@@ -173,6 +173,10 @@ Numata_2000_config <- dataset_configure("data/Numata_2000/metadata.yml", definit
 Numata_2000_raw <- dataset_process("data/Numata_2000/data.csv", Numata_2000_config, schema, resource_metadata, unit_conversions)
 Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
 
+Pinard_2002_config <- dataset_configure("data/Pinard_2002/metadata.yml", definitions)
+Pinard_2002_raw <- dataset_process("data/Pinard_2002/data.csv", Pinard_2002_config, schema, resource_metadata, unit_conversions)
+Pinard_2002 <- dataset_update_taxonomy(Pinard_2002_raw, taxon_list)
+
 Prance_1995_config <- dataset_configure("data/Prance_1995/metadata.yml", definitions)
 Prance_1995_raw <- dataset_process("data/Prance_1995/data.csv", Prance_1995_config, schema, resource_metadata, unit_conversions)
 Prance_1995 <- dataset_update_taxonomy(Prance_1995_raw, taxon_list)
@@ -271,6 +275,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010,
   NorEzzawanis_2010_2,
   Numata_2000,
+  Pinard_2002,
   Prance_1995,
   Prance_2012,
   Pungga_1996,
