@@ -196,7 +196,8 @@ row (step 6), and the undecided cases ("Open questions for the user").
   when placentation is axile or not stated. A 1-locular ovary with parietal
   placentation has several fused carpels: count stigma lobes, placentas or fruit
   valves when the text gives them, otherwise leave carpels unscored
-  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
+  (CampbellGasis_1996). In Lamiaceae a false wall splits each carpel, so the
+  locules are not counted as carpels (provisional, Bramley_2011 question 4). Provisional (Cheek_2012 question 4): tepal length of a
   flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
   valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
   colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
@@ -352,7 +353,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   at the tip") stay in `trait_value_raw` and an unmapped row.
   Colours of dried specimens ("drying black", "grey-brown when dry") are
   herbarium colours, not the living colour: never score them for any
-  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
+  organ. The "dry" label can be missing: check how the book prints fresh
+  colours before scoring any. Where it labels the fresh ones ("light brown
+  (blue when fresh)", *Xanthophyllum bicolor*, DeWilde_2007 p. 239), score
+  only colours stated as fresh or ripe (provisional, DeWilde_2007 question
+  1). Other dried states are not traits either: "dry pericarp 2--3 mm
   thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
   dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
   (DeWilde_2000, 115 false rows before the fix). The fruit colour is the
