@@ -1260,6 +1260,9 @@ substitutions:
   - trait_name: seed_colour
     find: 'white'
     replace: 'white_cream'
+  - trait_name: fruit_shape
+    find: 'ovoid laterally_compressed'
+    replace: 'ovoid flattened'
 taxonomic_updates:
   - find: Sterculia coccinea var. coccinea
     replace: Sterculia coccinea

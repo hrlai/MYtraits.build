@@ -115,7 +115,7 @@ Melochia,genus,species,,,,,,flower_structural_carpels_count,x,5-locular,5,5,mean
 Pterocymbium,genus,species,,,,,,bark_colour,x,bark pale grey to red-brown,grey red brown,grey red brown,mode,,"Description, p.365",42,365,,Wilkie_2011,grey red brown,inferred_from_genus
 Pterocymbium,genus,species,,,,,,bark_texture,x,smooth with large dark warty projections,smooth,smooth,mode,,"Description, p.365",42,365,,Wilkie_2011,smooth,inferred_from_genus
 Pterocymbium,genus,species,,,,,,flower_colour,x,greenish to white-cream,green white cream,green white_cream,mode,,"Description, p.365",42,365,,Wilkie_2011,green white cream,inferred_from_genus
-Pterocymbium,genus,species,,,,,,flower_colour_detailed,x,greenish to white-cream,white cream,white cream,mode,,"Description, p.365",42,365,,Wilkie_2011,white cream,inferred_from_genus
+Pterocymbium,genus,species,,,,,,flower_colour_detailed,x,greenish to white-cream,green white cream,green white cream,mode,,"Description, p.365",42,365,,Wilkie_2011,green white cream,inferred_from_genus
 Pterocymbium,genus,species,,,,,,flower_structural_sex_type,x,flowers unisexual,unisexual,unisexual,mode,,"Description, p.365",42,365,,Wilkie_2011,unisexual,inferred_from_genus
 Pterocymbium,genus,species,,,,,,fruit_dehiscence,x,dehiscent follicles with sack-like spur,dehiscent,dehiscent,mode,,"Description, p.365",42,365,Follicle (fruitlet of the apocarpous fruit) scored as the fruit.,Wilkie_2011,dehiscent,inferred_from_genus
 Pterocymbium,genus,species,,,,,,fruit_type,x,dehiscent follicles with sack-like spur,follicles,follicle,mode,,"Description, p.365",42,365,,Wilkie_2011,follicles,inferred_from_genus
@@ -369,7 +369,7 @@ Heritiera borneensis,species,species,,,Sabah and Sarawak,,,petiole_length,x,1--5
 Heritiera borneensis,species,species,,,Sabah and Sarawak,,,inflorescence_length,x,to 18 cm long,18,18,maximum,cm,"Description, p.345",22,345,,Wilkie_2011,18,inferred_from_species
 Heritiera borneensis,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,"calyx 5-lobed, very small (c. 2 mm), with dense powdery peltate scales, campanulate, lobes 1/3--1/4 the length of calyx tube, ovate, acute, reflexed",5,5,mean,{count},"Description, p.345",22,345,Calyx lobes counted: the flower has no corolla.,Wilkie_2011,5,inferred_from_species
 Heritiera catappa,species,species,genus,,,,,fruit_dehiscence,x,indehiscent 1-seeded carpels,indehiscent,indehiscent,mode,,"Genus description, p.340",17,340,Copied from the Heritiera description.,Wilkie_2011,indehiscent,inferred_from_genus
-Heritiera catappa,species,species,,,Sabah and Sarawak,,fruit carpel,fruit_shape,x,ovoid,ovoid,ovoid,mode,,"Description, p.345",22,345,,Wilkie_2011,ovoid,inferred_from_species
+Heritiera catappa,species,species,,,Sabah and Sarawak,,fruit carpel,fruit_shape,x,ovoid | laterally compressed,ovoid laterally_compressed,ovoid flattened,mode,,"Description, p.345",22,345,,Wilkie_2011,ovoid laterally_compressed,inferred_from_species
 Heritiera catappa,species,species,,,Sabah and Sarawak,,fruit carpel,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.345",22,345,,Wilkie_2011,glabrous,inferred_from_species
 Heritiera catappa,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.345",22,345,,Wilkie_2011,acuminate,inferred_from_species
 Heritiera catappa,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base abruptly rounded,rounded,rounded,mode,,"Description, p.345",22,345,,Wilkie_2011,rounded,inferred_from_species
