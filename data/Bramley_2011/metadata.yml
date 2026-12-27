@@ -1036,12 +1036,6 @@ substitutions:
     find: 'long_slits'
     replace: 'longitudinal_slit'
   - trait_name: flower_anther_dehiscence
-    find: 'longitudinal_slits'
-    replace: 'longitudinal_slit'
-  - trait_name: flower_anther_dehiscence
-    find: 'longitudinal_slits pore-like_opening_at_the_apex_then_split'
-    replace: 'longitudinal_slit poricidal'
-  - trait_name: flower_anther_dehiscence
     find: 'pore-like_opening_at_the_apex_then_split'
     replace: 'poricidal longitudinal_slit'
   - trait_name: flower_anther_dehiscence
@@ -1596,6 +1590,12 @@ substitutions:
   - trait_name: stem_shape
     find: 'terete_to_tetragonal_in_cross-section'
     replace: 'terete angular'
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinal_slit pore-like_opening_at_the_apex_then_split'
+    replace: 'longitudinal_slit poricidal'
+  - trait_name: fruit_surface_texture
+    find: 'smooth longitudinal_ridges'
+    replace: 'smooth ribbed'
 taxonomic_updates:
   - find: Callicarpa clemensorum
     replace: Callicarpa sp. [Callicarpa clemensorum; Bramley_2011]
