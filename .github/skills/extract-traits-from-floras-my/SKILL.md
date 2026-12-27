@@ -1101,6 +1101,13 @@ Completion requires the source reconciliation in step 11, not just
   `inst\extdata\myflora` (create `inst\extdata` first). Remove both junctions
   with `cmd /c rmdir <link>` before removing the worktree, or the originals can
   be deleted.
+- One full `flora_rebuild()` at a time on a computer, with no skill tests or
+  database build beside it: it uses half the cores for half an hour or more
+  (#311). So local families that run in parallel do not rebuild. They keep new
+  dictionary terms in their own script and list them under "Skill issues not
+  fixed"; the follow-up PR adds them.
+- Before a round starts, ask the user to archive the last round's finished
+  sessions: each holds about 270 MB of memory.
 - Merge in the parent issue's order. When one merges, each open family PR of
   the round merges `origin/main`, keeps both sets of dictionary rows,
   regenerates `build.R` and `config/taxon_list.csv`, reruns its own build and
@@ -1145,8 +1152,8 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
 - After changing `scripts/` or `assets/`, run `scripts/test-flora-*.R`, then
   rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
   `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning processed
-  datasets for a new trait"). It runs `workers` builds at once (default: cores
-  minus one; lower it if memory runs short). From the shell:
+  datasets for a new trait"). It runs `workers` builds at once (default: half
+  the cores; lower it if memory runs short). From the shell:
   `uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R`
   (append `-- <id> ...` for some datasets) prints `git diff --stat` and the
   count of added and removed copied-down rows (`rank_scored_from` set) by trait,
