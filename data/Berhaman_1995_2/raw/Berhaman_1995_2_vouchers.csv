@@ -1,0 +1,50 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Alangium circulare,holotype,SAR,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,A,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,BO,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,K,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,KEP,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,L,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,SAN,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium circulare,isotype,SING,,Salleh ak Nantah,S. 24325,,"1st Division, Bukit Siol, Kuching",Sarawak,Malaysia,"Type, p.7",Type of the accepted name.
+Alangium griffithii,lectotype,K,,Griffith,3387,,Malacca,Melaka,Malaysia,"Type, p.8",Type of the accepted name.
+Alangium griffithii,isolectotype,B,,Griffith,3387,,Malacca,Melaka,Malaysia,"Type, p.8",Type of the accepted name.
+Alangium griffithii,isolectotype,BM,,Griffith,3387,,Malacca,Melaka,Malaysia,"Type, p.8",Type of the accepted name.
+Alangium havilandii,holotype,SING,,Omar,54,,"1st Division, Gunung Sedilu Forest Reserve",Sarawak,Malaysia,"Type, p.8",Type of the accepted name.
+Alangium javanicum,holotype,BO,,Blume,s.n.,,Java,,Indonesia,"Type, p.9",Type of the accepted name.
+Alangium javanicum,isotype,NY,,Blume,s.n.,,Java,,Indonesia,"Type, p.9",Type of the accepted name.
+Alangium javanicum var. javanicum,figure specimen,,,,SAN 110170,,,,,"Fig. 1, p.11",Fig. 1 A. Collector not printed.
+Alangium javanicum var. javanicum,figure specimen,,,,SAN 39285,,,,,"Fig. 1, p.11",Fig. 1 B. Collector not printed.
+Alangium javanicum var. meyeri,lectotype,BO,,Meyer,F.B. 2284,,"Luzon, Cagayan Province",,Philippines,"Type, p.10",Type of A. meyeri; variety known here only from the key.
+Alangium javanicum var. meyeri,isolectotype,B,,Meyer,F.B. 2284,,"Luzon, Cagayan Province",,Philippines,"Type, p.10",Type of A. meyeri; variety known here only from the key.
+Alangium javanicum var. meyeri,isolectotype,K,,Meyer,F.B. 2284,,"Luzon, Cagayan Province",,Philippines,"Type, p.10",Type of A. meyeri; variety known here only from the key.
+Alangium javanicum var. meyeri,isolectotype,NY,,Meyer,F.B. 2284,,"Luzon, Cagayan Province",,Philippines,"Type, p.10",Type of A. meyeri; variety known here only from the key.
+Alangium javanicum var. meyeri,isolectotype,S,,Meyer,F.B. 2284,,"Luzon, Cagayan Province",,Philippines,"Type, p.10",Type of A. meyeri; variety known here only from the key.
+Alangium javanicum var. meyeri,figure specimen,,,,SAN 82215,,,,,"Fig. 1, p.11",Fig. 1 F. Collector not printed.
+Alangium javanicum var. meyeri,figure specimen,,,,SAN 75771,,,,,"Fig. 1, p.11",Fig. 1 G. Collector not printed.
+Alangium javanicum var. ebenaceum,lectotype,K,,Griffith,3383,,Malacca,Melaka,Malaysia,"Type, p.10",Type of Marlea ebenacea; variety known here only from the key.
+Alangium javanicum var. ebenaceum,figure specimen,,,,S. 34940,,,,,"Fig. 1, p.11",Fig. 1 C-D. Collector not printed.
+Alangium javanicum var. ebenaceum,figure specimen,,,,SAN 26087,,,,,"Fig. 1, p.11",Fig. 1 E. Collector not printed.
+Alangium kurzii,holotype,K,,Kerr,1172,,"Chiangmai, Doi Sutep",,Thailand,"Type, p.10",Type of the accepted name.
+Alangium kurzii,,,,,SAN 99531,,Kota Marudu,Sabah,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium kurzii,,,,,SAN 62010,,Ranau,Sabah,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium kurzii,,,,,SAN 11355,,Tambunan,Sabah,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium longiflorum,holotype,L,,Darling,FB 14773,,"Malueg, Cagayan Province",,Philippines,"Type, p.12",Type of the accepted name.
+Alangium longiflorum,isotype,BO,,Darling,FB 14773,,"Malueg, Cagayan Province",,Philippines,"Type, p.12",Type of the accepted name.
+Alangium longiflorum,,,,,SAN 30390,,,Sabah,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium longiflorum,,,,,SAN 83891,,,Sabah,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium longiflorum,,,,,S. 21704,,,Sarawak,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium longiflorum,,,,,S. 43342,,,Sarawak,Malaysia,"Distribution, p.12",Collector not printed.
+Alangium longiflorum,,,,,SAN 14167,,Ranau,Sabah,Malaysia,"Ecology, p.12",Bears spines; identity uncertain. Collector not printed.
+Alangium nobile,lectotype,K,,Griffith,3385,,Malacca,Melaka,Malaysia,"Type, p.13",Type of the accepted name.
+Alangium nobile,isolectotype,B,,Griffith,3385,,Malacca,Melaka,Malaysia,"Type, p.13",Type of the accepted name.
+Alangium nobile,isolectotype,BM,,Griffith,3385,,Malacca,Melaka,Malaysia,"Type, p.13",Type of the accepted name.
+Alangium nobile,,,,,SAN 73205,,,Sabah,Malaysia,"Distribution, p.13",Collector not printed.
+Alangium nobile,,,,,S. 38479,,,Sarawak,Malaysia,"Distribution, p.13",Collector not printed.
+Alangium rotundifolium,holotype,BO,,Unknown,s.n.,,"Java, probably from Tjibodas, cult. Bogor Botanic Garden",,Indonesia,"Type, p.13",Type of the accepted name ('Sine coll.').
+Alangium rotundifolium,isotype,L,,Unknown,s.n.,,"Java, probably from Tjibodas, cult. Bogor Botanic Garden",,Indonesia,"Type, p.13",Type of the accepted name ('Sine coll.').
+Alangium rotundifolium,,,,,SAN 46772,,Mt. Kinabalu,Sabah,Malaysia,"Distribution, p.14",Collector not printed.
+Alangium rotundifolium,,,,,SAN 48064,,Mt. Kinabalu,Sabah,Malaysia,"Distribution, p.14",Collector not printed.
+Alangium rotundifolium,,,,,SAN 83987,,Crocker Ranges,Sabah,Malaysia,"Distribution, p.14",Collector not printed.
+Alangium scandens,lectotype,BO,,Endert,4076,,"4th Division, Long Petah",Sarawak,Malaysia,"Key to Alangium species, p.6",Type of the accepted name.
+Alangium sp. 1,,,,,SAN 79310,,Telupid,Sabah,Malaysia,"Key to Alangium species, p.6",Only specimen known. Collector not printed.

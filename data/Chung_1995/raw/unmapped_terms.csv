@@ -1,0 +1,49 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,13,Cornaceae,"About 8--15 genera and 100 species; mainly in the temperate zones and in the tropics (rare in Africa and South America). In Sabah and Sarawak, represented by the genus Mastixia with 7 species.",199
+calyx,division,8,Cornaceae,"calyx-tube adnate to the ovary, 4--5-lobed or subtruncate, persistent in fruit",199
+fruit,description,8,Mastixia,surmounted by calyx-tube and crowned by the persistent disc (the exposed part of the fruit),200
+lateral veins,surface,8,Mastixia,lateral veins usually distinct on the abaxial surface,200
+leaf,venation,8,Cornaceae,pinnately veined,199
+calyx,indumentum,7,Mastixia cuspidata,"calyx-tube densely silky-hairy, with 5 lobes, broader than long, subglabrous",202
+fruit,size,7,Mastixia,"pericarp (exocarp and mesocarp) thin or thick, turning to dark purple or blue when ripe",200
+inflorescence,indumentum,7,Mastixia cuspidata,"Inflorescences to 4 cm long, subglabrous to puberulous",202
+lateral veins,count,7,Mastixia cuspidata,"lateral veins (4--)5 pairs, curving near the margin and joining with next one to form looped intramarginal veins, sunken above",201
+petals,indumentum,7,Mastixia cuspidata,"petals 1.5--2 x 0.5--1 mm, densely silky-hairy on abaxial surface",202
+inner bark,colour,6,Mastixia,"inner bark orange-yellow, gritty, granular, with strong smell of sugarcane water",200
+petiole,shape,5,Mastixia eugenioides,"stalk green to greenish yellow, stout, 1.5--3 cm long",202
+sapwood,colour,5,Mastixia,"Sapwood soft, yellowish white or white",200
+twigs,colour,5,Mastixia cuspidata,"Twigs subglabrous, grey-brown",201
+leaf,description,3,Mastixia eugenioides,margin wavy after drying,202
+leaf,shape,3,Mastixia cuspidata,"apex cuspidate with a tip 0.5--1(--1.5) cm long, oblique",201
+bark,surface,2,Mastixia,"Bark grey to grey-brown, smooth with horizontal rings, rarely cracked to shallowly fissured",200
+calyx,persistence,2,Cornaceae,"calyx-tube adnate to the ovary, 4--5-lobed or subtruncate, persistent in fruit",199
+disc,colour,2,Mastixia cuspidata,disc yellowish,202
+disc,description,2,Cornaceae,"disc large, cushion-shaped at the top of the ovary, generally persistent in fruit",199
+lateral veins,arrangement,2,Mastixia cuspidata,"lateral veins (4--)5 pairs, curving near the margin and joining with next one to form looped intramarginal veins, sunken above",201
+leaf,size,2,Mastixia cuspidata,"apex cuspidate with a tip 0.5--1(--1.5) cm long, oblique",201
+petals,arrangement,2,Cornaceae,"petals 4--5, free, valvate or imbricate in buds",199
+seed,description,2,Cornaceae,with small elongate embryo embedded in copious oily endosperm,199
+twigs,shape,2,Mastixia macrocarpa,"Twigs covered with sticky resin when fresh, rusty brown, rough-hairy and distinctly grooved",203
+anthers,shape,1,Mastixia,"anthers cordate, dorsifixed, introrse-latrorse",200
+bark,presence,1,Mastixia,often exuding white resin when bruished,200
+bole,presence,1,Mastixia,"Trees, usually without buttresses",200
+bracts,size,1,Mastixia,"subtended by tiny, persistent bracts",200
+calyx,shape,1,Mastixia,"calyx-tube obconical or barrel-shaped or cup-shaped, lobes spreading or not, broader than long or sometimes appear as minute sharp tips, persistent in fruit",200
+filaments,shape,1,Mastixia,"filaments subulate, flattened and tapered toward its upper part",200
+flower,indumentum,1,Mastixia macrocarpa,"Flowers 5-merous, densely hairy, buds c. 4 mm diameter",203
+fruit,texture,1,Mastixia,fruit-wall formed by calyx-tube and pericarp; endocarp stony,200
+inflorescence,arrangement,1,Mastixia,"in triads, sessile",200
+midrib,surface,1,Mastixia,"midrib sunken on adaxial surface, prominent below",200
+ovary,shape,1,Mastixia,"ovary turbinate, one-locular",200
+ovules,arrangement,1,Cornaceae,"ovule 1 in each locule, pendulous, with dorsal or ventral (in Curtisia and Mastixia) raphe",199
+petals,shape,1,Mastixia,"petals thick, concave, valvate in bud, inflexed and strongly connate at the upper parts",200
+petiole,colour,1,Mastixia eugenioides,"stalk green to greenish yellow, stout, 1.5--3 cm long",202
+petiole,indumentum,1,Mastixia macrocarpa,"stalk stout, 4--6 cm long, grooved, hairy like the twigs",203
+seed,texture,1,Mastixia,"Seed 1, ovoid or ellipsoid, with membranous testa",200
+stamens,arrangement,1,Mastixia,"stamens attached below the disc, abutting on and alternating with disc-lobes, opposite the calyx-lobes",200
+stamens,count,1,Cornaceae,"stamens short and equal in number with the petals, 2-locular, dehiscing lengthwise",199
+stigma,division,1,Mastixia,"stigma punctiform, sometimes bifid or 4--5-lobed, reflexed, some persistent in fruit",200
+stigma,shape,1,Mastixia,"stigma punctiform, sometimes bifid or 4--5-lobed, reflexed, some persistent in fruit",200
+style,division,1,Cornaceae,style simple or lobed,199
+style,shape,1,Mastixia,"style very short, stout, ribbed",200
+twigs,presence,1,Mastixia macrocarpa,"Twigs covered with sticky resin when fresh, rusty brown, rough-hairy and distinctly grooved",203

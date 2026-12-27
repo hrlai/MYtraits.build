@@ -1,0 +1,17 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Alangiaceae,family,accepted,0,One genus; the treatment has no family description.
+Alangium scandens,species,key annotation,1,Described only in the key to species: habit only.
+Alangium sp. 1,species,unnamed,0,Unnamed woody climber in the key to species: not scored.
+Alangium javanicum var. javanicum,variety,key annotation,0,"Described only in the key to varieties: not scored, inherits nothing."
+Alangium javanicum var. meyeri,variety,key annotation,0,"Described only in the key to varieties: not scored, inherits nothing."
+Alangium javanicum var. ebenaceum,variety,key annotation,0,"Described only in the key to varieties: not scored, inherits nothing."
+Alangium kinabaluense,species,excluded,0,Excluded by the author (Polyosma hookeri): not scored.
+Alangium,genus,accepted,27,
+Alangium circulare,species,accepted,39,Fruit and seed unknown.
+Alangium griffithii,species,accepted,49,
+Alangium havilandii,species,accepted,46,
+Alangium javanicum,species,accepted,44,
+Alangium kurzii,species,accepted,49,
+Alangium longiflorum,species,accepted,47,
+Alangium nobile,species,accepted,48,
+Alangium rotundifolium,species,accepted,47,

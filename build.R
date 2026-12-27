@@ -41,6 +41,10 @@ Berhaman_1995_config <- dataset_configure("data/Berhaman_1995/metadata.yml", def
 Berhaman_1995_raw <- dataset_process("data/Berhaman_1995/data.csv", Berhaman_1995_config, schema, resource_metadata, unit_conversions)
 Berhaman_1995 <- dataset_update_taxonomy(Berhaman_1995_raw, taxon_list)
 
+Berhaman_1995_2_config <- dataset_configure("data/Berhaman_1995_2/metadata.yml", definitions)
+Berhaman_1995_2_raw <- dataset_process("data/Berhaman_1995_2/data.csv", Berhaman_1995_2_config, schema, resource_metadata, unit_conversions)
+Berhaman_1995_2 <- dataset_update_taxonomy(Berhaman_1995_2_raw, taxon_list)
+
 Both_2019_config <- dataset_configure("data/Both_2019/metadata.yml", definitions)
 Both_2019_raw <- dataset_process("data/Both_2019/data.csv", Both_2019_config, schema, resource_metadata, unit_conversions)
 Both_2019 <- dataset_update_taxonomy(Both_2019_raw, taxon_list)
@@ -77,6 +81,10 @@ Cheek_2012_config <- dataset_configure("data/Cheek_2012/metadata.yml", definitio
 Cheek_2012_raw <- dataset_process("data/Cheek_2012/data.csv", Cheek_2012_config, schema, resource_metadata, unit_conversions)
 Cheek_2012 <- dataset_update_taxonomy(Cheek_2012_raw, taxon_list)
 
+Chung_1995_config <- dataset_configure("data/Chung_1995/metadata.yml", definitions)
+Chung_1995_raw <- dataset_process("data/Chung_1995/data.csv", Chung_1995_config, schema, resource_metadata, unit_conversions)
+Chung_1995 <- dataset_update_taxonomy(Chung_1995_raw, taxon_list)
+
 Coode_2018_config <- dataset_configure("data/Coode_2018/metadata.yml", definitions)
 Coode_2018_raw <- dataset_process("data/Coode_2018/data.csv", Coode_2018_config, schema, resource_metadata, unit_conversions)
 Coode_2018 <- dataset_update_taxonomy(Coode_2018_raw, taxon_list)
@@ -92,6 +100,10 @@ DeWilde_2000 <- dataset_update_taxonomy(DeWilde_2000_raw, taxon_list)
 DeWilde_2018_config <- dataset_configure("data/DeWilde_2018/metadata.yml", definitions)
 DeWilde_2018_raw <- dataset_process("data/DeWilde_2018/data.csv", DeWilde_2018_config, schema, resource_metadata, unit_conversions)
 DeWilde_2018 <- dataset_update_taxonomy(DeWilde_2018_raw, taxon_list)
+
+DeWilde_2021_config <- dataset_configure("data/DeWilde_2021/metadata.yml", definitions)
+DeWilde_2021_raw <- dataset_process("data/DeWilde_2021/data.csv", DeWilde_2021_config, schema, resource_metadata, unit_conversions)
+DeWilde_2021 <- dataset_update_taxonomy(DeWilde_2021_raw, taxon_list)
 
 Hou_2000_config <- dataset_configure("data/Hou_2000/metadata.yml", definitions)
 Hou_2000_raw <- dataset_process("data/Hou_2000/data.csv", Hou_2000_config, schema, resource_metadata, unit_conversions)
@@ -209,6 +221,10 @@ Smith_2016_config <- dataset_configure("data/Smith_2016/metadata.yml", definitio
 Smith_2016_raw <- dataset_process("data/Smith_2016/data.csv", Smith_2016_config, schema, resource_metadata, unit_conversions)
 Smith_2016 <- dataset_update_taxonomy(Smith_2016_raw, taxon_list)
 
+Soepadmo_1996_config <- dataset_configure("data/Soepadmo_1996/metadata.yml", definitions)
+Soepadmo_1996_raw <- dataset_process("data/Soepadmo_1996/data.csv", Soepadmo_1996_config, schema, resource_metadata, unit_conversions)
+Soepadmo_1996 <- dataset_update_taxonomy(Soepadmo_1996_raw, taxon_list)
+
 Soepadmo_2000_config <- dataset_configure("data/Soepadmo_2000/metadata.yml", definitions)
 Soepadmo_2000_raw <- dataset_process("data/Soepadmo_2000/data.csv", Soepadmo_2000_config, schema, resource_metadata, unit_conversions)
 Soepadmo_2000 <- dataset_update_taxonomy(Soepadmo_2000_raw, taxon_list)
@@ -270,6 +286,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Bartholomew_2022,
   Beentje_2023,
   Berhaman_1995,
+  Berhaman_1995_2,
   Both_2019,
   Both_2019_2,
   Both_2021,
@@ -279,10 +296,12 @@ MYtraits_raw <- traits.use::bind_databases(
   Carle_2025,
   Chai_2002,
   Cheek_2012,
+  Chung_1995,
   Coode_2018,
   DeKok_2023,
   DeWilde_2000,
   DeWilde_2018,
+  DeWilde_2021,
   Hou_2000,
   Hughes_2013,
   Iida_2011,
@@ -312,6 +331,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Prance_2012_2,
   Pungga_1996,
   Smith_2016,
+  Soepadmo_1996,
   Soepadmo_2000,
   Sterck_2001,
   SyahidaEmiza_2013,

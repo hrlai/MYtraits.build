@@ -1,0 +1,44 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aphananthe cuspidata,holotype,L,,Blume,s.n.,,"Mt. Parang, Java",,Indonesia,"Type, p.385",Type of the basionym Cyclostemon cuspidatum.
+Aphananthe cuspidata,,,,,SAN 64311,,Ranau,Sabah,Malaysia,"Ecology, p.385",Only Sabah collection known. Collector not printed.
+Aphananthe cuspidata,figure specimen,,,,SAN 64311,,Ranau,Sabah,Malaysia,"Fig. 1, p.386",Fig. 1 A-C. Collector not printed.
+Aphananthe cuspidata,figure specimen,,,Koorders,30071b,,,,,"Fig. 1, p.386",Fig. 1 D-F.
+Aphananthe cuspidata,figure specimen,,,Koorders,27583b,,,,,"Fig. 1, p.386",Fig. 1 G-H.
+Celtis philippensis,type,A,,Merrill,Spec. Blanc. 52,1912-12,"Rizal Province, Luzon",,Philippines,"Type, p.388",Type of the accepted name.
+Celtis philippensis,type,L,,Merrill,Spec. Blanc. 52,1912-12,"Rizal Province, Luzon",,Philippines,"Type, p.388",Type of the accepted name.
+Celtis philippensis,,,,,S. 16035,,"Niah Caves, Mt. Subis, Miri",Sarawak,Malaysia,"Distribution, p.388",Collector not printed.
+Celtis philippensis,,,,,S. 16041,,"Niah Caves, Mt. Subis, Miri",Sarawak,Malaysia,"Distribution, p.388",Collector not printed.
+Celtis philippensis,figure specimen,,,,SAN 66966,,,,,"Fig. 2, p.389",Fig. 2 A. Collector not printed.
+Celtis philippensis,figure specimen,,,,SAN 16496,,,,,"Fig. 2, p.389",Fig. 2 B-D. Collector not printed.
+Celtis timorensis,type,L,,Spanoghe,s.n.,,Timor,,,"Type, p.390",Type of the accepted name; not seen by the authors.
+Celtis timorensis,,,,Chew & Corner,RSNB 5772,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Distribution, p.390",
+Celtis timorensis,,,,Clemens,30351,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Distribution, p.390",
+Celtis timorensis,,,,,SAN 56520,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Distribution, p.390",Collector not printed.
+Celtis timorensis,,,,,SAN 92527,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Distribution, p.390",Collector not printed.
+Celtis timorensis,,,,,SAN 116594,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Distribution, p.390",Collector not printed.
+Celtis timorensis,,,,,SAN 44568,,"Apin Apin near Laing Caves, Keningau",Sabah,Malaysia,"Distribution, p.390",Collector not printed.
+Celtis timorensis,figure specimen,,,Clemens,30351,,"Mt. Kinabalu area, Ranau",Sabah,Malaysia,"Fig. 2, p.389",Fig. 2 E-F.
+Gironniera nervosa,type,K,,Porter,Wallich Cat. 7289,,Penang,Penang,Malaysia,"Type, p.392",Type of the accepted name.
+Gironniera parvifolia,type,K,,Griffith,s.n.,,Malacca,Melaka,Malaysia,"Type, p.393",Type of the accepted name (= Herb. Lemann).
+Gironniera parvifolia,,,,,S. 35414,,Kelabit Highlands,Sarawak,Malaysia,"Distribution, p.394",Collector not printed.
+Gironniera subaequalis,type,K,,Spanoghe,s.n.,,Java,,Indonesia,"Type, p.394",Type of the accepted name (= Herb. Hooker).
+Gironniera subaequalis,figure specimen,,,,SAN 117970,,,,,"Fig. 3, p.395",Fig. 3 A-C. Collector not printed.
+Gironniera subaequalis,figure specimen,,,,SAN 92016,,,,,"Fig. 3, p.395",Fig. 3 D. Collector not printed.
+Gironniera subaequalis,figure specimen,,,,FRI 19281,,,,,"Fig. 3, p.395",Fig. 3 E. Collector not printed.
+Trema angustifolia,holotype,K,,Wallich,3691,,Penang,Penang,Malaysia,"Type, p.398",Type of the basionym Sponia angustifolia.
+Trema angustifolia,isotype,CGE,,Wallich,3691,,Penang,Penang,Malaysia,"Type, p.398",Type of the basionym Sponia angustifolia.
+Trema angustifolia,,,,,SAN 99290,,Beluran,Sabah,Malaysia,"Distribution, p.398",Collector not printed.
+Trema angustifolia,,,,Native collector,E. 284,,Mt. Matang,Sarawak,Malaysia,"Distribution, p.398",
+Trema angustifolia,,,,Haviland,s.n.,,Mt. Matang,Sarawak,Malaysia,"Distribution, p.398",
+Trema cannabina,type,BM,,Loureiro,s.n.,,Indo-China,,,"Type, p.399",Type of the accepted name.
+Trema orientalis,type,BM,,Hermann,s.n.,,Ceylon,,Sri Lanka,"Type, p.399",Type of the basionym Celtis orientalis (Herb. Hermann).
+Trema orientalis,,,,,SAN 85756,,Keningau,Sabah,Malaysia,"Distribution, p.400",Collector not printed.
+Trema orientalis,,,,,SAN 89965,,Kunak,Sabah,Malaysia,"Distribution, p.400",Collector not printed.
+Trema orientalis,,,,"Chew, Corner & Stainton",RSNB 2586,,"Mt. Kinabalu, Ranau",Sabah,Malaysia,"Distribution, p.400",
+Trema orientalis,,,,,SAN 116596,,"Mt. Kinabalu, Ranau",Sabah,Malaysia,"Distribution, p.400",Collector not printed.
+Trema orientalis,,,,Kadir,A. 932,,Sandakan,Sabah,Malaysia,"Distribution, p.400",
+Trema orientalis,,,,,SAN 59469,,Tambunan,Sabah,Malaysia,"Distribution, p.400",Collector not printed.
+Trema tomentosa,type,,,Roxburgh,s.n.,,Chittagong,,Bangladesh,"Type, p.402","Type of the basionym Celtis tomentosa; not seen by the authors, no drawing at BM or K."
+Trema tomentosa,figure specimen,,,,SAN 35146,,,,,"Fig. 4, p.401",Fig. 4 A-G. Collector not printed.
+Trema tomentosa,figure specimen,,,Cuadra,A 259,,,,,"Fig. 4, p.401",Fig. 4 H.
+Trema tomentosa,figure specimen,,,,SAN 107230,,,,,"Fig. 4, p.401",Fig. 4 I-L. Collector not printed.
