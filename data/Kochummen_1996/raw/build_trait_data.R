@@ -951,7 +951,7 @@ parse_description <- function(p, score = TRUE) {
     filter(scored | !any(scored) & id == 1) |>
     select(id, sentence, piece, pdf_page, printed_page, rows, piece_text) |>
     unnest(rows) |>
-    filter(trait != "none") |>
+    filter(trait %notin% "none") |>
     group_by(sentence, piece, trait, entity_measured) |>
     mutate(
       cq = if_else(
@@ -1045,42 +1045,6 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
     score = desc_paras$block[i] %notin% key_only
   )
 })
-
-# A size range printed with min > max (Gluta macrocarpa leaves "7.5–2 × 2.5–5
-# cm") is a source error: that size goes unmapped (Kochummen_1996 question 6).
-rev_range <- function(x) {
-  m <- str_match(x, "(\\d+(?:\\.\\d+)?)\\s?[–-]+\\s?(\\d+(?:\\.\\d+)?)")
-  !is.na(m[, 1]) & as.numeric(m[, 2]) > as.numeric(m[, 3])
-}
-own <- own |>
-  mutate(
-    rev = !is.na(trait) &
-      unit %in% c("mm", "cm", "m") &
-      rev_range(trait_value_raw),
-    notes = if_else(
-      rev,
-      flora_unmapped_note(
-        str_replace(coalesce(trait, "none"), "_(length|width)$", ""),
-        "size",
-        "range printed with minimum above maximum (Kochummen_1996 question 6)"
-      ),
-      notes
-    ),
-    across(
-      c(
-        trait,
-        trait_value,
-        trait_value_clean,
-        value_type,
-        unit,
-        cq,
-        entity_measured
-      ),
-      \(v) if_else(rev, NA, v)
-    )
-  ) |>
-  select(-rev) |>
-  distinct()
 
 # Higher-rank statements the scorers do not read, by hand. raw is the chunk
 # text as split, so the matching unmapped chunk is dropped.

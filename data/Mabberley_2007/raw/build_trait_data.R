@@ -1117,7 +1117,7 @@ parse_description <- function(p, score = TRUE) {
     filter(scored | !any(scored) & id == 1) |>
     select(id, sentence, piece, pdf_page, printed_page, rows, piece_text) |>
     unnest(rows) |>
-    filter(trait != "none") |>
+    filter(trait %notin% "none") |>
     group_by(sentence, piece, trait, entity_measured) |>
     mutate(
       cq = if_else(
@@ -1267,23 +1267,10 @@ single_infra <- c(
 own_sp <- map_dfr(which(desc_paras$rank %in% c("species", "subspecies")), \(i) {
   parse_description(desc_paras[i, ])
 })
-# Misprinted sizes are not scored: a range whose minimum is above its maximum
-# (Walsura dehiscens fruit "1.7–1.5 × 0.6–0.9 cm", p. 210) and a third seed
-# dimension larger than the second (Aglaia subsessilis seeds
-# "3.6–4.2 × 1.2–1.7 × 0.6–10 mm", p. 100).
+# A misprinted size is not scored: a third seed dimension larger than the
+# second (Aglaia subsessilis seeds "3.6–4.2 × 1.2–1.7 × 0.6–10 mm", p. 100).
 misprint <- own_sp |>
-  filter(!is.na(trait), value_type %in% c("minimum", "maximum")) |>
-  group_by(block, trait, entity_measured, trait_value_raw) |>
-  mutate(
-    lo = if_else(value_type == "minimum", as.numeric(trait_value), -Inf),
-    hi = if_else(value_type == "maximum", as.numeric(trait_value), Inf)
-  ) |>
-  filter(max(lo) > min(hi)) |>
-  select(-lo, -hi) |>
-  ungroup() |>
-  bind_rows(
-    own_sp |> filter(block == "Aglaia subsessilis", trait == "seed_height")
-  )
+  filter(block == "Aglaia subsessilis", trait == "seed_height")
 own_sp <- own_sp |>
   anti_join(
     misprint,

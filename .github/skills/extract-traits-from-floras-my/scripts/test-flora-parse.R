@@ -384,4 +384,89 @@ cl <- tibble(
 stopifnot(flora_leaf_hairs(cl)$row$trait_value == "glabrous")
 stopifnot(is.null(flora_leaf_hairs(cl[1, ])))
 
+# line joins: a hard hyphen after a number, but not before "or" / "to" / a digit
+stopifnot(identical(
+  flora_line_sep(c(
+    "fruit 3–15-",
+    "seeded, 4-",
+    "or 5-merous, 2-",
+    "to 3-locular, elliptic-",
+    "oblong, 2-",
+    "3 cm"
+  )),
+  c("", " ", " ", "", " ")
+))
+# a commonness word before "with" governs only what follows it
+seed_dict <- flora_load_dict(
+  ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
+)
+cq_of <- \(trait, x) flora_cat_rows(trait, x, seed_dict)$cq
+stopifnot(
+  is.na(cq_of(
+    "leaf_phyllotaxis",
+    "leaves opposite-decussate sometimes with dark spots"
+  )),
+  cq_of("stem_base_form", "bole sometimes with buttresses") == "sometimes",
+  cq_of("stem_base_form", "Occasionally with buttresses") == "occasionally"
+)
+# a range printed backwards is not scored; beside a good dimension it stays as
+# an unmapped row
+stopifnot(
+  is.null(flora_value_rows("seed_width", "1.5–1.2 cm")),
+  is.null(flora_parse_range("(3–)2–4 mm")),
+  # an average outside its range is kept (Ashton_2011 question 6)
+  nrow(flora_value_rows("leaf_width", "(2–)c. 16(–7) cm")) == 3,
+  nrow(flora_value_rows("seed_width", "(1–)1.2–1.5(–2) cm")) == 4
+)
+rev_dim <- flora_dim_rows(
+  c("seed_length", "seed_width"),
+  "seeds 5–6 × 1.5–1.2 cm",
+  flora_grab_dims
+)
+stopifnot(
+  identical(rev_dim$trait, c("seed_length", "seed_length", NA)),
+  identical(
+    rev_dim$notes[3],
+    "UNMAPPED: seed | size | range printed with minimum above maximum"
+  ),
+  is.null(flora_dim_rows(
+    c("seed_length", "seed_width"),
+    "6–5 × 1.5–1.2 cm",
+    flora_grab_dims
+  ))
+)
+# the unit of a count comes from traits.yml
+stopifnot(
+  all(
+    flora_count_rows("seeds_per_fruit", "x", "1–2")$unit == "{count}/{count}"
+  ),
+  all(flora_count_rows("flower_perianth_merism", "x", "4–5")$unit == "{count}"),
+  flora_count_rows(
+    "flowers_per_inflorescence",
+    "fascicles to 8-flowered",
+    "8"
+  )$value_type ==
+    "maximum",
+  flora_count_rows("seeds_per_fruit", "2 to 8-seeded", "8")$value_type == "mean"
+)
+# round 1 of wave 5 dictionary terms (#294)
+lev <- \(trait, x) flora_cat_rows(trait, x, seed_dict)$trait_value_clean
+stopifnot(
+  lev("flower_petal_fusion", "petals free") == "free",
+  is.null(lev(
+    "flower_petal_fusion",
+    "petals connate with the base of the staminal tube"
+  )),
+  is.null(lev("bark_colour", "smooth sometimes with white patches")),
+  lev("bark_colour", "bark grey") == "grey",
+  is.null(lev("leaf_margin", "margin almost entire")),
+  is.null(lev("fruit_dehiscence", "splitting at germination")),
+  lev("fruit_dehiscence", "splitting into 3 valves") == "dehiscent",
+  lev("fruit_shape", "fruits pear-shaped") == "obovoid"
+)
+
+# one dimension printed backwards leaves the other (Cheek_2012)
+d1 <- flora_parse_dims("25–29 × 2.2–2 mm")
+stopifnot(nrow(d1$len) == 2, is.null(d1$wid))
+
 cat("ok\n")

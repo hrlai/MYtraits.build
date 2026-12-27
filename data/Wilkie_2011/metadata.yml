@@ -929,6 +929,12 @@ substitutions:
   - trait_name: fruit_dehiscence
     find: 'dehisc'
     replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'splitting'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'dehiscent splitting'
+    replace: 'dehiscent'
   - trait_name: fruit_shape
     find: 'ellipsoid globose'
     replace: 'ellipsoid globoid'

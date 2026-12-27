@@ -131,4 +131,31 @@ stopifnot(
     )
   )
 )
+# clause-by-clause scripts (Phoon_2012): scorers bound to a dictionary
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_clauses.R")
+dict <- flora_load_dict(
+  ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
+)
+g <- taxon(
+  "Galearia",
+  "genus",
+  P(340),
+  C("petals 5, free", petal_fusion("free", "free")),
+  C("leaves 6--13 x 3--7 cm", lw("leaf", "6--13 x 3--7 cm")),
+  C("disc absent", "disc | presence")
+)
+stopifnot(
+  "flower_petal_fusion" %in% g$trait,
+  sum(g$trait %in% c("leaf_length", "leaf_width")) == 4,
+  any(str_detect(g$notes, "^UNMAPPED: disc \\| presence"), na.rm = TRUE),
+  # a term the dictionary does not know stops the script
+  inherits(
+    try(
+      taxon("A", "genus", P(1), C("xyz", k("leaf_shape"))),
+      silent = TRUE
+    ),
+    "try-error"
+  )
+)
 cat("test-flora-hand: ok\n")

@@ -820,6 +820,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'thyrsoid terminal axillary'
     replace: 'panicle terminal axillary'
+  - trait_name: inflorescence_type
+    find: 'paniculate'
+    replace: 'panicle'
   - trait_name: leaf_apex_shape
     find: 'blunt'
     replace: 'obtuse'

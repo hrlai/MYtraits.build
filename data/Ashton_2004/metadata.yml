@@ -343,6 +343,15 @@ traits:
     replicates: .na
     methods: |
       Inflorescence kind and position from the Inflorescences sentence (paniculate, racemose, cymose; terminal, axillary).
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement from the Leaves sentence; only "distichous" is stated.
   - var_in: leaf_apex_shape
     unit_in: .na
     trait_name: leaf_apex_shape

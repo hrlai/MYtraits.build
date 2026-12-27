@@ -248,7 +248,7 @@ flora_parse_range <- function(s) {
   if (is.na(m[1, 1])) {
     return(NULL)
   }
-  tibble(
+  r <- tibble(
     xmin = as.numeric(m[, 2]),
     approx = m[, 3],
     lo = as.numeric(m[, 4]),
@@ -256,6 +256,16 @@ flora_parse_range <- function(s) {
     xmax = as.numeric(m[, 6]),
     unit = m[, 7]
   )
+  # A range printed backwards ("1.5–1.2 cm", Lophopetalum beccarianum,
+  # Kochummen_1995_2 p. 132) is a misprint: which number is wrong is unknown,
+  # so nothing is scored. An average printed outside its range ("c. 16(2–7) cm",
+  # Syzygium peregrinum, Ashton_2011 question 6) stays.
+  ends <- c(
+    r$xmin,
+    if (r$approx %notin% c("c.", "c. ")) c(r$lo, r$hi),
+    r$xmax
+  )
+  if (is.unsorted(ends, na.rm = TRUE)) NULL else r
 }
 
 # Rows for one numeric value. Typical range -> minimum + maximum; single or
@@ -265,6 +275,9 @@ flora_parse_range <- function(s) {
 # the typical rows become `usually` (the convention used by all three FPM
 # datasets).
 flora_num_rows <- function(r, unit = r$unit) {
+  if (is.null(r)) {
+    return(NULL)
+  }
   out <- list()
   ap <- coalesce(str_trim(r$approx), "")
   if (ap == "c." && is.na(r$hi)) {
@@ -324,7 +337,8 @@ flora_parse_dims <- function(s) {
   }
   a <- flora_parse_range(paste0(str_squish(m[, 2]), " ", m[, 4]))
   b <- flora_parse_range(paste0(str_squish(m[, 3]), " ", m[, 4]))
-  if (is.null(a) || is.null(b)) {
+  # one side can be a range printed backwards ("25–29 × 2.2–2 mm", Cheek_2012)
+  if (is.null(a) && is.null(b)) {
     return(NULL)
   }
   list(len = flora_num_rows(a, m[, 4]), wid = flora_num_rows(b, m[, 4]))
@@ -420,9 +434,17 @@ flora_load_dict <- function(file) {
   eff[ci]
 }
 
-# Score one clause for one trait. Alternatives split on commas and on
-# "or/and/to <commonness word>". Values keep text order. Any commonness word
-# moves that chunk to its own row; the unqualified chunk then becomes `usually`.
+# A commonness word before "with" governs only the phrase after it: "leaves
+# opposite-decussate sometimes with dark spots" (Kochummen_1995_2 p. 114)
+# leaves "opposite" unqualified.
+.flora_qual_with_re <- paste0(
+  "(?i)\\b(",
+  paste(flora_qual_words, collapse = "|"),
+  ") with(out)?\\b"
+)
+# Score one clause for one trait. Alternatives split on commas, before
+# "<commonness word> with" and on "or/and/to <commonness word>". Values keep
+# text order. Any commonness word moves that chunk to its own row; the unqualified chunk then becomes `usually`.
 # A chunk holding a hedge word is skipped. With `negation_re`, a term with a
 # negation word before it in its chunk gets no level, unless its level matches
 # flora_absence_level_re. Returns one row per commonness qualifier: cq,
@@ -434,7 +456,9 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
     paste0(
       ",\\s*|\\s(?=(or|and|to) (",
       paste(flora_qual_words, collapse = "|"),
-      ")\\b)"
+      ")\\b)|(?<!\\b(?:or|and|to|less|more|very))\\s(?=",
+      .flora_qual_with_re,
+      ")"
     )
   ))
   out <- list()
@@ -443,7 +467,7 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
     if (str_detect(ch, flora_hedge_re)) {
       next
     }
-    q <- str_match(ch, flora_qual_re)[, 2]
+    q <- str_match(str_to_lower(ch), flora_qual_re)[, 2]
     work <- ch
     # pass 2 scores what is left with "sub" prefixes masked (flora_sub_re);
     # `shown` is `work` unmasked, for the source term
@@ -598,8 +622,8 @@ flora_value_rows <- function(
   if (is.null(r) || is.na(r$unit)) {
     return(NULL)
   }
-  q <- str_match(cq_text, flora_qual_re)[, 2]
   lc <- str_to_lower(cq_text)
+  q <- str_match(lc, flora_qual_re)[, 2]
   n <- flora_num_rows(r)
   if (nrow(n) == 1 && n$value_type == "mean") {
     if (wide_bounds) {
@@ -640,7 +664,14 @@ flora_value_rows <- function(
     })
 }
 
-# Rows for a count ("4-5"). `unit` is "{count}" unless set. A commonness word
+# Units of the traits in config/traits.yml, read on first use
+delayedAssign(
+  ".flora_units",
+  map(yaml::read_yaml("config/traits.yml")$traits$elements, "units")
+)
+
+# Rows for a count ("4-5"). `unit` is the trait's own unit unless set:
+# "{count}", or "{count}/{count}" for seeds per fruit. A commonness word
 # of `cq_text` (default the clause) before its first digit and outside
 # parentheses qualifies the rows: "generally single-flowered, occasionally
 # 2-flowered" gives two keys, not a duplicate (Turner_2014). A later word
@@ -652,7 +683,7 @@ flora_count_rows <- function(
   value_txt,
   em = NA_character_,
   notes = NA_character_,
-  unit = "{count}",
+  unit = .flora_units[[trait]] %||% "{count}",
   cq_text = raw
 ) {
   r <- flora_parse_range(paste(value_txt, "mm"))
@@ -664,7 +695,19 @@ flora_count_rows <- function(
     "\\d.*$"
   )
   q <- str_match(lead, flora_qual_re)[, 2]
-  flora_num_rows(r) |>
+  n <- flora_num_rows(r)
+  # "fascicles to 8-flowered" (Palaquium majas, Chai_2002): the caller's
+  # `value_txt` is the bare number
+  if (
+    identical(n$value_type, "mean") &&
+      str_detect(
+        cq_text,
+        paste0("(?<![\\d)] )\\bto (c\\. )?", n$value, "(?![\\d.])")
+      )
+  ) {
+    n$value_type <- "maximum"
+  }
+  n |>
     mutate(cq = if_else(is.na(cq) & !is.na(q), q, cq)) |>
     pmap_dfr(\(value, value_type, cq, unit_) {
       flora_row(trait, value, value, value_type, unit, cq, em, notes, raw)
@@ -697,13 +740,27 @@ flora_dim_rows <- function(
       paste0(lead, d$parts[-1])
     )
   }
-  map_dfr(seq_along(d$parts), \(k) {
+  rows <- map_dfr(seq_along(d$parts), \(k) {
     if (is.na(traits_k[k])) {
       return(NULL)
     }
+    part <- paste(str_squish(d$parts[k]), d$unit)
+    if (is.null(flora_parse_range(part))) {
+      # one dimension printed backwards stays, unmapped, beside the other
+      return(flora_row(
+        NA_character_,
+        NA_character_,
+        notes = paste0(
+          "UNMAPPED: ",
+          str_remove(traits_k[k], "_(length|width|height|diameter)$"),
+          " | size | range printed with minimum above maximum"
+        ),
+        raw = part
+      ))
+    }
     out <- flora_value_rows(
       traits_k[k],
-      paste(str_squish(d$parts[k]), d$unit),
+      part,
       em,
       paste0(
         "Dimension ",
@@ -722,6 +779,7 @@ flora_dim_rows <- function(
     }
     out
   })
+  if (nrow(rows) && all(is.na(rows$trait))) NULL else rows
 }
 
 # Level of one matched source term (as written by flora_score_cat()). All

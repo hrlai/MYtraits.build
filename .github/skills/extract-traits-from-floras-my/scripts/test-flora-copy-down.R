@@ -285,6 +285,104 @@ stopifnot(
   )) ==
     0
 )
+# "without tendrils or thorns" denies both; "with or without" is a choice
+stopifnot(
+  !.flora_names_alt("without tendrils or thorns", "without thorns"),
+  !.flora_names_alt("without or with aerial roots", "nothing")
+)
+# inflorescence_type: position and kind are tested and copied apart
+infl <- \(value, raw) {
+  tibble(
+    block = "G",
+    rank = "genus",
+    value_type = "mode",
+    cq = NA_character_,
+    trait = "inflorescence_type",
+    trait_value = value,
+    trait_value_clean = value,
+    trait_value_raw = raw,
+    piece_text = raw,
+    entity_measured = NA_character_,
+    pdf_page = 1,
+    printed_page = 1
+  )
+}
+own_infl <- tibble(
+  block = "s1",
+  trait = c("inflorescence_type", NA),
+  trait_value = c("terminal", NA),
+  trait_value_clean = c("terminal", NA),
+  trait_value_raw = c("terminal", "leaves 4 cm"),
+  entity_measured = NA_character_,
+  notes = NA_character_
+)
+i1 <- flora_copy_down(
+  infl("axillary raceme", "axillary racemes"),
+  own_infl,
+  mem
+)
+stopifnot(
+  # s1 states another position: only the kind is copied, to every species
+  all(i1$trait == "inflorescence_type"),
+  all(i1$trait_value_clean == "raceme"),
+  setequal(i1$block, mem$block)
+)
+i2 <- flora_copy_down(
+  infl("axillary raceme", "axillary racemes"),
+  own_infl[0, ],
+  mem
+)
+i3 <- flora_copy_down(
+  infl("solitary axillary raceme", "solitary or in axillary racemes"),
+  own_infl[0, ],
+  mem
+)
+# "cauliflorous" has no level, but it is another position
+i4 <- flora_copy_down(
+  infl("axillary raceme", "axillary racemes"),
+  mutate(own_infl[2, ], trait_value_raw = "inflorescences cauliflorous"),
+  mem
+)
+# the "elsewhere" clause has no entity label, the genus statement has one
+i5 <- flora_copy_down(
+  mutate(infl("axillary", "axillary"), entity_measured = "inflorescence"),
+  mutate(own_infl[2, ], trait_value_raw = "inflorescences cauliflorous"),
+  mem
+)
+# "on branches" of another character does not count
+i8 <- flora_copy_down(
+  infl("axillary", "axillary"),
+  mutate(own_infl[2, ], trait_value_raw = "epiphytic on branches"),
+  mem
+)
+# three kinds are alternatives; a conditional position is no statement
+i6 <- flora_copy_down(
+  bind_rows(
+    infl("axillary", "inflorescences axillary"),
+    infl("panicle", "paniculate"),
+    infl("raceme", "racemose")
+  ),
+  own_infl[0, ],
+  mem
+)
+i7 <- flora_copy_down(
+  infl("axillary", "singly if axillary"),
+  own_infl[0, ],
+  mem
+)
+stopifnot(
+  nrow(i5) == 0,
+  nrow(i8) == nrow(mem),
+  all(i6$trait_value_clean == "axillary"),
+  nrow(i6) == nrow(mem),
+  nrow(i7) == 0
+)
+stopifnot(
+  "axillary" %in% unlist(str_split(i2$trait_value_clean, " ")),
+  "raceme" %in% unlist(str_split(i2$trait_value_clean, " ")),
+  nrow(i3) == 0,
+  all(i4$trait_value_clean == "raceme")
+)
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_parse.R")
 fc <- tibble(
   taxon_name = c("A", "A", "B"),

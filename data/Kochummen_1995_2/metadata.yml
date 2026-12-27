@@ -933,13 +933,7 @@ substitutions:
     find: 'petals_free'
     replace: 'free'
   - trait_name: flower_petal_fusion
-    find: 'united_at_base'
-    replace: 'connate'
-  - trait_name: flower_petal_fusion
-    find: 'united_half-way'
-    replace: 'connate'
-  - trait_name: flower_petal_fusion
-    find: 'united_to_more_than_half'
+    find: 'united'
     replace: 'connate'
   - trait_name: flower_petal_shape
     find: 'elliptic oblong'
@@ -1040,9 +1034,6 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'axillary terminal thyrsoid paniculate racemose cymose'
     replace: 'axillary terminal panicle raceme cyme'
-  - trait_name: inflorescence_type
-    find: 'cymose'
-    replace: 'cyme'
   - trait_name: inflorescence_type
     find: 'cymose axillary'
     replace: 'cyme axillary'

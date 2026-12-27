@@ -1081,11 +1081,11 @@ substitutions:
     find: 'trees shrubs lianas'
     replace: 'tree shrub climber_woody'
   - trait_name: plant_physical_defence_structures
-    find: 'spines'
-    replace: 'spine'
-  - trait_name: plant_physical_defence_structures
     find: 'unarmed'
     replace: 'absent'
+  - trait_name: plant_physical_defence_structures
+    find: 'thorns spines'
+    replace: 'thorn spine'
   - trait_name: seed_colour
     find: 'brown'
     replace: 'red_brown'

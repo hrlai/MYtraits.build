@@ -92,7 +92,12 @@ flora_trait_data_cols <- c(
 .flora_names_alt <- function(raw, value) {
   words <- str_split_1(str_to_lower(coalesce(value, "")), "\\s+")
   pairs <- str_match_all(
-    str_to_lower(raw),
+    # "without tendrils or thorns" denies both; it offers no choice
+    # (Anacolosa and Strombosia, Phoon_2012 pp. 301, 320)
+    str_remove_all(
+      str_to_lower(raw),
+      "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+"
+    ),
     "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?:[a-z]+ly\\s+)?([[:alnum:]-]+)"
   )[[1]]
   pairs <- pairs[!str_detect(pairs[, 2], "ly$"), , drop = FALSE]
@@ -108,6 +113,44 @@ flora_trait_data_cols <- c(
   }
   any(xor(scored(pairs[, 2]), scored(pairs[, 3])))
 }
+
+# `inflorescence_type` holds two characters: the position (axillary, terminal)
+# and the kind (raceme, cyme, solitary, ...). "Axillary racemes" (Anacolosa,
+# Phoon_2012) states one of each, not two alternatives. flora_copy_down() tests
+# and copies them apart, under two temporary trait names.
+.flora_infl_split <- function(d) {
+  part <- function(name, drop_re) {
+    d |>
+      mutate(.row = row_number()) |>
+      filter(trait %in% "inflorescence_type") |>
+      mutate(
+        trait = paste0("inflorescence_type@", name),
+        # a blank value states no level for either part
+        .blank = trait_value_clean %in% c("", NA),
+        across(
+          c(trait_value, trait_value_clean),
+          \(x) str_squish(str_remove_all(x, drop_re))
+        )
+      ) |>
+      filter(.blank | trait_value_clean != "")
+  }
+  d |>
+    mutate(.row = row_number()) |>
+    filter(trait %notin% "inflorescence_type") |>
+    bind_rows(
+      part("position", "(?<!\\S)(?!\\S*(axil|terminal))\\S+"),
+      part("kind", "\\S*(axil|terminal)\\S*")
+    ) |>
+    arrange(.row) |>
+    select(-any_of(c(".row", ".blank")))
+}
+# A position with no level contradicts a copied one, so the taxon counts as
+# scoring another position.
+.flora_infl_elsewhere_re <- paste0(
+  "(?i)(cauli|rami)flor|(supra|extra|infra)-?axillary|leaf-opposed|",
+  "pseudo-?terminal|\\b(on|from) (the )?(trunk|bole|branches|leafless|",
+  "old(er)? (branch|twig|wood|stem))|\\b(below|behind) the leaves\\b"
+)
 
 # Copy an unqualified categorical value from a family / genus / group
 # description to member taxa that are silent on the trait. Rules (user rules,
@@ -137,16 +180,35 @@ flora_trait_data_cols <- c(
 #                    trait from a piece holding a comma list that ends in
 #                    "or" are alternatives ("spirally arranged, distichous
 #                    (...) or crowded", Soepadmo_2000); none is copied.
-#                    shortcut: two characters scored to one trait also
-#                    count ("Inflorescences axillary, cymose, ... or
-#                    capitate": position and kind; Streblus, Kochummen_2000,
-#                    axillary not copied); split such traits by chunk if
-#                    the lost copies matter.
+#                    The position and the kind of `inflorescence_type` are
+#                    tested apart (.flora_infl_split()): "Inflorescences
+#                    axillary, cymose, ... or capitate" (Streblus,
+#                    Kochummen_2000) copies axillary only.
 # Rows barred by either still state the trait for the rank rule above.
 # Returns the copied rows plus attr(, "rejected"): higher-rank rows that failed
 # the agreement test (reason "agreement") or name an alternative term
 # (reason "alternative"), to be read in the QA step.
 flora_copy_down <- function(higher_rows, own_rows, members) {
+  if ("inflorescence_type" %in% higher_rows$trait) {
+    higher_rows <- .flora_infl_split(higher_rows)
+    # the clause has no level, so often no entity label: it counts for each.
+    # Not "epiphytic on branches" (Nepenthes sanguinea, Cheek_2012)
+    elsewhere <- own_rows |>
+      filter(
+        str_detect(trait_value_raw, .flora_infl_elsewhere_re),
+        str_detect(
+          paste(trait, notes, trait_value_raw),
+          "(?i)flor|flower|fruct|fruit|sycon|syncarp"
+        )
+      ) |>
+      distinct(block) |>
+      expand_grid(entity_measured = unique(higher_rows$entity_measured)) |>
+      mutate(
+        trait = "inflorescence_type@position",
+        trait_value_clean = "(elsewhere)"
+      )
+    own_rows <- bind_rows(.flora_infl_split(own_rows), elsewhere)
+  }
   if ("single_term" %notin% names(higher_rows)) {
     higher_rows$single_term <- FALSE
   }
@@ -164,6 +226,11 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     summarise(
       .one_level = n_distinct(coalesce(trait_value_clean, "")) == 1 &
         n_distinct(coalesce(cq, "")) > 1,
+      # Two positions or two kinds of inflorescence are alternatives, with or
+      # without "or" ("paniculate, racemose, or spike-like", Cynometra,
+      # Hou_2000)
+      .two_infl = str_detect(first(trait), "@") &
+        n_distinct(setdiff(trait_value_clean, c("", NA))) > 1,
       .by = c(block, trait, entity_measured)
     )
   higher_rows <- higher_rows |>
@@ -207,7 +274,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     pull(n_rows) |>
     (\(n) !is.na(n))()
   higher <- higher_rows |>
-    mutate(.in_list = in_list) |>
+    mutate(.in_list = in_list | coalesce(.two_infl, FALSE)) |>
     filter(
       !coalesce(piece_qualified, FALSE),
       rank %in% c("family", "genus", "infrageneric_group"),
@@ -230,7 +297,14 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     higher$trait_value,
     .flora_names_alt
   ) |
-    higher$.in_list
+    higher$.in_list |
+    # "solitary or in axillary racemes": axillary goes with the racemes only;
+    # "singly if axillary, doubly if terminal" (Shorea, Ashton_2004)
+    (higher$trait == "inflorescence_type@position" &
+      str_detect(
+        higher$trait_value_raw,
+        "(?i)\\b(or|if)\\b.*\\b(axil|terminal)"
+      ))
   higher$.in_list <- NULL
   alt_rejected <- higher[alt, ] |>
     transmute(
@@ -355,6 +429,8 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
         "description"
       )
     )
+  copied$trait <- str_remove(copied$trait, "@.*$")
+  rejected$trait <- str_remove(rejected$trait, "@.*$")
   attr(copied, "rejected") <- rejected
   copied
 }

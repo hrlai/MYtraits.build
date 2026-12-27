@@ -1,8 +1,8 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Baeckea frutescens,species,accepted,19,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Decaspermum parviflorum,species,accepted,31,
-Decaspermum vitis-idaea,species,accepted,35,
-Eugenia reinwardtiana,species,accepted,32,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Decaspermum parviflorum,species,accepted,33,
+Decaspermum vitis-idaea,species,accepted,36,
+Eugenia reinwardtiana,species,accepted,33,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Leptospermum javanicum,species,accepted,40,
 Leptospermum recurvum,species,accepted,29,
 Melaleuca cajuputi,species,accepted,0,Described through its one subspecies in Borneo (subsp. cumingiana); no species-rank rows.
@@ -19,7 +19,7 @@ Syzygium aegiceroides,species,not confirmed in Sabah and Sarawak,0,Name recorded
 Syzygium ampullarium,species,accepted,36,
 Syzygium anthicoides,species,accepted,24,
 Syzygium anthicum,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium antisepticum,species,accepted,39,
+Syzygium antisepticum,species,accepted,40,
 Syzygium apiarii,species,accepted,23,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium aqueum,species,accepted,29,"Only known in cultivation in Sabah and Sarawak: scored, rows noted, no regional scope. Cultivated, not native: 'Native to S Asia but widely cultivated'; 'A popular orchard tree' (pp. 124, 170)."
 Syzygium arcanum,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
@@ -57,7 +57,7 @@ Syzygium christmannii,species,accepted,29,
 Syzygium claviflorum,species,accepted,31,
 Syzygium claviflorum subsp. claviflorum,subspecies,accepted,31,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium claviflorum subsp. tavaiense,subspecies,accepted,31,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium cleistocalyx,species,accepted,26,
+Syzygium cleistocalyx,species,accepted,27,
 Syzygium confertum,species,accepted,34,
 Syzygium conglobatum,species,accepted,27,
 Syzygium conicum,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
@@ -104,7 +104,7 @@ Syzygium imperiale,species,accepted,27,
 Syzygium incarnatum,species,accepted,38,
 Syzygium inophyllum,species,accepted,35,
 Syzygium jaherii,species,accepted,21,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium jambos,species,accepted,35,
+Syzygium jambos,species,accepted,36,
 Syzygium kalahiense,species,accepted,32,
 Syzygium karimatense,species,not confirmed in Sabah and Sarawak,0,Name recorded from Borneo by Merrill & Perry (1939) but not confirmed from Sabah and Sarawak (pp. 306--308); not scored.
 Syzygium khoonmengianum,species,accepted,18,Description says 'Flowers unknown': no values for those organs copied down.
@@ -131,7 +131,7 @@ Syzygium malaccense,species,accepted,39,"Only known in cultivation in Sabah and 
 Syzygium medium,species,accepted,27,
 Syzygium monticolum,species,accepted,32,
 Syzygium moultonii,species,accepted,30,Description says 'Fruits unknown': no values for those organs copied down.
-Syzygium muelleri,species,accepted,37,
+Syzygium muelleri,species,accepted,38,
 Syzygium multibracteolatum,species,accepted,32,
 Syzygium myrtifolium,species,accepted,26,
 Syzygium myrtilloides,species,accepted,27,
@@ -149,7 +149,7 @@ Syzygium oblanceolatum subsp. kihamense,subspecies,accepted,31,Infraspecific tax
 Syzygium oblanceolatum subsp. kinabaluense,subspecies,accepted,31,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Syzygium oblatum,species,accepted,34,
 Syzygium odoardoi,species,accepted,20,
-Syzygium oligomyrum,species,accepted,31,
+Syzygium oligomyrum,species,accepted,32,
 Syzygium ovale,species,rejected name,0,Name rejected for loss of its type (p. 308); not scored.
 Syzygium pachyphyllum,species,accepted,36,
 Syzygium pachysepalum,species,accepted,33,
@@ -190,7 +190,7 @@ Syzygium roseomarginatum,species,accepted,34,
 Syzygium rostratum,species,accepted,29,
 Syzygium rosulentum,species,accepted,31,
 Syzygium rugosum,species,accepted,32,
-Syzygium samarangense,species,accepted,34,"Only known in cultivation in Sabah and Sarawak: scored, rows noted, no regional scope. Cultivated, not native: 'In Borneo, widely cultivated in orchards and home gardens' (pp. 124, 282)."
+Syzygium samarangense,species,accepted,35,"Only known in cultivation in Sabah and Sarawak: scored, rows noted, no regional scope. Cultivated, not native: 'In Borneo, widely cultivated in orchards and home gardens' (pp. 124, 282)."
 Syzygium scortechinii,species,accepted,26,
 Syzygium selukaifolium,species,accepted,36,
 Syzygium silamense,species,accepted,23,Description says 'Flowers unknown': no values for those organs copied down.
@@ -233,23 +233,23 @@ Syzygium villamilii,species,accepted,27,
 Syzygium villiferum,species,accepted,26,
 Syzygium viridifolium,species,accepted,34,
 Syzygium zeylanicum,species,accepted,31,
-Tristaniopsis anomala,species,accepted,40,
-Tristaniopsis beccarii,species,accepted,45,
-Tristaniopsis bilocularis,species,accepted,48,
-Tristaniopsis elliptica,species,accepted,43,
-Tristaniopsis kinabaluensis,species,accepted,33,
+Tristaniopsis anomala,species,accepted,41,
+Tristaniopsis beccarii,species,accepted,46,
+Tristaniopsis bilocularis,species,accepted,49,
+Tristaniopsis elliptica,species,accepted,44,
+Tristaniopsis kinabaluensis,species,accepted,34,
 Tristaniopsis kinabaluensis subsp. kinabaluensis,subspecies,accepted,33,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis kinabaluensis subsp. silamensis,subspecies,accepted,33,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis merguensis,species,accepted,42,
+Tristaniopsis merguensis,species,accepted,43,
 Tristaniopsis merguensis subsp. merguensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis merguensis subsp. tavaiensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis microcarpa,species,accepted,41,
 Tristaniopsis microcarpa subsp. corymbosa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis microcarpa subsp. microcarpa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis obovata,species,accepted,47,
-Tristaniopsis pentandra,species,accepted,41,
-Tristaniopsis rubiginosa,species,accepted,33,
-Tristaniopsis whiteana,species,accepted,44,
+Tristaniopsis obovata,species,accepted,48,
+Tristaniopsis pentandra,species,accepted,42,
+Tristaniopsis rubiginosa,species,accepted,34,
+Tristaniopsis whiteana,species,accepted,45,
 Tristaniopsis whiteana subsp. monostemon,subspecies,accepted,44,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
 Tristaniopsis whiteana subsp. whiteana,subspecies,accepted,48,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
 Uromyrtus sarawakensis,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.

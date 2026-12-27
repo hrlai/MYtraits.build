@@ -48,17 +48,11 @@ dict$flower_petal_shape <- c(
   "oblong" = "oblong",
   "orbicular" = "orbicular"
 )
-dict$leaf_margin <- c("almost entire" = "", dict$leaf_margin)
 dict$leaf_arrangement <- c(dict$leaf_arrangement, "\\btufted\\b" = "clustered")
 dict$seed_shape <- c(dict$seed_shape, "globular" = "globoid")
 dict$seed_surface_texture <- c(
   dict$seed_surface_texture,
-  "\\bgrooved\\b|\\bfissured\\b" = "grooved",
-  "\\bribbed\\b" = "ribbed"
-)
-dict$flower_anther_dehiscence <- c(
-  "longitudinal suture" = "longitudinal_slit",
-  dict$flower_anther_dehiscence
+  "\\bgrooved\\b|\\bfissured\\b" = "grooved"
 )
 
 fixes <- read_csv(
@@ -74,8 +68,6 @@ prep <- function(x) {
     str_replace_all("(?<=\\d)\\s?-\\s?(?=\\d)", "–") |>
     str_replace_all("(?<=\\d)–\\s?\\)\\s?", "–)") |>
     str_replace_all("(?<=[\\d)])\\s?[x×]\\s?(?=[\\d(]|c\\.)", " × ") |>
-    # "3–15-/seeded" split at a line end
-    str_replace_all("(?<=\\d)- (?=(seeded|lobed)\\b)", "-") |>
     flora_norm()
 }
 

@@ -40,21 +40,6 @@ dict$flower_ovary_position <- c(
   "\\bsemi-inferior\\b" = "half_inferior",
   dict$flower_ovary_position
 )
-dict$stem_shape <- c(
-  dict$stem_shape,
-  "\\b(terete|rounded)\\b" = "terete",
-  "\\b(angled|rectangular)\\b" = "angular"
-)
-dict$flower_perianth_symmetry <- c(
-  dict$flower_perianth_symmetry,
-  "\\bregular\\b" = "actinomorphic_general"
-)
-# Petal-only wording is petal fusion (maintainer, 2026-12-26, #290); the shared
-# dictionary still sends "petals free" to the perianth trait.
-dict$flower_petal_fusion <- c(
-  "^petals free" = "free",
-  "united (at base|half-way|to more than half)" = "connate"
-)
 dict$flower_petal_shape <- c(
   "\\boblong\\b" = "oblong",
   "\\bobovate\\b" = "obovate",
@@ -68,14 +53,6 @@ dict$flower_anther_orientation <- c(
   dict$flower_anther_orientation,
   "\\blateral\\b" = "latrorse"
 )
-dict$flower_anther_dehiscence <- c(
-  dict$flower_anther_dehiscence,
-  "transversely dehiscent" = "transverse_slit"
-)
-dict$fruit_dehiscence <- c(
-  dict$fruit_dehiscence,
-  "\\bsplitting\\b" = "dehiscent"
-)
 
 fixes <- read_csv(
   file.path(raw_dir, "source_fixes.csv"),
@@ -87,8 +64,6 @@ fixes <- read_csv(
 prep <- function(x) {
   x |>
     str_replace_all("(?<=\\d)\\s?-\\s?(?=\\d)", "–") |>
-    # "2-" at a line end: "2- celled" (not "4- or 5-merous")
-    str_replace_all("(?<=\\d)- (?=(celled|lobed|angled|merous)\\b)", "-") |>
     str_replace_all("(?<=\\d)–\\s(?=\\d)", "–") |>
     str_replace_all("\\(\\s?[-–]\\s?(?=\\d)", "(–") |>
     str_replace_all("(?<=\\d)\\s?[-–]\\s?\\)\\s?", "–)") |>
@@ -386,17 +361,14 @@ score_chunk <- function(cl) {
       core <- str_remove(lx, "^leaves ")
       if (!dried) {
         if (!str_detect(core, "gland-dots|pustul")) {
-          # "opposite-decussate sometimes with dark spots": the word governs
-          # the spots
-          ax <- str_remove(lx, " sometimes with .*$")
           # "decussate, occasionally subopposite or alternate" (Kokoona)
           main_state <- str_detect(lp, "^leaves decussate, occasionally")
           add(mut(
-            cat_rows("leaf_arrangement", ax),
+            cat_rows("leaf_arrangement", lx),
             cq = if (main_state) "usually" else cq,
             trait_value_raw = x
           ))
-          add(mut(cat_rows("leaf_phyllotaxis", ax), trait_value_raw = x))
+          add(mut(cat_rows("leaf_phyllotaxis", lx), trait_value_raw = x))
         }
         if (core == "simple") {
           add(row("leaf_compoundness", "simple", raw = x))
@@ -427,10 +399,7 @@ score_chunk <- function(cl) {
     },
     base = if (!dried) add(cat_rows("leaf_base_shape", lx)),
     margin = if (!dried) {
-      # "almost entire", like "nearly entire", is not scored
-      if (!str_detect(lx, "almost entire")) {
-        add(cat_rows("leaf_margin", lx))
-      }
+      add(cat_rows("leaf_margin", lx))
       add(cat_rows("leaf_margin_posture", lx))
     },
     apex = if (!dried) add(cat_rows("leaf_apex_shape", lx)),
@@ -528,10 +497,7 @@ score_chunk <- function(cl) {
     petals = {
       # "petals free or united" (Microtropis) varies
       if (!str_detect(lx, "\\bor\\b|staminal|corolla")) {
-        add(cat_rows(
-          "flower_petal_fusion",
-          if (lx == "free") "petals free" else lx
-        ))
+        add(cat_rows("flower_petal_fusion", lx))
       }
       m <- str_match(cnt_norm(lx), paste0("^petals (usually )?(", cnt, ")$"))
       if (!is.na(m[1, 1])) {
@@ -827,40 +793,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 })
 
-# A size range printed with min > max (Lophopetalum beccarianum seeds "1.5–1.2
-# cm" wide) is a source error: that size goes unmapped (question 6).
-rev_range <- function(x) {
-  m <- str_match(x, "(\\d+(?:\\.\\d+)?)\\s?[–-]+\\s?(\\d+(?:\\.\\d+)?)")
-  !is.na(m[, 1]) & as.numeric(m[, 2]) > as.numeric(m[, 3])
-}
 own <- own |>
-  mutate(
-    rev = !is.na(trait) &
-      unit %in% c("mm", "cm", "m") &
-      rev_range(trait_value_raw),
-    notes = if_else(
-      rev,
-      flora_unmapped_note(
-        str_replace(coalesce(trait, "none"), "_(length|width)$", ""),
-        "size",
-        "range printed with minimum above maximum (Kochummen_1995_2 question 6)"
-      ),
-      notes
-    ),
-    across(
-      c(
-        trait,
-        trait_value,
-        trait_value_clean,
-        value_type,
-        unit,
-        cq,
-        entity_measured
-      ),
-      \(v) if_else(rev, NA, v)
-    )
-  ) |>
-  select(-rev) |>
   distinct() |>
   mutate(
     notes = case_when(

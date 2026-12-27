@@ -290,7 +290,15 @@ row (step 6), and the undecided cases ("Open questions for the user").
   (Ashton_2011 question 7): twig cross-section ("round in cross-section",
   "4-angled", "narrowly 4-winged") -> `stem_shape` (terete, angular, winged,
   flattened) with `entity_measured = twigs`; the dictionary rows block
-  "hardly winged"; "4-ribbed" stays unmapped.
+  "hardly winged"; "4-ribbed" stays unmapped. Provisional (Pinard_2002
+  questions 5 and 6): leaves "tufted at ends of twigs" -> `leaf_arrangement =
+  clustered` and seeds "deeply fissured" -> `seed_surface_texture = grooved`;
+  both terms stay in that dataset's script, not in the dictionary.
+- **Petal fusion is not perianth fusion** (user, 2026-12-26, #290). "Petals
+  free" -> `flower_petal_fusion = free`; petals "united", "connate" or
+  "joined", also only at the base -> `connate`. "Sepals free" and wording for
+  the whole perianth stay with `flower_perianth_fusion_categorical`. Petals
+  joined to stamens or hypanthium are not scored here.
 - **Leaf hairs per surface** (user, 2026-11-02; Soepadmo_2000 question 6,
   Kochummen_1995, Prance_1995). "glabrous above, tomentose below" ->
   `leaf_hairs_adult_leaves = hairy`; glabrous only when both surfaces are;

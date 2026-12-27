@@ -782,7 +782,8 @@ score_chunk <- function(cl) {
         lx,
         paste0("(?<![\\d–(])(", cnt, ")-(loculed|locular|celled)\\b")
       )
-      if (!is.na(m[1, 1])) {
+      # "imperfectly 1–2-locular" (Osbornia) does not give the carpel number
+      if (!is.na(m[1, 1]) && !str_detect(lx, "imperfectly")) {
         add(count_rows(
           "flower_structural_carpels_count",
           x,
