@@ -1045,6 +1045,9 @@ substitutions:
   - trait_name: seed_surface_texture
     find: 'rugose'
     replace: 'rough'
+  - trait_name: leaf_base_shape
+    find: 'round cordate'
+    replace: 'rounded cordate'
 taxonomic_updates:
   - find: Goniothalamus parallelivenius
     replace: Goniothalamus parallelovenius
