@@ -1,0 +1,68 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+leaf,venation,13,Cornaceae,pinnately or palmately veined,143
+section,text,13,Cornaceae,"Two genera, Cornus L., c. 60 species worldwide, but not in Malesia, and Alangium c. 50 species in Africa and SE Asia, east into the Pacific. In Peninsular Malaysia, the family is represented by 11 ...",143
+stigma,shape,13,Cornaceae,"stigma capitate, conical or truncate or deeply 2-lobed",143
+filaments,indumentum,12,Alangium,"filaments straight or geniculate, free or slightly connate at base, usually more-or-less hairy inside",145
+filaments,shape,12,Cornaceae,"filaments free (short connate), filiform or broader",143
+twigs,indumentum,12,Alangium,"twigs usually hairy towards apex, hairs simple or stellate",144
+calyx,size,11,Alangium ebenaceum var. ebenaceum,"limb broadly cup-shaped or saucer-shaped, spreading, 1.5--3 mm long, at margin 3.5--5 mm wide, entire or faintly lobed",147
+corolla,size,11,Alangium ebenaceum var. ebenaceum,"corolla in bud minutely greyish hairy, (10--)12--16 mm long, base not swollen, apex frequently narrowed, acute",147
+lateral veins,count,11,Alangium ebenaceum var. ebenaceum,"veins pinnate, (8--)10--15 per side, (sub)loop-veined; tertiary venation thin, reticulate-scalariform",147
+ovary,size,11,Alangium ebenaceum var. ebenaceum,"ovary and calyx 2--5 mm long, faintly ribbed or not ribbed",147
+twigs,size,11,Alangium ebenaceum var. ebenaceum,"Twigs (blackish) brown, 3--5 mm in diameter, at apex (including leaf bud) early glabrescent from minute greyish hairs less than 0.1 mm long",147
+anthers,indumentum,10,Alangium,connective glabrous or hairy,145
+calyx,persistence,10,Alangium,with remnants of calyx and nectary at apex,145
+inflorescence,indumentum,10,Alangium ebenaceum var. ebenaceum,Inflorescences glabrous (early glabrescent from minute hairs less than 0.1 mm long),147
+petals,indumentum,10,Alangium ebenaceum var. ebenaceum,"inside minutely hairy, except narrowed apex, 12--15 mm long",147
+stamens,count,10,Cornaceae,"stamens 4 or more (many), in one whorl, alternating with petals",143
+twigs,colour,10,Alangium ebenaceum var. ebenaceum,"Twigs (blackish) brown, 3--5 mm in diameter, at apex (including leaf bud) early glabrescent from minute greyish hairs less than 0.1 mm long",147
+calyx,division,9,Cornaceae,"calyx adnate to inferior ovary, campanulate, smooth or ribbed, limb 4--10-dentate or -lobed (entire)",143
+infructescence,count,9,Alangium ebenaceum var. ebenaceum,Fruit 1 or 2 per infructescence,147
+style,indumentum,9,Alangium ebenaceum var. ebenaceum,"style appressed hairy, 6--9 mm long",147
+flower,indumentum,8,Alangium ebenaceum var. ebenaceum,Flowers (minutely) densely hairy,147
+leaf,colour,8,Alangium ebenaceum var. ebenaceum,"lamina drying (green-)brown above, usually purplish brown below",147
+fruit,shape,6,Alangium,flattened or not,145
+inflorescence,count,6,Alangium ebenaceum var. ebenaceum,"simple or of 2 main branches (peduncles) from the leaf axil, each (5--)10--20-flowered",147
+calyx,shape,5,Cornaceae,"calyx adnate to inferior ovary, campanulate, smooth or ribbed, limb 4--10-dentate or -lobed (entire)",143
+fruit,indumentum,4,Alangium griffithii,glabrescent,150
+inflorescence,shape,4,Alangium frutescens var. frutescens,"Inflorescences compound, subsessile or to 8 mm peduncled",149
+leaf bud,indumentum,4,Alangium longiflorum var. hirsutum,leaf bud hairy,154
+anthers,shape,3,Alangium,"anthers basifixed, 2-locular, linear, opening lengthwise",145
+inflorescence,description,3,Alangium,"Inflorescences axillary, essentially cymose, either a single peduncled cyme, or compound, without or with a terminal bud, with 1 or 2 short peduncles",144
+leaf,presence,3,Alangium,domatia sometimes present,144
+style,shape,3,Cornaceae,"style 1, filiform or broader",143
+bark,surface,2,Alangium kurzii,"Bark grey, smooth, lenticellate",152
+bark,texture,2,Alangium meyeri var. meyeri,"Bark whitish grey or pale brown, smooth and lenticellate or falling in small thick pieces",157
+bracteoles,size,2,Alangium frutescens var. frutescens,"bracteole subapical, minute",149
+bracts,size,2,Alangium,"bracts small, sometimes caducous or absent",144
+fruit,colour,2,Alangium oblongum,flesh white,162
+fruit,surface,2,Alangium longiflorum var. hirsutum,not or faintly ribbed,156
+fruit,texture,2,Cornaceae,"endocarp (stone) smooth or ribbed, locules 1 or 2 (or 4) with 1 or 2 seed(s) per locule",143
+leaf,division,2,Alangium,rarely more-or-less lobed,144
+leaf,indumentum,2,Alangium meyeri var. meyeri,early glabrescent from minute hairs,157
+nectary,description,2,Cornaceae,"nectary pulvinate, around base of style",143
+ovary,count,2,Cornaceae,"ovary inferior, locules 1 or 2(or 4)",143
+petals,arrangement,2,Cornaceae,"petals free, alternate with calyx lobes, valvate",143
+petiole,shape,2,Alangium,petiole often at both ends joint-like drying (sect. Marlea),144
+seed,description,2,Cornaceae,"Seeds oblong, endosperm carnose, cotyledons leaf-like, radicle terete",143
+stamens,size,2,Alangium,"stamens equal in number to petals or 2--4 times as many as petals, (shorter or) nearly as long as petals, in one whorl",145
+style,size,2,Alangium,"style single, usually nearly as long as petals",145
+bark,size,1,Alangium griffithii,"Bark greyish, brown or blackish, thin, smooth",150
+bole,shape,1,Alangium meyeri var. meyeri,"bole straight, sometimes with buttresses",157
+bole,size,1,Alangium ridleyi,bole sometimes with plank buttresses to 1 m high and stilt-roots,164
+bracts,persistence,1,Alangium kurzii,"bracts to 4 mm long, caducous",152
+flower,size,1,Cornaceae,"Flowers small (Cornus), bisexual (rarely dioecious)",143
+inflorescence,arrangement,1,Cornaceae,Inflorescences terminal or lateral,143
+leaf,arrangement,1,Alangium kurzii,crown spreading with drooping young leaves,152
+leaf,shape,1,Alangium rotundifolium,"base asymmetric, rounded or (sub)cordate or half-cuneate",167
+pedicel,shape,1,Alangium,pedicel articulate at apex,144
+pedicel,size,1,Alangium griffithii,pedicel short (flowers subsessile),150
+petals,count,1,Alangium,"4--10, linear, valvate, becoming recurved",145
+petals,texture,1,Alangium ridleyi,"petals cream-coloured, 5 or 6, finely hairy, more-or-less fleshy [carnose], c. 15 mm long (minutely hairy or) glabrous inside",166
+petiole,indumentum,1,Alangium griffithii,"petiole, pubescent, 0.6--1.2 cm long",150
+plant,indumentum,1,Cornaceae,hairs simple (branched) or 2-armed (Cornus),143
+plant,size,1,Alangium pallens,Tree 12--15 (elsewhere to 35) m tall,164
+seed,count,1,Cornaceae,"endocarp (stone) smooth or ribbed, locules 1 or 2 (or 4) with 1 or 2 seed(s) per locule",143
+seed,shape,1,Cornaceae,"Seeds oblong, endosperm carnose, cotyledons leaf-like, radicle terete",143
+twigs,shape,1,Alangium pallens,"appearing glabrous (hairs minute), sometimes more-or-less angular",164
+twigs,surface,1,Alangium frutescens var. frutescens,"Twigs 2--4 mm in diameter, often scattered lenticellate, glabrescent from hairs 0.1--0.2 mm long",148
