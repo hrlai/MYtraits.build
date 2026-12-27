@@ -1187,3 +1187,9 @@ questions:
     Pistil of X. rectum 'c. 3 m long' (p. 278) must be a misprint, probably
     for 3 mm. The petals are c. 8 mm long. It is left unscored. Confirm the
     unit.
+  question6: |
+    One species or two. The treatment accepts Xanthophyllum hildebrandii
+    (p. 258) and X. ellipticum (p. 248) as separate species. The World
+    Checklist of Vascular Plants (v16) places X. hildebrandii under
+    X. ellipticum, so the database shows both under X. ellipticum, with the
+    printed name kept in original_name. Which view should be followed?
