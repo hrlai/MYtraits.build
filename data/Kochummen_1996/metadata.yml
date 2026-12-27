@@ -744,9 +744,6 @@ substitutions:
     find: 'reddish pinkish'
     replace: 'red_brown pink'
   - trait_name: flower_colour
-    find: 'violet'
-    replace: 'blue_purple'
-  - trait_name: flower_colour
     find: 'white'
     replace: 'white_cream'
   - trait_name: flower_colour
@@ -845,9 +842,6 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'paniculate racemose terminal axillary'
     replace: 'panicle raceme terminal axillary'
-  - trait_name: inflorescence_type
-    find: 'terminal racemose panicle'
-    replace: 'terminal raceme panicle'
   - trait_name: inflorescence_type
     find: 'terminal subterminal raceme'
     replace: 'terminal raceme'
@@ -998,6 +992,12 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttress'
     replace: 'buttressed'
+  - trait_name: flower_colour
+    find: 'violet lilac'
+    replace: 'blue_purple'
+  - trait_name: inflorescence_type
+    find: 'terminal racemose_panicle'
+    replace: 'terminal panicle'
 taxonomic_updates:
   - find: Pleiogynium timorense
     replace: Pleiogynium timoriense
