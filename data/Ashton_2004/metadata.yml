@@ -1067,6 +1067,9 @@ substitutions:
   - trait_name: flower_colour_detailed
     find: 'crimson red'
     replace: 'red'
+  - trait_name: flower_colour
+    find: 'lilac'
+    replace: 'blue_purple'
 taxonomic_updates:
   - find: Dipterocarpus caudiferus
     replace: Dipterocarpus caudifer
