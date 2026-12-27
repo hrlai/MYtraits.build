@@ -3460,7 +3460,7 @@ Ficus fulva,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Dioecious 
 Ficus fulva,species,species,,,Sabah and Sarawak,,,sex_type,x,Dioecious small tree,dioecious,dioecious,mode,,"Description, p.276",102,276,,
 Ficus fulva,species,species,,,Sabah and Sarawak,,,stem_hairs,x,stiff-hairy,hairy,hairy,mode,,"Description, p.276",102,276,,
 Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,maximum,m,"Description, p.276",102,276,,
-Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_diameter_breast_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,mean,cm,"Description, p.276",102,276,,
+Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_diameter_breast_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,maximum,cm,"Description, p.276",102,276,,
 Ficus fulva,species,species,,,,,,,,inner bark yellowish,,,mode,,"Description, p.276",102,276,UNMAPPED: inner bark | colour,
 Ficus fulva,species,species,,,,,,,,Twigs 0.3--0.8 cm thick,,,mode,,"Description, p.276",102,276,UNMAPPED: twigs | size,
 Ficus fulva,species,species,,,,,,,,Stipules lanceolate,,,mode,,"Description, p.276",102,276,UNMAPPED: stipules | description | no stipule trait,

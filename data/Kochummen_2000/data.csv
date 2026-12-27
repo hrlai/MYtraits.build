@@ -1332,7 +1332,7 @@ Ficus fulva,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Dioecious 
 Ficus fulva,species,species,,,Sabah and Sarawak,,,sex_type,x,Dioecious small tree,dioecious,dioecious,mode,,"Description, p.276",102,276,,Kochummen_2000,dioecious,inferred_from_species
 Ficus fulva,species,species,,,Sabah and Sarawak,,,stem_hairs,x,stiff-hairy,hairy,hairy,mode,,"Description, p.276",102,276,,Kochummen_2000,hairy,inferred_from_species
 Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,maximum,m,"Description, p.276",102,276,,Kochummen_2000,20,inferred_from_species
-Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_diameter_breast_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,mean,cm,"Description, p.276",102,276,,Kochummen_2000,20,inferred_from_species
+Ficus fulva,species,species,,rarely,Sabah and Sarawak,,,plant_diameter_breast_height,x,rarely up to 20 m tall and 20 cm diameter,20,20,maximum,cm,"Description, p.276",102,276,,Kochummen_2000,20,inferred_from_species
 Ficus fulva,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex shortly acute,acute,acute,mode,,"Description, p.277",103,277,,Kochummen_2000,acute,inferred_from_species
 Ficus fulva,species,species,,,Sabah and Sarawak,,,leaf_arrangement,x,Leaves spirally arranged,spiral,spiral,mode,,"Description, p.277",103,277,,Kochummen_2000,spiral,inferred_from_species
 Ficus fulva,species,species,,usually,Sabah and Sarawak,,,leaf_base_shape,x,usually cuneate,cuneate,cuneate,mode,,"Description, p.277",103,277,,Kochummen_2000,cuneate,inferred_from_species
