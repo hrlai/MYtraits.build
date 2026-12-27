@@ -1,0 +1,36 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Axinandra alata,holotype,FI,,Beccari,PB 3651,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.137",Type of the accepted name.
+Axinandra alata,isotype,K,,Beccari,PB 3651,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.137",Type of the accepted name.
+Axinandra alata,isotype,P,,Beccari,PB 3651,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.137",Type of the accepted name.
+Axinandra beccariana,holotype,FI,,Beccari,PB 3458,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138",Type of the accepted name.
+Axinandra beccariana,isotype,K,,Beccari,PB 3458,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138",Type of the accepted name.
+Axinandra beccariana,isotype,P,,Beccari,PB 3458,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138",Type of the accepted name.
+Axinandra coriacea,lectotype,FI,,Beccari,PB 2622,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138","Lectotype chosen by van Beusekom-Osinga & van Beusekom, 1975."
+Axinandra coriacea,isolectotype,K,,Beccari,PB 2622,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138","Lectotype chosen by van Beusekom-Osinga & van Beusekom, 1975."
+Axinandra coriacea,isolectotype,P,,Beccari,PB 2622,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.138","Lectotype chosen by van Beusekom-Osinga & van Beusekom, 1975."
+Axinandra coriacea,figure specimen,,,S.,39235,,,,,"Figure caption, p.139",Fig. 1 A-B; series code.
+Axinandra coriacea,figure specimen,,,S.,37302,,,,,"Figure caption, p.139",Fig. 1 E; series code.
+Crypteronia borneensis,holotype,SAN,,Tarmiji & Talib,SAN 90941,,"Borneo, Sabah, Beaufort",Sabah,Malaysia,"Type, p.141",Type of the accepted name.
+Crypteronia borneensis,isotype,K,,Tarmiji & Talib,SAN 90941,,"Borneo, Sabah, Beaufort",Sabah,Malaysia,"Type, p.141",Type of the accepted name.
+Crypteronia elegans,holotype,SAN,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia elegans,isotype,K,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia elegans,isotype,KEP,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia elegans,isotype,L,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia elegans,isotype,MO,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia elegans,isotype,SAR,,Paie,S. 36393,,"Borneo Sarawak, 7th Division, Kapit, Bukit Bakar",Sarawak,Malaysia,"Type, p.142",Type of the accepted name.
+Crypteronia glabriflora,holotype,SAN,,Dransfield,JD 7225,,"Brunei, Temburong, Bukit Belalong",Temburong,Brunei,"Type, p.143",Type of the accepted name.
+Crypteronia glabriflora,isotype,BRUN,,Dransfield,JD 7225,,"Brunei, Temburong, Bukit Belalong",Temburong,Brunei,"Type, p.143",Type of the accepted name.
+Crypteronia glabriflora,isotype,K,,Dransfield,JD 7225,,"Brunei, Temburong, Bukit Belalong",Temburong,Brunei,"Type, p.143",Type of the accepted name.
+Crypteronia glabriflora,isotype,KEP,,Dransfield,JD 7225,,"Brunei, Temburong, Bukit Belalong",Temburong,Brunei,"Type, p.143",Type of the accepted name.
+Crypteronia glabriflora,figure specimen,,,Dransfield,JD 7225,,,,,"Figure caption, p.144","Fig. 2 (whole figure); the type number; collector printed ""Dranfield""."
+Crypteronia griffithii,holotype,K,,Griffith,2513,,Malacca,Melaka,Malaysia,"Type, p.143",Type of the accepted name.
+Crypteronia griffithii,isotype,L,,Griffith,2513,,Malacca,Melaka,Malaysia,"Type, p.143",Type of the accepted name.
+Crypteronia macrophylla,holotype,L,,Ashton,S. 19372,,"Borneo, Sarawak, Anap, Ulu Muput Kanan, Bt. Naoung",Sarawak,Malaysia,"Type, p.145",Type of the accepted name.
+Crypteronia macrophylla,isotype,K,,Ashton,S. 19372,,"Borneo, Sarawak, Anap, Ulu Muput Kanan, Bt. Naoung",Sarawak,Malaysia,"Type, p.145",Type of the accepted name.
+Crypteronia macrophylla,isotype,SAN,,Ashton,S. 19372,,"Borneo, Sarawak, Anap, Ulu Muput Kanan, Bt. Naoung",Sarawak,Malaysia,"Type, p.145",Type of the accepted name.
+Crypteronia macrophylla,isotype,SAR,,Ashton,S. 19372,,"Borneo, Sarawak, Anap, Ulu Muput Kanan, Bt. Naoung",Sarawak,Malaysia,"Type, p.145",Type of the accepted name.
+Crypteronia paniculata var. paniculata,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.146",Type of the species name Crypteronia paniculata.
+Dactylocladus stenostachys,lectotype,K,,Haviland,2916,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.147","Lectotype chosen by van Beusekom-Osinga & van Beusekom, 1975."
+Dactylocladus stenostachys,isolectotype,L,,Haviland,2916,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.147","Lectotype chosen by van Beusekom-Osinga & van Beusekom, 1975."
+Dactylocladus stenostachys,figure specimen,,,SAN,50096,,,,,"Figure caption, p.148",Fig. 3 A-B; caption read from the page image; series code.
+Dactylocladus stenostachys,figure specimen,,,SAN,73145,,,,,"Figure caption, p.148",Fig. 3 C; caption read from the page image; series code.

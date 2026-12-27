@@ -1,0 +1,15 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Crypteroniaceae,family,accepted,25,
+Axinandra,genus,accepted,20,
+Axinandra alata,species,accepted,44,Fruits not seen; no fruit or seed value copied.
+Axinandra beccariana,species,accepted,47,Seeds not seen; no seed value copied.
+Axinandra coriacea,species,accepted,57,
+Crypteronia,genus,accepted,20,
+Crypteronia borneensis,species,accepted,60,
+Crypteronia elegans,species,accepted,56,
+Crypteronia glabriflora,species,accepted,55,
+Crypteronia griffithii,species,accepted,58,
+Crypteronia macrophylla,species,accepted,57,
+Crypteronia paniculata var. paniculata,variety,accepted,61,The only variety in Sabah and Sarawak; it carries the description.
+Dactylocladus,genus,accepted,20,
+Dactylocladus stenostachys,species,accepted,64,
