@@ -924,7 +924,12 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttress'
     replace: 'buttressed'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Ziziphus angustifolius
+    replace: Ziziphus angustifolia
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
