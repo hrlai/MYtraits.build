@@ -948,32 +948,6 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 })
 
-# Horsfieldia sterilis fruits "2.2--1.8 cm long" (printed 392): a range
-# printed high to low, intended reading unknown (question 8); kept unmapped
-typo <- own$block %in%
-  "Horsfieldia sterilis" &
-  own$trait %in% "fruit_length" &
-  str_detect(coalesce(own$trait_value_raw, ""), "2\\.2.1\\.8 cm")
-if (any(typo)) {
-  own <- bind_rows(
-    own[!typo, ],
-    own[typo, ][1, ] |>
-      mutate(
-        trait = NA_character_,
-        trait_value = NA_character_,
-        trait_value_clean = NA_character_,
-        value_type = NA_character_,
-        unit = NA_character_,
-        cq = NA_character_,
-        notes = flora_unmapped_note(
-          "fruits",
-          "size",
-          "source typo: range printed high to low (DeWilde_2000 question 8)"
-        )
-      )
-  )
-}
-
 # ---- later sections ----------------------------------------------------------------
 
 # A taxon annotated in a key has one unlabelled paragraph after its
