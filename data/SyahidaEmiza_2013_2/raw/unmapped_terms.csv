@@ -1,0 +1,56 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+bracts,description,7,Opiliaceae,bracts narrowly ovate or scale-like,325
+section,text,7,Opiliaceae,"Eleven genera with about 33 species, widespread in the tropics and subtropics, of which four (Cansjera, Champereia, Lepionurus and Melientha), each with one species, occur in Peninsular Malaysia.",325
+disc,description,6,Opiliaceae,disc gland usually present,325
+leaf,venation,6,Opiliaceae,pinnately veined or trinerved or triplinerved at base,325
+seed,description,6,Opiliaceae,"endosperm oily; embryo terete, radicle opposite to the basal hilum, very short, cotyledons 3--4, linear, much longer than radicle",325
+stigma,description,6,Opiliaceae,"style short or absent, stigma entire or shallowly lobed",325
+fruit stalk,size,5,Cansjera,shortly pedicelled or sessile,326
+lateral veins,count,5,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes strigose; lateral veins 3--7 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",327
+ovary,shape,5,Cansjera,"ovary ovoid to cylindrical, style short, as long as or hardly exceeding the perianth tube, stigma capitate, 4-lobed",326
+anthers,shape,4,Cansjera rheedei,"anthers broadly ovoid, dorsifixed",327
+inflorescence,arrangement,4,Opiliaceae,"Inflorescences axillary or cauliflorous, paniculate (Champereia and Melientha), racemose (Lepionurus) or spicate (Cansjera)",325
+inflorescence,indumentum,4,Cansjera,"rachis strigose; bracts small, persistent",326
+leaf,surface,4,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes strigose; lateral veins 3--7 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",327
+leaf,texture,4,Opiliaceae,"lamina often finely tubercled by cystoliths when dry, extremely variable in shape and size",325
+filaments,shape,3,Cansjera,"stamens 4, shorter or as long as the perianth tube, filaments filiform",326
+flower,arrangement,3,Champereia manillana,"Flowers bisexual and female, usually arranged singly or sometimes in clusters of 2--4",330
+genus,count,3,Champereia,A genus with one species,329
+perianth lobes,arrangement,3,Cansjera,"into a campanulate or urceolate tube, lobes small, reflexed",326
+stamens,arrangement,3,Opiliaceae,stamens as many as and opposite perianth lobes,325
+twigs,indumentum,3,Cansjera,Twigs pubescent when young,326
+fruit,description,2,Opiliaceae,"pericarp thin, mesocarp fleshy, endocarp woody or crustaceous",325
+inflorescence,description,2,Lepionurus sylvestris,"Inflorescences axillary, raceme-like, (3--)12--14 cm long, glabrous",334
+inner bark,colour,2,Champereia manillana,inner bark whitish to creamy,329
+pedicel,description,2,Champereia manillana,"Bisexual flowers distinctly pedicelled, pedicels 2--5 mm long, thickened towards apex, dark brown, sparsely covered with glandular hairs",330
+perianth,size,2,Opiliaceae,"perianth minute, uniseriate, 4--5-lobed",325
+petiole,description,2,Champereia manillana,petioled or leaves subsessile,329
+stamens,size,2,Cansjera,"stamens 4, shorter or as long as the perianth tube, filaments filiform",326
+staminodes,size,2,Champereia manillana,"staminodes minute, c. 0.2 mm long",330
+style,description,2,Opiliaceae,"style short or absent, stigma entire or shallowly lobed",325
+tepals,description,2,Champereia manillana,"oblong-lanceolate, reflexed, 1--2 mm long, apex acute",330
+anthers,count,1,Opiliaceae,"anthers 2-loculed, longitudinally dehiscent",325
+bole,shape,1,Champereia manillana,Bole crooked,329
+branches,arrangement,1,Melientha suavis,"crown narrow and spreading, branches drooping",335
+filaments,description,1,Melientha suavis,"filaments very short, attached to the base of the tepals",335
+flower bud,colour,1,Lepionurus sylvestris,"bud green, breaking off easily",334
+fruit,arrangement,1,Lepionurus sylvestris,Fruits single or in clusters of 2--3,334
+fruit,count,1,Cansjera,Fruits 1 or 3 per infructescence,326
+hypanthium,shape,1,Lepionurus sylvestris,"perianth positioned on the cupular hypanthium, united at base",334
+infructescence,size,1,Champereia manillana,Infructescences 3--10 cm long,330
+leaf,description,1,Champereia manillana,"margin entire, wavy when young",330
+leaf,shape,1,Opiliaceae,"lamina often finely tubercled by cystoliths when dry, extremely variable in shape and size",325
+midrib,indumentum,1,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes strigose; lateral veins 3--7 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",327
+ovary,arrangement,1,Champereia manillana,"ovary greenish, c. 0.5 mm long, conical, half immersed in the disc",330
+ovary,count,1,Opiliaceae,"1-loculed, 1-ovuled",325
+pedicel,indumentum,1,Lepionurus sylvestris,"pedicels 1--2 mm long, glabrous",334
+perianth,count,1,Opiliaceae,"perianth minute, uniseriate, 4--5-lobed",325
+perianth tube,size,1,Lepionurus sylvestris,"tube c. 0.5 mm long, deeply lobed above",334
+petiole,indumentum,1,Cansjera rheedei,"petioles 2--5 mm long, c. 1 mm thick, minutely strigose",327
+petiole,shape,1,Lepionurus sylvestris,"petioles terete, 3--5 mm long, 1--2 mm diameter, wrinkled when dry",334
+pistillode,description,1,Melientha suavis,"disc lobes fleshy, as big as the thick rudimentary ovary, ovary irregularly angular, c. 0.5 mm long",335
+sapwood,colour,1,Melientha suavis,inner bark whitish to yellowish. Sapwood yellowish,335
+seed,size,1,Opiliaceae,"Seeds one per fruit, large",325
+style,persistence,1,Cansjera rheedei,"style c. 1 mm long, persistent",327
+tepals,indumentum,1,Melientha suavis,"tepals greenish, oblong, 1.5--2 mm long, slightly strigose, margin entire, apex acute, free, reflexed",335
+twigs,colour,1,Champereia manillana,"Twigs pale yellow, smooth, wrinkled when dry, glabrous",329
