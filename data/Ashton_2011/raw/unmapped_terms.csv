@@ -47,8 +47,8 @@ petiole,colour,30,Syzygium anthicum,drying brown,167
 bracts,persistence,29,Myrtaceae,bracts and bracteoles caducous,87
 seeds,description,29,Baeckea,more or less angular,94
 bark,description,27,Seorsus,becoming scaly,120
+calyx lobes,count,26,Rhodamnia,calyx lobes 4--5,112
 petals,description,26,Myrtaceae,petals generally present,87
-calyx lobes,count,25,Syzygium,generally falling at or shortly after anthesis (Figure 13),123
 leaf venation,venation,25,Myrtaceae,venation mostly pinnate,87
 leaf base,description,21,Syzygium,base and apex various,123
 pseudostalk,description,21,Eugenia reinwardtiana,pseudostalk obscure,102
@@ -57,7 +57,7 @@ hypanthium,size,18,Decaspermum parviflorum,c. 2 mm across,97
 leaves,texture,18,Syzygium,more or less leathery,123
 stamens,count,18,Baeckea,stamens 5--10 or many,94
 calyx lobes,size,17,Leptospermum recurvum,c. 1.5--2 mm across,105
-twigs,count,17,Syzygium,rarely 2- ribbed in cross-section,123
+twigs,count,17,Syzygium,rarely 2-ribbed in cross-section,123
 calyx lobes,persistence,15,Rhodamnia,usually persistent,112
 filaments,description,15,Myrtaceae,filaments slender or columnar,87
 inner bark,description,15,Tristaniopsis,inner bark thin,309
@@ -70,7 +70,6 @@ stigma,description,13,Myrtaceae,stigma small,88
 twigs,indumentum,13,Decaspermum,hairy or sometimes glabrous,96
 habit,size,12,Syzygium creaghii,sometimes exceeding 60 cm diameter,197
 bracts,size,11,Eugenia reinwardtiana,to 2 x 1 mm,102
-flowers,count,11,Decaspermum,solitary and axillary or in terminal or subterminal racemes or in 3-flowered dichasia,96
 leaf lateral veins,size,11,Syzygium antisepticum,spaced 3--5 mm apart,168
 leaves,venation,11,Decaspermum,pinnately veined with an intramarginal vein,96
 plant,description,11,Decaspermum parviflorum,persisting on twigs to bark formation,97
@@ -78,14 +77,15 @@ young fruit,size,11,Syzygium bakoense,c. 12 mm long,173
 flower bud,count,10,Osbornia octodonta,with 8,112
 flowers,size,10,Seorsus taxifolius,on c. 1 mm peduncles,122
 fruits,colour,10,Syzygium adenophyllum,drying pale milky mauve or honey-brown,166
-ovary,count,10,Myrtaceae,each locule with 1–many anatropous or campylotropous ovules,87
 petiole,texture,10,Syzygium bujangii,blackish or partially corky cream,182
 sapwood,colour,10,Tristaniopsis,Sapwood waxy yellow,309
+flowers,count,9,Decaspermum,solitary and axillary or in terminal or subterminal racemes or in 3-flowered dichasia,96
 leaf blade,venation,9,Eugenia,pinnately veined,100
 leaves,indumentum,9,Leptospermum recurvum,glossy and glabrous above,105
 pseudostalk,size,9,Syzygium acuminatissimum,pseudostalk c. 3 mm long,165
 bark,colour,8,Syzygium,Bark smooth and usually with a green scrape,123
 inflorescences,size,8,Syzygium anthicum,congested terminal or axillary panicle to 1 cm long,167
+ovary,count,8,Myrtaceae,each locule with 1–many anatropous or campylotropous ovules,87
 pedicels,size,8,Syzygium filiforme,pedicel c. 5--7 mm long,207
 peduncle,description,8,Uromyrtus,peduncles recurved,323
 seeds,count,8,Baeckea,Seeds 1--3 or many per locule,94
