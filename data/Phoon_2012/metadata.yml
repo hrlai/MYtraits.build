@@ -1203,4 +1203,6 @@ questions:
     Petal shape, petal fusion, style shape, filament fusion and number of
     stamen whorls are traits added to traits.yml in December 2026 and used
     here as in Pinard_2002 (issue #290). Petals or filaments joined only at
-    the base are scored as connate. Confirm the mappings.
+    the base are scored as connate. Confirm the mappings. Petal fusion is
+    already decided (maintainer, 2026-12-26, issue #290): petal-only wording
+    goes to flower_petal_fusion. The other four are open.
