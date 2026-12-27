@@ -1,0 +1,43 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Chionanthus,genus,accepted,,16
+Chionanthus balgooyiana,species,accepted,,48
+Chionanthus callophylloides,species,accepted,Flowers unknown: no flower value copied down.,32
+Chionanthus callophyllus,species,accepted,,53
+Chionanthus cordulatus,species,accepted,,56
+Chionanthus crispus,species,accepted,,43
+Chionanthus curvicarpus,species,accepted,,57
+Chionanthus evenius,species,accepted,,54
+Chionanthus globosus,species,accepted,,52
+Chionanthus havilandii,species,accepted,,58
+Chionanthus kinabaluensis,species,accepted,Inflorescences and flowers unknown: none of their values copied down.,27
+Chionanthus leopoldi,species,accepted,,55
+Chionanthus longipetalus,species,accepted,"Described only in the key to Chionanthus species, in full: scored like the numbered species (user, 2026-12-27).",44
+Chionanthus lucens,species,accepted,,53
+Chionanthus macrobotrys,species,accepted,"Described only in the key to Chionanthus species, in full: scored like the numbered species (user, 2026-12-27).",32
+Chionanthus macrocarpus,species,accepted,,52
+Chionanthus pachyphyllus,species,accepted,,56
+Chionanthus palustris,species,accepted,,47
+Chionanthus plurifloroides,species,accepted,,55
+Chionanthus pluriflorus,species,accepted,,61
+Chionanthus polycephalus,species,accepted,,48
+Chionanthus polygamus,species,accepted,,58
+Chionanthus porcatus,species,accepted,,55
+Chionanthus pubicalyx,species,accepted,,56
+Chionanthus ramiflorus,species,accepted,,62
+Chionanthus rugosus,species,accepted,Inflorescences and flowers unknown: none of their values copied down.,22
+Chionanthus sabahensis,species,accepted,Corolla and stamens not known: none of their values copied down.,47
+Chionanthus sp. 1,species,incompletely known,Described but not scored; its description is kept as unmapped rows.,0
+Chionanthus sp. 2,species,incompletely known,Described but not scored; its description is kept as unmapped rows.,0
+Chionanthus sp. 3,species,incompletely known,Described but not scored; its description is kept as unmapped rows.,0
+Chionanthus spicatus,species,accepted,,54
+Ligustrum,genus,accepted,,18
+Ligustrum glomeratum,species,accepted,,52
+Olea,genus,accepted,,22
+Olea borneensis,species,accepted,,57
+Olea brachiata,species,accepted,,49
+Olea rubrovenia,species,accepted,,62
+Oleaceae,family,accepted,,24
+Schrebera,genus,accepted,,27
+Schrebera kusnotoi,species,accepted,,61
+Jasminum,genus,key annotation,"Climbing genus described only in the key to genera (p. 130); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
+Myxopyrum,genus,key annotation,"Climbing genus described only in the key to genera (p. 130); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",2

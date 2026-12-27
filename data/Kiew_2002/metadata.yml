@@ -1,0 +1,1318 @@
+source:
+  dataset:
+    key: Kiew_2002
+    bibtype: InBook
+    year: 2002
+    author: R. Kiew
+    title: Oleaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 4
+    editor: E. Soepadmo and L. G. Saw and R. C. K. Chung
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 129--168
+    isbn: 983-2181-27-5
+    doi: 10.26525/TFSS4004
+contributors:
+  data_collectors:
+    - last_name: Kiew
+      given_name: Ruth
+      ORCID: .na
+      affiliation: Singapore Botanic Gardens, Singapore
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2002'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Oleaceae of Sabah and Sarawak (4 genera
+    and 32 species with a description; habit of 2 genera described only in
+    a key), extracted from the family treatment in the Tree Flora of Sabah
+    and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/TFSS/Oleaceae.pdf, PDF pages 8--47,
+    printed 129--168) is born-digital. Rows come from its text layer
+    (flora_read_pdf_lines()); the text-layer checks flagged no damaged
+    page inside the treatment and no page image was checked.
+    raw/segment_source.R segments the text and drops the keys and figure
+    pages; raw/build_trait_data.R splits each family, genus and species
+    description into sentences, ';' pieces and ',' clauses, assigns each
+    clause to an organ and scores configured traits. Every unscored clause
+    stays in raw/trait_data.csv as an unmapped row, as do the later
+    paragraphs (Distribution, Ecology, Uses, Notes, vernacular names; one
+    row per sentence). Unqualified single-level family and genus values
+    are copied to member species silent on the trait when every member
+    that states the trait agrees (trait_scoring_method
+    inferred_from_family or inferred_from_genus); numbers are not copied,
+    and organs stated as unknown ('Flowers unknown', 'Seeds unknown')
+    block copying. Dried and young states and immature fruits are not
+    scored, except the thickness of dried fruit walls (question 6). The
+    habit of taxa described only in a key is scored by hand
+    (raw/manual_rows.csv).
+  original_file: |
+    Oleaceae.pdf (Kiew 2002, Tree Flora of Sabah and Sarawak vol. 4, pp.
+    129--168)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R)
+    with the columns added by flora_make_data(). Taxon names are as
+    printed. Scored are the family, the 4 genera with a description
+    (Chionanthus, Ligustrum, Olea, Schrebera) and 32 species: 30 with a
+    heading and Chionanthus longipetalus and C. macrobotrys, native
+    species described in full only in the key to species (pp. 132, 134).
+    With 3 incompletely known species (question 7), 10 species of Jasminum
+    and 2 of Myxopyrum this makes the 47 species the family description
+    counts. Jasminum and Myxopyrum are described only in the key to genera
+    (p. 130): habit only, at genus rank. Species description values have
+    population region Sabah and Sarawak (TFSS guide); copied values have
+    none. Source repairs are in raw/source_fixes.csv. Of 3,370 rows in
+    raw/trait_data.csv, 1,728 are mapped (1,424 from the taxa's own text
+    and the hand-scored rows; 304 copied from family or genus) and 1,642
+    are unmapped: 1,477 description clauses and key annotations, and 165
+    rows of the later paragraphs. Question 8 lists the most frequent
+    unmapped characters (summary in raw/unmapped_terms.csv). Type and
+    figure specimens are in raw/Kiew_2002_vouchers.csv; Chionanthus
+    ramiflorus is typified by an illustration and has none.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour from the Bark sentence; compound colours score
+      every word; inner bark, sapwood and heartwood not scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface from the Bark sentence ('smooth', 'flaky',
+      'fissured' as furrowed); 'lenticellate' has no level.
+  - var_in: bark_thickness
+    unit_in: unit
+    trait_name: bark_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bark thickness as printed (Chionanthus plurifloroides only).
+  - var_in: bud_length
+    unit_in: unit
+    trait_name: bud_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud length as printed (Olea brachiata, male flowers);
+      entity_measured male flower bud.
+  - var_in: bud_width
+    unit_in: unit
+    trait_name: bud_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Diameter of the flower bud; entity_measured flower bud or male
+      flower bud.
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Winged seeds of Schrebera ('winged apically and laterally', 'papery
+      wing').
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'dorsifixed' in the family description.
+  - var_in: flower_anther_colour
+    unit_in: .na
+    trait_name: flower_anther_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther colour where stated apart from the corolla.
+  - var_in: flower_anther_connective_extension
+    unit_in: .na
+    trait_name: flower_anther_connective_extension
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'connective apiculate' as present_general, 'without apiculum' and
+      'not apiculate' as absent; 'sometimes apiculate' not scored
+      (question 4).
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'dehiscing longitudinally' in the family description.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length, or the first dimension of 'L x W'; entity_measured
+      gives the sex of the flower where the text does.
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract length, or the first dimension of 'L x W' (question 1).
+  - var_in: flower_bract_width
+    unit_in: unit
+    trait_name: flower_bract_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract width, second dimension of 'L x W'.
+  - var_in: flower_bracteole_length
+    unit_in: unit
+    trait_name: flower_bracteole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bracteole length as printed (Chionanthus plurifloroides only).
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Colour of the flower or corolla; every colour named is scored;
+      colour of the inside of the corolla or of tinges not scored.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Colour of the flower or corolla in detail; only colours with their
+      own level.
+  - var_in: flower_corolla_lobe_length
+    unit_in: unit
+    trait_name: flower_corolla_lobe_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the corolla lobes; entity_measured corolla lobe.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen number ('stamens 2', Olea).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length as printed; stamens stated as sessile or subsessile
+      not scored.
+  - var_in: flower_length
+    unit_in: unit
+    trait_name: flower_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower length where printed, else the length of the whole corolla
+      (entity_measured corolla, with the sex of the flower where stated).
+  - var_in: flower_ovary_length
+    unit_in: unit
+    trait_name: flower_ovary_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary length, or the first dimension of 'L x W'.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'ovary superior' in the family description.
+  - var_in: flower_ovary_width
+    unit_in: unit
+    trait_name: flower_ovary_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary diameter or second dimension of 'L x W'.
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules per locule ('ovules 2 per locule'); one locule per carpel;
+      the rare numbers in the family description not scored.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of corolla lobes ('corolla 4-lobed', 'lobes 7').
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'radially symmetrical' in the family description.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width of the corolla lobes, second dimension of 'L x W' (Schrebera
+      kusnotoi); entity_measured corolla lobe.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers 'fragrant' or 'sweetly scented'; the copied genus value has
+      rank_scored_from genus.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the calyx lobes (Schrebera kusnotoi); entity_measured
+      calyx lobe. The length of the whole calyx is not scored (question
+      8).
+  - var_in: flower_shape
+    unit_in: .na
+    trait_name: flower_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'corolla salverform' (Schrebera).
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary locules counted as carpels ('2-loculed').
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'bisexual' or 'unisexual' flowers; species with both male and
+      bisexual flowers described score both.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length as printed.
+  - var_in: flower_style_shape
+    unit_in: .na
+    trait_name: flower_style_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'style long and filiform' (Schrebera).
+  - var_in: flower_tube_length
+    unit_in: unit
+    trait_name: flower_tube_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the corolla tube; entity_measured corolla tube.
+  - var_in: flowers_per_inflorescence
+    unit_in: unit
+    trait_name: flowers_per_inflorescence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flowers per inflorescence where stated for the whole of it
+      (Chionanthus leopoldi); flowers per branch or cluster and pairs of
+      flowers not scored.
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit or pericarp colour; colours of dried and of immature fruits
+      not scored (question 5).
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit or pericarp 'fleshy', 'leathery' or 'woody'; texture of dried
+      fruits, mesocarp and endocarp not scored.
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Capsule of Schrebera 'splitting into 2 concave parts'.
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits stated as fleshy.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length, first dimension of 'L x W'; immature fruits not
+      scored.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape with a level; 'pear-shaped' as obovoid, 'rotund' as
+      globoid; immature fruits, fruit apex and fruit base not scored.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit or pericarp surface ('smooth', 'longitudinally ridged' as
+      ribbed, 'pimply' and 'warts' as bumpy); immature and dried fruits
+      not scored.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'drupaceous' as drupe and 'capsules' in the genus descriptions.
+  - var_in: fruit_wall_thickness
+    unit_in: unit
+    trait_name: fruit_wall_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pericarp thickness, also when measured on the dried fruit (question
+      6), or mesocarp thickness (entity_measured mesocarp); endocarp not
+      scored.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width, second dimension of 'L x W', or the diameter of a
+      globose fruit; immature fruits not scored.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length in flower; infructescences and single branches
+      not scored.
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Peduncle length in flower.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Kind ('paniculate', 'racemose', 'cymes') and position ('axillary',
+      'terminal') of the inflorescence; 'racemose panicle' as panicle;
+      extra-axillary, ramiflorous and fascicled not scored.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf or leaflet apex from the apex clause; cuspidate and caudate
+      have no level; the acumen is not measured.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'clustered at end of twigs'.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf or leaflet base from the base clause; 'unequal' as oblique;
+      tapering and decurrent have no level.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'simple' or 'imparipinnate' in the family and genus descriptions.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf or leaflet texture; 'subcoriaceous' as coriaceous.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves stated as glabrous or pubescent; hairs of the midrib alone
+      and sunken scales not scored.
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'marginal vein 2--3 mm from margin' as present, 'marginal vein
+      absent' as absent; 'marginal vein obscure' not scored (question 3).
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'imparipinnate', and 'trifoliate or pinnate' in the family
+      description.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade length, first dimension of 'L x W'.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf or leaflet margin ('entire', 'serrate').
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin 'recurved', scored as revolute; 'not recurved' has no
+      level.
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'evergreen' in the family description.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'opposite, rarely alternate' in the family description; not copied,
+      because it is qualified.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf blade or leaflet shape; compound shapes score both parts;
+      'rotund' as orbicular.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Stipules absent' in the family description.
+  - var_in: leaf_surface_reflectivity
+    unit_in: .na
+    trait_name: leaf_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Upper leaf surface 'glossy' or 'dull'; the look of dried leaves not
+      scored; entity_measured upper surface.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade width, second dimension of 'L x W'.
+  - var_in: leaflet_count
+    unit_in: unit
+    trait_name: leaflet_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      '3--7-foliolate' (Schrebera), or pairs of leaflets ('2--3-jugate',
+      S. kusnotoi) with unit pairs and entity_measured lateral leaflets.
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaflet blade length, first dimension of 'L x W' (Schrebera
+      kusnotoi).
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaflet blade width, second dimension of 'L x W' (Schrebera
+      kusnotoi).
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pedicel length in flower; the stalk of the fruit not scored.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length.
+  - var_in: plant_climbing_mechanism
+    unit_in: .na
+    trait_name: plant_climbing_mechanism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Twining climbers' in the key to genera (Myxopyrum;
+      raw/manual_rows.csv).
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter in the habit sentence.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Growth form in the habit sentence; for Jasminum, Myxopyrum and
+      Chionanthus macrobotrys from the key (raw/manual_rows.csv).
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height in the habit sentence; height at first flowering not
+      scored.
+  - var_in: root_system_type
+    unit_in: .na
+    trait_name: root_system_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'stilt roots' at the base of the bole.
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length without the wing (Schrebera kusnotoi).
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed number in the family and genus descriptions, or
+      '1(--3)-seeded'.
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Species or genera with 'polygamous' flowers.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Base of the bole 'buttressed' or 'fluted'.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twigs stated as glabrous or pubescent; hairs near the tip or on
+      young twigs only not scored.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twig cross-section ('round in cross-section' as terete,
+      'quadrangular' as angular); entity_measured twigs; flattened nodes
+      not scored.
+substitutions:
+  - trait_name: bark_colour
+    find: 'greenish'
+    replace: 'green'
+  - trait_name: bark_colour
+    find: 'greyish'
+    replace: 'grey'
+  - trait_name: bark_colour
+    find: 'greyish green dark_brown'
+    replace: 'grey green brown_dark'
+  - trait_name: bark_colour
+    find: 'light_brown'
+    replace: 'brown_light'
+  - trait_name: bark_colour
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: bark_colour
+    find: 'whitish grey'
+    replace: 'white grey'
+  - trait_name: bark_colour
+    find: 'whitish grey brown'
+    replace: 'white grey brown'
+  - trait_name: bark_colour
+    find: 'yellowish grey dark_brown'
+    replace: 'yellow grey brown_dark'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'flakes'
+    replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'flaking'
+    replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'rough fissured'
+    replace: 'rough furrowed'
+  - trait_name: bark_texture
+    find: 'smooth flakes'
+    replace: 'smooth flaky'
+  - trait_name: dispersal_appendage
+    find: 'wing'
+    replace: 'wings'
+  - trait_name: dispersal_appendage
+    find: 'winged'
+    replace: 'wings'
+  - trait_name: flower_anther_connective_extension
+    find: 'apiculate'
+    replace: 'present_general'
+  - trait_name: flower_anther_connective_extension
+    find: 'not apiculate'
+    replace: 'absent'
+  - trait_name: flower_anther_dehiscence
+    find: 'dehiscing_longitudinally'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'creamy white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'creamy white green yellow'
+    replace: 'white_cream green yellow_orange'
+  - trait_name: flower_colour
+    find: 'creamy white yellow green'
+    replace: 'white_cream yellow_orange green'
+  - trait_name: flower_colour
+    find: 'green white'
+    replace: 'green white_cream'
+  - trait_name: flower_colour
+    find: 'green yellow'
+    replace: 'green yellow_orange'
+  - trait_name: flower_colour
+    find: 'green yellow white'
+    replace: 'green yellow_orange white_cream'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white purple'
+    replace: 'white_cream blue_purple'
+  - trait_name: flower_colour
+    find: 'white yellow'
+    replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'white yellow green'
+    replace: 'white_cream yellow_orange green'
+  - trait_name: flower_colour
+    find: 'whitish yellow green'
+    replace: 'white_cream yellow_orange green'
+  - trait_name: flower_colour
+    find: 'yellow'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow green'
+    replace: 'yellow_orange green'
+  - trait_name: flower_colour
+    find: 'yellow green creamy white'
+    replace: 'yellow_orange green white_cream'
+  - trait_name: flower_colour
+    find: 'yellow green white'
+    replace: 'yellow_orange green white_cream'
+  - trait_name: flower_colour
+    find: 'yellow white'
+    replace: 'yellow_orange white_cream'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white green yellow'
+    replace: 'cream white green yellow'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white yellow green'
+    replace: 'cream white yellow green'
+  - trait_name: flower_colour_detailed
+    find: 'whitish yellow green'
+    replace: 'white yellow green'
+  - trait_name: flower_colour_detailed
+    find: 'yellow green creamy white'
+    replace: 'yellow green cream white'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_scent_production
+    find: 'fragrance'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'fragrant'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'scented'
+    replace: 'scent_produced'
+  - trait_name: flower_structural_sex_type
+    find: 'bisexual male'
+    replace: 'bisexual unisexual'
+  - trait_name: flower_structural_sex_type
+    find: 'male bisexual'
+    replace: 'unisexual bisexual'
+  - trait_name: flower_structural_sex_type
+    find: 'unisexual male'
+    replace: 'unisexual'
+  - trait_name: fruit_colour
+    find: 'bluish green'
+    replace: 'blue green'
+  - trait_name: fruit_colour
+    find: 'cream-coloured'
+    replace: 'cream'
+  - trait_name: fruit_colour
+    find: 'purplish red bluish black'
+    replace: 'purple red blue black'
+  - trait_name: fruit_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: fruit_dehiscence
+    find: 'splitting_into'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'ellipsoid globose'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'laterally_compressed ellipsoid obovoid'
+    replace: 'flattened ellipsoid obovoid'
+  - trait_name: fruit_shape
+    find: 'ovoid rotund'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'pear-shaped'
+    replace: 'obovoid'
+  - trait_name: fruit_surface_texture
+    find: 'longitudinal_ridges'
+    replace: 'ribbed'
+  - trait_name: fruit_surface_texture
+    find: 'pimply'
+    replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ridged'
+    replace: 'ribbed'
+  - trait_name: fruit_surface_texture
+    find: 'ridged rough'
+    replace: 'ribbed rough'
+  - trait_name: fruit_surface_texture
+    find: 'ridged smooth'
+    replace: 'ribbed smooth'
+  - trait_name: fruit_surface_texture
+    find: 'rough with_brown_warts'
+    replace: 'rough bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'smooth ridged pimply'
+    replace: 'smooth ribbed bumpy'
+  - trait_name: fruit_type
+    find: 'drupaceous'
+    replace: 'drupe'
+  - trait_name: inflorescence_type
+    find: 'axillary paniculate'
+    replace: 'axillary panicle'
+  - trait_name: inflorescence_type
+    find: 'axillary racemose'
+    replace: 'axillary raceme'
+  - trait_name: inflorescence_type
+    find: 'axillary racemose panicle'
+    replace: 'axillary raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'axillary racemose racemose_panicle'
+    replace: 'axillary raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'axillary racemose_panicle'
+    replace: 'axillary panicle'
+  - trait_name: inflorescence_type
+    find: 'panicle racemose spicate'
+    replace: 'panicle raceme spike'
+  - trait_name: inflorescence_type
+    find: 'paniculate'
+    replace: 'panicle'
+  - trait_name: inflorescence_type
+    find: 'paniculate axillary'
+    replace: 'panicle axillary'
+  - trait_name: inflorescence_type
+    find: 'racemose'
+    replace: 'raceme'
+  - trait_name: inflorescence_type
+    find: 'terminal axillary corymb paniculate'
+    replace: 'terminal axillary corymb panicle'
+  - trait_name: leaf_apex_shape
+    find: 'acute acumen'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'bluntly_rounded_into_an_acumen'
+    replace: 'acuminate'
+  - trait_name: leaf_base_shape
+    find: 'unequal'
+    replace: 'oblique'
+  - trait_name: leaf_compoundness
+    find: 'imparipinnate'
+    replace: 'compound'
+  - trait_name: leaf_compoundness
+    find: 'imparipinnate 7-foliolate'
+    replace: 'compound'
+  - trait_name: leaf_compoundness
+    find: 'simple trifoliate pinnate'
+    replace: 'simple compound'
+  - trait_name: leaf_constitution
+    find: 'chartaceous subcoriaceous'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_constitution
+    find: 'coriaceous subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'membranaceous'
+    replace: 'membranous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous chartaceous'
+    replace: 'coriaceous chartaceous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'pubescent glabrous'
+    replace: 'hairy glabrous'
+  - trait_name: leaf_intramarginal_vein
+    find: 'marginal vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_intramarginal_vein
+    find: 'marginal vein absent'
+    replace: 'intramarginal_vein_absent'
+  - trait_name: leaf_lamina_division
+    find: 'imparipinnate'
+    replace: 'pinnately_compound'
+  - trait_name: leaf_lamina_division
+    find: 'trifoliate pinnate'
+    replace: 'trifoliate pinnately_compound'
+  - trait_name: leaf_margin
+    find: 'serrate subserrate'
+    replace: 'toothed_serrate'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic'
+    replace: 'widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic lanceolate'
+    replace: 'widely_elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate ovate'
+    replace: 'elliptical lanceolate ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'lanceolate elliptic oblong'
+    replace: 'lanceolate elliptical oblong'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic'
+    replace: 'narrowly_elliptical'
+  - trait_name: leaf_shape
+    find: 'oblong broadly_elliptic'
+    replace: 'oblong widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'oblong lanceolate elliptic obovate'
+    replace: 'oblong lanceolate elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'rotund'
+    replace: 'orbicular'
+  - trait_name: leaf_stipule_presence
+    find: 'absent'
+    replace: 'stipule_absent'
+  - trait_name: leaf_surface_reflectivity
+    find: 'glossy'
+    replace: 'shiny'
+  - trait_name: plant_growth_form
+    find: 'scandent'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'scandent climbers'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'shrubby'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'shrubs trees'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs climbers'
+    replace: 'tree shrub climber'
+  - trait_name: root_system_type
+    find: 'stilt_root'
+    replace: 'stilt_roots'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+  - trait_name: stem_base_form
+    find: 'buttress fluted'
+    replace: 'buttressed fluted'
+  - trait_name: stem_base_form
+    find: 'fluted buttress'
+    replace: 'fluted buttressed'
+  - trait_name: stem_hairs
+    find: 'glabrous pubescent'
+    replace: 'glabrous hairy'
+  - trait_name: stem_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'subpubescent glabrous'
+    replace: 'hairy glabrous'
+  - trait_name: stem_shape
+    find: 'quadrangular'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: 'round_in_cross-section'
+    replace: 'terete'
+taxonomic_updates:
+  - find: Chionanthus balgooyiana
+    replace: Chionanthus balgooyanus
+    reason: 'Manual alignment: spelling of the same name in WCVP version 16 (Kiew, Tree Fl. Sabah & Sarawak 4, 2002; MYtraits curation, 2026-12-27)'
+    taxonomic_resolution: species
+  - find: Chionanthus leopoldi
+    replace: Chionanthus leopoldii
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1: |
+    Sizes that look misprinted. Schrebera kusnotoi (p. 168): bracts '5--5
+    x 1.5--2 mm' and fruits 'expanding to 3.3--2.7 cm long and c. 1.5 cm
+    wide'. The bract length and the fruit widths are not scored; the bract
+    width is. Scored as printed: Chionanthus sabahensis bracts 'c. 0.75 cm
+    long' (p. 157), where the scarious bracts of the other Chionanthus
+    species are 1--4 mm long, and Ligustrum glomeratum bracts 'c. 3 cm
+    long' (p. 161; mm?). Give the intended values if known.
+  question2: |
+    How far the petals are joined. The corolla is 'divided almost to base'
+    in most species of Chionanthus, 'free to base' in C. havilandii, and
+    its lobes are 'joined in pairs at base'; in Olea it is divided a third
+    to half way. None of this is scored. Should 'divided almost to base'
+    be flower_petal_fusion connate (joined only at the base, as for
+    'petals joined' elsewhere), and what should the pairs be?
+  question3: |
+    Marginal vein. The 'marginal vein 2--3 mm from margin' of Chionanthus
+    and Olea is read as an intramarginal vein, a vein running along the
+    leaf edge that joins the side veins (24 rows). Its distance from the
+    edge has no numeric trait and is unmapped; the position (close to or
+    remote from the margin) is not scored, because the source gives
+    millimetres and no term. Confirm, and say which distance would count
+    as remote.
+  question4: |
+    Anther tip. 'connective apiculate' (a small point on top of the
+    anther) is scored as flower_anther_connective_extension
+    present_general, 'not apiculate' and 'without apiculum' as absent (5
+    rows). Confirm.
+  question5: |
+    Fruit colour. The colour is often printed without saying whether the
+    fruit was ripe ('pericarp greyish green', Chionanthus cordulatus); it
+    is scored as printed (13 rows, marked in the notes), except for fruits
+    said to be immature or dried. Two species are said to stay green when
+    ripe (C. curvicarpus and C. pluriflorus). Are the other green and
+    blue-green fruits (C. cordulatus, C. globosus, C. havilandii, C.
+    macrocarpus, C. plurifloroides) also ripe?
+  question6: |
+    Thickness of dried fruit walls. 'pericarp drying c. 2 mm thick' and
+    'c. 1.5 mm thick ... when dry' are scored as fruit_wall_thickness (7
+    rows, marked in the notes), although other characters of dried fruits
+    are not scored. Keep them?
+  question7: |
+    Incompletely known species. Chionanthus sp. 1, sp. 2 and sp. 3 (pp.
+    158--159) have no name and are described but not scored (48 unmapped
+    rows), as for Gonystylus sp. 1 in Tawan_2004. Two of their specimens
+    are also cited under a named species: Wong WKM 1394 under C.
+    curvicarpus (p. 140) and sp. 2, Haviland 2167 under C. palustris (p.
+    147) and sp. 3. Have these species been identified since 2002?
+  question8: |
+    Characters with no trait. The most frequent are the length and
+    division of the whole calyx, the shape of the corolla lobes, stigma,
+    ovary and anthers, the colour of dried leaves and twigs, the length of
+    the acumen, the number and relief of the veins, the length of
+    infructescences and fruit stalks, and the presence of endosperm. They
+    are unmapped. Which of them would be worth a new trait?
+  question9: |
+    Sex of the flowers of Chionanthus porcatus. The description gives
+    bisexual flowers (p. 153) and the genus lists only C. macrobotrys and
+    C. polygamus as polygamous, but the caption of Fig. 5 (p. 154) has
+    both a 'bisexual flower bud' and an 'open male flower'. Scored as
+    bisexual, from the description. Is the species polygamous?

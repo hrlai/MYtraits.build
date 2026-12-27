@@ -145,6 +145,10 @@ Kaye_2013_config <- dataset_configure("data/Kaye_2013/metadata.yml", definitions
 Kaye_2013_raw <- dataset_process("data/Kaye_2013/data.csv", Kaye_2013_config, schema, resource_metadata, unit_conversions)
 Kaye_2013 <- dataset_update_taxonomy(Kaye_2013_raw, taxon_list)
 
+Kiew_2002_config <- dataset_configure("data/Kiew_2002/metadata.yml", definitions)
+Kiew_2002_raw <- dataset_process("data/Kiew_2002/data.csv", Kiew_2002_config, schema, resource_metadata, unit_conversions)
+Kiew_2002 <- dataset_update_taxonomy(Kiew_2002_raw, taxon_list)
+
 Kiew_2010_config <- dataset_configure("data/Kiew_2010/metadata.yml", definitions)
 Kiew_2010_raw <- dataset_process("data/Kiew_2010/data.csv", Kiew_2010_config, schema, resource_metadata, unit_conversions)
 Kiew_2010 <- dataset_update_taxonomy(Kiew_2010_raw, taxon_list)
@@ -320,6 +324,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Jones_1995,
   Jutta_2012,
   Kaye_2013,
+  Kiew_2002,
   Kiew_2010,
   Kiew_2015,
   Kochummen_1995,
