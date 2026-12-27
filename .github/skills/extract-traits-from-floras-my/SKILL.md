@@ -752,7 +752,8 @@ skill").
   organ is unknown or not seen in the region ("Male inflorescence unknown"):
   filter the copied rows by `entity_measured` (Beentje_2023 question 12).
   "Flowers unknown" (Kiew_2002 p. 137) and "Fruits and Seeds unknown" block
-  the copy-down for those organs the same way (Kiew_2010: family "1-seeded achenes" kept at family rank only).
+  the copy-down for those organs the same way (Kiew_2010:
+  family "1-seeded achenes" kept at family rank only).
 - An exception that names a species stops the copy to that species: "axillary
   cymes, rarely flowers in fascicles (E. javanicus)" (Euonymus,
   Kochummen_1995_2 p. 114) copies nothing on the inflorescence to E. javanicus.
