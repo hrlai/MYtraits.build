@@ -236,9 +236,17 @@ traits:
     replicates: .na
     methods: |
       Corolla length ('corolla c. 12 mm long'), entity_measured corolla;
-      corolla tube length ('corolla tube 3--6 mm long') with entity_measured
-      corolla tube only when the whole corolla is not measured; corollas 'in
-      bud' not scored.
+      corollas 'in bud' not scored.
+  - var_in: flower_tube_length
+    unit_in: unit
+    trait_name: flower_tube_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Corolla tube length ('corolla tube 3--6 mm long'), entity_measured
+      corolla tube (user, 2026-12-27).
   - var_in: flower_ovary_length
     unit_in: unit
     trait_name: flower_ovary_length
@@ -1316,6 +1324,24 @@ substitutions:
   - trait_name: stem_hairs
     find: 'woolly tomentose'
     replace: 'hairy'
+  - trait_name: leaf_apex_shape
+    find: 'acute obtusely_acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse rounded obtusely_acuminate'
+    replace: 'obtuse rounded acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'obtusely_acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'rounded obtusely_acuminate'
+    replace: 'rounded acuminate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate acute subrotund oblique'
+    replace: 'cuneate acute rounded oblique'
+  - trait_name: leaf_base_shape
+    find: 'cuneate subrotund'
+    replace: 'cuneate rounded'
 taxonomic_updates:
   - find: Isonandra lanceolata var. lanceolata
     replace: Isonandra lanceolata

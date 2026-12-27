@@ -25,10 +25,9 @@
 #   by entity_measured (Chai_2002 question 2). Sepal number is not merism:
 #   flower_perianth_merism counts the corolla lobes (Mabberley_2007 question 3).
 # - Corolla length -> flower_length (entity_measured = corolla), corolla tube
-#   length -> flower_length (corolla tube) only when the whole corolla is not
-#   measured, corolla lobe length -> flower_corolla_lobe_length and width ->
-#   flower_petal_width (corolla lobe; DeKok_2023 question 4, Chai_2002
-#   question 3). A corolla measured "in bud" is not scored.
+#   length -> flower_tube_length, corolla lobe length ->
+#   flower_corolla_lobe_length and width -> flower_petal_width (corolla lobe;
+#   DeKok_2023 question 4, Chai_2002 question 3). A corolla measured "in bud" is not scored.
 # - Ovary locules are counted as carpels, except in Diploknema and Sarcosperma,
 #   whose genus descriptions give central, apical or basal placentation.
 # - Fruit stalk, persistent sepals and style, seed scar, cotyledons and
@@ -684,7 +683,7 @@ score_chunk <- function(cl) {
       }
     },
     `corolla tube` = if (so == "flowers" && !str_detect(lp, "in bud")) {
-      add(size_rows(x, "flower_length", em = "corolla tube"))
+      add(size_rows(x, "flower_tube_length", em = "corolla tube"))
     },
     `corolla lobes` = if (so == "flowers" && !str_detect(lp, "in bud")) {
       if (!str_detect(lx, "^(inner|outer) lobes")) {
@@ -1173,19 +1172,11 @@ parse_description <- function(p, score = TRUE) {
     arrange(id) |>
     filter(id != first(id)) |>
     pull(id)
-  dup_tube <- if (
-    any(mapped$trait == "flower_length" & mapped$entity_measured %in% "corolla")
-  ) {
-    mapped$id[mapped$entity_measured %in% "corolla tube"]
-  } else {
-    integer()
-  }
-  drop_ids <- c(dup_size, dup_count, dup_tube)
+  drop_ids <- c(dup_size, dup_count)
   mapped <- mapped |>
     filter(
       !(id %in% dup_size & unit %in% c("mm", "cm", "m")),
-      !(id %in% dup_count & trait == "seeds_per_fruit"),
-      !(id %in% dup_tube & entity_measured %in% "corolla tube")
+      !(id %in% dup_count & trait == "seeds_per_fruit")
     ) |>
     select(-sentence, -piece)
   scored[cl$id %in% drop_ids & cl$id %notin% mapped$id] <- FALSE
