@@ -64,17 +64,17 @@ dataset:
     with the columns added by flora_make_data(). Taxon names are as
     printed. Scored are the family, the 6 genera with a description and
     their 36 species. Drapetes, Enkleia and Linostoma are described only
-    in the key to genera (pp. 435--436), and three species of Wikstroemia
-    only in the key to species (question 6): habit only, at their own
-    rank. The two varieties of Gonystylus affinis (pp. 452--453) are
-    described only in a key; following the standing rule they are not
-    scored and inherit nothing. Values from immature fruits (6 species of
-    Gonystylus) and from dried specimens are not scored. Species
-    description values have population region Sabah and Sarawak (TFSS
-    guide); copied values have none. Source repairs are in
-    raw/source_fixes.csv. Of 4,378 rows in raw/trait_data.csv, 2,156 are
-    mapped (1,702 from the taxa's own text and the hand-scored rows; 454
-    copied from family or genus) and 2,222 are unmapped: 1,949
+    in the key to genera (pp. 435--436): habit only, at genus rank. Three
+    species of Wikstroemia are described only in the key to species and
+    are scored in full (question 6). The two varieties of Gonystylus
+    affinis (pp. 452--453) are described only in a key; following the
+    standing rule they are not scored and inherit nothing. Values from
+    immature fruits (6 species of Gonystylus) and from dried specimens are
+    not scored. Species description values have population region Sabah and
+    Sarawak (TFSS guide); copied values have none. Source repairs are in
+    raw/source_fixes.csv. Of 4,559 rows in raw/trait_data.csv, 2,259 are
+    mapped (1,782 from the taxa's own text and the hand-scored rows; 477
+    copied from family or genus) and 2,300 are unmapped: 2,027
     description clauses and key annotations, and 273 sentences of the
     later paragraphs. The most frequent unmapped characters are hairs of
     single organs, petaloid appendages, vein number and relief, stigma
@@ -1090,27 +1090,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'thyrses terminal axillary'
     replace: 'panicle terminal axillary'
-  - trait_name: leaf_apex_shape
-    find: 'rotundate'
-    replace: 'rounded'
-  - trait_name: leaf_apex_shape
-    find: 'rotunded'
-    replace: 'rounded'
-  - trait_name: leaf_apex_shape
-    find: 'subrotundate apiculate'
-    replace: 'rounded apiculate'
-  - trait_name: leaf_apex_shape
-    find: 'subrotunded'
-    replace: 'rounded'
-  - trait_name: leaf_base_shape
-    find: 'cuneate rotundate'
-    replace: 'cuneate rounded'
   - trait_name: leaf_base_shape
     find: 'cuneate subcordate'
     replace: 'cuneate cordate'
-  - trait_name: leaf_base_shape
-    find: 'rotundate'
-    replace: 'rounded'
   - trait_name: leaf_base_shape
     find: 'rounded subcordate'
     replace: 'rounded cordate'
@@ -1273,6 +1255,51 @@ substitutions:
   - trait_name: stem_hairs
     find: 'tomentellous'
     replace: 'hairy'
+  - trait_name: fruit_constitution
+    find: 'fleshy membranaceous'
+    replace: 'fleshy membranous'
+  - trait_name: fruit_constitution
+    find: 'membranaceous coriaceous fibrous'
+    replace: 'membranous coriaceous fibrous'
+  - trait_name: fruit_shape
+    find: 'oblong rounded'
+    replace: 'oblong globoid'
+  - trait_name: inflorescence_type
+    find: 'umbel spicate terminal axillary'
+    replace: 'umbel spike terminal axillary'
+  - trait_name: leaf_apex_shape
+    find: 'rotund'
+    replace: 'rounded'
+  - trait_name: leaf_apex_shape
+    find: 'subrotund'
+    replace: 'rounded'
+  - trait_name: leaf_apex_shape
+    find: 'subrotund apiculate'
+    replace: 'rounded apiculate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate rotund'
+    replace: 'cuneate rounded'
+  - trait_name: leaf_base_shape
+    find: 'rotund'
+    replace: 'rounded'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous coriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'puberul'
+    replace: 'hairy'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong ovate'
+    replace: 'elliptical oblong ovate'
+  - trait_name: leaf_shape
+    find: 'obovate oblong elliptic oblanceolate'
+    replace: 'obovate oblong elliptical oblanceolate'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic lanceolate'
+    replace: 'ovate elliptical lanceolate'
+  - trait_name: stem_hairs
+    find: 'puberulous'
+    replace: 'hairy'
 taxonomic_updates:
   - find: Gonystylus borneënsis
     replace: Gonystylus borneensis
@@ -1305,7 +1332,9 @@ questions:
     same description: Gonystylus augescens seeds 'c. 2.5 x 0.8 mm' in a
     fruit 3--5 cm long (p. 454; cm?); G. macrophyllus anthers 'c. 10 x
     0.5 mm' with stamens 2--2.5 mm long (p. 464; 1.0?); G. nervosus
-    filaments 'c. 5 mm long' with stamens 1--1.5 mm long (p. 467; 0.5?).
+    filaments 'c. 5 mm long' with stamens 1--1.5 mm long (p. 467; 0.5?);
+    Wikstroemia indica ovary 'c. 1.5 cm long' with fruits c. 6 mm long
+    (p. 480; mm?).
     Scored as printed: Aquilaria malaccensis leaves '6--7 x 3--4 cm' (p.
     445), where the key to species gives 4--12 x 1.5--5 cm. Of no effect
     on the data: G. affinis anthers '0.5--1 x 5 mm' (only the length is
@@ -1329,10 +1358,8 @@ questions:
     Species described only in a key. The key to Wikstroemia species (pp.
     479--480) gives full descriptions of W. brachyantha, W.
     androsaemifolia and W. indica, which have no numbered heading.
-    Following the standing rule for key annotations, only their habit is
-    scored; the rest of each description is one unmapped row. These three
-    annotations are as detailed as the numbered species. Should they be
-    scored in full?
+    Answered (maintainer, 2026-12-27): scored in full, like the
+    numbered species.
   question7: |
     One specimen under two species. SAN 21729 is cited as a specimen of
     Gonystylus affinis var. affinis (p. 453) and as the holotype of G.

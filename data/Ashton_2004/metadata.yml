@@ -1055,6 +1055,18 @@ substitutions:
   - trait_name: stem_hairs
     find: 'tomentose'
     replace: 'hairy'
+  - trait_name: flower_colour
+    find: 'crimson'
+    replace: 'red_brown'
+  - trait_name: flower_colour
+    find: 'crimson red'
+    replace: 'red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'crimson'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'crimson red'
+    replace: 'red'
 taxonomic_updates:
   - find: Dipterocarpus caudiferus
     replace: Dipterocarpus caudifer

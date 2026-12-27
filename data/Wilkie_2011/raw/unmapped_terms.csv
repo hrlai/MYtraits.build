@@ -16,8 +16,8 @@ flowers surface,indumentum,34,Heritiera albiflora,outer surface with dense stell
 leaf surface,indumentum,34,Firmiana,lower surface glabrous or with stellate hairs,337
 petiole,description,34,Sterculiaceae,petioles often long and with pulvinus,331
 styles,description,34,Sterculiaceae,styles simple or divided into lobes,331
-leaf base,description,31,Leptonychia,symmetric,359
 androgynophore,size,30,Firmiana malayana,exserted by up to 5 mm,339
+leaf base,description,30,Leptonychia,symmetric,359
 flowers,description,29,Firmiana,Flowers often brightly coloured,337
 leaf surface,colour,28,Pterospermum,green,369
 buttresses,description,26,Sterculiaceae,buttresses present,331
@@ -180,7 +180,6 @@ ovary,count,1,Pterygota,ovary with 3--5 carpels,375
 ovary,size,1,Pterospermum subpeltatum,ovary c. 7 mm long,374
 ovules,description,1,Pterygota,ovules many in each locule,375
 pedicels,description,1,Leptonychia caudata,pedicels articulated in the middle,361
-seeds,colour,1,Kleinhovia hospita,Seeds white,357
 stamens,colour,1,Pterospermum javanicum,stamens white,373
 staminodes,indumentum,1,Commersonia bartramia,with dense stellate hairs,336
 staminodes,size,1,Pterospermum subpeltatum,staminodes to 20 mm long,374

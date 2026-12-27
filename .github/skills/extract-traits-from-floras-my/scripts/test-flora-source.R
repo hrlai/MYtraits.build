@@ -64,6 +64,30 @@ tryCatch(
     flora_pdf_text <- \(...) "Leaves 1.5\u20139 \u0003 0.5\u20135 cm, 2\u0003x"
     l <- flora_read_pdf_lines(pdf, "^Leaves")
     stopifnot(l$t == "Leaves 1.5\u20139 \u00d7 0.5\u20135 cm, 2\u0003x")
+    # the default caption rule drops continued figures (Prance_2012_2)
+    flora_pdf_text <- \(...) "Leaves\nFigure 1 (continued). A.\nFigure 1. A."
+    l <- flora_read_pdf_lines(pdf, "^Leaves")
+    stopifnot(sum(!l$drop & l$t != "") == 1)
+    # "c." before a page turn is not a sentence end (Prance_2012_2)
+    source(
+      ".github/skills/extract-traits-from-floras-my/scripts/flora_segment.R"
+    )
+    flora_pdf_text <- \(...) {
+      c("1. Aus bus\nTrees. Bracts c.\n", "\n5 mm long.\n\nFruits red.")
+    }
+    p <- flora_segment(
+      flora_read_pdf_lines(pdf, "^1\\. Aus"),
+      list(list(
+        name = "species",
+        re = "^1\\. Aus",
+        rank = "species",
+        block = \(x, sp) "Aus bus"
+      ))
+    )
+    stopifnot(identical(
+      p$text,
+      c("Trees. Bracts c. 5 mm long.", "Fruits red.")
+    ))
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)

@@ -407,4 +407,32 @@ stopifnot(
   # a coarse level as the term is read from the raw text (Hughes_2013)
   identical(tw$trait_value_clean[5], "purple blue")
 )
+# flora_copy_genus_facts(): silent species of the genus only, several levels
+# kept as one value; not qualified, family or other traits
+gf <- tibble(
+  taxon_name = c("Fam", "Ga", "Ga", "Ga", "Ga b", "Ga c", "Gd e", "Ga x"),
+  taxon_rank = c("family", rep("genus", 3), rep("species", 4)),
+  rank_scored_from = NA_character_,
+  commonness_qualifier = c(NA, NA, "generally", rep(NA, 5)),
+  trait = c(
+    "dispersers",
+    "dispersers",
+    "flowering_time",
+    "leaf_shape",
+    "leaf_shape",
+    "dispersers",
+    "leaf_shape",
+    "leaf_shape"
+  ),
+  trait_value_clean = c("wind", "birds bats", "y", "o", "o", "wind", "o", "o"),
+  notes = "n"
+)
+gc <- flora_copy_genus_facts(gf, c("Ga b", "Ga c", "Gd e"))
+stopifnot(
+  nrow(gc) == nrow(gf) + 1,
+  gc$taxon_name[9] == "Ga b",
+  gc$taxon_rank[9] == "species",
+  gc$rank_scored_from[9] == "genus",
+  gc$trait_value_clean[9] == "birds bats"
+)
 cat("ok\n")

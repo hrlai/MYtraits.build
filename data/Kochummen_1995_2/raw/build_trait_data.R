@@ -976,6 +976,10 @@ out <- bind_rows(
     source_id = NA_character_
   ) |>
   bind_rows(manual) |>
+  flora_copy_genus_facts(setdiff(
+    members$block,
+    unknown$block[str_detect(unknown$organ_re, "fruit")]
+  )) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(

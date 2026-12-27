@@ -435,6 +435,43 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   copied
 }
 
+# Season and seed dispersers that the flora states for a whole genus ("Seeds
+# are dispersed by frugivorous birds", Sterculia, Wilkie_2011) go to each of
+# `taxa` in that genus with no row of its own for the trait (user,
+# 2026-12-27). Unlike flora_copy_down(), several levels are one value here.
+# Qualified statements and family statements are not copied. `d` has the
+# trait_data.csv columns; leave out of `taxa` what the text excepts, such as
+# species with "Fruits unknown".
+flora_copy_genus_facts <- function(d, taxa) {
+  facts <- d |>
+    filter(
+      taxon_rank == "genus",
+      trait %in%
+        c(
+          "dispersers",
+          "dispersal_syndrome",
+          "flowering_time",
+          "fruiting_time"
+        ),
+      is.na(commonness_qualifier)
+    ) |>
+    mutate(
+      genus = taxon_name,
+      rank_scored_from = "genus",
+      notes = paste0("Copied from the ", genus, " statement."),
+      taxon_name = NULL,
+      taxon_rank = NULL
+    )
+  copied <- d |>
+    filter(taxon_name %in% taxa) |>
+    distinct(taxon_name, taxon_rank) |>
+    mutate(genus = word(taxon_name, 1)) |>
+    inner_join(facts, by = "genus", relationship = "many-to-many") |>
+    anti_join(d, by = c("taxon_name", "trait")) |>
+    select(-genus)
+  bind_rows(d, copied)
+}
+
 # An infraspecific taxon (subsp., var., informal form) silent on a trait
 # inherits its species' own values (rank_scored_from = "species"). Informal
 # forms that are merged into the species with a `form` context should be

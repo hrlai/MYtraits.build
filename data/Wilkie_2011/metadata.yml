@@ -197,7 +197,8 @@ traits:
     replicates: .na
     methods: |
       Genus Ecology statement 'Seeds are dispersed by frugivorous birds'
-      (Sterculia); genus rank only.
+      (Sterculia), copied to its species, except those with fruits or
+      seeds unknown (user, 2026-12-27).
   - var_in: flower_colour
     unit_in: .na
     trait_name: flower_colour
@@ -372,8 +373,8 @@ traits:
     replicates: .na
     methods: |
       Ecology 'Flowering throughout the year' (Commersonia bartramia) and the
-      genus Ecology of Kleinhovia ('flowers throughout the year') scored as
-      every month.
+      genus Ecology of Kleinhovia ('flowers throughout the year', copied to
+      its species) scored as every month.
   - var_in: flowers_per_inflorescence
     unit_in: unit
     trait_name: flowers_per_inflorescence
@@ -1059,9 +1060,6 @@ substitutions:
     find: 'asymmetric'
     replace: 'oblique'
   - trait_name: leaf_base_shape
-    find: 'asymmetric acute'
-    replace: 'oblique acute'
-  - trait_name: leaf_base_shape
     find: 'asymmetric rounded cordate'
     replace: 'oblique rounded cordate'
   - trait_name: leaf_base_shape
@@ -1256,6 +1254,12 @@ substitutions:
   - trait_name: stem_hairs
     find: 'woolly hairs'
     replace: 'hairy'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric round acute'
+    replace: 'oblique rounded acute'
+  - trait_name: seed_colour
+    find: 'white'
+    replace: 'white_cream'
 taxonomic_updates:
   - find: Sterculia coccinea var. coccinea
     replace: Sterculia coccinea

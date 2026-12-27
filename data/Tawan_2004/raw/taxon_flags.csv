@@ -40,10 +40,13 @@ Phaleria,genus,accepted,,17
 Phaleria capitata,species,accepted,,39
 Phaleria perrottetiana,species,accepted,,42
 Thymelaeaceae,family,accepted,,25
-Wikstroemia,genus,accepted,,14
+Wikstroemia,genus,accepted,,15
 Wikstroemia ovata,species,accepted,,39
 Wikstroemia polyantha,species,accepted,,47
 Wikstroemia tenuiramis,species,accepted,,41
+Wikstroemia brachyantha,species,accepted,"Described only in the key to Wikstroemia species (pp. 479--480), in full: scored like the numbered species (question 6).",37
+Wikstroemia androsaemifolia,species,accepted,"Described only in the key to Wikstroemia species (pp. 479--480), in full: scored like the numbered species (question 6).",35
+Wikstroemia indica,species,accepted,"Described only in the key to Wikstroemia species (pp. 479--480), in full: scored like the numbered species (question 6).",33
 Drapetes,genus,key annotation,"Described only in the key to genera (pp. 435--436); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",1
 Enkleia,genus,key annotation,"Described only in the key to genera (pp. 435--436); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",2
 Linostoma,genus,key annotation,"Described only in the key to genera (pp. 435--436); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped.",2
@@ -51,8 +54,5 @@ Drapetes ericoides,species,key annotation,Named in the annotation of its genus; 
 Enkleia malaccensis,species,key annotation,Named in the annotation of its genus; no description; the genus habit is not copied to it (standing rule).,0
 Linostoma longiflorum,species,key annotation,Named in the annotation of its genus; no description; the genus habit is not copied to it (standing rule).,0
 Linostoma pauciflorum,species,key annotation,Named in the annotation of its genus; no description; the genus habit is not copied to it (standing rule).,0
-Wikstroemia androsaemifolia,species,key annotation,"Described only in the key to Wikstroemia species (pp. 479--480); habit scored by hand (raw/manual_rows.csv), the annotation unmapped (question 6).",1
-Wikstroemia brachyantha,species,key annotation,"Described only in the key to Wikstroemia species (pp. 479--480); habit scored by hand (raw/manual_rows.csv), the annotation unmapped (question 6).",1
-Wikstroemia indica,species,key annotation,"Described only in the key to Wikstroemia species (pp. 479--480); habit scored by hand (raw/manual_rows.csv), the annotation unmapped (question 6).",1
 Gonystylus affinis var. affinis,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
 Gonystylus affinis var. elegans,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0

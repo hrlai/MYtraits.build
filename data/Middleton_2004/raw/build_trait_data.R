@@ -33,21 +33,11 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  leaf_phyllotaxis = c("\\bverticillate\\b" = "whorled"),
-  leaf_shape = c("\\bspatulate\\b" = "spathulate"),
   inflorescence_type = c(
     "umbelliform or paniculate cymes" = "cyme",
-    "umbellate branches|\\braceme-like\\b.*" = "",
-    # one-sided and two-sided cymes
-    "\\bdichasial\\b|\\bcincinnate\\b" = "cyme"
+    "umbellate branches" = ""
   ),
-  flower_shape = c("\\burn-shaped\\b" = "urceolate"),
   flower_scent_production = c("unpleasant smell" = "scent_produced"),
-  flower_anther_dehiscence = c("longitudinal slits" = "longitudinal_slit"),
-  fruit_shape = c("\\bfalcate\\b" = "curved"),
-  fruit_constitution = c("\\bwoody\\b" = "woody"),
-  fruit_surface_reflectivity = c("\\bglossy\\b" = "shiny"),
-  seed_colour = c("\\bwhitish$" = "white_cream"),
   dispersal_appendage = c(
     "\\bwing-like\\b" = "",
     "\\bcoma\\b|\\bcilia\\b|\\bciliate margin\\b" = "hairs"
@@ -56,7 +46,6 @@ local_terms <- list(
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
 }
-dict$flower_style_shape <- c("\\bfiliform\\b" = "filiform")
 
 fixes <- read_csv(
   file.path(raw_dir, "source_fixes.csv"),
@@ -169,7 +158,10 @@ part_organs <- tribble(
 no_carry <- c("stipules", "tube part")
 
 # "apex acuminate, glabrous, 1–40-seeded": back to the whole fruit or seed
-whole_re <- paste0(hair_re, "|\\bgreen\\b|\\bsmooth$|dehiscent|seeded$|ridged$")
+whole_re <- paste0(
+  hair_re,
+  "|\\bgreen\\b|\\bsmooth$|dehiscent|seeded$|ridged$|\\d ?× ?[\\d(]"
+)
 
 split_clauses <- function(text) {
   sents <- flora_split_sentences(text)
@@ -234,10 +226,6 @@ mut <- \(r, ...) if (is.null(r)) NULL else mutate(r, ...)
 add_note <- \(r, n) {
   mut(r, notes = str_squish(paste(coalesce(notes, ""), n)))
 }
-# "more than 30 per inflorescence" is a minimum
-more_than <- \(r, lx) {
-  if (str_detect(lx, "more than")) mut(r, value_type = "minimum") else r
-}
 # A chunk that states only the hairs of its organ. Alternatives ("glabrous or
 # pubescent"), parts and changes with age do not match and stay unmapped.
 hair_rows <- function(trait, core, x, hairy = "hairy", em = NA_character_) {
@@ -293,24 +281,18 @@ score_chunk <- function(cl, block, rank) {
       )
     )
     if (!is.na(m[1, 1])) {
-      add(more_than(
-        count_rows(
-          "flowers_per_inflorescence",
-          x,
-          coalesce(m[1, 2], m[1, 3]),
-          unit = "{count}/{count}"
-        ),
-        lx
+      add(count_rows(
+        "flowers_per_inflorescence",
+        x,
+        coalesce(m[1, 2], m[1, 3]),
+        unit = "{count}/{count}"
       ))
     }
   }
   size <- \(trait, keyword, em = NA_character_, notes = NA_character_) {
     g <- grab_size(x, keyword)
     if (!is.na(g)) {
-      add(more_than(
-        num_rows(trait, g, em = em, notes = notes, cq_text = x),
-        lx
-      ))
+      add(num_rows(trait, g, em = em, notes = notes, cq_text = x))
     }
   }
 
@@ -477,6 +459,7 @@ score_chunk <- function(cl, block, rank) {
     },
     sepals = {
       add(dim_rows(c("flower_sepal_length", "flower_sepal_width"), x))
+      size("flower_sepal_length", "long")
       # "free except at the very base", "connate only at base"
       if (str_detect(lx, "free except at|connate (only )?at base")) {
         add(row(
@@ -503,8 +486,8 @@ score_chunk <- function(cl, block, rank) {
       }
     },
     `corolla tube` = if (!str_detect(lx, "\\bbud\\b")) {
-      add(dim_rows(c("flower_length", NA), x, em = "corolla tube"))
-      size("flower_length", "long", em = "corolla tube")
+      add(dim_rows(c("flower_tube_length", NA), x, em = "corolla tube"))
+      size("flower_tube_length", "long", em = "corolla tube")
     },
     `corolla lobes` = add(dim_rows(
       c("flower_corolla_lobe_length", "flower_petal_width"),
@@ -718,15 +701,65 @@ parse_description <- function(p) {
       printed_page
     )
   bind_rows(mapped, unmapped) |>
-    mutate(block = p$block, rank = p$rank, source_section = "Description")
+    mutate(
+      block = p$block,
+      rank = p$rank,
+      source_section = if (p$block %in% key_species) {
+        "Description in key"
+      } else {
+        "Description"
+      }
+    )
 }
 
 # ---- descriptions and later sections -----------------------------------------------
 
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c"),
+  na = ""
+) |>
+  mutate(across(c(pdf_page, printed_page), as.integer))
+
+# Native species described in full, but only in the key to species, are scored
+# like the numbered ones (user, 2026-12-27). Their annotations are unmapped
+# rows of manual_rows.csv; the text from the distribution on is not a
+# description.
+key_species <- c("Kopsia sleeseniana", "Tabernaemontana rostrata")
+key_paras <- manual |>
+  filter(taxon_name %in% key_species) |>
+  separate_wider_regex(
+    trait_value_raw,
+    c(Description = ".*?", " (?=Only known from|India \\()", Annotation = ".*")
+  ) |>
+  pivot_longer(
+    c(Description, Annotation),
+    names_to = "section",
+    values_to = "text"
+  ) |>
+  transmute(
+    block = taxon_name,
+    rank = taxon_rank,
+    section,
+    # as in the segmented text
+    text = str_replace_all(
+      text,
+      c("--" = "\u2013", "(?<=\\d) x (?=\\d)" = " \u00d7 ")
+    ),
+    pdf_page,
+    printed_page,
+    # each annotation is on one page
+    line_start = list(1),
+    line_pdf_page = as.list(pdf_page),
+    line_printed_page = as.list(printed_page)
+  )
+manual <- filter(manual, taxon_name %notin% key_species)
+paras <- bind_rows(paras, key_paras)
+
 desc_paras <- paras |>
   filter(section == "Description") |>
   mutate(text = flora_apply_fixes(text, fixes))
-stopifnot(!anyDuplicated(desc_paras$block), nrow(desc_paras) == 42)
+stopifnot(!anyDuplicated(desc_paras$block), nrow(desc_paras) == 44)
 
 own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
@@ -775,13 +808,6 @@ copied <- flora_copy_down(
   members = members
 )
 rejected <- attr(copied, "rejected")
-
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c"),
-  na = ""
-) |>
-  mutate(across(c(pdf_page, printed_page), as.integer))
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
@@ -846,7 +872,7 @@ key_taxa <- manual |>
       taxon_rank == "variety" ~
         "Variety described only in the key to varieties (p. 40): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",
       taxon_rank == "species" ~
-        "Species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",
+        "Cultivated species described only in a key to species: habit scored by hand (raw/manual_rows.csv), the rest of the annotation unmapped (Middleton_2004 question 2).",
       TRUE ~
         "Genus described only in the key to genera (pp. 2--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest of the annotation unmapped."
     )
@@ -857,7 +883,11 @@ flags <- bind_rows(
       taxon_name = block,
       taxon_rank = rank,
       status = "accepted",
-      flag = ""
+      flag = if_else(
+        block %in% key_species,
+        "Described only in the key to species, in full: scored like the numbered species (question 2).",
+        ""
+      )
     ),
   key_taxa,
   tibble(

@@ -1068,6 +1068,7 @@ out <- bind_rows(
     source_id = NA_character_
   ) |>
   bind_rows(manual |> mutate(across(c(pdf_page, printed_page), as.integer))) |>
+  flora_copy_genus_facts(members$block) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(

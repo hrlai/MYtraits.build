@@ -1651,7 +1651,19 @@ manual <- read_csv(
   na = ""
 ) |>
   mutate(across(c(pdf_page, printed_page), as.integer))
-out <- bind_rows(out, manual)
+fruits_unknown <- unknown$block[str_detect(unknown$what, "fruit")]
+out <- bind_rows(out, manual) |>
+  flora_copy_genus_facts(
+    c(members$block, key_infra) |>
+      keep(\(x) word(x, 1, 2) %notin% fruits_unknown)
+  ) |>
+  mutate(
+    notes = if_else(
+      trait %in% "dispersers" & taxon_name %in% cultivated,
+      paste(notes, cultivated_note[taxon_name]),
+      notes
+    )
+  )
 
 out <- out |>
   flora_merge_duplicate_keys() |>

@@ -965,6 +965,12 @@ substitutions:
   - trait_name: leaf_margin
     find: 'subentire dentate'
     replace: 'entire toothed_dentate'
+  - trait_name: seed_colour
+    find: 'cream'
+    replace: 'white_cream'
+  - trait_name: seed_colour
+    find: 'white'
+    replace: 'white_cream'
 taxonomic_updates:
   - find: Citrus macroptera var. macroptera
     replace: Citrus macroptera

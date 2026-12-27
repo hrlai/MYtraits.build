@@ -1,23 +1,23 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,53,Thymelaeaceae,The family consists of about 50 genera with 500 species of almost comospolitan distribution but chiefly develop in tropical Australia and Africa,433
-leaf intercostal veins,venation,42,Aetoxylon,venation numerous,437
-calyx lobes,description,39,Aetoxylon,lobes valvate,437
-leaf lateral veins,description,39,Amyxa,arching and disappearing towards margins,440
-ovary,description,39,Thymelaeaceae,sessile or short-stalked,433
-stigma,description,39,Thymelaeaceae,stigma capitate,433
-leaf lateral veins,count,38,Aetoxylon sympetalum,lateral veins 7--15 pairs,439
-ovary,indumentum,38,Aetoxylon,densely setulose,437
+leaf intercostal veins,venation,45,Aetoxylon,venation numerous,437
+leaf lateral veins,description,42,Amyxa,arching and disappearing towards margins,440
+ovary,description,42,Thymelaeaceae,sessile or short-stalked,433
+stigma,description,42,Thymelaeaceae,stigma capitate,433
+calyx lobes,description,41,Aetoxylon,lobes valvate,437
+leaf lateral veins,count,41,Aetoxylon sympetalum,lateral veins 7--15 pairs,439
+ovary,indumentum,40,Aetoxylon,densely setulose,437
+leaf midrib,description,37,Aetoxylon sympetalum,midrib narrowly channelled above,439
+leaf petiole,indumentum,36,Aetoxylon sympetalum,glabrous,439
 petaloid appendages,description,36,Aetoxylon,entire,437
 calyx lobes,indumentum,35,Aetoxylon,setulose within,437
-leaf petiole,indumentum,35,Aetoxylon sympetalum,glabrous,439
 petaloid appendages,indumentum,35,Amyxa,setulose,440
-leaf midrib,description,34,Aetoxylon sympetalum,midrib narrowly channelled above,439
-twigs,colour,33,Aetoxylon sympetalum,blackish,439
+twigs,colour,34,Aetoxylon sympetalum,blackish,439
 bracts,description,32,Aetoxylon,bracts absent,437
+inflorescences,description,32,Thymelaeaceae,extra-axillary,433
 petaloid appendages,size,32,Aetoxylon sympetalum,2--3 mm long,439
 fruits,description,31,Thymelaeaceae,either apically or laterally emerging from the calyx tube,433
-inflorescences,description,30,Thymelaeaceae,extra-axillary,433
-leaves,colour,29,Aetoxylon sympetalum,Leaves drying brown to greyish brown above,439
+leaves,colour,31,Aetoxylon sympetalum,Leaves drying brown to greyish brown above,439
 pedicel,indumentum,29,Aetoxylon,pedicels long-sericeous,437
 style,indumentum,29,Aetoxylon,pilose,437
 leaf petiole,description,28,Aetoxylon sympetalum,rugose,439
@@ -27,54 +27,56 @@ bud,description,27,Aetoxylon sympetalum,buds subglobose,439
 fruits,count,21,Aetoxylon,3--5(--8)-loculed,439
 inflorescences,indumentum,21,Aetoxylon,tomentose,437
 anthers,indumentum,20,Aetoxylon sympetalum,glabrous,439
+leaves,indumentum,20,Gonystylus,glabrous above,448
+style,description,20,Thymelaeaceae,sometimes very short or obscure,433
 leaves,description,19,Aquilaria,petioled,442
 leaf petiole,colour,18,Aetoxylon sympetalum,dark brown when dry,439
-leaves,indumentum,18,Gonystylus,glabrous above,448
 seeds,description,18,Thymelaeaceae,with a caruncle-like or tail-like appendage or an aril,433
-style,description,18,Thymelaeaceae,sometimes very short or obscure,433
+twigs,description,18,Amyxa pluricornis,slender,440
 inner bark,colour,17,Aquilaria,inner bark white,442
 leaf midrib,indumentum,17,Aquilaria sp. 1,raised and pubescent below,447
 parastyles,count,17,Amyxa,parastyles 5--7,440
-twigs,description,17,Amyxa pluricornis,slender,440
+anthers,description,16,Thymelaeaceae,obtuse or apiculate,433
 petaloid appendages,glands,16,Gonystylus,sometimes pustulate,448
 testa,description,15,Thymelaeaceae,testa usually crustaceous,433
-anthers,description,14,Thymelaeaceae,obtuse or apiculate,433
 bud,indumentum,13,Aetoxylon sympetalum,tomentose,439
 clusters,count,13,Amyxa pluricornis,each branch bearing 4--7,440
 leaf acumen,size,13,Aquilaria malaccensis,acumen to 2 cm long,445
+leaf intercostal veins,description,13,Aetoxylon,very distinct,437
 twigs,indumentum,13,Amyxa pluricornis,glabrescent,440
-leaf intercostal veins,description,12,Aetoxylon,very distinct,437
+calyx tube,indumentum,12,Phaleria,glabrous or puberulous on both sides,475
+flowers,description,12,Aetoxylon,long-pedicelled,437
+stamens,description,12,Thymelaeaceae,in one or two (rarely three) whorls,433
 bark,description,11,Thymelaeaceae,Bark fibrous and tough,433
-flowers,description,11,Aetoxylon,long-pedicelled,437
 parastyles,size,11,Amyxa pluricornis,parastyles c. 2 mm long,440
-pericarp,description,11,Thymelaeaceae,pericarp membranaceous,433
 sapwood,colour,11,Gonystylus bancanus,Sapwood white to pale yellowish cream,454
+disc,description,10,Thymelaeaceae,disk hypogynous,433
 fruits,size,10,Aquilaria beccariana,10--12 mm long,445
 parastyles,indumentum,10,Gonystylus affinis,densely velutinous,452
-stamens,description,10,Thymelaeaceae,in one or two (rarely three) whorls,433
+pedicel,description,10,Amyxa,articulate at base,440
+pericarp,description,10,Thymelaeaceae,pulpy,433
 trunk,description,10,Gonystylus,trunk usually without buttresses,448
-calyx tube,indumentum,9,Phaleria,glabrous or puberulous on both sides,475
+calyx tube,size,9,Aquilaria beccariana,0.7--1.2 cm long,445
 twigs,size,9,Gonystylus areolatus,5--10 mm diameter,453
 bracts,indumentum,8,Amyxa pluricornis,tomentose,440
 clusters,indumentum,8,Amyxa pluricornis,densely tomentose,440
-disc,description,8,Thymelaeaceae,disk hypogynous,433
 inflorescences,count,8,Aquilaria sp. 1,bearing 1--3 young flowers,447
 inner bark,description,8,Aquilaria,homogenous,442
 leaf apex,description,8,Aquilaria sp. 1,apex acuminate,447
 leaf lateral veins,venation,8,Amyxa,lateral veins lax,440
 leaves,glands,8,Thymelaeaceae,with or without translucent glandular dots,433
-pedicel,description,8,Amyxa,articulate at base,440
 buttresses,description,7,Aetoxylon sympetalum,buttresses absent,439
-calyx tube,size,6,Aquilaria beccariana,0.7--1.2 cm long,445
-filaments,description,6,Thymelaeaceae,filaments filiform or slightly flattened,433
+disc,fusion,7,Thymelaeaceae,free and scale-like,433
+filaments,description,7,Thymelaeaceae,filaments filiform or slightly flattened,433
 fruits,colour,6,Gonystylus affinis,reddish brown,452
 fruits,indumentum,6,Aquilaria beccariana,glabrescent,445
-disc,fusion,5,Thymelaeaceae,free and scale-like,433
 endosperm,description,5,Thymelaeaceae,with or without endosperm,433
+peduncle,indumentum,5,Phaleria,glabrous bracteoles towards the base,475
 cotyledons,description,4,Thymelaeaceae,cotyledons plano-convex,433
+disc,count,4,Wikstroemia brachyantha,disk 2,479
+leaf margin,description,4,Gonystylus calophylloides,margin not revolute,457
 leaves,venation,4,Thymelaeaceae,mostly pinnately veined,433
 ovule,description,4,Thymelaeaceae,with an axial or parietal placentation,433
-peduncle,indumentum,4,Phaleria,glabrous bracteoles towards the base,475
 petaloid appendages,colour,4,Gonystylus,reddish brown when dry,448
 stalk,size,4,Aquilaria beccariana,stalk 3--4 mm long,445
 testa,colour,4,Aquilaria sp. 1,testa blackish,447
@@ -84,7 +86,8 @@ calyx,description,3,Thymelaeaceae,aestivation imbricate or valvate or rarely equ
 embryo,description,3,Thymelaeaceae,embryo straight,433
 "filaments, anthers",description,3,Gonystylus decipiens,filaments and anthers of equal length,459
 leaf base,description,3,Aquilaria sp. 1,base obtuse,447
-leaf margin,description,3,Gonystylus calophylloides,margin not revolute,457
+ovary,size,3,Aquilaria beccariana,with a distinct stalk c. 2 mm long,445
+peduncle,description,3,Phaleria,peduncles usually with decussate,475
 petaloid appendages,fusion,3,Aetoxylon,petaloid appendages fused into a low,437
 rachis,description,3,Gonystylus augescens,rachis marked with dense,454
 seeds,size,3,Aquilaria sp. 1,including beak 8--10 x 1--9 mm,447
@@ -94,7 +97,6 @@ bracteole,description,2,Amyxa,bracteoles absent,440
 bud,size,2,Gonystylus affinis,at anthesis 6--7 x 6--8 mm,452
 calyx tube,count,2,Aquilaria beccariana,10-ribbed,445
 calyx tube,description,2,Gonystylus,split to about one-third or one-fourth of its length,448
-disc,count,2,Wikstroemia ovata,disk 2,481
 endocarp,description,2,Phaleria,endocarp coriaceous and hard,475
 filaments,size,2,Gonystylus nervosus,filaments c. 5 mm long,467
 "filaments, anthers",indumentum,2,Gonystylus decipiens,glabrous,459
@@ -108,8 +110,6 @@ involucral bracts,size,2,Phaleria capitata,c. 6 x 3 mm,476
 leaf lamina,description,2,Aquilaria sp. 1,blade oblong-oblanceolate,447
 leaf lamina,size,2,Aquilaria sp. 1,12--19.5 x 3--7.5 cm,447
 leaf petiole,size,2,Aquilaria sp. 1,petiole c. 0.5 cm long,447
-ovary,size,2,Aquilaria beccariana,with a distinct stalk c. 2 mm long,445
-peduncle,description,2,Phaleria,peduncles usually with decussate,475
 peduncle,size,2,Aquilaria sp. 1,peduncles 3--5 mm long,447
 pericarp,indumentum,2,Aquilaria sp. 1,glabrous,447
 radicle,description,2,Thymelaeaceae,radicle short and superior,433
@@ -169,6 +169,8 @@ seeds,indumentum,1,Aquilaria malaccensis,pubescent funicle,446
 stalk,description,1,Aquilaria sp. 1,stalk (stipe) elongate,447
 stalk,indumentum,1,Aquilaria sp. 1,glabrous,447
 stamens,indumentum,1,Gonystylus areolatus,glabrous,453
+stigma,indumentum,1,Wikstroemia brachyantha,papilose,479
+stigma,size,1,Wikstroemia indica,c. 0.3 mm diameter,480
 style,persistence,1,Thymelaeaceae,caducous,433
 suture,size,1,Aquilaria malaccensis,suture c. 6 mm wide,446
 wood,description,1,Thymelaeaceae,Wood often with included phloem,433

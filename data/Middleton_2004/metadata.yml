@@ -32,9 +32,10 @@ dataset:
   measurement_remarks: trait_value_raw
   description: |
     Morphological traits of the Apocynaceae of Sabah and Sarawak (9 tree and
-    shrub genera with 32 described species, 3 species and 23 genera described
-    only in keys), extracted from the family treatment in the Tree Flora of
-    Sabah and Sarawak.
+    shrub genera with 34 described species, 2 of them only in keys to
+    species; 1 cultivated species and 23 genera with habit only),
+    extracted from the family treatment in the Tree Flora of Sabah and
+    Sarawak.
   basis_of_record: preserved_specimen
   life_stage: adult
   sampling_strategy: |
@@ -62,21 +63,22 @@ dataset:
     data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
     the columns added by flora_make_data(). Taxon names are as printed. The
     account of Alstonia was contributed by Kade Sidiyasa. Scored are the
-    family, the 9 genera with a description and their 32 species. Kopsia
-    sleeseniana, Tabernaemontana divaricata (cultivated) and T. rostrata are
-    described only in keys to species (pp. 36, 51, 52), and 23 cultivated or
-    climbing genera only in the key to genera (pp. 2--13): habit only
-    (question 2). Wrightia religiosa has its habit from the remark under
+    family, the 9 genera with a description and their 34 species. Two of
+    these, Kopsia sleeseniana and Tabernaemontana rostrata, are described in
+    full, but only in the keys to species (pp. 36, 52). The cultivated
+    Tabernaemontana divaricata has a description only in a key (p. 51), and 23
+    cultivated or climbing genera only in the key to genera (pp. 2--13):
+    habit only (question 2). Wrightia religiosa has its habit from the remark under
     Wrightia. Vallariopsis is in the key but not collected in Sabah or
     Sarawak and is not scored. The two varieties of Kopsia pauciflora are
     described only in the key to varieties (p. 40); following the standing
     rule they are not scored and inherit nothing, and their annotations are
     unmapped. Species description values have population region Sabah and
     Sarawak (TFSS guide); copied values have none. Source repairs are in
-    raw/source_fixes.csv (question 1). Of 3643 rows in raw/trait_data.csv,
-    2146 are mapped (1838 from the taxa's own text and the hand-scored
-    rows; 308 copied from family or genus) and 1497 are unmapped:
-    1256 description clauses, 28 key annotations and 213 sentences of
+    raw/source_fixes.csv (question 1). Of 3809 rows in raw/trait_data.csv,
+    2251 are mapped (1923 from the taxa's own text and the hand-scored
+    rows; 328 copied from family or genus) and 1558 are unmapped:
+    1313 description clauses, 32 key annotations and 213 sentences of
     the later paragraphs. The most frequent unmapped characters are the
     shape, hairs and overlap of the corolla lobes, vein number and relief,
     inner bark and sapwood colour, latex, the pistil head, the disc, where
@@ -219,18 +221,17 @@ traits:
     replicates: .na
     methods: |
       Filament length (Dyera polyphylla).
-  - var_in: flower_length
+  - var_in: flower_tube_length
     unit_in: unit
-    trait_name: flower_length
+    trait_name: flower_tube_length
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Corolla tube length, entity_measured corolla tube (the whole
-      flower is not measured; standing rule, user 2026-10-30). Corollas
-      measured in bud and the lower and upper parts of the tube
-      (Kibatalia) are not scored.
+      Corolla tube length, entity_measured corolla tube (user,
+      2026-12-27). Corollas measured in bud and the lower and upper parts
+      of the tube (Kibatalia) are not scored.
   - var_in: flower_ovary_length
     unit_in: unit
     trait_name: flower_ovary_length
@@ -973,9 +974,6 @@ substitutions:
   - trait_name: dispersal_appendage
     find: 'wing'
     replace: 'wings'
-  - trait_name: flower_anther_dehiscence
-    find: 'longitudinal_slits'
-    replace: 'longitudinal_slit'
   - trait_name: flower_anther_orientation
     find: 'dehiscing_laterally'
     replace: 'latrorse'
@@ -1133,23 +1131,11 @@ substitutions:
     find: 'cymose solitary'
     replace: 'cyme solitary'
   - trait_name: inflorescence_type
-    find: 'dichasial'
-    replace: 'cyme'
-  - trait_name: inflorescence_type
-    find: 'dichasial cincinnate'
-    replace: 'cyme'
-  - trait_name: inflorescence_type
-    find: 'dichasial solitary'
-    replace: 'cyme solitary'
-  - trait_name: inflorescence_type
     find: 'paniculate'
     replace: 'panicle'
   - trait_name: inflorescence_type
     find: 'paniculate terminal'
     replace: 'panicle terminal'
-  - trait_name: inflorescence_type
-    find: 'terminal dichasial cincinnate'
-    replace: 'terminal cyme'
   - trait_name: inflorescence_type
     find: 'umbelliform_or_paniculate_cymes'
     replace: 'cyme'
@@ -1306,6 +1292,21 @@ substitutions:
   - trait_name: stem_shape
     find: 'angled winged'
     replace: 'angular winged'
+  - trait_name: inflorescence_type
+    find: 'dichasi'
+    replace: 'cyme'
+  - trait_name: inflorescence_type
+    find: 'dichasi cincinn'
+    replace: 'cyme'
+  - trait_name: inflorescence_type
+    find: 'dichasi solitary'
+    replace: 'cyme solitary'
+  - trait_name: inflorescence_type
+    find: 'terminal dichasi cincinn'
+    replace: 'terminal cyme'
+  - trait_name: stem_shape
+    find: 'terete angled'
+    replace: 'terete angular'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:
@@ -1321,11 +1322,10 @@ questions:
   question2: |
     Species described only in keys. Kopsia sleeseniana (p. 36), the
     cultivated Tabernaemontana divaricata (p. 51) and T. rostrata (p. 52)
-    have full descriptions, but inside the keys to species. Following
-    Mabberley_2007 question 5, only the habit is scored (3 rows); the
-    rest stays as an unmapped key annotation. Recommended: score the two native species in
-    full, because they grow in the region and the descriptions are as
-    detailed as those of the numbered species.
+    have full descriptions, but inside the keys to species. Answered
+    (maintainer, 2026-12-27): the two native species are scored in full,
+    like the numbered species; the cultivated species has its habit only and the
+    rest of its text is an unmapped key annotation.
   question3: |
     What a fruit is. The two carpels usually ripen into separate parts. In
     Alstonia, Dyera, Kibatalia, Tabernaemontana and Voacanga sizes and shapes

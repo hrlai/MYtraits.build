@@ -469,4 +469,36 @@ stopifnot(
 d1 <- flora_parse_dims("25–29 × 2.2–2 mm")
 stopifnot(nrow(d1$len) == 2, is.null(d1$wid))
 
+# "more/less than" bounds a single value
+vt <- \(x) flora_value_rows("leaf_length", x)$value_type
+ct <- \(x) flora_count_rows("flowers_per_inflorescence", x, "30")$value_type
+stopifnot(
+  vt("more than 5 mm") == "minimum",
+  vt("not more than 1 mm") == "maximum",
+  vt("less than 0.5 mm") == "maximum",
+  vt("no less than 3 mm") == "minimum",
+  vt("5 mm") == "mean",
+  ct("more than 30 per inflorescence") == "minimum",
+  ct("fewer than 30 flowers") == "maximum",
+  # "more than 300" does not bound 30
+  is.na(.flora_than("more than 300", 30))
+)
+
+# terms from the wave 5 round 2 families
+stopifnot(
+  lev("leaf_phyllotaxis", "leaves verticillate") == "whorled",
+  is.null(lev("leaf_phyllotaxis", "leaves pseudo-verticillate")),
+  is.null(lev("inflorescence_type", "raceme-like")),
+  lev("inflorescence_type", "dichasial") == "cyme",
+  lev("leaf_apex_shape", "obtusely acuminate") == "acuminate",
+  lev("fruit_shape", "falcate") == "curved",
+  lev("flower_anther_dehiscence", "opening lengthwise") == "longitudinal_slit",
+  lev("seed_colour", "whitish") == "white_cream",
+  # not the colour or the shape of the whole organ
+  is.null(lev("seed_colour", "white hilar spot")),
+  is.null(lev("seed_colour", "producing white latex")),
+  is.null(lev("fruit_shape", "round in cross-section")),
+  is.null(lev("fruit_shape", "round at base"))
+)
+
 cat("ok\n")

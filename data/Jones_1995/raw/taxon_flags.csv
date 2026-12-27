@@ -1,6 +1,6 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Acronychia pedunculata,species,accepted,33,
-Burkillanthus malaccensis,species,accepted,35,
+Burkillanthus malaccensis,species,accepted,36,
 Citrus halimii,species,accepted,39,
 Citrus macroptera,species,accepted,0,No species description: the single local variety carries the description.
 Citrus macroptera var. macroptera,variety,accepted,28,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
@@ -47,7 +47,7 @@ Murraya paniculata,species,accepted,0,No species description: the single local v
 Murraya paniculata var. paniculata,variety,accepted,36,Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).
 Pleiospermium latialatum,species,accepted,29,
 Pleiospermium longisepalum,species,accepted,32,
-Severinia disticha,species,accepted,38,
+Severinia disticha,species,accepted,39,
 Severinia paniculata,species,accepted,31,
 Tetractomia tetrandrum,species,accepted,39,
 Zanthoxylum avicennae,species,accepted,34,

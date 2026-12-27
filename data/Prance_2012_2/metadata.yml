@@ -977,14 +977,8 @@ substitutions:
     find: 'pink red'
     replace: 'pink red_brown'
   - trait_name: flower_colour
-    find: 'pinkish red'
-    replace: 'pink red_brown'
-  - trait_name: flower_colour
     find: 'red'
     replace: 'red_brown'
-  - trait_name: flower_colour
-    find: 'red pink'
-    replace: 'red_brown pink'
   - trait_name: flower_colour
     find: 'red pink white'
     replace: 'red_brown pink white_cream'
@@ -1009,9 +1003,6 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow pink white'
     replace: 'yellow_orange pink white_cream'
-  - trait_name: flower_colour_detailed
-    find: 'pinkish red'
-    replace: 'pink red'
   - trait_name: flower_colour_detailed
     find: 'reddish green'
     replace: 'red green'
@@ -1213,6 +1204,18 @@ substitutions:
   - trait_name: stem_growth_habit
     find: 'in_rosettes'
     replace: 'rosette'
+  - trait_name: flower_colour
+    find: 'pinkish red crimson'
+    replace: 'pink red_brown'
+  - trait_name: flower_colour
+    find: 'red crimson pink'
+    replace: 'red_brown pink'
+  - trait_name: flower_colour_detailed
+    find: 'pinkish red crimson'
+    replace: 'pink red'
+  - trait_name: flower_colour_detailed
+    find: 'red crimson pink'
+    replace: 'red pink'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

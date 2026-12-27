@@ -41,19 +41,8 @@ extra <- list(
     "orbicular" = "orbicular"
   ),
   flower_style_colour = c("\\bpink\\b" = "pink", "\\bwhite\\b" = "white"),
-  flower_style_shape = c("terete" = "terete", "filiform" = "filiform"),
-  fruit_constitution = c(
-    "fibrous" = "fibrous",
-    "spongy" = "spongy",
-    "woody" = "woody",
-    "leathery" = "coriaceous",
-    "fleshy" = "fleshy"
-  ),
-  fruit_shape = c("\\bconoid\\b" = "conical"),
   fruit_surface_texture = c("\\bfissured\\b" = "grooved"),
-  leaf_apex_shape = c("obtusely acuminate" = "acuminate"),
-  leaf_arrangement = c("in rosettes" = "rosette", "in clusters" = "clustered"),
-  leaf_base_shape = c("\\bround\\b" = "rounded"),
+  leaf_arrangement = c("in clusters" = "clustered"),
   leaf_constitution = c("papyraceous" = "chartaceous"),
   seed_surface_texture = c("\\bfissured\\b" = "grooved"),
   stem_branching_form = c(

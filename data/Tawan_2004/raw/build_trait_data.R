@@ -31,36 +31,20 @@ dict <- flora_load_dict(
 )
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary
-rounded <- c("\\brotund(ate|ed)\\b" = "rounded")
 local_terms <- list(
-  leaf_apex_shape = rounded,
-  leaf_base_shape = rounded,
   leaf_phyllotaxis = c("\\bternate\\b" = "whorled"),
   bark_texture = c("\\band fibrous$" = "fibrous"),
   # the inflorescence, not the flower, is solitary in this treatment
   inflorescence_type = c("\\bsolitary\\b" = ""),
-  fruit_shape = c("\\b(round(ed)?|spheroidal)\\b" = "globoid"),
-  fruit_surface_texture = c(
-    "\\bverrucate\\b" = "bumpy",
-    "\\brough\\b" = "rough"
-  ),
-  fruit_constitution = c(
-    "\\bpartly fibrous\\b" = "",
-    "\\bwoody\\b" = "woody",
-    "\\bfibrous\\b" = "fibrous",
-    "\\bcoriaceous\\b" = "coriaceous"
-  ),
+  fruit_shape = c("\\brounded\\b" = "globoid"),
+  fruit_constitution = c("\\bpartly fibrous\\b" = ""),
   seed_shape = c(
     "\\b(compressed|flattened) (sub)?ellipsoid\\b" = "ellipsoid_flattened"
   ),
-  seed_colour = c("\\bcream\\b" = "white_cream", "\\bgreyish\\b" = "grey"),
+  seed_colour = c("\\bgreyish\\b" = "grey"),
   seed_surface_hairs = c("\\b(hairy|puberulous)\\b" = "hairs"),
-  flower_style_shape = c("\\bfiliform\\b" = "filiform"),
   flower_filament_fusion_categorical = c("^(usually )?free$" = "free"),
-  flower_shape = c(
-    "\\bcupular\\b" = "cup-shaped",
-    "\\bcylindrical\\b" = "tubulate"
-  )
+  flower_shape = c("\\bcylindrical\\b" = "tubulate")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -232,13 +216,16 @@ misprints <- c(
   "anthers c. 10 × 0.5 mm",
   "filaments c. 5 mm long"
 )
+# the ovary "c. 1.5 cm long" is of Wikstroemia indica
+is_misprint <- function(text, organ) {
+  text %in% misprints | (text == "c. 1.5 cm long" & organ == "ovary")
+}
 
 score_chunk <- function(cl) {
   x <- cl$text
   lx <- str_to_lower(x)
   if (
-    x %in%
-      misprints ||
+    is_misprint(x, cl$organ) ||
       hedged(lx) ||
       str_detect(as.character(flora_drop_asides(lx)), dry_re) ||
       str_detect(lx, "as seen in") ||
@@ -649,7 +636,7 @@ parse_description <- function(p) {
           !scored_taxon ~
             "incompletely known species; not scored (Tawan_2004 question 4)",
           str_detect(text, "(?i)^(flowers?|fruits?) unknown") ~ "organ unknown",
-          text %in% misprints ~
+          is_misprint(text, organ) ~
             "likely misprint; not scored (Tawan_2004 question 3)",
           hedged(text) ~ "hedged",
           str_detect(text, dry_re) ~ "dried specimen",
@@ -665,10 +652,68 @@ parse_description <- function(p) {
       printed_page
     )
   bind_rows(mapped, unmapped) |>
-    mutate(block = p$block, rank = p$rank, source_section = "Description")
+    mutate(
+      block = p$block,
+      rank = p$rank,
+      source_section = if (p$block %in% key_species) {
+        "Description in key"
+      } else {
+        "Description"
+      }
+    )
 }
 
 # ---- descriptions and later sections ------------------------------------------
+
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c"),
+  na = ""
+) |>
+  mutate(across(c(pdf_page, printed_page), as.integer))
+
+# Native species described in full, but only in the key to species, are scored
+# like the numbered ones (user, 2026-12-27). Their annotations are unmapped
+# rows of manual_rows.csv; the text from the distribution on is not a
+# description.
+key_species <- c(
+  "Wikstroemia androsaemifolia",
+  "Wikstroemia brachyantha",
+  "Wikstroemia indica"
+)
+key_paras <- manual |>
+  filter(taxon_name %in% key_species) |>
+  separate_wider_regex(
+    trait_value_raw,
+    c(
+      Description = ".*?",
+      " (?=Borneo, Java|Borneo and the Phil|India, SE Asia)",
+      Annotation = ".*"
+    )
+  ) |>
+  pivot_longer(
+    c(Description, Annotation),
+    names_to = "section",
+    values_to = "text"
+  ) |>
+  transmute(
+    block = taxon_name,
+    rank = taxon_rank,
+    section,
+    # as in the segmented text
+    text = str_replace_all(
+      text,
+      c("--" = "\u2013", "(?<=\\d) x (?=\\d)" = " \u00d7 ")
+    ),
+    pdf_page,
+    printed_page,
+    # each annotation is on one page
+    line_start = list(1),
+    line_pdf_page = as.list(pdf_page),
+    line_printed_page = as.list(printed_page)
+  )
+manual <- filter(manual, taxon_name %notin% key_species)
+paras <- bind_rows(paras, key_paras)
 
 desc_paras <- paras |>
   filter(section == "Description") |>
@@ -678,13 +723,6 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 }) |>
   distinct()
-
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c"),
-  na = ""
-) |>
-  mutate(across(c(pdf_page, printed_page), as.integer))
 
 # one unmapped row per sentence; a sentence scored by hand is not kept again
 later <- paras |>
@@ -806,6 +844,8 @@ flags <- bind_rows(
           "Fruits unknown: no fruit, seed or dispersal value copied down.",
         block == "Gonystylus nobilis" ~
           "Flowers unknown: no flower value copied down.",
+        block %in% key_species ~
+          "Described only in the key to Wikstroemia species (pp. 479--480), in full: scored like the numbered species (question 6).",
         TRUE ~ ""
       )
     ),
@@ -823,15 +863,6 @@ flags <- bind_rows(
     ),
     "species",
     "Named in the annotation of its genus; no description; the genus habit is not copied to it (standing rule)."
-  ),
-  key_flag(
-    c(
-      "Wikstroemia androsaemifolia",
-      "Wikstroemia brachyantha",
-      "Wikstroemia indica"
-    ),
-    "species",
-    "Described only in the key to Wikstroemia species (pp. 479--480); habit scored by hand (raw/manual_rows.csv), the annotation unmapped (question 6)."
   ),
   key_flag(
     c("Gonystylus affinis var. affinis", "Gonystylus affinis var. elegans"),
