@@ -1304,7 +1304,7 @@ Parinari elmeri,species,species,genus,,,,,fruit_fleshiness,x,Fruit a fleshy drup
 Parinari elmeri,species,species,genus,,,,,fruit_type,x,Fruit a fleshy drupe,drupe,drupe,mode,,"Genus description, p.172",24,172,Copied from the Parinari description.,
 Parinari elmeri,species,species,,,Sabah and Sarawak,,petal,flower_colour,x,petals white,white,white_cream,mode,,"Description, p.177",29,177,,
 Parinari elmeri,species,species,,,Sabah and Sarawak,,petal,flower_colour_detailed,x,petals white,white,white,mode,,"Description, p.177",29,177,,
-Parinari elmeri,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,Inflorescences of raceme-like reduced terminal and axillary panicles or cymules,raceme panicle terminal axillary,raceme panicle terminal axillary,mode,,"Description, p.177",29,177,,
+Parinari elmeri,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,Inflorescences of raceme-like reduced terminal and axillary panicles or cymules,panicle terminal axillary,panicle terminal axillary,mode,,"Description, p.177",29,177,,
 Parinari elmeri,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,acuminate at apex,acuminate,acuminate,mode,,"Description, p.177",29,177,,
 Parinari elmeri,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,subcuneate at base,subcuneate,cuneate,mode,,"Description, p.177",29,177,,
 Parinari elmeri,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"glabrous above, densely pubescent beneath",hairy,hairy,mode,,"Description, p.177",29,177,,
