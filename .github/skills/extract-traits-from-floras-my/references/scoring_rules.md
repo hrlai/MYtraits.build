@@ -181,9 +181,10 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`;
   fruit, seed or bud "diameter" -> `fruit_width` /
   `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
-  corolla (or corolla tube) length -> `flower_length` with
-  `entity_measured = corolla`, only when the flower itself is not measured
-  (user, 2026-10-30; `corolla tube` when only the tube is measured). The
+  corolla length -> `flower_length` with `entity_measured = corolla`, only
+  when the flower itself is not measured (user, 2026-10-30); corolla tube
+  length -> `flower_tube_length` with `entity_measured = corolla tube` (user,
+  2026-12-27; it was `flower_length`). The
   lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
   mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm") -> lobe length as
   `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it
@@ -485,6 +486,13 @@ row (step 6), and the undecided cases ("Open questions for the user").
   across the year end wrapping round, with a note that they are months of
   collections (Kiew_2015 did the same). "Fruiting all year round" is every
   month (standing rule "Tropical, aseasonal").
+- **Season or seed dispersers of a whole genus** (user, 2026-12-27). A
+  flowering or fruiting season or a disperser stated without a qualifier for
+  the genus ("Seeds are dispersed by frugivorous birds", Sterculia,
+  Wilkie_2011) is scored at genus rank and copied to the described species
+  that state none, with `flora_copy_genus_facts()`. Leave out species with
+  "Fruits unknown" for dispersers. A statement on the whole family stays at
+  family rank.
 - **Cues** (user, 2026-10-30). Fire is out of scope, other cues are not.
   Stated triggers of flowering or germination (rain, a dry spell, floods,
   temperature, gregarious or mast flowering) go to `flowering_cues` /

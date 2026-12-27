@@ -604,12 +604,32 @@ flora_row <- function(
   )
 }
 
+# "less than 5" makes the value a maximum and "more than 5" a minimum; "not
+# more than 1 mm" is a maximum. NA without such words before `value`.
+.flora_than <- function(text, value) {
+  m <- str_match(
+    str_to_lower(text),
+    paste0(
+      "(\\bnot? )?\\b(?:(less|thinner|shorter|smaller|fewer)|",
+      "more|thicker|longer|larger|wider) than (?:c\\. ?)?",
+      value,
+      "(?![\\d.]\\d|\\d)"
+    )
+  )
+  if (is.na(m[1])) {
+    NA_character_
+  } else if (is.na(m[2]) == is.na(m[3])) {
+    "minimum"
+  } else {
+    "maximum"
+  }
+}
+
 # Rows for one measurement string ("2-2.5 cm") via flora_parse_range() and
 # flora_num_rows(). `cq_text` supplies the commonness word and the wording that
-# bounds a single value. `wide_bounds = FALSE`: "less/thinner/shorter/smaller
-# than N" gives a maximum. `wide_bounds = TRUE` (Adema_1996) also reads "to c. N",
-# "up to N" and "N or fewer" as maximum, and "N ... or longer/more/wider" as
-# minimum.
+# bounds a single value (.flora_than()). `wide_bounds = TRUE` (Adema_1996) also
+# reads "to c. N", "up to N" and "N or fewer" as maximum, and "N ... or
+# longer/more/wider" as minimum.
 flora_value_rows <- function(
   trait,
   raw,
@@ -646,13 +666,8 @@ flora_value_rows <- function(
       ) {
         n$value_type <- "minimum"
       }
-    } else if (
-      str_detect(
-        lc,
-        paste0("(less|thinner|shorter|smaller) than ", r$lo, "\\b")
-      )
-    ) {
-      n$value_type <- "maximum"
+    } else {
+      n$value_type <- coalesce(.flora_than(lc, r$lo), n$value_type)
     }
   }
   n |>
@@ -698,14 +713,17 @@ flora_count_rows <- function(
   n <- flora_num_rows(r)
   # "fascicles to 8-flowered" (Palaquium majas, Chai_2002): the caller's
   # `value_txt` is the bare number
-  if (
-    identical(n$value_type, "mean") &&
+  if (identical(n$value_type, "mean")) {
+    if (
       str_detect(
         cq_text,
         paste0("(?<![\\d)] )\\bto (c\\. )?", n$value, "(?![\\d.])")
       )
-  ) {
-    n$value_type <- "maximum"
+    ) {
+      n$value_type <- "maximum"
+    } else {
+      n$value_type <- coalesce(.flora_than(cq_text, n$value), n$value_type)
+    }
   }
   n |>
     mutate(cq = if_else(is.na(cq) & !is.na(q), q, cq)) |>

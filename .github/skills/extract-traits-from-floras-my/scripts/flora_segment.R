@@ -136,7 +136,9 @@ flora_segment <- function(
       new = row_number() == 1 |
         str_detect(t, sec_re) |
         desc_line |
-        (after_blank & coalesce(str_detect(prev_text, "[.)]$"), TRUE))
+        # "c." is "circa", not a sentence end (B. conoidea, Prance_2012_2)
+        (after_blank &
+          coalesce(str_detect(prev_text, "(?<!\\bc)\\.$|\\)$"), TRUE))
     ) |>
     filter(t != "") |>
     mutate(par = cumsum(new)) |>

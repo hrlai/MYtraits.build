@@ -199,7 +199,7 @@ flora_read_pdf_lines <- function(
   first_line_re,
   last_pdf_page = Inf,
   running_head_re = NULL,
-  caption_re = "^(Map \\d+\\.|Figure \\d+\\.)",
+  caption_re = "^(Map \\d+|Figure \\d+( \\(continued\\))?)\\.",
   side_caption_re = "^(subsp|var)\\. [a-z]+.*\\.$|\\(\\)",
   side_indent = 30,
   drop_pages = NULL,

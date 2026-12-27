@@ -65,12 +65,12 @@ Worked examples, all in this repository:
 | `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 | `data/Pinard_2002` | Lecythidaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Chai_2002, 23 species | inferior ovary: hypanthium unmapped; calyx lobes joined in bud; cataphylls are not bracts; pseudopedicel is not the pedicel; stamen whorls counted; an unlikely size checked against the other species before a source fix |
 | `data/Kochummen_1995_2` | Celastraceae, TFSS vol. 1 | 2007 electronic text, scripted clause parser after Pinard_2002, 43 species and 1 subspecies | ovary sunk in a disc scored as half inferior; petal fusion apart from perianth fusion; exceptions a genus description names are not copied; a size range printed backwards kept unmapped |
-| `data/Tawan_2004` | Thymelaeaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Kochummen_1995_2, 36 species | one perianth whorl (calyx lobes as sepals and merism, its tube as flower shape); petaloid appendages and parastyles have no trait; immature fruits and incompletely known species ("sp. 1") not scored; sizes that contradict the description kept unmapped; species described only in a key |
+| `data/Tawan_2004` | Thymelaeaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Kochummen_1995_2, 36 species | one perianth whorl (calyx lobes as sepals and merism, its tube as flower shape); petaloid appendages and parastyles have no trait; immature fruits and incompletely known species ("sp. 1") not scored; sizes that contradict the description kept unmapped; 3 species described in full only in a key, fed to the parser |
 | `data/Chung_1995` | Cornaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 5 species and 2 subspecies | single-subspecies species carry the description at subspecies rank; varieties only in a key not scored and inherit nothing |
 | `data/DeWilde_2021` | Cornaceae, FPM vol. 8 | born-digital PDF, clauses typed with `flora_clauses.R`, 7 species and 4 varieties | four species described through one local variety; bud sizes by `entity_measured`; corolla length in bud, calyx limb and flowers per branch unmapped; climbers |
 | `data/Berhaman_1995_2` | Alangiaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 8 species and 1 key-only species | *Alangium* printed as its own family; no family description; key-only climber scored for habit only; a fruit size in cm read as mm |
-| `data/Soepadmo_1996` | Ulmaceae, TFSS vol. 2 | 2007 electronic text, clauses typed with `flora_clauses.R`, 10 species | male, female and mixed flowers and inflorescences by `entity_measured`; perianth lobes as sepals; numbers and units missing in the electronic text; genus Ecology not copied to species |
-| `data/Middleton_2004` | Apocynaceae, TFSS vol. 5 | born-digital PDF, scripted clause parser after Kochummen_1995_2, 32 species | paired follicles and drupes measured one by one (`entity_measured` follicle or mericarp); corolla sizes in bud unmapped; hairs, colour and seed number after an "apex" clause go back to the whole fruit; 3 species and 23 genera described only in keys have their habit only |
+| `data/Soepadmo_1996` | Ulmaceae, TFSS vol. 2 | 2007 electronic text, clauses typed with `flora_clauses.R`, 10 species | male, female and mixed flowers and inflorescences by `entity_measured`; perianth lobes as sepals; numbers and units missing in the electronic text; genus season and dispersers copied to species |
+| `data/Middleton_2004` | Apocynaceae, TFSS vol. 5 | born-digital PDF, scripted clause parser after Kochummen_1995_2, 34 species | paired follicles and drupes measured one by one (`entity_measured` follicle or mericarp); corolla sizes in bud unmapped; hairs, colour and seed number after an "apex" clause go back to the whole fruit; 2 native species described in full only in a key, fed to the parser; a cultivated species and 23 genera in keys have their habit only |
 | `data/Prance_2012_2` | Lecythidaceae, FPM vol. 3 | born-digital PDF, scripted clause parser with `flora_clauses.R`, 28 species and 2 subspecies | FPM counterpart of Pinard_2002; subspecies with their own descriptions after a key inherit from the species; organs the source calls unknown block copy-down; a size with no dimension named read as the length of a stalk |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
@@ -212,6 +212,15 @@ and silently returns about 190 of the 684 traits.
   same taxon. Excluded, misapplied and out-of-region taxa are not scored.
   In `taxon_flags.csv`, keep the `key annotation` status and count the new
   rows.
+- **Native species described in full, but only in a key: scored in full**
+  (user, 2026-12-27). An annotation as detailed as the numbered species
+  (leaves, flowers and fruits with sizes) is a description: keep its text in
+  `raw/manual_rows.csv` and pass it to the parser (`key_species`,
+  Tawan_2004, Middleton_2004). Family and genus values are copied to it.
+  This does not cover short key notes, cultivated species or infraspecific
+  taxa ("Infraspecific taxa"). Merged datasets that still score only the
+  habit of such species: Kochummen_2000 (72 figs), Jones_1995 and
+  Berhaman_1995_2 (#306).
 - **Regional counterparts.** Do not score a value borrowed from another FPM or
   TFSS treatment, even when quoted in the current treatment. That flora will be
   ingested as its own source; retaining the borrowed value would duplicate it.
@@ -247,8 +256,9 @@ invent an unprinted character.
 - Ignore keys as trait evidence. Their couplets are identification devices,
   not descriptions. Use them to detect taxon order and boundaries only. Do not
   parse a key lead or its dotted indicator line into `trait_data.csv`. The
-  one exception is the habit of a taxon omitted from detailed treatment
-  (standing rule "Habit is scored for every taxon").
+  exceptions are the habit of a taxon omitted from detailed treatment
+  (standing rule "Habit is scored for every taxon") and native species
+  described in full only in a key (standing rule after it).
 - Identify labelled blocks before parsing: `Distribution.`, `Ecology.`,
   `Uses.`, and `Taxonomy.` begin on the heading line. Species treatments also
   contain nomenclatural matter (`Basionym:`, `Type:`, `Synonym:` or
@@ -259,6 +269,12 @@ invent an unprinted character.
 - Description order is an extraction aid. A shift in this order normally marks
   a new organ, not a continuation of the previous character. Keep wording
   verbatim if clause ownership remains uncertain and flag the decision.
+- Check who owns a clause (wave 5 round 2): a stalk's size is not the
+  organ's ("ovary ellipsoid ... with a distinct stalk c. 2 mm long"); after a
+  fruit or seed tip, hairs, gloss and colour go back to the whole organ
+  ("apex acute, glabrous, rather glossy, green"); a commonness word belongs
+  to the word it stands by ("trees, often buttressed"); "buttresses absent"
+  is not buttressed.
 - The guides require metric SI abbreviations (`m`, `cm`, `mm`) and British
   English spelling. Preserve printed units and wording in raw fields; do not
   "correct" a source to fit an inferred convention.
@@ -1235,3 +1251,25 @@ are tracked by that marker
   "stigma shortly 3-lobed"). Now counted from the stigma lobes in Olacaceae
   (question 1 of Tipot_1995 and Phoon_2012). Options: keep, or count locules
   only (#294).
+- **A calyx as the only perianth whorl** (Tawan_2004 question 1). Now its lobes
+  are scored as perianth merism and measured as sepals (`entity_measured =
+  calyx lobe`), and its tube length is unmapped. Settled by: a botanist (#303).
+- **Scales in the flower** ("petaloid appendages" of Gonystylus, Tawan_2004
+  question 2). Now unmapped. Options: petals, or a new trait (#303).
+- **A stalk's one size with no dimension named** ("petioles 5--10 mm",
+  Barringtonia augusta, Prance_2012_2 question 4). Now scored as the length,
+  with a note. Options: keep, or leave unmapped (#303).
+- **Side veins "almost perpendicular"** to the midrib (Middleton_2004 question
+  6). Now scored as perpendicular there, unmapped in Turner_2014. Settled by:
+  the maintainer (#303).
+- **A one-chambered ovary** in Cornaceae and Alangiaceae (Chung_1995 question
+  1, Berhaman_1995_2 question 2). Now scored as one carpel. Settled by: a
+  botanist (#303).
+- **Numbers and units missing from the electronic Ulmaceae text**
+  (Soepadmo_1996 questions 1 and 2). Now the lengths are scored and mm is
+  taken from the key. Settled by: the printed 1996 volume (#303).
+- **Alangium names.** Berhaman_1995_2 has varieties of A. javanicum that
+  DeWilde_2021 treats as species, and another A. kurzii. Now kept as printed.
+  Settled by: a taxonomist (#303).
+- **Corolla length in bud, calyx rim length** (DeWilde_2021 questions 1 and 2).
+  Now unmapped. Settled by: a trait from AusTraits (APD), or a botanist (#303).
