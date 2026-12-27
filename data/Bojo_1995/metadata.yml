@@ -763,7 +763,11 @@ substitutions:
   - trait_name: stem_shape
     find: '4-angled winged'
     replace: 'angular winged'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Sonneratiaceae
+    replace: Lythraceae sp. [Sonneratiaceae; Bojo_1995]
+    reason: 'Manual alignment: Sonneratiaceae is included in Lythraceae in WCVP; no automatic match (MYtraits curation, 2026-12-28)'
+    taxonomic_resolution: family
 exclude_observations: .na
 questions:
   question1: |
