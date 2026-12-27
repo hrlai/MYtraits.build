@@ -1128,6 +1128,24 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttress'
     replace: 'buttressed'
+  - trait_name: leaf_base_shape
+    find: 'acute obtuse rotund'
+    replace: 'acute obtuse rounded'
+  - trait_name: leaf_base_shape
+    find: 'obtuse rotund'
+    replace: 'obtuse rounded'
+  - trait_name: leaf_base_shape
+    find: 'rotund'
+    replace: 'rounded'
+  - trait_name: leaf_base_shape
+    find: 'rotund obtuse'
+    replace: 'rounded obtuse'
+  - trait_name: leaf_base_shape
+    find: 'rotund obtuse cuneate'
+    replace: 'rounded obtuse cuneate'
+  - trait_name: leaf_base_shape
+    find: 'subrotund cuneate'
+    replace: 'rounded cuneate'
 taxonomic_updates:
   - find: Caesalpinioideae
     replace: Fabaceae sp. [Caesalpinioideae; Hou_2000]
