@@ -193,6 +193,10 @@ Prance_2012_config <- dataset_configure("data/Prance_2012/metadata.yml", definit
 Prance_2012_raw <- dataset_process("data/Prance_2012/data.csv", Prance_2012_config, schema, resource_metadata, unit_conversions)
 Prance_2012 <- dataset_update_taxonomy(Prance_2012_raw, taxon_list)
 
+Prance_2012_2_config <- dataset_configure("data/Prance_2012_2/metadata.yml", definitions)
+Prance_2012_2_raw <- dataset_process("data/Prance_2012_2/data.csv", Prance_2012_2_config, schema, resource_metadata, unit_conversions)
+Prance_2012_2 <- dataset_update_taxonomy(Prance_2012_2_raw, taxon_list)
+
 Pungga_1996_config <- dataset_configure("data/Pungga_1996/metadata.yml", definitions)
 Pungga_1996_raw <- dataset_process("data/Pungga_1996/data.csv", Pungga_1996_config, schema, resource_metadata, unit_conversions)
 Pungga_1996 <- dataset_update_taxonomy(Pungga_1996_raw, taxon_list)
@@ -300,6 +304,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Pinard_2002,
   Prance_1995,
   Prance_2012,
+  Prance_2012_2,
   Pungga_1996,
   Smith_2016,
   Soepadmo_2000,

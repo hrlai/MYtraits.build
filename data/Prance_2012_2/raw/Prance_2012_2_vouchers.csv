@@ -1,0 +1,93 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Barringtonia acutangula,lectotype,BM,,Hermann,Herb. Hermann 190,,Sri Lanka [Ceylon],,Sri Lanka,"Type, p.179",type of basionym Eugenia acutangula
+Barringtonia acutangula,lectotype,K,,Griffith,2425,,Melaka [Malacca],Melaka,Malaysia,"Type, p.179",type of synonym Stravadium demissum
+Barringtonia acutangula,holotype,K,,Evans,s.n.,1917-05,Labong-Endau,Pahang,Malaysia,"Type, p.179",type of synonym Barringtonia pedicellata
+Barringtonia acutangula,holotype,K,,Haniff & Nur,7555,,"Langkawi, Bt. Penarak",Kedah,Malaysia,"Type, p.179",type of synonym Barringtonia kedahensis
+Barringtonia acutangula,isotype,SING,,Haniff & Nur,7555,,"Langkawi, Bt. Penarak",Kedah,Malaysia,"Type, p.179",type of synonym Barringtonia kedahensis
+Barringtonia acutangula subsp. spicata,holotype,L,898.204.229,s.coll.,,,Java,Java,Indonesia,"Type, p.182",type of basionym Barringtonia spicata; country inferred (Java)
+Barringtonia acutangula subsp. spicata,isotype,U,,s.coll.,,,Java,Java,Indonesia,"Type, p.182",type of basionym Barringtonia spicata; country inferred (Java)
+Barringtonia acutangula subsp. spicata,holotype,K,,Lemarié,s.n.,,Vietnam,,Vietnam,"Type, p.183",type of synonym Barringtonia edaphocarpa
+Barringtonia asiatica,holotype,LINN,,Osbeck,s.n.,,"west of Java, Prinsen Island",Java,Indonesia,"Type, p.183",type of basionym Mammea asiatica; country inferred (Java)
+Barringtonia asiatica,isotype,S,,Osbeck,s.n.,,"west of Java, Prinsen Island",Java,Indonesia,"Type, p.183",type of basionym Mammea asiatica; country inferred (Java)
+Barringtonia asiatica,holotype,BM,,Forster,s.n.,,Tahiti,,French Polynesia,"Type, p.183",type of synonym Barringtonia speciosa; country inferred (Tahiti)
+Barringtonia augusta,holotype,K,,Wallich,3637,,"Tenasserim, Amherst",,Myanmar,"Type, p.185",
+Barringtonia augusta,isotype,BM,,Wallich,3637,,"Tenasserim, Amherst",,Myanmar,"Type, p.185",
+Barringtonia augusta,isotype,CGE,,Wallich,3637,,"Tenasserim, Amherst",,Myanmar,"Type, p.185",fragment
+Barringtonia badia,holotype,KEP,,Everett,FRI 14310,1970-06-03,"NE of Segamat, on E boundary of Segamat Wildlife Reserve",Johor,Malaysia,"Type, p.185",
+Barringtonia badia,isotype,K,,Everett,FRI 14310,1970-06-03,"NE of Segamat, on E boundary of Segamat Wildlife Reserve",Johor,Malaysia,"Type, p.185",
+Barringtonia badia,isotype,L,,Everett,FRI 14310,1970-06-03,"NE of Segamat, on E boundary of Segamat Wildlife Reserve",Johor,Malaysia,"Type, p.185",
+Barringtonia chaniana,holotype,KEP,,Chan,FRI 17564,1970-09-23,G. Pulai FR,Johor,Malaysia,"Type, p.186",type of basionym Abdulmajidia chaniana; fruiting
+Barringtonia chaniana,isotype,K,,Chan,FRI 17564,1970-09-23,G. Pulai FR,Johor,Malaysia,"Type, p.186",type of basionym Abdulmajidia chaniana; fruiting
+Barringtonia chaniana,isotype,L,,Chan,FRI 17564,1970-09-23,G. Pulai FR,Johor,Malaysia,"Type, p.186",type of basionym Abdulmajidia chaniana; fruiting
+Barringtonia conoidea,holotype,K,,Griffith,KD2423,,Peninsular Malaysia [Malaya],,Malaysia,"Type, p.187",
+Barringtonia conoidea,isotype,P,,Griffith,KD2423,,Peninsular Malaysia [Malaya],,Malaysia,"Type, p.187",
+Barringtonia corneri,holotype,SING,,Corner & Verdoon,s.n.,1930-04-23,G. Panti,Johor,Malaysia,"Type, p.188",
+Barringtonia filirachis,holotype,SING,,Corner,SFN 25890,1932-07-22,"Sg. Sedili, above Mawai",Johor,Malaysia,"Type, p.190",
+Barringtonia filirachis,isotype,BO,,Corner,SFN 25890,1932-07-22,"Sg. Sedili, above Mawai",Johor,Malaysia,"Type, p.190",
+Barringtonia filirachis,isotype,K,,Corner,SFN 25890,1932-07-22,"Sg. Sedili, above Mawai",Johor,Malaysia,"Type, p.190",
+Barringtonia fusiformis,lectotype,K,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,BM,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,E,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,GH,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,P,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,SING,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia fusiformis,isolectotype,UC,,King's Coll.,10388,,Ulu Bubong,Perak,Malaysia,"Type, p.191",
+Barringtonia glomerata,holotype,SING,,Md. Haniff,SFN21071,1928-04-17,"Kedah-Perak border, G. Bintang, Bt. Kuala Bintang",,Malaysia,"Type, p.192",
+Barringtonia glomerata,isotype,K,,Md. Haniff,SFN21071,1928-04-17,"Kedah-Perak border, G. Bintang, Bt. Kuala Bintang",,Malaysia,"Type, p.192",
+Barringtonia latiffiana,holotype,UKMB,,Jaman & Salleh,RJ 2052,1986-05-01,"Pulau Langkawi, G. Raya FR, via Sg. Kelian",Kedah,Malaysia,"Type, p.194",type of basionym Abdulmajidia latiffiana
+Barringtonia longipes,lectotype,P,,Krempf,s.n.,,[Annam],,Vietnam,"Type, p.195",
+Barringtonia longipes,isolectotype,BO,,Krempf,s.n.,,[Annam],,Vietnam,"Type, p.195",
+Barringtonia longipes,isolectotype,P,,Krempf,s.n.,,[Annam],,Vietnam,"Type, p.195",
+Barringtonia macrostachya,holotype,K,,Griffith,KD 2421,,Melaka [Malacca],Melaka,Malaysia,"Type, p.197",type of synonym Barringtonia cylindrostachya
+Barringtonia macrostachya,isotype,P,,Griffith,KD 2421,,Melaka [Malacca],Melaka,Malaysia,"Type, p.197",type of synonym Barringtonia cylindrostachya
+Barringtonia macrostachya,figure specimen,SING,SING99993,Ridley,s.n.,,,,,"Figure 4, p.198",A--D: leaf; rachis; fruit
+Barringtonia maxwelliana,holotype,KEP,,Kochummen,FRI 2898,,"Taiping, Bukit Larut [Maxwell Hill]",Perak,Malaysia,"Type, p.199",type of basionym Abdulmajidia maxwelliana
+Barringtonia norshamiae,holotype,KEP,,Everett,FRI 14099,1970-03-19,"Sg. Segamat, Labis FR, on G. Besar Massif, N of Kg. Tepoh, 600 m",Johor,Malaysia,"Type, p.199",
+Barringtonia norshamiae,isotype,K,,Everett,FRI 14099,1970-03-19,"Sg. Segamat, Labis FR, on G. Besar Massif, N of Kg. Tepoh, 600 m",Johor,Malaysia,"Type, p.199",
+Barringtonia norshamiae,isotype,L,,Everett,FRI 14099,1970-03-19,"Sg. Segamat, Labis FR, on G. Besar Massif, N of Kg. Tepoh, 600 m",Johor,Malaysia,"Type, p.199",
+Barringtonia pauciflora,holotype,SING,,King's Coll.,6355,1884-07,Larut,Perak,Malaysia,"Type, p.200",flowering
+Barringtonia pauciflora,isotype,BM,,King's Coll.,6355,1884-07,Larut,Perak,Malaysia,"Type, p.200",flowering
+Barringtonia pauciflora,isotype,K,,King's Coll.,6355,1884-07,Larut,Perak,Malaysia,"Type, p.200",flowering
+Barringtonia pauciflora,isotype,US,,King's Coll.,6355,1884-07,Larut,Perak,Malaysia,"Type, p.200",flowering
+Barringtonia payensiana,holotype,KEP,,Whitmore,FRI 4550,,Ulu Batang Kali,Selangor,Malaysia,"Type, p.201",
+Barringtonia payensiana,isotype,K,,Whitmore,FRI 4550,,Ulu Batang Kali,Selangor,Malaysia,"Type, p.201",
+Barringtonia pendula,holotype,K,,Griffith,s.n.,,Mergui,,Myanmar,"Type, p.202",type of basionym Careya pendula
+Barringtonia pendula,isotype,W,,Griffith,s.n.,,Mergui,,Myanmar,"Type, p.202",type of basionym Careya pendula
+Barringtonia pendula,lectotype,K,,King's Coll.,5746,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.202",type of synonym Barringtonia musiformis
+Barringtonia pendula,isolectotype,E,,King's Coll.,5746,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.202",type of synonym Barringtonia musiformis
+Barringtonia pendula,isolectotype,P,,King's Coll.,5746,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.202",type of synonym Barringtonia musiformis
+Barringtonia pendula,isolectotype,SING,,King's Coll.,5746,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.202",type of synonym Barringtonia musiformis
+Barringtonia racemosa,syntype,BM,,Hermann,"Herb. Hermann figs 212, 213, 339",,,,,"Type, p.203",type of basionym Eugenia racemosa
+Barringtonia racemosa,holotype,K,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.203",type of synonym Butonica inclyta
+Barringtonia racemosa,isotype,BM,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.203",type of synonym Butonica inclyta; fragment
+Barringtonia reticulata,holotype,L,898.204.205-207,Korthals,s.n.,,Borneo,,,"Type, p.205",type of basionym Stravadium reticulatum
+Barringtonia reticulata,isotype,U,,Korthals,s.n.,,Borneo,,,"Type, p.205",type of basionym Stravadium reticulatum
+Barringtonia reticulata,holotype,U,,Teijsmann,FB 4536,,"Sumatra, Mangala, Lampongs",Sumatra,Indonesia,"Type, p.205",type of synonym Barringtonia sumatrana; country inferred (Sumatra)
+Barringtonia reticulata,isotype,BO,,Teijsmann,FB 4536,,"Sumatra, Mangala, Lampongs",Sumatra,Indonesia,"Type, p.205",type of synonym Barringtonia sumatrana; country inferred (Sumatra)
+Barringtonia reticulata,isotype,K,,Teijsmann,FB 4536,,"Sumatra, Mangala, Lampongs",Sumatra,Indonesia,"Type, p.205",type of synonym Barringtonia sumatrana; country inferred (Sumatra)
+Barringtonia reticulata,isotype,L,,Teijsmann,FB 4536,,"Sumatra, Mangala, Lampongs",Sumatra,Indonesia,"Type, p.205",type of synonym Barringtonia sumatrana; country inferred (Sumatra)
+Barringtonia rimata,holotype,A,,Maxwell,84-37,1984-08-11,"Hat Yai, Ko Hong",Songkhla,Thailand,"Type, p.207",
+Barringtonia rimata,isotype,PSU,,Maxwell,84-37,1984-08-11,"Hat Yai, Ko Hong",Songkhla,Thailand,"Type, p.207",
+Barringtonia rimata,isotype,UKMB,,Maxwell,84-37,1984-08-11,"Hat Yai, Ko Hong",Songkhla,Thailand,"Type, p.207",
+Barringtonia rimata,figure specimen,,,,FRI 16438,,,,,"Figure 4, p.198","E--J: leafy shoot; rachis; fruit; seeds"
+Barringtonia scortechinii,lectotype,K,,King's Coll.,3854,,Larut,Perak,Malaysia,"Type, p.208",
+Barringtonia scortechinii,isolectotype,BM,,King's Coll.,3854,,Larut,Perak,Malaysia,"Type, p.208",
+Barringtonia scortechinii,isolectotype,K,,King's Coll.,3854,,Larut,Perak,Malaysia,"Type, p.208",
+Barringtonia scortechinii,holotype,K,,Kerr,15222,,"Trang, Kao Sung",Trang,Thailand,"Type, p.208",type of synonym Barringtonia scortechinii var. globosa
+Barringtonia scortechinii,isotype,BM,,Kerr,15222,,"Trang, Kao Sung",Trang,Thailand,"Type, p.208",type of synonym Barringtonia scortechinii var. globosa
+Barringtonia scortechinii,isotype,SING,,Kerr,15222,,"Trang, Kao Sung",Trang,Thailand,"Type, p.208",type of synonym Barringtonia scortechinii var. globosa
+Barringtonia terengganuensis,holotype,K,,Cockburn,FRI 8363,1968-05-31,"Ulu Sg. Terengganu, near Jeram Galong",Terengganu,Malaysia,"Type, p.209",
+Barringtonia terengganuensis,isotype,A,,Cockburn,FRI 8363,1968-05-31,"Ulu Sg. Terengganu, near Jeram Galong",Terengganu,Malaysia,"Type, p.209",
+Barringtonia terengganuensis,isotype,KEP,,Cockburn,FRI 8363,1968-05-31,"Ulu Sg. Terengganu, near Jeram Galong",Terengganu,Malaysia,"Type, p.209",
+Barringtonia terengganuensis,isotype,L,,Cockburn,FRI 8363,1968-05-31,"Ulu Sg. Terengganu, near Jeram Galong",Terengganu,Malaysia,"Type, p.209",
+Barringtonia zainudiniana,holotype,KLU,,Lo & Mahmud,111,1977-07-11,"Yan, G. Jerai",Kedah,Malaysia,"Type, p.210",type of basionym Abdulmajidia zainudiniana; type not located by the author (p. 211)
+Careya arborea,holotype,K,,Carey,s.n.,,India,,India,"Type, p.211",
+Careya arborea,figure specimen,,,,FRI 19912,,,,,"Figure 7, p.212",A--G: leafy twig; bud; flower; infructescence; fruit sections
+Planchonia grandis,holotype,K,,Ridley,6423,,"Botanic Gardens Singapore, Gardens Jungle",,Singapore,"Type, p.214",
+Planchonia grandis,isotype,BO,,Ridley,6423,,"Botanic Gardens Singapore, Gardens Jungle",,Singapore,"Type, p.214",
+Planchonia grandis,isotype,CAL,,Ridley,6423,,"Botanic Gardens Singapore, Gardens Jungle",,Singapore,"Type, p.214",
+Planchonia grandis,isotype,SING,,Ridley,6423,,"Botanic Gardens Singapore, Gardens Jungle",,Singapore,"Type, p.214",
+Planchonia grandis,figure specimen,,,Mohd Nur,s.n.,1935-10-22,,,,"Figure 8, p.215",A--C: leafy shoot; flower
+Planchonia grandis,figure specimen,,,,FRI 14501,,,,,"Figure 8, p.215",D--F: fruit; seed
+Planchonia valida,holotype,L,,Blume,233,,Java,Java,Indonesia,"Type, p.216",type of basionym Pirigara valida; country inferred (Java)
+Planchonia valida,isotype,BO,,Blume,233,,Java,Java,Indonesia,"Type, p.216",type of basionym Pirigara valida; country inferred (Java)

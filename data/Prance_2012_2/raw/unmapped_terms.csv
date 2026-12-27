@@ -1,0 +1,110 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,34,Lecythidaceae,"A pantropical family with 17 genera in 3 subfamilies with about 285 species Only members of the subfamily Planchonioideae in three genera, (Barringtonia with 25 species, Careya with one and Plancho...",173
+hypanthium,description,28,Barringtonia,hypanthium (ovary) obconical,175
+leaf lateral veins,count,27,Barringtonia acutangula,lateral veins 7--20 pairs,179
+fruits,description,26,Lecythidaceae,Fruits indehiscent,173
+inflorescences,description,26,Barringtonia,lateral or cauliflorous,175
+disc,description,24,Barringtonia,disc a thin or thick undulating ring surrounding the style base,175
+intercostal veins,venation,24,Barringtonia acutangula,intercostal veins finely reticulate and slightly prominent beneath,179
+hypanthium,indumentum,23,Barringtonia,glabrous or pulverulent,175
+leaf midrib,venation,21,Barringtonia,midrib prominent on both surfaces,175
+flowers,description,20,Lecythidaceae,Flowers usually large and showy,173
+leaf lateral veins,description,20,Barringtonia acutangula,looping but scarcely joining at the margin,179
+stamens,description,19,Lecythidaceae,the ring actinomorphic or prolonged on one side into a strap-like structure which arches over the summit of ovary in some neotropical species,173
+leaf acumen,size,18,Barringtonia acutangula,acumen 4--12 mm long,179
+sepals,description,17,Lecythidaceae,sepals 2--6 or rarely unlobed,173
+staminal tube,description,17,Barringtonia acutangula,staminal tube 1--4.5 mm high,179
+bracts,description,16,Barringtonia,Bracts small,175
+leaf blade,indumentum,15,Barringtonia acutangula,glabrous or hairy beneath,179
+hypanthium,size,14,Barringtonia asiatica,5--9 mm long,184
+staminodia,description,14,Barringtonia,the inner whorl or sometimes 2 or 3 reduced to shorter staminodia,175
+seeds,description,13,Barringtonia,large,175
+cataphylls,description,12,Barringtonia augusta,Cataphylls lanceolate to triangular,185
+petals,description,11,Lecythidaceae,infrequently 12 or 18,173
+bracteole,description,10,Barringtonia,bracteoles very small,175
+leaf lateral veins,venation,10,Barringtonia augusta,above midrib flat and lateral veins slightly raised,185
+leaf midrib,description,10,Planchonia,plane or prominulous above,213
+rachis,indumentum,10,Barringtonia badia,densely ferruginous pubescent,186
+leaves base,description,8,Planchonia,base slightly decurrent onto petioles,213
+petiole,description,8,Barringtonia,petioles flat above,175
+flowers margin,description,6,Barringtonia,the margin of apical pore similar in structure to that of free sepals,175
+inflorescences,indumentum,6,Barringtonia,glabrous or pulverulent,175
+cataphylls,size,5,Barringtonia asiatica,Cataphylls 1.5--3 x 0.75--1 cm long,184
+fruits base,description,5,Barringtonia corneri,tapering to base,190
+leaves apex,description,5,Barringtonia badia,apex mucronate,186
+ovary,description,5,Barringtonia,usually tapering into pedicel,175
+rachis,description,5,Barringtonia glomerata,6--7 mm thick,194
+sepals,indumentum,5,Careya,ciliate at apex,211
+calyx,division,4,Barringtonia asiatica,rupturing into 2 unequal segments,184
+embryo,description,4,Lecythidaceae,embryos undifferentiated or with plano-convex or foliaceous cotyledons,173
+stipules,description,4,Lecythidaceae,Stipules absent or minute and caducous,173
+style,description,4,Lecythidaceae,undivided,173
+bracteole,persistence,3,Barringtonia,caducous,175
+calyx,description,3,Barringtonia,calyx chartaceous,175
+flowers apex,description,3,Barringtonia maxwelliana,apex obtuse,199
+flowers base,description,3,Planchonia,base slightly united into a tube,214
+leaf blade,description,3,Barringtonia,laminas longer than broad,175
+leaf scars,description,3,Barringtonia,leaf scars distinct,175
+leaves,description,3,Lecythidaceae,(rarely opposite and clustered),173
+ovule,description,3,Barringtonia,rarely more,175
+stamens,count,3,Barringtonia,stamens numerous,175
+style,size,3,Lecythidaceae,style short or long,173
+anthers,description,2,Lecythidaceae,anthers bilocular,173
+bracts,persistence,2,Barringtonia,caducous,175
+calyx,indumentum,2,Barringtonia corneri,glabrous,190
+calyx,persistence,2,Barringtonia,persistent,175
+embryo,presence,2,Barringtonia,Without cotyledons but with a spiral of minute scales towards apex,175
+filaments,description,2,Planchonia grandis,white distally,214
+fruit layers,description,2,Barringtonia,exocarp thin,175
+fruits,size,2,Barringtonia macrocarpa,6--12.5 cm long,196
+fruits stalk,size,2,Barringtonia corneri,stalk c. 8 mm long,190
+habit,description,2,Barringtonia corneri,Small,188
+intercostal veins,description,2,Barringtonia badia,plane above,186
+leaf acumen,description,2,Planchonia grandis,the tip blunt,214
+leaf margin,description,2,Careya,decurrent onto petiole,211
+ovary,indumentum,2,Barringtonia reticulata,glabrous,205
+ovary,size,2,Careya,7 mm diameter,211
+ovule,count,2,Careya,with many ovules per locule,211
+rachis,size,2,Barringtonia glomerata,the rachis (in bud) 25 cm long,194
+stipules,persistence,2,Barringtonia,caducous,175
+style,persistence,2,Barringtonia,persistent often even on fruit,175
+twigs,description,2,Careya arborea,twigs 6--9 mm thick,211
+bark,description,1,Planchonia valida,scaling in small irregular pieces,216
+bole,description,1,Barringtonia maxwelliana,bole slightly gnarled,199
+bole,size,1,Barringtonia scortechinii,1 m wide and 5 cm thick,208
+cataphylls,count,1,Barringtonia corneri,Cataphylls numerous,190
+cataphylls,indumentum,1,Barringtonia augusta,glabrous,185
+disc,indumentum,1,Barringtonia asiatica,disc a thick glabrous ring,184
+endosperm,description,1,Lecythidaceae,endosperm lacking or very scanty,173
+flower buds,description,1,Barringtonia,flower buds globular,175
+flowers,size,1,Barringtonia badia,small 3--4 mm long,186
+flowers base,size,1,Lecythidaceae,base or throughout the length of the locule,173
+flowers margin,indumentum,1,Barringtonia longipes,the margins slightly ciliate,195
+fruits,persistence,1,Barringtonia corneri,4-angled with persistent sepals at apex,190
+fruits wings,description,1,Barringtonia conoidea,the wings 12--17 x 6--13 mm,188
+fruits wings,size,1,Barringtonia augusta,with undulating wings 3--5mm wide,185
+growth,description,1,Barringtonia,Growth in flushes with an open terminal bud,175
+inflorescences,size,1,Planchonia,generally less than 15 cm long,213
+leaf blade,size,1,Careya arborea,commonly almost as wide as long,211
+leaf blade,surface,1,Barringtonia corneri,bullate,188
+leaf lateral veins,branching,1,Barringtonia asiatica,looping and branching dichotomously towards the margin,184
+leaf scars,branching,1,Planchonia,Leaf scars distinct on branchlets,213
+leaves,size,1,Careya,almost as broad as long,211
+leaves base,size,1,Careya arborea,tapering to a long narrow base and diminishing onto petioles,211
+living bark,description,1,Planchonia valida,living bark 10--15 mm thick beefy red outside,216
+ovary,fusion,1,Planchonia,adnate to calyx tube,214
+peduncle,description,1,Barringtonia,peduncle often with a tuft of cataphylls at base,175
+pericarp,count,1,Careya,with numerous seeds embedded in a pulp,211
+pericarp,description,1,Planchonia,3--4 locular,214
+petals,fusion,1,Barringtonia,adnate to the short staminal tube,175
+petals,indumentum,1,Barringtonia pauciflora,glabrous,201
+petiole,indumentum,1,Barringtonia glomerata,glabrous,194
+sapwood,description,1,Planchonia valida,Sapwood dirty white,216
+seeds,count,1,Careya arborea,Seeds numerous,211
+seeds,presence,1,Lecythidaceae,Seeds winged or without wings,173
+sepals,persistence,1,Planchonia,sepals persistent,214
+stamens,persistence,1,Planchonia,stamens and corolla caducous as a whole,214
+stamens,size,1,Lecythidaceae,often with long filaments,173
+staminodia,size,1,Barringtonia reticulata,staminodia c. 7 mm long,205
+stigma,description,1,Barringtonia,the stigma slightly knob-like,175
+testa,description,1,Barringtonia,membranous,175
