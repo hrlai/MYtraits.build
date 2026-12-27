@@ -927,9 +927,6 @@ substitutions:
     find: 'pinkish'
     replace: 'pink'
   - trait_name: flower_colour
-    find: 'reddish'
-    replace: 'red_brown'
-  - trait_name: flower_colour
     find: 'white'
     replace: 'white_cream'
   - trait_name: flower_colour
@@ -965,9 +962,6 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow white'
     replace: 'yellow_orange white_cream'
-  - trait_name: flower_colour
-    find: 'yellow white reddish'
-    replace: 'yellow_orange white_cream red_brown'
   - trait_name: flower_perianth_symmetry
     find: 'radially symmetrical'
     replace: 'actinomorphic_general'
@@ -1509,9 +1503,6 @@ substitutions:
     find: 'lanceolate elliptic subfalcate'
     replace: 'lanceolate elliptical falcate'
   - trait_name: flower_colour_detailed
-    find: 'reddish'
-    replace: 'red'
-  - trait_name: flower_colour_detailed
     find: 'pinkish'
     replace: 'pink'
   - trait_name: leaf_base_shape
@@ -1632,9 +1623,6 @@ substitutions:
     find: 'subcorymb cyme'
     replace: 'corymb cyme'
   - trait_name: flower_colour_detailed
-    find: 'white reddish'
-    replace: 'white red'
-  - trait_name: flower_colour_detailed
     find: 'yellow creamy'
     replace: 'yellow cream'
   - trait_name: leaf_arrangement
@@ -1643,6 +1631,18 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'asymmetric obtuse subcordate acute cuneate'
     replace: 'oblique obtuse cordate acute cuneate'
+  - trait_name: flower_colour_detailed
+    find: 'creamy green white'
+    replace: 'cream green white'
+  - trait_name: flower_scent_production
+    find: 'fragrance'
+    replace: 'scent_produced'
+  - trait_name: fruit_shape
+    find: 'laterally_compressed'
+    replace: 'flattened'
+  - trait_name: leaf_shape
+    find: 'subrotund obovate'
+    replace: 'orbicular obovate'
 taxonomic_updates:
   - find: Dysoxylum mollissimum subsp. mollissimum
     replace: Dysoxylum mollissimum
