@@ -156,7 +156,8 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Family and Ficus genus Ecology statements (raw/manual_rows.csv); several levels, so not copied down.
+      Family and Ficus genus Ecology statements (raw/manual_rows.csv); the
+      Ficus statement is copied to its species (user, 2026-12-27).
   - var_in: flower_anther_length
     unit_in: unit
     trait_name: flower_anther_length
@@ -1134,6 +1135,9 @@ substitutions:
   - trait_name: bark_colour
     find: 'greenish white'
     replace: 'green white'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite subverticillate'
+    replace: 'opposite whorled'
 taxonomic_updates:
   - find: Artocarpus primackiana
     replace: Artocarpus primackii
@@ -1232,7 +1236,8 @@ questions:
     pollinated by fig-wasps which are species-specific" (p. 214) is scored
     as pollination_vector_known = wasp at genus rank and copied to the 70
     described Ficus species (inferred_from_genus). Confirm the copy-down of
-    an Ecology statement (the copy-down rule was written for descriptions).
+    an Ecology statement on pollination (seasons and dispersers of a genus
+    are copied: user, 2026-12-27).
   question6: |
     Ficus cumingii height. The habit is printed "Dioecious shrub, up to 4 cm
     tall" (p. 268), probably a misprint for 4 m. The height is not scored
