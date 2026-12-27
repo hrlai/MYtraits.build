@@ -57,6 +57,10 @@ Both_2021_config <- dataset_configure("data/Both_2021/metadata.yml", definitions
 Both_2021_raw <- dataset_process("data/Both_2021/data.csv", Both_2021_config, schema, resource_metadata, unit_conversions)
 Both_2021 <- dataset_update_taxonomy(Both_2021_raw, taxon_list)
 
+Bramley_2011_config <- dataset_configure("data/Bramley_2011/metadata.yml", definitions)
+Bramley_2011_raw <- dataset_process("data/Bramley_2011/data.csv", Bramley_2011_config, schema, resource_metadata, unit_conversions)
+Bramley_2011 <- dataset_update_taxonomy(Bramley_2011_raw, taxon_list)
+
 Burslem_2022_config <- dataset_configure("data/Burslem_2022/metadata.yml", definitions)
 Burslem_2022_raw <- dataset_process("data/Burslem_2022/data.csv", Burslem_2022_config, schema, resource_metadata, unit_conversions)
 Burslem_2022 <- dataset_update_taxonomy(Burslem_2022_raw, taxon_list)
@@ -96,6 +100,10 @@ DeKok_2023 <- dataset_update_taxonomy(DeKok_2023_raw, taxon_list)
 DeWilde_2000_config <- dataset_configure("data/DeWilde_2000/metadata.yml", definitions)
 DeWilde_2000_raw <- dataset_process("data/DeWilde_2000/data.csv", DeWilde_2000_config, schema, resource_metadata, unit_conversions)
 DeWilde_2000 <- dataset_update_taxonomy(DeWilde_2000_raw, taxon_list)
+
+DeWilde_2007_config <- dataset_configure("data/DeWilde_2007/metadata.yml", definitions)
+DeWilde_2007_raw <- dataset_process("data/DeWilde_2007/data.csv", DeWilde_2007_config, schema, resource_metadata, unit_conversions)
+DeWilde_2007 <- dataset_update_taxonomy(DeWilde_2007_raw, taxon_list)
 
 DeWilde_2018_config <- dataset_configure("data/DeWilde_2018/metadata.yml", definitions)
 DeWilde_2018_raw <- dataset_process("data/DeWilde_2018/data.csv", DeWilde_2018_config, schema, resource_metadata, unit_conversions)
@@ -294,6 +302,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Both_2019,
   Both_2019_2,
   Both_2021,
+  Bramley_2011,
   Burslem_2022,
   Burslem_2022_2,
   CampbellGasis_1996,
@@ -304,6 +313,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Coode_2018,
   DeKok_2023,
   DeWilde_2000,
+  DeWilde_2007,
   DeWilde_2018,
   DeWilde_2021,
   Hou_2000,

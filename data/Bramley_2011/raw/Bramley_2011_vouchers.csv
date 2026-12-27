@@ -1,0 +1,189 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Callicarpa anomala,holotype,K,,Haviland,760,,"Kuching district, Penkuelen Ampat",Sarawak,Malaysia,"Type, p.17",
+Callicarpa barbata,holotype,K,,Haviland,3043,1893-03,"Rejang, Kapit district",Sarawak,Malaysia,"Type, p.17",
+Callicarpa barbata,isotype,SAR,,Haviland,3043,1893-03,"Rejang, Kapit district",Sarawak,Malaysia,"Type, p.17",
+Callicarpa erioclona,holotype,B,,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa erioclona,isotype,BM,,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa erioclona,isotype,E,,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa erioclona,isotype,NY,,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa erioclona,isotype,K,K 000194942,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa erioclona,isotype,TCD,,Cuming,911,,Luzon,,Philippines,"Type, p.18","holotype n.v., destroyed?; NY seen as a scanned image; TCD n.v."
+Callicarpa fulvohirsuta,holotype,PNH,,Clemens,9846,1915-10-29,"Mt. Kinabalu, Kibayau to Kaung",Sabah,Malaysia,"Type, p.19",holotype probably destroyed
+Callicarpa fulvohirsuta,isotype,A,,Clemens,9846,1915-10-29,"Mt. Kinabalu, Kibayau to Kaung",Sabah,Malaysia,"Type, p.19",holotype probably destroyed
+Callicarpa fulvohirsuta,isotype,K,,Clemens,9846,1915-10-29,"Mt. Kinabalu, Kibayau to Kaung",Sabah,Malaysia,"Type, p.19",holotype probably destroyed
+Callicarpa glabrifolia,holotype,K,K 000194835,J. Dransfield et al.,7160,1992-02-22,"Temburong district, Bukit Belalong",,Brunei,"Type, p.20",
+Callicarpa glabrifolia,isotype,BRUN,,J. Dransfield et al.,7160,1992-02-22,"Temburong district, Bukit Belalong",,Brunei,"Type, p.20",
+Callicarpa glabrifolia,isotype,KEP,,J. Dransfield et al.,7160,1992-02-22,"Temburong district, Bukit Belalong",,Brunei,"Type, p.20",
+Callicarpa glabrifolia,isotype,L,,J. Dransfield et al.,7160,1992-02-22,"Temburong district, Bukit Belalong",,Brunei,"Type, p.20",
+Callicarpa glabrifolia,isotype,SAR,,J. Dransfield et al.,7160,1992-02-22,"Temburong district, Bukit Belalong",,Brunei,"Type, p.20",
+Callicarpa havilandii,lectotype,K,,Haviland & Hose,3549,,,Sarawak,Malaysia,"Type, p.20",lectotype designated by Bramley 2009
+Callicarpa havilandii,isolectotype,L,L 0003858,Haviland & Hose,3549,,,Sarawak,Malaysia,"Type, p.20",lectotype designated by Bramley 2009
+Callicarpa hispida,holotype,SAN,,Kowaka & Hotta,1245,1969-11-15,"Lahad Datu district, between Kampong Silah and summit of Mt. Silam",Sabah,Malaysia,"Type, p.22",
+Callicarpa hispida,isotype,L,,Kowaka & Hotta,1245,1969-11-15,"Lahad Datu district, between Kampong Silah and summit of Mt. Silam",Sabah,Malaysia,"Type, p.22",
+Callicarpa involucrata,holotype,PNH,,Ramos,1395,,Batu Lima near Sandakan,Sabah,Malaysia,"Type, p.23",holotype probably destroyed; collected Sept.–Dec. 1920
+Callicarpa involucrata,isotype,A,,Ramos,1395,,Batu Lima near Sandakan,Sabah,Malaysia,"Type, p.23",holotype probably destroyed; collected Sept.–Dec. 1920
+Callicarpa involucrata,isotype,K,K000194454,Ramos,1395,,Batu Lima near Sandakan,Sabah,Malaysia,"Type, p.23",holotype probably destroyed; collected Sept.–Dec. 1920
+Callicarpa involucrata,isotype,L,,Ramos,1395,,Batu Lima near Sandakan,Sabah,Malaysia,"Type, p.23",holotype probably destroyed; collected Sept.–Dec. 1920
+Callicarpa kinabaluensis,holotype,BO,,Clemens & Clemens,31348,1933-01-24,Penibukan,Sabah,Malaysia,"Type, p.24",
+Callicarpa kinabaluensis,isotype,A,,Clemens & Clemens,31348,1933-01-24,Penibukan,Sabah,Malaysia,"Type, p.24",
+Callicarpa kinabaluensis,isotype,BM,,Clemens & Clemens,31348,1933-01-24,Penibukan,Sabah,Malaysia,"Type, p.24",
+Callicarpa kinabaluensis,isotype,K,K 000194830,Clemens & Clemens,31348,1933-01-24,Penibukan,Sabah,Malaysia,"Type, p.24",
+Callicarpa kinabaluensis,isotype,L,L 0003852,Clemens & Clemens,31348,1933-01-24,Penibukan,Sabah,Malaysia,"Type, p.24",
+Callicarpa longifolia,holotype,P-LA,,Sonnerat,s.n.,,Malacca,Melaka,Malaysia,"Type, p.25",seen on microfiche
+Callicarpa pentandra,lectotype,K,,Rel. Robins.,1860,1913-10-24,"Amboina, Soja",,Indonesia,"Type, p.26",lectotype designated by Bramley 2009
+Callicarpa pentandra,holotype,L,L 0003897/3898,Amdjah,665,,"E Kalimantan, Sg. Tulit",,Indonesia,"Type, p.26",type of synonym Geunsia quaternifolia
+Callicarpa pentandra,isotype,BO,,Amdjah,665,,"E Kalimantan, Sg. Tulit",,Indonesia,"Type, p.26",type of synonym Geunsia quaternifolia
+Callicarpa pentandra,holotype,L,L 0003895,Hallier f.,B 348,,"W Kalimantan, Lombok Utan Isl.",,Indonesia,"Type, p.26",type of synonym Geunsia homeophylla
+Callicarpa pentandra,isotype,BO,,Hallier f.,B 348,,"W Kalimantan, Lombok Utan Isl.",,Indonesia,"Type, p.26",type of synonym Geunsia homeophylla
+Callicarpa saccata,holotype,L,L 0003856,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa saccata,isotype,K,,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa saccata,isotype,KEP,KEP 74012,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa saccata,isotype,SAN,,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa saccata,isotype,SAR,,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa saccata,isotype,SING,,Sibat ak Luang,S 23637,,"Bukit Iju, Ulu Arip, Balingian",Sarawak,Malaysia,"Type, p.28",
+Callicarpa scandens,holotype,SAN,,Aban & Petrus,SAN 90680,1979-11-10,"Kinabatangan district, Ulu Sg. Lokan",Sabah,Malaysia,"Type, p.29",
+Callicarpa scandens,isotype,K,,Aban & Petrus,SAN 90680,1979-11-10,"Kinabatangan district, Ulu Sg. Lokan",Sabah,Malaysia,"Type, p.29",
+Callicarpa stapfii,lectotype,K,,Haviland,1305,,Mt Kinabalu,Sabah,Malaysia,"Type, p.30",lectotype designated by Bramley 2009
+Callicarpa stapfii,isolectotype,K,,Haviland,1305,,Mt Kinabalu,Sabah,Malaysia,"Type, p.30",lectotype designated by Bramley 2009
+Callicarpa stapfii,isolectotype,SAR,,Haviland,1305,,Mt Kinabalu,Sabah,Malaysia,"Type, p.30",lectotype designated by Bramley 2009
+Callicarpa stapfii,holotype,A,,D.D. Wood,1194,1924-04-08,“Limbo”,Sabah,Malaysia,"Type, p.30",type of synonym Callicarpa woodii
+Callicarpa superposita,holotype,PNH,,Evangelista (D.D.Wood),1227,1924-07-14,Semporna,Sabah,Malaysia,"Type, p.31","holotype n.v., destroyed?"
+Callicarpa superposita,isotype,A,,Evangelista (D.D.Wood),1227,1924-07-14,Semporna,Sabah,Malaysia,"Type, p.31","holotype n.v., destroyed?"
+Callicarpa superposita,isotype,K,K000194727,Evangelista (D.D.Wood),1227,1924-07-14,Semporna,Sabah,Malaysia,"Type, p.31","holotype n.v., destroyed?"
+Callicarpa teneriflora,holotype,K,,Church et al.,2062,1995-02-18,"W Kalimantan, Serawai, Sg. Merah, 2 km to SW along perennial stream of Sg. Labang",,Indonesia,"Type, p.31",
+Callicarpa teneriflora,isotype,A,,Church et al.,2062,1995-02-18,"W Kalimantan, Serawai, Sg. Merah, 2 km to SW along perennial stream of Sg. Labang",,Indonesia,"Type, p.31",
+Callicarpa teneriflora,isotype,BO,,Church et al.,2062,1995-02-18,"W Kalimantan, Serawai, Sg. Merah, 2 km to SW along perennial stream of Sg. Labang",,Indonesia,"Type, p.31",
+Callicarpa teneriflora,isotype,L,,Church et al.,2062,1995-02-18,"W Kalimantan, Serawai, Sg. Merah, 2 km to SW along perennial stream of Sg. Labang",,Indonesia,"Type, p.31",
+Clerodendrum adenophysum,syntype,,,Korthals,s.n.,,"Sumatra, Palembang, Dukuh",,Indonesia,"Type, p.34",n.v.; no herbarium given
+Clerodendrum adenophysum,syntype,BO,,Hallier f.,B2506,1894-02-12,"W Kalimantan, Kelam Mts., near Sintang",,Indonesia,"Type, p.34",n.v.
+Clerodendrum adenophysum,syntype,L,L 0062788,Korthals,s.n.,,"SE Kalimantan, Martapura",,Indonesia,"Type, p.34",
+Clerodendrum disparifolium,lectotype,L,,Blume,‘795’,,"Java, G. Seribu",,Indonesia,"Type, p.36","lectotypification cited as Mabberley 2010, submitted; NY seen as an image"
+Clerodendrum disparifolium,isolectotype,NY,,Blume,‘795’,,"Java, G. Seribu",,Indonesia,"Type, p.36","lectotypification cited as Mabberley 2010, submitted; NY seen as an image"
+Gmelina elliptica,holotype,LINN,,,,,East Indies,,,"Type, p.40","printed as 'Type: East Indies, undated'; no collector given; seen on microfiche"
+Gmelina uniflora,holotype,K,K 000192583,Motley,1204,,"S Kalimantan, Banjermassing (Banjarmasin)",,Indonesia,"Type, p.40",collected 1857–1858
+Premna oblongata,holotype,BO,,Koorders,14360ß,1893-11-06,"E Java, Res. Besoeki (= Besuki), Idjenplateau",,Indonesia,"Type, p.44",
+Premna oblongata,isotype,BO,,Koorders,14360ß,1893-11-06,"E Java, Res. Besoeki (= Besuki), Idjenplateau",,Indonesia,"Type, p.44",
+Premna oblongata,isotype,K,K 000646766,Koorders,14360ß,1893-11-06,"E Java, Res. Besoeki (= Besuki), Idjenplateau",,Indonesia,"Type, p.44",
+Premna oblongata,isotype,L,,Koorders,14360ß,1893-11-06,"E Java, Res. Besoeki (= Besuki), Idjenplateau",,Indonesia,"Type, p.44",
+Premna odorata,neotype,BRI,,Tadena,PNH 9602,1949-02-28,"Laguna Prov., Mt. Makiling",,Philippines,"Type, p.44",neotype designated by Munir 1984
+Premna odorata,isoneotype,BM,,Tadena,PNH 9602,1949-02-28,"Laguna Prov., Mt. Makiling",,Philippines,"Type, p.44",neotype designated by Munir 1984
+Premna pallescens,holotype,SING,,Haviland,3052,1893-03-24,Kuching,Sarawak,Malaysia,"Type, p.45",
+Premna pallescens,isotype,K,K 000646786,Haviland,3052,1893-03-24,Kuching,Sarawak,Malaysia,"Type, p.45",
+Premna serratifolia,lectotype,LINN,,Koenig,s.n.,,,,India,"Type, p.46",= Herb. Linn. 782.4; lectotype designated by Munir 1984
+Premna trichostoma,holotype,L,,Horsfield,s.n.,,"Java, Banjoemas",,Indonesia,"Type, p.48",collected 1802–1818
+Premna trichostoma,isotype,BM,,Horsfield,s.n.,,"Java, Banjoemas",,Indonesia,"Type, p.48",collected 1802–1818
+Premna trichostoma,isotype,K,,Horsfield,s.n.,,"Java, Banjoemas",,Indonesia,"Type, p.48",collected 1802–1818
+Teijsmanniodendron ahernianum,holotype,PNH,,Merrill,1007,1902-08,"Luzon, Principe Prov., Baler",,Philippines,"Type, p.53",holotype n.v.
+Teijsmanniodendron ahernianum,isotype,K,,Merrill,1007,1902-08,"Luzon, Principe Prov., Baler",,Philippines,"Type, p.53",holotype n.v.
+Teijsmanniodendron bintuluense,holotype,SAR,,Paul P.K. Chai,S 31713,1972-09-17,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.54",
+Teijsmanniodendron bintuluense,isotype,K,,Paul P.K. Chai,S 31713,1972-09-17,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.54",
+Teijsmanniodendron bintuluense,isotype,L,L 0003951 & L 0003952,Paul P.K. Chai,S 31713,1972-09-17,"Bintulu district, Segan FR",Sarawak,Malaysia,"Type, p.54",
+Teijsmanniodendron bogoriense,neotype,L,,Kostermans,s.n.,1949-11,"Java, Bogor Botanic Gardens, XI.G.82",,Indonesia,"Type, p.54",neotype designated by de Kok et al. 2009; cultivated plant
+Teijsmanniodendron bogoriense,isoneotype,BO,,Kostermans,s.n.,1949-11,"Java, Bogor Botanic Gardens, XI.G.82",,Indonesia,"Type, p.54",neotype designated by de Kok et al. 2009; cultivated plant
+Teijsmanniodendron bogoriense,isoneotype,K,,Kostermans,s.n.,1949-11,"Java, Bogor Botanic Gardens, XI.G.82",,Indonesia,"Type, p.54",neotype designated by de Kok et al. 2009; cultivated plant
+Teijsmanniodendron bullatum,holotype,SAR,,Ashton,S 19587,1963-10-21,"Mukah district, Ulu Kenyana",Sarawak,Malaysia,"Type, p.56",
+Teijsmanniodendron bullatum,isotype,K,,Ashton,S 19587,1963-10-21,"Mukah district, Ulu Kenyana",Sarawak,Malaysia,"Type, p.56",
+Teijsmanniodendron bullatum,isotype,L,,Ashton,S 19587,1963-10-21,"Mukah district, Ulu Kenyana",Sarawak,Malaysia,"Type, p.56",
+Teijsmanniodendron coriaceum,lectotype,K,,Griffith,6065,,Malacca,Melaka,Malaysia,"Type, p.58",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron coriaceum,isolectotype,SING,,Griffith,6065,,Malacca,Melaka,Malaysia,"Type, p.58",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron glabrum,lectotype,K,,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron glabrum,isolectotype,A,,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron glabrum,isolectotype,BO,,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron glabrum,isolectotype,BM,,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron glabrum,isolectotype,L,L 0003957,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron glabrum,isolectotype,NY,,Elmer,21320,,near Tawau,Sabah,Malaysia,"Type, p.59",lectotype designated by de Kok et al. 2009; collected Oct. 1922–March 1923
+Teijsmanniodendron havilandii,lectotype,K,,Haviland,861,,"Simunjan district, Sadong Hill",Sarawak,Malaysia,"Type, p.60",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron havilandii,isolectotype,K,,Haviland,861,,"Simunjan district, Sadong Hill",Sarawak,Malaysia,"Type, p.60",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron havilandii,isolectotype,SAR,,Haviland,861,,"Simunjan district, Sadong Hill",Sarawak,Malaysia,"Type, p.60",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron hollrungii,holotype,B,,Hollrung,377,,Hatzfeldhafen,,Papua New Guinea,"Type, p.61",
+Teijsmanniodendron hollrungii,isotype,BO,,Hollrung,377,,Hatzfeldhafen,,Papua New Guinea,"Type, p.61",
+Teijsmanniodendron hollrungii,isotype,K,K 000223745,Hollrung,377,,Hatzfeldhafen,,Papua New Guinea,"Type, p.61",
+Teijsmanniodendron holophyllum,holotype,K,K 000498353,Creagh [Hugh Low],s.n.,1895-04,Sandakan,Sabah,Malaysia,"Type, p.62",
+Teijsmanniodendron latiffii,holotype,SAR,,Sibat ak Luang,S 22819,1965-05-01,"Marudi district, Sg. Mentagai",Sarawak,Malaysia,"Type, p.62",
+Teijsmanniodendron latiffii,isotype,K,,Sibat ak Luang,S 22819,1965-05-01,"Marudi district, Sg. Mentagai",Sarawak,Malaysia,"Type, p.62",
+Teijsmanniodendron latiffii,isotype,L,,Sibat ak Luang,S 22819,1965-05-01,"Marudi district, Sg. Mentagai",Sarawak,Malaysia,"Type, p.62",
+Teijsmanniodendron latiffii,isotype,KEP,KEP 107539,Sibat ak Luang,S 22819,1965-05-01,"Marudi district, Sg. Mentagai",Sarawak,Malaysia,"Type, p.62",
+Teijsmanniodendron obscurinerve,holotype,SAN,,Matin Pikkoh,SAN 67646,1984-09-24,"Labuk Sugut district, Kuala Sg. Sasau",Sabah,Malaysia,"Type, p.64",
+Teijsmanniodendron obscurinerve,isotype,K,,Matin Pikkoh,SAN 67646,1984-09-24,"Labuk Sugut district, Kuala Sg. Sasau",Sabah,Malaysia,"Type, p.64",
+Teijsmanniodendron obscurinerve,isotype,KEP,,Matin Pikkoh,SAN 67646,1984-09-24,"Labuk Sugut district, Kuala Sg. Sasau",Sabah,Malaysia,"Type, p.64",
+Teijsmanniodendron pteropodum,holotype,L,,Teijsmann,s.n.,,"Sumatra, Palembang, Dangku Lematang",,Indonesia,"Type, p.65",
+Teijsmanniodendron pteropodum,isotype,BO,,Teijsmann,s.n.,,"Sumatra, Palembang, Dangku Lematang",,Indonesia,"Type, p.65",
+Teijsmanniodendron pteropodum,isotype,K,,Teijsmann,s.n.,,"Sumatra, Palembang, Dangku Lematang",,Indonesia,"Type, p.65",
+Teijsmanniodendron punctatum,holotype,SAR,,Othman Ismawi,S 40040,1979-07-14,"Kuching, Semengoh FR",Sarawak,Malaysia,"Type, p.66",
+Teijsmanniodendron punctatum,isotype,K,,Othman Ismawi,S 40040,1979-07-14,"Kuching, Semengoh FR",Sarawak,Malaysia,"Type, p.66",
+Teijsmanniodendron punctatum,isotype,KEP,KEP 107861,Othman Ismawi,S 40040,1979-07-14,"Kuching, Semengoh FR",Sarawak,Malaysia,"Type, p.66",
+Teijsmanniodendron renageorgeae,holotype,SAR,,Rena George,S 43074,1980-09-21,"Limbang district, Ulu Medamit, Sg. Ensungai, Tg. Long Amok",Sarawak,Malaysia,"Type, p.68",
+Teijsmanniodendron renageorgeae,isotype,K,,Rena George,S 43074,1980-09-21,"Limbang district, Ulu Medamit, Sg. Ensungai, Tg. Long Amok",Sarawak,Malaysia,"Type, p.68",
+Teijsmanniodendron renageorgeae,isotype,KEP,KEP 107860,Rena George,S 43074,1980-09-21,"Limbang district, Ulu Medamit, Sg. Ensungai, Tg. Long Amok",Sarawak,Malaysia,"Type, p.68",
+Teijsmanniodendron renageorgeae,isotype,L,,Rena George,S 43074,1980-09-21,"Limbang district, Ulu Medamit, Sg. Ensungai, Tg. Long Amok",Sarawak,Malaysia,"Type, p.68",
+Teijsmanniodendron renageorgeae,isotype,SAN,,Rena George,S 43074,1980-09-21,"Limbang district, Ulu Medamit, Sg. Ensungai, Tg. Long Amok",Sarawak,Malaysia,"Type, p.68",
+Teijsmanniodendron sarawakanum,lectotype,K,,Beccari,2280,,,Sarawak,Malaysia,"Type, p.68",lectotype designated by de Kok et al. 2009; collected 1865–1868
+Teijsmanniodendron simplicifolium,holotype,PNH,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,A,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,BM,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,BO,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,K,K 000498441,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,L,L 0003965,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,NY,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicifolium,isotype,SING,,Elmer,21837,,Tawau district,Sabah,Malaysia,"Type, p.70",collected Oct. 1922 – March 1923
+Teijsmanniodendron simplicioides,holotype,BO,,van der Zwaan,1074,1934-05-28,"SE Kalimantan, Berau Betemuan",,Indonesia,"Type, p.71",= bb 19034
+Teijsmanniodendron simplicioides,isotype,A,,van der Zwaan,1074,1934-05-28,"SE Kalimantan, Berau Betemuan",,Indonesia,"Type, p.71",= bb 19034
+Teijsmanniodendron simplicioides,isotype,BO,,van der Zwaan,1074,1934-05-28,"SE Kalimantan, Berau Betemuan",,Indonesia,"Type, p.71",= bb 19034
+Teijsmanniodendron simplicioides,isotype,L,L 0003966,van der Zwaan,1074,1934-05-28,"SE Kalimantan, Berau Betemuan",,Indonesia,"Type, p.71",= bb 19034
+Teijsmanniodendron simplicioides,isotype,NY,,van der Zwaan,1074,1934-05-28,"SE Kalimantan, Berau Betemuan",,Indonesia,"Type, p.71",= bb 19034
+Teijsmanniodendron sinclairii,holotype,SING,,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.72",
+Teijsmanniodendron sinclairii,isotype,BO,,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.72",
+Teijsmanniodendron sinclairii,isotype,K,,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.72",
+Teijsmanniodendron sinclairii,isotype,L,L 0003967,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.72",
+Teijsmanniodendron smilacifolium,lectotype,K,,Beccari,1097,,,Sarawak,Malaysia,"Type, p.73",lectotype designated by de Kok et al. 2009; collected 1865–68
+Teijsmanniodendron smilacifolium,isolectotype,BM,,Beccari,1097,,,Sarawak,Malaysia,"Type, p.73",lectotype designated by de Kok et al. 2009; collected 1865–68
+Teijsmanniodendron smilacifolium,isolectotype,NY,,Beccari,1097,,,Sarawak,Malaysia,"Type, p.73",lectotype designated by de Kok et al. 2009; collected 1865–68
+Teijsmanniodendron subspicatum,lectotype,L,,Forbes,3204,1880,Sumatra,,Indonesia,"Type, p.73",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron subspicatum,isolectotype,BM,,Forbes,3204,1880,Sumatra,,Indonesia,"Type, p.73",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron subspicatum,isolectotype,BO,,Forbes,3204,1880,Sumatra,,Indonesia,"Type, p.73",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron subspicatum,isolectotype,L,,Forbes,3204,1880,Sumatra,,Indonesia,"Type, p.73",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron subspicatum,isolectotype,SING,,Forbes,3204,1880,Sumatra,,Indonesia,"Type, p.73",lectotype designated by de Kok et al. 2009
+Teijsmanniodendron unifoliolatum,holotype,PNH,,Ramos & Edano,37048,,"Mindanao, Zamboanga District, Melangas",,Philippines,"Type, p.74",collected Oct.–Nov. 1919
+Teijsmanniodendron unifoliolatum,isotype,K,,Ramos & Edano,37048,,"Mindanao, Zamboanga District, Melangas",,Philippines,"Type, p.74",collected Oct.–Nov. 1919
+Teijsmanniodendron zainudinii,holotype,UKMB,,Zainudin,AZ 5009,1994-04-11,"Kinabatangan district, Bukit Tawai FR",Sabah,Malaysia,"Type, p.75",
+Teijsmanniodendron zainudinii,isotype,KEP,KEP 107580,Zainudin,AZ 5009,1994-04-11,"Kinabatangan district, Bukit Tawai FR",Sabah,Malaysia,"Type, p.75",
+Teijsmanniodendron zainudinii,isotype,SAN,,Zainudin,AZ 5009,1994-04-11,"Kinabatangan district, Bukit Tawai FR",Sabah,Malaysia,"Type, p.75",
+Vitex trifolia subsp. trifolia,lectotype,LINN,,Herb. Linn.,811/7,,,,India,"Type, p.79","printed as Type, with lectotype in brackets"
+Vitex negundo,holotype,LINN,,Linnaeus,811/8,,,,India,"Type, p.80",
+Vitex flava,holotype,K,K 000183027,Haviland,2025,1892-12-20,path to Tegora,Sarawak,Malaysia,"Type, p.81",
+Vitex flava,isotype,SAR,,Haviland,2025,1892-12-20,path to Tegora,Sarawak,Malaysia,"Type, p.81",
+Vitex pinnata,holotype,BM,,Hermanni,s.n.,,,,Sri Lanka,"Type, p.82","‘the Pistacio-vitex’ [vol 1: 16, no: 415]"
+Vitex quinata,holotype,P,,Loureiro,s.n.,,"[China, Canton] Canto Sinar",,China,"Type, p.84",
+Vitex quinata,isotype,K,K 000223708,Loureiro,s.n.,,"[China, Canton] Canto Sinar",,China,"Type, p.84",
+Vitex vestita,lectotype,K,K 000182557,Wallich,Cat. 1750,,"East India, Toong-Dong Avae",,,"Type, p.85",lectotype designated by de Kok 2008
+Vitex vestita,isolectotype,K-W,,Wallich,Cat. 1750,,"East India, Toong-Dong Avae",,,"Type, p.85",lectotype designated by de Kok 2008
+Vitex trifolia subsp. litoralis,holotype,L,,Bloembergen,3894,1939-04-22,"Lesser Sunda Is., Kisar, E of Wonreli",,Indonesia,"Type, p.80",
+Callicarpa havilandii,figure specimen,,,SAN,128123,,,,,"Figure 1, p.21","panels A–B, F–G"
+Callicarpa havilandii,figure specimen,,,D. Simpson,2038,,,,,"Figure 1, p.21",panels C–E
+Callicarpa pentandra,figure specimen,,,SAN,136840,,,,,"Figure 2, p.27","panels A–B, E–G"
+Callicarpa pentandra,figure specimen,,,SAN,135275,,,,,"Figure 2, p.27",panels C–D
+Callicarpa teneriflora,figure specimen,,,Church et al.,2045,,,,,"Figure 3, p.32","panels A, E, F"
+Callicarpa teneriflora,figure specimen,,,Church et al.,2062,,,,,"Figure 3, p.32","panels B–D, G; the type number"
+Callicarpa teneriflora,figure specimen,,,Church et al.,207,,,,,"Figure 3, p.32","panel H; printed as '207.', possibly cut short"
+Clerodendrum adenophysum,figure specimen,,,Lugas LL,2898,,,,,"Figure 4, p.35",panels A–D
+Clerodendrum adenophysum,figure specimen,,,S,33890,,,,,"Figure 4, p.35",panels E–G
+Gmelina uniflora,figure specimen,,,SAN,60078,,,,,"Figure 5, p.41",panels A–B and D
+Gmelina uniflora,figure specimen,,,FD FMS,35504,,,,,"Figure 5, p.41","panels C, E"
+Gmelina uniflora,figure specimen,,,SAN,132859,,,,,"Figure 5, p.41",panels F–H
+Premna serratifolia,figure specimen,,,SAN,104143,,,,,"Figure 6, p.47","panels A–B, H–J"
+Premna serratifolia,figure specimen,,,S,51573,,,,,"Figure 6, p.47",panels C–G
+Teijsmanniodendron bogoriense,figure specimen,,,S,36138,,,,,"Figure 7, p.55",panels A–C
+Teijsmanniodendron bogoriense,figure specimen,,,SAN,87629,,,,,"Figure 7, p.55",panel D
+Teijsmanniodendron bogoriense,figure specimen,,,Zainudin AZ,5626,,,,,"Figure 7, p.55",panels E–F
+Teijsmanniodendron bullatum,figure specimen,,,Coode,7827,,,,,"Figure 8, p.57",panels A–F
+Teijsmanniodendron latiffii,figure specimen,,,S,22819,,,,,"Figure 9, p.63",panels A–E; the type number
+Teijsmanniodendron punctatum,figure specimen,,,S,32549,,,,,"Figure 10, p.67",panels A–E
+Teijsmanniodendron punctatum,figure specimen,,,S,66077,,,,,"Figure 10, p.67",panels F–G
+Teijsmanniodendron punctatum,figure specimen,,,S,40040,,,,,"Figure 10, p.67",panel H; the type number
+Teijsmanniodendron renageorgeae,figure specimen,,,S,32547,,,,,"Figure 11, p.69",panels A–E
+Teijsmanniodendron zainudinii,figure specimen,,,SAN,131966,,,,,"Figure 12, p.76",panels A–C
+Teijsmanniodendron zainudinii,figure specimen,,,SAN,24184,,,,,"Figure 12, p.76",panels D–E
+Teijsmanniodendron zainudinii,figure specimen,,,SAN,107787,,,,,"Figure 12, p.76",panels F–G
+Vitex pinnata,figure specimen,,,Matus AA,24,,,,,"Figure 13, p.83",panels A–D
+Vitex pinnata,figure specimen,,,Argent et al. S,56664,,,,,"Figure 13, p.83",panels E–F
+Vitex pinnata,figure specimen,,,S,57318,,,,,"Figure 13, p.83",panels G–I

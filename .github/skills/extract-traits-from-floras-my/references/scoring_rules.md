@@ -218,7 +218,12 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `entity_measured = inflorescence rachis`; an "axis 2--6 cm long" the same way
   with `entity_measured = inflorescence axis`, but not an axis length "in fruit"
   (Nooteboom_2010 question 4). Leaf (terminal) and flower bud sizes ->
-  `bud_length` / `bud_width` with `entity_measured = leaf bud` or `flower bud`.
+  `bud_length` / `bud_width` with `entity_measured = leaf bud` or `flower bud`;
+  resting buds in the leaf axils with `entity_measured = axillary bud`
+  (DeWilde_2007 question 3). Petals measured one by one ("the longest one
+  9--14 mm long", "keel 6--7 mm long") -> `flower_petal_length` with
+  `entity_measured = longest petal`, `keel`; two sepal whorls the same way
+  (DeWilde_2007 question 2).
   Crown shape ("crown hemispherical, dense") -> `plant_canopy_form`. Provisional
   (DeWilde_2018 questions 3--7): fused anthers of a synandrium ("synandrium ...
   with 2--6 completely fused anthers", "anthers 7--11") ->
