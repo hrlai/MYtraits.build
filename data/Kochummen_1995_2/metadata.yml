@@ -153,7 +153,8 @@ traits:
     methods: |
       By hand from Ecology text (raw/manual_rows.csv): 'dispersed by
       water' (Cassine viburnifolia); the family statement on birds and
-      wind at the ranks it names, not copied down (question 2).
+      wind at the ranks it names, wind also copied to the species of
+      Kokoona and Lophopetalum (question 2).
   - var_in: flower_anther_attachment
     unit_in: .na
     trait_name: flower_anther_attachment
@@ -1219,9 +1220,10 @@ questions:
     species having brightly coloured arils are dispersed by birds; the
     winged seeds of Kokoona, Lophopetalum and other taxa are dispersed by
     wind'. Scored at the rank named only (family: insect, nectar_produced,
-    birds and wind; genera Kokoona and Lophopetalum: wind), 5 rows, and not
-    copied to species. Should wind be copied to the species of Kokoona and
-    Lophopetalum, and birds to species with an aril?
+    birds and wind; genera Kokoona and Lophopetalum: wind), 5 rows.
+    Answered (maintainer, 2026-12-27): a disperser stated for a genus
+    is copied to its species, so wind goes to the species of Kokoona and
+    Lophopetalum. Still open: should birds go to species with an aril?
   question3: |
     Colour of fresh fruit. Where the text does not say the fruit is ripe,
     red, reddish brown and yellow are scored as the ripe colour: Bhesa
