@@ -1,0 +1,93 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Chionanthus longipetalus,holotype,K,,Elmer,20455,,Tawau,Sabah,Malaysia,"Type, p.132",
+Chionanthus longipetalus,isotype,L,,Elmer,20455,,Tawau,Sabah,Malaysia,"Type, p.132",
+Chionanthus macrobotrys,holotype,A,,Foxworthy,367,,G. Pueh,Sarawak,Malaysia,"Type, p.134",
+Chionanthus macrobotrys,holotype,A,,Ramos & Edano,BS 45740,,"Luzon, Mt. Alzapan",,Philippines,"Type, p.134",Type of synonym Linociera scandens
+Chionanthus macrobotrys,holotype,L,,Asah,S 22740,,Mt. Dulit,Sarawak,Malaysia,"Type, p.134",Type of synonym Myxopyrum enerve
+Chionanthus macrobotrys,isotype,A,,Asah,S 22740,,Mt. Dulit,Sarawak,Malaysia,"Type, p.134",Type of synonym Myxopyrum enerve
+Chionanthus macrobotrys,isotype,K,,Asah,S 22740,,Mt. Dulit,Sarawak,Malaysia,"Type, p.134",Type of synonym Myxopyrum enerve
+Chionanthus balgooyiana,holotype,SAR,,Martin,S 38039,,G. Mulu,Sarawak,Malaysia,"Type, p.135",
+Chionanthus balgooyiana,isotype,K,,Martin,S 38039,,G. Mulu,Sarawak,Malaysia,"Type, p.135",
+Chionanthus balgooyiana,isotype,KEP,,Martin,S 38039,,G. Mulu,Sarawak,Malaysia,"Type, p.135",
+Chionanthus balgooyiana,isotype,SAN,,Martin,S 38039,,G. Mulu,Sarawak,Malaysia,"Type, p.135",
+Chionanthus balgooyiana,isotype,SING,,Martin,S 38039,,G. Mulu,Sarawak,Malaysia,"Type, p.135",
+Chionanthus callophylloides,holotype,SAN,,Saikeh,SAN 79917,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",
+Chionanthus callophylloides,isotype,SING,,Saikeh,SAN 79917,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.135",
+Chionanthus callophyllus,lectotype,L,,Korthals,s.n.,,"Borneo, without locality",,,"Type, p.137","Printed as hololectotype (Kiew, 1984); = RHL Sheet No. 908158933"
+Chionanthus cordulatus,possible syntype,BO,,Koorders,19592,,"Sulawesi, Minahasa, Menado",,Indonesia,"Type, p.138","Status not printed (""Type: ... (BO, L)"")"
+Chionanthus cordulatus,possible syntype,L,,Koorders,19592,,"Sulawesi, Minahasa, Menado",,Indonesia,"Type, p.138","Status not printed (""Type: ... (BO, L)"")"
+Chionanthus crispus,holotype,SAN,,Ahmad,SAN 47649,,"Lahad Datu district, Tabawan Is.",Sabah,Malaysia,"Type, p.138",
+Chionanthus crispus,isotype,KEP,,Ahmad,SAN 47649,,"Lahad Datu district, Tabawan Is.",Sabah,Malaysia,"Type, p.138",
+Chionanthus crispus,isotype,L,,Ahmad,SAN 47649,,"Lahad Datu district, Tabawan Is.",Sabah,Malaysia,"Type, p.138",
+Chionanthus curvicarpus,holotype,SAN,,Aban,SAN 35826,,"Tawau district, Gading",Sabah,Malaysia,"Type, p.139",
+Chionanthus curvicarpus,isotype,K,,Aban,SAN 35826,,"Tawau district, Gading",Sabah,Malaysia,"Type, p.139",
+Chionanthus curvicarpus,isotype,KEP,,Aban,SAN 35826,,"Tawau district, Gading",Sabah,Malaysia,"Type, p.139",
+Chionanthus curvicarpus,isotype,L,,Aban,SAN 35826,,"Tawau district, Gading",Sabah,Malaysia,"Type, p.139",
+Chionanthus evenius,holotype,K,,Beccari,PB 3301,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.140",
+Chionanthus globosus,holotype,SAR,,Chai,S 35338,,Kelabit Highlands,Sarawak,Malaysia,"Type, p.141",
+Chionanthus globosus,isotype,K,,Chai,S 35338,,Kelabit Highlands,Sarawak,Malaysia,"Type, p.141",
+Chionanthus havilandii,holotype,SAR,,Haviland,1873,,Rejang,Sarawak,Malaysia,"Type, p.142",
+Chionanthus havilandii,isotype,SING,,Haviland,1873,,Rejang,Sarawak,Malaysia,"Type, p.142",
+Chionanthus kinabaluensis,holotype,SING,,Clemens,29348--30229 (p. 0189 Oleaceae),,"Tenompok, G. Kinabalu",Sabah,Malaysia,"Type, p.142",Record number printed as a range; holotype and isotype both cited from SING
+Chionanthus kinabaluensis,isotype,SING,,Clemens,29348--30229 (p. 0189 Oleaceae),,"Tenompok, G. Kinabalu",Sabah,Malaysia,"Type, p.142",Record number printed as a range; holotype and isotype both cited from SING
+Chionanthus leopoldi,holotype,SAN,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus leopoldi,isotype,K,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus leopoldi,isotype,KEP,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus leopoldi,isotype,L,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus leopoldi,isotype,SAR,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus leopoldi,isotype,SING,,Leopold & Taha,SAN 83546,,Mile 87.5 Telupid Road,Sabah,Malaysia,"Type, p.143",
+Chionanthus lucens,holotype,SAN,,Mujing,SAN 40652,,Tawau,Sabah,Malaysia,"Type, p.143",
+Chionanthus lucens,isotype,KEP,,Mujing,SAN 40652,,Tawau,Sabah,Malaysia,"Type, p.143",
+Chionanthus lucens,isotype,L,,Mujing,SAN 40652,,Tawau,Sabah,Malaysia,"Type, p.143",
+Chionanthus macrocarpus,lectotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.145","Printed as hololectotype (Kiew, 1984); = RHL Sheet No. 908161219"
+Chionanthus pachyphyllus,holotype,K,,Native Collector,584,,without locality,Sarawak,Malaysia,"Type, p.146",
+Chionanthus pachyphyllus,isotype,L,,Native Collector,584,,without locality,Sarawak,Malaysia,"Type, p.146",
+Chionanthus palustris,holotype,SAR,,Anderson,S 3282,,Baram,Sarawak,Malaysia,"Type, p.147",
+Chionanthus plurifloroides,holotype,SAN,,Kulip & Goh,SAN 137038,,"Kinabatangan district, Tongod, G. Tingkar Waterfall",Sabah,Malaysia,"Type, p.147",
+Chionanthus plurifloroides,isotype,KEP,,Kulip & Goh,SAN 137038,,"Kinabatangan district, Tongod, G. Tingkar Waterfall",Sabah,Malaysia,"Type, p.147",
+Chionanthus pluriflorus,holotype,K,,Beccari,PB 915,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.148",
+Chionanthus polycephalus,holotype,SAR,,Anderson & Chai,S 32158,,"Bau district, Bt. Jebong",Sarawak,Malaysia,"Type, p.150",
+Chionanthus polycephalus,isotype,L,,Anderson & Chai,S 32158,,"Bau district, Bt. Jebong",Sarawak,Malaysia,"Type, p.150",
+Chionanthus polycephalus,isotype,SING,,Anderson & Chai,S 32158,,"Bau district, Bt. Jebong",Sarawak,Malaysia,"Type, p.150",
+Chionanthus polygamus,possible holotype,BM,,Roxburgh,2603,,Maluku,,Indonesia,"Type, p.151","Status not printed (""Type: ... (BM)"")"
+Chionanthus porcatus,holotype,SAN,,Singh,SAN 28311,,"Ranau district, Bt. Kulong",Sabah,Malaysia,"Type, p.153",
+Chionanthus porcatus,isotype,KEP,,Singh,SAN 28311,,"Ranau district, Bt. Kulong",Sabah,Malaysia,"Type, p.153",
+Chionanthus porcatus,isotype,L,,Singh,SAN 28311,,"Ranau district, Bt. Kulong",Sabah,Malaysia,"Type, p.153",
+Chionanthus pubicalyx,holotype,K,,Haviland,1442,,Pulau Gaya,Sabah,Malaysia,"Type, p.155",
+Chionanthus pubicalyx,isotype,SAR,,Haviland,1442,,Pulau Gaya,Sabah,Malaysia,"Type, p.155",
+Chionanthus pubicalyx,isotype,SING,,Haviland,1442,,Pulau Gaya,Sabah,Malaysia,"Type, p.155",
+Chionanthus rugosus,holotype,SAR,,Banyeng & Sibat,S 27067,,Semengoh FR,Sarawak,Malaysia,"Type, p.156",
+Chionanthus rugosus,isotype,A,,Banyeng & Sibat,S 27067,,Semengoh FR,Sarawak,Malaysia,"Type, p.156",
+Chionanthus rugosus,isotype,L,,Banyeng & Sibat,S 27067,,Semengoh FR,Sarawak,Malaysia,"Type, p.156",
+Chionanthus sabahensis,holotype,SING,,Carr,SFN 27170,,"G. Kinabalu, Ulu Kinunut",Sabah,Malaysia,"Type, p.157",
+Chionanthus spicatus,holotype,L,,Korthals,s.n.,,"Kalimantan, G. Bataran",,Indonesia,"Type, p.157",= RHL Sheet No. 908161119
+Ligustrum glomeratum,lectotype,L,,Blume,945,,Java,,Indonesia,"Type, p.159","Lectotype (Kiew, 1978), printed as holotype L"
+Olea borneensis,holotype,L,,Korthals,s.n.,,"Kalimantan, without locality",,Indonesia,"Type, p.162",= RHL Sheet No. 908155551
+Olea brachiata,holotype,BM,,Louriero,s.n.,,Indo-China,,,"Type, p.164",Collector name as printed
+Olea rubrovenia,holotype,US,,Elmer,10224,,Negros Is.,,Philippines,"Type, p.164",
+Olea rubrovenia,isotype,A,,Elmer,10224,,Negros Is.,,Philippines,"Type, p.164",
+Olea rubrovenia,isotype,K,,Elmer,10224,,Negros Is.,,Philippines,"Type, p.164",
+Olea rubrovenia,isotype,L,,Elmer,10224,,Negros Is.,,Philippines,"Type, p.164",
+Schrebera kusnotoi,holotype,BO,,Kostermans,5989,,"Kalimantan, E Kutei, Sangkulirang, G. Sekrat",,Indonesia,"Type, p.166",
+Schrebera kusnotoi,isotype,K,,Kostermans,5989,,"Kalimantan, E Kutei, Sangkulirang, G. Sekrat",,Indonesia,"Type, p.166",
+Schrebera kusnotoi,isotype,L,,Kostermans,5989,,"Kalimantan, E Kutei, Sangkulirang, G. Sekrat",,Indonesia,"Type, p.166",
+Schrebera kusnotoi,isotype,SING,,Kostermans,5989,,"Kalimantan, E Kutei, Sangkulirang, G. Sekrat",,Indonesia,"Type, p.166",
+Chionanthus balgooyiana,figure specimen,,,,S 34896,,,,,"Figure caption, p.136",Fig. 1 A--D; collector not printed
+Chionanthus balgooyiana,figure specimen,,,,S 38039,,,,,"Figure caption, p.136",Fig. 1 E; collector not printed
+Chionanthus leopoldi,figure specimen,,,,SAN 125946,,,,,"Figure caption, p.144",Fig. 2 A--D; collector not printed
+Chionanthus leopoldi,figure specimen,,,,SAN 85682,,,,,"Figure caption, p.144",Fig. 2 E--F; collector not printed
+Chionanthus pluriflorus,figure specimen,,,,SAN 32274,,,,,"Figure caption, p.149",Fig. 3 A--D; collector not printed
+Chionanthus pluriflorus,figure specimen,,,,S 31147,,,,,"Figure caption, p.149",Fig. 3 E; collector not printed
+Chionanthus polygamus,figure specimen,,,,SAN 27505,,,,,"Figure caption, p.152",Fig. 4 A--B; collector not printed
+Chionanthus polygamus,figure specimen,,,,SAN 111456,,,,,"Figure caption, p.152",Fig. 4 C--D; collector not printed
+Chionanthus polygamus,figure specimen,,,,SAN A 429,,,,,"Figure caption, p.152",Fig. 4 E; collector not printed
+Chionanthus porcatus,figure specimen,,,,SAN 57768,,,,,"Figure caption, p.154",Fig. 5 A--C; collector not printed
+Chionanthus porcatus,figure specimen,,,,SAN 28311,,,,,"Figure caption, p.154",Fig. 5 D; collector not printed
+Ligustrum glomeratum,figure specimen,,,,SAN 123276,,,,,"Figure caption, p.160",Fig. 6 A--D; collector not printed
+Ligustrum glomeratum,figure specimen,,,,SAN 124962,,,,,"Figure caption, p.160",Fig. 6 E--F; collector not printed
+Olea borneensis,figure specimen,,,,SAN 54929,,,,,"Figure caption, p.163",Fig. 7 A--C; collector not printed
+Olea borneensis,figure specimen,,,,SAN 90777,,,,,"Figure caption, p.163",Fig. 7 D; collector not printed
+Olea rubrovenia,figure specimen,,,,RSNB 939,,,,,"Figure caption, p.165",Fig. 8 A--B; collector not printed
+Olea rubrovenia,figure specimen,,,,SAN 123235,,,,,"Figure caption, p.165",Fig. 8 C--E; collector not printed
+Olea rubrovenia,figure specimen,,,,SAN 41831,,,,,"Figure caption, p.165",Fig. 8 F; collector not printed
+Schrebera kusnotoi,figure specimen,,,,SAN 64150,,,,,"Figure caption, p.167",Fig. 9 whole plate; collector not printed
