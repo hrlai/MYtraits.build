@@ -1194,6 +1194,9 @@ substitutions:
   - trait_name: stem_shape
     find: 'terete 4-angled'
     replace: 'terete angular'
+  - trait_name: fruit_surface_texture
+    find: 'pustulate'
+    replace: 'bumpy'
 taxonomic_updates:
   - find: Lophopetalum subovatum
     replace: Lophopetalum subobovatum

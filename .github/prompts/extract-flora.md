@@ -75,7 +75,8 @@ data match the committed skill.
   `data/<ID>/raw/` and list them under "Skill issues not fixed". Change a
   script here only when no workaround is possible.
 - **In a cloud session** the other PDFs are missing, so the regression rebuild
-  cannot run: leave dictionary rows for the follow-up PR as well.
+  cannot run: leave dictionary rows for the follow-up PR as well. Do the same
+  when other families run on the same computer.
 - Never change a standing rule. Propose the change in the PR.
 
 ## Work

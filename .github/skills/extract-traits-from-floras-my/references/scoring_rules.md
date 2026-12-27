@@ -178,30 +178,31 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `plant_height` with `entity_measured = trunk` or `stem`, as for tree
   ferns.
 - **Mapping misfits** (record every one as a metadata question):
-  `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`;
-  fruit, seed or bud "diameter" -> `fruit_width` /
-  `seed_width` / `bud_width` (user, 2026-10-30, globose organs included);
-  corolla length -> `flower_length` with `entity_measured = corolla`, only
-  when the flower itself is not measured (user, 2026-10-30); corolla tube
-  length -> `flower_tube_length` with `entity_measured = corolla tube` (user,
-  2026-12-27; it was `flower_length`). The
-  lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
+  `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`; fruit,
+  seed or bud "diameter" -> `fruit_width` / `seed_width` / `bud_width` (user,
+  2026-10-30, globose organs included); corolla length -> `flower_length` with
+  `entity_measured = corolla`, only when the flower itself is not measured
+  (user, 2026-10-30); corolla tube length -> `flower_tube_length` with
+  `entity_measured = corolla tube` (user, 2026-12-27; it was `flower_length`).
+  The lobes of a gamopetalous corolla measured apart from its tube ("tube c. 4
   mm long, lobes 4, elliptic, 2--2.5 x 0.8--1.2 mm") -> lobe length as
-  `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it
-  replaced `flower_petal_length` here, DeKok_2023 question 4), with
-  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`). Lobe width
-  has no corolla-lobe trait: `flower_petal_width` with the same
-  `entity_measured` (provisional, Chai_2002 question 3); `actinomorphic` ->
+  `flower_corolla_lobe_length` (in `traits.yml` since 2026-12-02; it replaced
+  `flower_petal_length` here, DeKok_2023 question 4), with
+  `entity_measured = corolla lobe` (`<sex> flower corolla lobe`). Lobe width has
+  no corolla-lobe trait: `flower_petal_width` with the same `entity_measured`
+  (provisional, Chai_2002 question 3); `actinomorphic` ->
   `actinomorphic_general`; ovary locules -> carpels (one locule per carpel) only
   when placentation is axile or not stated. A 1-locular ovary with parietal
   placentation has several fused carpels: count stigma lobes, placentas or fruit
   valves when the text gives them, otherwise leave carpels unscored
-  (CampbellGasis_1996). Provisional (Cheek_2012 question 4): tepal length of a
-  flower with one perianth whorl and no petals -> `flower_sepal_length`; capsule
-  valve length ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal
-  colour -> `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth
-  lobes and asks again (question 1). Provisional (Prance_2012 questions 2, 3 and
-  7): receptacle tube (hypanthium) length -> `flower_tube_length` with
+  (CampbellGasis_1996). In Lamiaceae a false wall splits each carpel, so the
+  locules are not counted as carpels (provisional, Bramley_2011 question 4).
+  Provisional (Cheek_2012 question 4): tepal length of a flower with one
+  perianth whorl and no petals -> `flower_sepal_length`; capsule valve length
+  ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal colour ->
+  `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth lobes and
+  asks again (question 1). Provisional (Prance_2012 questions 2, 3 and 7):
+  receptacle tube (hypanthium) length -> `flower_tube_length` with
   `entity_measured = receptacle tube`; mesocarp thickness ->
   `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
   a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
@@ -220,18 +221,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   (Nooteboom_2010 question 4). Leaf (terminal) and flower bud sizes ->
   `bud_length` / `bud_width` with `entity_measured = leaf bud` or `flower bud`;
   resting buds in the leaf axils with `entity_measured = axillary bud`
-  (DeWilde_2007 question 3). Petals measured one by one ("the longest one
-  9--14 mm long", "keel 6--7 mm long") -> `flower_petal_length` with
+  (DeWilde_2007 question 3). Petals measured one by one ("the longest one 9--14
+  mm long", "keel 6--7 mm long") -> `flower_petal_length` with
   `entity_measured = longest petal`, `keel`; two sepal whorls the same way
-  (DeWilde_2007 question 2).
-  Crown shape ("crown hemispherical, dense") -> `plant_canopy_form`. Provisional
-  (DeWilde_2018 questions 3--7): fused anthers of a synandrium ("synandrium ...
-  with 2--6 completely fused anthers", "anthers 7--11") ->
-  `flower_fertile_stamens_count`, one stamen per anther; anther locule counts
-  stay unmapped. Perianth lobes of a gamophyllous, one-whorled perianth ("lobes
-  3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`. Provisional (Ng_2002
-  questions 2--4): calyx lobe or tooth number of a male or female flower ("calyx
-  divided into 4 lobes") -> `flower_perianth_merism` with
+  (DeWilde_2007 question 2). Crown shape ("crown hemispherical, dense") ->
+  `plant_canopy_form`. Provisional (DeWilde_2018 questions 3--7): fused anthers
+  of a synandrium ("synandrium ... with 2--6 completely fused anthers", "anthers
+  7--11") -> `flower_fertile_stamens_count`, one stamen per anther; anther
+  locule counts stay unmapped. Perianth lobes of a gamophyllous, one-whorled
+  perianth ("lobes 3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`.
+  Provisional (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or
+  female flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
   `entity_measured = male flower` or `female flower`; a corolla length "in bud"
   is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
   or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
@@ -289,17 +289,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   and 2): stipule sizes ("Stipules lanceolate, c. 1.5 x 1 mm") ->
   `leaf_stipule_length` / `leaf_stipule_width`, "Stipules absent" ->
   `leaf_stipule_presence = stipule_absent` and a described stipule ->
-  `stipule_present` (alternatives such as "present or absent" not scored);
-  sepal whorls described apart ("outer sepals ..., inner sepals ...") ->
+  `stipule_present` (alternatives such as "present or absent" not scored); sepal
+  whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014. Provisional
-  (Ashton_2011 question 7): twig cross-section ("round in cross-section",
-  "4-angled", "narrowly 4-winged") -> `stem_shape` (terete, angular, winged,
-  flattened) with `entity_measured = twigs`; the dictionary rows block
-  "hardly winged"; "4-ribbed" stays unmapped. Provisional (Pinard_2002
-  questions 5 and 6): leaves "tufted at ends of twigs" -> `leaf_arrangement =
-  clustered` and seeds "deeply fissured" -> `seed_surface_texture = grooved`;
-  both terms stay in that dataset's script, not in the dictionary.
+  `inner sepals`, as the petal whorls of Turner_2014. Provisional (Ashton_2011
+  question 7): twig cross-section ("round in cross-section", "4-angled",
+  "narrowly 4-winged") -> `stem_shape` (terete, angular, winged, flattened) with
+  `entity_measured = twigs`; the dictionary rows block "hardly winged";
+  "4-ribbed" stays unmapped. Provisional (Pinard_2002 questions 5 and 6): leaves
+  "tufted at ends of twigs" -> `leaf_arrangement = clustered` and seeds "deeply
+  fissured" -> `seed_surface_texture = grooved`; both terms stay in that
+  dataset's script, not in the dictionary.
 - **Petal fusion is not perianth fusion** (user, 2026-12-26, #290). "Petals
   free" -> `flower_petal_fusion = free`; petals "united", "connate" or
   "joined", also only at the base -> `connate`. "Sepals free" and wording for
@@ -352,7 +352,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   at the tip") stay in `trait_value_raw` and an unmapped row.
   Colours of dried specimens ("drying black", "grey-brown when dry") are
   herbarium colours, not the living colour: never score them for any
-  organ. Other dried states are not traits either: "dry pericarp 2--3 mm
+  organ. The "dry" label can be missing: check how the book prints fresh
+  colours before scoring any. Where it labels the fresh ones ("light brown
+  (blue when fresh)", *Xanthophyllum bicolor*, DeWilde_2007 p. 239), score
+  only colours stated as fresh or ripe (provisional, DeWilde_2007 question
+  1). Other dried states are not traits either: "dry pericarp 2--3 mm
   thick" (TFSS) gives the thickness, not `fruit_fleshiness = dry`; the
   dictionary blocks "dry pericarp", "when dry" and "drying" for that trait
   (DeWilde_2000, 115 false rows before the fix). The fruit colour is the

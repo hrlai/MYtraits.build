@@ -1048,6 +1048,9 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'round cordate'
     replace: 'rounded cordate'
+  - trait_name: flower_colour
+    find: 'pink mauve'
+    replace: 'pink blue_purple'
 taxonomic_updates:
   - find: Goniothalamus parallelivenius
     replace: Goniothalamus parallelovenius

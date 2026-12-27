@@ -820,7 +820,7 @@ Madhuca costulata,species,species,family,,,,,seed_surface_reflectivity,x,glossy,
 Madhuca costulata,species,species,genus,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.221",26,221,Copied from the Madhuca description.,Chai_2002,bisexual,inferred_from_genus
 Madhuca costulata,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark greyish,greyish,grey,mode,,"Description, p.231",36,231,,Chai_2002,greyish,inferred_from_species
 Madhuca costulata,species,species,,,Sabah and Sarawak,,,fruit_fleshiness,x,pericarp fleshy and glabrous,fleshy,fleshy,mode,,"Description, p.231",36,231,Chai_2002 question 4.,Chai_2002,fleshy,inferred_from_species
-Madhuca costulata,species,species,,,Sabah and Sarawak,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.231",36,231,,Chai_2002,ellipsoid,inferred_from_species
+Madhuca costulata,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits laterally compressed | ellipsoid,laterally_compressed ellipsoid,flattened ellipsoid,mode,,"Description, p.231",36,231,,Chai_2002,laterally_compressed ellipsoid,inferred_from_species
 Madhuca costulata,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.231",36,231,,Chai_2002,acuminate,inferred_from_species
 Madhuca costulata,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.231",36,231,,Chai_2002,cuneate,inferred_from_species
 Madhuca costulata,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,x,margin plane,plane,flat,mode,,"Description, p.231",36,231,,Chai_2002,plane,inferred_from_species
@@ -889,7 +889,7 @@ Madhuca crassipes,species,species,,,Sabah and Sarawak,,,flower_colour,x,corolla 
 Madhuca crassipes,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,corolla cream,cream,cream,mode,,"Description, p.233",38,233,,Chai_2002,cream,inferred_from_species
 Madhuca crassipes,species,species,,,Sabah and Sarawak,,,flower_scent_production,x,fragrant,fragrant,scent_produced,mode,,"Description, p.233",38,233,,Chai_2002,fragrant,inferred_from_species
 Madhuca crassipes,species,species,,,Sabah and Sarawak,,,fruit_fleshiness,x,pericarp thick and fleshy,fleshy,fleshy,mode,,"Description, p.233",38,233,Chai_2002 question 4.,Chai_2002,fleshy,inferred_from_species
-Madhuca crassipes,species,species,,,Sabah and Sarawak,,,fruit_shape,x,obovoid-ellipsoid,obovoid ellipsoid,obovoid ellipsoid,mode,,"Description, p.233",38,233,,Chai_2002,obovoid ellipsoid,inferred_from_species
+Madhuca crassipes,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits oblique and laterally compressed | obovoid-ellipsoid,laterally_compressed obovoid ellipsoid,flattened obovoid ellipsoid,mode,,"Description, p.233",38,233,,Chai_2002,laterally_compressed obovoid ellipsoid,inferred_from_species
 Madhuca crassipes,species,species,,rarely,Sabah and Sarawak,,,leaf_apex_shape,x,rarely acuminate with an obtuse tip,acuminate obtuse,acuminate obtuse,mode,,"Description, p.233",38,233,,Chai_2002,acuminate obtuse,inferred_from_species
 Madhuca crassipes,species,species,,,Sabah and Sarawak,,,seed_colour,x,smooth and reddish brown,red brown,red_brown,mode,,"Description, p.233",38,233,Chai_2002 question 4.,Chai_2002,red brown,inferred_from_species
 Madhuca crassipes,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.233",38,233,,Chai_2002,ellipsoid,inferred_from_species
@@ -1184,7 +1184,7 @@ Madhuca engkikiana,species,species,family,,,,,leaf_compoundness,x,leaves simple,
 Madhuca engkikiana,species,species,family,,,,,seed_surface_reflectivity,x,glossy,glossy,shiny,mode,,"Family description, p.204",9,204,Copied from the Sapotaceae description.,Chai_2002,glossy,inferred_from_family
 Madhuca engkikiana,species,species,genus,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.221",26,221,Copied from the Madhuca description.,Chai_2002,bisexual,inferred_from_genus
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark reddish grey,reddish grey,red grey,mode,,"Description, p.238",43,238,,Chai_2002,reddish grey,inferred_from_species
-Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.238",43,238,,Chai_2002,ellipsoid,inferred_from_species
+Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ellipsoid | laterally compressed,ellipsoid laterally_compressed,ellipsoid flattened,mode,,"Description, p.238",43,238,,Chai_2002,ellipsoid laterally_compressed,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences axillary,axillary,axillary,mode,,"Description, p.238",43,238,,Chai_2002,axillary,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex short-acuminate,acuminate,acuminate,mode,,"Description, p.238",43,238,,Chai_2002,acuminate,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate | slightly decurrent and oblique,cuneate oblique,cuneate oblique,mode,,"Description, p.238",43,238,,Chai_2002,cuneate oblique,inferred_from_species
@@ -1375,7 +1375,7 @@ Madhuca glabrescens,species,species,family,,,,,seed_surface_reflectivity,x,gloss
 Madhuca glabrescens,species,species,genus,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.221",26,221,Copied from the Madhuca description.,Chai_2002,bisexual,inferred_from_genus
 Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark reddish brown,reddish brown,red brown,mode,,"Description, p.241",46,241,,Chai_2002,reddish brown,inferred_from_species
 Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,fruit_fleshiness,x,pericarp fleshy,fleshy,fleshy,mode,,"Description, p.241",46,241,Chai_2002 question 4.,Chai_2002,fleshy,inferred_from_species
-Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ellipsoid-oblong,ellipsoid oblong,ellipsoid oblong,mode,,"Description, p.241",46,241,,Chai_2002,ellipsoid oblong,inferred_from_species
+Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ellipsoid-oblong | laterally compressed,ellipsoid oblong laterally_compressed,ellipsoid oblong flattened,mode,,"Description, p.241",46,241,,Chai_2002,ellipsoid oblong laterally_compressed,inferred_from_species
 Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,densely yellowish-brown tomentose,tomentose,hairy,mode,,"Description, p.241",46,241,Chai_2002 question 4.,Chai_2002,tomentose,inferred_from_species
 Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences axillary,axillary,axillary,mode,,"Description, p.241",46,241,,Chai_2002,axillary,inferred_from_species
 Madhuca glabrescens,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex rounded or acuminate with an obtuse tip,rounded acuminate obtuse,rounded acuminate obtuse,mode,,"Description, p.241",46,241,,Chai_2002,rounded acuminate obtuse,inferred_from_species
@@ -1594,7 +1594,7 @@ Madhuca kuchingensis,species,species,family,,,,,seed_surface_reflectivity,x,glos
 Madhuca kuchingensis,species,species,genus,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.221",26,221,Copied from the Madhuca description.,Chai_2002,bisexual,inferred_from_genus
 Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark greyish brown,greyish brown,grey brown,mode,,"Description, p.244",49,244,,Chai_2002,greyish brown,inferred_from_species
 Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth to scaly,smooth,smooth,mode,,"Description, p.244",49,244,,Chai_2002,smooth,inferred_from_species
-Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,fruit_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.244",49,244,,Chai_2002,ellipsoid,inferred_from_species
+Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits laterally compressed | ellipsoid,laterally_compressed ellipsoid,flattened ellipsoid,mode,,"Description, p.244",49,244,,Chai_2002,laterally_compressed ellipsoid,inferred_from_species
 Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,densely yellowish tomentose,tomentose,hairy,mode,,"Description, p.244",49,244,Chai_2002 question 4.,Chai_2002,tomentose,inferred_from_species
 Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences axillary,axillary,axillary,mode,,"Description, p.244",49,244,,Chai_2002,axillary,inferred_from_species
 Madhuca kuchingensis,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.244",49,244,,Chai_2002,acuminate,inferred_from_species
@@ -2933,7 +2933,7 @@ Mimusops elengi,species,species,,,Sabah and Sarawak,,,leaf_stipule_presence,x,"S
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.269",74,269,,Chai_2002,tree,inferred_from_species
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,stem_hairs,x,rusty-brown pubescent,pubescent,hairy,mode,,"Description, p.269",74,269,,Chai_2002,pubescent,inferred_from_species
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.269",74,269,,Chai_2002,20,inferred_from_species
-Mimusops elengi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40 cm,40,40,mean,cm,"Description, p.269",74,269,,Chai_2002,40,inferred_from_species
+Mimusops elengi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40 cm,40,40,maximum,cm,"Description, p.269",74,269,,Chai_2002,40,inferred_from_species
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,leaf_stipule_length,x,c. 3 mm,3,3,mean,mm,"Description, p.269",74,269,Dimension 1 of 'c. 3 × 1 mm' interpreted as length. Chai_2002 question 1.,Chai_2002,3,inferred_from_species
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,leaf_stipule_width,x,c. 1 mm,1,1,mean,mm,"Description, p.269",74,269,Dimension 2 of 'c. 3 × 1 mm' interpreted as width. Chai_2002 question 1.,Chai_2002,1,inferred_from_species
 Mimusops elengi,species,species,,,Sabah and Sarawak,,,leaf_length,x,4.5--9 cm,4.5,4.5,minimum,cm,"Description, p.269",74,269,Dimension 1 of '4.5--9 × 1.8--5.4 cm' interpreted as length.,Chai_2002,4.5,inferred_from_species
@@ -6159,7 +6159,7 @@ Sarcosperma paniculatum,species,species,genus,,,,,leaf_stipule_presence,x,"Stipu
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,bark_colour,x,bark reddish brown,reddish brown,red brown,mode,,"Description, p.344",149,344,,Chai_2002,reddish brown,inferred_from_species
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,bark_texture,x,shallowly fissured,fissured,furrowed,mode,,"Description, p.344",149,344,,Chai_2002,fissured,inferred_from_species
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,flower_colour,x,yellow to pale greenish white,yellow white,yellow_orange white_cream,mode,,"Description, p.344",149,344,,Chai_2002,yellow white,inferred_from_species
-Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,yellow to pale greenish white,white,white,mode,,"Description, p.344",149,344,,Chai_2002,white,inferred_from_species
+Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,yellow to pale greenish white,yellow white,yellow white,mode,,"Description, p.344",149,344,,Chai_2002,yellow white,inferred_from_species
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,fruit_colour,x,ripening red and purplish black,red purplish black,red purple black,mode,,"Description, p.344",149,344,,Chai_2002,red purplish black,inferred_from_species
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ovoid-globose,ovoid globose,ovoid globoid,mode,,"Description, p.344",149,344,,Chai_2002,ovoid globose,inferred_from_species
 Sarcosperma paniculatum,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.344",149,344,,Chai_2002,acuminate,inferred_from_species

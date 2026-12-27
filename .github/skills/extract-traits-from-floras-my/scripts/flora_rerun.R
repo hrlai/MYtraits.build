@@ -35,13 +35,14 @@ flora_unmapped_find <- function(pattern, ids = flora_ids()) {
 }
 
 # Rebuild raw/trait_data.csv and data.csv for each dataset, `workers` builds
-# at a time. A failure (most often a missing local PDF) is reported, not
-# fatal. A build that read a PDF whose MD5 differs from
-# assets/myflora_metadata.csv reports "ok; <warning>". Check
-# `git diff --stat data/` afterwards: only intended changes may remain.
+# at a time (default: half the cores, so the computer stays usable). A failure
+# (most often a missing local PDF) is reported, not fatal. A build that read a
+# PDF whose MD5 differs from assets/myflora_metadata.csv reports
+# "ok; <warning>". Check `git diff --stat data/` afterwards: only intended
+# changes may remain.
 flora_rebuild <- function(
   ids = flora_ids(),
-  workers = max(1L, parallel::detectCores() - 1L, na.rm = TRUE)
+  workers = max(1L, parallel::detectCores() %/% 2L, na.rm = TRUE)
 ) {
   # A fresh R process per build: scripts may edit helper globals
   # (flora_qual_words, flora_qual_re), which a local environment

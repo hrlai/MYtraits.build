@@ -1385,7 +1385,7 @@ Lepisanthes fruticosa,species,species,genus,,,,,fruit_type,x,drupaceous,drupaceo
 Lepisanthes fruticosa,species,species,genus,,,,,leaf_lamina_division,x,Leaves pari- or imparipinnate,paripinnate imparipinnate,pinnately_compound,mode,,"Genus description, p.309",53,309,Copied from the Lepisanthes description.,Adema_1996,paripinnate imparipinnate,inferred_from_genus
 Lepisanthes fruticosa,species,species,genus,,,,leaflet,leaf_margin,x,margin entire,entire,entire,mode,,"Genus description, p.309",53,309,Copied from the Lepisanthes description.,Adema_1996,entire,inferred_from_genus
 Lepisanthes fruticosa,species,species,,rarely,,,petals,flower_colour,x,rarely yellow to white,yellow white,yellow_orange white_cream,mode,,"Description, p.318",62,318,,Adema_1996,yellow white,inferred_from_species
-Lepisanthes fruticosa,species,species,,rarely,,,petals,flower_colour_detailed,x,rarely yellow to white,white,white,mode,,"Description, p.318",62,318,,Adema_1996,white,inferred_from_species
+Lepisanthes fruticosa,species,species,,rarely,,,petals,flower_colour_detailed,x,rarely yellow to white,yellow white,yellow white,mode,,"Description, p.318",62,318,,Adema_1996,yellow white,inferred_from_species
 Lepisanthes fruticosa,species,species,,usually,,,petals,flower_colour,x,dark red,red,red_brown,mode,,"Description, p.318",62,318,,Adema_1996,red,inferred_from_species
 Lepisanthes fruticosa,species,species,,usually,,,petals,flower_colour_detailed,x,dark red,red,red,mode,,"Description, p.318",62,318,,Adema_1996,red,inferred_from_species
 Lepisanthes fruticosa,species,species,,,,,,fruit_colour,x,dark red to blackish when ripe,red black,red black,mode,,"Description, p.318",62,318,,Adema_1996,red black,inferred_from_species

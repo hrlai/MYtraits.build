@@ -407,6 +407,15 @@ stopifnot(
   # a coarse level as the term is read from the raw text (Hughes_2013)
   identical(tw$trait_value_clean[5], "purple blue")
 )
+# "yellow white" is two terms, "greenish_white" is one (#314)
+tw <- flora_colour_detailed(mutate(
+  fc[1:2, ],
+  trait = "flower_colour",
+  trait_value = c("yellow white", "greenish_white yellow")
+))
+stopifnot(
+  identical(tw$trait_value_clean[c(2, 4)], c("yellow white", "white yellow"))
+)
 # flora_copy_genus_facts(): silent species of the genus only, several levels
 # kept as one value; not qualified, family or other traits
 gf <- tibble(

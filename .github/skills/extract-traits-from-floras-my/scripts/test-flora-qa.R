@@ -2,6 +2,8 @@
 # flora_make_data() and the flora_qa() min_gt_max check, on a dataset written
 # to a temporary folder (both read data/<id>/raw/trait_data.csv).
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_qa.R")
+# flora_clauses.R defines n(), which must not hide dplyr::n() (#314)
+source(".github/skills/extract-traits-from-floras-my/scripts/flora_clauses.R")
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
 unit_conversions <- read_csv(
   "config/unit_conversions.csv",

@@ -672,7 +672,7 @@ Xanthophyllum ferrugineum,species,species,genus,,,,twigs,stem_shape,x,twigs tere
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,bark_colour,x,Bark grey or greenish,grey greenish,grey green,mode,,"Description, p.251",39,251,,DeWilde_2007,grey greenish,inferred_from_species
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.251",39,251,,DeWilde_2007,smooth,inferred_from_species
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,flower_colour,x,petals yellow or white,yellow white,yellow_orange white_cream,mode,,"Description, p.251",39,251,,DeWilde_2007,yellow white,inferred_from_species
-Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow or white,white,white,mode,,"Description, p.251",39,251,,DeWilde_2007,white,inferred_from_species
+Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow or white,yellow white,yellow white,mode,,"Description, p.251",39,251,,DeWilde_2007,yellow white,inferred_from_species
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,flower_filament_fusion_categorical,x,filaments free,free,free,mode,,"Description, p.251",39,251,,DeWilde_2007,free,inferred_from_species
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,subglobose,subglobose,globoid,mode,,"Description, p.251",39,251,,DeWilde_2007,subglobose,inferred_from_species
 Xanthophyllum ferrugineum,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous (immature fruits with persistent sepals),glabrous,glabrous,mode,,"Description, p.251",39,251,,DeWilde_2007,glabrous,inferred_from_species
@@ -727,7 +727,7 @@ Xanthophyllum flavescens,species,species,,,Sabah and Sarawak,,,bark_texture,x,sm
 Xanthophyllum flavescens,species,species,,rarely,Sabah and Sarawak,,,flower_colour,x,rarely pink,pink,pink,mode,,"Description, p.252",40,252,,DeWilde_2007,pink,inferred_from_species
 Xanthophyllum flavescens,species,species,,rarely,Sabah and Sarawak,,,flower_colour_detailed,x,rarely pink,pink,pink,mode,,"Description, p.252",40,252,,DeWilde_2007,pink,inferred_from_species
 Xanthophyllum flavescens,species,species,,usually,Sabah and Sarawak,,,flower_colour,x,petals yellow | or white,yellow white,yellow_orange white_cream,mode,,"Description, p.252",40,252,,DeWilde_2007,yellow white,inferred_from_species
-Xanthophyllum flavescens,species,species,,usually,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow | or white,white,white,mode,,"Description, p.252",40,252,,DeWilde_2007,white,inferred_from_species
+Xanthophyllum flavescens,species,species,,usually,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow | or white,yellow white,yellow white,mode,,"Description, p.252",40,252,,DeWilde_2007,yellow white,inferred_from_species
 Xanthophyllum flavescens,species,species,,,Sabah and Sarawak,,,flower_filament_fusion_categorical,x,filaments free (or to 1 mm connate),free connate,free connate,mode,,"Description, p.252",40,252,,DeWilde_2007,free connate,inferred_from_species
 Xanthophyllum flavescens,species,species,,,Sabah and Sarawak,,pericarp,fruit_constitution,x,hard,hard,hard,mode,,"Description, p.252",40,252,,DeWilde_2007,hard,inferred_from_species
 Xanthophyllum flavescens,species,species,,,Sabah and Sarawak,,,fruit_shape,x,globose or somewhat longer than wide,globose,globoid,mode,,"Description, p.252",40,252,,DeWilde_2007,globose,inferred_from_species
@@ -1119,7 +1119,7 @@ Xanthophyllum macrophyllum,species,species,genus,,,,twigs,stem_shape,x,twigs ter
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,bark_colour,x,Bark pale brown,pale_brown,brown_light,mode,,"Description, p.262",50,262,,DeWilde_2007,pale_brown,inferred_from_species
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.262",50,262,,DeWilde_2007,smooth,inferred_from_species
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,flower_colour,x,petals yellow | or white and the upper ones with a yellow spot,yellow white,yellow_orange white_cream,mode,,"Description, p.262",50,262,,DeWilde_2007,yellow white,inferred_from_species
-Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow | or white and the upper ones with a yellow spot,white,white,mode,,"Description, p.262",50,262,,DeWilde_2007,white,inferred_from_species
+Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow | or white and the upper ones with a yellow spot,yellow white,yellow white,mode,,"Description, p.262",50,262,,DeWilde_2007,yellow white,inferred_from_species
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,flower_filament_fusion_categorical,x,filaments free,free,free,mode,,"Description, p.262",50,262,,DeWilde_2007,free,inferred_from_species
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.262",50,262,,DeWilde_2007,globose,inferred_from_species
 Xanthophyllum macrophyllum,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous or hairy on ribs only,glabrous hairy,glabrous hairy,mode,,"Description, p.262",50,262,,DeWilde_2007,glabrous hairy,inferred_from_species
@@ -2431,7 +2431,7 @@ Xanthophyllum tenue,species,species,genus,,,,twigs,stem_shape,x,twigs terete,ter
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,bark_colour,x,Bark greyish or pale brown,greyish pale_brown,grey brown_light,mode,,"Description, p.290",78,290,,DeWilde_2007,greyish pale_brown,inferred_from_species
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth or scaly,smooth,smooth,mode,,"Description, p.290",78,290,,DeWilde_2007,smooth,inferred_from_species
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,flower_colour,x,petals yellowish or white,yellow white,yellow_orange white_cream,mode,,"Description, p.290",78,290,,DeWilde_2007,yellow white,inferred_from_species
-Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellowish or white,white,white,mode,,"Description, p.290",78,290,,DeWilde_2007,white,inferred_from_species
+Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellowish or white,yellow white,yellow white,mode,,"Description, p.290",78,290,,DeWilde_2007,yellow white,inferred_from_species
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,flower_filament_fusion_categorical,x,filaments connate for up to 1.5 mm,connate,connate,mode,,"Description, p.290",78,290,,DeWilde_2007,connate,inferred_from_species
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.290",78,290,,DeWilde_2007,globose,inferred_from_species
 Xanthophyllum tenue,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.290",78,290,,DeWilde_2007,glabrous,inferred_from_species
@@ -2604,7 +2604,7 @@ Xanthophyllum vitellinum,species,species,genus,,,,twigs,stem_shape,x,twigs teret
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,bark_colour,x,Bark whitish or greyish brown,whitish greyish brown,white grey brown,mode,,"Description, p.294",82,294,,DeWilde_2007,whitish greyish brown,inferred_from_species
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,bark_texture,x,smooth,smooth,smooth,mode,,"Description, p.294",82,294,,DeWilde_2007,smooth,inferred_from_species
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,flower_colour,x,petals yellow or white,yellow white,yellow_orange white_cream,mode,,"Description, p.294",82,294,,DeWilde_2007,yellow white,inferred_from_species
-Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow or white,white,white,mode,,"Description, p.294",82,294,,DeWilde_2007,white,inferred_from_species
+Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,petals yellow or white,yellow white,yellow white,mode,,"Description, p.294",82,294,,DeWilde_2007,yellow white,inferred_from_species
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,flower_filament_fusion_categorical,x,filaments free (or connate to 1 mm),free connate,free connate,mode,,"Description, p.294",82,294,,DeWilde_2007,free connate,inferred_from_species
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,globose,globose,globoid,mode,,"Description, p.294",82,294,,DeWilde_2007,globose,inferred_from_species
 Xanthophyllum vitellinum,species,species,,,Sabah and Sarawak,,,fruit_surface_reflectivity,x,dull or shiny,dull shiny,dull shiny,mode,,"Description, p.294",82,294,,DeWilde_2007,dull shiny,inferred_from_species

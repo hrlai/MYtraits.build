@@ -751,8 +751,9 @@ skill").
 - Do not copy a value for an organ to a species whose description says the
   organ is unknown or not seen in the region ("Male inflorescence unknown"):
   filter the copied rows by `entity_measured` (Beentje_2023 question 12).
-  "Fruits and Seeds unknown" blocks fruit and seed copy-down the same way
-  (Kiew_2010: family "1-seeded achenes" kept at family rank only).
+  "Flowers unknown" (Kiew_2002 p. 137) and "Fruits and Seeds unknown" block
+  the copy-down for those organs the same way (Kiew_2010:
+  family "1-seeded achenes" kept at family rank only).
 - An exception that names a species stops the copy to that species: "axillary
   cymes, rarely flowers in fascicles (E. javanicus)" (Euonymus,
   Kochummen_1995_2 p. 114) copies nothing on the inflorescence to E. javanicus.
@@ -1101,6 +1102,13 @@ Completion requires the source reconciliation in step 11, not just
   `inst\extdata\myflora` (create `inst\extdata` first). Remove both junctions
   with `cmd /c rmdir <link>` before removing the worktree, or the originals can
   be deleted.
+- One full `flora_rebuild()` at a time on a computer, with no skill tests or
+  database build beside it: it uses half the cores for half an hour or more
+  (#311). So local families that run in parallel do not rebuild. They keep new
+  dictionary terms in their own script and list them under "Skill issues not
+  fixed"; the follow-up PR adds them.
+- Before a round starts, ask the user to archive the last round's finished
+  sessions: each holds about 270 MB of memory.
 - Merge in the parent issue's order. When one merges, each open family PR of
   the round merges `origin/main`, keeps both sets of dictionary rows,
   regenerates `build.R` and `config/taxon_list.csv`, reruns its own build and
@@ -1145,16 +1153,22 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
 - After changing `scripts/` or `assets/`, run `scripts/test-flora-*.R`, then
   rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
   `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning processed
-  datasets for a new trait"). It runs `workers` builds at once (default: cores
-  minus one; lower it if memory runs short). From the shell:
+  datasets for a new trait"). It runs `workers` builds at once (default: half
+  the cores; lower it if memory runs short). From the shell:
   `uvr run .github/skills/extract-traits-from-floras-my/scripts/flora_rerun.R`
   (append `-- <id> ...` for some datasets) prints `git diff --stat` and the
   count of added and removed copied-down rows (`rank_scored_from` set) by trait,
   against `HEAD`, per dataset, and exits non-zero if a build fails;
   `flora_qa.R -- <id>` runs QA and the dataset test the same way. A change to
   `SKILL.md` or `references/` alone needs no rebuild. For a dictionary-only
-  change, first rebuild the datasets where `flora_unmapped_find()` matches the
-  new terms, as a quick check; the full rebuild is still required before the PR.
+  change, first rebuild only the datasets whose kept text has the term, mapped
+  or not: `git grep -liE "<term>" -- 'data/*/raw/trait_data.csv'`. Correct the
+  term until their diffs are right, then run one full rebuild before the PR.
+- Do not rebuild unchanged `main` first: the committed files are the baseline.
+  If the full rebuild changes a dataset you cannot explain, rebuild that dataset
+  alone with the scripts and dictionary of `origin/main`. The same diff there
+  means that your change did not cause it.
+- After the full rebuild,
   `git diff --stat data/` must show no changes outside the current family;
   explain any intended change in the commit, otherwise revert. A new or widened
   dictionary term also matches family and genus text, and copy-down then spreads

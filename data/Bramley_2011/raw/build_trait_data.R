@@ -48,18 +48,15 @@ plain_colours <- c(
 )
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  plant_growth_form = c("\\bclimbing shrubs?" = "shrub climber"),
   leaf_discolority = c(
     "not distinctly (different in colour|discolorous)" = "concolorous",
     "distinctly different in colour" = "discolorous"
   ),
   leaf_lobation = c("\\bunlobed\\b" = "unlobed"),
-  leaf_margin = c("\\bteeth\\b" = "", "subentire" = "entire"),
-  leaf_apex_shape = c("\\bround\\b" = "rounded"),
+  leaf_margin = c("\\bteeth\\b" = ""),
   stem_shape = c(
     "(round|terete) to (obtusely quadrangular|tetragonal) in cross-section" = "terete angular",
-    "subquadrangular to round in cross-section" = "terete angular",
-    "\\bsquare\\b" = "angular"
+    "subquadrangular to round in cross-section" = "terete angular"
   ),
   inflorescence_type = c(
     "panicles of [a-z -]*cymes" = "panicle",
@@ -75,15 +72,12 @@ local_terms <- list(
   flower_perianth_symmetry = c(
     "radially or weakly bilaterally symmetrical" = "actinomorphic_general zygomorphic"
   ),
-  flower_colour = c("\\b(mauve|lilac)\\b" = "blue_purple"),
   flower_scent_production = c(
     "sweet smell|\\baromatic\\b" = "scent_produced"
   ),
   flower_anther_dehiscence = c(
-    "pore-like opening at the apex [a-z ]*\\bsplit" = "poricidal longitudinal_slit",
-    "\\blong(itudinal)? slits" = "longitudinal_slit"
+    "pore-like opening at the apex [a-z ]*\\bsplit" = "poricidal longitudinal_slit"
   ),
-  fruit_shape = c("\\bclav(oid|ate)\\b" = "clavate"),
   leaf_intramarginal_vein = c(
     "\\b(imperfect|incomplete) [a-z ]*veins?" = "",
     "veins? absent" = "intramarginal_vein_absent",
@@ -945,23 +939,7 @@ out <- bind_rows(
     taxon_name,
     pdf_page
   ) |>
-  flora_finalise(traits) |>
-  # flora_colour_detailed() reads "yellow white" as "yellowish white" and drops
-  # the yellow of "pale yellow or white" (Teijsmanniodendron simplicifolium)
-  mutate(
-    across(
-      c(trait_value, trait_value_clean),
-      \(x) {
-        if_else(
-          trait %in%
-            "flower_colour_detailed" &
-            trait_value_raw == "pale yellow or white",
-          "yellow white",
-          x
-        )
-      }
-    )
-  )
+  flora_finalise(traits)
 
 write_csv(out, file.path(raw_dir, "trait_data.csv"), na = "")
 write_csv(

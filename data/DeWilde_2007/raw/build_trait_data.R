@@ -37,22 +37,8 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  leaf_apex_shape = c("\\bacutish\\b" = "acute"),
-  leaf_glaucousness = c("\\bnot glaucous\\b" = "not_glaucous"),
-  flower_petal_shape = c(
-    "\\bboat-shaped\\b" = "boat-shaped",
-    "\\bspathulate\\b" = "spathulate"
-  ),
-  flower_style_shape = c("\\bcurved\\b" = "curved"),
-  fruit_constitution = c("\\bhard\\b" = "hard"),
-  fruit_surface_reflectivity = c("\\bdull\\b" = "dull"),
-  fruit_surface_texture = c(
-    "\\bpustulate\\b" = "bumpy",
-    # "irregularly 4-sulcate or not"
-    "sulcate or not" = ""
-  ),
-  seed_shape = c("flattened-ovoid" = "ovoid_flattened"),
-  dispersal_appendage = c("^inappendiculate$" = "none")
+  # "irregularly 4-sulcate or not"
+  fruit_surface_texture = c("sulcate or not" = "")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -259,12 +245,12 @@ score_chunk <- function(cl, rank) {
   )
   dried <- str_detect(lx, dry_re)
   # sizes after "hairs" are of the hairs
-  sx <- x |>
-    str_remove("\\(?\\bhairs?\\b.*$") |>
+  own <- str_remove(x, "\\(?\\bhairs?\\b.*$")
+  sx <- own |>
     str_remove("\\(or more\\)") |>
     str_replace_all("\\bup to\\b", "to") |>
-    # "to 15 m tall and 25 cm diameter": both are upper limits
-    str_replace("\\b(to [^,]* tall) and (?=\\d)", "\\1 and to ")
+    # "to 30 m tall and 50(--80) cm diameter": both are upper limits
+    str_replace("\\b(to [^,]* tall) and (?=\\d+\\()", "\\1 and to ")
   acc <- flora_collector()
   add <- acc$add
   size <- \(trait, keyword, em = NA_character_, notes = NA_character_) {
@@ -276,17 +262,13 @@ score_chunk <- function(cl, rank) {
         str_extract(g, paste0(rng, "\\s?(mm|cm|m)\\b")),
         em = em,
         notes = notes,
-        cq_text = sx
+        cq_text = own
       )
-      add(open_end(mut(r, trait_value_raw = x)))
+      add(mut(r, trait_value_raw = x))
     }
   }
   dims <- \(traits_k, em = NA_character_) {
     add(flora_dim_rows(traits_k, sx, \(y) flora_grab_dims(y, rng), em))
-  }
-  # "4–6(or more) cm": no upper limit
-  open_end <- \(r) {
-    if (str_detect(x, "\\(or more\\)")) r[r$value_type != "maximum", ] else r
   }
   sepals <- \(em = NA_character_) {
     dims(c("flower_sepal_length", "flower_sepal_width"), em)
@@ -461,12 +443,11 @@ score_chunk <- function(cl, rank) {
         paste0(
           "(?<![\\d–(])(",
           cnt,
-          ")( \\(or more\\))?(?:-flowered| (?:solitary )?flowers\\b)"
+          ")(?: \\(or more\\))?(?:-flowered| (?:solitary )?flowers\\b)"
         )
       )
       if (!is.na(m[1, 1])) {
-        r <- count_rows("flowers_per_inflorescence", x, m[1, 2])
-        add(if (is.na(m[1, 3])) r else mut(r, value_type = "minimum"))
+        add(count_rows("flowers_per_inflorescence", x, m[1, 2]))
       }
     },
     flowers = {
@@ -604,12 +585,10 @@ score_chunk <- function(cl, rank) {
     seeds = {
       m <- str_match(
         or_range(lx),
-        paste0("^seeds? (more than )?(", cnt, ")( or more)?$")
+        paste0("^seeds? (?:more than )?(", cnt, ")(?: or more)?$")
       )
       if (!is.na(m[1, 1]) && rank != "genus" && rank != "family") {
-        r <- count_rows("seeds_per_fruit", x, m[1, 3])
-        open_end <- !is.na(m[1, 2]) || !is.na(m[1, 4])
-        add(if (open_end) mut(r, value_type = "minimum") else r)
+        add(count_rows("seeds_per_fruit", x, m[1, 2]))
       }
       size("seed_length", "long\\b")
       add(cat_rows("seed_shape", core))

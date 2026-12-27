@@ -326,6 +326,7 @@ Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,ape
 Diospyros cauliflora,species,species,,rarely,Sabah and Sarawak,,,leaf_base_shape,x,rarely rounded,rounded,rounded,mode,,"Description, p.48",27,48,,Ng_2002,rounded,inferred_from_species
 Diospyros cauliflora,species,species,,usually,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.48",27,48,,Ng_2002,cuneate,inferred_from_species
 Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,membranaceous,membranaceous,membranous,mode,,"Description, p.48",27,48,,Ng_2002,membranaceous,inferred_from_species
+Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,not glaucous and glabrous to finely velvety below,not_glaucous,not_glaucous,mode,,"Description, p.48",27,48,,Ng_2002,not_glaucous,inferred_from_species
 Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,leaf_shape,x,obovate,obovate,obovate,mode,,"Description, p.48",27,48,,Ng_2002,obovate,inferred_from_species
 Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.48",27,48,,Ng_2002,tree,inferred_from_species
 Diospyros cauliflora,species,species,,,Sabah and Sarawak,,,plant_height,x,to 17 m tall,17,17,maximum,m,"Description, p.48",27,48,,Ng_2002,17,inferred_from_species

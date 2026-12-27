@@ -699,7 +699,7 @@ scortechinii <- taxon(
     n("flower_perianth_merism", "(4--)5"),
     k(
       "flower_colour",
-      "greenish white yellowish white",
+      "greenish_white yellowish_white",
       "white_cream",
       note = "Read as greenish white or yellowish white."
     ),

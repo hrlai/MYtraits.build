@@ -44,7 +44,7 @@ staminal tube,count,47,Azadirachta,margin (8--)10-lobed,112
 twigs,colour,47,Aglaia bullata,greyish brown,42
 leaflet acumen,description,44,Aglaia angustifolia,acumen acute,38
 leaflets,colour,43,Meliaceae,sometimes with minute black glandular dots,17
-flowers,description,42,Meliaceae,Flowers bisexual and/or more usually,17
+flowers,description,41,Meliaceae,Flowers bisexual and/or more usually,17
 pericarp,colour,40,Aglaia argentea,pericarp yellow or brown,39
 style,indumentum,40,Chisocheton amabilis,style pubescent,119
 bracts,description,34,Azadirachta excelsa,narrowly triangular,113
@@ -76,7 +76,6 @@ habit,size,18,Aglaia beccarii,sometimes flowering at 2.5 m tall,39
 aril,colour,17,Aglaia coriacea,white,43
 bark,colour,17,Aglaia coriacea,Bark brown with green and grey patches,42
 petals,count,17,Meliaceae,petals 3--7(--14) in 1 whorl or rarely in a spiral (some Chisocheton) to give up to 2 apparent whorls,17
-fruits,colour,16,Aglaia pachyphylla,greyish green when young,82
 indumentum,indumentum,16,Meliaceae,bifid or stellate hairs or stellate or peltate scales or sometimes mixtures of these,17
 ovules,count,16,Meliaceae,each locule with 1–many ovules,18
 pedicels,description,16,Azadirachta excelsa,articulated with pseudopedicel of same length,113
@@ -85,6 +84,7 @@ stigma,count,16,Aglaia,stigma entire or with 2,25
 stigma,size,16,Aglaia coriacea,c. 0.6 mm across,43
 stipe,size,16,Aglaia argentea,stalk to 0.5 cm long,39
 bole,size,15,Aglaia sessilifolia,bole to 6 m,89
+fruits,colour,15,Aglaia pachyphylla,greyish green when young,82
 germination,description,14,Aglaia,Germination subcryptocotylar,25
 infructescences,description,14,Aglaia pachyphylla,crowded in axils of leaves at ends of shoots,82
 leaflet blade,size,14,Aglaia cucullata,that of terminal leaflets sometimes reduced in size to c. 4 x 1.5 cm and folded at the base forming a pocket on the upper surface,44
@@ -97,9 +97,9 @@ disc,texture,12,Chisocheton patens,fleshy,132
 leaves,venation,12,Aglaia lancilimba,intercostals venation faint,66
 male inflorescences,size,12,Aglaia,males terminal on short branchlets of rachis to 2.5 mm long,25
 pericarp,indumentum,12,Aglaia bullata,densely covered with reddish brown compact stellate hairs,42
+petals,colour,12,Meliaceae,when fresh green,18
 rachis,description,12,Meliaceae,rachis very rarely winged,17
 pedicels,indumentum,11,Chisocheton crustularii,hispid,121
-petals,colour,11,Meliaceae,when fresh green,18
 lateral leaflets,indumentum,10,Aglaia lancifolia,below with dense reddish brown stellate hair or scales on the midrib,64
 leaflet apex,description,10,Aglaia angustifolia,apex caudate,38
 leaflet lateral veins,colour,10,Aglaia cucullata,rarely black when dry,44
