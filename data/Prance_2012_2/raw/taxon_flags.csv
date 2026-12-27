@@ -1,0 +1,31 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Barringtonia acutangula,species,accepted,68,
+Barringtonia acutangula subsp. acutangula,subspecies,accepted,71,
+Barringtonia acutangula subsp. spicata,subspecies,accepted,70,
+Barringtonia asiatica,species,accepted,73,
+Barringtonia augusta,species,accepted,71,
+Barringtonia badia,species,accepted,43,
+Barringtonia chaniana,species,accepted,57,
+Barringtonia conoidea,species,accepted,57,
+Barringtonia corneri,species,accepted,47,
+Barringtonia filirachis,species,accepted,56,
+Barringtonia fusiformis,species,accepted,62,
+Barringtonia glomerata,species,accepted,36,'fruit unknown': no values copied down for them.
+Barringtonia latiffiana,species,accepted,57,
+Barringtonia longipes,species,accepted,57,'seed unknown': no values copied down for them.
+Barringtonia macrocarpa,species,accepted,60,Only immature fruit described: its size and shape unmapped.
+Barringtonia macrostachya,species,accepted,60,
+Barringtonia maxwelliana,species,accepted,56,
+Barringtonia norshamiae,species,accepted,53,
+Barringtonia pauciflora,species,accepted,31,'fruit unknown': no values copied down for them.
+Barringtonia payensiana,species,accepted,24,"'flowers unknown, seed not seen': no values copied down for them."
+Barringtonia pendula,species,accepted,55,
+Barringtonia racemosa,species,accepted,71,
+Barringtonia reticulata,species,accepted,68,
+Barringtonia rimata,species,accepted,64,
+Barringtonia scortechinii,species,accepted,66,
+Barringtonia terengganuensis,species,accepted,34,'fruit unknown': no values copied down for them.
+Barringtonia zainudiniana,species,accepted,53,Dubiously included by the author: type not located.
+Careya arborea,species,accepted,44,
+Planchonia grandis,species,accepted,55,
+Planchonia valida,species,accepted,67,
