@@ -1551,7 +1551,11 @@ manual <- read_csv(
   na = ""
 ) |>
   mutate(across(c(pdf_page, printed_page), as.integer))
-out <- bind_rows(out, manual)
+fruits_unknown <- unknown$block[str_detect(unknown$what, "fruit|seed")]
+out <- bind_rows(out, manual) |>
+  flora_copy_genus_facts(
+    setdiff(c(members$block, key_varieties), fruits_unknown)
+  )
 
 out <- out |>
   flora_merge_duplicate_keys() |>
