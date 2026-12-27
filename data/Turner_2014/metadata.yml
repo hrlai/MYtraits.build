@@ -737,7 +737,7 @@ substitutions:
     find: 'pendulous'
     replace: 'down'
   - trait_name: flower_perianth_symmetry
-    find: 'actinomorphic'
+    find: 'regular actinomorphic'
     replace: 'actinomorphic_general'
   - trait_name: flower_scent_production
     find: 'fragrant'
