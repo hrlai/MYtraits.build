@@ -928,7 +928,7 @@ parse_description <- function(p, score = TRUE) {
     filter(scored | !any(scored) & id == 1) |>
     select(id, sentence, piece, pdf_page, printed_page, rows, piece_text) |>
     unnest(rows) |>
-    filter(trait != "none") |>
+    filter(trait %notin% "none") |>
     group_by(sentence, piece, trait, entity_measured) |>
     mutate(
       cq = if_else(
