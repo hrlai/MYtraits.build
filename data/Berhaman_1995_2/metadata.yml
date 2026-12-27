@@ -640,11 +640,17 @@ substitutions:
     find: 'cuneate asymmetric'
     replace: 'cuneate oblique'
   - trait_name: leaf_shape
-    find: 'elliptic ovate'
-    replace: 'elliptical ovate'
+    find: 'broadly_ovate elliptic obovate subcircular'
+    replace: 'widely_ovate elliptical obovate orbicular'
+  - trait_name: leaf_shape
+    find: 'elliptic narrowly_ovate'
+    replace: 'elliptical narrowly_ovate'
   - trait_name: leaf_shape
     find: 'obovate elliptic'
     replace: 'obovate elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate broadly_ovate'
+    replace: 'ovate widely_ovate'
   - trait_name: leaf_shape
     find: 'ovate elliptic'
     replace: 'ovate elliptical'
@@ -652,14 +658,11 @@ substitutions:
     find: 'ovate elliptic obovate'
     replace: 'ovate elliptical obovate'
   - trait_name: leaf_shape
-    find: 'ovate elliptic obovate subcircular'
-    replace: 'ovate elliptical obovate orbicular'
+    find: 'rounded broadly_obovate'
+    replace: 'orbicular widely_obovate'
   - trait_name: leaf_shape
-    find: 'rounded obovate'
-    replace: 'orbicular obovate'
-  - trait_name: leaf_shape
-    find: 'rounded ovate triangular'
-    replace: 'orbicular ovate triangular'
+    find: 'rounded broadly_ovate triangular'
+    replace: 'orbicular widely_ovate triangular'
   - trait_name: leaf_stipule_presence
     find: 'stipules none'
     replace: 'stipule_absent'

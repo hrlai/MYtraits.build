@@ -172,8 +172,8 @@ circulare <- taxon(
     "Leaves broadly ovate-elliptic-obovate to subcircular, 8.5--10.5 x 8--10 cm",
     k(
       "leaf_shape",
-      "ovate elliptic obovate subcircular",
-      "ovate elliptical obovate orbicular"
+      "broadly_ovate elliptic obovate subcircular",
+      "widely_ovate elliptical obovate orbicular"
     ),
     lw("leaf", "8.5--10.5 x 8--10 cm")
   ),
@@ -281,7 +281,7 @@ griffithii <- taxon(
   C(
     "Leaves chartaceous, elliptic to narrowly ovate, 5.5--18.5 x 2--8 cm",
     k("leaf_constitution"),
-    k("leaf_shape", "elliptic ovate", "elliptical ovate"),
+    k("leaf_shape", "elliptic narrowly_ovate", "elliptical narrowly_ovate"),
     lw("leaf", "5.5--18.5 x 2--8 cm")
   ),
   C(
@@ -593,7 +593,7 @@ kurzii <- taxon(
   ),
   C(
     "ovate to broadly ovate, 8--20 x 5--10.5 cm",
-    k("leaf_shape", "ovate", "ovate"),
+    k("leaf_shape", "ovate broadly_ovate", "ovate widely_ovate"),
     lw("leaf", "8--20 x 5--10.5 cm")
   ),
   C(
@@ -791,7 +791,7 @@ nobile <- taxon(
   C("Sapwood medium-hard, whitish", sapwood),
   C(
     "Leaves rounded to broadly obovate, 9--23 x 5--18 cm",
-    k("leaf_shape", "rounded obovate", "orbicular obovate"),
+    k("leaf_shape", "rounded broadly_obovate", "orbicular widely_obovate"),
     lw("leaf", "9--23 x 5--18 cm")
   ),
   C("chartaceous to coriaceous", k("leaf_constitution")),
@@ -898,8 +898,8 @@ rotundifolium <- taxon(
     "rounded to broadly ovate or triangular-ovate, 9.5--22 x 7.5--14 cm",
     k(
       "leaf_shape",
-      "rounded ovate triangular",
-      "orbicular ovate triangular"
+      "rounded broadly_ovate triangular",
+      "orbicular widely_ovate triangular"
     ),
     lw("leaf", "9.5--22 x 7.5--14 cm")
   ),
