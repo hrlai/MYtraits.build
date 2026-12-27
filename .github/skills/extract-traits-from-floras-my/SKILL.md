@@ -1160,8 +1160,14 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   against `HEAD`, per dataset, and exits non-zero if a build fails;
   `flora_qa.R -- <id>` runs QA and the dataset test the same way. A change to
   `SKILL.md` or `references/` alone needs no rebuild. For a dictionary-only
-  change, first rebuild the datasets where `flora_unmapped_find()` matches the
-  new terms, as a quick check; the full rebuild is still required before the PR.
+  change, first rebuild only the datasets whose kept text has the term, mapped
+  or not: `git grep -liE "<term>" -- 'data/*/raw/trait_data.csv'`. Correct the
+  term until their diffs are right, then run one full rebuild before the PR.
+- Do not rebuild unchanged `main` first: the committed files are the baseline.
+  If the full rebuild changes a dataset you cannot explain, rebuild that dataset
+  alone with the scripts and dictionary of `origin/main`. The same diff there
+  means that your change did not cause it.
+- After the full rebuild,
   `git diff --stat data/` must show no changes outside the current family;
   explain any intended change in the commit, otherwise revert. A new or widened
   dictionary term also matches family and genus text, and copy-down then spreads
