@@ -64,6 +64,7 @@ Worked examples, all in this repository:
 | `data/DeWilde_2000` | Myristicaceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after DeWilde_2018, 110 species, 25 subspecies, 20 varieties and 2 formae | TFSS counterpart of DeWilde_2018 (same first author, separate source); unlabelled blade piece in the leaf sentence; key-to-varieties annotations scored and inherited; formae as a rank; "dry pericarp" is not fleshiness; flower pedicels scored; months from Ecology |
 | `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
 | `data/Pinard_2002` | Lecythidaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Chai_2002, 23 species | inferior ovary: hypanthium unmapped; calyx lobes joined in bud; cataphylls are not bracts; pseudopedicel is not the pedicel; stamen whorls counted; an unlikely size checked against the other species before a source fix |
+| `data/Kochummen_1995_2` | Celastraceae, TFSS vol. 1 | 2007 electronic text, scripted clause parser after Pinard_2002, 43 species and 1 subspecies | ovary sunk in a disc scored as half inferior; petal fusion apart from perianth fusion; exceptions a genus description names are not copied; a size range printed backwards kept unmapped |
 
 Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
 Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
@@ -90,6 +91,7 @@ Coode_2018 one.
 | `scripts/flora_parse.R` | normalisation, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
+| `scripts/flora_clauses.R` | clause-by-clause scripts for small families: `taxon`, `P`, `S`, `C` and one-letter scorers (Phoon_2012) |
 | `scripts/flora_qa.R` | `flora_qa(id)` tables; `flora_dataset_test(id)` |
 | `scripts/flora_rerun.R` | `flora_unmapped_find(pattern)` across datasets; `flora_rebuild(ids, workers)` reruns builds in parallel |
 | `assets/flora_dictionary.csv` | shared term regex to level rows, loaded by every dictionary-based family parser; `source` names the datasets that added each row; grow it, do not fork it |
@@ -725,6 +727,15 @@ skill").
   filter the copied rows by `entity_measured` (Beentje_2023 question 12).
   "Fruits and Seeds unknown" blocks fruit and seed copy-down the same way
   (Kiew_2010: family "1-seeded achenes" kept at family rank only).
+- An exception that names a species stops the copy to that species: "axillary
+  cymes, rarely flowers in fascicles (E. javanicus)" (Euonymus,
+  Kochummen_1995_2 p. 114) copies nothing on the inflorescence to E. javanicus.
+  Filter its copied rows in the build script.
+- `flora_copy_down()` tests the position and the kind of `inflorescence_type`
+  apart: "axillary racemes" states one of each, so both are copied; "axillary
+  panicles or racemes" copies axillary only. A member that flowers on the trunk
+  or old wood ("borne on the trunks", Cynometra ramiflora, Hou_2000) stops the
+  position from being copied to any member.
 - One printed term mapped to two levels ("tree ferns" -> `fern palmoid`,
   "tree palmoid") fails the single-level filter of `flora_copy_down()`.
   When the statement names no alternative, set `single_term = TRUE` on that
@@ -928,6 +939,11 @@ from the other source, then check:
    missing from `metadata.yml`. `outside_allowed` converts each value to the
    trait's unit with `config/unit_conversions.csv`, as the build does; a blank
    `value_in_trait_unit` means no conversion exists and the build will fail.
+   `dictionary_hits` lists dictionary terms found in unmapped description
+   clauses, for traits the dataset never scores. Read its `organs` column: a
+   hit on the trait's own organ is a clause the script missed
+   (Kochummen_1995_2 first missed anther direction, ovule number and fruit
+   opening).
 2. `flora_dataset_test("<id>")`: quiet wrapper for
    `traits.build::dataset_test()`.
 3. `traits.build::dataset_process()` (see `build.R` for the call): inspect
@@ -1198,3 +1214,17 @@ are tracked by that marker
   a `flower_bract_length` minimum below 1 mm (DeWilde_2018 question 8,
   Nooteboom_2010 question 10). Give them a pair (an unmapped note) or
   raise them upstream by hand (#171, #177, #183, #188).
+- **"Semi-inferior" ovary** (8 genera of Celastraceae, many only sunk in a
+  disc). Now half inferior in Kochummen_1995_2 only, not in the dictionary
+  (its question 1). Options: half inferior everywhere, or superior when only
+  the disc surrounds the ovary (#294).
+- **Calyx joined only in bud** ("connate in bud, rupturing into 2--3 segments",
+  Pinard_2002 p. 107). Now scored as joined (its question 2). Options: keep, or
+  score the open flower (#294).
+- **Cataphylls** at the base of an inflorescence ("Cataphylls triangular, 5--7 x
+  3--4 mm", Pinard_2002 p. 107). Now unmapped (its question 7). Options: score
+  as bracts, or ask upstream for a trait (#294).
+- **Carpel number of a partly divided ovary** ("partially 3--4-locular at base",
+  "stigma shortly 3-lobed"). Now counted from the stigma lobes in Olacaceae
+  (question 1 of Tipot_1995 and Phoon_2012). Options: keep, or count locules
+  only (#294).

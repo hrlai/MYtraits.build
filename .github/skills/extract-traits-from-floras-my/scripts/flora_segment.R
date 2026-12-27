@@ -17,6 +17,16 @@ suppressPackageStartupMessages(library(tidyverse))
 filter <- dplyr::filter
 lag <- dplyr::lag
 
+# What joins each line to the next: nothing after a hard hyphen ("elliptic-" +
+# "oblong"; "3–15-" + "seeded", Pinard_2002 p. 125), else a space. "4-" before
+# "or 5-merous" and "2-" before "to 3-locular" or a digit keep the space.
+flora_line_sep <- function(t) {
+  joined <- str_detect(head(t, -1), "[a-z]-$") |
+    (str_detect(head(t, -1), "\\d-$") &
+      str_detect(tail(t, -1), "^(?!(to|or|and)\\b)[a-z]"))
+  if_else(joined, "", " ")
+}
+
 # One heading spec per heading type, in priority order (first match wins):
 #   list(
 #     name   = "species",                      # label, free text
@@ -132,12 +142,12 @@ flora_segment <- function(
     mutate(par = cumsum(new)) |>
     group_by(block, rank, status, par) |>
     summarise(
-      # Lines ending "letter-" join without a space (hard hyphens at line ends).
+      # Lines ending in a hyphen join without a space (flora_line_sep()).
       # Line offsets and pages are kept so each clause traces to its own page.
       # The hyphen goes when the joined word occurs elsewhere in the treatment
       # ("coria- ceous"); otherwise it stays (a real compound, "elliptic-
       # oblong").
-      sep = list(c(if_else(str_detect(head(t, -1), "[a-z]-$"), "", " "), "")),
+      sep = list(c(flora_line_sep(t), "")),
       t = list(if (rejoin_hyphens) flora_unhyphen_lines(t, vocab) else t),
       text = paste0(unlist(t), unlist(sep), collapse = ""),
       line_start = list(

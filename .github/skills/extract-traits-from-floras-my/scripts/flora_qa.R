@@ -14,12 +14,41 @@ lag <- dplyr::lag
 # flora_unmapped_characters, the listed characters of unmapped notes
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
 
+# Dictionary terms in the unmapped description clauses of `td`
+# (raw/trait_data.csv), for the traits the dataset never scores: a trait whose
+# clauses the script never sends to flora_cat_rows() shows up here
+# (Kochummen_1995_2 first missed anther direction, ovule number and fruit
+# opening). Neither the organ nor a "not" is checked, so many hits are noise:
+# read `organs` (from the unmapped notes, commonest first).
+flora_dictionary_hits <- function(td, dict) {
+  un <- td |>
+    filter(is.na(trait), str_detect(source_section, "^Desc")) |>
+    mutate(organ = str_match(notes, "^UNMAPPED: ([^|]+?) \\|")[, 2])
+  map(setdiff(names(dict), td$trait), \(tr) {
+    terms <- names(dict[[tr]])[dict[[tr]] != ""]
+    terms <- regex(str_flatten(terms, "|"), ignore_case = TRUE)
+    un |>
+      filter(str_detect(trait_value_raw, terms)) |>
+      summarise(
+        trait = tr,
+        rows = n(),
+        organs = str_flatten_comma(head(fct_infreq(organ) |> levels(), 5)),
+        example = str_trunc(first(trait_value_raw), 60)
+      ) |>
+      filter(rows > 0)
+  }) |>
+    list_rbind()
+}
+
 flora_qa <- function(
   id,
   traits = yaml::read_yaml("config/traits.yml")$traits$elements,
   unit_conversions = read_csv(
     "config/unit_conversions.csv",
     col_types = cols(.default = "c")
+  ),
+  dict = flora_load_dict(
+    ".github/skills/extract-traits-from-floras-my/assets/flora_dictionary.csv"
   )
 ) {
   td <- read_csv(
@@ -278,6 +307,8 @@ flora_qa <- function(
     filter(is.na(trait)) |>
     count(source_section = str_remove(source_section, ", p\\..*"))
   out$rank_scored_from <- td |> count(rank_scored_from)
+  # description text the dictionary knows, for traits with no row at all
+  out$dictionary_hits <- flora_dictionary_hits(td, dict)
   # unmapped notes not of the form "UNMAPPED: <organ> | <listed character>"
   # (flora_unmapped_note()): they break the cross-dataset summaries
   out$unmapped_note_format <- td |>

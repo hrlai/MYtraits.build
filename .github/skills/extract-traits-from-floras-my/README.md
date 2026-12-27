@@ -297,6 +297,7 @@ new trait. See
 | Family is | Copy | Why |
 | --- | --- | --- |
 | Tiny (1 to 3 taxa) | `data/Yao_2010` | rows by hand with `flora_hand()` |
+| Small (up to about 15 taxa) | `data/Phoon_2012` | clause by clause, by hand, with `flora_clauses.R` |
 | A scanned FPM PDF | `data/Nooteboom_2010` | OCR draft checked against every page image |
 | A born-digital FPM PDF | `data/DeKok_2023` | scripted clause parser on the text layer |
 | A large TFSS treatment | `data/Ashton_2004` | 267 species in one run |

@@ -41,7 +41,12 @@ write_csv(td, file.path(root, "data", id, "raw", "trait_data.csv"), na = "")
 withr::with_dir(root, {
   # flora_qa() prints every table; keep the test output short
   sink(nullfile())
-  out <- flora_qa(id, traits = traits, unit_conversions = unit_conversions)
+  out <- flora_qa(
+    id,
+    traits = traits,
+    unit_conversions = unit_conversions,
+    dict = list()
+  )
   sink()
   dd <- flora_make_data(id, traits = traits)
   written <- read_csv(
@@ -64,6 +69,28 @@ stopifnot(
     c(rep("inferred_from_species", 4), rep("inferred_from_genus", 2))
   ),
   identical(written$source_id, c(rep(id, 4), "Other_1999", id))
+)
+# dictionary terms left in unmapped description clauses, for unscored traits only
+hits <- flora_dictionary_hits(
+  tribble(
+    ~trait       , ~trait_value_raw   , ~source_section     , ~notes                               ,
+    NA           , "anthers introrse" , "Description, p. 1" , "UNMAPPED: anthers | description"    ,
+    NA           , "leaves ovate"     , "Description, p. 1" , "UNMAPPED: leaves | shape"           ,
+    NA           , "anthers extrorse" , "Ecology, p. 1"     , "UNMAPPED: section | text | ecology" ,
+    "leaf_shape" , "leaves elliptic"  , "Description, p. 1" , NA
+  ),
+  dict = list(
+    leaf_shape = c("\\bovate\\b" = "ovate"),
+    flower_anther_orientation = c(
+      "introrse" = "introrse",
+      "extrorse" = "extrorse"
+    )
+  )
+)
+stopifnot(
+  identical(hits$trait, "flower_anther_orientation"),
+  identical(hits$example, "anthers introrse"),
+  identical(hits$organs, "anthers")
 )
 cat("ok\n")
 # the shell entry passes on a committed dataset; needs no PDF
