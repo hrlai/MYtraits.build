@@ -2397,11 +2397,6 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# Genus Ecology statements stay at genus rank.
-copied <- filter(
-  copied,
-  trait %notin% c("dispersers", "flowering_time", "fruiting_time")
-)
 out <- bind_rows(own, sections, copied) |>
   transmute(
     taxon_name = block,

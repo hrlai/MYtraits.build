@@ -78,7 +78,8 @@ dataset:
     (from rank_scored_from) and source_id. Taxon names and the family are as
     printed; recent classifications place these four genera in Cannabaceae.
     Flowering and fruiting time and bird dispersal stated in the Ecology of
-    Gironniera and Trema are scored at genus rank and not copied to species.
+    Gironniera and Trema are scored at genus rank and copied to their species
+    (user, 2026-12-27).
     Hedged pollination and dispersal ("most likely by wind", "possibly
     dispersed by frugivorous birds") is not scored. The timber density printed
     once for T. orientalis and T. tomentosa together is scored for both.
@@ -155,7 +156,8 @@ traits:
     replicates: .na
     methods: |
       Animals stated to disperse the fruits ('frugivorous birds, especially
-      bulbuls'); genus rank only, hedged statements not scored.
+      bulbuls') for a genus, copied to its species; hedged statements not
+      scored.
   - var_in: flower_anther_attachment
     unit_in: .na
     trait_name: flower_anther_attachment
