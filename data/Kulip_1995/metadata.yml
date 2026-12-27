@@ -71,8 +71,9 @@ dataset:
     categorical traits, mapped with substitutions), trait_scoring_method
     (from rank_scored_from) and source_id. Taxon names are as printed.
     Family and genus descriptions are kept as family- and genus-rank records
-    as well as copied to member species. Irvingia is kept in Simaroubaceae as
-    printed; the taxon list puts it in Irvingiaceae. In pinnate leaves the
+    as well as copied to member species. All genera are kept in Simaroubaceae
+    as printed; the taxon list puts Irvingia and Allantospermum in
+    Irvingiaceae and Harrisonia in Rutaceae. In pinnate leaves the
     whole leaf is leaf_length with entity_measured = compound leaf, and shape,
     base, apex, margin and hairs of the leaflets are on the leaf traits with
     entity_measured = leaflet. Free fruitlets from one flower are measured
