@@ -1,0 +1,74 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+leaf,venation,15,Ulmaceae,pinnately veined or 3-veined at base,383
+section,text,15,Ulmaceae,"Fifteen genera with about 200 species, distributed in the tropics, subtropics, and temperate regions of Europe, Africa, continental Asia, Malesia, Australia, Pacific Is., and N, C and S America. In...",383
+inflorescence,sex,14,Ulmaceae,"Inflorescences male, female, or mixed (bearing functionally male and female or bisextual flowers), 1–many-flowered",383
+pistillode,description,14,Ulmaceae,"pistillodes if present either well-developed or rudimentary, densely whitish to silvery soft- or hirsute-pubescent",383
+seed,description,11,Ulmaceae,"Seeds with scanty or copious or mostly without endosperm; embryo large, curved or straight (not in Borneo), cotyledons plano-convex, fleshy, variously curved or folded",383
+bracts,shape,10,Aphananthe cuspidata,"bracts ovate-acute, 0.25--0.5 x 0.25 mm",385
+lateral veins,count,10,Aphananthe cuspidata,"lateral veins (5--)7--8(--10) pairs, slightly raised beneath, flattish above, subparallel, arching and forming an angle of more than 60º with the midrib, weakly joining near the margin",385
+bark,surface,9,Celtis,"Bark smooth or finely fissured, often conspicuously warty lenticellate",387
+female flower,size,9,Aphananthe cuspidata,"females solitary or 2--3 together, ovoid-ellipsoid, c. 2 x 1 mm",385
+perianth,shape,9,Aphananthe cuspidata,"perianth lobes obovate-lanceolate, c. 2 x 1 mm",385
+stipules,shape,9,Aphananthe cuspidata,"Stipules narrow, ovate-acute, 2--3 x 1 mm",385
+anthers,shape,8,Aphananthe,"filaments subulate, anthers dorsifixed, ovoid-subreniform, non- apiculate, introrse",384
+fruit,shape,8,Ulmaceae,"rounded, angular or compressed and lens-shaped in cross-section",383
+inner bark,colour,8,Celtis timorensis,"inner bark pale brown, fibrous",390
+leaf,shape,8,Aphananthe cuspidata,"apex cuspidate or acuminate, acumen to 2 cm long, pointed",385
+inflorescence,indumentum,7,Celtis philippensis,including the bracts densely yellow-brown to rufous soft-hairy,388
+ovary,indumentum,7,Aphananthe cuspidata,"ovary sessile, ovoid, glabrous, c. 1.5 x 1 mm",385
+ovary,shape,7,Aphananthe,"ovary sessile, ovoid-ellipsoid, rounded to angular in cross-section, stigmatic arms tubular, ovule anatropous",384
+stipules,description,7,Ulmaceae,"Stipules extrapetiolar or intrapetiolar (Parasponia, not in Borneo), caducous or rarely persistent, basally or peltately (several species of Celtis) attached at the nodes",383
+fruit,size,6,Aphananthe cuspidata,"stalk to 3 cm long, c. 1 mm thick",385
+perianth,indumentum,6,Celtis,"membranous, sparsely pubescent outside, boat-shaped, at anthesis recurved, caducous, stamens or staminodes well-developed and functional or rarely rudimentary",387
+petiole,indumentum,6,Aphananthe cuspidata,"petioles glabrous, (5--)8--12(--15) mm long, 1--2 mm thick, grooved on the upper side",385
+petiole,shape,6,Aphananthe cuspidata,"petioles glabrous, (5--)8--12(--15) mm long, 1--2 mm thick, grooved on the upper side",385
+staminodes,presence,6,Celtis,"membranous, sparsely pubescent outside, boat-shaped, at anthesis recurved, caducous, stamens or staminodes well-developed and functional or rarely rudimentary",387
+stigma,shape,6,Ulmaceae,"stigmatic arms 2, slender, often bifid to deeply lobed at the tip, stigmas papillose",383
+fruit,texture,5,Aphananthe,faintly 3--5-angular or almost rounded in cross-section; endocarp hard and persistent,384
+leaf,colour,5,Celtis philippensis,grey to dark brown,388
+twigs,indumentum,5,Aphananthe cuspidata,"Young twigs sparsely, minutely appressed-pubescent, glabrescent; older twigs sparsely lenticellate",385
+young parts,indumentum,5,Gironniera,Young parts densely or sparsely covered with golden yellow or yellowish brown indumentum,391
+anthers,size,4,Aphananthe cuspidata,anthers c. 1 mm diameter,385
+bole,size,4,Aphananthe cuspidata,"buttresses to 1 m high, and 2 m wide",385
+bracts,persistence,4,Ulmaceae,bracts caducous or rarely persistent,383
+female flower,shape,4,Aphananthe cuspidata,"females solitary or 2--3 together, ovoid-ellipsoid, c. 2 x 1 mm",385
+filaments,shape,4,Aphananthe,"filaments subulate, anthers dorsifixed, ovoid-subreniform, non- apiculate, introrse",384
+leaf,size,4,Aphananthe cuspidata,"apex cuspidate or acuminate, acumen to 2 cm long, pointed",385
+leaf,surface,4,Trema angustifolia,"discolorous, upper surface strongly scabrate, dark chocolate-brown to blackish-brown",398
+male flower,shape,4,Aphananthe cuspidata,"males globose, 1.5--2 mm diameter, short-stalked or rarely sessile",385
+female inflorescence,size,3,Gironniera parvifolia,"female inflorescence a slender, 1--3(--5)-flowered raceme, 4--10 cm long, axes 0.2--0.3 mm thick",393
+inflorescence,count,3,Ulmaceae,"Inflorescences male, female, or mixed (bearing functionally male and female or bisextual flowers), 1–many-flowered",383
+inflorescence,size,3,Celtis timorensis,"Inflorescences male or mixed, racemose, lax; axes slender, always longer than the petioles",390
+male flower,arrangement,3,Ulmaceae,"male flowers solitary or in condensed cymose clusters along the main axes, sessile or short-stalked",383
+perianth,arrangement,3,Ulmaceae,"imbricate or induplicate-valvate in bud, stamens erect in bud, as many as and opposite perianth lobes",383
+perianth,persistence,3,Ulmaceae,"caducous or persistent, staminodes or stamens as many as perianth lobes or absent",383
+stipules,persistence,3,Ulmaceae,"Stipules extrapetiolar or intrapetiolar (Parasponia, not in Borneo), caducous or rarely persistent, basally or peltately (several species of Celtis) attached at the nodes",383
+twigs,surface,3,Aphananthe cuspidata,"Young twigs sparsely, minutely appressed-pubescent, glabrescent; older twigs sparsely lenticellate",385
+female flower,arrangement,2,Ulmaceae,"female and bisexual flowers sessile or stalked, solitary in the axils of upper new leaves or arranged in various types of inflorescences",383
+fruit,indumentum,2,Gironniera parvifolia,"sparsely appressed-pubescent, glabrescent; beak 5--10 mm long",394
+inflorescence,arrangement,2,Ulmaceae,"lax or condensed panicles, racemes, or thyrses, axillary, subterminal, or borne on leafless older twigs, or on short, lateral leafless new shoots",383
+lateral veins,description,2,Aphananthe cuspidata,"lateral veins (5--)7--8(--10) pairs, slightly raised beneath, flattish above, subparallel, arching and forming an angle of more than 60º with the midrib, weakly joining near the margin",385
+leaf bud,shape,2,Gironniera nervosa,Terminal buds ovoid-ellipsoid or conical 1--3 x 0.2--0.6 cm,392
+male inflorescence,size,2,Gironniera parvifolia,"axes 5--8 cm long, 0.3--0.7 mm thick",393
+perianth,texture,2,Ulmaceae,"perianth herbaceous or thin- coriaceous, (4--)5(--7)-lobed, lobes imbricate, connate at base",383
+sapwood,colour,2,Gironniera,"Sapwood hard, pale fawn",391
+style,presence,2,Ulmaceae,"sessile, style 1, tubular or absent",383
+twigs,shape,2,Trema angustifolia,"Twigs slender, spreading and drooping, densely covered with rufous, multicellular glandular hairs and glaucous short and matted simple hairs, subglabrescent",398
+anthers,indumentum,1,Gironniera nervosa,"anthers ovoid-reniform, 0.5--1 mm diameter, glabrous or hairy",392
+branches,arrangement,1,Trema,"Trees or shrubs, often buttressed and with spreading and drooping branches",396
+flower,description,1,Gironniera,Pollination is most likely by wind,391
+fruit,description,1,Ulmaceae,"Fruit a samara (Ulmus, not in Borneo) or drupe",383
+leaf,indumentum,1,Gironniera subaequalis,except for midrib and lateral veins glabrous,394
+leaf bud,description,1,Celtis,Buds enclosed by the overlapping stipules or exposed,387
+leaf bud,indumentum,1,Gironniera subaequalis,"Terminal buds ellipsoid, 2--3 x 0.25--0.5 cm, densely appressed, yellowish pubescent",394
+male inflorescence,arrangement,1,Gironniera nervosa,"male inflorescences slender, lax, pendent, much-branched panicles of 5--10-flowered, condensed cyme-like clusters, 7--8 cm long, up to 100-flowered",392
+male inflorescence,count,1,Aphananthe,"male inflorescence a condensed, many-flowered raceme, borne on the lower parts of new shoots",384
+ovule,shape,1,Ulmaceae,"ovule 1, anatropous or hemi-anatropous, subapical and pendulous",383
+plant,description,1,Ulmaceae,"without milky sap, mucilage cells or canals often present",383
+plant,indumentum,1,Ulmaceae,"Indumentum of simple, bulbous-based, unicellular hairs and/or multicellular glandular hairs",383
+stamens,arrangement,1,Celtis,"stamens inserted on the densely pilose receptacle, filaments subulate, incurved in bud and then spreading, exserted at anthesis",387
+stamens,count,1,Ulmaceae,"imbricate or induplicate-valvate in bud, stamens erect in bud, as many as and opposite perianth lobes",383
+stamens,indumentum,1,Gironniera nervosa,"stamens (4--)5(--6), sparsely covered with short, appressed hairs",392
+staminodes,count,1,Ulmaceae,"caducous or persistent, staminodes or stamens as many as perianth lobes or absent",383
+stipules,indumentum,1,Celtis philippensis,"overlapping, completely enclosing the bud, sparsely appressed-hairy or glabrous",388
+style,size,1,Trema,"ovary ovoid, glabrous, slightly compressed, sessile, style short, ovules anatropous or hemi-anatropous",396
