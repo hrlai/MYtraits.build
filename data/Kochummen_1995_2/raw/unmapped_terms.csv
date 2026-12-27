@@ -73,7 +73,6 @@ embryo,description,2,Perrottetia,embryo small,150
 filaments,texture,2,Kokoona ovatolanceolata,filaments with broad thickened base,128
 flowers,count,2,Kokoona leucoclada,subtended by 5 bracteoles,125
 fruit stalk,size,2,Euonymus javanicus,stalk 1.5--2 cm long,119
-fruits,glands,2,Kokoona leucoclada,with large pustules outside,125
 fruits,size,2,Bhesa paniculata,with the biggest lobe c. 0.5 cm wide,112
 habit,description,2,Celastraceae,rarely with pneumatophores,107
 leaf base,description,2,Lophopetalum subovatum,base tapered,137
@@ -103,6 +102,7 @@ calyx lobes,persistence,1,Microtropis,persistent,138
 embryo,size,1,Sarawakodendron filamentosum,c. 18 x 4 mm,153
 filaments,fusion,1,Microtropis,the united part free from the petals or adnate to it,138
 flowers,texture,1,Sarawakodendron filamentosum,floral parts fleshy,153
+fruits,glands,1,Kokoona leucoclada,with large pustules outside,125
 in panicles,description,1,Euonymus javanicus,in clusters,119
 incipient bracts,persistence,1,Microtropis,subpersistent,138
 infructescences,count,1,Microtropis keningauensis,Infructescences almost sessile to 1-cm-stalked,144
