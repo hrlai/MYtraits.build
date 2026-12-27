@@ -26,8 +26,9 @@
 #   entity_measured. "4(-5)-merous", or else the calyx lobe number, is scored
 #   as flower_perianth_merism (Ng_2002 question 2). Calyx lobe length is
 #   flower_sepal_length (Nooteboom_2010 question 2), corolla lobe length is
-#   flower_corolla_lobe_length (DeKok_2023 question 4), and the corolla or
-#   corolla tube length is flower_length, all named in entity_measured.
+#   flower_corolla_lobe_length (DeKok_2023 question 4), corolla length is
+#   flower_length and corolla tube length is flower_tube_length, all named in
+#   entity_measured.
 # - The accrescent fruit calyx is not the fruit: its pieces stay unmapped.
 #   Fruit stalks and numbers of fruits per cluster are unmapped too.
 # - D. oblonga and D. venosa have a species description and described
@@ -682,7 +683,7 @@ score_chunk <- function(cl) {
         }
         if (!is.na(l) && is.null(grab_dims(x))) {
           add(num_rows(
-            "flower_length",
+            "flower_tube_length",
             l,
             em = sex_em("flower corolla tube"),
             cq_text = x

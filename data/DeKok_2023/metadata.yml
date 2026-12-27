@@ -194,7 +194,17 @@ traits:
     value_type: value_type
     basis_of_value: measurement
     replicates: .na
-    methods: 'Corolla tube length ("corolla ..., tube 4--6 mm long"; entity_measured "<sex> flower corolla tube") or corolla length ("corolla salver-form, 8--12 mm long"; "<sex> flower corolla"); the flower itself is not measured; corollas in bud not scored.'
+    methods: 'Corolla length ("corolla salver-form, 8--12 mm long"; entity_measured "<sex> flower corolla"); the flower itself is not measured; corollas in bud not scored.'
+  - var_in: flower_tube_length
+    unit_in: unit
+    trait_name: flower_tube_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Corolla tube length ("corolla ..., tube 4--6 mm long"), entity_measured
+      "<sex> flower corolla tube" (user, 2026-12-27).
   - var_in: flower_ovary_position
     unit_in: .na
     trait_name: flower_ovary_position
@@ -770,7 +780,7 @@ questions:
     Corolla lobes and tube. The male and female corollas are measured by
     their tube ("corolla salver-form, white, tube c. 4 mm long") and their
     lobes ("lobes elliptic, 2--2.5 x 0.8--1.2 mm"); the flower itself is
-    not measured. The tube length is scored as flower_length with
+    not measured. The tube length is scored as flower_tube_length with
     entity_measured "<sex> flower corolla tube" (141 rows; an unlabelled
     corolla length as "<sex> flower corolla", 19 rows), and the lobe length
     as flower_petal_length with entity_measured "<sex> flower corolla
