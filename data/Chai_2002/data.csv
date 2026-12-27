@@ -749,6 +749,8 @@ Madhuca burckiana,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits ovo
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences axillary,axillary,axillary,mode,,"Description, p.230",35,230,,Chai_2002,axillary,inferred_from_species
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,seed_shape,x,seeds ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.230",35,230,,Chai_2002,ellipsoid,inferred_from_species
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,seed_surface_reflectivity,x,shining,shining,shiny,mode,,"Description, p.230",35,230,Chai_2002 question 4.,Chai_2002,shining,inferred_from_species
+Madhuca burckiana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,3--10-flowered,3,3,minimum,{count}/{count},"Description, p.230",35,230,,Chai_2002,3,inferred_from_species
+Madhuca burckiana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,3--10-flowered,10,10,maximum,{count}/{count},"Description, p.230",35,230,,Chai_2002,10,inferred_from_species
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,pedicel_length,x,1.5--2 cm long,1.5,1.5,minimum,cm,"Description, p.230",35,230,,Chai_2002,1.5,inferred_from_species
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,pedicel_length,x,1.5--2 cm long,2,2,maximum,cm,"Description, p.230",35,230,,Chai_2002,2,inferred_from_species
 Madhuca burckiana,species,species,,,Sabah and Sarawak,,,flower_sepal_length,x,c. 5 mm,5,5,mean,mm,"Description, p.230",35,230,Dimension 1 of 'c. 5 × 4 mm' interpreted as length.,Chai_2002,5,inferred_from_species
@@ -1202,6 +1204,8 @@ Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,leaf_width,x,3.5--4.8 c
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of c. 80 from midrib,80,80,mean,deg,"Description, p.238",43,238,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,80,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,petiole_length,x,2--3.5 cm long,2,2,minimum,cm,"Description, p.238",43,238,,Chai_2002,2,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,petiole_length,x,2--3.5 cm long,3.5,3.5,maximum,cm,"Description, p.238",43,238,,Chai_2002,3.5,inferred_from_species
+Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,6--8-flowered,6,6,minimum,{count}/{count},"Description, p.238",43,238,,Chai_2002,6,inferred_from_species
+Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,6--8-flowered,8,8,maximum,{count}/{count},"Description, p.238",43,238,,Chai_2002,8,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,pedicel_length,x,to 0.3 cm long,0.3,0.3,maximum,cm,"Description, p.238",43,238,,Chai_2002,0.3,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,flower_sepal_length,x,c. 3 mm,3,3,mean,mm,"Description, p.238",43,238,Dimension 1 of 'c. 3 × 2.5 mm' interpreted as length.,Chai_2002,3,inferred_from_species
 Madhuca engkikiana,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,c. 2.5 mm,2.5,2.5,mean,mm,"Description, p.238",43,238,Dimension 2 of 'c. 3 × 2.5 mm' interpreted as width.,Chai_2002,2.5,inferred_from_species
@@ -2187,6 +2191,8 @@ Madhuca pallida,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,l
 Madhuca pallida,species,species,,,Sabah and Sarawak,,corolla lobe,flower_corolla_lobe_length,x,c. 10 mm long,10,10,mean,mm,"Description, p.256",61,256,Chai_2002 question 3.,Chai_2002,10,inferred_from_species
 Madhuca pallida,species,species,,,Sabah and Sarawak,,,flower_fertile_stamens_count,x,stamens 16,16,16,mean,{count},"Description, p.256",61,256,,Chai_2002,16,inferred_from_species
 Madhuca pallida,species,species,,,Sabah and Sarawak,,,flower_structural_carpels_count,x,8-loculed,8,8,mean,{count},"Description, p.256",61,256,Ovary locules counted as carpels.,Chai_2002,8,inferred_from_species
+Madhuca pallida,species,species,,,Sabah and Sarawak,,,seeds_per_fruit,x,1--2-seeded,1,1,minimum,{count}/{count},"Description, p.256",61,256,,Chai_2002,1,inferred_from_species
+Madhuca pallida,species,species,,,Sabah and Sarawak,,,seeds_per_fruit,x,1--2-seeded,2,2,maximum,{count}/{count},"Description, p.256",61,256,,Chai_2002,2,inferred_from_species
 Madhuca primoplagensis,species,species,family,,,,,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Family description, p.203",8,203,Copied from the Sapotaceae description.,Chai_2002,superior,inferred_from_family
 Madhuca primoplagensis,species,species,family,,,,,flower_perianth_symmetry,x,radially symmetrical,radially_symmetrical,actinomorphic_general,mode,,"Family description, p.203",8,203,Copied from the Sapotaceae description.,Chai_2002,radially_symmetrical,inferred_from_family
 Madhuca primoplagensis,species,species,family,,,,,leaf_compoundness,x,leaves simple,simple,simple,mode,,"Family description, p.203",8,203,Copied from the Sapotaceae description.,Chai_2002,simple,inferred_from_family
@@ -2602,6 +2608,8 @@ Madhuca sericea,species,species,,,Sabah and Sarawak,,,pedicel_length,x,0.7--1.4 
 Madhuca sericea,species,species,,,Sabah and Sarawak,,,flower_sepal_length,x,c. 5 mm,5,5,mean,mm,"Description, p.264",69,264,Dimension 1 of 'c. 5 × 4 mm' interpreted as length.,Chai_2002,5,inferred_from_species
 Madhuca sericea,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,c. 4 mm,4,4,mean,mm,"Description, p.264",69,264,Dimension 2 of 'c. 5 × 4 mm' interpreted as width.,Chai_2002,4,inferred_from_species
 Madhuca sericea,species,species,,,Sabah and Sarawak,,corolla,flower_length,x,c. 6 mm long,6,6,mean,mm,"Description, p.264",69,264,,Chai_2002,6,inferred_from_species
+Madhuca sericea,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,8--9-lobed,8,8,minimum,{count},"Description, p.264",69,264,Corolla lobes counted (Mabberley_2007 question 3).,Chai_2002,8,inferred_from_species
+Madhuca sericea,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,8--9-lobed,9,9,maximum,{count},"Description, p.264",69,264,Corolla lobes counted (Mabberley_2007 question 3).,Chai_2002,9,inferred_from_species
 Madhuca sericea,species,species,,,Sabah and Sarawak,,corolla lobe,flower_corolla_lobe_length,x,c. 4 mm,4,4,mean,mm,"Description, p.264",69,264,Dimension 1 of 'c. 4 × 1.5 mm' interpreted as length. Chai_2002 question 3.,Chai_2002,4,inferred_from_species
 Madhuca sericea,species,species,,,Sabah and Sarawak,,corolla lobe,flower_petal_width,x,c. 1.5 mm,1.5,1.5,mean,mm,"Description, p.264",69,264,Dimension 2 of 'c. 4 × 1.5 mm' interpreted as width. Chai_2002 question 3.,Chai_2002,1.5,inferred_from_species
 Madhuca sericea,species,species,,,Sabah and Sarawak,,,flower_fertile_stamens_count,x,stamens 10--16,10,10,minimum,{count},"Description, p.264",69,264,,Chai_2002,10,inferred_from_species
@@ -2756,6 +2764,8 @@ Madhuca utilis,species,species,,,Sabah and Sarawak,,,pedicel_length,x,0.9--1.8 c
 Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_sepal_length,x,c. 6 mm,6,6,mean,mm,"Description, p.267",72,267,Dimension 1 of 'c. 6 × 4 mm' interpreted as length.,Chai_2002,6,inferred_from_species
 Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,c. 4 mm,4,4,mean,mm,"Description, p.267",72,267,Dimension 2 of 'c. 6 × 4 mm' interpreted as width.,Chai_2002,4,inferred_from_species
 Madhuca utilis,species,species,,,Sabah and Sarawak,,corolla,flower_length,x,c. 8 mm long,8,8,mean,mm,"Description, p.267",72,267,,Chai_2002,8,inferred_from_species
+Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,8--9-lobed,8,8,minimum,{count},"Description, p.267",72,267,Corolla lobes counted (Mabberley_2007 question 3).,Chai_2002,8,inferred_from_species
+Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_perianth_merism,x,8--9-lobed,9,9,maximum,{count},"Description, p.267",72,267,Corolla lobes counted (Mabberley_2007 question 3).,Chai_2002,9,inferred_from_species
 Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_fertile_stamens_count,x,stamens 10--16,10,10,minimum,{count},"Description, p.267",72,267,,Chai_2002,10,inferred_from_species
 Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_fertile_stamens_count,x,stamens 10--16,16,16,maximum,{count},"Description, p.267",72,267,,Chai_2002,16,inferred_from_species
 Madhuca utilis,species,species,,,Sabah and Sarawak,,,flower_structural_carpels_count,x,8-loculed,8,8,mean,{count},"Description, p.267",72,267,Ovary locules counted as carpels.,Chai_2002,8,inferred_from_species
@@ -3588,6 +3598,7 @@ Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_an
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 60--70 from midrib,70,70,maximum,deg,"Description, p.290",95,290,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,70,inferred_from_species
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.5--2.5 cm long,0.5,0.5,minimum,cm,"Description, p.290",95,290,,Chai_2002,0.5,inferred_from_species
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.5--2.5 cm long,2.5,2.5,maximum,cm,"Description, p.290",95,290,,Chai_2002,2.5,inferred_from_species
+Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 18-flowered,18,18,maximum,{count}/{count},"Description, p.290",95,290,,Chai_2002,18,inferred_from_species
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,to 12 mm long,12,12,maximum,mm,"Description, p.290",95,290,,Chai_2002,12,inferred_from_species
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_length,x,c. 2.5 mm,2.5,2.5,mean,mm,"Description, p.290",95,290,Dimension 1 of 'c. 2.5 × 2 mm' interpreted as length. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,2.5,inferred_from_species
 Palaquium hexandrum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_width,x,c. 2 mm,2,2,mean,mm,"Description, p.290",95,290,Dimension 2 of 'c. 2.5 × 2 mm' interpreted as width. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,2,inferred_from_species
@@ -3881,7 +3892,7 @@ Palaquium majas,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,
 Palaquium majas,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 60--65 from midrib,65,65,maximum,deg,"Description, p.294",99,294,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,65,inferred_from_species
 Palaquium majas,species,species,,,Sabah and Sarawak,,,petiole_length,x,1--2 cm long,1,1,minimum,cm,"Description, p.294",99,294,,Chai_2002,1,inferred_from_species
 Palaquium majas,species,species,,,Sabah and Sarawak,,,petiole_length,x,1--2 cm long,2,2,maximum,cm,"Description, p.294",99,294,,Chai_2002,2,inferred_from_species
-Palaquium majas,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 8-flowered,8,8,mean,{count}/{count},"Description, p.294",99,294,,Chai_2002,8,inferred_from_species
+Palaquium majas,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 8-flowered,8,8,maximum,{count}/{count},"Description, p.294",99,294,,Chai_2002,8,inferred_from_species
 Palaquium majas,species,species,,,Sabah and Sarawak,,,pedicel_length,x,5--12 mm long,5,5,minimum,mm,"Description, p.294",99,294,,Chai_2002,5,inferred_from_species
 Palaquium majas,species,species,,,Sabah and Sarawak,,,pedicel_length,x,5--12 mm long,12,12,maximum,mm,"Description, p.294",99,294,,Chai_2002,12,inferred_from_species
 Palaquium majas,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_length,x,4.5--5.5 mm,4.5,4.5,minimum,mm,"Description, p.294",99,294,Dimension 1 of '4.5--5.5 × 2--3 mm' interpreted as length. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,4.5,inferred_from_species
@@ -3933,7 +3944,7 @@ Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,petiole_length,x,1-
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,petiole_length,x,1--2 cm long,2,2,maximum,cm,"Description, p.294",99,294,,Chai_2002,2,inferred_from_species
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits globose,globose,globoid,mode,,"Description, p.295",100,295,,Chai_2002,globose,inferred_from_species
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.295",100,295,,Chai_2002,glabrous,inferred_from_species
-Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 4-flowered,4,4,mean,{count}/{count},"Description, p.295",100,295,,Chai_2002,4,inferred_from_species
+Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 4-flowered,4,4,maximum,{count}/{count},"Description, p.295",100,295,,Chai_2002,4,inferred_from_species
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,c. 6 mm long,6,6,mean,mm,"Description, p.295",100,295,,Chai_2002,6,inferred_from_species
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_length,x,c. 2.5 mm,2.5,2.5,mean,mm,"Description, p.295",100,295,Dimension 1 of 'c. 2.5 × 2 mm' interpreted as length. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,2.5,inferred_from_species
 Palaquium microphyllum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_width,x,c. 2 mm,2,2,mean,mm,"Description, p.295",100,295,Dimension 2 of 'c. 2.5 × 2 mm' interpreted as width. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,2,inferred_from_species
@@ -4632,7 +4643,7 @@ Palaquium stellatum,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--5 cm,3
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--5 cm,5,5,maximum,cm,"Description, p.306",111,306,Dimension 2 of '9--13.5 × 3--5 cm' interpreted as width.,Chai_2002,5,inferred_from_species
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of c. 55 from midrib,55,55,mean,deg,"Description, p.306",111,306,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,55,inferred_from_species
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,,petiole_length,x,to 2.2 cm long,2.2,2.2,maximum,cm,"Description, p.306",111,306,,Chai_2002,2.2,inferred_from_species
-Palaquium stellatum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,mean,{count}/{count},"Description, p.306",111,306,,Chai_2002,5,inferred_from_species
+Palaquium stellatum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,maximum,{count}/{count},"Description, p.306",111,306,,Chai_2002,5,inferred_from_species
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,to 20 mm long,20,20,maximum,mm,"Description, p.306",111,306,,Chai_2002,20,inferred_from_species
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_length,x,c. 7 mm,7,7,mean,mm,"Description, p.306",111,306,Dimension 1 of 'c. 7 × 3 mm' interpreted as length. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,7,inferred_from_species
 Palaquium stellatum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_width,x,c. 3 mm,3,3,mean,mm,"Description, p.306",111,306,Dimension 2 of 'c. 7 × 3 mm' interpreted as width. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,3,inferred_from_species
@@ -4775,7 +4786,7 @@ Palaquium supfianum,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--8 cm,8
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 45--60 from midrib,45,45,minimum,deg,"Description, p.309",114,309,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,45,inferred_from_species
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 45--60 from midrib,60,60,maximum,deg,"Description, p.309",114,309,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,60,inferred_from_species
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,,petiole_length,x,c. 1.5 cm long,1.5,1.5,mean,cm,"Description, p.309",114,309,,Chai_2002,1.5,inferred_from_species
-Palaquium supfianum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,mean,{count}/{count},"Description, p.309",114,309,,Chai_2002,5,inferred_from_species
+Palaquium supfianum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,maximum,{count}/{count},"Description, p.309",114,309,,Chai_2002,5,inferred_from_species
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,c. 25 mm long,25,25,mean,mm,"Description, p.309",114,309,,Chai_2002,25,inferred_from_species
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_width,x,c. 5 mm,5,5,mean,mm,"Description, p.309",114,309,Diameter or width 'across' scored as the width. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,5,inferred_from_species
 Palaquium supfianum,species,species,,,Sabah and Sarawak,,corolla lobe,flower_corolla_lobe_length,x,to 10 mm long,10,10,maximum,mm,"Description, p.309",114,309,Chai_2002 question 3.,Chai_2002,10,inferred_from_species
@@ -4854,7 +4865,7 @@ Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_a
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 60--65 from midrib,65,65,maximum,deg,"Description, p.310",115,310,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,65,inferred_from_species
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.8--2.4 cm long,0.8,0.8,minimum,cm,"Description, p.310",115,310,,Chai_2002,0.8,inferred_from_species
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.8--2.4 cm long,2.4,2.4,maximum,cm,"Description, p.310",115,310,,Chai_2002,2.4,inferred_from_species
-Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,mean,{count}/{count},"Description, p.310",115,310,,Chai_2002,5,inferred_from_species
+Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,maximum,{count}/{count},"Description, p.310",115,310,,Chai_2002,5,inferred_from_species
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--5 mm long,2,2,minimum,mm,"Description, p.310",115,310,,Chai_2002,2,inferred_from_species
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--5 mm long,5,5,maximum,mm,"Description, p.310",115,310,,Chai_2002,5,inferred_from_species
 Palaquium vexillatum,species,species,,,Sabah and Sarawak,,outer sepals,flower_sepal_length,x,c. 2.5 mm,2.5,2.5,mean,mm,"Description, p.310",115,310,Dimension 1 of 'c. 2.5 × 2 mm' interpreted as length. Sepal whorls kept apart (Chai_2002 question 2).,Chai_2002,2.5,inferred_from_species
@@ -4895,7 +4906,7 @@ Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,leaf_secondary_vei
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 60--70 from midrib,70,70,maximum,deg,"Description, p.311",116,311,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,70,inferred_from_species
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,petiole_length,x,1.2--2.2 cm long,1.2,1.2,minimum,cm,"Description, p.311",116,311,,Chai_2002,1.2,inferred_from_species
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,petiole_length,x,1.2--2.2 cm long,2.2,2.2,maximum,cm,"Description, p.311",116,311,,Chai_2002,2.2,inferred_from_species
-Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,mean,{count}/{count},"Description, p.311",116,311,,Chai_2002,5,inferred_from_species
+Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,fascicles to 5-flowered,5,5,maximum,{count}/{count},"Description, p.311",116,311,,Chai_2002,5,inferred_from_species
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,pedicel_length,x,15--17 mm long,15,15,minimum,mm,"Description, p.311",116,311,,Chai_2002,15,inferred_from_species
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,pedicel_length,x,15--17 mm long,17,17,maximum,mm,"Description, p.311",116,311,,Chai_2002,17,inferred_from_species
 Palaquium walsurifolium,species,species,,,Sabah and Sarawak,,,flower_sepal_length,x,2.5--4 mm,2.5,2.5,minimum,mm,"Description, p.311",116,311,Dimension 1 of '2.5--4 × 2 mm' interpreted as length.,Chai_2002,2.5,inferred_from_species
@@ -5896,7 +5907,7 @@ Pouteria maclayana,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_ang
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 70--80 from midrib,80,80,maximum,deg,"Description, p.336",141,336,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,80,inferred_from_species
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.7--1.5 cm long,0.7,0.7,minimum,cm,"Description, p.336",141,336,,Chai_2002,0.7,inferred_from_species
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,petiole_length,x,0.7--1.5 cm long,1.5,1.5,maximum,cm,"Description, p.336",141,336,,Chai_2002,1.5,inferred_from_species
-Pouteria maclayana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,to 6-flowered,6,6,mean,{count}/{count},"Description, p.336",141,336,,Chai_2002,6,inferred_from_species
+Pouteria maclayana,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,to 6-flowered,6,6,maximum,{count}/{count},"Description, p.336",141,336,,Chai_2002,6,inferred_from_species
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--3 mm long,2,2,minimum,mm,"Description, p.336",141,336,,Chai_2002,2,inferred_from_species
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--3 mm long,3,3,maximum,mm,"Description, p.336",141,336,,Chai_2002,3,inferred_from_species
 Pouteria maclayana,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,c. 2 mm,2,2,mean,mm,"Description, p.336",141,336,Diameter or width 'across' scored as the width.,Chai_2002,2,inferred_from_species
@@ -5941,7 +5952,7 @@ Pouteria maingayi,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angl
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,leaf_secondary_vein_angle,x,ascending at an angle of 50--60 from midrib,60,60,maximum,deg,"Description, p.337",142,337,Angle of the lateral veins with the midrib (Soepadmo_2000 question 10).,Chai_2002,60,inferred_from_species
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,petiole_length,x,1.5--3.0 cm long,1.5,1.5,minimum,cm,"Description, p.337",142,337,,Chai_2002,1.5,inferred_from_species
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,petiole_length,x,1.5--3.0 cm long,3,3,maximum,cm,"Description, p.337",142,337,,Chai_2002,3,inferred_from_species
-Pouteria maingayi,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,to 15-flowered,15,15,mean,{count}/{count},"Description, p.337",142,337,,Chai_2002,15,inferred_from_species
+Pouteria maingayi,species,species,,,Sabah and Sarawak,,,flowers_per_inflorescence,x,to 15-flowered,15,15,maximum,{count}/{count},"Description, p.337",142,337,,Chai_2002,15,inferred_from_species
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--4 mm long,2,2,minimum,mm,"Description, p.337",142,337,,Chai_2002,2,inferred_from_species
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,pedicel_length,x,2--4 mm long,4,4,maximum,mm,"Description, p.337",142,337,,Chai_2002,4,inferred_from_species
 Pouteria maingayi,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,1.5--2.5 mm,1.5,1.5,minimum,mm,"Description, p.337",142,337,Diameter or width 'across' scored as the width.,Chai_2002,1.5,inferred_from_species
