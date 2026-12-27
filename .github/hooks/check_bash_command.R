@@ -61,9 +61,26 @@ if (!opens_pr) {
   quit(status = 0)
 }
 
+# The hook starts in the main clone (.claude/settings.json). The PR comes from
+# the branch of the session's folder (`cwd` in the payload), which may be a
+# worktree. Outside a repository, check the main clone as before.
+in_dir <- character()
+if (is.character(payload$cwd) && dir.exists(payload$cwd)) {
+  at_cwd <- c("-C", shQuote(payload$cwd))
+  is_repo <- suppressWarnings(system2(
+    "git",
+    c(at_cwd, "rev-parse"),
+    stdout = FALSE,
+    stderr = FALSE
+  ))
+  if (is_repo == 0) {
+    in_dir <- at_cwd
+  }
+}
+
 fetch <- suppressWarnings(system2(
   "git",
-  c("fetch", "origin", "--quiet"),
+  c(in_dir, "fetch", "origin", "--quiet"),
   stdout = FALSE,
   stderr = FALSE
 ))
@@ -76,7 +93,7 @@ if (fetch != 0) {
 }
 behind <- suppressWarnings(system2(
   "git",
-  c("rev-list", "--count", "HEAD..origin/main"),
+  c(in_dir, "rev-list", "--count", "HEAD..origin/main"),
   stdout = TRUE,
   stderr = FALSE
 ))
