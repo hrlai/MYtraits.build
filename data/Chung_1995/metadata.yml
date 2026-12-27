@@ -629,9 +629,6 @@ substitutions:
   - trait_name: flower_colour
     find: 'green yellowish'
     replace: 'green yellow_orange'
-  - trait_name: flower_colour
-    find: 'greenish white yellowish white'
-    replace: 'white_cream'
   - trait_name: flower_perianth_symmetry
     find: 'regular'
     replace: 'actinomorphic_general'
@@ -710,6 +707,9 @@ substitutions:
   - trait_name: stem_hairs
     find: 'subglabrous'
     replace: 'glabrous'
+  - trait_name: flower_colour
+    find: 'greenish_white yellowish_white'
+    replace: 'white_cream'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:
