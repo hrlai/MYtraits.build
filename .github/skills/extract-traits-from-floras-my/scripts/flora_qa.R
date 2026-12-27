@@ -31,7 +31,7 @@ flora_dictionary_hits <- function(td, dict) {
       filter(str_detect(trait_value_raw, terms)) |>
       summarise(
         trait = tr,
-        rows = n(),
+        rows = dplyr::n(),
         organs = str_flatten_comma(head(fct_infreq(organ) |> levels(), 5)),
         example = str_trunc(first(trait_value_raw), 60)
       ) |>
@@ -88,7 +88,7 @@ flora_qa <- function(
   key <- intersect(key, names(mapped2))
   out$duplicate_keys <- mapped2 |>
     group_by(across(all_of(key))) |>
-    filter(n() > 1) |>
+    filter(dplyr::n() > 1) |>
     ungroup() |>
     count(trait, name = "n_rows")
 
@@ -112,7 +112,7 @@ flora_qa <- function(
   out$numeric_ranges <- num |>
     group_by(trait, unit) |>
     summarise(
-      n = n(),
+      n = dplyr::n(),
       min = min(v, na.rm = TRUE),
       max = max(v, na.rm = TRUE),
       .groups = "drop"
@@ -351,7 +351,7 @@ flora_qa <- function(
     ) |>
     mutate(has = !is.na(n)) |>
     group_by(trait) |>
-    summarise(taxa_with_value = sum(has), taxa = n(), .groups = "drop")
+    summarise(taxa_with_value = sum(has), taxa = dplyr::n(), .groups = "drop")
 
   # 11. metadata consistency: contexts, traits and sources used in data.csv
   mf <- file.path("data", id, "metadata.yml")

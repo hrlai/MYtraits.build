@@ -501,4 +501,46 @@ stopifnot(
   is.null(lev("fruit_shape", "round at base"))
 )
 
+# "or more" has no upper limit; "to ... and" covers both sizes (#314)
+om <- \(raw, txt) flora_value_rows("fruit_width", raw, cq_text = txt)
+stopifnot(
+  identical(om("4–6 cm", "4–6(or more) cm diameter")$value_type, "minimum"),
+  om("4–6 cm", "4–6(or more) cm diameter")$trait_value == "4",
+  om("50 cm", "stipes 50 cm or more")$value_type == "minimum",
+  om("5 mm", "5 mm or more or less")$value_type == "mean",
+  om("5 mm", "15 mm or more")$value_type == "mean",
+  nrow(om("4–6 cm", "4–6 cm diameter")) == 2,
+  flora_count_rows("seeds_per_fruit", "Seeds 8 or more", "8")$value_type ==
+    "minimum",
+  om("25 cm", "to 15 m tall and 25 cm diameter")$value_type == "maximum",
+  om("25 cm", "15 m tall and 25 cm diameter")$value_type == "mean",
+  # a font that prints the dash as the multiplication sign
+  flora_norm("limb 4×5-lobed") == "limb 4–5-lobed",
+  flora_norm("blades 4×5 cm") == "blades 4×5 cm"
+)
+
+# terms from the wave 5 round 3 families (#314)
+slits <- "flower_anther_dehiscence"
+stopifnot(
+  lev(slits, "dehiscing by long slits") == "longitudinal_slit",
+  lev(slits, "opening by slits") == "short_apical_slits",
+  is.null(lev(slits, "ciliate along slits")),
+  lev("leaf_lamina_division", "leaves 3-foliolate") == "trifoliate",
+  is.null(lev("leaf_lamina_division", "leaves 1–3-foliolate")),
+  is.null(lev("leaf_lamina_division", "pinnately veined")),
+  is.null(lev("leaf_compoundness", "pinnately veined")),
+  lev("plant_growth_form", "climbing shrubs") == "shrub climber",
+  lev("leaf_apex_shape", "apex acute to round") == "acute rounded",
+  # the tip of the acumen, not the apex
+  is.null(lev("leaf_apex_shape", "with round tip")),
+  lev("leaf_glaucousness", "not glaucous beneath") == "not_glaucous",
+  is.null(lev("leaf_glaucousness", "not white or glaucous")),
+  lev("inflorescence_type", "racemose panicle") == "panicle",
+  lev("fruit_surface_reflectivity", "dull to shiny") == "dull shiny",
+  is.null(lev("fruit_surface_reflectivity", "dull red")),
+  is.null(lev("fruit_shape", "not laterally compressed")),
+  is.null(lev("flower_colour", "drying reddish")),
+  lev("dispersal_appendage", "inappendiculate") == "none"
+)
+
 cat("ok\n")

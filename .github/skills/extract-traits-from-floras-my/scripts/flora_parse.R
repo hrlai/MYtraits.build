@@ -90,6 +90,12 @@ flora_norm <- function(x) {
     str_replace_all("(?<=\\d)\\s?[\u2212\u2012]\\s?(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)-(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)\\s?\u2013\\s?(?=\\d)", "\u2013") |>
+    # a font that prints the dash as "\u00d7": "4\u00d75-lobed" is a count, not
+    # a size (Gmelina, Bramley_2011 p. 37)
+    str_replace_all(
+      "(?<=\\d)\\s?\u00d7\\s?(?=\\d+(-[a-z]| (ovules|seeds|pairs)\\b))",
+      "\u2013"
+    ) |>
     str_replace_all(
       "\\) by \\(|(?<=\\d) by (?=[\\d(])",
       \(m) if (str_detect(m, "^\\)")) ") \u00d7 (" else " \u00d7 "
@@ -605,8 +611,17 @@ flora_row <- function(
 }
 
 # "less than 5" makes the value a maximum and "more than 5" a minimum; "not
-# more than 1 mm" is a maximum. NA without such words before `value`.
+# more than 1 mm" is a maximum; "to 15 m tall and 25 cm" makes 25 a maximum.
+# NA without such words before `value`.
 .flora_than <- function(text, value) {
+  if (
+    str_detect(
+      text,
+      paste0("(?i)\\bto [\\d.]+ m (tall|high) and ", value, " cm")
+    )
+  ) {
+    return("maximum")
+  }
   m <- str_match(
     str_to_lower(text),
     paste0(
@@ -623,6 +638,26 @@ flora_row <- function(
   } else {
     "maximum"
   }
+}
+
+# "4\u20136(or more)" and "8 or more" have no upper limit: a range keeps its
+# minimum, a single value becomes one.
+.flora_or_more <- function(n, text) {
+  top <- max(n$value)
+  open <- str_detect(
+    text,
+    paste0(
+      "(?i)(?<![\\d.])",
+      top,
+      "(\\s?(mm|cm|m))?\\s?\\(?or more\\b(?! (or less|rarely|often)\\b)"
+    )
+  )
+  if (!open) {
+    return(n)
+  }
+  n |>
+    filter(nrow(n) == 1 | value < top) |>
+    mutate(value_type = if_else(value_type == "mean", "minimum", value_type))
 }
 
 # Rows for one measurement string ("2-2.5 cm") via flora_parse_range() and
@@ -670,7 +705,7 @@ flora_value_rows <- function(
       n$value_type <- coalesce(.flora_than(lc, r$lo), n$value_type)
     }
   }
-  n |>
+  .flora_or_more(n, cq_text) |>
     # "0-1.7 mm" means the part can be absent; zero is not a size
     filter(value > 0) |>
     mutate(cq = if_else(is.na(cq) & !is.na(q), q, cq)) |>
@@ -725,7 +760,7 @@ flora_count_rows <- function(
       n$value_type <- coalesce(.flora_than(cq_text, n$value), n$value_type)
     }
   }
-  n |>
+  .flora_or_more(n, cq_text) |>
     mutate(cq = if_else(is.na(cq) & !is.na(q), q, cq)) |>
     pmap_dfr(\(value, value_type, cq, unit_) {
       flora_row(trait, value, value, value_type, unit, cq, em, notes, raw)

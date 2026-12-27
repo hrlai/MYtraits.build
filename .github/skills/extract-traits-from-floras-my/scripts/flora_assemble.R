@@ -601,7 +601,8 @@ flora_colour_detailed <- function(
     txt <- if (isTRUE(str_detect(r$trait_value, coarse))) {
       r$trait_value_raw
     } else {
-      str_replace_all(r$trait_value, "_", " ")
+      # a comma keeps the terms apart: "yellow white" is yellowish white
+      str_replace_all(r$trait_value, c(" " = ", ", "_" = " "))
     }
     s <- flora_cat_rows("flower_colour_detailed", txt, dict, negation_re = NULL)
     if (is.null(s)) {
