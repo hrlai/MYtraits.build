@@ -1,0 +1,8 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Pandaceae,family,accepted,20,
+Galearia,genus,accepted,26,
+Galearia aristifera,species,accepted,43,"Female flowers and fruits unknown: no fruit, seed or ovary value copied down."
+Galearia fulva,species,accepted,81,
+Galearia maingayi,species,accepted,101,
+Microdesmis,genus,accepted,22,
+Microdesmis caseariifolia,species,accepted,96,

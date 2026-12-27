@@ -177,6 +177,10 @@ Numata_2000_config <- dataset_configure("data/Numata_2000/metadata.yml", definit
 Numata_2000_raw <- dataset_process("data/Numata_2000/data.csv", Numata_2000_config, schema, resource_metadata, unit_conversions)
 Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
 
+Phoon_2012_config <- dataset_configure("data/Phoon_2012/metadata.yml", definitions)
+Phoon_2012_raw <- dataset_process("data/Phoon_2012/data.csv", Phoon_2012_config, schema, resource_metadata, unit_conversions)
+Phoon_2012 <- dataset_update_taxonomy(Phoon_2012_raw, taxon_list)
+
 Pinard_2002_config <- dataset_configure("data/Pinard_2002/metadata.yml", definitions)
 Pinard_2002_raw <- dataset_process("data/Pinard_2002/data.csv", Pinard_2002_config, schema, resource_metadata, unit_conversions)
 Pinard_2002 <- dataset_update_taxonomy(Pinard_2002_raw, taxon_list)
@@ -205,6 +209,10 @@ Sterck_2001_config <- dataset_configure("data/Sterck_2001/metadata.yml", definit
 Sterck_2001_raw <- dataset_process("data/Sterck_2001/data.csv", Sterck_2001_config, schema, resource_metadata, unit_conversions)
 Sterck_2001 <- dataset_update_taxonomy(Sterck_2001_raw, taxon_list)
 
+SyahidaEmiza_2013_config <- dataset_configure("data/SyahidaEmiza_2013/metadata.yml", definitions)
+SyahidaEmiza_2013_raw <- dataset_process("data/SyahidaEmiza_2013/data.csv", SyahidaEmiza_2013_config, schema, resource_metadata, unit_conversions)
+SyahidaEmiza_2013 <- dataset_update_taxonomy(SyahidaEmiza_2013_raw, taxon_list)
+
 Thomas_1995_config <- dataset_configure("data/Thomas_1995/metadata.yml", definitions)
 Thomas_1995_raw <- dataset_process("data/Thomas_1995/data.csv", Thomas_1995_config, schema, resource_metadata, unit_conversions)
 Thomas_1995 <- dataset_update_taxonomy(Thomas_1995_raw, taxon_list)
@@ -212,6 +220,10 @@ Thomas_1995 <- dataset_update_taxonomy(Thomas_1995_raw, taxon_list)
 Thomas_1995_2_config <- dataset_configure("data/Thomas_1995_2/metadata.yml", definitions)
 Thomas_1995_2_raw <- dataset_process("data/Thomas_1995_2/data.csv", Thomas_1995_2_config, schema, resource_metadata, unit_conversions)
 Thomas_1995_2 <- dataset_update_taxonomy(Thomas_1995_2_raw, taxon_list)
+
+Tipot_1995_config <- dataset_configure("data/Tipot_1995/metadata.yml", definitions)
+Tipot_1995_raw <- dataset_process("data/Tipot_1995/data.csv", Tipot_1995_config, schema, resource_metadata, unit_conversions)
+Tipot_1995 <- dataset_update_taxonomy(Tipot_1995_raw, taxon_list)
 
 Turner_2014_config <- dataset_configure("data/Turner_2014/metadata.yml", definitions)
 Turner_2014_raw <- dataset_process("data/Turner_2014/data.csv", Turner_2014_config, schema, resource_metadata, unit_conversions)
@@ -280,6 +292,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010,
   NorEzzawanis_2010_2,
   Numata_2000,
+  Phoon_2012,
   Pinard_2002,
   Prance_1995,
   Prance_2012,
@@ -287,8 +300,10 @@ MYtraits_raw <- traits.use::bind_databases(
   Smith_2016,
   Soepadmo_2000,
   Sterck_2001,
+  SyahidaEmiza_2013,
   Thomas_1995,
   Thomas_1995_2,
+  Tipot_1995,
   Turner_2014,
   Wilkie_2011,
   Wong_2010,

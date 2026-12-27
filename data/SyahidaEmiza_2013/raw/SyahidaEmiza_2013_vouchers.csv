@@ -1,0 +1,36 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Galearia aristifera,lectotype,U,,Teijsmann,HB 749,,"Sumatra, near Lubu (k)alung",,Indonesia,"Type, p.342",Printed after the synonym Bennettia aristifera (Miq.) Müll.-Arg.; type of the accepted name.
+Galearia aristifera,isolectotype,K,,Teijsmann,HB 749,,"Sumatra, near Lubu (k)alung",,Indonesia,"Type, p.342",Printed after the synonym Bennettia aristifera (Miq.) Müll.-Arg.; type of the accepted name.
+Galearia fulva,holotype,CGE,,Wallich,8585C,,Penang,Penang,Malaysia,"Type, p.343",Type of the basionym Cremostachys fulva Tul.; holotype 'p.p. in Herb. Lindley'.
+Galearia fulva,isotype,L,,Wallich,8585C,,Penang,Penang,Malaysia,"Type, p.343",Type of the basionym Cremostachys fulva Tul.; holotype 'p.p. in Herb. Lindley'.
+Galearia fulva,holotype,CGE,,Wallich,8585C,,Penang,Penang,Malaysia,"Type, p.343","Printed after Cremostachys lindlaeana Tul., Bennettia pedicellata R.Br. and Galearia caudata Forman; holotype 'p.p. in Herb. Lindley'."
+Galearia fulva,isotype,K,,Wallich,8585C,,Penang,Penang,Malaysia,"Type, p.343","Printed after Cremostachys lindlaeana Tul., Bennettia pedicellata R.Br. and Galearia caudata Forman; holotype 'p.p. in Herb. Lindley'."
+Galearia fulva,holotype,BM,,Finlayson,8585B,,Penang,Penang,Malaysia,"Type, p.343",Type of the synonym Bennettia affinis R.Br. (Galearia affinis); holotype 'p.p. in Herb. Wallich'.
+Galearia fulva,holotype,BM,,Finlayson,8585B,,Penang,Penang,Malaysia,"Type, p.343",Type of the synonym Bennettia finlaysonii R.Br. (Galearia finlaysonii); holotype 'p.p. in Herb. Wallich'.
+Galearia fulva,isotype,BM,,Finlayson,8585B,,Penang,Penang,Malaysia,"Type, p.343",Type of the synonym Bennettia finlaysonii R.Br. (Galearia finlaysonii); holotype 'p.p. in Herb. Wallich'.
+Galearia fulva,holotype,BM,,Jack,8585A,,Penang,Penang,Malaysia,"Type, p.343",Type of the synonym Bennettia jackiana R.Br. (Galearia jackiana); holotype 'in Herb. Wallich'.
+Galearia fulva,holotype,BM,,Wallich,8585D,,Singapore,,Singapore,"Type, p.343","Type of the synonym Bennettia phlebocarpa R.Br. (Galearia phlebocarpa); isotype K, 2 sheets."
+Galearia fulva,isotype,K,,Wallich,8585D,,Singapore,,Singapore,"Type, p.343","Type of the synonym Bennettia phlebocarpa R.Br. (Galearia phlebocarpa); isotype K, 2 sheets."
+Galearia fulva,holotype,BM,,Wallich,8585E,,Tavoy,,Myanmar,"Type, p.343",Type of the synonym Bennettia wallichii R.Br. (Galearia wallichii).
+Galearia fulva,isotype,K,,Wallich,8585E,,Tavoy,,Myanmar,"Type, p.343",Type of the synonym Bennettia wallichii R.Br. (Galearia wallichii).
+Galearia fulva,holotype,MEL,,Wallich,Cat. No. 8585C,,Penang,Penang,Malaysia,"Type, p.343",Type of the synonym Bennettia subulata Müll.-Arg. (Galearia subulata); 'Ex Herb. Lindley in Herb. Sonder' (probably Herb. Wallich 8585C p.p.).
+Galearia fulva,holotype,SING,,Ridley,s.n.,1891-08,"Pulau Jeram ['Jellam'], Pahang R.",Pahang,Malaysia,"Type, p.343",Type of the synonym Galearia minor Gage.
+Galearia fulva,lectotype,SING,97600,Lake & Kelsall,s.n.,1892-10-20,"Mersing, G. Janing [Janeng]",Johor,Malaysia,"Type, p.343",Type of the synonym Galearia ridleyi Gage; lectotype designated here.
+Galearia fulva,isolectotype,SING,97602,Lake & Kelsall,s.n.,1892-10-20,"Mersing, G. Janing [Janeng]",Johor,Malaysia,"Type, p.343",Type of the synonym Galearia ridleyi Gage; lectotype designated here.
+Galearia fulva,holotype,K,,Ramos,1542,,"Sandakan, Batu Lima",Sabah,Malaysia,"Type, p.343",Type of the synonym Galearia stenophylla Merr.; citation runs on to p.344.
+Galearia fulva,holotype,K,,Burkill,6375,,"Tampin, Gemas",Negeri Sembilan,Malaysia,"Type, p.344",Type of the synonym Galearia fusca Ridl.
+Galearia fulva,isotype,SING,,Burkill,6375,,"Tampin, Gemas",Negeri Sembilan,Malaysia,"Type, p.344",Type of the synonym Galearia fusca Ridl.
+Galearia fulva,holotype,K,,Hume,9931,,Ulu Gombak,Selangor,Malaysia,"Type, p.344",Type of the synonym Galearia lancifolia Ridl.
+Galearia fulva,isotype,SING,,Hume,9931,,Ulu Gombak,Selangor,Malaysia,"Type, p.344",Type of the synonym Galearia lancifolia Ridl.
+Galearia maingayi,lectotype,K,000253985,Maingay,2733,,Melaka,Melaka,Malaysia,"Type, p.345",Type of the accepted name; also cited as Kew Distr. No. 1412; lectotype designated here.
+Galearia maingayi,isolectotype,K,000253987,Maingay,2733,,Melaka,Melaka,Malaysia,"Type, p.345",Type of the accepted name; also cited as Kew Distr. No. 1412; lectotype designated here.
+Galearia maingayi,syntype,,,Maingay,3129,,,,,"Notes, p.348",Named among the syntypes in the Notes; fruits only; no herbarium printed.
+Galearia maingayi,figure specimen,,,FRI,14495,,,,,"Figure caption, p.346",Fig. 1 A; series code
+Galearia maingayi,figure specimen,,,FRI,3734,,,,,"Figure caption, p.346",Fig. 1 B–G; series code
+Galearia maingayi,figure specimen,,,FRI,66586,,,,,"Figure caption, p.346",Fig. 1 H–I; series code
+Galearia maingayi,figure specimen,,,KL,4897,,,,,"Figure caption, p.346",Fig. 1 J–K; series code
+Microdesmis caseariifolia,lectotype,K,000253908,Lobb,337,,Moulmein,,Myanmar,"Type, p.349",Type of the accepted name; lectotype designated here.
+Microdesmis caseariifolia,syntype,,,Griffith,KD213?,,Malacca,Melaka,Malaysia,"Notes, p.351",Listed as a syntype by van Welzen (2011); young flower buds only; number printed with a question mark.
+Microdesmis caseariifolia,figure specimen,,,FRI,52859,,,,,"Figure caption, p.350",Fig. 2 A–G; series code
+Microdesmis caseariifolia,figure specimen,,,FRI,23307,,,,,"Figure caption, p.350",Fig. 2 H–J; series code
+Microdesmis caseariifolia,figure specimen,,,FRI,25802,,,,,"Figure caption, p.350",Fig. 2 K–L; series code
