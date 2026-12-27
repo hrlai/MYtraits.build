@@ -20,15 +20,8 @@ lines <- flora_read_pdf_lines(
   running_head_re = paste0(
     "^(FLORA OF PENINSULAR MALAYSIA|SEED PLANTS VOL\\. 3 \\(2012\\)|",
     "LECYTHIDACEAE \\(PRANCE\\)|In collaboration with the National .*)$"
-  ),
-  caption_re = "^(Map \\d+\\.|Figure \\d+( \\(continued\\))?\\.)"
+  )
 )
-# flora_segment() reads "c." before a page turn as a sentence end (B. conoidea,
-# "Bracts triangular, c. / 5 x 2 mm"): drop the blank lines after it.
-kept <- which(!lines$drop & lines$t != "")
-for (i in kept[str_detect(lines$t[kept], "\\bc\\.$")]) {
-  lines$drop[seq(i, kept[kept > i][1])[-1] |> head(-1)] <- TRUE
-}
 
 headers <- list(
   list(
