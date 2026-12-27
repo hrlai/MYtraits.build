@@ -1312,8 +1312,8 @@ Goniothalamus megalocalyx,species,species,family,,,,,flower_perianth_symmetry,x,
 Goniothalamus megalocalyx,species,species,family,,,,,leaf_compoundness,x,Leaves simple,simple,simple,mode,,"Family description, p.1",12,1,Copied from the Annonaceae description.,Turner_2014,simple,inferred_from_family
 Goniothalamus megalocalyx,species,species,genus,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.42",53,42,Copied from the Goniothalamus description.,Turner_2014,bisexual,inferred_from_genus
 Goniothalamus megalocalyx,species,species,genus,,,,monocarp,fruit_dehiscence,x,monocarps indehiscent,indehiscent,indehiscent,mode,,"Genus description, p.42",53,42,Copied from the Goniothalamus description.,Turner_2014,indehiscent,inferred_from_genus
-Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,outer petals,flower_colour,x,outer petals pink or mauve,pink,pink,mode,,"Description, p.55",66,55,,Turner_2014,pink,inferred_from_species
-Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,outer petals,flower_colour_detailed,x,outer petals pink or mauve,pink,pink,mode,,"Description, p.55",66,55,,Turner_2014,pink,inferred_from_species
+Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,outer petals,flower_colour,x,outer petals pink or mauve,pink mauve,pink blue_purple,mode,,"Description, p.55",66,55,,Turner_2014,pink mauve,inferred_from_species
+Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,outer petals,flower_colour_detailed,x,outer petals pink or mauve,pink mauve,pink mauve,mode,,"Description, p.55",66,55,,Turner_2014,pink mauve,inferred_from_species
 Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex obtuse to shortly and broadly acuminate,obtuse acuminate,obtuse acuminate,mode,,"Description, p.55",66,55,,Turner_2014,obtuse acuminate,inferred_from_species
 Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate | obtuse or rounded,cuneate obtuse rounded,cuneate obtuse rounded,mode,,"Description, p.55",66,55,,Turner_2014,cuneate obtuse rounded,inferred_from_species
 Goniothalamus megalocalyx,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades oblong-obovate,oblong obovate,oblong obovate,mode,,"Description, p.55",66,55,,Turner_2014,oblong obovate,inferred_from_species
@@ -2124,6 +2124,7 @@ Mezzettia havilandii,species,species,genus,,,,,seed_surface_texture,x,smooth,smo
 Mezzettia havilandii,species,species,,,Sabah and Sarawak,,monocarp,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.86",97,86,,Turner_2014,glabrous,inferred_from_species
 Mezzettia havilandii,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.86",97,86,,Turner_2014,acuminate,inferred_from_species
 Mezzettia havilandii,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse,acute obtuse,acute obtuse,mode,,"Description, p.86",97,86,,Turner_2014,acute obtuse,inferred_from_species
+Mezzettia havilandii,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,dull but not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.86",97,86,,Turner_2014,not_glaucous,inferred_from_species
 Mezzettia havilandii,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"Leaves chartaceous to coriaceous, drying with variable shades of brown or grey-brown, typically shiny above, dull but not glaucous beneath, glabrous",glabrous,glabrous,mode,,"Description, p.86",97,86,,Turner_2014,glabrous,inferred_from_species
 Mezzettia havilandii,species,species,,generally,Sabah and Sarawak,,,leaf_shape,x,blades generally oblong,oblong,oblong,mode,,"Description, p.86",97,86,,Turner_2014,oblong,inferred_from_species
 Mezzettia havilandii,species,species,,rarely,Sabah and Sarawak,,,leaf_shape,x,more rarely elliptic,elliptic,elliptical,mode,,"Description, p.86",97,86,,Turner_2014,elliptic,inferred_from_species
@@ -2162,6 +2163,7 @@ Mezzettia macrocarpa,species,species,genus,,,,,inflorescence_type,x,inflorescenc
 Mezzettia macrocarpa,species,species,genus,,,,,leaf_hairs_adult_leaves,x,"Leaves glabrous, often shiny above",glabrous,glabrous,mode,,"Genus description, p.85",96,85,Copied from the Mezzettia description.,Turner_2014,glabrous,inferred_from_genus
 Mezzettia macrocarpa,species,species,genus,,,,,seed_surface_texture,x,smooth,smooth,smooth,mode,,"Genus description, p.85",96,85,Copied from the Mezzettia description.,Turner_2014,smooth,inferred_from_genus
 Mezzettia macrocarpa,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse,acute obtuse,acute obtuse,mode,,"Description, p.86",97,86,,Turner_2014,acute obtuse,inferred_from_species
+Mezzettia macrocarpa,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.86",97,86,,Turner_2014,not_glaucous,inferred_from_species
 Mezzettia macrocarpa,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades oblong to lanceolate,oblong lanceolate,oblong lanceolate,mode,,"Description, p.86",97,86,,Turner_2014,oblong lanceolate,inferred_from_species
 Mezzettia macrocarpa,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.86",97,86,,Turner_2014,tree,inferred_from_species
 Mezzettia macrocarpa,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.86",97,86,,Turner_2014,glabrous,inferred_from_species
@@ -2201,6 +2203,7 @@ Mezzettia parviflora,species,species,genus,,,,,inflorescence_type,x,inflorescenc
 Mezzettia parviflora,species,species,genus,,,,,seed_surface_texture,x,smooth,smooth,smooth,mode,,"Genus description, p.85",96,85,Copied from the Mezzettia description.,Turner_2014,smooth,inferred_from_genus
 Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.87",98,87,,Turner_2014,acuminate,inferred_from_species
 Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse,acute obtuse,acute obtuse,mode,,"Description, p.87",98,87,,Turner_2014,acute obtuse,inferred_from_species
+Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,dull but not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.87",98,87,,Turner_2014,not_glaucous,inferred_from_species
 Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"Leaves chartaceous to more commonly coriaceous, glabrous, drying various shades of brown, often rather dark, shiny above, dull but not glaucous beneath",glabrous,glabrous,mode,,"Description, p.87",98,87,,Turner_2014,glabrous,inferred_from_species
 Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades oblong to elliptic or lanceolate,oblong elliptic lanceolate,oblong elliptical lanceolate,mode,,"Description, p.87",98,87,,Turner_2014,oblong elliptic lanceolate,inferred_from_species
 Mezzettia parviflora,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.87",98,87,,Turner_2014,tree,inferred_from_species
@@ -4888,6 +4891,7 @@ Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,flower_scent_production,
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,or small cymes,cyme,cyme,mode,,"Description, p.190",201,190,,Turner_2014,cyme,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex short-acuminate,acuminate,acuminate,mode,,"Description, p.190",201,190,,Turner_2014,acuminate,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse,acute obtuse,acute obtuse,mode,,"Description, p.190",201,190,,Turner_2014,acute obtuse,inferred_from_species
+Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.190",201,190,,Turner_2014,not_glaucous,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"Leaves chartaceous to subcoriaceous, glabrous, not glaucous beneath",glabrous,glabrous,mode,,"Description, p.190",201,190,,Turner_2014,glabrous,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate,ovate,ovate,mode,,"Description, p.190",201,190,,Turner_2014,ovate,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.190",201,190,,Turner_2014,tree,inferred_from_species
@@ -4914,6 +4918,7 @@ Xylopia densifolia,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences fascicles of tiny flowers or few-flowered cymes,cyme,cyme,mode,,"Description, p.192",203,192,,Turner_2014,cyme,inferred_from_species
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.192",203,192,,Turner_2014,acuminate,inferred_from_species
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate to rounded,cuneate rounded,cuneate rounded,mode,,"Description, p.192",203,192,,Turner_2014,cuneate rounded,inferred_from_species
+Xylopia densifolia,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.192",203,192,,Turner_2014,not_glaucous,inferred_from_species
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic,elliptic,elliptical,mode,,"Description, p.192",203,192,,Turner_2014,elliptic,inferred_from_species
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.192",203,192,,Turner_2014,tree,inferred_from_species
 Xylopia densifolia,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoidal,ellipsoid,ellipsoid,mode,,"Description, p.192",203,192,,Turner_2014,ellipsoid,inferred_from_species
@@ -4942,6 +4947,7 @@ Xylopia elliptica,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,flower_scent_production,x,flowers fragrant,fragrant,scent_produced,mode,,"Description, p.192",203,192,,Turner_2014,fragrant,inferred_from_species
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.192",203,192,,Turner_2014,acute acuminate,inferred_from_species
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate or obtuse,cuneate obtuse,cuneate obtuse,mode,,"Description, p.192",203,192,,Turner_2014,cuneate obtuse,inferred_from_species
+Xylopia elliptica,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,mid-brown and not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.192",203,192,,Turner_2014,not_glaucous,inferred_from_species
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate or elliptic-oblong to obovate,ovate elliptic oblong obovate,ovate elliptical oblong obovate,mode,,"Description, p.192",203,192,,Turner_2014,ovate elliptic oblong obovate,inferred_from_species
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.192",203,192,,Turner_2014,tree,inferred_from_species
 Xylopia elliptica,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.192",203,192,,Turner_2014,25,inferred_from_species
@@ -5007,6 +5013,7 @@ Xylopia fusca,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,pet
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,flower_scent_production,x,flowers fragrant,fragrant,scent_produced,mode,,"Description, p.195",206,195,,Turner_2014,fragrant,inferred_from_species
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex rounded to short-acuminate,rounded acuminate,rounded acuminate,mode,,"Description, p.195",206,195,,Turner_2014,rounded acuminate,inferred_from_species
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.195",206,195,,Turner_2014,cuneate,inferred_from_species
+Xylopia fusca,species,species,,,Sabah and Sarawak,,,leaf_glaucousness,x,not glaucous beneath,not_glaucous,not_glaucous,mode,,"Description, p.195",206,195,,Turner_2014,not_glaucous,inferred_from_species
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to obovate,elliptic obovate,elliptical obovate,mode,,"Description, p.195",206,195,,Turner_2014,elliptic obovate,inferred_from_species
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.195",206,195,,Turner_2014,tree,inferred_from_species
 Xylopia fusca,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoidal,ellipsoid,ellipsoid,mode,,"Description, p.195",206,195,,Turner_2014,ellipsoid,inferred_from_species
