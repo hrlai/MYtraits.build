@@ -769,9 +769,6 @@ substitutions:
     find: 'axils'
     replace: 'axillary'
   - trait_name: inflorescence_type
-    find: 'dichasia'
-    replace: 'cyme'
-  - trait_name: inflorescence_type
     find: 'paniculate'
     replace: 'panicle'
   - trait_name: inflorescence_type
@@ -1092,6 +1089,12 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'asymmetric acute rounded attenuate subcordate'
     replace: 'oblique acute rounded attenuate cordate'
+  - trait_name: inflorescence_type
+    find: 'dichasia cincinn'
+    replace: 'cyme'
+  - trait_name: leaf_apex_shape
+    find: 'obtuse obtusely_acuminate'
+    replace: 'obtuse acuminate'
 taxonomic_updates:
   - find: Dimocarpus longan subsp. longan var. longan
     replace: Dimocarpus longan subsp. longan
