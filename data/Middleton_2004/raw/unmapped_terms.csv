@@ -1,75 +1,76 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,70,Apocynaceae,Approximately 400 genera with about 4500 species (including the Asclepiadaceae; see Taxonomy and classification below) found throughout the world but particularly diverse in the tropics,1
-corolla lobes,description,41,Apocynaceae,lobes overlapping to the left or right,1
-inflorescences,description,32,Alstonia,compound,14
-lateral veins,count,32,Alstonia angustifolia,lateral veins 10--15(--20) pairs,17
-sepals,description,31,Cerbera,sepals generally quite large,24
+corolla lobes,description,43,Apocynaceae,lobes overlapping to the left or right,1
+lateral veins,count,34,Alstonia angustifolia,lateral veins 10--15(--20) pairs,17
+inflorescences,description,33,Alstonia,compound,14
+sepals,description,33,Cerbera,sepals generally quite large,24
 inner bark,colour,27,Alstonia,mostly yellowish outward and whitish inward,14
-intercostal venation,description,25,Alstonia angustifolia,intercostal venation reticulate,17
-lateral veins,description,24,Alstonia,lateral veins vary from very numerous and close to few and distant,14
-ovary,indumentum,23,Alstonia,glabrous or pubescent,14
-corolla lobes,indumentum,22,Alstonia,glabrous to densely pubescent outside,14
-pistil head,size,22,Cerbera manghas,style and pistil head 2.1--4 mm long,25
-disc,description,21,Apocynaceae,disk present or absent,1
-inflorescences,indumentum,21,Ochrosia,glabrous,42
-sepals,indumentum,21,Rauvolfia,glabrous or pubescent outside,47
-anthers,description,20,Apocynaceae,free or adnate to the pistil head,1
-stamens,size,20,Cerbera odollam,stamens inserted at 6.5--15 mm from the base of corolla tube,25
-twigs,description,20,Dyera,Twigs usually strongly longitudinally ribbed when young,27
-fruits,description,18,Apocynaceae,solitary if from a syncarpous ovary or paired if from an apocarpous ovary,1
-sepals,shape,18,Kibatalia,ovate,31
-corolla tube,description,17,Alstonia,tube longer than the lobes,14
-stamens,arrangement,17,Apocynaceae,stamens inserted on the inside of the corolla tube,1
-leaf midrib,description,16,Kibatalia,midrib prominent below,31
+intercostal venation,description,26,Alstonia angustifolia,intercostal venation reticulate,17
+lateral veins,description,26,Alstonia,lateral veins vary from very numerous and close to few and distant,14
+ovary,indumentum,24,Alstonia,glabrous or pubescent,14
+pistil head,size,24,Cerbera manghas,style and pistil head 2.1--4 mm long,25
+corolla lobes,indumentum,23,Alstonia,glabrous to densely pubescent outside,14
+disc,description,22,Apocynaceae,disk present or absent,1
+inflorescences,indumentum,22,Ochrosia,glabrous,42
+sepals,indumentum,22,Rauvolfia,glabrous or pubescent outside,47
+twigs,description,22,Dyera,Twigs usually strongly longitudinally ribbed when young,27
+anthers,description,21,Apocynaceae,free or adnate to the pistil head,1
+stamens,size,21,Cerbera odollam,stamens inserted at 6.5--15 mm from the base of corolla tube,25
+sepals,shape,20,Kibatalia,ovate,31
+corolla tube,description,19,Alstonia,tube longer than the lobes,14
+fruits,description,19,Apocynaceae,solitary if from a syncarpous ovary or paired if from an apocarpous ovary,1
+stamens,arrangement,18,Apocynaceae,stamens inserted on the inside of the corolla tube,1
+leaf midrib,description,17,Kibatalia,midrib prominent below,31
+pedicels,indumentum,16,Alstonia angustifolia,pubescent,17
 seeds,description,16,Apocynaceae,Seeds simple,1
 corolla,indumentum,15,Ochrosia,pubescent inside,42
-pedicels,indumentum,15,Alstonia angustifolia,pubescent,17
+disc,size,15,Alstonia angustifolia,disk 0.1--0.3 mm high,17
 sapwood,colour,15,Cerbera manghas,Sapwood white,24
-disc,size,14,Alstonia angustifolia,disk 0.1--0.3 mm high,17
 corolla lobes,shape,13,Cerbera,lobes elliptic to obovate,24
+disc,shape,13,Rauvolfia,disc cup-shaped,47
 leaves,description,13,Apocynaceae,pinnately veined,1
-disc,shape,12,Rauvolfia,disc cup-shaped,47
-petiole,indumentum,11,Dyera costulata,glabrous,28
+petiole,indumentum,12,Dyera costulata,glabrous,28
+lateral veins,size,11,Dyera polyphylla,with 3--12 mm spacing,30
 seed ends,description,11,Alstonia,ends rounded,14
-lateral veins,size,10,Dyera polyphylla,with 3--12 mm spacing,30
 leaf apex,description,10,Alstonia pneumatophora,sometimes retuse,21
+peduncle,indumentum,10,Kopsia arborea,glabrous or puberulent in upper parts,37
 inflorescences,count,9,Alstonia,usually in whorls of 1--7 (sometimes up to 9),14
 ovary,shape,9,Alstonia angustifolia,ovary ovoid or broadly ovoid,17
-peduncle,indumentum,9,Kopsia arborea,glabrous or puberulent in upper parts,37
+anthers,size,8,Dyera costulata,exserted 0--0.8 mm from corolla throat,28
 calyx,indumentum,8,Alstonia angustifolia,calyx rusty pubescent outside,17
 corolla,size,8,Alstonia angustifolia,3--5(--6) x 0.8--1.3 mm in mature bud,17
 habit,description,8,Apocynaceae,latex present,1
-anthers,size,7,Dyera costulata,exserted 0--0.8 mm from corolla throat,28
+bud,description,7,Tabernaemontana,in bud lobes overlapping to the left and folded inwards,50
 corolla,description,7,Apocynaceae,corolla consisting of a short or long tube and erect or spreading lobes,1
 disc,count,7,Apocynaceae,if present then of 2 or 5 lobes or an annular ring,1
 fruits,count,7,Ochrosia glomerata,Fruits of 2 separate mericarps,45
 leaf base,description,7,Alstonia spatulata,or decurrent into the petiole,23
 leaves,colour,7,Alstonia angustifolia,mostly dark red-brown when dry,17
 anthers,shape,6,Apocynaceae,sagittate or ovate,1
-bud,description,6,Tabernaemontana,in bud lobes overlapping to the left and folded inwards,50
+bud,size,6,Tabernaemontana antheonycta,in mature bud 6--7 mm long with small,53
 calyx,description,6,Apocynaceae,"sometimes fused into a tube with shortened lobes (in Voacanga, Chonemorpha)",1
+disc,indumentum,6,Kibatalia,glabrous,31
+fruit apex,description,6,Ochrosia ackeringae,apex acute or acuminate,43
 fruit wall,description,6,Cerbera,mesocarp fibrous,24
 petiole,shape,6,Alstonia angustifolia,flattened or canaliculate above,17
 stamens,description,6,Cerbera,more or less sessile,24
 twigs,size,6,Cerbera,Twigs (young) less than 1 cm diameter,24
-bud,size,5,Tabernaemontana antheonycta,in mature bud 6--7 mm long with small,53
 corolla tube,indumentum,5,Rauvolfia,glabrous outside,47
-disc,indumentum,5,Kibatalia,glabrous,31
+corolla tube,size,5,Kopsia arborea,1.6--2.2 mm wide,37
 domatia,description,5,Kibatalia,domatia present in the axils of lateral veins with the midrib or absent,31
-fruit apex,description,5,Ochrosia ackeringae,apex acute or acuminate,43
 habit,colour,5,Apocynaceae,this usually white,1
 inner bark,description,5,Alstonia,inner bark granular,14
 leaves,indumentum,5,Alstonia angustifolia,glabrous above,17
+peduncle,size,5,Kopsia dasyrachis,1.9--2.3 mm diameter,39
 bark,description,4,Alstonia scholaris,mostly with large horizontal lenticels,22
 corolla,shape,4,Apocynaceae,platter-shaped,1
-corolla tube,size,4,Kopsia arborea,1.6--2.2 mm wide,37
 filaments,description,4,Alstonia,filaments filiform,14
 fruit appendage,size,4,Kopsia dasyrachis,3.5--6 mm long,39
 ovary,description,4,Apocynaceae,a single bilocular ovary or a unilocular ovary,1
-peduncle,size,4,Kopsia dasyrachis,1.9--2.3 mm diameter,39
 pistil head,description,4,Dyera,style and pistil head short,27
 seeds,shape,4,Cerbera,Seeds flattened,24
 stipules,description,4,Alstonia angustiloba,without distinct intrapetiolar stipule at the base of petiole,19
+flowers,description,3,Ochrosia,small,42
 habit,size,3,Alstonia iwahigensis,to 2 m out,19
 leaves,count,3,Kibatalia,uppermost pair not concealing apical bud,31
 ovules,description,3,Cerbera,with several ovules per carpel,24
@@ -80,14 +81,15 @@ twigs,indumentum,3,Tabernaemontana,Twigs glabrous or sparsely pubescent,50
 acumen,count,2,Alstonia angustifolia,acumen c. 7(--13) mm long with a blunt point,17
 bark,colour,2,Tabernaemontana,Bark with copious white latex,50
 bracts,description,2,Cerbera,bracts foliolose,24
+bud,indumentum,2,Tabernaemontana pandacaqui,glabrous on both sides,57
 calyx tube,size,2,Voacanga foetida,tube 12--28 mm long,59
 coma,colour,2,Alstonia angustifolia,reduced towards the side margins,17
 coma,size,2,Kibatalia borneensis,beak 3--11 mm long,33
 flowers,count,2,Apocynaceae,rarely 4-merous (in Leuconotis),1
-flowers,description,2,Ochrosia,small,42
 fruit appendage,description,2,Kopsia dasyrachis,spur blunt,39
 fruit wall,count,2,Ochrosia,or consisting of thick and hard tissue surrounding 2 lateral cavities,42
 fruits,colour,2,Ochrosia glomerata,mericarps blackish brown or brown when dried,45
+fruits,indumentum,2,Kopsia sleeseniana,densely puberulent,36
 habit,shape,2,Alstonia,crown in young trees (except in A. angustifolia and A. macrophylla) pagoda-shaped and with a monopodial appearance,14
 lateral veins,colour,2,Tabernaemontana pandacaqui,frequently much paler than the blade above,57
 marginal vein,description,2,Kopsia dasyrachis,weakly or strongly looped,39
@@ -99,7 +101,6 @@ tube part,size,2,Kibatalia arborea,lower part 10--15 mm long,33
 anthers,arrangement,1,Kibatalia,exserted from or included in the corolla tube,31
 axes,description,1,Tabernaemontana corymbosa,axes lenticellate or not,54
 bud,count,1,Tabernaemontana antheonycta,globose head c. 0.25x the length of bud,53
-bud,indumentum,1,Tabernaemontana pandacaqui,glabrous on both sides,57
 bud,shape,1,Tabernaemontana,corolla in mature bud with a narrow tube and globose to ovoid head,50
 calyx,count,1,Apocynaceae,calyx mostly of 5 more or less free lobes,1
 calyx,size,1,Voacanga havilandii,calyx 6--12 mm long,61
@@ -112,7 +113,6 @@ corona,description,1,Cerbera,corona of short lobes perpendicular to the corolla 
 domatia,indumentum,1,Kibatalia maingayi,with or without hairs,34
 fruit appendage,indumentum,1,Kopsia tenuis,sparsely puberulent,42
 fruit wall,texture,1,Cerbera,exocarp fleshy,24
-fruits,indumentum,1,Tabernaemontana pandacaqui,glabrous or pubescent,57
 fruits,shape,1,Ochrosia ackeringae,Fruits V-shaped,43
 fruits,size,1,Rauvolfia sumatrana,connate for 6--11.7 mm,49
 indumentum,indumentum,1,Apocynaceae,Indumentum of simple hairs,1
