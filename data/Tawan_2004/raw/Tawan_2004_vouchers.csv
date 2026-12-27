@@ -1,0 +1,86 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aetoxylon sympetalum,holotype,BO,,Soelaiman,bb. 17222,,"W Kalimantan, Kampung Mawa, Sanggau",,Indonesia,"Type, p.439",
+Aetoxylon sympetalum,isotype,KEP,,Soelaiman,bb. 17222,,"W Kalimantan, Kampung Mawa, Sanggau",,Indonesia,"Type, p.439",
+Aetoxylon sympetalum,isotype,L,,Soelaiman,bb. 17222,,"W Kalimantan, Kampung Mawa, Sanggau",,Indonesia,"Type, p.439",
+Aetoxylon sympetalum,figure specimen,,,,S 9630,,,,,"Figure caption, p.438",Fig. 1 A--F; collector not printed
+Aetoxylon sympetalum,figure specimen,,,,S 4655,,,,,"Figure caption, p.438",Fig. 1 G; collector not printed
+Amyxa pluricornis,holotype,M,,Beccari,PB 563,,Borneo,,,"Type, p.440",
+Amyxa pluricornis,figure specimen,,,,S 16671,,,,,"Figure caption, p.441","Fig. 2 A, H, I; collector not printed"
+Amyxa pluricornis,figure specimen,,,,S 24740,,,,,"Figure caption, p.441",Fig. 2 B--G; collector not printed
+Aquilaria beccariana,isotype,L,,Beccari,PB 2339,,,Sarawak,Malaysia,"Type, p.443",fragment
+Aquilaria beccariana,figure specimen,,,,S 23015,,,,,"Figure caption, p.444",Fig. 3 A--D; collector not printed
+Aquilaria beccariana,figure specimen,,,,S 27069,,,,,"Figure caption, p.444",Fig. 3 E; collector not printed
+Aquilaria microcarpa,isotype,L,,Beccari,PB 2886,,,Sarawak,Malaysia,"Type, p.446",fragment
+Gonystylus affinis,holotype,M,,Beccari,PB 1209,,Borneo,,,"Type, p.452",
+Gonystylus affinis,isotype,L,,Beccari,PB 1209,,Borneo,,,"Type, p.452",fragment
+Gonystylus affinis var. elegans,holotype,K,,Galau,S 14968,,Semengoh FR,Sarawak,Malaysia,"Type, p.453",
+Gonystylus affinis var. elegans,isotype,L,,Galau,S 14968,,Semengoh FR,Sarawak,Malaysia,"Type, p.453",
+Gonystylus affinis var. elegans,isotype,SAR,,Galau,S 14968,,Semengoh FR,Sarawak,Malaysia,"Type, p.453",
+Gonystylus areolatus,holotype,BO,,Jaheri,773,,"Kalimantan, Samarinda",,Indonesia,"Type, p.453",Expedition Nieuwenhuis
+Gonystylus areolatus,isotype,L,,Jaheri,773,,"Kalimantan, Samarinda",,Indonesia,"Type, p.453",Expedition Nieuwenhuis
+Gonystylus augescens,lectotype,K,,Haviland,2078,,Kuching,Sarawak,Malaysia,"Type, p.453",lectotype designated in this treatment
+Gonystylus augescens,isolectotype,SAR,,Haviland,2078,,Kuching,Sarawak,Malaysia,"Type, p.453",lectotype designated in this treatment
+Gonystylus augescens,isolectotype,SING,,Haviland,2078,,Kuching,Sarawak,Malaysia,"Type, p.453",lectotype designated in this treatment
+Gonystylus bancanus,holotype,BO,,Teijsmann,HB 3494,,"Sumatra, Bangka Is.",,Indonesia,"Type, p.454",
+Gonystylus bancanus,isotype,U,,Teijsmann,HB 3494,,"Sumatra, Bangka Is.",,Indonesia,"Type, p.454",
+Gonystylus borneënsis,isotype,L,,Beccari,P.B. 1589,,Mt. Matang,Sarawak,Malaysia,"Type, p.455",fragment
+Gonystylus brunnescens,holotype,BO,,Budding,bb. 29629,,"Kalimantan, Melawai",,Indonesia,"Type, p.456",
+Gonystylus calophylloides,holotype,SAR,,Anderson,S 4266,,"Marudi district, Ulu Sg. Melinau",Sarawak,Malaysia,"Type, p.457",
+Gonystylus calophylloides,isotype,K,,Anderson,S 4266,,"Marudi district, Ulu Sg. Melinau",Sarawak,Malaysia,"Type, p.457",
+Gonystylus calophylloides,isotype,L,,Anderson,S 4266,,"Marudi district, Ulu Sg. Melinau",Sarawak,Malaysia,"Type, p.457",
+Gonystylus calophylloides,isotype,SING,,Anderson,S 4266,,"Marudi district, Ulu Sg. Melinau",Sarawak,Malaysia,"Type, p.457",
+Gonystylus calophyllus,holotype,K,,Haviland,998,,Kuching,Sarawak,Malaysia,"Type, p.457",
+Gonystylus consanguineus,holotype,K,,Meijer,SAN 21729,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.458",SAN 21729 is also cited under Gonystylus affinis var. affinis (p. 453; question 7)
+Gonystylus consanguineus,isotype,L,,Meijer,SAN 21729,,"Sandakan district, Sepilok FR",Sabah,Malaysia,"Type, p.458",SAN 21729 is also cited under Gonystylus affinis var. affinis (p. 453; question 7)
+Gonystylus costalis,holotype,K,,Wright,S 23989,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.459",
+Gonystylus costalis,isotype,L,,Wright,S 23989,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.459",
+Gonystylus costalis,isotype,SAN,,Wright,S 23989,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.459",
+Gonystylus decipiens,holotype,K,,Jacobs,5456,,Belaga district,Sarawak,Malaysia,"Type, p.459",
+Gonystylus eximius,holotype,K,,Ilias,S 28777,,"Kapit district, Ulu Merit, Sg. Sebatong",Sarawak,Malaysia,"Type, p.460",
+Gonystylus eximius,isotype,L,,Ilias,S 28777,,"Kapit district, Ulu Merit, Sg. Sebatong",Sarawak,Malaysia,"Type, p.460",
+Gonystylus eximius,isotype,SAR,,Ilias,S 28777,,"Kapit district, Ulu Merit, Sg. Sebatong",Sarawak,Malaysia,"Type, p.460",
+Gonystylus eximius,isotype,SING,,Ilias,S 28777,,"Kapit district, Ulu Merit, Sg. Sebatong",Sarawak,Malaysia,"Type, p.460",
+Gonystylus forbesii,holotype,L,,Forbes,3078,,Sumatra,,Indonesia,"Type, p.461",
+Gonystylus keithii,lectotype,K,,Puasa,BNBFD 1722,,Sandakan,Sabah,Malaysia,"Type, p.461",lectotype designated in this treatment
+Gonystylus lucidulus,holotype,K,,Dan,S 3024,,"Miri district, Bt. Lambir",Sarawak,Malaysia,"Type, p.463",
+Gonystylus lucidulus,isotype,L,,Dan,S 3024,,"Miri district, Bt. Lambir",Sarawak,Malaysia,"Type, p.463",
+Gonystylus lucidulus,isotype,SAN,,Dan,S 3024,,"Miri district, Bt. Lambir",Sarawak,Malaysia,"Type, p.463",
+Gonystylus lucidulus,figure specimen,,,,S 40450,,,,,"Figure caption, p.462",Fig. 4 A--E; collector not printed
+Gonystylus lucidulus,figure specimen,,,,S 3024,,,,,"Figure caption, p.462",Fig. 4 F; collector not printed
+Gonystylus macrophyllus,holotype,U,,Diepenhorst,HB 2356,,"Sumatra, Priaman",,Indonesia,"Type, p.464",type of the basionym Aquilaria macrophylla
+Gonystylus maingayi,holotype,K,,Maingay,s.n.,,,Malacca,Malaysia,"Type, p.465",= Kew Distr. No. 1441
+Gonystylus micranthus,holotype,KEP,,Garvill,S 4,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.466",
+Gonystylus micranthus,isotype,SING,,Garvill,S 4,,"Kuching district, Semengoh FR",Sarawak,Malaysia,"Type, p.466",
+Gonystylus nervosus,holotype,K,,Anderson,S 4644,,"Baram district, G. Benarat",Sarawak,Malaysia,"Type, p.467",
+Gonystylus nervosus,isotype,L,,Anderson,S 4644,,"Baram district, G. Benarat",Sarawak,Malaysia,"Type, p.467",
+Gonystylus nervosus,isotype,SAN,,Anderson,S 4644,,"Baram district, G. Benarat",Sarawak,Malaysia,"Type, p.467",
+Gonystylus nobilis,holotype,K,,Ilias,S 15115,,"Bintulu district, Ulu Segan",Sarawak,Malaysia,"Type, p.467",
+Gonystylus nobilis,isotype,L,,Ilias,S 15115,,"Bintulu district, Ulu Segan",Sarawak,Malaysia,"Type, p.467",
+Gonystylus nobilis,isotype,SAN,,Ilias,S 15115,,"Bintulu district, Ulu Segan",Sarawak,Malaysia,"Type, p.467",
+Gonystylus othmanii,holotype,SAR,,Tawan,CST 164,,"Kuching district, Bako NP",Sarawak,Malaysia,"Type, p.468",
+Gonystylus othmanii,isotype,HUMS,,Tawan,CST 164,,"Kuching district, Bako NP",Sarawak,Malaysia,"Type, p.468",
+Gonystylus othmanii,isotype,KEP,,Tawan,CST 164,,"Kuching district, Bako NP",Sarawak,Malaysia,"Type, p.468",
+Gonystylus othmanii,isotype,SAN,,Tawan,CST 164,,"Kuching district, Bako NP",Sarawak,Malaysia,"Type, p.468",
+Gonystylus pendulus,holotype,K,,Clemens,20011,,"Lundu district, Mt. Pueh",Sarawak,Malaysia,"Type, p.469",
+Gonystylus spectabilis,holotype,K,,Jugah,S 23816,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.469",
+Gonystylus spectabilis,isotype,KEP,,Jugah,S 23816,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.469",
+Gonystylus spectabilis,isotype,SAN,,Jugah,S 23816,,"Kapit district, Bt. Raya",Sarawak,Malaysia,"Type, p.469",
+Gonystylus spectabilis,figure specimen,,,,S 28763,,,,,"Figure caption, p.471",Fig. 5 A; collector not printed
+Gonystylus spectabilis,figure specimen,,,,S 32371,,,,,"Figure caption, p.471",Fig. 5 B--F; collector not printed
+Gonystylus stenosepalus,holotype,K,,Haviland,489,,"Sibu district, along Rajang R.",Sarawak,Malaysia,"Type, p.470",
+Gonystylus velutinus,holotype,K,,Dorst,15T/3P/812,,"Sumatra, Palembang",,Indonesia,"Type, p.473",
+Gonystylus xylocarpus,holotype,SING,,Omar,58,,"Simunjan district, G. Ngili FR",Sarawak,Malaysia,"Type, p.473",
+Gonystylus xylocarpus,isotype,KEP,,Omar,58,,"Simunjan district, G. Ngili FR",Sarawak,Malaysia,"Type, p.473",
+Gonystylus xylocarpus,figure specimen,,,,S 13457,,,,,"Figure caption, p.472",Fig. 6 A--D; collector not printed
+Gonystylus xylocarpus,figure specimen,,,,S 4660,,,,,"Figure caption, p.472","Fig. 6 E, F; collector not printed"
+Phaleria capitata,figure specimen,,,Kostermans,21276,,,,,"Figure caption, p.477","Fig. 7 A, G"
+Phaleria capitata,figure specimen,,,,SAN 135796,,,,,"Figure caption, p.477","Fig. 7 B--F, H; collector not printed"
+Wikstroemia androsaemifolia,holotype,P,,Leschenault,s.n.,,Java,,Indonesia,"Type, p.480",
+Wikstroemia androsaemifolia,isotype,L,,Leschenault,s.n.,,Java,,Indonesia,"Type, p.480",
+Wikstroemia brachyantha,possible holotype,PNH,,Ramos,BS 30392,,"Luzon, Catanduanes",,Philippines,"Type, p.479",status not printed; herbarium cited (PNH)
+Wikstroemia indica,possible holotype,LINN,,,Herb. Linn. 500/11,,,,,"Type, p.480","status, collector and locality not printed; type of the basionym Daphne indica"
+Wikstroemia ovata,isotype,L,,Cuming,458,,,,Philippines,"Type, p.481",
+Wikstroemia polyantha,possible holotype,PNH,,Reillo,BS 19243,,Luzon,,Philippines,"Type, p.481",status not printed; herbarium cited (PNH)
+Wikstroemia tenuiramis,lectotype,U,,Teijsmann,HB 3387,,"Sumatra, Bangka Is.",,Indonesia,"Type, p.483",lectotype designated by Ding Hou (1964)
+Wikstroemia tenuiramis,figure specimen,,,,S 8444,,,,,"Figure caption, p.482",Fig. 8 A--F; collector not printed
+Wikstroemia tenuiramis,figure specimen,,,,S 52466,,,,,"Figure caption, p.482","Fig. 8 G, H; collector not printed"
