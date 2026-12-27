@@ -1070,9 +1070,6 @@ substitutions:
     find: 'ridged smooth'
     replace: 'ribbed smooth'
   - trait_name: fruit_surface_texture
-    find: 'rough with_brown_warts'
-    replace: 'rough bumpy'
-  - trait_name: fruit_surface_texture
     find: 'smooth ridged pimply'
     replace: 'smooth ribbed bumpy'
   - trait_name: fruit_type
@@ -1243,6 +1240,9 @@ substitutions:
   - trait_name: stem_shape
     find: 'round_in_cross-section'
     replace: 'terete'
+  - trait_name: fruit_surface_texture
+    find: 'rough warts'
+    replace: 'rough bumpy'
 taxonomic_updates:
   - find: Chionanthus balgooyiana
     replace: Chionanthus balgooyanus

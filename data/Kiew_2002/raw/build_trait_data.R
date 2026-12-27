@@ -33,25 +33,11 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  bark_texture = c("flakes\\b" = "flaky"),
-  leaf_compoundness = c("pinnately veined" = ""),
-  leaf_lamina_division = c("pinnately veined" = ""),
-  leaf_shape = c("\\brotund\\b" = "orbicular"),
   leaf_apex_shape = c("bluntly rounded into an acumen" = "acuminate"),
-  inflorescence_type = c("racemose panicle" = "panicle", "subumbels" = ""),
+  inflorescence_type = c("subumbels" = ""),
   flower_colour = c("pinkish(?= white)" = ""),
   flower_colour_detailed = c("pinkish(?= white)" = ""),
-  flower_scent_production = c("fragrance" = "scent_produced"),
-  fruit_colour = c("cream-coloured" = "cream"),
-  fruit_shape = c(
-    "^curved\\b" = "curved",
-    "\\brotund\\b" = "globoid",
-    "laterally compressed" = "flattened"
-  ),
-  fruit_surface_texture = c(
-    "longitudinal ridges" = "ribbed",
-    "with brown warts" = "bumpy"
-  )
+  fruit_shape = c("^curved\\b" = "curved")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -890,14 +876,6 @@ out <- bind_rows(own, copied, later) |>
     pdf_page
   ) |>
   flora_finalise(traits)
-# flora_finalise() drops the first colour of "yellow or white", which it reads
-# from trait_value ("yellow white") as yellowish white: score the clause again
-detailed <- which(out$trait %in% "flower_colour_detailed")
-again <- map(out$trait_value_raw[detailed], \(x) {
-  cat_rows("flower_colour_detailed", x)
-})
-out$trait_value[detailed] <- map_chr(again, "trait_value")
-out$trait_value_clean[detailed] <- map_chr(again, "trait_value_clean")
 
 write_csv(out, file.path(raw_dir, "trait_data.csv"), na = "")
 write_csv(
