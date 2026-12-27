@@ -903,7 +903,22 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttresses'
     replace: 'buttressed'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Trema angustifolia
+    replace: Trema angustifolium
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Trema orientalis
+    replace: Trema orientale
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Trema tomentosa
+    replace: Trema tomentosum
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
