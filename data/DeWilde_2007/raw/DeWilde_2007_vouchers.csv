@@ -1,0 +1,312 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Xanthophyllum adenotus,lectotype,BO,,Teijsmann,HB 509,,"Padang, Pulau Pisang",,Sumatra,"Type, p.235","Lectotype (Meijden, 1982)."
+Xanthophyllum adenotus,isolectotype,U,40600,Teijsmann,HB 509,,"Padang, Pulau Pisang",,Sumatra,"Type, p.235","Lectotype (Meijden, 1982)."
+Xanthophyllum adenotus,figure specimen,,,,SAN 107296,,,,,"Figure caption, p.237",Fig. 1; collector not printed
+Xanthophyllum adenotus,figure specimen,,,,SAN 81178,,,,,"Figure caption, p.237",Fig. 1; collector not printed
+Xanthophyllum adenotus var. arsatii,holotype,K,,Arsat,BNBFD 1213,,,Sabah,Borneo,"Type, p.236",
+Xanthophyllum beccarianum,lectotype,G,,Beccari,2230,,,Sarawak,Borneo,"Type, p.236","Lectotype (Meijden, 1982)."
+Xanthophyllum beccarianum,isolectotype,K,,Beccari,2230,,,Sarawak,Borneo,"Type, p.236","Lectotype (Meijden, 1982)."
+Xanthophyllum beccarianum,isolectotype,M,,Beccari,2230,,,Sarawak,Borneo,"Type, p.236","Lectotype (Meijden, 1982)."
+Xanthophyllum beccarianum,isolectotype,SAR,,Beccari,2230,,,Sarawak,Borneo,"Type, p.236","Lectotype (Meijden, 1982)."
+Xanthophyllum beccarianum,isolectotype,W,,Beccari,2230,,,Sarawak,Borneo,"Type, p.236","Lectotype (Meijden, 1982)."
+Xanthophyllum bicolor,holotype,KEP,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum bicolor,isotype,BRUN,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum bicolor,isotype,L,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum bicolor,isotype,SAN,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum bicolor,isotype,SAR,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum bicolor,isotype,SING,,Niga,NN 182,,"Belait district, Sg. Mau",Brunei,Borneo,"Type, p.238",
+Xanthophyllum borneense,lectotype,L,9081711927,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,G,,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,K,,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,L,944354123,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,L,9081711939,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,U,40587,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum borneense,isolectotype,W,,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.239","Lectotype (Meijden, 1982)."
+Xanthophyllum brachystachyum,holotype,SAR,,Normaya & Sirukit,S 91521,,"Marudi district, Sg. Silat Basin, Bt. Palutan",Sarawak,Borneo,"Type, p.241",
+Xanthophyllum brachystachyum,isotype,KEP,,Normaya & Sirukit,S 91521,,"Marudi district, Sg. Silat Basin, Bt. Palutan",Sarawak,Borneo,"Type, p.241",
+Xanthophyllum brachystachyum,isotype,L,,Normaya & Sirukit,S 91521,,"Marudi district, Sg. Silat Basin, Bt. Palutan",Sarawak,Borneo,"Type, p.241",
+Xanthophyllum brachystachyum,isotype,SAN,,Normaya & Sirukit,S 91521,,"Marudi district, Sg. Silat Basin, Bt. Palutan",Sarawak,Borneo,"Type, p.241",
+Xanthophyllum brachystachyum,isotype,SING,,Normaya & Sirukit,S 91521,,"Marudi district, Sg. Silat Basin, Bt. Palutan",Sarawak,Borneo,"Type, p.241",
+Xanthophyllum brevipes,holotype,L,,Anderson,S 26838,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum brevipes,isotype,KEP,,Anderson,S 26838,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum brevipes,isotype,L,,Anderson,S 26838,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum brevipes,isotype,SAN,,Anderson,S 26838,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum brevipes,isotype,SAR,,Anderson,S 26838,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum brevipes,figure specimen,,,,S 26838,,,,,"Figure caption, p.240",Fig. 2; collector not printed
+Xanthophyllum brevipes,figure specimen,,,,S 32989,,,,,"Figure caption, p.240",Fig. 2; collector not printed
+Xanthophyllum brevipes,figure specimen,,,,S 91156,,,,,"Figure caption, p.240",Fig. 2; collector not printed
+Xanthophyllum ceraceifolium,holotype,L,,Galau,S 14822,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum ceraceifolium,isotype,K,,Galau,S 14822,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum ceraceifolium,isotype,SAN,,Galau,S 14822,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum ceraceifolium,isotype,SAR,,Galau,S 14822,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum ceraceifolium,isotype,SING,,Galau,S 14822,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.242",
+Xanthophyllum ceraceifolium,figure specimen,,,,S 32405,,,,,"Figure caption, p.243",Fig. 3; collector not printed
+Xanthophyllum clovis,holotype,L,,Wood,SAN 15156,,"Sipitang district, Sibubu",Sabah,Borneo,"Type, p.244",
+Xanthophyllum clovis,isotype,BRI,,Wood,SAN 15156,,"Sipitang district, Sibubu",Sabah,Borneo,"Type, p.244",
+Xanthophyllum clovis,isotype,K,,Wood,SAN 15156,,"Sipitang district, Sibubu",Sabah,Borneo,"Type, p.244",
+Xanthophyllum clovis,isotype,SING,,Wood,SAN 15156,,"Sipitang district, Sibubu",Sabah,Borneo,"Type, p.244",
+Xanthophyllum clovis,figure specimen,,,,S 49888,,,,,"Figure caption, p.245",Fig. 4; collector not printed
+Xanthophyllum clovis,figure specimen,,,,BRUN 16523,,,,,"Figure caption, p.245",Fig. 4; collector not printed
+Xanthophyllum contractum,holotype,A,,Clemens,21664,,Batang Rejang,Sarawak,Borneo,"Type, p.246",
+Xanthophyllum contractum,isotype,K,,Clemens,21664,,Batang Rejang,Sarawak,Borneo,"Type, p.246",
+Xanthophyllum contractum,isotype,NY,,Clemens,21664,,Batang Rejang,Sarawak,Borneo,"Type, p.246",
+Xanthophyllum contractum,isotype,SAR,,Clemens,21664,,Batang Rejang,Sarawak,Borneo,"Type, p.246",
+Xanthophyllum contractum,isotype,Z,,Clemens,21664,,Batang Rejang,Sarawak,Borneo,"Type, p.246",
+Xanthophyllum crassum,holotype,SAN,,Sugau,SAN 134307,,"Kinabatangan district, Bt. Tawai",Sabah,Borneo,"Type, p.226",
+Xanthophyllum discolor,holotype,K,,Ridley,6199,,,,Singapore,"Type, p.246",
+Xanthophyllum discolor,isotype,BM,,Ridley,6199,,,,Singapore,"Type, p.246",
+Xanthophyllum discolor,isotype,K,,Ridley,6199,,,,Singapore,"Type, p.246",
+Xanthophyllum ecarinatum,holotype,K,,Haviland,1768,,,Sarawak,Borneo,"Type, p.248",
+Xanthophyllum ecarinatum,isotype,SAR,,Haviland,1768,,,Sarawak,Borneo,"Type, p.248",
+Xanthophyllum ellipticum,lectotype,L,9081711971,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.250","Lectotype (Meijden, 1982)."
+Xanthophyllum ellipticum,isolectotype,AMD,036920,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.250","Lectotype (Meijden, 1982)."
+Xanthophyllum ellipticum,isolectotype,AMD,036919,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.250","Lectotype (Meijden, 1982)."
+Xanthophyllum ellipticum,isolectotype,G,,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.250","Lectotype (Meijden, 1982)."
+Xanthophyllum ellipticum,isolectotype,L,9081711909,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.250","Lectotype (Meijden, 1982)."
+Xanthophyllum ellipticum,figure specimen,,,,S 25564,,,,,"Figure caption, p.249",Fig. 5; collector not printed
+Xanthophyllum ellipticum,figure specimen,,,,S 53089,,,,,"Figure caption, p.249",Fig. 5; collector not printed
+Xanthophyllum ferrugineum,holotype,L,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,K,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,KEP,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,L,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,SAN,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,SAR,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum ferrugineum,isotype,SING,,Au,S 23906,,,Sarawak,Borneo,"Type, p.251",
+Xanthophyllum flavescens,lectotype,BM,,Roxburgh,s.n.,1811-05,Thothoree hill,,India,"Type, p.251","Lectotype (Meijden, 1982); label date May 1811."
+Xanthophyllum flavescens,lectotype,L,9081711714,Korthals,s.n.,,,,Borneo,"Type, p.252","type of heterotypic synonym Xanthophyllum affine; Lectotype (Meijden, 1982)."
+Xanthophyllum flavescens,isolectotype,AMD,036923,Korthals,s.n.,,,,Borneo,"Type, p.252","type of heterotypic synonym Xanthophyllum affine; Lectotype (Meijden, 1982)."
+Xanthophyllum flavescens,isolectotype,AMD,036924,Korthals,s.n.,,,,Borneo,"Type, p.252","type of heterotypic synonym Xanthophyllum affine; Lectotype (Meijden, 1982)."
+Xanthophyllum flavescens,holotype,K,,Beccari,3459,,,,Borneo,"Type, p.252",type of heterotypic synonym Xanthophyllum sarawakense
+Xanthophyllum flavescens,isotype,FI,,Beccari,3459,,,,Borneo,"Type, p.252",type of heterotypic synonym Xanthophyllum sarawakense
+Xanthophyllum flavescens,isotype,K,,Beccari,3459,,,,Borneo,"Type, p.252",type of heterotypic synonym Xanthophyllum sarawakense
+Xanthophyllum flavescens,isotype,P,,Beccari,3459,,,,Borneo,"Type, p.252",type of heterotypic synonym Xanthophyllum sarawakense
+Xanthophyllum flavescens,figure specimen,,,,S 41080,,,,,"Figure caption, p.253",Fig. 6; collector not printed
+Xanthophyllum flavescens,figure specimen,,,,SAN 30606,,,,,"Figure caption, p.253",Fig. 6; collector not printed
+Xanthophyllum griffithii,lectotype,K,,Griffith,s.n.,,Mergui,,Myanmar,"Type, p.254","Lectotype (Ng, 1972)."
+Xanthophyllum griffithii var. angustifolium,holotype,SING,,Osman,KEP 23692,,,,Peninsular Malaysia,"Type, p.255",
+Xanthophyllum griffithii var. angustifolium,isotype,KEP,,Osman,KEP 23692,,,,Peninsular Malaysia,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,holotype,SAR,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,isotype,K,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,isotype,KEP,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,isotype,L,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,isotype,MO,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum griffithii var. papillosum,isotype,SAN,,Abang Mohtar,S 54289,,Lundu district,Sarawak,Borneo,"Type, p.255",
+Xanthophyllum havilandii,holotype,K,,Haviland,1616,,Kuching,Sarawak,Borneo,"Type, p.255",Printed 'n.v.' (not seen).
+Xanthophyllum havilandii,lectotype,K,,Hose,311,,,Sarawak,Borneo,"Type, p.255","type of heterotypic synonym Xanthophyllum hosei; Lectotype (Meijden, 1982)."
+Xanthophyllum havilandii,isolectotype,BM,,Hose,311,,,Sarawak,Borneo,"Type, p.255","type of heterotypic synonym Xanthophyllum hosei; Lectotype (Meijden, 1982)."
+Xanthophyllum havilandii,isolectotype,L,,Hose,311,,,Sarawak,Borneo,"Type, p.255","type of heterotypic synonym Xanthophyllum hosei; Lectotype (Meijden, 1982)."
+Xanthophyllum heterophyllum,holotype,L,,Wood,SAN 15371,,,Sabah,Borneo,"Type, p.257",
+Xanthophyllum heterophyllum,isotype,BRI,,Wood,SAN 15371,,,Sabah,Borneo,"Type, p.257",
+Xanthophyllum heterophyllum,isotype,KEP,,Wood,SAN 15371,,,Sabah,Borneo,"Type, p.257",
+Xanthophyllum heterophyllum,figure specimen,,,,SAN 42728,,,,,"Figure caption, p.256",Fig. 7; collector not printed
+Xanthophyllum heterophyllum,figure specimen,,,,SAN 25338,,,,,"Figure caption, p.256",Fig. 7; collector not printed
+Xanthophyllum hildebrandii,holotype,L,,Clemens,26048,,"Mt. Kinabalu, Dallas",Sabah,Borneo,"Type, p.258",
+Xanthophyllum hildebrandii,isotype,K,,Clemens,26048,,"Mt. Kinabalu, Dallas",Sabah,Borneo,"Type, p.258",
+Xanthophyllum impressum,holotype,L,,Agam,SAN 31500,,Lahad Datu district,Sabah,Borneo,"Type, p.259",
+Xanthophyllum impressum,isotype,KEP,,Agam,SAN 31500,,Lahad Datu district,Sabah,Borneo,"Type, p.259",
+Xanthophyllum impressum,isotype,SAN,,Agam,SAN 31500,,Lahad Datu district,Sabah,Borneo,"Type, p.259",
+Xanthophyllum impressum,isotype,SAR,,Agam,SAN 31500,,Lahad Datu district,Sabah,Borneo,"Type, p.259",
+Xanthophyllum korthalsianum,lectotype,L,9081711711,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.259","Lectotype (Meijden, 1982)."
+Xanthophyllum korthalsianum,isolectotype,K,,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.259","Lectotype (Meijden, 1982)."
+Xanthophyllum korthalsianum,isolectotype,L,9081711706,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.259","Lectotype (Meijden, 1982)."
+Xanthophyllum korthalsianum,isolectotype,U,40577,Korthals,s.n.,,,Kalimantan,Borneo,"Type, p.259","Lectotype (Meijden, 1982)."
+Xanthophyllum lineare,holotype,K,,Sinanggul,SAN 57294,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.260",
+Xanthophyllum lineare,isotype,SAN,,Sinanggul,SAN 57294,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.260",
+Xanthophyllum longum,holotype,SAN,,Sigin et al.,SAN 107165,,"Sandakan district, Ulu Sg. Pinangah",Sabah,Borneo,"Type, p.261",
+Xanthophyllum longum,isotype,KEP,,Sigin et al.,SAN 107165,,"Sandakan district, Ulu Sg. Pinangah",Sabah,Borneo,"Type, p.261",
+Xanthophyllum longum,isotype,L,,Sigin et al.,SAN 107165,,"Sandakan district, Ulu Sg. Pinangah",Sabah,Borneo,"Type, p.261",
+Xanthophyllum longum,isotype,SAR,,Sigin et al.,SAN 107165,,"Sandakan district, Ulu Sg. Pinangah",Sabah,Borneo,"Type, p.261",
+Xanthophyllum macrophyllum,holotype,K,,Creagh,s.n.,,,Sabah,Borneo,"Type, p.262",
+Xanthophyllum macrophyllum,isotype,BM,,Creagh,s.n.,,,Sabah,Borneo,"Type, p.262",
+Xanthophyllum montanum,holotype,L,,Mikil,SAN 46765,,"Ranau district, Mt. Kinabalu, Sosopodon FR",Sabah,Borneo,"Type, p.262",
+Xanthophyllum montanum,isotype,K,,Mikil,SAN 46765,,"Ranau district, Mt. Kinabalu, Sosopodon FR",Sabah,Borneo,"Type, p.262",
+Xanthophyllum montanum,isotype,SAN,,Mikil,SAN 46765,,"Ranau district, Mt. Kinabalu, Sosopodon FR",Sabah,Borneo,"Type, p.262",
+Xanthophyllum montanum,isotype,SAR,,Mikil,SAN 46765,,"Ranau district, Mt. Kinabalu, Sosopodon FR",Sabah,Borneo,"Type, p.262",
+Xanthophyllum neglectum,holotype,L,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,K,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,KEP,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,L,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,SAN,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,SAR,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum neglectum,isotype,SING,,Singh,SAN 24222,,,Sabah,Borneo,"Type, p.263",
+Xanthophyllum nigricans,holotype,KEP,,Singh & Nordin,SAN 48764,,"Tawau district, Baradaya FR",Sabah,Borneo,"Type, p.264",
+Xanthophyllum nigricans,isotype,K,,Singh & Nordin,SAN 48764,,"Tawau district, Baradaya FR",Sabah,Borneo,"Type, p.264",
+Xanthophyllum nigricans,isotype,SAN,,Singh & Nordin,SAN 48764,,"Tawau district, Baradaya FR",Sabah,Borneo,"Type, p.264",
+Xanthophyllum nitidum,holotype,SAN,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,A,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,BO,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,K,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,KEP,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,L,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,SAR,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum nitidum,isotype,SING,,Dewol et al.,SAN 108778,,"Kinabatangan district, Bt. Tawai FR",Sabah,Borneo,"Type, p.265",
+Xanthophyllum obscurum,holotype,K,,Maingay,144,,,,Singapore,"Type, p.265",Printed '144 (= Kew Distr. 3115)'.
+Xanthophyllum ovatifolium,holotype,K,,Haviland,2090,,Kuching district,Sarawak,Borneo,"Type, p.266",
+Xanthophyllum ovatifolium,isotype,BM,,Haviland,2090,,Kuching district,Sarawak,Borneo,"Type, p.266",
+Xanthophyllum ovatifolium,isotype,L,,Haviland,2090,,Kuching district,Sarawak,Borneo,"Type, p.266",
+Xanthophyllum ovatifolium,isotype,SAR,,Haviland,2090,,Kuching district,Sarawak,Borneo,"Type, p.266",
+Xanthophyllum ovatifolium,isotype,SING,,Haviland,2090,,Kuching district,Sarawak,Borneo,"Type, p.266",
+Xanthophyllum pachycarpon,holotype,SAR,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum pachycarpon,isotype,K,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum pachycarpon,isotype,KEP,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum pachycarpon,isotype,L,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum pachycarpon,isotype,MO,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum pachycarpon,isotype,SAN,,Lai et al.,S 69651,,"Lubok Antu district, Nanga Segara, Sg. Engkari",Sarawak,Borneo,"Type, p.267",
+Xanthophyllum parvifolium,holotype,L,,Ilias,S 5396,,"Samarahan district, Sabal FR",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum parvifolium,isotype,KEP,,Ilias,S 5396,,"Samarahan district, Sabal FR",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum parvifolium,isotype,SAN,,Ilias,S 5396,,"Samarahan district, Sabal FR",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum parvifolium,isotype,SAR,,Ilias,S 5396,,"Samarahan district, Sabal FR",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum parvifolium,isotype,SING,,Ilias,S 5396,,"Samarahan district, Sabal FR",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum parvifolium,figure specimen,,,,S 43019,,,,,"Figure caption, p.269",Fig. 8; collector not printed
+Xanthophyllum parvifolium,figure specimen,,,,S 38315,,,,,"Figure caption, p.269",Fig. 8; collector not printed
+Xanthophyllum pauciflorum,holotype,L,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,K,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,KEP,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,P,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,SAN,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,SAR,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pauciflorum,isotype,SING,,Sibat,S 21934,,"Tatau district, Bt. Mersing",Sarawak,Borneo,"Type, p.268",
+Xanthophyllum pedicellatum,holotype,L,,Wood,SAN 15009,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.270",
+Xanthophyllum pedicellatum,isotype,BRI,,Wood,SAN 15009,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.270",
+Xanthophyllum pedicellatum,isotype,KEP,,Wood,SAN 15009,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.270",
+Xanthophyllum pedicellatum,isotype,SAN,,Wood,SAN 15009,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.270",
+Xanthophyllum pedicellatum,isotype,SING,,Wood,SAN 15009,,"Lahad Datu district, Bt. Silam",Sabah,Borneo,"Type, p.270",
+Xanthophyllum penibukanense,lectotype,M,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,isolectotype,B,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,isolectotype,BM,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,isolectotype,G,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,isolectotype,K,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,isolectotype,L,,Clemens,40794,,"Ranau district, Mt. Kinabalu",Sabah,Borneo,"Type, p.271","Lectotype (Meijden, 1982)."
+Xanthophyllum penibukanense,figure specimen,,,,S 20112,,,,,"Figure caption, p.273",Fig. 9; collector not printed
+Xanthophyllum penibukanense,figure specimen,,,,S 36889,,,,,"Figure caption, p.273",Fig. 9; collector not printed
+Xanthophyllum pseudoadenotus,holotype,K,,Haviland,2113,,,Sarawak,Borneo,"Type, p.272",
+Xanthophyllum pseudoadenotus,isotype,SAR,,Haviland,2113,,,Sarawak,Borneo,"Type, p.272",
+Xanthophyllum pseudoadenotus,isotype,SING,,Haviland,2113,,,Sarawak,Borneo,"Type, p.272",
+Xanthophyllum pulchrum,lectotype,L,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,FI,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,G,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,K,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,L,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,P,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum pulchrum,isolectotype,Z,,King's Collector,2859,,Perak,,Peninsular Malaysia,"Type, p.274","Lectotype (Meijden, 1982)."
+Xanthophyllum purpureum,holotype,K,,Moulton,174,,,Sarawak,Borneo,"Type, p.275",
+Xanthophyllum purpureum,isotype,SING,,Moulton,174,,,Sarawak,Borneo,"Type, p.275",
+Xanthophyllum purpureum,figure specimen,,,,SAN 139519,,,,,"Figure caption, p.277",Fig. 10; collector not printed
+Xanthophyllum purpureum,figure specimen,,,,SAN 86027,,,,,"Figure caption, p.277",Fig. 10; collector not printed
+Xanthophyllum ramiflorum,holotype,L,,Anderson,S 16051,,"Kuching district, Bako NP",Sarawak,Borneo,"Type, p.276",Isotype in SAR printed as 'not located'.
+Xanthophyllum ramiflorum,isotype,SAR,,Anderson,S 16051,,"Kuching district, Bako NP",Sarawak,Borneo,"Type, p.276",Isotype in SAR printed as 'not located'.
+Xanthophyllum ramiflorum,isotype,SING,,Anderson,S 16051,,"Kuching district, Bako NP",Sarawak,Borneo,"Type, p.276",Isotype in SAR printed as 'not located'.
+Xanthophyllum ramiflorum,figure specimen,,,,S 16051,,,,,"Figure caption, p.279",Fig. 11; collector not printed
+Xanthophyllum ramiflorum,figure specimen,,,,S 12894,,,,,"Figure caption, p.279",Fig. 11; collector not printed
+Xanthophyllum rectum,holotype,SAR,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,A,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,BO,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,K,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,KEP,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,L,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,MEL,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,SAR,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum rectum,isotype,SING,,Ilias,S 17903,,"Kuching district, Bako National Park",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum reflexum,holotype,L,,Othman,S 32576,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum reflexum,isotype,SAN,,Othman,S 32576,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum reflexum,isotype,SAR,,Othman,S 32576,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum reflexum,isotype,SING,,Othman,S 32576,,"Kuching district, Semengoh FR",Sarawak,Borneo,"Type, p.278",
+Xanthophyllum resupinatum,holotype,L,,Chai,SAN 29838,,"Tawau district, Kalumpang",Sabah,Borneo,"Type, p.280",
+Xanthophyllum resupinatum,isotype,K,,Chai,SAN 29838,,"Tawau district, Kalumpang",Sabah,Borneo,"Type, p.280",
+Xanthophyllum resupinatum,isotype,SAN,,Chai,SAN 29838,,"Tawau district, Kalumpang",Sabah,Borneo,"Type, p.280",
+Xanthophyllum resupinatum,isotype,SAR,,Chai,SAN 29838,,"Tawau district, Kalumpang",Sabah,Borneo,"Type, p.280",
+Xanthophyllum resupinatum,isotype,SING,,Chai,SAN 29838,,"Tawau district, Kalumpang",Sabah,Borneo,"Type, p.280",
+Xanthophyllum reticulatum,lectotype,L,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,BM,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,BO,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,BR,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,BRI,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,C,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,G,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,K,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,M,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,P,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum reticulatum,isolectotype,SING,,Elmer,21119,,Tawau,Sabah,Borneo,"Type, p.281","Lectotype (Meijden, 1982)."
+Xanthophyllum rufum,holotype,K,,Maingay,139,,Malacca,,Peninsular Malaysia,"Type, p.282",Printed '139 (= Kew Distr. 1616)'.
+Xanthophyllum rufum,isotype,K,,Maingay,139,,Malacca,,Peninsular Malaysia,"Type, p.282",Printed '139 (= Kew Distr. 1616)'.
+Xanthophyllum rufum,figure specimen,,,,SAN 36554,,,,,"Figure caption, p.283",Fig. 12; collector not printed
+Xanthophyllum rufum,figure specimen,,,,S 17002,,,,,"Figure caption, p.283",Fig. 12; collector not printed
+Xanthophyllum schizocarpon,lectotype,L,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,BM,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,BO,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,BR,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,C,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,G,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,K,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,M,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,P,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,SING,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,U,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum schizocarpon,isolectotype,Z,,Elmer,21519,,Tawau,Sabah,Borneo,"Type, p.285","Lectotype (Meijden, 1982)."
+Xanthophyllum stipitatum,holotype,K,,Maingay,140,,,,Malacca,"Type, p.286",Printed '140 (= Kew Distr. 3292)'.
+Xanthophyllum stipitatum,isotype,K,,Maingay,140,,,,Malacca,"Type, p.286",Printed '140 (= Kew Distr. 3292)'.
+Xanthophyllum stipitatum,lectotype,K,,Haviland,2112,,Kuching,Sarawak,Borneo,"Type, p.286","type of heterotypic synonym Xanthophyllum amoenum; Lectotype (Meijden, 1982)."
+Xanthophyllum stipitatum,isolectotype,SAR,,Haviland,2112,,Kuching,Sarawak,Borneo,"Type, p.286","type of heterotypic synonym Xanthophyllum amoenum; Lectotype (Meijden, 1982)."
+Xanthophyllum stipitatum,figure specimen,,,,SAN 66701,,,,,"Figure caption, p.284",Fig. 13; collector not printed
+Xanthophyllum stipitatum,figure specimen,,,,S 30045,,,,,"Figure caption, p.284",Fig. 13; collector not printed
+Xanthophyllum subcoriaceum,lectotype,K,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,BM,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,BO,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,BR,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,C,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,G,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,L,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,M,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,P,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,SING,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,U,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum subcoriaceum,isolectotype,Z,,Elmer,21710,,near Tawau,Sabah,Borneo,"Type, p.287","Lectotype (Meijden, 1982)."
+Xanthophyllum tardicrescens,holotype,L,,Anderson et al.,S 24331,,,Sarawak,Borneo,"Type, p.289",
+Xanthophyllum tardicrescens,isotype,K,,Anderson et al.,S 24331,,,Sarawak,Borneo,"Type, p.289",
+Xanthophyllum tardicrescens,isotype,KEP,,Anderson et al.,S 24331,,,Sarawak,Borneo,"Type, p.289",
+Xanthophyllum tardicrescens,isotype,SAN,,Anderson et al.,S 24331,,,Sarawak,Borneo,"Type, p.289",
+Xanthophyllum tardicrescens,isotype,SAR,,Anderson et al.,S 24331,,,Sarawak,Borneo,"Type, p.289",
+Xanthophyllum tenue,holotype,G,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,BM,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,BO,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,BR,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,C,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,G,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,K,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,L,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,M,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,P,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,SAN,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,SING,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,U,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,isotype,Z,,Elmer,21355,,near Tawau,Sabah,Borneo,"Type, p.290",
+Xanthophyllum tenue,figure specimen,,,,SAN 36153,,,,,"Figure caption, p.288",Fig. 14; collector not printed
+Xanthophyllum tenue,figure specimen,,,,SAN 61774,,,,,"Figure caption, p.288",Fig. 14; collector not printed
+Xanthophyllum trichocladum,lectotype,L,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,BM,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,BO,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,BR,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,C,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,G,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,K,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,M,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,P,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,SING,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,U,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,isolectotype,Z,,Elmer,21549,,near Tawau,Sabah,Borneo,"Type, p.290","Lectotype (Meijden, 1982)."
+Xanthophyllum trichocladum,figure specimen,,,,S 37695,,,,,"Figure caption, p.293",Fig. 15; collector not printed
+Xanthophyllum velutinum,holotype,K,,Beccari,1629,,,Sarawak,Borneo,"Type, p.291",
+Xanthophyllum velutinum,isotype,FI,,Beccari,1629,,,Sarawak,Borneo,"Type, p.291",
+Xanthophyllum velutinum,isotype,G,,Beccari,1629,,,Sarawak,Borneo,"Type, p.291",
+Xanthophyllum velutinum,isotype,P,,Beccari,1629,,,Sarawak,Borneo,"Type, p.291",
+Xanthophyllum velutinum,isotype,W,,Beccari,1629,,,Sarawak,Borneo,"Type, p.291",
+Xanthophyllum vitellinum,lectotype,L,90817256,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,AMD,036929,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,BO,,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,L,90817262,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,L,90817263,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,L,90817270,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,L,925250351,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,MEL,,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,U,40574,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."
+Xanthophyllum vitellinum,isolectotype,U,40575,Anonymous (Blume?),s.n.,,,,Java,"Type, p.292","Lectotype (Meijden, 1982)."

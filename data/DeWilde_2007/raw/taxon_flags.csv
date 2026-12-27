@@ -1,0 +1,69 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Xanthophyllum adenotus,species,accepted,56,
+Xanthophyllum beccarianum,species,accepted,49,
+Xanthophyllum bicolor,species,accepted,52,
+Xanthophyllum borneense,species,accepted,49,
+Xanthophyllum brachystachyum,species,accepted,51,
+Xanthophyllum brevipes,species,accepted,54,
+Xanthophyllum ceraceifolium,species,accepted,46,
+Xanthophyllum clovis,species,accepted,46,
+Xanthophyllum contractum,species,accepted,36,
+Xanthophyllum discolor,species,accepted,0,"Described through its only subspecies in the region, subsp. discolor; no species-rank values."
+Xanthophyllum discolor subsp. discolor,subspecies,accepted,43,The only subspecies in the region: its description is scored at subspecies rank.
+Xanthophyllum ecarinatum,species,accepted,62,
+Xanthophyllum ellipticum,species,accepted,61,
+Xanthophyllum ferrugineum,species,accepted,53,
+Xanthophyllum flavescens,species,accepted,61,
+Xanthophyllum griffithii,species,accepted,55,
+Xanthophyllum havilandii,species,accepted,44,
+Xanthophyllum heterophyllum,species,accepted,41,
+Xanthophyllum hildebrandii,species,accepted,21,
+Xanthophyllum impressum,species,accepted,56,
+Xanthophyllum korthalsianum,species,accepted,27,
+Xanthophyllum lineare,species,accepted,55,
+Xanthophyllum longum,species,accepted,34,
+Xanthophyllum macrophyllum,species,accepted,53,
+Xanthophyllum montanum,species,accepted,54,
+Xanthophyllum neglectum,species,accepted,61,
+Xanthophyllum nigricans,species,accepted,51,
+Xanthophyllum nitidum,species,accepted,30,
+Xanthophyllum obscurum,species,accepted,67,
+Xanthophyllum ovatifolium,species,accepted,47,
+Xanthophyllum pachycarpon,species,accepted,36,
+Xanthophyllum parvifolium,species,accepted,57,
+Xanthophyllum pauciflorum,species,accepted,56,
+Xanthophyllum pedicellatum,species,accepted,49,
+Xanthophyllum penibukanense,species,accepted,54,
+Xanthophyllum pseudoadenotus,species,accepted,45,
+Xanthophyllum pulchrum,species,accepted,59,
+Xanthophyllum purpureum,species,accepted,56,
+Xanthophyllum ramiflorum,species,accepted,64,
+Xanthophyllum rectum,species,accepted,48,
+Xanthophyllum reflexum,species,accepted,41,
+Xanthophyllum resupinatum,species,accepted,55,
+Xanthophyllum reticulatum,species,accepted,51,
+Xanthophyllum rufum,species,accepted,55,
+Xanthophyllum schizocarpon,species,accepted,55,
+Xanthophyllum sp. A,species,incompletely known,0,Unnamed species with remarks only (pp. 294--295): not scored; the remarks are kept as unmapped rows.
+Xanthophyllum sp. B,species,incompletely known,0,Unnamed species with remarks only (pp. 294--295): not scored; the remarks are kept as unmapped rows.
+Xanthophyllum sp. C,species,incompletely known,0,Unnamed species with remarks only (pp. 294--295): not scored; the remarks are kept as unmapped rows.
+Xanthophyllum stipitatum,species,accepted,64,
+Xanthophyllum subcoriaceum,species,accepted,60,
+Xanthophyllum tardicrescens,species,accepted,44,
+Xanthophyllum tenue,species,accepted,62,
+Xanthophyllum trichocladum,species,accepted,54,
+Xanthophyllum velutinum,species,accepted,57,
+Xanthophyllum vitellinum,species,accepted,64,
+Xanthophyllum crassum,species,accepted,40,"Described only in the key to species (p. 226), in full: scored like the numbered species (user, 2026-12-27)."
+Polygala,genus,key annotation,2,"Genus described only in the key to genera (pp. 220--221): habit scored by hand at genus rank, the rest of the annotation unmapped."
+Salomonia,genus,key annotation,1,"Genus described only in the key to genera (pp. 220--221): habit scored by hand at genus rank, the rest of the annotation unmapped."
+Epirixanthes,genus,key annotation,1,"Genus described only in the key to genera (pp. 220--221): habit scored by hand at genus rank, the rest of the annotation unmapped."
+Securidaca,genus,key annotation,1,"Genus described only in the key to genera (pp. 220--221): habit scored by hand at genus rank, the rest of the annotation unmapped."
+Polygala venenosa,species,key annotation,2,Species named only in the key to genera or the family Ecology: habit scored by hand (raw/manual_rows.csv).
+Polygala paniculata,species,key annotation,1,Species named only in the key to genera or the family Ecology: habit scored by hand (raw/manual_rows.csv).
+Salomonia cantonensis,species,key annotation,1,Species named only in the key to genera or the family Ecology: habit scored by hand (raw/manual_rows.csv).
+Salomonia ciliata,species,key annotation,1,Species named only in the key to genera or the family Ecology: habit scored by hand (raw/manual_rows.csv).
+Xanthophyllum adenotus var. adenotus,variety,key annotation,0,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07)."
+Xanthophyllum adenotus var. arsatii,variety,key annotation,0,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07)."
+Xanthophyllum griffithii var. angustifolium,variety,key annotation,0,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07)."
+Xanthophyllum griffithii var. papillosum,variety,key annotation,0,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07)."
