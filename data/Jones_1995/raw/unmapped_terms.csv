@@ -90,7 +90,6 @@ ovary,size,3,Burkillanthus malaccensis,ovary 6.5--7 mm long,362
 petals,glands,3,Acronychia,pellucid-dotted,358
 petiole,indumentum,3,Melicope glabra,petioles glabrous,390
 petiole,size,3,Burkillanthus malaccensis,petioles 1--4 cm long,362
-seeds,colour,3,Burkillanthus,cream with brown cap,361
 seeds,indumentum,3,Rutaceae,sometimes hairy,351
 sepals,glands,3,Burkillanthus,with large oil-glands,361
 stem,description,3,Citrus halimii,trunk straight,365
@@ -157,6 +156,7 @@ pedicels,size,1,Monanthocitrus oblanceolata,on pedicels to 1 cm long,405
 peduncles,size,1,Murraya paniculata var. paniculata,peduncle 1--4 cm long,407
 pulp,count,1,Citrus macroptera var. macroptera,segments 10--12,366
 rachis,indumentum,1,Clausena calciphila,rachis glabrescent,370
+seeds,colour,1,Micromelum minutum var. minutum,Seeds with green,400
 sepals,count,1,Rutaceae,rarely 2--3,351
 sepals,texture,1,Pleiospermium longisepalum,chartaceous,410
 stamens,size,1,Murraya paniculata var. paniculata,the longer to 12 mm long,407
