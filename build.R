@@ -137,6 +137,10 @@ Kochummen_1995_config <- dataset_configure("data/Kochummen_1995/metadata.yml", d
 Kochummen_1995_raw <- dataset_process("data/Kochummen_1995/data.csv", Kochummen_1995_config, schema, resource_metadata, unit_conversions)
 Kochummen_1995 <- dataset_update_taxonomy(Kochummen_1995_raw, taxon_list)
 
+Kochummen_1995_2_config <- dataset_configure("data/Kochummen_1995_2/metadata.yml", definitions)
+Kochummen_1995_2_raw <- dataset_process("data/Kochummen_1995_2/data.csv", Kochummen_1995_2_config, schema, resource_metadata, unit_conversions)
+Kochummen_1995_2 <- dataset_update_taxonomy(Kochummen_1995_2_raw, taxon_list)
+
 Kochummen_1996_config <- dataset_configure("data/Kochummen_1996/metadata.yml", definitions)
 Kochummen_1996_raw <- dataset_process("data/Kochummen_1996/data.csv", Kochummen_1996_config, schema, resource_metadata, unit_conversions)
 Kochummen_1996 <- dataset_update_taxonomy(Kochummen_1996_raw, taxon_list)
@@ -176,6 +180,10 @@ Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
 Phoon_2012_config <- dataset_configure("data/Phoon_2012/metadata.yml", definitions)
 Phoon_2012_raw <- dataset_process("data/Phoon_2012/data.csv", Phoon_2012_config, schema, resource_metadata, unit_conversions)
 Phoon_2012 <- dataset_update_taxonomy(Phoon_2012_raw, taxon_list)
+
+Pinard_2002_config <- dataset_configure("data/Pinard_2002/metadata.yml", definitions)
+Pinard_2002_raw <- dataset_process("data/Pinard_2002/data.csv", Pinard_2002_config, schema, resource_metadata, unit_conversions)
+Pinard_2002 <- dataset_update_taxonomy(Pinard_2002_raw, taxon_list)
 
 Prance_1995_config <- dataset_configure("data/Prance_1995/metadata.yml", definitions)
 Prance_1995_raw <- dataset_process("data/Prance_1995/data.csv", Prance_1995_config, schema, resource_metadata, unit_conversions)
@@ -274,6 +282,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kiew_2010,
   Kiew_2015,
   Kochummen_1995,
+  Kochummen_1995_2,
   Kochummen_1996,
   Kochummen_2000,
   Lim_2010,
@@ -284,6 +293,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010_2,
   Numata_2000,
   Phoon_2012,
+  Pinard_2002,
   Prance_1995,
   Prance_2012,
   Pungga_1996,
