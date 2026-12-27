@@ -1610,6 +1610,18 @@ substitutions:
   - trait_name: fruit_shape
     find: 'subglobose pyriform'
     replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'subglobose pear-shaped'
+    replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'pear-shaped subglobose'
+    replace: 'obovoid globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose obovoid pear-shaped'
+    replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'pear-shaped'
+    replace: 'obovoid'
   - trait_name: flower_colour_detailed
     find: 'yellow green pinkish'
     replace: 'yellow green pink'
