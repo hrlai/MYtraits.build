@@ -8,6 +8,8 @@ repos:
       - id: no-commit-to-branch
         args: [--branch, main]
       - id: check-added-large-files
+        # Flora source rows are often 500 KB to 5 MB.
+        exclude: ^data/[^/]+/raw/trait_data\.csv$
   - repo: https://github.com/posit-dev/air-pre-commit
     rev: 0.13.0
     hooks:
