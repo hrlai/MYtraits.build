@@ -925,6 +925,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'ovoid subglobular'
     replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'pear-shaped'
+    replace: 'obovoid'
   - trait_name: fruit_surface_texture
     find: 'ridged rugose'
     replace: 'ribbed wrinkled'
