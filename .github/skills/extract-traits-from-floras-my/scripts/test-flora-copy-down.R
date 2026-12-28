@@ -429,6 +429,16 @@ tw <- flora_colour_detailed(mutate(
 stopifnot(
   identical(tw$trait_value_clean[c(2, 4)], c("yellow white", "white yellow"))
 )
+
+# flora_drop_redundant_ranks() stops on a source it cannot rank
+stopifnot(inherits(
+  try(
+    flora_drop_redundant_ranks(tibble(rank_scored_from = "subfamily")),
+    silent = TRUE
+  ),
+  "try-error"
+))
+
 # flora_copy_genus_facts(): silent species of the genus only, several levels
 # kept as one value; not qualified, family or other traits
 gf <- tibble(

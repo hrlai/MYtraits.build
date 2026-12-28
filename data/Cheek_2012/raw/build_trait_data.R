@@ -16,7 +16,6 @@
 source("data/Cheek_2012/raw/segment_source.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
 
-id <- "Cheek_2012"
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
 PM <- "Peninsular Malaysia"
 

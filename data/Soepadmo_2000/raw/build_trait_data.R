@@ -229,7 +229,6 @@ dim_rows <- function(
 ) {
   flora_dim_rows(traits2, raw_text, grab_dims, em, cq_text)
 }
-term_level <- function(trait, term) flora_term_level(trait, term, dict)
 cat_rows <- function(trait, x, em = NA_character_) {
   flora_cat_rows(trait, x, dict, em)
 }
@@ -857,7 +856,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),

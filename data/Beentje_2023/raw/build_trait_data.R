@@ -282,7 +282,6 @@ num_rows <- function(
 ) {
   flora_value_rows(trait, raw, em, notes, cq_text, wide_bounds = TRUE)
 }
-count_rows <- flora_count_rows
 dim_rows <- function(
   traits2,
   raw_text,
@@ -879,7 +878,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # Male-flower values are not copied to species whose males are unknown or not
 # seen in Peninsular Malaysia ("Male inflorescence unknown")
 no_males <- desc_paras |>

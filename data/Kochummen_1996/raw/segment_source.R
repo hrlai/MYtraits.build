@@ -248,7 +248,6 @@ paras <- paras |>
       TRUE ~ section
     )
   )
-page_at <- flora_page_at
 
 # A description broken by a page turn or a figure page mid-sentence (family
 # p. 1--2, Swintonia acuta p. 88--90) is two paragraphs: join a Description

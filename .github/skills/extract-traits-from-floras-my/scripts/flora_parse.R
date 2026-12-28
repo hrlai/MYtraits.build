@@ -612,7 +612,8 @@ flora_row <- function(
 
 # "less than 5" makes the value a maximum and "more than 5" a minimum; "not
 # more than 1 mm" is a maximum; "to 15 m tall and 25 cm" makes 25 a maximum.
-# NA without such words before `value`.
+# "at least 7" is a minimum, but "to at least 12" is the largest seen, so a
+# maximum. NA without such words before `value`.
 .flora_than <- function(text, value) {
   if (
     str_detect(
@@ -621,6 +622,13 @@ flora_row <- function(
     )
   ) {
     return("maximum")
+  }
+  least <- str_match(
+    str_to_lower(text),
+    paste0("(\\bto )?\\bat least (?:c\\. ?)?", value, "(?![\\d.]\\d|\\d)")
+  )
+  if (!is.na(least[1])) {
+    return(if (is.na(least[2])) "minimum" else "maximum")
   }
   m <- str_match(
     str_to_lower(text),
@@ -640,8 +648,9 @@ flora_row <- function(
   }
 }
 
-# "4\u20136(or more)" and "8 or more" have no upper limit: a range keeps its
-# minimum, a single value becomes one.
+# "4\u20136(or more)", "8 or more", "100 cm diameter (or more)" and "5 to more
+# than 100" have no upper limit: a range keeps its minimum, a single value
+# becomes one.
 .flora_or_more <- function(n, text) {
   top <- max(n$value)
   open <- str_detect(
@@ -649,7 +658,9 @@ flora_row <- function(
     paste0(
       "(?i)(?<![\\d.])",
       top,
-      "(\\s?(mm|cm|m))?\\s?\\(?or more\\b(?! (or less|rarely|often)\\b)"
+      "(\\s?(mm|cm|m))?(",
+      "(\\s[a-z]+)?\\s?\\(?or more\\b(?! (or less|rarely|often)\\b)|",
+      " to more than \\d)"
     )
   )
   if (!open) {
@@ -936,7 +947,8 @@ flora_cat_rows <- function(
 #' May". "Throughout the year", "(the whole) year round", "year-round" or
 #' "all (the) year" give every month. Seasons are
 #' never converted (standing rule "Tropical, aseasonal"); a clause with no
-#' month gives `NA`. Split a clause with a qualified part ("mainly in
+#' month gives `NA`, and so does "not throughout the year". Short names
+#' ("Mar.") are read. Split a clause with a qualified part ("mainly in
 #' March--May") before calling, so each part gets its own row.
 #'
 #' @param x one clause.
@@ -945,12 +957,17 @@ flora_calendar <- function(x) {
   if (
     str_detect(
       x,
-      "(?i)throughout the year|year[- ]round|all (the )?year"
+      "(?i)(?<!\\bnot )(throughout the year|year[- ]round|all (the )?year)"
     )
   ) {
     return(strrep("y", 12))
   }
   months <- month.name
+  x <- str_replace_all(
+    x,
+    set_names(months, paste0("\\b", month.abb, "\\b\\.?")) |>
+      c("\\bSept\\b\\.?" = "September")
+  )
   month_re <- paste(months, collapse = "|")
   # "between September and February" is a span (Soepadmo_2000)
   x <- str_replace_all(

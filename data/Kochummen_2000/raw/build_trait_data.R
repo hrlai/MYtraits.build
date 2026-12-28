@@ -1022,7 +1022,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),

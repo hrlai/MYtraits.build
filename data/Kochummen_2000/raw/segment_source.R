@@ -217,4 +217,3 @@ paras <- paras |>
       TRUE ~ section
     )
   )
-page_at <- flora_page_at

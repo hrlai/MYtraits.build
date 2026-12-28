@@ -1176,7 +1176,6 @@ copied <- flora_copy_down(
   members = members
 ) |>
   drop_unseen()
-rejected <- attr(copied, "rejected")
 inherited <- flora_inherit_infraspecific(
   own_rows = own |> filter(rank %notin% c("genus", "family")),
   members = members

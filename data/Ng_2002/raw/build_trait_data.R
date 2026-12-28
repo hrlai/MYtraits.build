@@ -211,7 +211,6 @@ dim_rows <- function(
 cat_rows <- function(trait, x, em = NA_character_) {
   flora_cat_rows(trait, flora_drop_asides(x), dict, em)
 }
-mut <- \(r, ...) if (is.null(r)) NULL else mutate(r, ...)
 
 hairs_only <- paste0(
   "^((sparsely|densely|minutely|finely|shortly|thinly|very|rather|evenly|",
@@ -811,7 +810,6 @@ g <- function(trait, clause, ...) {
   }
   r |> mutate(trait_value_raw = clause)
 }
-gp <- flora_page_at(genus_par, 1)
 genus_rows <- bind_rows(
   g("plant_growth_form", "trees"),
   row(
@@ -971,7 +969,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Male (Female) inflorescences and flowers unknown" blocks the male (female)
 # flower values; "Flowers unknown" blocks both
 unknown <- own |>

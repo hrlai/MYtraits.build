@@ -14,7 +14,6 @@
 source("data/Jaman_2020/raw/segment_source.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
 
-id <- "Jaman_2020"
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
 PM <- "Peninsular Malaysia"
 

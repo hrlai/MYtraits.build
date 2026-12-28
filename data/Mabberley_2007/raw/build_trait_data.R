@@ -1429,7 +1429,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Flowers unknown", "Male flowers unknown" ...: no flower values copied down
 # or inherited for that sex
 unknown <- own |>

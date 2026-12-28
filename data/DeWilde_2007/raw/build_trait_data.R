@@ -836,7 +836,6 @@ copied <- flora_copy_down(
   ),
   members = members
 )
-rejected <- attr(copied, "rejected")
 copied <- copied |>
   left_join(unknown, by = "block") |>
   filter(!str_detect(trait, coalesce(unknown_re, "(?!x)x"))) |>

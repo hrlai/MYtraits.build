@@ -22,7 +22,6 @@ fixes <- read_csv(
 )
 
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
-checked <- "Candidate trait, not in config/traits.yml (checked 2026-10)."
 
 # ---- text helpers -----------------------------------------------------------
 
@@ -87,16 +86,6 @@ detect_organ <- function(x) {
   if (length(hit)) hit[1] else NA_character_
 }
 
-# Lamina sub-features introduced by a comma piece.
-sub_re <- c(
-  base = "^base\\b|^(lamina )?base\\b",
-  margin = "^margins?\\b",
-  apex = "^apex\\b",
-  tip = "^tip\\b",
-  above = "^(dull|glossy|shiny)",
-  beneath = "beneath$"
-)
-
 organ_traits <- list(
   habit = c("plant_growth_form"),
   bole = c("stem_base_form", "root_system_type"),
@@ -145,6 +134,9 @@ meso_rows <- function(s) {
   r <- num_rows(parse_range(paste(m[1, 3], "mm")))
   if (!is.na(m[1, 4]) && nrow(r) == 1) {
     r$value_type <- if (str_detect(m[1, 4], "less")) "maximum" else "minimum"
+  } else if (nrow(r) == 1) {
+    # "not more than 1 mm thick"
+    r$value_type <- coalesce(.flora_than(s, r$value), r$value_type)
   }
   if (!is.na(m[1, 2])) {
     r$cq <- "usually"

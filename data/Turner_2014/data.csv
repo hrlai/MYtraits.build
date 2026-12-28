@@ -1009,7 +1009,7 @@ Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,a
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate or obtuse,cuneate obtuse,cuneate obtuse,mode,,"Description, p.47",58,47,,Turner_2014,cuneate obtuse,inferred_from_species
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades oblong-obovate,oblong obovate,oblong obovate,mode,,"Description, p.47",58,47,,Turner_2014,oblong obovate,inferred_from_species
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,small tree to at least,tree,tree,mode,,"Description, p.47",58,47,,Turner_2014,tree,inferred_from_species
-Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,plant_height,x,12 m tall,12,12,mean,m,"Description, p.47",58,47,,Turner_2014,12,inferred_from_species
+Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,plant_height,x,12 m tall,12,12,maximum,m,"Description, p.47",58,47,,Turner_2014,12,inferred_from_species
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_length,x,18--26 cm,18,18,minimum,cm,"Description, p.47",58,47,Dimension 1 of '18--26 × 4.5--10 cm' interpreted as length.,Turner_2014,18,inferred_from_species
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_length,x,18--26 cm,26,26,maximum,cm,"Description, p.47",58,47,Dimension 1 of '18--26 × 4.5--10 cm' interpreted as length.,Turner_2014,26,inferred_from_species
 Goniothalamus bygravei,species,species,,,Sabah and Sarawak,,,leaf_width,x,4.5--10 cm,4.5,4.5,minimum,cm,"Description, p.47",58,47,Dimension 2 of '18--26 × 4.5--10 cm' interpreted as width.,Turner_2014,4.5,inferred_from_species

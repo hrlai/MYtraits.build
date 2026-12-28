@@ -1340,7 +1340,6 @@ copied <- flora_copy_down(
   own_rows = own |> filter(rank %in% c("species", "variety")),
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Flowers unknown", "Fruits unknown" block copy-down of those organs
 unknown <- own |>
   filter(str_detect(

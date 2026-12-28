@@ -760,7 +760,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 fruits_unknown <- taxa$block[str_detect(taxa$text, "Fruits? unknown")]
 copied <- copied |>
   filter(

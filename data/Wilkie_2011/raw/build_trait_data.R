@@ -94,7 +94,6 @@ grab <- \(x, keyword) flora_grab(x, keyword, rng)
 grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
-qualifier <- \(x) str_match(x, flora_qual_re)[, 2]
 negative <- \(x) {
   str_detect(x, "\\b(without|not|absent|lacking|no|non|none|if present)\\b")
 }
@@ -1433,7 +1432,6 @@ copied <- flora_copy_down(
   own_rows = own |> filter(rank %in% c("species", "variety")),
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Flowers unknown", "Female flowers unknown", "Fruits unknown" block copy-down
 # of those organs
 unknown <- own |>

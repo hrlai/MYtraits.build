@@ -87,4 +87,3 @@ paras <- flora_segment(
   desc_start_re = "^(Monoecious|Trees?|Shrubs?|Stunted|Treelets?)\\b",
   status_ranks = character()
 )
-page_at <- flora_page_at

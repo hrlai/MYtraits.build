@@ -140,7 +140,6 @@ grab_len <- function(x) {
 grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
-qualifier <- \(x) str_match(x, flora_qual_re)[, 2]
 hair_re <- paste0(
   "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsut|pilose|",
   "villous|sericeous|velutinous|woolly|puberul|setose|strigose|lanate|arachnoid"
@@ -822,7 +821,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 inherited <- flora_inherit_infraspecific(
   own_rows = own |> filter(rank %notin% c("genus", "family")),
   members = members

@@ -632,8 +632,7 @@ had 60 species-level headings, and contained infraspecific headings.
 - `flora_segment()` joins a line ending "letter-" without a space. It drops
   the hyphen when the joined word occurs elsewhere in the treatment ("coria-
   ceous" -> "coriaceous") and keeps it otherwise, since it may be a real
-  compound ("elliptic-oblong"). Set `rejoin_hyphens = FALSE` to keep every
-  hyphen.
+  compound ("elliptic-oblong").
 - Generic clause-parser row helpers are `flora_row()`, `flora_value_rows()`,
   `flora_count_rows()`, `flora_dim_rows()`, `flora_cat_rows()` and
   `flora_term_level()` in `flora_parse.R`. Bind the dictionary and
@@ -651,7 +650,7 @@ had 60 species-level headings, and contained infraspecific headings.
   new wording to it with a test, not to a local copy.
 - Treat figure and map captions as non-treatment text unless they supply a
   separately transcribed voucher. With `flora_read_pdf_lines()`, configure
-  `caption_re`, `side_caption_re` and `side_indent`, and inspect dropped lines;
+  `caption_re` and `side_caption_re`, and inspect dropped lines;
   for transcriptions, exclude captions while checking images. Caption fragments
   can resemble `subsp.` or `var.` headings.
 - Define separate header specifications for species, subspecies, variety and

@@ -410,8 +410,6 @@ cat_rows <- function(trait, x, em = NA_character_) {
   )
 }
 
-term_level <- function(trait, term) flora_term_level(trait, term, dict)
-
 rare_more_re <- "\\b(rarely|sometimes|occasionally|exceptionally) (more|fewer|less)\\b"
 rare_q <- c(
   "sometimes",
@@ -1310,7 +1308,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # a subvariety inherits from its species, whose description covers it
 inherited <- flora_inherit_infraspecific(
   own_rows = own |> filter(rank != "genus", rank != "family"),
