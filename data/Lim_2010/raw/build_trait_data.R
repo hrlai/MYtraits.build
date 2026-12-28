@@ -26,7 +26,6 @@ fixes <- read_csv(
 )
 
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
-checked <- "Candidate trait, not in config/traits.yml (checked 2026-10)."
 
 # ---- text helpers -----------------------------------------------------------
 
@@ -104,16 +103,6 @@ detect_organ <- function(x) {
   hit <- names(organ_re)[str_detect(x, organ_re)]
   if (length(hit)) hit[1] else NA_character_
 }
-
-# Lamina sub-features introduced by a comma piece.
-sub_re <- c(
-  base = "^base\\b|^(lamina )?base\\b",
-  margin = "^margins?\\b",
-  apex = "^apex\\b",
-  tip = "^tip\\b",
-  above = "^(dull|glossy|shiny)",
-  beneath = "beneath$"
-)
 
 organ_traits <- list(
   habit = c("plant_growth_form"),

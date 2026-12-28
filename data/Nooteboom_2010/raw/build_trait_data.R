@@ -801,7 +801,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Fruit unknown" (S. nivea) blocks fruit copy-down (skill step 5)
 copied <- copied |>
   filter(!(block == "Symplocos nivea" & str_detect(trait, "^fruit|^seed")))

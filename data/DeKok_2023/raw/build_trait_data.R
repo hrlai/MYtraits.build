@@ -108,7 +108,6 @@ grab_dims <- flora_grab_dims
 hedged <- \(x) {
   str_detect(x, paste0(flora_hedge_re, "|more-or-less|more or less"))
 }
-qualifier <- \(x) str_match(x, flora_qual_re)[, 2]
 hair_re <- paste0(
   "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsute|pilose|",
   "villous|villose|sericeous|velutinous|velvety|woolly|puberul|setose|",
@@ -1337,7 +1336,6 @@ copied <- flora_copy_down(
   own_rows = own |> filter(rank %in% c("species", "variety")),
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Male flowers unknown", "Female flowers unknown", "Fruits unknown" and
 # "Seeds unknown" block the copied and inherited values of that organ
 unknown <- own |>

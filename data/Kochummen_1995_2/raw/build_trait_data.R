@@ -899,7 +899,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Inflorescences and flowers unknown", "Fruits unknown" block copy-down of
 # those organs
 unknown <- own |>

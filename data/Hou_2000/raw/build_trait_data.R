@@ -41,16 +41,6 @@ fixes <- read_csv(
 
 # ---- text preparation ---------------------------------------------------------
 
-# "a or b" counts before "pairs" / "leaflets" are ranges ("3 or 4 pairs");
-# elsewhere ("stamens 2 or 6", "calyx lobes 5 or 3") they are alternatives.
-or_counts <- function(x) {
-  x |>
-    str_replace_all(
-      "\\b(\\d+) (?:and/)?or (\\d+)(?= (pairs?|leaflets)\\b)",
-      "\\1–\\2"
-    ) |>
-    str_replace_all("(?<=^|\\. )(Seeds?) (\\d+) or (\\d+)\\b", "\\1 \\2–\\3")
-}
 # "10(or 9)", "(9 or)10", "1(or 2)": a rarer count, written as an extreme
 or_extremes <- function(x) {
   x <- str_replace_all(x, "\\((\\d+) or\\)\\s?(\\d+)", "(\\1–)\\2")
@@ -1225,7 +1215,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 inherited <- flora_inherit_infraspecific(
   own,

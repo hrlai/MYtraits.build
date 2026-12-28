@@ -10,7 +10,6 @@
 source("data/Wong_2010/raw/segment_source.R")
 source(".github/skills/extract-traits-from-floras-my/scripts/flora_assemble.R")
 
-id <- "Wong_2010"
 traits <- yaml::read_yaml("config/traits.yml")$traits$elements
 
 # Shared dictionary. Hyphenated shapes score both levels (SKILL.md step 4,

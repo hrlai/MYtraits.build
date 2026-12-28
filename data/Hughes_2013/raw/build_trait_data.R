@@ -342,10 +342,6 @@ unmapped <- bind_rows(
 
 infra_members <- taxa |>
   transmute(block, species = parent_species, rank)
-higher <- own |>
-  rename(rank_scored_from = rank)
-species_own <- own |>
-  filter(rank == "species")
 copied <- flora_copy_down(
   higher_rows = own,
   own_rows = own,

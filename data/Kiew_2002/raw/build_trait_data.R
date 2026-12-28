@@ -813,7 +813,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 # no value is copied for an organ the species text says is unknown
 unknown <- desc_paras |>

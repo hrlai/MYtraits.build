@@ -102,4 +102,3 @@ excluded <- lines |>
     taxon_name = str_extract(t, "^(Diospyros|Maba) [a-z]+"),
     printed_page = printed_page
   )
-page_at <- flora_page_at

@@ -88,7 +88,6 @@ cnt <- "(?:\\(\\d+–\\)\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 grab <- \(x, keyword) flora_grab(x, keyword, rng)
 grab_dims <- \(x) flora_grab_dims(x, rng)
 hedged <- \(x) str_detect(x, flora_hedge_re)
-hair_re <- "pubescen|tomentose|hairy|puberul|ciliate"
 dry_re <- "\\bdr(y|ying|ied)\\b"
 
 # ---- organs ---------------------------------------------------------------------
@@ -813,7 +812,6 @@ copied <- flora_copy_down(
   own_rows = own |> filter(rank %notin% c("family", "genus")),
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Fruits unknown" (B. havilandii) and "Seeds unknown" (B. pendula) block
 # copy-down of those organs. B. sarawakensis is known only from immature fruits.
 copied <- copied |>

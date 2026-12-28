@@ -49,4 +49,3 @@ paras <- flora_segment(
   headers,
   desc_start_re = "^(Small|Medium|Big|Large|Tree|Trees|Shrubs?|Treelet|Twigs?|Leaves|Leaf(?=:)|Flowers?|Petals|Sepals|Fruits?|Bark|Stems?)\\b"
 )
-page_at <- flora_page_at

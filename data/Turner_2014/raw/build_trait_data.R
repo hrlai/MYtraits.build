@@ -929,7 +929,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 # "Flowers unknown" blocks flower copy-down; no fruit or seed is unknown in
 # a species that also has its own fruit description
 flowers_unknown <- own |>

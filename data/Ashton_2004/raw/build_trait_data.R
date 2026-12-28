@@ -64,13 +64,6 @@ unit_re <- "(mm|cm|m)\\b"
 cnt <- "(?:\\(\\d+–\\)\\s?)?\\d+(?:–\\d+)?(?:\\s?\\(–\\d+\\))?"
 
 grab <- \(x, keyword) flora_grab(x, keyword, rng)
-# a size with no keyword ("to 2 × 2 mm" is a dimension pair, handled apart)
-grab_any <- function(x) {
-  if (str_detect(x, "×")) {
-    return(NA_character_)
-  }
-  str_extract(x, paste0(rng, "\\s?", unit_re))
-}
 grab_dims <- \(x) flora_grab_dims(x, rng)
 
 hedged <- \(x) str_detect(x, flora_hedge_re)
@@ -826,7 +819,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 inherited <- flora_inherit_infraspecific(
   own,

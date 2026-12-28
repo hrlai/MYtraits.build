@@ -930,7 +930,6 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-rejected <- attr(copied, "rejected")
 
 out <- bind_rows(
   # a clause scored by hand is not kept as unmapped
