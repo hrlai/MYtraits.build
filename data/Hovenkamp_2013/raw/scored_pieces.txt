@@ -1,0 +1,984 @@
+# Hand-scored pieces of the Polypodiaceae treatment, read by build_trait_data.R.
+# "## Taxon" starts a taxon. Each line is "<start of a piece> | <scores>", in text
+# order. A piece is the text between two commas or semicolons of a description
+# sentence; "&2" takes the two pieces after it as well. "[Ecology] <words>" is
+# instead any wording of that section.
+# Score: code=source_terms>levels@entity~commonness#note (">levels" is left out
+# when the terms are the levels), or code{text}@entity!min for a number that is
+# not read from the piece itself. Codes and notes are listed in the script.
+## Polypodiaceae
+Ferns herbaceous | gf=ferns>fern ; wood=herbaceous
+epiphytic&1 | sub=epiphytic lithophytic terrestrial>epiphyte lithophyte terrestrial
+Rhizomes short-to long-creeping | cr=short long
+with two alternating dorsal rows of phyllopodia | arr=two_rows>distichous#phyl
+Fronds often dimorphic | het=dimorphic>anisophyllous~often
+sessile to stalked | pet=sessile stalked>petiole_absent petiole_present
+simple to pinnate | cmp=simple pinnate>simple compound ; div=pinnate>pinnately_compound~usually
+pedately or dichotomously divided | div=dichotomously_divided>dichotomously_lobed~usually#pedate
+rarely bipinnatifid | div=bipinnatifid~rarely
+## Aglaomorpha
+Usually large epiphytic&1 | sub=epiphytic lithophytic terrestrial>epiphyte lithophyte terrestrial ; gf=ferns>fern
+short- or long-creeping | cr=short long
+Fronds dimorphic or monomorphic | het=dimorphic monomorphic>anisophyllous isophyllous
+sessile with a dilated base or stalked | pet=sessile stalked>petiole_absent petiole_present
+pinnatifid or pinnate | div=pinnatifid pinnate>pinnatifid pinnately_compound
+with conspicuous nectaries&1 | nec=nectaries>extrafloral_nectaries_present
+simple hairs sometimes present | hr=hairs>hairy~sometimes
+entire | ma=entire@pinnae
+## Aglaomorpha acuminata
+Epiphyte | sub=epiphyte
+spirally or vertically climbing | hab=climbing#climb
+or lithophytic | sub=lithophytic>lithophyte
+long-creeping | cr=long
+stalked | pet=stalked>petiole_present
+stipe to 10–35 cm long | PL@stipe
+lamina fully pinnate | PIN
+(30–)45–90 | LLW@lamina
+glabrous to sparsely hairy | hr=glabrous hairy
+nectaries on small extensions | nec=nectaries>extrafloral_nectaries_present
+sterile pinnae ovate | sh=ovate@sterile pinnae
+7–30 × 3.5–10 cm | FLW@sterile pinnae
+apex acuminate to caudate | ap=acuminate@sterile pinnae#caudate
+to 10–35 × 0.4–0.7 cm | FLW@fertile pinnae
+## Aglaomorpha coronans
+Epiphyte | sub=epiphyte
+or lithophytic | sub=lithophytic>lithophyte
+short-creeping | cr=short
+Fronds monomorphic or | het=monomorphic>isophyllous#narrowed
+sessile | pet=sessile>petiole_absent
+upwards pinnatifid | div=pinnatifid
+70–170 × 20–45 cm | LLW@frond
+glabrous | hr=glabrous
+15–35 × 1.5–5 cm | FLW@pinnae
+margin entire | ma=entire@pinnae
+apex acute to acuminate | ap=acute acuminate@pinnae
+## Aglaomorpha drynarioides
+Large epiphyte | sub=epiphyte~usually
+sometimes lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~sometimes
+short-creeping | cr=short
+Fronds dimorphic | het=dimorphic>anisophyllous
+sessile | pet=sessile>petiole_absent
+upwards pinnatifid | div=pinnatifid
+50–175 × 15–45 cm | LLW@frond
+glabrous to sparsely set | hr=glabrous hairs>glabrous hairy
+nectaries on lamina | nec=nectaries>extrafloral_nectaries_present
+9–26 × 2–5.5 cm | FLW@sterile pinnae
+margin entire | ma=entire@sterile pinnae
+apex acute to acuminate | ap=acute acuminate@sterile pinnae
+to 10–45 × 0.3–0.5 cm | FLW@fertile pinnae
+[Ecology] tree canopies 5–30 m above ground level | HE{5–30 m}~usually
+## Aglaomorpha heraclea
+Massive epiphyte | sub=epiphyte~usually
+rarely lithophytic | sub=lithophytic>lithophyte~rarely
+short-creeping | cr=short
+Fronds monomorphic | het=monomorphic>isophyllous
+sessile | pet=sessile>petiole_absent
+upwards pinnatifid | div=pinnatifid
+(60–)100–200(–350) | LLW@frond
+glabrous or with very short hairs | hr=glabrous hairs>glabrous hairy
+15–65 × 3–14 cm | FLW@pinnae
+margin entire | ma=entire@pinnae
+apex acute to acuminate | ap=acute acuminate@pinnae
+[Ecology] grows to 25 m above ground level, rarely higher | HE{to 25 m}~usually#higher
+## Belvisia
+Epiphytes | sub=epiphytes>epiphyte~usually
+occasionally terrestrial | sub=terrestrial~occasionally
+Rhizomes short- to long-creeping | cr=short long
+more-or-less terete | ssh=terete
+Fronds monomorphic | het=monomorphic>isophyllous
+simple | cmp=simple
+entire | ma=entire
+sometimes winged | psh=winged>decurrent@stipe~sometimes
+lamina linear-lanceolate to linear | sh=linear-lanceolate linear>linear lanceolate
+base cuneate | ba=cuneate
+## Belvisia annamensis
+Rhizomes short-creeping | cr=short
+Fronds: stipes 1–4 cm long | PL@stipe
+1–2 mm thick | PW@stipe
+lamina linear-lanceolate | sh=linear-lanceolate>linear lanceolate
+15–30 × 2–5 cm | LLW@lamina#belv
+[Ecology] Epiphyte, forming a basket | sub=epiphyte
+## Belvisia mucronata
+Rhizomes short-creeping | cr=short
+Fronds: stipes to 6 cm long | PL@stipe
+1–2 mm thick | PW@stipe
+lamina linear to linear-lanceolate | sh=linear linear-lanceolate>linear lanceolate
+7–50 × 1–5 cm | LL{to 50 cm}@lamina#dura ; LW{1–5 cm}@lamina#belv
+## Belvisia mucronata var. mucronata
+Fronds: stipes to 6 cm long | PL@stipe
+1–2 mm thick | PW@stipe
+lamina 10–50 × 1–5 cm | LLW@lamina#belv
+[Ecology] Usually epiphytic in shade | sub=epiphytic>epiphyte~usually
+[Ecology] occasionally on mossy granite rocks | sub=on_rocks>lithophyte~occasionally
+## Belvisia spicata
+Rhizomes short-creeping | cr=short
+internodes not elongated and fronds tufted | arr=tufted>fasciculate
+Fronds: stipes 0.5–4 cm long | PL@stipe
+1–2 mm thick | PW@stipe
+lamina linear-lanceolate to linear | sh=linear-lanceolate linear>linear lanceolate
+8–30 × 0.3–2 cm | LLW@lamina#belv
+[Ecology] usually in shade and epiphytic on tree trunks | sub=epiphytic>epiphyte~usually
+[Ecology] sometimes terrestrial and on earth banks | sub=terrestrial~sometimes
+## Belvisia validinervis
+Rhizomes creeping | hab=creeping
+internodes 0.5–2 cm apart and fronds scattered | arr=scattered
+Fronds sessile or with stipes to 40 cm long | pet=sessile stipes>petiole_absent petiole_present#longissima
+1–2.5 mm thick | PW@stipe
+lamina linear | sh=linear
+5–220 × 3–4 cm | LL{5 cm}@lamina!min#longissima ; LW{3–4 cm}@lamina#belv
+glabrous or with few to many&2 | hr=glabrous#scales
+## Belvisia validinervis var. validinervis
+Fronds sessile or stipes to 15 cm long | pet=sessile stipes>petiole_absent petiole_present ; PL{to 15 cm}@stipe
+1–2.5 mm thick | PW@stipe
+lamina 5–60 × 3–4 cm | LLW@lamina#belv
+[Ecology] Epiphytic in montane forest | sub=epiphytic>epiphyte
+## Christiopteris
+Rhizomes long-creeping | cr=long
+Fronds strongly dimorphic | het=dimorphic>anisophyllous
+stalked | pet=stalked>petiole_present
+trilobed | div=trilobed>tripartite ; lob=trilobed>lobed
+entire | ma=entire@fertile lamina
+## Christiopteris tricuspis
+Fronds pendulous | pend=pendulous
+sterile fronds with stipes 47–63 cm | PL@sterile frond stipe
+lamina base truncate or shortly decurrent | ba=truncate@sterile lamina
+middle lobe to 75 × 6.6 cm | FLW@sterile lamina middle lobe
+apex acute to acuminate | ap=acute acuminate@sterile lamina middle lobe
+to 42 cm long | FL@sterile lamina lateral lobes
+fertile fronds with stipes to 78 cm | PL@fertile frond stipe
+lobes c. 1 cm wide | FW@fertile lamina lobes
+middle lobe to 67 cm or longer and to 1.5 cm wide | FW{to 1.5 cm}@fertile lamina middle lobe#longer
+lateral lobes to 55 cm long | FL@fertile lamina lateral lobes
+[Ecology] Epiphyte in montane forest | sub=epiphyte
+[Ecology] The fronds have a bluish green sheen | col=bluish_green>blue_green#sheen
+## Drynaria
+Usually epiphytic | sub=epiphytic>epiphyte~usually
+sometimes lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~sometimes
+short- or long-creeping | cr=short long
+Fronds usually dimorphic | het=dimorphic>anisophyllous~usually
+sometimes monomorphic | het=monomorphic>isophyllous~sometimes
+base (nest) sterile fronds sessile | pet=sessile>petiole_absent@nest frond
+rounded to ovate-elliptic | sh=rounded ovate-elliptic>orbicular ovate elliptical@nest frond
+entire to lobed to two thirds | lob=entire lobed>unlobed lobed@nest frond
+coriaceous | con=coriaceous@nest frond
+pinnatifid or sometimes pinnate | div=pinnatifid~usually@foliage frond ; div=pinnate>pinnately_compound~sometimes@foliage frond
+nectaries conspicuous situated | nec=nectaries>extrafloral_nectaries_present
+hairs sometimes present | hr=hairs>hairy~sometimes
+## Drynaria bonii
+Large epiphyte | sub=epiphyte~usually
+climbing spirally | hab=climbing#climb
+sometimes lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~sometimes
+Rhizomes terete to dorsiventrally flattened | ssh=terete flattened
+short-creeping | cr=short
+Fronds dimorphic | het=dimorphic>anisophyllous
+glabrous | hr=glabrous
+nest fronds sessile | pet=sessile>petiole_absent@nest frond
+4–8 × 3.5–7 cm | LLW@nest frond
+foliage fronds stalked | pet=stalked>petiole_present@foliage frond
+stipes to 15 cm long | PL@foliage frond stipe
+conspicuously winged with a sinuate wing | psh=winged>decurrent@foliage frond stipe
+lamina pinnatifid | div=pinnatifid@foliage frond
+17–25 × 12–17 cm | LLW@foliage frond lamina
+7–10 × 1–2.5 cm | FLW@foliage frond pinnae
+margin entire | ma=entire@foliage frond pinnae
+apex obtuse&1 | ap=obtuse acute acuminate@foliage frond pinnae
+[Ecology] on stunted trees, to 10 m above ground level | HE{to 10 m}
+## Drynaria quercifolia
+Large epiphyte | sub=epiphyte~usually
+spirally climbing | hab=climbing#climb
+occasionally lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~occasionally
+short-creeping | cr=short
+Fronds dimorphic | het=dimorphic>anisophyllous
+sessile | pet=sessile>petiole_absent@nest frond
+shallowly lobed | lob=shallowly_lobed>lobed_shallow@nest frond
+(10–)15–50 | LLW@nest frond
+margin entire | ma=entire@nest frond
+stalked | pet=stalked>petiole_present@foliage frond
+stipes to 15–30(–35) cm long | PL@foliage frond stipe
+lamina pinnatifid | div=pinnatifid@foliage frond
+40–100(–150) × 15–50 cm | LLW@foliage frond lamina
+1–25(–30) × 2–4.5 cm | FW{2–4.5 cm}@foliage frond pinnae#querc
+margin entire | ma=entire@foliage frond pinnae
+apex acute | ap=acute@foliage frond pinnae
+[Ecology] In times of drought, the lamina of the fertile frond splits and falls off | phen=falls_in_drought>semi_deciduous#drought
+## Drynaria rigidula
+Large epiphyte | sub=epiphyte~usually
+occasionally terrestrial | sub=terrestrial~occasionally
+short-creeping | cr=short
+Fronds dimorphic | het=dimorphic>anisophyllous
+lobed to four fifths | lob=lobed_to_four_fifths>lobed_deep@nest frond
+10–30 × 5–15 cm | LLW@nest frond
+margin irregularly and finely denticulate | ma=denticulate>toothed_dentate@nest frond
+foliage fronds stalked | pet=stalked>petiole_present@foliage frond
+stipes to 40 cm long | PL@foliage frond stipe
+not winged | psh=not_winged>not_decurrent@foliage frond stipe
+with two rows of nectaries | nec=nectaries>extrafloral_nectaries_present
+lamina pinnate | div=pinnate>pinnately_compound@foliage frond ; cmp=pinnate>compound@foliage frond
+25–100(–200) × 12–50 cm | LLW@foliage frond lamina
+8–25(–30) × 0.5–3 cm | FLW@foliage frond pinnae
+base narrowly cuneate | ba=cuneate@foliage frond pinnae
+margin crenate to serrate | ma=crenate serrate>toothed_crenate toothed_serrate@foliage frond pinnae
+apex obtuse to acuminate | ap=obtuse acuminate@foliage frond pinnae
+[Ecology] sometimes on exposed rocks | sub=on_rocks>lithophyte~sometimes
+## Drynaria sparsisora
+Large epiphyte | sub=epiphyte~usually
+spirally climbing | hab=climbing#climb
+sometimes terrestrial | sub=terrestrial~sometimes
+short-creeping | cr=short
+Fronds dimorphic | het=dimorphic>anisophyllous
+nest fronds sessile | pet=sessile>petiole_absent@nest frond
+lobed to a third | lob=lobed_to_a_third>lobed_shallow@nest frond
+(10–)15–35 | LLW@nest frond
+margin entire | ma=entire@nest frond
+apex rounded | ap=rounded@nest frond
+foliage fronds stalked | pet=stalked>petiole_present@foliage frond
+stipes (5–)10–18 cm long | PL@foliage frond stipe
+conspicuously winged | psh=winged>decurrent@foliage frond stipe
+lamina pinnatifid | div=pinnatifid@foliage frond
+30–80 × 15–30 cm | LLW@foliage frond lamina
+to 10–20 × 1.5–3.5 cm | FLW@foliage frond pinnae
+margin entire | ma=entire@foliage frond pinnae
+apex acute to caudate | ap=acute@foliage frond pinnae#caudate
+[Ecology] sometimes terrestrial or lithophytic | sub=lithophytic>lithophyte~sometimes
+## Goniophlebium
+Moderate-sized to large epiphytes or sometimes lithophytic | sub=epiphytes>epiphyte~usually ; sub=lithophytic>lithophyte~sometimes
+occasionally terrestrial | sub=terrestrial~occasionally
+Rhizomes long-creeping | cr=long
+Fronds monomorphic | het=monomorphic>isophyllous
+stalked | pet=stalked>petiole_present
+pinnate to pinnatifid | div=pinnate pinnatifid>pinnately_compound pinnatifid
+glabrous | hr=glabrous
+margin crenate to serrate | ma=crenate serrate>toothed_crenate toothed_serrate
+## Goniophlebium korthalsii
+Epiphyte | sub=epiphyte
+Rhizomes dorsiventrally flattened | ssh=flattened
+Fronds fully pinnate | PIN
+stipe 3–4 mm thick | PW@stipe
+lamina 26–50 × 26–35 cm | LLW@lamina
+12.5–17.5 × 2.4–3.5 cm | FLW@pinnae
+base cuneate to attenuate | ba=cuneate attenuate@pinnae
+margin crenate to serrate | ma=crenate serrate>toothed_crenate toothed_serrate@pinnae
+apex acuminate | ap=acuminate@pinnae
+## Goniophlebium percussum
+Pendent epiphyte or lithophytic | sub=epiphyte lithophytic>epiphyte lithophyte ; hab=pendent>pendulous#pend
+Rhizomes terete | ssh=terete
+Fronds pinnate | PIN
+stipe 3.5–5.0 mm thick | PW@stipe
+lamina 38–99(–200) | LLW@lamina
+12.5–20.5 × 2.0–4.0 cm | FLW@pinnae
+base shortly attenuate | ba=attenuate@pinnae
+margin entire to crenate | ma=entire crenate>entire toothed_crenate@pinnae
+apex acuminate | ap=acuminate@pinnae
+[Ecology] sometimes terrestrial on loose wet soil | sub=terrestrial~sometimes
+## Goniophlebium persicifolium
+Pendent epiphyte | sub=epiphyte ; hab=pendent>pendulous#pend
+Rhizomes terete | ssh=terete
+Fronds pinnate | PIN
+stipe 3–4.5 mm thick | PW@stipe
+lamina 35–60(–150) | LLW@lamina
+20–22 × 2–2.5 cm | FLW@pinnae
+base attenuate | ba=attenuate@pinnae
+margin entire to crenate | ma=entire crenate>entire toothed_crenate@pinnae
+apex acuminate | ap=acuminate@pinnae
+[Ecology] rarely terrestrial or lithophytic on mossy granite rocks | sub=terrestrial lithophytic>terrestrial lithophyte~rarely
+## Goniophlebium prainii
+Epiphyte | sub=epiphyte
+Rhizomes terete | ssh=terete
+Fronds pinnatifid | div=pinnatifid
+stipe 3–4 mm thick | PW@stipe
+lamina 20–45 × 18–28 cm | LLW@lamina
+segments 10–15 × 1.3–1.5 cm | FLW@segments
+margin entire to crenate | ma=entire crenate>entire toothed_crenate@segments
+apex acuminate | ap=acuminate@segments
+[Ecology] near ground level or terrestrial | sub=terrestrial
+## Goniophlebium subauriculatum
+Terrestrial&1 | sub=terrestrial lithophytic epiphytic>terrestrial lithophyte epiphyte ; gf=fern
+Rhizomes terete | ssh=terete
+Fronds pinnate | PIN
+stipe 1.8–3.3 mm thick | PW@stipe
+lamina 20–95(–250) | LLW@lamina
+8–12 × 0.9–1.8 cm | FLW@pinnae
+base cordate or auricled | ba=cordate auricled>cordate auriculate~usually@pinnae
+rarely truncate | ba=truncate~rarely@pinnae
+margin crenate to sometimes coarsely serrate | ma=crenate>toothed_crenate~usually@pinnae ; ma=serrate>toothed_serrate~sometimes@pinnae
+apex narrowly acute | ap=acute@pinnae
+indumentum of acicular glandular | hr=glandular_hairs>glandular_pubescent
+## Lecanopteris
+Epiphytic | sub=epiphytic>epiphyte~usually
+very rarely lithophytic | sub=lithophytic>lithophyte~very rarely
+Rhizomes creeping | hab=creeping
+with two rows of fronds | arr=two_rows>distichous
+sessile or stalked | pet=sessile stalked>petiole_absent petiole_present
+lamina simple to deeply pinnatifid | cmp=simple ; div=pinnatifid
+chartaceous to coriaceous | con=chartaceous coriaceous
+[Ecology] dispersed together with the spores by the ants | disp=ants#holttum ; synd=dispersed_by_ants>myrmecochory#holttum
+## Lecanopteris crustacea
+Rhizomes much branched | rf=branched
+Fronds dimorphic | het=dimorphic>anisophyllous
+stalked | pet=stalked>petiole_present
+lamina deeply pinnatifid | div=pinnatifid
+coriaceous | con=coriaceous
+fertile fronds with stipes 10–28 cm long | PL@fertile frond stipe
+2–5 mm thick | PW@fertile frond stipe
+lamina 30–60 × 10–20 cm | LLW@fertile lamina
+pinnae to 4 mm wide | FW@fertile pinnae
+linear | sh=linear@fertile pinnae
+sterile fronds with stipes 4–18 cm long | PL@sterile frond stipe
+lamina 12–22 × 8–12 cm | LLW@sterile lamina
+pinnae obovate | sh=obovate@sterile pinnae
+1–2 cm wide | FW@sterile pinnae
+apex rounded | ap=rounded@sterile pinnae
+## Lecanopteris pumila
+Rhizomes much branched | rf=branched
+with scales and hairs | sth=hairs>hairy
+Fronds monomorphic | het=monomorphic>isophyllous
+stipes 7–10 cm long | PL@stipe
+2–5 mm thick | PW@stipe
+lamina deeply pinnatifid | div=pinnatifid
+20–40 × 4–6 cm | LLW@lamina
+decurrent on the stipe | psh=decurrent@stipe
+bright green or green-yellow | col=green green-yellow>green green_yellow
+chartaceous | con=chartaceous
+pinnae obovate | sh=obovate@pinnae
+0.7–1 cm wide | FW@pinnae
+apex rounded to acute | ap=rounded acute@pinnae
+[Ecology] Common epiphyte on tree canopy branches | sub=epiphyte
+## Lecanopteris sinuosa
+Rhizomes creeping | hab=creeping
+little to much branched | rf=branched
+Fronds mono- to di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+stipes 3–8 cm long | PL@stipe
+lamina simple to sinuate | cmp=simple
+fertile fronds 15–38 × 1–2 cm | LLW@fertile lamina
+decurrent on the stipe | psh=decurrent@fertile frond stipe
+mid to pale bright green | col=mid_green pale_green>green pale_green@fertile lamina
+coriaceous | con=coriaceous@fertile lamina
+apex rounded | ap=rounded@fertile lamina
+to 3.5 cm wide | LW@sterile lamina
+[Ecology] on seashore trees | sub=on_trees>epiphyte
+## Lemmaphyllum
+Small epiphytes | sub=epiphytes>epiphyte
+Rhizomes long-creeping | cr=long
+filiform | rf=filiform>slender
+Fronds simple | cmp=simple
+mono- or di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+margin entire | ma=entire
+stalked | pet=stalked>petiole_present
+lamina more-or-less succulent | con=succulent>fleshy
+glabrous or with sparse&1 | hr=glabrous#scales
+## Lemmaphyllum accedens
+Rhizomes very slender | rf=slender
+long-creeping | cr=long
+Fronds less than 20 cm long | LL{to 20 cm}@frond#less
+sterile fronds: stipe absent or to 7 mm long | pet=absent stipe>petiole_absent petiole_present@sterile frond ; PL{to 7 mm}@sterile frond stipe
+lamina 2–5(–10) | LLW@sterile lamina
+orbicular to ovate | sh=orbicular ovate~usually@sterile lamina
+rarely obovate | sh=obovate~rarely@sterile lamina
+margin entire | ma=entire@sterile lamina
+apex rounded to acute | ap=rounded acute@sterile lamina
+fertile fronds to 17.5 × 1.8 cm | LLW@fertile frond
+ovate to elliptic | sh=ovate elliptic>ovate elliptical@fertile frond
+[Ecology] An epiphyte c. 2 m above the ground | sub=epiphyte~usually ; HE{c. 2 m}
+[Ecology] sometimes lithophytic on granite rocks | sub=lithophytic>lithophyte~sometimes
+## Lepisorus
+Medium-sized epiphyte | sub=epiphyte~usually
+sometimes terrestrial | sub=terrestrial~sometimes
+Rhizomes short- to long-creeping | cr=short long
+more-or-less terete | ssh=terete
+Fronds simple | cmp=simple
+entire | ma=entire
+stalked | pet=stalked>petiole_present
+lamina narrowly ovate to linear | sh=narrowly_ovate linear
+base narrowly cuneate to truncate | ba=cuneate truncate
+apex rounded&1 | ap=rounded acute acuminate
+thinly coriaceous or chartaceous | con=coriaceous chartaceous
+glabrous or thinly covered | hr=glabrous#scales
+## Lepisorus longifolius
+ascending to short-creeping | cr=short
+stipes 1–8 cm long | PL@stipe
+lamina to 30–70 × 1–4.5 cm | LLW@lamina
+chartaceous | con=chartaceous
+glabrous | hr=glabrous
+strap-shaped or widest | sh=strap-shaped
+apex rounded to acute | ap=rounded acute
+margin often incurved | mp=incurved>involute~often
+[Ecology] Quite common as a low epiphyte on trees | sub=epiphyte~usually
+[Ecology] rarely lithophytic | sub=lithophytic>lithophyte~rarely
+## Leptochilus
+Epiphytes | sub=epiphytes>epiphyte
+creeping | hab=creeping
+Fronds mono-to strongly di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+stalked | pet=stalked>petiole_present
+simple or pinnatifid | cmp=simple ; div=pinnatifid
+thin-herbaceous to subcoriaceous | con=subcoriaceous>coriaceous#herb
+## Leptochilus axillaris
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+long-creeping | cr=long
+to 10 m long | SL@rhizome
+hairs in a ventral band on the rhizome | sth=hairs>hairy
+Fronds strongly dimorphic | het=dimorphic>anisophyllous
+stalked | pet=stalked>petiole_present
+lamina simple | cmp=simple
+fertile fronds: stipes 2–7 cm long | PL@fertile frond stipe
+lamina linear | sh=linear@fertile lamina
+15–30 × 0.1–0.5 cm | LLW@fertile lamina
+sterile fronds: stipes 2–9 cm long | PL@sterile frond stipe
+0.9–1.5 mm thick | PW@sterile frond stipe
+narrowly winged for a considerable length | psh=winged>decurrent@sterile frond stipe
+lamina narrowly ovate to elliptic | sh=narrowly_ovate elliptic>narrowly_ovate elliptical@sterile lamina
+9–36 × 1.1–6.5 cm | LLW@sterile lamina
+base cuneate to narrowly attenuate | ba=cuneate attenuate~usually@sterile lamina
+sometimes cordate and auriculate | ba=cordate auriculate~sometimes@sterile lamina
+margin entire | ma=entire@sterile lamina
+## Leptochilus decurrens
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+short- to medium-creeping | cr=short
+Fronds strongly dimorphic | het=dimorphic>anisophyllous
+stalked | pet=stalked>petiole_present
+lamina simple | cmp=simple
+stipes 14–50 cm long | PL@fertile frond stipe
+lamina linear | sh=linear@fertile lamina
+0.1–1 cm wide | LW@fertile lamina
+stipes absent or to 18 cm long | pet=absent stipes>petiole_absent petiole_present@sterile frond ; PL{to 18 cm}@sterile frond stipe
+1.2–1.7 mm thick | PW@sterile frond stipe
+lamina ovate to narrowly ovate-obovate | sh=ovate narrowly_ovate-obovate>ovate narrowly_ovate narrowly_obovate@sterile lamina
+10–50 × 2.5–11 cm | LLW@sterile lamina
+base narrowly attenuate | ba=attenuate@sterile lamina
+broadly long-decurrent | psh=decurrent@sterile frond stipe
+[Ecology] Terrestrial, low climbing or lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte ; hab=climbing#climb
+## Leptochilus macrophyllus
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+short-creeping | cr=short
+Fronds simple | cmp=simple
+mono- to strongly di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+sessile to stalked | pet=sessile stalked>petiole_absent petiole_present
+thin-herbaceous to subcoriaceous | con=subcoriaceous>coriaceous#herb
+sterile fronds sessile or stipe to 20 cm long | pet=sessile stipe>petiole_absent petiole_present@sterile frond ; PL{to 20 cm}@sterile frond stipe
+0.8–5 mm thick | PW@sterile frond stipe
+lamina narrowly elliptic to obovate to narrowly ovate | sh=narrowly_elliptic obovate narrowly_ovate>narrowly_elliptical obovate narrowly_ovate@sterile lamina
+14–60 × 4–13 cm | LLW@sterile lamina
+base truncate/cuneate-attenuate | ba=truncate cuneate-attenuate attenuate>truncate cuneate attenuate@sterile lamina
+narrowly decurrent | psh=decurrent@sterile frond stipe
+margin entire or undulate | ma=entire@sterile lamina ; mp=undulate@sterile lamina
+apex acute to acuminate | ap=acute acuminate@sterile lamina
+fertile fronds sessile or stipes to 46 cm long | pet=sessile stipes>petiole_absent petiole_present@fertile frond ; PL{to 46 cm}@fertile frond stipe
+## Leptochilus macrophyllus var. macrophyllus
+Fronds mono- to di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+thinly herbaceous to coriaceous | con=coriaceous#herb
+sterile fronds sessile or stipe to 20 cm long | pet=sessile stipe>petiole_absent petiole_present@sterile frond ; PL{to 20 cm}@sterile frond stipe
+0.8–5 mm thick | PW@sterile frond stipe
+lamina narrowly elliptic to obovate | sh=narrowly_elliptic obovate>narrowly_elliptical obovate@sterile lamina
+14–60 × 4–13 cm | LLW@sterile lamina
+base truncate/cuneate-angustate | ba=truncate cuneate@sterile lamina#angustate
+narrowly decurrent | psh=decurrent@sterile frond stipe
+sessile or stipes to 46 cm long | pet=sessile stipes>petiole_absent petiole_present@fertile frond ; PL{to 46 cm}@fertile frond stipe
+[Ecology] low epiphyte in lowland forest | sub=epiphyte
+[Ecology] terrestrial in flood-prone areas | sub=terrestrial
+## Leptochilus macrophyllus var. pedunculatus
+Fronds strongly dimorphic | het=dimorphic>anisophyllous
+sterile fronds sessile or stipes to 12 cm long | pet=sessile stipes>petiole_absent petiole_present@sterile frond ; PL{to 12 cm}@sterile frond stipe
+1.6–2 mm thick | PW@sterile frond stipe
+lamina elliptic to narrowly ovate | sh=elliptic narrowly_ovate>elliptical narrowly_ovate@sterile lamina
+14–34 × 5–7 cm | LLW@sterile lamina
+base cuneate-attenuate to narrowly attenuate | ba=cuneate-attenuate attenuate>cuneate attenuate@sterile lamina
+decurrent | psh=decurrent@sterile frond stipe
+stipe 17–35 cm long | PL@fertile frond stipe
+lamina ovate to elliptic | sh=ovate elliptic>ovate elliptical@fertile lamina
+[Ecology] Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+## Microsorum
+Rhizomes creeping | hab=creeping
+Fronds mono- to dimorphic | het=monomorphic dimorphic>isophyllous anisophyllous
+without hairs | hr=without_hairs>glabrous
+simple or pinnatifid | cmp=simple ; div=pinnatifid
+## Microsorum congregatifolium
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+short-creeping | cr=short
+sessile or stipe to 2 cm long | pet=sessile stipe>petiole_absent petiole_present ; PL{to 2 cm}@stipe
+3.5–7 mm thick | PW@stipe
+lamina simple | cmp=simple
+narrowly elliptic to linear | sh=narrowly_elliptic linear>narrowly_elliptical linear
+65–85 × 4–7.5 cm | LLW@lamina
+base truncate to cuneate | ba=truncate cuneate
+gradually decurrent to two ridges at the base of the stipe | psh=decurrent@stipe
+margin entire | ma=entire
+apex acute to acuminate | ap=acute acuminate
+## Microsorum fortunei
+Rhizomes terete | ssh=terete
+stalked | pet=stalked>petiole_present
+stipes 0.5–22 cm long | PL@stipe
+1.5–3.8 mm diameter | PW@stipe
+lamina simple | cmp=simple
+narrowly elliptic to linear | sh=narrowly_elliptic linear>narrowly_elliptical linear
+24–90 × 2–6 cm | LLW@lamina
+base narrowly attenuate | ba=attenuate
+decurrent into a long wing | psh=decurrent@stipe
+margin undulate | mp=undulate
+apex acute or acuminate | ap=acute acuminate
+## Microsorum heterocarpum
+Rhizomes terete or dorsi-ventrally flattened | ssh=terete flattened
+short-creeping | cr=short
+stalked | pet=stalked>petiole_present
+sterile fronds with stipe 1.5–25 cm long | PL@sterile frond stipe
+2–4 mm thick | PW@sterile frond stipe
+lamina simple | cmp=simple
+narrowly ovate to obovate or linear | sh=narrowly_ovate obovate linear@sterile lamina
+20–70 × 3.5–15 cm | LLW@sterile lamina
+base narrowly attenuate | ba=attenuate@sterile lamina
+decurrent into a long wing | psh=decurrent@sterile frond stipe
+margin entire or sinuate | ma=entire@sterile lamina#sinuate
+apex acuminate | ap=acuminate@sterile lamina
+fertile fronds with stipe 0.5–45 cm long | PL@fertile frond stipe
+lamina 20–50 cm long | LL@fertile lamina
+[Ecology] Lithophytic in wet and shady places | sub=lithophytic>lithophyte~usually
+[Ecology] sometimes epiphytic or terrestrial | sub=epiphytic terrestrial>epiphyte terrestrial~sometimes
+## Microsorum insigne
+Rhizomes dorsi-ventrally flattened to terete | ssh=flattened terete
+short-creeping | cr=short
+sessile to stalked | pet=sessile stalked>petiole_absent petiole_present
+simple or pinnatifid | cmp=simple ; div=pinnatifid
+simple fronds with stipe to 10 cm long | PL@simple frond stipe
+0.5–1.5 mm thick | PW@simple frond stipe
+lamina narrowly ovate to obovate | sh=narrowly_ovate obovate@simple frond lamina
+2.5–65 × 0.5–6.5 cm | LLW@simple frond lamina
+base narrowly attenuate | ba=attenuate@simple frond lamina
+decurrent to a narrow or sometimes wide wing over most of the stipe length | psh=decurrent@simple frond stipe
+margin entire (rarely sinuate) | ma=entire@simple frond lamina#sinuate
+apex acute to acuminate | ap=acute acuminate@simple frond lamina
+dissected fronds with stipe to 85 cm long | PL@pinnatifid frond stipe
+1.4–6.2 mm thick | PW@pinnatifid frond stipe
+lamina 8–110 cm long | LL@pinnatifid frond lamina#taper
+3–55 cm wide | LW@pinnatifid frond lamina
+lobes 1–12(–14) at each side | FN@lobes
+2–27 × 0.3–5.5 cm | FLW@lobes
+[Ecology] either lithophytic on rocks in small streams | sub=lithophytic>lithophyte~usually
+[Ecology] sometimes epiphytic on small trees | sub=epiphytic>epiphyte~sometimes
+## Microsorum lucidum
+Rhizomes terete | ssh=terete
+long-creeping | cr=long
+stalked | pet=stalked>petiole_present
+stipe 20–50 cm long | PL@stipe
+2.6–6 mm thick | PW@stipe
+lamina pinnate | PIN
+30–60 × 20–50 cm | LLW@lamina
+lobes 7–20 at each side | FN@lobes
+13–28 × 1.5–3.7 cm | FLW@longest lobes
+apex acute to caudate | ap=acute@lobes#caudate
+margin entire | ma=entire@lobes
+## Microsorum membranifolium
+Rhizomes more-or-less terete | ssh=terete
+short- to long-creeping | cr=short long
+stalked | pet=stalked>petiole_present
+membranaceous | con=membranaceous>membranous
+stipes 19–100 cm long | PL@stipe
+2.8–10 mm thick | PW@stipe
+lamina pinnatifid (rarely simple) | div=pinnatifid~usually#raresimple
+27–175 × 36–90 cm | LLW@lamina
+elliptic to ovate | sh=elliptic ovate>elliptical ovate
+base cuneate to narrowly attenuate | ba=cuneate attenuate
+decurrent to a long wing | psh=decurrent@stipe
+lobes 2–20 at each side | FN@lobes
+15–50 × 2.3–7 cm | FLW@lobes
+apex long acuminate | ap=acuminate@lobes
+12–48 × 2.5–6.5 cm | FLW@apical lobe
+margin undulate&1 | mp=undulate wavy>undulate@lobes
+[Ecology] either terrestrial, lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte
+[Ecology] as a (low) epiphyte on tree trunks | sub=epiphyte
+## Microsorum normale
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+long-creeping | cr=long
+stalked | pet=stalked>petiole_present
+thin-herbaceous or membranaceous | con=membranaceous>membranous#herb
+stipe 1.5–7 cm long | PL@stipe
+1–1.5 mm thick | PW@stipe
+lamina simple | cmp=simple
+linear | sh=linear
+25–60 × 1.8–5 cm | LLW@lamina
+base narrowly attenuate | ba=attenuate
+decurrent to a long wing | psh=decurrent@stipe
+margin often undulate | mp=undulate~often
+apex acute or acuminate | ap=acute acuminate
+[Ecology] Climbing on a tree on the edge of a forest clearing (Holttum, 1968) | hab=climbing#holttumclimb
+## Microsorum pteropus
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+short-creeping | cr=short
+simple or pinnatifid | cmp=simple ; div=pinnatifid
+sessile to stalked | pet=sessile stalked>petiole_absent petiole_present
+thin-herbaceous to membranaceous | con=membranaceous>membranous#herb
+lower surface often densely covered with clavate hairs | hr=hairs>hairy~often#lower
+simple fronds sessile or with stipe to 12 cm long | pet=sessile stipe>petiole_absent petiole_present@simple frond ; PL{to 12 cm}@simple frond stipe
+1–2 mm thick | PW@simple frond stipe
+lamina narrowly elliptic | sh=narrowly_elliptic>narrowly_elliptical@simple frond lamina
+3.5–30 × 0.2–5.5 cm | LLW@simple frond lamina
+base narrowly attenuate | ba=attenuate@simple frond lamina
+decurrent to a long wing | psh=decurrent@simple frond stipe
+margin entire | ma=entire@simple frond lamina
+apex acute to acuminate | ap=acute acuminate@simple frond lamina
+dissected fronds with stipe 1–28 cm long | PL@pinnatifid frond stipe
+lamina 15–45 × 5–25 cm | LLW@pinnatifid frond lamina
+lobes 1 | FN{1 mm}@lobes~usually
+rarely 2 | FN{2 mm}@lobes~rarely
+4.5–17 × 0.3–5 cm | FLW@lobes#basal
+[Ecology] Rheophytic along or in forest streams, often submerged under water in times of flood | sub=rheophytic>semiaquatic#rheo
+## Microsorum punctatum
+Rhizomes terete | ssh=terete
+short-creeping | cr=short
+sessile or stalked | pet=sessile stalked>petiole_absent petiole_present
+herbaceous to subcoriaceous | con=subcoriaceous>coriaceous#herb
+sessile or stipe to 12 cm long | PL{to 12 cm}@stipe
+3–8 mm thick | PW@stipe
+lamina simple | cmp=simple
+narrowly ovate&1 | sh=narrowly_ovate elliptic obovate linear>narrowly_ovate elliptical obovate linear
+10–175 × 1.5–15 cm | LLW@lamina
+base cordate and auriculate to narrowly attenuate | ba=cordate auriculate attenuate
+decurrent to a long wing forming two ridges at the base of the stipe | psh=decurrent@stipe
+margin entire or undulate | ma=entire ; mp=undulate
+occasionally irregularly lobed | lob=lobed~occasionally
+apex rounded&1 | ap=rounded acute acuminate
+[Ecology] Quite common as an epiphyte in the lowlands | sub=epiphyte~usually
+[Ecology] occasionally lithophytic on limestone | sub=lithophytic>lithophyte~occasionally
+## Microsorum rubidum
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+medium- to long-creeping | cr=long
+stalked | pet=stalked>petiole_present
+stipes 15–120 cm long | PL@stipe
+3–12 mm thick | PW@stipe
+lamina pinnatifid | div=pinnatifid
+elliptic to narrowly elliptic | sh=elliptic narrowly_elliptic>elliptical narrowly_elliptical
+30–120 × 8–60 cm | LLW@lamina
+base narrowly attenuate | ba=attenuate
+decurrent to a long wing | psh=decurrent@stipe
+lobes 10–40 at each side | FN@lobes
+7–40 × 0.7–3.5 cm | FLW@lobes
+apex acute to acuminate or rounded | ap=acute acuminate rounded@lobes
+7–19 × 1.1–3.5 cm | FLW@apical lobe
+margin entire | ma=entire@lobes
+## Microsorum sarawakense
+Rhizomes terete | ssh=terete
+stalked | pet=stalked>petiole_present
+herbaceous or subcoriaceous | con=subcoriaceous>coriaceous#herb
+stipes 2.5–15 cm long | PL@stipe
+1 mm thick | PW@stipe
+lamina simple | cmp=simple
+elliptic | sh=elliptic>elliptical
+10–18 × 1.7–5 cm | LLW@lamina
+base cuneate-attenuate | ba=cuneate-attenuate>cuneate attenuate
+not decurrent | psh=not_decurrent@stipe
+margin entire | ma=entire
+apex acute to caudate | ap=acute#caudate
+[Ecology] terrestrial or low-to-high epiphyte on tree trunks | sub=terrestrial epiphyte
+## Microsorum scolopendria
+Rhizomes terete | ssh=terete
+simple or pinnatifid | cmp=simple ; div=pinnatifid
+stalked | pet=stalked>petiole_present
+simple fronds with stipes 2–30 cm long | PL@simple frond stipe
+0.8–2.3 mm thick | PW@simple frond stipe
+lamina elliptic to narrowly elliptic | sh=elliptic narrowly_elliptic>elliptical narrowly_elliptical@simple frond lamina
+8–45 × 2–8 cm | LLW@simple frond lamina
+base cuneate or cuneate-attenuate | ba=cuneate cuneate-attenuate>cuneate attenuate@simple frond lamina
+margin entire | ma=entire@simple frond lamina
+apex acute to acuminate | ap=acute acuminate@simple frond lamina
+pinnatifid fronds with stipes 4–55 cm long | PL@pinnatifid frond stipe
+0.8–7.2 mm thick | PW@pinnatifid frond stipe
+lamina ovate | sh=ovate@pinnatifid frond lamina
+14–41 × 9–30 cm | LLW@pinnatifid frond lamina
+lobes 1–9 at each side | FN@lobes
+5–20 × 0.7–4 cm | FLW@lobes
+3–20 × 0.8–5 cm | FLW@apical lobe
+[Ecology] One of the commonest lowland epiphytes on old trees | sub=epiphytes>epiphyte
+[Ecology] also on the ground in open and fully exposed places | sub=on_the_ground>terrestrial
+## Microsorum superficiale
+Rhizomes dorsi-ventrally flattened | ssh=flattened
+short- to long-creeping | cr=short long
+bearing scales and hairs | sth=hairs>hairy
+sessile to stipitate | pet=sessile stipitate>petiole_absent petiole_present
+herbaceous to subcoriaceous | con=subcoriaceous>coriaceous#herb
+sessile or stipe to 20 cm long | PL{to 20 cm}@stipe
+0.5–2 mm thick | PW@stipe
+lamina simple | cmp=simple
+narrowly elliptic&2 | sh=narrowly_elliptic ovate deltoid linear>narrowly_elliptical ovate deltate linear
+3–40(–60) × 0.5–6 cm | LLW@lamina
+base abruptly cuneate to narrowly attenuate | ba=cuneate attenuate
+decurrent to a long wing | psh=decurrent@stipe
+margin entire&1 | ma=entire#sinuate ; mp=undulate
+apex acute to acuminate | ap=acute acuminate
+[Ecology] usually as a low epiphyte on mossy tree trunks | sub=epiphyte~usually
+## Microsorum zippelii
+Rhizomes terete | ssh=terete
+long-creeping | cr=long
+Fronds pendulous | pend=pendulous
+stalked | pet=stalked>petiole_present
+stipes 0.8–8 cm long | PL@stipe
+0.8–3.2 mm thick | PW@stipe
+lamina simple | cmp=simple
+narrowly elliptic to obovate | sh=narrowly_elliptic obovate>narrowly_elliptical obovate
+6.5–65 × 1–8 cm | LLW@lamina
+base narrowly attenuate | ba=attenuate
+decurrent to a long wing | psh=decurrent@stipe
+margin entire | ma=entire
+apex acuminate | ap=acuminate
+[Ecology] Generally a (low) epiphyte or on rocks near streams | sub=epiphyte on_rocks>epiphyte lithophyte~generally
+## Platycerium
+Large epiphytes or occasionally lithophytic | sub=epiphytes>epiphyte~usually ; sub=lithophytic>lithophyte~occasionally
+with fronds clustered | arr=clustered
+Fronds dimorphic | het=dimorphic>anisophyllous
+simple to variously dichotomously forked | div=dichotomously_forked>dichotomously_lobed@foliage frond
+covered in stellate hairs | hr=stellate_hairs>hairy@foliage frond
+## Platycerium coronarium
+Large epiphyte | sub=epiphyte
+Fronds: nest fronds sessile | pet=sessile>petiole_absent@nest frond
+green | col=green@nest frond
+50–110 × 25–55 cm | LLW@nest frond
+2–5 times deeply unequally forked | div=forked>dichotomously_lobed@nest frond#fork
+50–125(–200) cm long or longer | LL{50 cm}@foliage frond!min#longer
+3–7 times forked with 4 main lobes | div=forked>dichotomously_lobed@foliage frond#fork
+[Ecology] usually there are three present | NL{3 mm}@foliage frond~usually#three
+## Platycerium holttumii
+Epiphyte solitary | sub=epiphyte
+Fronds: nest fronds sessile | pet=sessile>petiole_absent@nest frond
+green | col=green@nest frond
+90–115 × 90–135 cm | LLW@nest frond
+3–6 times equally forked | div=forked>dichotomously_lobed@nest frond#fork
+95–125 cm long | LL@foliage frond
+those of the central main lobe forked 3–5 times | div=forked>dichotomously_lobed@foliage frond#fork
+## Platycerium ridleyi
+Epiphyte not growing in clusters | sub=epiphyte
+Fronds: nest fronds conspicuously stalked | pet=stalked>petiole_present@nest frond
+green | col=green@nest frond
+20–50 × 20–40 cm | LLW@nest frond
+margin entire to sinuate | ma=entire@nest frond#sinuate
+25–50 cm long or longer | LL{25 cm}@foliage frond!min#longer
+forked 4–6 times | div=forked>dichotomously_lobed@foliage frond#fork
+[Ecology] A high epiphyte in primary forest, over 25 m above ground level | HE{25 m}!min#over
+## Pyrrosia
+Epiphytic&1 | sub=epiphytic lithophytic terrestrial>epiphyte lithophyte terrestrial ; gf=ferns>fern
+short- to long-creeping | cr=short long
+Fronds mono- to di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+simple | cmp=simple
+coriaceous | con=coriaceous
+often succulent | con=succulent>fleshy~often
+indumentum composed of stellate hairs | hr=stellate_hairs>hairy
+## Pyrrosia angustata
+long-creeping | cr=long
+Fronds dimorphic | het=dimorphic>anisophyllous
+stalked | pet=stalked>petiole_present
+fertile fronds with stipes 0.5–15(–25) cm long | PL@fertile frond stipe
+lamina fleshy to thickly coriaceous | con=fleshy coriaceous@fertile lamina
+8–44 × 1–3.5 cm | LLW@fertile lamina
+apex acute to acuminate | ap=acute acuminate@fertile lamina
+sterile fronds with stipes 2–9 cm | PL@sterile frond stipe
+lamina 5–22 × 1.5–4.5 cm | LLW@sterile lamina
+[Ecology] on tree trunks and on canopy branches | sub=on_trees>epiphyte~usually
+[Ecology] sometimes lithophytic on granite or quartzite, or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~sometimes
+## Pyrrosia lanceolata
+long-creeping | cr=long
+Fronds dimorphic | het=dimorphic>anisophyllous
+fleshy | con=fleshy
+indistinctly to distinctly stalked | pet=stalked>petiole_present
+fertile fronds with stipes to 5(–9) cm | PL@fertile frond stipe
+lamina 3.5–31 × 0.3–3.5 cm | LLW@fertile lamina
+apex obtuse to acute | ap=obtuse acute@fertile lamina
+sterile fronds with stipes to 3(–5) mm | PL@sterile frond stipe
+lamina 2–14 × 0.3–3.5 cm | LLW@sterile lamina
+apex rounded&1 | ap=rounded obtuse acute@sterile lamina
+stellate hairs monomorphic | hr=stellate_hairs>hairy
+[Ecology] epiphytic on tree trunks and canopy branches | sub=epiphytic>epiphyte~usually
+[Ecology] also lithophytic on granite by rivers and coasts | sub=lithophytic>lithophyte~usually
+[Ecology] rarely on quartzite or terrestrial in peat swamp forest | sub=terrestrial~rarely
+[Note] narrower (to 1.5 cm wide) with a rounded apex | LW{to 1.5 cm}@sterile lamina%adnascens ; ap=rounded@sterile lamina%adnascens
+[Note] wider (2–3.5 cm wide) with an acute apex | LW{2–3.5 cm}@sterile lamina%varia ; ap=acute@sterile lamina%varia
+## Pyrrosia longifolia
+long-creeping | cr=long
+Fronds monomorphic | het=monomorphic>isophyllous
+characteristically hanging down | pend=hanging_down>pendulous
+indistinctly to distinctly stalked | pet=stalked>petiole_present
+stipes to 0.5–10(–22) cm | PL@stipe
+lamina 7–50 × 0.7–2(–2.5) cm or longer | LL{7 cm}@lamina!min#longer ; LW{0.7–2(–2.5) cm}@lamina
+strap-shaped | sh=strap-shaped
+stiff and fleshy | con=stiff fleshy>rigid fleshy
+apex rounded to acute | ap=rounded acute
+stellate hairs monomorphic | hr=stellate_hairs>hairy
+[Ecology] epiphytes on old trees in open places as well as lithophytic | sub=epiphytes lithophytic>epiphyte lithophyte~usually
+[Ecology] rarely lithophytic or terrestrial | sub=terrestrial~rarely#longlitho
+[Note] very stiff-leathery fronds | con=stiff-leathery>rigid coriaceous
+## Pyrrosia nummulariifolia
+long-creeping | cr=long
+Fronds dimorphic | het=dimorphic>anisophyllous
+fleshy | con=fleshy
+with stipes to 2.5 cm | PL@fertile frond stipe
+lamina 1.5–12.5 × 0.3–1.1 cm | LLW@fertile lamina
+apex rounded | ap=rounded@fertile lamina
+sterile fronds in 2 rows | arr=in_2_rows>distichous@sterile frond
+sessile or with stipes to 2.5 cm | pet=sessile stipes>petiole_absent petiole_present@sterile frond ; PL{to 2.5 cm}@sterile frond stipe
+lamina nearly circular to broadly ovate | sh=circular broadly_ovate>orbicular widely_ovate@sterile lamina
+0.8–5 × 0.6–2(–3) cm | LLW@sterile lamina
+stellate hairs dimorphic | hr=stellate_hairs>hairy
+[Ecology] Epiphytic in limestone forest (not on rocks) | sub=epiphytic>epiphyte
+## Pyrrosia penangiana
+Fronds monomorphic | het=monomorphic>isophyllous
+fleshy | con=fleshy
+sessile | pet=sessile>petiole_absent
+lamina 11–72 × 3–8 cm | LLW@lamina
+apex acute to acuminate | ap=acute acuminate
+stellate hairs monomorphic&2 | hr=stellate_hairs>hairy#fugacious
+[Ecology] Lithophyte in shady crevices | sub=lithophyte~usually
+[Ecology] sometimes also as an epiphyte | sub=epiphyte~sometimes
+## Pyrrosia piloselloides
+long-creeping | cr=long
+Fronds strongly dimorphic | het=dimorphic>anisophyllous
+thick and fleshy | con=fleshy
+short-stalked | pet=short-stalked>petiole_present
+fertile fronds with stipes to 0.5(–1) mm long | PL@fertile frond stipe
+lamina (2.5–)4–16(–25) | LLW@fertile lamina
+linear | sh=linear@fertile lamina
+sterile fronds with lamina 1–7 × 1–2 cm | LLW@sterile lamina
+stellate hairs monomorphic | hr=stellate_hairs>hairy
+[Ecology] One of the commonest epiphytes on old trees | sub=epiphytes>epiphyte~usually
+[Ecology] occasionally lithophytic | sub=lithophytic>lithophyte~occasionally
+## Pyrrosia rasamalae
+long-creeping | cr=long
+Fronds monomorphic | het=monomorphic>isophyllous
+stalked | pet=stalked>petiole_present
+stipes to 1–10 cm long | PL@stipe
+lamina 3.5–36 × 0.3–1.4 cm | LLW@lamina
+linear | sh=linear
+apex obtuse to acute | ap=obtuse acute
+stellate hairs dimorphic | hr=stellate_hairs>hairy
+[Ecology] Epiphytic on tree trunks and Cyathea tree ferns | sub=epiphytic>epiphyte~usually
+[Ecology] occasionally lithophytic or on earth banks | sub=lithophytic on_earth_banks>lithophyte terrestrial~occasionally
+## Pyrrosia stigmosa
+Fronds monomorphic | het=monomorphic>isophyllous
+stalked | pet=stalked>petiole_present
+stipes 5–24(–37) cm | PL@stipe
+lamina 11–48 × 2.2–5.2 cm | LLW@lamina
+base cuneate | ba=cuneate
+apex acute to acuminate | ap=acute acuminate~usually
+occasionally rounded or obtuse | ap=rounded obtuse~occasionally
+stellate hairs dimorphic | hr=stellate_hairs>hairy
+[Ecology] Usually lithophytic on limestone | sub=lithophytic>lithophyte~usually
+## Selliguea
+Small to medium-sized epiphytes or lithophytic or terrestrial | sub=epiphytes lithophytic terrestrial>epiphyte lithophyte terrestrial
+Rhizomes short- to long-creeping | cr=short long
+Fronds monomorphic or dimorphic | het=monomorphic dimorphic>isophyllous anisophyllous
+lamina simple&1 | cmp=simple pinnate>simple compound ; div=pinnatifid pinnate>pinnatifid pinnately_compound
+thinly to thickly-leathery | con=leathery>coriaceous
+sparsely set with very inconspicuous short glandular hairs | hr=glandular_hairs>glandular_pubescent#gland
+## Selliguea albido-squamata
+Epiphyte or lithophyte or terrestrial | sub=epiphyte lithophyte terrestrial
+Fronds pinnate | PIN
+with up to 18 pairs of pinnae | FN{to 18 mm}@pinnae
+stipes 10–51 cm long | PL@stipe
+26–83 cm long | LL@lamina
+but sometimes crenate | ma=crenate>toothed_crenate~sometimes
+blade 11–31 × 0.4–2.5(–7) cm | FLW@largest fertile pinna
+## Selliguea ceratophylla
+Epiphyte or terrestrial | sub=epiphyte terrestrial
+Fronds simple | cmp=simple
+fertile fronds with stipe 2–12 cm long | PL@fertile frond stipe
+5–29 × 0.4–1.5 cm | LLW@fertile lamina
+apex acuminate in fertile | ap=acuminate@fertile lamina
+rounded in sterile fronds | ap=rounded@sterile lamina
+## Selliguea enervis
+Epiphyte | sub=epiphyte~usually
+rarely lithophyte or terrestrial | sub=lithophyte terrestrial~rarely
+Fronds simple | cmp=simple
+stipes 2–22 cm long | PL@stipe
+10–20 × 2.5–6 cm | LLW@fertile lamina
+## Selliguea heterocarpa
+Epiphyte | sub=epiphyte
+Fronds simple | cmp=simple
+dimorphic to strongly dimorphic | het=dimorphic>anisophyllous
+fertile fronds with stipe 2–20 cm long | PL@fertile frond stipe
+12–52 × 0.6–4 cm | LLW@fertile lamina
+sterile fronds with stipe 0.5–14(–28) cm long | PL@sterile frond stipe
+lamina 23–37 × 0.8–6.3(–8.5) cm | LLW@sterile lamina
+base and apex acuminate | ap=acuminate#baseacum
+[Ecology] rarely lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial~rarely
+## Selliguea laciniata
+Epiphyte or lithophyte or terrestrial | sub=epiphyte lithophyte terrestrial
+Fronds pinnatifid | div=pinnatifid~usually
+rarely pinnate | div=pinnate>pinnately_compound~rarely ; cmp=pinnate>compound~rarely
+monomorphic | het=monomorphic>isophyllous
+stipes 18–40 cm long | PL@stipe
+23–48 cm long | LL@lamina
+pinnae 5–11 pairs | FN@pinnae
+base cordate | ba=cordate@pinnae
+13–27 × 1.4–2.5 cm wide | FLW@pinnae
+[Note] the lower surface of the lamina is often distinctly glaucous | gla=glaucous~often#lower
+## Selliguea lateritia
+Epiphyte or lithophyte or terrestrial | sub=epiphyte lithophyte terrestrial
+Fronds simple | cmp=simple
+dimorphic | het=dimorphic>anisophyllous
+fertile fronds with stipes 3.2–25.5 cm long | PL@fertile frond stipe
+5.7–21.5 × 0.7–5.1 cm | LLW@fertile lamina
+sterile fronds with stipes 2–15.5 cm long | PL@sterile frond stipe
+lamina 4.5–14 × 1–7 cm | LLW@sterile lamina
+## Selliguea metacoela
+Small epiphyte | sub=epiphyte
+Fronds simple | cmp=simple
+strongly dimorphic | het=dimorphic>anisophyllous
+fertile fronds with stipe 5.5–11 cm long | PL@fertile frond stipe
+3–8 × 0.2–0.3 cm | LLW@fertile lamina
+linear | sh=linear@fertile lamina
+sterile fronds with stipes 0.3–2 cm long | PL@sterile frond stipe
+lamina 1–2.5 × 1–1.7 cm | LLW@sterile lamina
+round to elliptic | sh=round elliptic>orbicular elliptical@sterile lamina
+## Selliguea platyphylla
+Epiphyte or lithophyte or terrestrial | sub=epiphyte lithophyte terrestrial
+Fronds simple | cmp=simple
+monomorphic | het=monomorphic>isophyllous
+stipes 2–30 cm long | PL@stipe
+6.5–60 × 1.7–12 cm | LLW@lamina
+## Selliguea stenophylla
+Epiphyte or rarely terrestrial | sub=epiphyte~usually ; sub=terrestrial~rarely
+Fronds simple | cmp=simple
+monomorphic | het=monomorphic>isophyllous
+stipes 0.2–3.5 cm long | PL@stipe
+1.5–26.5 × 0.7–1.6(–2) cm | LLW@lamina
+apex usually rounded or obtuse | ap=rounded obtuse~usually
+[Ecology] also on quartzite | sub=on_quartzite>lithophyte
+## Selliguea subsparsa
+Epiphyte | sub=epiphyte
+Fronds simple | cmp=simple
+mono- to di-morphic | het=monomorphic dimorphic>isophyllous anisophyllous
+fertile fronds with stipes 1.5–11 cm long | PL@fertile frond stipe
+5–28 × 0.2–1.2 cm | LLW@fertile lamina
+sterile fronds with stipe 0.5–7 cm long | PL@sterile frond stipe
+lamina 5.5–19 × 0.4–1.3 cm | LLW@sterile lamina
+## Selliguea taeniata
+Epiphyte or lithophytic or terrestrial | sub=epiphyte lithophytic terrestrial>epiphyte lithophyte terrestrial
+Fronds fully pinnate | PIN
+fertile fronds with stipes 24–36 cm long | PL@fertile frond stipe
+22–40 cm long | LL@fertile lamina
+pinnae 5–12 pairs | FN@fertile pinnae
+12–20 × 0.8–3.5 cm | FLW@fertile pinnae
+## Selliguea triloba
+Epiphyte or terrestrial | sub=epiphyte terrestrial
+Fronds simple to pinnate | cmp=simple pinnate>simple compound
+strongly dimorphic | het=dimorphic>anisophyllous
+fertile fronds with stipes 14–50 cm long | PL@fertile frond stipe
+lamina simple&1 | cmp=simple pinnate>simple compound@fertile lamina ; div=pinnatifid pinnate>pinnatifid pinnately_compound~usually@fertile lamina
+rarely bipinnatifid | div=bipinnatifid~rarely@fertile lamina
+13–27 cm long | LL@fertile lamina
+simple fronds 1–1.3 cm wide | LW@fertile simple lamina
+pinnatifid/pinnate fronds with 3–7 pairs of pinnae | FN{3–7 mm}@fertile pinnae
+pinnae 11–18 × 0.7–1.3 cm | FLW@fertile pinnae
+sterile fronds simple&1 | cmp=simple@sterile lamina ; div=trilobed pinnatifid>tripartite pinnatifid@sterile lamina ; FN{1–4(–7) mm}@sterile pinnae
+stipe 7–40 cm long | PL@sterile frond stipe
+lamina 6–33 cm long | LL@sterile lamina
+[Ecology] lithophytic on sandstone boulders | sub=lithophytic>lithophyte
+## Thylacopteris
+Rhizomes terete | ssh=terete
+long-creeping with internodes | cr=long
+Fronds monomorphic | het=monomorphic>isophyllous
+stipitate | pet=stipitate>petiole_present
+pinna margin entire&1 | ma=entire crenate serrate>entire toothed_crenate toothed_serrate@pinnae
+apex obtuse to acute | ap=obtuse acute@pinnae
+texture membranaceous | con=membranaceous>membranous
+glabrous or with inconspicuous&1 | hr=glabrous glandular_hairs>glabrous glandular_pubescent
+## Thylacopteris papillosa
+Epiphyte or lithophyte | sub=epiphyte lithophyte
+Fronds: stipes to 22 cm long | PL@stipe
+lamina to 59 × 8(–10) cm | LLW@lamina
+pinnae to 7 mm wide | FW@pinnae
+increasingly crenate towards their apex | ma=crenate>toothed_crenate@pinnae
+obtuse or acute to rounded | ap=obtuse acute rounded@pinnae

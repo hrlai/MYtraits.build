@@ -1,0 +1,76 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,83,Aglaomorpha,"32 species, from the Himalayas to Taiwan and throughout Malesia, but absent from the Lesser Sunda Is",99
+rhizome,size,72,Aglaomorpha,Rhizomes to 5 cm thick,99
+venation,venation,58,Aglaomorpha,"venation anastomosing and highly complex, with numerous small areoles containing excurrent and recurrent free veinlets terminating in hydathodes",99
+sori,size,54,Aglaomorpha coronans,"Sori usually present on all pinnae, in several rows between costa and margin, one in each main areole, elongated, 1--3 mm in longest diameter, slightly sunken",101
+lamina,size,51,Aglaomorpha acuminata,index 2--4,100
+frond,description,43,Aglaomorpha acuminata,frond bases not forming individual nests (in material examined),100
+lamina,description,38,Belvisia annamensis,"base gradually narrowed, apex more-or-less abruptly and asymmetrically truncate",105
+pinnae,size,23,Aglaomorpha acuminata,index 2--3.5,100
+pinnae,description,21,Aglaomorpha,apical pinna straight,99
+internodes,size,19,Belvisia annamensis,"internodes not elongated, 2--4 mm thick, fronds not tufted",105
+hairs,indumentum,17,Lecanopteris pumila,"hairs glandular, simple or sometimes branched",127
+hydathodes,description,17,Goniophlebium,hydathodes present,118
+sori,description,16,Aglaomorpha,"Sori small or distinctly enlarged to form soral patches, sometimes confluent into forming a coenosorus",99
+venation,size,16,Leptochilus axillaris,"veins prominent and distinct, 7--10 mm apart, zigzag, branching at or near the costa, connecting veins 2--4, not clearly differentiated, mostly forming several rows of elongated more-or-less hexago...",135
+phyllopodia,size,15,Aglaomorpha,"phyllopodia less than 10--20 cm distant, not elevated, rarely conspicuous, frond bases imbricate or separated, sometimes forming individual nests, rachises not persistent",99
+fertile frond,description,13,Aglaomorpha,fertile parts strongly narrowed or not,99
+rhizome,description,13,Aglaomorpha,"rhizome scales spreading, pseudopeltate, not clathrate, monomorphic, margin toothed",99
+frond,size,11,Aglaomorpha drynarioides,index 3--3.5,102
+lamina,count,10,Selliguea ceratophylla,widest at 0.5--0.7 from base,184
+stipe,description,8,Belvisia,"stipes basally terete, upwards adaxially grooved",104
+lamina,venation,7,Aglaomorpha,all over the lamina or in tufts on the abscission vein,99
+sori,venation,7,Drynaria,"Sori small, in rows along veins or connecting veins",113
+sterile frond,description,7,Lecanopteris sinuosa,sterile fronds wider,129
+scales,description,6,Lecanopteris,or scales very small or absent,125
+stipe,indumentum,6,Goniophlebium korthalsii,"0.2--0.3 times as long as the lamina, glabrous",119
+fertile frond,venation,5,Microsorum lucidum,"in fertile fronds the first connecting vein often forming a distinct soral vein, included veins more-or-less immersed and indistinct or prominent and distinct, free veinlets simple or once forked",148
+foliage frond,description,5,Drynaria,with base and foliage fronds,113
+hydathodes,persistence,5,Selliguea enervis,"hydathodes mostly frequent, calcareous deposits not persistent, or rarely persistent",185
+rhizome,indumentum,5,Goniophlebium,"rhizome scales basifix to pseudopeltate, clathrate, appressed to erect, margin dentate, apex acuminate to filiform, often with superficial hairs",118
+frond,persistence,4,Aglaomorpha coronans,"the dilated bases imbricately lobed, without persistent rachises",101
+hairs,colour,4,Drynaria bonii,"acumen often subulate, suddenly contracted from the wide base, often with a distinct brown midrib, margin irregularly and shortly dentate at base, nearly entire in the acumen",114
+hairs,description,4,Drynaria sparsisora,"apex acute, midrib present",117
+nest frond,size,4,Drynaria bonii,index 1--1.3,114
+rhizome,glands,4,Goniophlebium korthalsii,"basal auricles short, rounded or pointed, margin at base sparsely set with glands, irregularly dentate, acumen dentate, apex filiform, not translucent, nearly completely filled with cell walls, cel...",119
+stipe,count,4,Pyrrosia longifolia,0.1 times or as long as lamina,174
+hairs,size,3,Drynaria sparsisora,index 1--8.5,117
+nest frond,description,3,Drynaria,"nest-forming, distinctly shorter and less deeply dissected than the foliage leaves",113
+phyllopodia,description,3,Lecanopteris,"phyllopodia usually distinct, hollow and protruding or solid and unprotruding",125
+pinnae,count,3,Microsorum scolopendria,"upper lobes at an angle of 35--50° to apical lobe, apical lobe longer than upper lateral lobes",159
+rhizome,colour,3,Belvisia annamensis,"base dentate, acumen narrowed, dentate near the base, sometimes with a narrow entire filiform apex, reddish brown to black, all cell walls strongly thickened",105
+lamina,indumentum,2,Microsorum heterocarpum,"midrib not scaly, lower surface without acicular hairs",146
+rhizome,texture,2,Belvisia,"rhizome scales basifix, pseudopeltate, ovate to linear-lanceolate, clathrate at least in central area, sometimes with a membranaceous margin, reddish to black, entire to dentate, with a varying num...",104
+scales,persistence,2,Goniophlebium subauriculatum,scales persistent,124
+scales,size,2,Lecanopteris crustacea,"scales dense, orbicular, 2--2.3 mm diameter, central cells with lumina concolorous with the immediate surrounding cells, forming a ferruginous centre, margin not glandular",126
+sori,count,2,Goniophlebium,"Sori round, in 1--3 rows between pinna-midrib and margin, paraphyses scaly, long-stalked, with basifix or peltate, clathrate blade",118
+fertile frond,count,1,Pyrrosia angustata,to 0.5(--0.75) times as long as the lamina,169
+fertile frond,persistence,1,Belvisia,"apex gradually narrowed or abruptly truncate to the narrow fertile part, thinly covered with scattered, mostly soon deciduous scales",104
+fertile frond,size,1,Lemmaphyllum accedens,"fertile in the mostly contracted upper part, 8--10 mm wide at base, 2--3 mm wide at apex",130
+foliage frond,persistence,1,Platycerium,"foliage fronds, deciduous",163
+frond,arrangement,1,Aglaomorpha heraclea,"frond bases dilated imbricate, lobed",103
+frond,count,1,Platycerium,solitary or in clusters,163
+frond,fusion,1,Goniophlebium subauriculatum,adnate in upper part of frond,124
+frond,venation,1,Platycerium coronarium,"basal fringe conspicuous, veins immersed",164
+hairs,count,1,Platycerium,"usually two to several present at a time, erect to pendulous, forked up to 7 times",163
+hairs,glands,1,Goniophlebium prainii,"basal auricles rounded, base entire to dentate, acumen entire or denticulate, acumen margin sparsely set with glands, apex filiform, cell walls clathrate throughout, more strongly thickened in the ...",124
+hydathodes,venation,1,Selliguea albido-squamata,"hydathodes frequent (especially on the marginal veinlets), with persistent white calcareous deposits",182
+lamina,colour,1,Lepisorus,"olivaceous to brown when dry, dull",132
+lamina,persistence,1,Drynaria,"spread over the lamina, pinnae articulated to the rachis, deciduous",113
+nectaries,description,1,Aglaomorpha acuminata,sometimes also at the acroscopic side,100
+nest frond,persistence,1,Drynaria rigidula,"nest fronds spreading, mostly overlapping, rachises persistent",116
+paraphyses,description,1,Belvisia spicata,"paraphyses usually translucent, with irregularly branched and lobed blades, laterally affixed blades nearly always present, cells with thick walls",108
+paraphyses,size,1,Belvisia validinervis,"paraphyses usually translucent with laterally affixed or peltate blades or irregularly lobed, laterally affixed blades flat or cylindrical, 0.10--0.30 x 0.04--0.20 mm, peltate blades 0.25--0.65 mm ...",109
+pinnae,colour,1,Drynaria bonii,"pinnae with basal constriction, all equally long or the lowermost pinnae sometimes reduced",114
+pinnae,fusion,1,Selliguea taeniata,"the lowest pinnae of well-developed fronds often free, others adnate",194
+pinnae,venation,1,Aglaomorpha,pinnae articulated to the rachis by an abscission vein,99
+rhizome,persistence,1,Selliguea,"slightly to strongly glaucous, dense with persistent or occasionally deciduous non-clathrate scales",180
+scales,indumentum,1,Polypodiaceae,often covered with deciduous or persistent scales or hairs,97
+sori,colour,1,Lepisorus longifolius,"and brown, irregularly shaped, mostly basifixed scales with irregularly thickened cell walls, remaining between the old sporangia",132
+sori,fusion,1,Belvisia,"Sori one, elongated, sometimes interrupted, at each side of the midrib, usually fully covering the lamina between midrib and margin, sometimes leaving a narrow zone free along the midrib",104
+sori,persistence,1,Lemmaphyllum,"Sori round to elliptic in a single row between costa and margin or forming longitudinal coenosori on a narrowed apical part of the frond, covered with deciduous peltate scale-like paraphyses when y...",129
+spores,colour,1,Christiopteris tricuspis,Spores green,112
+spores,description,1,Polypodiaceae,Spores monolete,97
+sterile frond,size,1,Pyrrosia piloselloides,index 1--6,178
+venation,description,1,Microsorum rubidum,"one in each main areole, forming a single row generally close to the costa, at most halfway to the margin, on the whole lamina or absent from the basal parts",156
+venation,indumentum,1,Pyrrosia angustata,"veins distinct, veinlets branched and often anastomosing, free veinlets mostly excurrent, hydathodes absent, stellate hairs dimorphic, forming a thin to thick loose mat, often fugaceous, light whit...",169

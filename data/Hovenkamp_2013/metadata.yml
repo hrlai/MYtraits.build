@@ -1,0 +1,838 @@
+source:
+  dataset:
+    key: Hovenkamp_2013
+    bibtype: InBook
+    year: 2013
+    author: P. H. Hovenkamp
+    title: Polypodiaceae
+    booktitle:
+      'Flora of Peninsular Malaysia, Series I: Ferns and Lycophytes, Volume 2'
+    editor: B. S. Parris and R. Kiew and R. C. K. Chung and L. G. Saw
+    series: Malayan Forest Records No. 48
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 97--198
+    isbn: 978-967-5221-94-1
+    doi: 10.26525/FPM12009
+  source:
+  - key: Holttum_1968
+    bibtype: Book
+    year: 1968
+    author: R. E. Holttum
+    title: 'A Revised Flora of Malaya 2: Ferns of Malaya'
+    edition: 2nd
+    publisher: Government Printing Office
+    place: Singapore
+contributors:
+  data_collectors:
+    - last_name: Hovenkamp
+      given_name: P. H.
+      ORCID: .na
+      affiliation: Netherlands Centre for Biodiversity Naturalis (section NHN), Leiden University, The Netherlands
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2013'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description:
+    Polypodiaceae (14 genera, 64 species and 4 varieties of ferns) of
+    Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF text
+    layer (pdf pages 7--108, printed 97--198) read with flora_read_pdf_lines()
+    and segmented by raw/segment_source.R. No page was image-checked:
+    flora_layer_flags() flagged only the front matter, figure pages, the plates
+    (pdf 110--125, photographs with captions) and pdf 63, whose page numbers
+    share a line; there are no bad glyphs in the treatment. Descriptions were
+    split into ";" clauses and "," pieces outside parentheses. Pieces are
+    scored by hand in raw/scored_pieces.txt, which raw/build_trait_data.R
+    matches to the text and reads the numbers from; every other piece is kept
+    verbatim as an unmapped row. Statements of the Ecology and Note paragraphs
+    are scored in the same file. Fern mappings follow the "Ferns" rules
+    (stipe to petiole, lamina to leaf, pinnae and lobes to leaflet traits).
+    Sterile, fertile, nest, foliage, simple and pinnatifid fronds are kept
+    apart by entity_measured and never merged. Ranges are minimum and maximum;
+    "to a" is a maximum, "to a--b" a range, "or longer" leaves the upper end
+    unscored; numbers in parentheses are extreme_range rows. Population region
+    is Peninsular Malaysia for the taxa's own rows.
+  original_file:
+    Polypodiaceae.pdf (Hovenkamp 2013, Flora of Peninsular Malaysia Series I
+    vol. 2, pp. 97--198)
+  notes: |
+    Mapped and unmapped rows share raw/trait_data.csv; raw/unmapped_terms.csv
+    summarises the unmapped rows. Unmapped characters with no trait in
+    config/traits.yml: rhizome thickness, internode length, rhizome scales,
+    phyllopodia, hollow rhizomes and white-waxy rhizomes; hydathodes;
+    venation; fertile spikes of Belvisia; sori, coenosori, paraphyses and
+    spores (fern rule); herbaceous lamina texture; cartilaginous margins and
+    notches; stipe as a proportion of the lamina and position of greatest
+    width; litter collecting, ants living in the rhizome, leaf scent and
+    sporing season. "Index" values are length divided by width and stay
+    unmapped (question 2). "Not or slightly dimorphic", "weakly dimorphic"
+    and "internally dimorphic" fronds are not scored. The family habit
+    ("epiphytic, lithophytic or terrestrial") is not copied down. Habitats
+    stated for other regions ("elsewhere ...") are not scored. Varieties
+    inherit the traits of their species that they do not state. Leptochilus
+    minor (p. 135) is mentioned only and not scored. Types, types of synonyms
+    and figure specimens are in raw/Hovenkamp_2013_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: form
+    category: entity_context
+    var_in: form
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lecanopteris: spores carried by ants (Holttum 1968, cited in Ecology); genus value copied to its species (Hovenkamp_2013 question 11).'
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lecanopteris: ants (Holttum 1968, cited in Ecology); genus value copied to its species (Hovenkamp_2013 question 11).'
+  - var_in: extrafloral_nectaries
+    unit_in: .na
+    trait_name: extrafloral_nectaries
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Conspicuous nectaries on the lamina or rachis (Aglaomorpha, Drynaria); genus value copied to its species.'
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Apex of the lamina, or of the pinnae or lobes named by entity_measured. Caudate has no level and is left out.'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fronds in two rows scored as distichous, tufted as fasciculate; clustered and scattered as printed.'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Base of the lamina, or of the pinnae named by entity_measured. Cuneate-attenuate scored as both levels. Narrowed and decurrent bases have no level.'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Simple as printed; fully pinnate laminae scored as compound. Pinnatifid laminae are not scored.'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Texture as printed; subcoriaceous and leathery scored as coriaceous, succulent as fleshy, stiff as rigid. Herbaceous has no level.'
+  - var_in: leaf_count
+    unit_in: unit
+    trait_name: leaf_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Platycerium coronarium: usually three foliage fronds present on a plant.'
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Selliguea laciniata: lower surface of fresh fronds (Note).'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairs of the lamina; stellate hairs scored as hairy, glandular hairs as glandular_pubescent. Scales are not hairs (Hovenkamp_2013 question 6). Statements on one surface only (without acicular hairs below) are not scored.'
+  - var_in: leaf_heterophylly
+    unit_in: .na
+    trait_name: leaf_heterophylly
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Dimorphic sterile and fertile (or nest and foliage) fronds scored as anisophyllous, monomorphic as isophyllous. Not, slightly, weakly or internally dimorphic fronds are not scored.'
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Division as printed; pinnate scored as pinnately_compound, trilobed as tripartite, dichotomously forked as dichotomously_lobed. Pectinate and pedate have no level.'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the lamina, or of the whole frond where it is sessile (Aglaomorpha, Platycerium, nest fronds); entity_measured names the frond type. The fertile spike of Belvisia is not included.'
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Nest fronds of Drynaria (lobed to a third or less scored as lobed_shallow, to four fifths as lobed_deep), Christiopteris and Microsorum punctatum.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Margin of the lamina, or of the pinnae or lobes named by entity_measured. Sinuate and cartilaginous margins have no level.'
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Undulate and wavy margins scored as undulate, incurved as involute.'
+  - var_in: leaf_pendulousness
+    unit_in: .na
+    trait_name: leaf_pendulousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Pendulous or hanging fronds.'
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Stipe present (stalked, stipitate) or absent (sessile); sessile or with a stipe to a length scored as both.'
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Drynaria quercifolia: lamina of the fertile fronds falls in drought (Hovenkamp_2013 question 7).'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Shape of the lamina, or of the pinnae named by entity_measured. Linear-lanceolate scored as both levels, deltoid as deltate, circular as orbicular, broadly ovate as widely_ovate.'
+  - var_in: leaf_surface_colour
+    unit_in: .na
+    trait_name: leaf_surface_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of living fronds. Dried colours are not scored.'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Width of the lamina or whole frond, second dimension of a x b; entity_measured names the frond type.'
+  - var_in: leaflet_count
+    unit_in: unit
+    trait_name: leaflet_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Pinnae or lobes on each side of the lamina, in pairs (Hovenkamp_2013 question 1).'
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the pinnae, or of the lobes of a pinnatifid or trilobed lamina (Hovenkamp_2013 question 1).'
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Width of the pinnae, or of the lobes of a pinnatifid or trilobed lamina (Hovenkamp_2013 question 1).'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe length; sterile and fertile fronds kept apart by entity_measured.'
+  - var_in: petiole_shape
+    unit_in: .na
+    trait_name: petiole_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Stipe winged, or lamina decurrent on the stipe, scored as decurrent; not winged as not_decurrent. Hedged wings (not or inconspicuously winged) are not scored.'
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe thickness or diameter.'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Ferns (family description), copied to every taxon.'
+  - var_in: plant_growth_substrate
+    unit_in: .na
+    trait_name: plant_growth_substrate
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Epiphytic, lithophytic or terrestrial habit from the species description and Ecology, with the commonness word printed. On rocks scored as lithophyte, on earth banks as terrestrial. Rheophytic scored as semiaquatic (Hovenkamp_2013 question 8).'
+  - var_in: plant_height_epiphyte
+    unit_in: unit
+    trait_name: plant_height_epiphyte
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Height above ground at which epiphytes grow (Ecology).'
+  - var_in: rhizome_form
+    unit_in: .na
+    trait_name: rhizome_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Rhizome long- or short-creeping, much branched, or slender (filiform). Medium-creeping has no level.'
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Rhizome creeping without a length word, climbing rhizomes (Hovenkamp_2013 question 9) and pendent epiphytes.'
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairs, not scales, on the rhizome.'
+  - var_in: stem_length
+    unit_in: unit
+    trait_name: stem_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Leptochilus axillaris: length of the rhizome.'
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Cross-section of the rhizome; dorsiventrally flattened scored as flattened.'
+  - var_in: woodiness
+    unit_in: .na
+    trait_name: woodiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Herbaceous (family description), copied to every taxon.'
+substitutions:
+  - trait_name: dispersal_syndrome
+    find: dispersed_by_ants
+    replace: myrmecochory
+  - trait_name: extrafloral_nectaries
+    find: nectaries
+    replace: extrafloral_nectaries_present
+  - trait_name: leaf_arrangement
+    find: in_2_rows
+    replace: distichous
+  - trait_name: leaf_arrangement
+    find: tufted
+    replace: fasciculate
+  - trait_name: leaf_arrangement
+    find: two_rows
+    replace: distichous
+  - trait_name: leaf_base_shape
+    find: cordate auricled
+    replace: cordate auriculate
+  - trait_name: leaf_base_shape
+    find: cuneate cuneate-attenuate
+    replace: cuneate attenuate
+  - trait_name: leaf_base_shape
+    find: cuneate-attenuate
+    replace: cuneate attenuate
+  - trait_name: leaf_base_shape
+    find: cuneate-attenuate attenuate
+    replace: cuneate attenuate
+  - trait_name: leaf_base_shape
+    find: truncate cuneate-attenuate attenuate
+    replace: truncate cuneate attenuate
+  - trait_name: leaf_compoundness
+    find: pinnate
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: simple pinnate
+    replace: simple compound
+  - trait_name: leaf_constitution
+    find: leathery
+    replace: coriaceous
+  - trait_name: leaf_constitution
+    find: membranaceous
+    replace: membranous
+  - trait_name: leaf_constitution
+    find: stiff fleshy stiff-leathery
+    replace: rigid fleshy coriaceous
+  - trait_name: leaf_constitution
+    find: subcoriaceous
+    replace: coriaceous
+  - trait_name: leaf_constitution
+    find: succulent
+    replace: fleshy
+  - trait_name: leaf_hairs_adult_leaves
+    find: glabrous glandular_hairs
+    replace: glabrous glandular_pubescent
+  - trait_name: leaf_hairs_adult_leaves
+    find: glabrous hairs
+    replace: glabrous hairy
+  - trait_name: leaf_hairs_adult_leaves
+    find: glandular_hairs
+    replace: glandular_pubescent
+  - trait_name: leaf_hairs_adult_leaves
+    find: hairs
+    replace: hairy
+  - trait_name: leaf_hairs_adult_leaves
+    find: stellate_hairs
+    replace: hairy
+  - trait_name: leaf_hairs_adult_leaves
+    find: without_hairs
+    replace: glabrous
+  - trait_name: leaf_heterophylly
+    find: dimorphic
+    replace: anisophyllous
+  - trait_name: leaf_heterophylly
+    find: dimorphic monomorphic
+    replace: anisophyllous isophyllous
+  - trait_name: leaf_heterophylly
+    find: monomorphic
+    replace: isophyllous
+  - trait_name: leaf_heterophylly
+    find: monomorphic dimorphic
+    replace: isophyllous anisophyllous
+  - trait_name: leaf_lamina_division
+    find: dichotomously_forked
+    replace: dichotomously_lobed
+  - trait_name: leaf_lamina_division
+    find: forked
+    replace: dichotomously_lobed
+  - trait_name: leaf_lamina_division
+    find: pinnate
+    replace: pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: pinnate dichotomously_divided
+    replace: pinnately_compound dichotomously_lobed
+  - trait_name: leaf_lamina_division
+    find: pinnate pinnatifid
+    replace: pinnately_compound pinnatifid
+  - trait_name: leaf_lamina_division
+    find: pinnatifid pinnate
+    replace: pinnatifid pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: trilobed
+    replace: tripartite
+  - trait_name: leaf_lamina_division
+    find: trilobed pinnatifid
+    replace: tripartite pinnatifid
+  - trait_name: leaf_lobation
+    find: entire lobed
+    replace: unlobed lobed
+  - trait_name: leaf_lobation
+    find: lobed_to_a_third
+    replace: lobed_shallow
+  - trait_name: leaf_lobation
+    find: lobed_to_four_fifths
+    replace: lobed_deep
+  - trait_name: leaf_lobation
+    find: shallowly_lobed
+    replace: lobed_shallow
+  - trait_name: leaf_lobation
+    find: trilobed
+    replace: lobed
+  - trait_name: leaf_margin
+    find: crenate
+    replace: toothed_crenate
+  - trait_name: leaf_margin
+    find: crenate serrate
+    replace: toothed_crenate toothed_serrate
+  - trait_name: leaf_margin
+    find: denticulate
+    replace: toothed_dentate
+  - trait_name: leaf_margin
+    find: entire crenate
+    replace: entire toothed_crenate
+  - trait_name: leaf_margin
+    find: entire crenate serrate
+    replace: entire toothed_crenate toothed_serrate
+  - trait_name: leaf_margin
+    find: serrate
+    replace: toothed_serrate
+  - trait_name: leaf_margin_posture
+    find: incurved
+    replace: involute
+  - trait_name: leaf_margin_posture
+    find: undulate wavy
+    replace: undulate
+  - trait_name: leaf_pendulousness
+    find: hanging_down
+    replace: pendulous
+  - trait_name: leaf_petiole_presence
+    find: absent stipe
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: absent stipes
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: sessile
+    replace: petiole_absent
+  - trait_name: leaf_petiole_presence
+    find: sessile stalked
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: sessile stipe
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: sessile stipes
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: sessile stipitate
+    replace: petiole_absent petiole_present
+  - trait_name: leaf_petiole_presence
+    find: short-stalked
+    replace: petiole_present
+  - trait_name: leaf_petiole_presence
+    find: stalked
+    replace: petiole_present
+  - trait_name: leaf_petiole_presence
+    find: stipitate
+    replace: petiole_present
+  - trait_name: leaf_phenology
+    find: falls_in_drought
+    replace: semi_deciduous
+  - trait_name: leaf_shape
+    find: circular broadly_ovate
+    replace: orbicular widely_ovate
+  - trait_name: leaf_shape
+    find: elliptic
+    replace: elliptical
+  - trait_name: leaf_shape
+    find: elliptic narrowly_elliptic
+    replace: elliptical narrowly_elliptical
+  - trait_name: leaf_shape
+    find: elliptic narrowly_ovate
+    replace: elliptical narrowly_ovate
+  - trait_name: leaf_shape
+    find: elliptic ovate
+    replace: elliptical ovate
+  - trait_name: leaf_shape
+    find: linear linear-lanceolate
+    replace: linear lanceolate
+  - trait_name: leaf_shape
+    find: linear-lanceolate
+    replace: linear lanceolate
+  - trait_name: leaf_shape
+    find: linear-lanceolate linear
+    replace: linear lanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic
+    replace: narrowly_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear
+    replace: narrowly_elliptical linear
+  - trait_name: leaf_shape
+    find: narrowly_elliptic obovate
+    replace: narrowly_elliptical obovate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic obovate narrowly_ovate
+    replace: narrowly_elliptical obovate narrowly_ovate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic ovate deltoid linear
+    replace: narrowly_elliptical ovate deltate linear
+  - trait_name: leaf_shape
+    find: narrowly_ovate elliptic
+    replace: narrowly_ovate elliptical
+  - trait_name: leaf_shape
+    find: narrowly_ovate elliptic obovate linear
+    replace: narrowly_ovate elliptical obovate linear
+  - trait_name: leaf_shape
+    find: ovate elliptic
+    replace: ovate elliptical
+  - trait_name: leaf_shape
+    find: ovate narrowly_ovate-obovate
+    replace: ovate narrowly_ovate narrowly_obovate
+  - trait_name: leaf_shape
+    find: round elliptic
+    replace: orbicular elliptical
+  - trait_name: leaf_shape
+    find: rounded ovate-elliptic
+    replace: orbicular ovate elliptical
+  - trait_name: leaf_surface_colour
+    find: bluish_green
+    replace: blue_green
+  - trait_name: leaf_surface_colour
+    find: green green-yellow
+    replace: green green_yellow
+  - trait_name: leaf_surface_colour
+    find: mid_green pale_green
+    replace: green pale_green
+  - trait_name: petiole_shape
+    find: not_winged
+    replace: not_decurrent
+  - trait_name: petiole_shape
+    find: winged
+    replace: decurrent
+  - trait_name: plant_growth_form
+    find: ferns
+    replace: fern
+  - trait_name: plant_growth_substrate
+    find: epiphyte lithophytic
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: epiphyte on_rocks
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte terrestrial lithophytic
+    replace: epiphyte terrestrial lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphytes
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: epiphytes lithophytic
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphytes lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: epiphytes on_the_ground
+    replace: epiphyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: epiphytic
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic lithophytic
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: epiphytic terrestrial
+    replace: epiphyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: lithophytic
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: lithophytic on_earth_banks
+    replace: lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: lithophytic terrestrial
+    replace: lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: on_quartzite
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_rocks
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_trees
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: rheophytic
+    replace: semiaquatic
+  - trait_name: plant_growth_substrate
+    find: terrestrial lithophytic
+    replace: terrestrial lithophyte
+  - trait_name: plant_growth_substrate
+    find: terrestrial lithophytic epiphyte
+    replace: terrestrial lithophyte epiphyte
+  - trait_name: plant_growth_substrate
+    find: terrestrial lithophytic epiphytic
+    replace: terrestrial lithophyte epiphyte
+  - trait_name: rhizome_form
+    find: long-creeping
+    replace: long_creeping
+  - trait_name: rhizome_form
+    find: long-creeping filiform
+    replace: long_creeping slender
+  - trait_name: rhizome_form
+    find: short-creeping
+    replace: short_creeping
+  - trait_name: rhizome_form
+    find: short-creeping long-creeping
+    replace: short_creeping long_creeping
+  - trait_name: rhizome_form
+    find: slender long-creeping
+    replace: slender long_creeping
+  - trait_name: stem_growth_habit
+    find: pendent
+    replace: pendulous
+  - trait_name: stem_hairs
+    find: hairs
+    replace: hairy
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1:
+    'Lobes as leaflets: the lobes, segments and "pinnae" of laminae that are
+    pinnatifid or trilobed, not fully pinnate (Microsorum insigne "lobes
+    1--12(--14) at each side ... 2--27 x 0.3--5.5 cm", p. 147; Drynaria;
+    Christiopteris tricuspis "middle lobe to 75 x 6.6 cm", p. 112), are scored
+    as leaflet_count (unit pairs), leaflet_length and leaflet_width (99 rows,
+    17 taxa), named by entity_measured. leaf_lamina_division stays pinnatifid
+    and leaf_compoundness is not scored for them. Confirm, or keep lobe sizes
+    unmapped.'
+  question2:
+    'Index values: "index 2--4" after a lamina, pinna, scale or sorus is
+    length divided by width. All 105 rows are unmapped, as the extraction
+    issue asked, although leaf_length_to_width_ratio is scored from printed
+    ratios in Prance_2012. Decide whether the lamina index should be scored as
+    leaf_length_to_width_ratio.'
+  question3:
+    'Species ranges that include varieties of other regions: Belvisia
+    validinervis "stipes to 40 cm", "lamina 5--220 x 3--4 cm" (p. 109, its var.
+    validinervis 5--60 cm) and B. mucronata "lamina 7--50" (p. 107, its var.
+    mucronata 10--50). Only the numbers shared with the variety in Peninsular
+    Malaysia are scored for the species (3 rows); the others are left out.
+    Confirm, or score the full range without a population region.'
+  question4:
+    'Probable misprints and a contradiction: not scored are the fertile lamina
+    of Leptochilus macrophyllus var. pedunculatus "8 x 21.5 cm" (p. 140,
+    perhaps 8--21.5 cm long), pinna length of Drynaria quercifolia "1--25(--30)
+    x 2--4.5 cm, index 4--6" (p. 115), rhizome thickness of Microsorum
+    scolopendria "8--7 mm" (p. 159) and scale index of Goniophlebium prainii
+    "3.5--2.2" (p. 124). Scored as printed are sterile stipes of Pyrrosia
+    lanceolata "to 3(--5) mm" next to fertile stipes in cm (p. 171) and
+    fertile stipes of P. piloselloides "to 0.5(--1) mm" (p. 178). Ecology of
+    P. longifolia (p. 174) gives rocks as usual ("epiphytes ... as well as
+    lithophytic") and then as rare ("rarely lithophytic"); the first is
+    scored. Give the intended values.'
+  question5:
+    'Hairs stated differently at genus and species rank: Microsorum is
+    "without hairs" (p. 141) but M. pteropus is "often densely covered with
+    clavate hairs" (p. 152); Goniophlebium is glabrous (p. 118) but G.
+    subauriculatum has "acicular glandular" hairs (p. 124). The species are
+    scored as printed and the genus value is copied to no species. Hairs of
+    Pyrrosia penangiana, "sometimes fugacious" (p. 176), are scored as hairy.
+    Confirm, or name the species of the two genera that are glabrous.'
+  question6:
+    'Scales and hairs: laminae "glabrous or with sparse scales" (Belvisia
+    validinervis, Lemmaphyllum, Lepisorus) are scored as
+    leaf_hairs_adult_leaves = glabrous, since scales are not hairs (4 rows).
+    Confirm.'
+  question7:
+    'Drynaria quercifolia "In times of drought, the lamina of the fertile frond
+    splits and falls off" (p. 116) is scored as leaf_phenology =
+    semi_deciduous (1 row). The nest fronds and midribs stay. Confirm, or use
+    facultative_drought_deciduous.'
+  question8:
+    'Microsorum pteropus "Rheophytic along or in forest streams, often
+    submerged under water in times of flood" (Ecology, p. 154) is scored as
+    plant_growth_substrate = semiaquatic (1 row). There is no level for a
+    rheophyte. Confirm, or score it as lithophyte or terrestrial.'
+  question9:
+    'Climbing rhizomes: "spirally climbing" or "low climbing" epiphytic
+    rhizomes (Aglaomorpha acuminata, Drynaria bonii, D. quercifolia, D.
+    sparsisora, Leptochilus decurrens) are scored as stem_growth_habit =
+    climbing, while plant_growth_form stays fern (5 rows). Confirm.'
+  question10:
+    'Selliguea: the genus is "sparsely set with very inconspicuous short
+    glandular hairs on both surfaces" (p. 180). This is scored as
+    glandular_pubescent and copied to all 12 species (rank_scored_from genus).
+    Confirm that hairs this small count.'
+  question11:
+    'Ant dispersal: Ecology of Lecanopteris (p. 125) cites Holttum (1968) for
+    ants that take the spores with the fatty sporangium walls. It is scored as
+    dispersers = ants and dispersal_syndrome = myrmecochory for the genus and
+    copied to the three species, with source_id Holttum_1968. Confirm the copy
+    to every species.'
+  question12:
+    'Forms: Pyrrosia lanceolata (Note, p. 172) has a narrower form, formerly P.
+    adnascens, and a wider form, formerly P. varia. Their sterile fronds are
+    scored under the context form = adnascens and varia (5 rows), next to the
+    values of the whole species. The forms of Microsorum punctatum, Selliguea
+    subsparsa and S. taeniata have no names and stay unmapped. Confirm.'
+  question13:
+    'Candidate traits (no fitting trait in config/traits.yml): rhizome
+    thickness and internode length (nearly every species), hydathodes, size of
+    the fertile spike (Belvisia), herbaceous frond texture, litter-collecting
+    nest fronds, ants living in hollow rhizomes and sporing season. All are
+    unmapped. Decide whether any should become traits centrally.'

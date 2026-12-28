@@ -133,6 +133,10 @@ Hou_2000_config <- dataset_configure("data/Hou_2000/metadata.yml", definitions)
 Hou_2000_raw <- dataset_process("data/Hou_2000/data.csv", Hou_2000_config, schema, resource_metadata, unit_conversions)
 Hou_2000 <- dataset_update_taxonomy(Hou_2000_raw, taxon_list)
 
+Hovenkamp_2013_config <- dataset_configure("data/Hovenkamp_2013/metadata.yml", definitions)
+Hovenkamp_2013_raw <- dataset_process("data/Hovenkamp_2013/data.csv", Hovenkamp_2013_config, schema, resource_metadata, unit_conversions)
+Hovenkamp_2013 <- dataset_update_taxonomy(Hovenkamp_2013_raw, taxon_list)
+
 Hughes_2013_config <- dataset_configure("data/Hughes_2013/metadata.yml", definitions)
 Hughes_2013_raw <- dataset_process("data/Hughes_2013/data.csv", Hughes_2013_config, schema, resource_metadata, unit_conversions)
 Hughes_2013 <- dataset_update_taxonomy(Hughes_2013_raw, taxon_list)
@@ -377,6 +381,7 @@ MYtraits_raw <- traits.use::bind_databases(
   DeWilde_2021,
   Haron_1996,
   Hou_2000,
+  Hovenkamp_2013,
   Hughes_2013,
   Iida_2011,
   Inagawa_2023,

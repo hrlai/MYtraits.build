@@ -1,0 +1,166 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aglaomorpha acuminata,holotype,B,,Herb. Willdenow,19539,,,,Philippines,"Type, p.100","Type of the basionym Acrostichum acuminatum Willd. Printed ""the Philippines [Peruvia]""."
+Aglaomorpha acuminata,holotype,L,,Blume,s.n.,,,,Indonesia,"Type of synonym Lomaria speciosa Blume, p.100",Java.
+Aglaomorpha coronans,holotype,B,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,BM,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,BR,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,G,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,GH,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,K,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,L,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,P,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,US,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha coronans,isotype,W,,Wallich,288,,"Nookete, Mt. Pandera",,Nepal,"Type, p.101",Type of the basionym Polypodium coronans Wall. ex Mett.
+Aglaomorpha drynarioides,holotype,K,,Norris,s.n.,,,Penang,Malaysia,"Type, p.102",Type of the basionym Acrostichum drynarioides Hook.
+Aglaomorpha drynarioides,isotype,B,,Norris,s.n.,,,Penang,Malaysia,"Type, p.102",Type of the basionym Acrostichum drynarioides Hook.
+Aglaomorpha heraclea,holotype,B,,Zollinger,977,,Balang,,Indonesia,"Type, p.103",Java. Type of the basionym Polypodium heracleum Kunze. n.v.: not seen by the author.
+Belvisia annamensis,holotype,P,,Poilane,8010,,"Annam, Col des Nuages",,Vietnam,"Type, p.105",Type of the basionym Hymenolepis annamensis C.Chr.
+Belvisia annamensis,lectotype,BO,,King's Coll.,1100,,Gopeng [Goping],Perak,Malaysia,"Type of synonym Gymnopteris spicata var. B latifrons (Alderw.) Bedd., p.105","Lectotype ""here designated""."
+Belvisia annamensis,isolectotype,M,,King's Coll.,1100,,Gopeng [Goping],Perak,Malaysia,"Type of synonym Gymnopteris spicata var. B latifrons (Alderw.) Bedd., p.105","Lectotype ""here designated""."
+Belvisia mucronata,holotype,P,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,isotype,BM,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,isotype,G,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,isotype,UC,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,isotype,US,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,isotype,W,,Cuming,92,,Luzon,,Philippines,"Type, p.107",Type of the basionym Hymenolepis mucronata Fée.
+Belvisia mucronata,holotype,BO,,Hallier,632,,"Kalimantan, G. Damoes",,Indonesia,"Type of synonym Hymenolepis callifolia H.Christ, p.107",Borneo.
+Belvisia mucronata var. mucronata,figure specimen,,,FRI,68226,,,,,"Figure 1A--B, p.106",Collector is a series code; no collector printed.
+Belvisia spicata,holotype,P,,Commerson,s.n.,,,,Mauritius,"Type, p.108",Type of the basionym Acrostichum spicatum L.f.
+Belvisia spicata,holotype,BO,,Blume,s.n.,,,,Indonesia,"Type of synonym Hymenolepis revoluta Blume, p.108",Java.
+Belvisia spicata,isotype,L,,Blume,s.n.,,,,Indonesia,"Type of synonym Hymenolepis revoluta Blume, p.108",Java.
+Belvisia validinervis,holotype,B,,Zollinger,2312,,,,Indonesia,"Type, p.109",Java. Type of the basionym Hymenolepis validinervis Kunze.
+Belvisia validinervis,isotype,BM,,Zollinger,2312,,,,Indonesia,"Type, p.109",Java. Type of the basionym Hymenolepis validinervis Kunze.
+Belvisia validinervis,isotype,BO,,Zollinger,2312,,,,Indonesia,"Type, p.109",Java. Type of the basionym Hymenolepis validinervis Kunze.
+Belvisia validinervis,isotype,G,,Zollinger,2312,,,,Indonesia,"Type, p.109",Java. Type of the basionym Hymenolepis validinervis Kunze.
+Belvisia validinervis,isotype,P,,Zollinger,2312,,,,Indonesia,"Type, p.109",Java. Type of the basionym Hymenolepis validinervis Kunze.
+Christiopteris tricuspis,holotype,K,,Atkinson,s.n.,,Sikkim,,India,"Type, p.110",Type of the basionym Acrostichum tricuspe Hook.
+Christiopteris tricuspis,figure specimen,,,F.G.H. Allen,s.n.,,,,,"Figure 2, p.111",
+Drynaria bonii,type,P,,Bon,3204,,"Tonkin, Bau Phêk",,Vietnam,"Type, p.113",Kind of type not printed.
+Drynaria quercifolia,type,LINN,,Herb. Linn.,1251.12,,,,,"Type, p.114",Type of the basionym Polypodium quercifolium L. Kind of type not printed; the number is that of the LINN microfiche.
+Drynaria rigidula,holotype,S,,Thunberg,s.n.,,,,Indonesia,"Type, p.116",Java. Type of the basionym Polypodium rigidulum Sw. Isotype n.v.: not seen by the author.
+Drynaria rigidula,isotype,UPS,,Thunberg,s.n.,,,,Indonesia,"Type, p.116",Java. Type of the basionym Polypodium rigidulum Sw. Isotype n.v.: not seen by the author.
+Goniophlebium korthalsii,holotype,L,,Korthals,s.n.,,Sumatra 'occidentalis',,Indonesia,"Type, p.119",Type of the basionym Polypodium korthalsii Mett.
+Goniophlebium korthalsii,isotype,BO,,Korthals,s.n.,,Sumatra 'occidentalis',,Indonesia,"Type, p.119",Type of the basionym Polypodium korthalsii Mett.
+Goniophlebium korthalsii,isotype,L,,Korthals,s.n.,,Sumatra 'occidentalis',,Indonesia,"Type, p.119",Type of the basionym Polypodium korthalsii Mett.
+Goniophlebium percussum,type,S-PA,,Née,s.n.,,,,Mariana Islands,"Type, p.120","Type of the basionym Cyathea percussa Cav. Printed ""not traced in MA; 1 pinna in S-PA""."
+Goniophlebium percussum,holotype,K,,Wallich,296,1822,Penang & Singapore,,,"Type of synonym Marginaria verrucosa Hook., p.120","Herb. Hookerianum. Two localities printed, so no country is given."
+Goniophlebium persicifolium,type,P,,Anon.,s.n.,,,,Indonesia,"Type, p.121",Java. Type of the basionym Polypodium persicifolium Desv. Fragment in P-Juss.; kind of type not printed.
+Goniophlebium prainii,holotype,P,,Scortechini,s.n.,,,Perak,Malaysia,"Type, p.122",
+Goniophlebium prainii,figure specimen,,,FRI,52373,,,,,"Figure 4, p.123",Collector is a series code; no collector printed.
+Goniophlebium subauriculatum,holotype,L,,Blume,130,,,,Indonesia,"Type, p.124",Java. Type of the basionym Polypodium subauriculatum Blume.
+Lecanopteris crustacea,holotype,UC,,Burchard,158,,Sumatra,,Indonesia,"Type, p.126",
+Lecanopteris pumila,type,,,Blume,,,,,,"Type, p.127","Type printed as Blume, Fl. Jav. Fil. (1851), t. 94b: an illustration, no herbarium."
+Lecanopteris sinuosa,holotype,K,,Wallich,2231,,,Melaka,Malaysia,"Type, p.127",Type of the basionym Polypodium sinuosum Wall. ex Hook.
+Lecanopteris sinuosa,figure specimen,,,KEP,15593,,,,,"Figure 5, p.128",Collector is a series code; no collector printed.
+Lemmaphyllum accedens,holotype,L,,Blume,s.n.,,,,Indonesia,"Type, p.130",Java. Type of the basionym Polypodium accedens Blume.
+Lemmaphyllum accedens,isotype,BM,,Blume,s.n.,,,,Indonesia,"Type, p.130",Java. Type of the basionym Polypodium accedens Blume.
+Lemmaphyllum accedens,figure specimen,,,FRI,63010,,,,,"Figure 6A, p.131",Collector is a series code; no collector printed.
+Lemmaphyllum accedens,figure specimen,,,FRI,63041,,,,,"Figure 6B--E, p.131",Collector is a series code; no collector printed.
+Lepisorus longifolius,holotype,L,,Blume,s.n.,,W Java [Javae occidentalis],,Indonesia,"Type, p.132",Type of the basionym Grammitis longifolia Blume.
+Lepisorus longifolius,figure specimen,,,UPM,3573,,,,,"Figure 7, p.133",Collector is a series code; no collector printed.
+Leptochilus axillaris,type,MA,,Née,s.n.,,Luzon,,Philippines,"Type, p.135",Type of the basionym Acrostichum axillare Cav. n.v.: not seen by the author; kind of type not printed.
+Leptochilus decurrens,holotype,L,908.286-396,Blume,s.n.,,,,Indonesia,"Type, p.136",Java.
+Leptochilus macrophyllus,holotype,L,908.308-220,Blume,s.n.,,Bantam,,Indonesia,"Type, p.137",Java. Type of the basionym Grammitis macrophylla Blume.
+Leptochilus macrophyllus,holotype,K,,Hose,238,,,Sarawak,Malaysia,"Type of synonym Colysis acuminata Holttum, p.137",
+Leptochilus macrophyllus,isotype,BM,,Hose,238,,,Sarawak,Malaysia,"Type of synonym Colysis acuminata Holttum, p.137",
+Leptochilus macrophyllus,isotype,K,,Curtis,s.n.,,"Langkawi Is., G. Raya",Kedah,Malaysia,"Type of synonym Selliguea membranacea var. fluminalis Ridl., p.137",Only an isotype is cited.
+Leptochilus macrophyllus var. macrophyllus,figure specimen,,,FRI,36274,,,,,"Figure 8, p.139",Collector is a series code; no collector printed.
+Leptochilus macrophyllus var. pedunculatus,holotype,K,,Wallich,9,,Sylhet,,India,"Type, p.140",Type of the basionym Ceterach pedunculatum Hook. & Grev. Country as printed.
+Microsorum congregatifolium,holotype,BO,,Lörzing,5532,,"Sumatra, Deli, Sibolangit",,Indonesia,"Type, p.143",Type of the basionym Pleopeltis congregatifolia Alderw.
+Microsorum congregatifolium,isotype,L,,Lörzing,5532,,"Sumatra, Deli, Sibolangit",,Indonesia,"Type, p.143",Type of the basionym Pleopeltis congregatifolia Alderw.
+Microsorum congregatifolium,isotype,UC,,Lörzing,5532,,"Sumatra, Deli, Sibolangit",,Indonesia,"Type, p.143",Type of the basionym Pleopeltis congregatifolia Alderw.
+Microsorum congregatifolium,isotype,US,,Lörzing,5532,,"Sumatra, Deli, Sibolangit",,Indonesia,"Type, p.143",Type of the basionym Pleopeltis congregatifolia Alderw.
+Microsorum fortunei,holotype,BM,,Fortune,s.n.,,,,China,"Type, p.144",Type of the basionym Drynaria fortunei T.Moore.
+Microsorum fortunei,isotype,L,,Fortune,s.n.,,,,China,"Type, p.144",Type of the basionym Drynaria fortunei T.Moore.
+Microsorum heterocarpum,holotype,L,,Blume,s.n.,,Randja Gedeh,,Indonesia,"Type, p.144",Java. Type of the basionym Polypodium heterocarpum Blume.
+Microsorum heterocarpum,figure specimen,,,FRI,54416,,,,,"Figure 9, p.145",Collector is a series code; no collector printed.
+Microsorum insigne,holotype,L,,Zippelius,s.n.,,,,Indonesia,"Type, p.147",Java. Type of the homotypic synonym Polypodium insigne Blume.
+Microsorum insigne,holotype,BM,,Hancock,100,,Tamsui,,Taiwan,"Type of synonym Polypodium hancockii Baker, p.147",
+Microsorum insigne,isotype,K,,Hancock,100,,Tamsui,,Taiwan,"Type of synonym Polypodium hancockii Baker, p.147",
+Microsorum lucidum,type,,,Roxburgh,,,,,,"Type, p.148","Type printed as ""Roxburg drawing 1922 in Calcutta J. Nat. Hist. 4 (1844)"": an illustration, no herbarium. Basionym Polypodium lucidum Roxb."
+Microsorum membranifolium,holotype,BM,,Banks,s.n.,,Cooktown,,Australia,"Type, p.149",Type of the basionym Polypodium membranifolium R.Br.
+Microsorum membranifolium,holotype,L,908.303-605,Blume,s.n.,,,,Indonesia,"Type of synonym Polypodium nigrescens Blume, p.149",Java.
+Microsorum membranifolium,figure specimen,,,FRI,58551,,,,,"Figure 10A--B, p.150","Printed ""Microsarum membranifolium"". Collector is a series code; no collector printed."
+Microsorum membranifolium,figure specimen,,,FRI,52209,,,,,"Figure 10C--D, p.150","Printed ""Microsarum membranifolium"". Collector is a series code; no collector printed."
+Microsorum normale,holotype,BM,,Buchanan-Hamilton,s.n.,,,,Nepal,"Type, p.151",Type of the basionym Polypodium normale D.Don.
+Microsorum pteropus,holotype,L,,Blume,s.n.,,G. Toembal,,Indonesia,"Type, p.152",Java. Type of the basionym Polypodium pteropus Blume.
+Microsorum punctatum,type,,,Fothergill,s.n.,,,,China,"Type, p.154",Type of the basionym Acrostichum punctatum L. n.v.: not seen by the author; no herbarium or kind of type printed.
+Microsorum punctatum,type,L,,Blume,s.n.,,near Bogor [Buitenzorg],,Indonesia,"Type of synonym Polypodium musifolium Blume, p.154",Java. Kind of type not printed.
+Microsorum punctatum,figure specimen,,,FRI,66379,,,,,"Figure 11, p.153",Collector is a series code; no collector printed.
+Microsorum rubidum,holotype,BM,,Cuming,241,,,,Philippines,"Type, p.156",Type of the basionym Drynaria rubida J.Sm.
+Microsorum rubidum,isotype,K,,Cuming,241,,,,Philippines,"Type, p.156",Type of the basionym Drynaria rubida J.Sm.
+Microsorum rubidum,isotype,L,,Cuming,241,,,,Philippines,"Type, p.156",Type of the basionym Drynaria rubida J.Sm.
+Microsorum rubidum,isotype,P,,Cuming,241,,,,Philippines,"Type, p.156",Type of the basionym Drynaria rubida J.Sm.
+Microsorum rubidum,isotype,US,,Cuming,241,,,,Philippines,"Type, p.156",Type of the basionym Drynaria rubida J.Sm.
+Microsorum rubidum,holotype,L,,Blume,35,,,,Indonesia,"Type of synonym Polypodium longissimum Blume, p.156",Java.
+Microsorum sarawakense,holotype,K,,Hose,125,,,Sarawak,Malaysia,"Type, p.157",Type of the basionym Polypodium sarawakense Baker.
+Microsorum sarawakense,figure specimen,,,KEP,143486,,,,,"Figure 12, p.158",Collector is a series code; no collector printed.
+Microsorum scolopendria,type,,,Herb. Hermann,s.n.,,,,Sri Lanka,"Type, p.159",Type of the basionym Polypodium scolopendria Burm.f. n.v.: not seen by the author; no herbarium or kind of type printed.
+Microsorum scolopendria,figure specimen,,,FRI,5575,,,,,"Figure 13A, D, p.160",Collector is a series code; no collector printed.
+Microsorum scolopendria,figure specimen,,,FRI,63161,,,,,"Figure 13B--C, p.160",Collector is a series code; no collector printed.
+Microsorum superficiale,holotype,L,908.288-40,Blume,s.n.,,Bantam,,Indonesia,"Type, p.161",Java. Type of the basionym Polypodium superficiale Blume.
+Microsorum superficiale,type,,,Scortechini,s.n.,,,Perak,Malaysia,"Type of synonym Pleopeltis superficialis var. latifrons Bedd., p.161","Printed ""Perak?"" and n.v. (not seen by the author); no herbarium or kind of type printed."
+Microsorum zippelii,holotype,L,,Zippelius,s.n.,,,,Indonesia,"Type, p.162",Java. Type of the basionym Polypodium zippelii Blume.
+Platycerium coronarium,holotype,UKMB,,Bidin & Jaman,PL 149,,Langkawi Is.,Kedah,Malaysia,"Type of synonym Platycerium platylobum Bidin & Jaman, p.164","The name itself is typified by an illustration: plate 3 in Müller (1785), the fertile frond only."
+Platycerium coronarium,isotype,BM,,Bidin & Jaman,PL 149,,Langkawi Is.,Kedah,Malaysia,"Type of synonym Platycerium platylobum Bidin & Jaman, p.164","The name itself is typified by an illustration: plate 3 in Müller (1785), the fertile frond only."
+Platycerium coronarium,isotype,K,,Bidin & Jaman,PL 149,,Langkawi Is.,Kedah,Malaysia,"Type of synonym Platycerium platylobum Bidin & Jaman, p.164","The name itself is typified by an illustration: plate 3 in Müller (1785), the fertile frond only."
+Platycerium coronarium,isotype,U,,Bidin & Jaman,PL 149,,Langkawi Is.,Kedah,Malaysia,"Type of synonym Platycerium platylobum Bidin & Jaman, p.164","The name itself is typified by an illustration: plate 3 in Müller (1785), the fertile frond only."
+Platycerium coronarium,type,,,Müller,,,,,,"Type, p.164","Type printed as plate 3 in Müller, 1785 (the fertile frond only): an illustration, no herbarium. Basionym Osmunda coronaria König ex Müller."
+Platycerium holttumii,holotype,L,,Hennipman,3968,,Khao Yai Nat. Park,,Thailand,"Type, p.165",
+Platycerium holttumii,isotype,BKF,,Hennipman,3968,,Khao Yai Nat. Park,,Thailand,"Type, p.165",
+Platycerium holttumii,isotype,KYO,,Hennipman,3968,,Khao Yai Nat. Park,,Thailand,"Type, p.165",
+Platycerium ridleyi,holotype,SING,,Ridley,SFN 10830,,Bt. Timah,,Singapore,"Type, p.167",
+Platycerium ridleyi,isotype,P,,Ridley,SFN 10830,,Bt. Timah,,Singapore,"Type, p.167",
+Pyrrosia angustata,holotype,S,,Rottler,s.n.,,,,India,"Type, p.169","Type of the basionym Polypodium angustatum Sw. Printed ""s.d., India?""; n.v.: not seen by the author."
+Pyrrosia angustata,holotype,K,,Md. Nur,SFN 12060,,Batu Boh [Bow],Kelantan,Malaysia,"Type of synonym Cyclophorus micraster Copel., p.169",
+Pyrrosia angustata,isotype,SING,,Md. Nur,SFN 12060,,Batu Boh [Bow],Kelantan,Malaysia,"Type of synonym Cyclophorus micraster Copel., p.169",
+Pyrrosia angustata,figure specimen,,,FRI,71631,,,,,"Figure 15A--D, p.170",Collector is a series code; no collector printed.
+Pyrrosia lanceolata,holotype,BM,,Herb. Hermann,s.n.,,,,Sri Lanka,"Type, p.171",Type of the basionym Acrostichum lanceolatum L.
+Pyrrosia lanceolata,isotype,L,,Herb. Hermann,s.n.,,,,Sri Lanka,"Type, p.171",Type of the basionym Acrostichum lanceolatum L.
+Pyrrosia lanceolata,holotype,S,,Rottler,s.n.,,,,India,"Type of synonym Pyrrosia adnascens (Sw.) Ching, p.171",n.v.: not seen by the author.
+Pyrrosia lanceolata,holotype,LE,,Chamisso,s.n.,,"""Guaham & Manila""",,,"Type of synonym Niphobolus varius Kaulf., p.171","Holotype n.v.: not seen by the author. Two localities printed, so no country is given."
+Pyrrosia lanceolata,isotype,P,,Chamisso,s.n.,,"""Guaham & Manila""",,,"Type of synonym Niphobolus varius Kaulf., p.171","Holotype n.v.: not seen by the author. Two localities printed, so no country is given."
+Pyrrosia lanceolata,isotype,B,,Chamisso,s.n.,,"""Guaham & Manila""",,,"Type of synonym Niphobolus varius Kaulf., p.171","Holotype n.v.: not seen by the author. Two localities printed, so no country is given."
+Pyrrosia lanceolata,figure specimen,,,FRI,58459,,,,,"Figure 15E--G, p.170",Collector is a series code; no collector printed.
+Pyrrosia longifolia,holotype,G,,Pryon,s.n.,,,,Indonesia,"Type, p.172",Java. Type of the basionym Acrostichum longifolium Burm.f. n.v.: not seen by the author.
+Pyrrosia longifolia,figure specimen,,,Schuettpelz et al.,653B,,,,,"Figure 16A--B, p.173",
+Pyrrosia nummulariifolia,holotype,S,,Thunberg,s.n.,,,,Indonesia,"Type, p.174",Java. Type of the basionym Acrostichum nummulariifolium Sw. n.v.: not seen by the author.
+Pyrrosia penangiana,holotype,K,,Lady Dalhousie,s.n.,,,Penang,Malaysia,"Type, p.176",Type of the basionym Niphobolus penangianus Hook.
+Pyrrosia penangiana,isotype,E,,Lady Dalhousie,s.n.,,,Penang,Malaysia,"Type, p.176",Type of the basionym Niphobolus penangianus Hook.
+Pyrrosia penangiana,figure specimen,,,FRI,44513,,,,,"Figure 17A--B, p.177",Collector is a series code; no collector printed.
+Pyrrosia piloselloides,holotype,G,,Burmann,s.n.,1759,,,Indonesia,"Type, p.176",Java. Herb. Delessert. Type of the basionym Pteris piloselloides L.
+Pyrrosia piloselloides,holotype,SING,,Teruya,407,,Nam Heng Estate,Johor,Malaysia,"Type of synonym Drymoglossum piloselloides var. platycerioides Teruya, p.176",
+Pyrrosia piloselloides,figure specimen,,,FRI,58529,,,,,"Figure 15H--J, p.170",Collector is a series code; no collector printed.
+Pyrrosia rasamalae,holotype,BO,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,isotype,K,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,isotype,L,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,isotype,M,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,isotype,P,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,isotype,US,,Raciborski,83,,,,Indonesia,"Type, p.179",Java. Type of the basionym Polypodium rasamalae Racib.
+Pyrrosia rasamalae,figure specimen,,,SA,34,,,,,"Figure 16C--D, p.173",Collector is a series code; no collector printed.
+Pyrrosia stigmosa,holotype,S,,Thunberg,s.n.,,,,Indonesia,"Type, p.180",Java. Type of the basionym Polypodium stigmosum Sw. n.v.: not seen by the author.
+Pyrrosia stigmosa,figure specimen,,,FRI,64289,,,,,"Figure 17C--D, p.177",Collector is a series code; no collector printed.
+Selliguea albido-squamata,holotype,L,,Reinwardt,s.n.,,Sulawesi [Celebes],,Indonesia,"Type, p.182",Type of the basionym Polypodium albido-squamatum Blume.
+Selliguea ceratophylla,holotype,MICH,,Foxworthy,205,,G. Pueh [Mt. Poë],Sarawak,Malaysia,"Type, p.184",Type of the basionym Polypodium ceratophyllum Copel.
+Selliguea ceratophylla,holotype,SING,,Holttum,SFN 21559,,Fraser's Hill,Pahang,Malaysia,"Type of synonym Phymatodes subfasciata Holttum, p.184",
+Selliguea ceratophylla,isotype,BM,,Holttum,SFN 21559,,Fraser's Hill,Pahang,Malaysia,"Type of synonym Phymatodes subfasciata Holttum, p.184",
+Selliguea ceratophylla,isotype,K,,Holttum,SFN 21559,,Fraser's Hill,Pahang,Malaysia,"Type of synonym Phymatodes subfasciata Holttum, p.184",
+Selliguea ceratophylla,isotype,SING,,Holttum,SFN 21559,,Fraser's Hill,Pahang,Malaysia,"Type of synonym Phymatodes subfasciata Holttum, p.184",
+Selliguea enervis,holotype,MA,,Née,s.n.,,,,Mariana Islands,"Type, p.184",Type of the basionym Polypodium enerve Cav.
+Selliguea heterocarpa,holotype,L,,Reinwardt,s.n.,,Pondok Tenga,,Indonesia,"Type, p.185",Java. Type of the basionym Grammitis heterocarpa Blume.
+Selliguea heterocarpa,type,BM,,Brooks,313/S,,"Sumatra, Benculen [Bengkoelen]",,Indonesia,"Type of synonym Selliguea lima Holttum, p.185",Kind of type not printed.
+Selliguea heterocarpa,type,BO,,Brooks,313/S,,"Sumatra, Benculen [Bengkoelen]",,Indonesia,"Type of synonym Selliguea lima Holttum, p.185",Kind of type not printed.
+Selliguea heterocarpa,holotype,P,,Morgan,s.n.,,Peninsular Malaysia [Malaya],,Malaysia,"Type of synonym Polypodium morganii Zeiller, p.185",
+Selliguea heterocarpa,isotype,K,,Morgan,s.n.,,Peninsular Malaysia [Malaya],,Malaysia,"Type of synonym Polypodium morganii Zeiller, p.185",
+Selliguea laciniata,holotype,L,,van Hasselt,s.n.,,,,Indonesia,"Type, p.186",Java. Printed after the synonyms of Polypodium laciniatum Blume.
+Selliguea lateritia,holotype,K,,Godefroy-Lebeuf,862,,,,Cambodia,"Type, p.188",Type of the basionym Polypodium lateritium Baker.
+Selliguea metacoela,holotype,L,,Hallier,2942,,"Kalimantan, Liang Gagang",,Indonesia,"Type, p.189",Borneo. Type of the basionym Drymoglossum metacoelum Alderw.
+Selliguea platyphylla,holotype,P,,Commerson,s.n.,,,,Indonesia,"Type, p.190",Java. Type of the basionym Polypodium platyphyllum Sw.
+Selliguea stenophylla,holotype,L,,van Hasselt,s.n.,,"Bogor [Buitenzorg], Pasar Ipis",,Indonesia,"Type, p.191",Java. Type of the basionym Polypodium stenophyllum Blume.
+Selliguea subsparsa,holotype,K,,Beccari,s.n.,,"Sumatra, Singalan",,Indonesia,"Type, p.192",Type of the basionym Polypodium subsparsum Baker.
+Selliguea subsparsa,holotype,K,,Wray,573,,G. Hijau,Perak,Malaysia,"Type of synonym Polypodium wrayi Baker, p.192",
+Selliguea subsparsa,figure specimen,,,Jaman,UKM 5680,,,,,"Figure 19, p.193",Gramineous monomorphic form.
+Selliguea taeniata,holotype,BM,,Thunberg,s.n.,,,,Indonesia,"Type, p.194",Java. Type of the basionym Polypodium taeniatum Sw. Fragment.
+Selliguea taeniata,holotype,L,,Reinwardt,s.n.,,"Maluku, Tidore",,Indonesia,"Type of synonym Crypsinus taeniatus var. palmatus (Blume) C.Chr., p.194",Printed after Pleopeltis palmata T.Moore and Crypsinus taeniatus var. palmatus.
+Selliguea triloba,type,,,Thunberg,s.n.,,,,Indonesia,"Type, p.195",Java. Type of the basionym Polypodium trilobum Houtt. Not traced; kind of type not printed.
+Thylacopteris papillosa,holotype,L,,Zippelius,89,,,,Indonesia,"Type, p.196",Java. Type of the basionym Polypodium papillosum Blume.
