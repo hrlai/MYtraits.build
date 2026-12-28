@@ -1,0 +1,41 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Aquifoliaceae,family,accepted,,32
+Ilex,genus,accepted,,10
+Ilex beccariana,species,accepted,,32
+Ilex borneensis,species,accepted,,41
+Ilex celebensis var. ranauana,variety,accepted,The only variety in the region: it carries the description of the species.,43
+Ilex cissoidea,species,accepted,,44
+Ilex cymosa,species,accepted,,49
+Ilex glomerata,species,accepted,,39
+Ilex havilandii,species,accepted,,41
+Ilex hypoglauca,species,accepted,,41
+Ilex jacobsii,species,accepted,,39
+Ilex kelabitana,species,accepted,,35
+Ilex macrophylla,species,accepted,,51
+Ilex malaccensis,species,accepted,,45
+Ilex megaphylla,species,accepted,,35
+Ilex mesilauensis,species,accepted,Fruits unknown: no fruit value copied down.,32
+Ilex nervulosa,species,accepted,,42
+Ilex oppositifolia,species,accepted,,48
+Ilex orestes,species,accepted,,39
+Ilex promecophylla,species,accepted,,43
+Ilex spicata,species,accepted,,45
+Ilex triflora,species,accepted,,41
+Ilex wallichii,species,accepted,,46
+Ilex zygophylla,species,accepted,,45
+Ilex laurocerasus,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Fruits unknown: no fruit value copied down.",33
+Ilex apiensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",19
+Ilex ijuensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",19
+Ilex stapfiana,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",36
+Ilex fruticosa,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",20
+Ilex kinabaluensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",35
+Ilex revoluta,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",36
+Ilex clethriflora,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",35
+Ilex clemensiae,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",39
+Ilex poiensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",20
+Ilex sarawaccensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",21
+Ilex keranjiensis,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species. Inflorescences unknown: no flower or inflorescence value copied down.",21
+Ilex renae,species,accepted,"Described only in the key to Ilex species (pp. 3--9), in full: scored like the numbered species.",34
+Ilex celebensis,species,accepted,No description at species rank: see var. ranauana.,0
+Ilex spicata var. spicata,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
+Ilex spicata var. harmsiana,variety,key annotation,"Variety described only in a key to varieties: not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0

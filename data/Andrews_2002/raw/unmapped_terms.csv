@@ -1,0 +1,68 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,39,Aquifoliaceae,"One genus, Ilex, with over 400 species and a discontinuous cosmopolitan distribution",1
+leaves,glands,36,Aquifoliaceae,punctate or epunctate beneath,1
+leaf petiole,indumentum,31,Ilex beccariana,petiole glabrous,9
+pyrenes,count,31,Ilex apiensis,pyrenes 5,3
+pyrenes,description,30,Ilex apiensis,round and lineate,3
+inflorescences,indumentum,28,Ilex beccariana,Inflorescences pubescent,9
+leaf intercostal veins,venation,20,Ilex beccariana,intercostal venation broadly reticulate,9
+leaf lateral veins,count,20,Ilex beccariana,lateral veins 7--12 pairs,9
+leaf lateral veins,description,20,Ilex beccariana,subopposite to alternate,9
+fruits,description,19,Ilex apiensis,Fruits (immature) globose,3
+leaf intercostal veins,description,18,Ilex beccariana,obscure on both surfaces,9
+stalk,indumentum,18,Ilex beccariana,stalk pubescent,9
+stalk,size,18,Ilex beccariana,c. 5 mm long,9
+leaf midrib,indumentum,17,Ilex beccariana,midrib glabrous,9
+leaf petiole,description,16,Ilex borneensis,deeply channelled above when dried,9
+leaf midrib,description,13,Ilex beccariana,sunken above,9
+twigs,description,13,Ilex beccariana,Twigs somewhat thickened,9
+inner bark,colour,12,Ilex borneensis,inner bark greenish,9
+sapwood,colour,12,Ilex borneensis,Sapwood yellowish,9
+twigs,colour,10,Ilex cissoidea,channelled and black when dried,11
+bark,description,8,Ilex borneensis,thin,9
+fruits,size,8,Ilex apiensis,c. 4.5 mm in diameter,3
+fruits,colour,6,Ilex borneensis,green to orange,10
+inflorescences,description,6,Ilex apiensis,Inflorescences unknown,3
+inner bark,description,6,Ilex cissoidea,inner bark variable in colour,11
+leaf apex,description,6,Ilex havilandii,apex emarginate,14
+female flowers,description,5,Ilex beccariana,females unknown,9
+infructescences,indumentum,5,Ilex apiensis,Infructescences glabrous,3
+inner bark,texture,4,Ilex cymosa,coarse (gritty) and fibrous,12
+leaves,colour,4,Ilex beccariana,drying blackish above,9
+leaves,description,4,Ilex fruticosa,bullate,5
+leaves,indumentum,3,Ilex cissoidea,usually glabrous above,11
+sapwood,description,3,Ilex cissoidea,Sapwood watery,11
+male flowers,description,2,Ilex jacobsii,males unknown,16
+sepals,persistence,2,Aquifoliaceae,persistent or semideciduous,1
+bark,texture,1,Ilex promecophylla,granular,22
+bracts,description,1,Ilex cymosa,acute or acuminate,12
+bracts,indumentum,1,Ilex cymosa,bracts glabrous,12
+bracts,persistence,1,Ilex cymosa,subpersistent,12
+buttresses,description,1,Ilex borneensis,without buttresses,9
+buttresses,size,1,Ilex macrophylla,60 cm wide,17
+disc,description,1,Aquifoliaceae,disk absent,1
+embryo,description,1,Aquifoliaceae,embryo minute and straight,1
+endosperm,description,1,Aquifoliaceae,endosperm abundant,1
+endosperm,texture,1,Aquifoliaceae,fleshy,1
+female flowers,colour,1,Ilex zygophylla,pink in bud,25
+flowers,colour,1,Ilex oppositifolia,white inside,21
+flowers,description,1,Aquifoliaceae,Flowers small,1
+foliage,description,1,Ilex,Other foliage,2
+fruits,count,1,Ilex borneensis,20--26  mm diameter,9
+fruits,indumentum,1,Ilex apiensis,pubescent,3
+lenticels,colour,1,Ilex mesilauensis,lenticels white,19
+new growth,indumentum,1,Ilex celebensis var. ranauana,new growth shortly pubescent,10
+pericarp,description,1,Ilex glomerata,pericarp thick,13
+pyrenes,indumentum,1,Ilex clemensiae,densely villous,7
+sap,colour,1,Ilex mesilauensis,sap from outside of wood turns green on exposure,19
+sapwood,texture,1,Ilex celebensis var. ranauana,Sapwood hard,10
+seeds,description,1,Aquifoliaceae,Seeds pendulous surrounded by a stony endocarp,1
+sepals,count,1,Aquifoliaceae,sepals 4--6(rarely more),1
+sepals,fusion,1,Aquifoliaceae,rarely free,1
+stalk,description,1,Ilex wallichii,thickened at apex,25
+stamens,description,1,Aquifoliaceae,stamens usually the same number as petals,1
+stamens,fusion,1,Aquifoliaceae,alternate and slightly adherent to petals or free,1
+stigma,description,1,Aquifoliaceae,stigma capitate,1
+stipules,persistence,1,Aquifoliaceae,caducous,1
+style,description,1,Aquifoliaceae,style short or absent,1
+twigs,indumentum,1,Ilex hypoglauca,Twigs pubescent when young,14

@@ -1,0 +1,26 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Helicia,genus,accepted,21,
+Helicia attenuata,species,accepted,61,
+Helicia excelsa,species,accepted,62,
+Helicia fuscotomentosa,species,accepted,61,
+Helicia maxwelliana,species,accepted,53,
+Helicia obovata,species,accepted,55,
+Helicia petiolaris,species,accepted,66,
+Helicia pterygota,species,accepted,60,
+Helicia robusta,species,accepted,0,No description at species rank: see the variety.
+Helicia robusta var. robusta,variety,accepted,63,The only variety in the region: it carries the description of the species.
+Helicia rufescens,species,accepted,55,
+Helicia serrata,species,accepted,0,No description at species rank: see the variety.
+Helicia serrata var. serrata,variety,accepted,69,The only variety in the region: it carries the description of the species.
+Helicia sessilifolia,species,accepted,48,
+Helicia sp. A,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Helicia symplocoides,species,accepted,34,Flowers unknown: no flower or inflorescence value copied down.
+Heliciopsis,genus,accepted,18,
+Heliciopsis artocarpoides,species,accepted,61,
+Heliciopsis litseifolia,species,accepted,60,
+Heliciopsis mahmudii,species,accepted,40,Fruits unknown: no fruit value copied down.
+Heliciopsis montana,species,accepted,61,
+Heliciopsis percoriacea,species,accepted,45,Fruits unknown: no fruit value copied down.
+Heliciopsis rufidula,species,accepted,45,
+Heliciopsis velutina,species,accepted,56,
+Proteaceae,family,accepted,22,

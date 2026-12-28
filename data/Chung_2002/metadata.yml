@@ -1,0 +1,845 @@
+source:
+  dataset:
+    key: Chung_2002
+    bibtype: InBook
+    year: 2002
+    author: R. C. K. Chung
+    title: Proteaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 4
+    editor: E. Soepadmo and L. G. Saw and R. C. K. Chung
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 169--201
+    isbn: 983-2181-27-5
+    doi: 10.26525/TFSS4005
+contributors:
+  data_collectors:
+    - last_name: Chung
+      given_name: R. C. K.
+      ORCID: .na
+      affiliation: Forest Research Institute Malaysia, Kepong, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2002'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Proteaceae of Sabah and Sarawak (12 named
+    species of Helicia and 7 of Heliciopsis), extracted from the family
+    treatment in the Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/TFSS/Proteaceae.pdf, PDF pages
+    8--40, printed 169--201) is born-digital. Rows come from its text
+    layer (flora_read_pdf_lines()); the text-layer checks flagged no
+    damaged page. raw/segment_source.R segments the text and drops the
+    keys and figure pages; raw/build_trait_data.R splits each description
+    into sentences, ';' pieces and ',' clauses, assigns each clause to an
+    organ and scores configured traits. Every unscored clause stays in
+    raw/trait_data.csv as an unmapped row, as do the later paragraphs
+    (Distribution, Ecology, Uses, Notes; one row per sentence).
+    Unqualified single-level family and genus values are copied to member
+    species silent on the trait (trait_scoring_method inferred_from_family
+    or inferred_from_genus); numbers are not copied, and 'Fruits unknown'
+    and 'Flowers unknown' block copying of those organs.
+  original_file: |
+    Proteaceae.pdf (Chung 2002, Tree Flora of Sabah and Sarawak vol. 4,
+    pp. 169--201)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R)
+    with the columns added by flora_make_data(). Taxon names are as
+    printed. Scored are the family, 2 genera, 17 species, and Helicia
+    robusta var. robusta and Helicia serrata var. serrata, the only
+    varieties of their species in the region, which carry the
+    descriptions. Helicia sp. A (p. 189) is unnamed and not scored
+    (question 2). Heliciopsis has unlobed and deeply lobed leaves,
+    described apart: their values are kept apart in entity_measured
+    ('unlobed leaf', 'deeply lobed leaf') and never merged. Colours and
+    gloss of dried leaves and fruits, and organs described as immature
+    (Heliciopsis rufidula), are not scored. Species values have
+    population region Sabah and Sarawak (TFSS guide); copied values have
+    none. The most frequent unmapped characters are vein number and
+    relief, disk glands, hairs of petioles, rachis, pedicels and
+    perianths, and how far the paired pedicels are joined (summary in
+    raw/unmapped_terms.csv). Type and figure specimens are in
+    raw/Chung_2002_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour from the Bark clause; inner bark and sapwood
+      excluded; compound colours score every word.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark 'smooth'; 'cracked', 'hoop-marked' and
+      'lenticellate' have no level.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anthers 'basifixed' (family description), copied to species.
+  - var_in: flower_anther_connective_extension
+    unit_in: .na
+    trait_name: flower_anther_connective_extension
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Connective 'apiculate' (genus descriptions) as present_general,
+      as in Kiew_2002; copied to species.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anthers 'dehiscing lengthwise' (family description), copied to
+      species.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length as stated; male flower in entity_measured for
+      Heliciopsis. Sterile anthers of female flowers not scored.
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anthers 'introrse' (family description), copied to species.
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the bracts of the inflorescence.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens (family and genus descriptions).
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Filaments 'connate with tepals to various degree' (family
+      description) as adnate.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovules 'hanging from top of the cavity' (Heliciopsis) as
+      apical, copied to species.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary 'superior' (family description), copied to species.
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules per ovary, which has one locule (genus descriptions).
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of perianth segments (tepals) in the family and genus
+      descriptions.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers 'radially symmetrical or sometimes bilaterally
+      symmetrical' (family description).
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the perianth, one whorl of four tepals; scored as
+      sepal length following the provisional rule for flowers with
+      one perianth whorl.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary '1-loculed' (family description) counted as one carpel.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers 'bisexual' (Helicia) or 'unisexual' (Heliciopsis),
+      copied to species.
+  - var_in: flower_style_shape
+    unit_in: .na
+    trait_name: flower_style_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Style 'filiform' (Helicia), copied to species.
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits 'usually' or 'mostly' indehiscent (family and Helicia
+      descriptions); not copied to species.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of the fruit 'L x W'.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape words; 'depressed ovoid' has no level.
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit 'glabrous' or 'tomentose'.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit or pericarp 'smooth', or with vertical ribs as ribbed.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit a 'drupe' (Heliciopsis), copied to species with known
+      fruits; 'nut- or drupe-like' (Helicia) as nut and drupe, not
+      copied.
+  - var_in: fruit_wall_thickness
+    unit_in: unit
+    trait_name: fruit_wall_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pericarp thickness; thickness of single pericarp layers not
+      scored.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of the fruit 'L x W'.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length as stated; one sex in entity_measured
+      where only one is known. Length of the flowerless base not
+      scored.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence kind ('racemose', from the genus, copied to
+      species) and position ('axillary', 'subterminal' as terminal).
+      'Borne on leafless older branches' has no level, and 'solitary'
+      said of the whole inflorescence is not scored.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Apex clause of the unlobed lamina; 'emarginate' has no level;
+      the apex of leaf lobes not scored.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'spiral'.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Base clause of the lamina; 'decurrent' and 'auriculate' as
+      'nearly auriculate' have no level.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Glabrous when both surfaces are, hairy when a surface is hairy;
+      glabrescent leaves not scored. Hairs only on the midrib or
+      veins count as hairy, with a note (user decision, 2026-12-28).
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Present when the lateral veins are said to form an
+      intramarginal vein, veins or loops.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of the lamina 'L x W'. Unlobed and deeply lobed
+      leaves of Heliciopsis are kept apart in entity_measured; the
+      size of single lobes is not scored.
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'unlobed' or 'deeply lobed'; the value for Helicia is
+      copied to species. Deeply lobed is scored only where such
+      leaves are described.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Margin clause of the lamina ('serrate' as toothed_serrate,
+      'minute teeth' as toothed).
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Margin 'plane' as flat, 'recurved' as revolute.
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'sessile or petiolate' (genus descriptions); not copied
+      to species.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Subopposite' as opposite and 'verticillate' as whorled in the
+      leaf sentence.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape words of the lamina; the shape of single lobes not
+      scored.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules 'absent' (family description), copied to species.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of the lamina 'L x W'; see leaf_length.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pedicel length as stated; the length over which paired pedicels
+      are joined not scored.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length as stated; unlobed and deeply lobed leaves of
+      Heliciopsis kept apart in entity_measured.
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole thickness as stated.
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stem diameter given beside the height of the tree.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit words at the start of the description; 'treelet' as tree.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height as stated.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape words (genus descriptions).
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seeds per fruit (family and genus descriptions); 'seed 1 ... or
+      seeds 2' (Heliciopsis) as a minimum and a maximum.
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Plants dioecious' (Heliciopsis), copied to species.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs on mature twigs; twigs that lose their hairs with age not
+      scored.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twigs 'terete', entity_measured twigs; young parts not scored.
+substitutions:
+  - trait_name: bark_colour
+    find: 'brownish'
+    replace: 'brown'
+  - trait_name: bark_colour
+    find: 'brownish grey'
+    replace: 'brown grey'
+  - trait_name: bark_colour
+    find: 'dark_brown'
+    replace: 'brown_dark'
+  - trait_name: bark_colour
+    find: 'grey blackish'
+    replace: 'grey black'
+  - trait_name: bark_colour
+    find: 'grey dark_brown'
+    replace: 'grey brown_dark'
+  - trait_name: bark_colour
+    find: 'greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'greyish green brown'
+    replace: 'grey green brown'
+  - trait_name: bark_colour
+    find: 'greyish white yellow'
+    replace: 'grey white yellow'
+  - trait_name: flower_anther_connective_extension
+    find: 'apiculate'
+    replace: 'present_general'
+  - trait_name: flower_anther_dehiscence
+    find: 'lengthwise'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'connate with tepals'
+    replace: 'adnate'
+  - trait_name: flower_gynoecium_placentation
+    find: 'from_top_of_the_cavity'
+    replace: 'apical'
+  - trait_name: flower_perianth_symmetry
+    find: 'bilaterally_symmetrical'
+    replace: 'zygomorphic'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: fruit_shape
+    find: 'cylindric ellipsoid'
+    replace: 'cylindrical ellipsoid'
+  - trait_name: fruit_shape
+    find: 'ellipsoid flattened_laterally'
+    replace: 'ellipsoid flattened'
+  - trait_name: fruit_shape
+    find: 'ellipsoid ovoid subglobose'
+    replace: 'ellipsoid ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'ellipsoid subglobose'
+    replace: 'ellipsoid globoid'
+  - trait_name: fruit_shape
+    find: 'ellipsoid subglobose ovoid obovoid'
+    replace: 'ellipsoid globoid ovoid obovoid'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_surface_hairs
+    find: 'tomentose'
+    replace: 'hairy'
+  - trait_name: fruit_surface_texture
+    find: 'vertical_ribs'
+    replace: 'ribbed'
+  - trait_name: inflorescence_type
+    find: 'axillary subterminal'
+    replace: 'axillary terminal'
+  - trait_name: inflorescence_type
+    find: 'racemose'
+    replace: 'raceme'
+  - trait_name: inflorescence_type
+    find: 'racemose axillary'
+    replace: 'raceme axillary'
+  - trait_name: inflorescence_type
+    find: 'subterminal'
+    replace: 'terminal'
+  - trait_name: inflorescence_type
+    find: 'subterminal axillary'
+    replace: 'terminal axillary'
+  - trait_name: leaf_apex_shape
+    find: 'acuminate subacute'
+    replace: 'acuminate acute'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric'
+    replace: 'oblique'
+  - trait_name: leaf_base_shape
+    find: 'obtuse truncate subcordate'
+    replace: 'obtuse truncate cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'subacute'
+    replace: 'acute'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded'
+    replace: 'cordate rounded'
+  - trait_name: leaf_base_shape
+    find: 'subcordate truncate'
+    replace: 'cordate truncate'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intramarginal_vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intramarginal_veins'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_lobation
+    find: 'unlobed deeply_lobed'
+    replace: 'unlobed lobed_deep'
+  - trait_name: leaf_margin
+    find: 'entire serrate'
+    replace: 'entire toothed_serrate'
+  - trait_name: leaf_margin
+    find: 'entire teeth'
+    replace: 'entire toothed'
+  - trait_name: leaf_margin
+    find: 'serrate'
+    replace: 'toothed_serrate'
+  - trait_name: leaf_margin
+    find: 'subentire teeth'
+    replace: 'entire toothed'
+  - trait_name: leaf_margin
+    find: 'teeth'
+    replace: 'toothed'
+  - trait_name: leaf_margin_posture
+    find: 'plane'
+    replace: 'flat'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_petiole_presence
+    find: 'sessile petiolate'
+    replace: 'petiole_absent petiole_present'
+  - trait_name: leaf_petiole_presence
+    find: 'sessile petioled'
+    replace: 'petiole_absent petiole_present'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite'
+    replace: 'opposite'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite verticillate'
+    replace: 'opposite whorled'
+  - trait_name: leaf_phyllotaxis
+    find: 'verticillate'
+    replace: 'whorled'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic'
+    replace: 'widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic obovate oblong'
+    replace: 'widely_elliptical obovate oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic broadly_elliptic'
+    replace: 'elliptical widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic narrowly_oblong'
+    replace: 'elliptical narrowly_oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong'
+    replace: 'elliptical oblong'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic'
+    replace: 'narrowly_elliptical'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic lanceolate'
+    replace: 'narrowly_elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic'
+    replace: 'oblong elliptical'
+  - trait_name: leaf_shape
+    find: 'obovate broadly_obovate oblong'
+    replace: 'obovate widely_obovate oblong'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules_absent'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'treelet'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'treelet tree'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: seed_shape
+    find: 'globose hemispherical'
+    replace: 'globoid hemispheric'
+  - trait_name: seed_shape
+    find: 'subglobose hemispheric'
+    replace: 'globoid hemispheric'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    Measurements that look misprinted. The unlobed leaves of Heliciopsis
+    artocarpoides have a petiole '(0.5--)0.8--1.4 mm long' and 1--3 mm
+    thick, while the key gives 8--14 cm (both p. 191). The length is
+    not scored. Should it be 8--14 cm? The perianth of Helicia obovata is
+    printed '(12--16--)25--28 mm' (p. 177); only 25--28 mm is scored.
+    Is 12--16 mm the length in bud?
+  question2: |
+    An unnamed species. 'Helicia sp. A' (p. 189, Clemens 55095, from c.
+    3400 m on Mt. Kinabalu) is not scored. Has it been named since?
+  question3: |
+    'Connective apiculate' as a connective extension. Both genera have
+    'connective apiculate' (pp. 171, 190). It is scored as an extension of
+    the connective above the anther, as in Kiew_2002, and copied to the
+    species. Confirm.
+  question4: |
+    'Subterminal' inflorescences. They are scored as terminal (Helicia
+    excelsa, H. obovata, H. pterygota; pp. 174--182). Confirm.
