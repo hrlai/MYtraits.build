@@ -136,7 +136,7 @@ Mimusops,genus,species,,,,,,flower_structural_carpels_count,x,ovary 6--8-loculed
 Mimusops,genus,species,,,,,,flower_structural_carpels_count,x,ovary 6--8-loculed,8,8,maximum,{count},"Description, p.269",74,269,Ovary locules counted as carpels.,Chai_2002,8,inferred_from_genus
 Mimusops,genus,species,,,,,,seeds_per_fruit,x,1--6-seeded,1,1,minimum,{count}/{count},"Description, p.269",74,269,,Chai_2002,1,inferred_from_genus
 Mimusops,genus,species,,,,,,seeds_per_fruit,x,1--6-seeded,6,6,maximum,{count}/{count},"Description, p.269",74,269,,Chai_2002,6,inferred_from_genus
-Palaquium,genus,species,,commonly,,,,leaf_arrangement,x,well-spaced along twigs or more commonly clustered near ends of twigs,clustered,clustered,mode,,"Description, p.271",76,271,,Chai_2002,clustered,inferred_from_genus
+Palaquium,genus,species,,more commonly,,,,leaf_arrangement,x,well-spaced along twigs or more commonly clustered near ends of twigs,clustered,clustered,mode,,"Description, p.271",76,271,,Chai_2002,clustered,inferred_from_genus
 Palaquium,genus,species,,,,,,leaf_arrangement,x,leaves spirally arranged,spiral,spiral,mode,,"Description, p.271",76,271,,Chai_2002,spiral,inferred_from_genus
 Palaquium,genus,species,,,,,,leaf_margin,x,margin entire,entire,entire,mode,,"Description, p.271",76,271,,Chai_2002,entire,inferred_from_genus
 Palaquium,genus,species,,,,,,leaf_stipule_presence,x,"Stipules often present, commonly small and caducous",stipules,stipule_present,mode,,"Description, p.271",76,271,Chai_2002 question 1.,Chai_2002,stipules,inferred_from_genus
