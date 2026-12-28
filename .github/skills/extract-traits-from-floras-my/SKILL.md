@@ -958,6 +958,10 @@ from the other source, then check:
    with the matched name: a homonym can match exactly and be wrong (Andrews_2002
    p. 17: *Ilex macrophylla* Wall. ex Hook.f. is *I. malayana*, but matched
    Blume's *I. macrophylla*, a synonym of *I. latifolia*).
+   Do the same for genera, and check that each matched name is in the family
+   of the treatment (Nooteboom_2013: *Davallia hymenophylloides* (Blume) Kuhn
+   matched *Lindsaea pectinata*, in another family; Hovenkamp_2013: the fern
+   genus *Belvisia* matched one in Lecythidaceae).
    Rerun `dataset_process()`, then `build_update_taxon_list()` adds the new
    aligned names to `config/taxon_list.csv`. Report unmatched names and the
    fuzzy matches kept.

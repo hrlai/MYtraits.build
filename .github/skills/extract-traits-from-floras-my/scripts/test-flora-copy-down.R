@@ -56,7 +56,15 @@ stopifnot(
   !.flora_names_alt("Dioecious shrubs or trees", "dioecious"),
   !.flora_names_alt("Fruit a straight or twisted capsule", "capsule"),
   .flora_names_alt("thyrsoid or corymbose", "corymb"),
-  !.flora_names_alt("base slightly to strongly asymmetric", "asymmetric")
+  !.flora_names_alt("base slightly to strongly asymmetric", "asymmetric"),
+  # (Parris_2010 p. 188)
+  !.flora_names_alt("Stipes winged to base", "winged")
+)
+# a cited statement keeps its source (Lecanopteris, Hovenkamp_2013)
+stopifnot(
+  flora_copy_down(mutate(h2, source_id = "A_1968"), own2, mem)$source_id ==
+    "A_1968",
+  "source_id" %notin% names(o2)
 )
 o4 <- flora_copy_down(
   mutate(h2, trait_value_raw = "axillary (Hydrocleys)"),

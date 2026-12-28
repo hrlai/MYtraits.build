@@ -96,7 +96,11 @@ flora_trait_data_cols <- c(
     # (Anacolosa and Strombosia, Phoon_2012 pp. 301, 320)
     str_remove_all(
       str_to_lower(raw),
-      "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+"
+      paste0(
+        "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+|",
+        # an extent, not a choice: "winged to base" (Parris_2010 p. 188)
+        "\\bto (the )?(base|apex|wing)\\b"
+      )
     ),
     # not a number: "a nut, to 5 per flower" (Eurycoma, Kulip_1995 p. 431)
     "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?!\\d+ )(?:[a-z]+ly\\s+)?([[:alnum:]-]+)"
@@ -175,6 +179,8 @@ flora_trait_data_cols <- c(
 #     (group > genus > family) is copied, even when its row failed a rule
 #     above; then nothing is copied (Castanopsis, Soepadmo_2000).
 # Optional columns of higher_rows, filled by the parser:
+#   source_id        the work a statement is cited from (Holttum 1968 for
+#                    Lecanopteris, Hovenkamp_2013); copied with the value;
 #   piece_qualified  TRUE when a commonness word earlier in the piece
 #                    qualifies the row ("Bark generally greyish, smooth":
 #                    smooth; Kochummen_2000); not copied;
@@ -219,6 +225,10 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   }
   if ("piece_text" %notin% names(higher_rows)) {
     higher_rows$piece_text <- NA_character_
+  }
+  has_source <- "source_id" %in% names(higher_rows)
+  if (!has_source) {
+    higher_rows$source_id <- NA_character_
   }
   # A qualified row that adds no level is no alternative ("leaves opposite,
   # rarely subopposite": `usually` + `rarely`, both `opposite`; Syzygium,
@@ -379,7 +389,8 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       trait_value_raw,
       entity_measured,
       pdf_page,
-      printed_page
+      printed_page,
+      source_id
     ) |>
     distinct(from, from_rank, trait, entity_measured, value, .keep_all = TRUE)
   # Most specific rank that states the trait for each member, counting rows
@@ -437,8 +448,12 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
           infrageneric_group = "Group"
         ),
         "description"
-      )
+      ),
+      source_id
     )
+  if (!has_source) {
+    copied$source_id <- NULL
+  }
   copied$trait <- str_remove(copied$trait, "@.*$")
   rejected$trait <- str_remove(rejected$trait, "@.*$")
   attr(copied, "rejected") <- rejected

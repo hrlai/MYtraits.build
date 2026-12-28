@@ -804,8 +804,8 @@ substitutions:
     find: 'elliptic ovate oblong'
     replace: 'elliptical ovate oblong'
   - trait_name: leaf_shape
-    find: 'linear elliptic ovate'
-    replace: 'linear elliptical ovate'
+    find: 'linear-elliptic elliptic ovate'
+    replace: 'linear_elliptical elliptical ovate'
   - trait_name: leaf_shape
     find: 'oblong broadly_elliptic'
     replace: 'oblong widely_elliptical'

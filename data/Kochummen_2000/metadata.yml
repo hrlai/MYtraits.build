@@ -951,8 +951,8 @@ substitutions:
     find: 'elliptic obovate oblong'
     replace: 'elliptical obovate oblong'
   - trait_name: leaf_shape
-    find: 'elliptic obovate spathulate rhomboid'
-    replace: 'elliptical obovate spathulate rhomboidal'
+    find: 'deltoid elliptic obovate spathulate rhomboid'
+    replace: 'deltate elliptical obovate spathulate rhomboidal'
   - trait_name: leaf_shape
     find: 'elliptic ovate lanceolate'
     replace: 'elliptical ovate lanceolate'
@@ -984,8 +984,8 @@ substitutions:
     find: 'oblanceolate elliptic'
     replace: 'oblanceolate elliptical'
   - trait_name: leaf_shape
-    find: 'oblanceolate oblong elliptic'
-    replace: 'oblanceolate oblong elliptical'
+    find: 'narrowly_oblanceolate oblong elliptic'
+    replace: 'narrowly_oblanceolate oblong elliptical'
   - trait_name: leaf_shape
     find: 'oblong elliptic'
     replace: 'oblong elliptical'
