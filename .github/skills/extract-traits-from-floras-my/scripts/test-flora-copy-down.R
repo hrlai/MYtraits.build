@@ -64,6 +64,24 @@ o4 <- flora_copy_down(
   mem
 )
 stopifnot(nrow(o4) == 0)
+# ... also after "in" (Rhizophoraceae, Madani_1995 p. 321); "many" that ends its
+# phrase is a count ("ovules many", Fagraea, Wong_1996 p. 191)
+stopifnot(
+  map_int(
+    c("axillary (in Rhizophora)", "axillary, ovules many", "axillary in many"),
+    \(x) nrow(flora_copy_down(mutate(h2, trait_value_raw = x), own2, mem))
+  ) ==
+    c(0, 1, 0)
+)
+# ... but not when it names the taxon described (Duabanga, Bojo_1995 p. 443)
+stopifnot(
+  nrow(flora_copy_down(
+    mutate(h2, block = "Duabanga", trait_value_raw = "axillary (in Duabanga)"),
+    own2,
+    mutate(mem, genus = "Duabanga")
+  )) ==
+    1
+)
 # "many" scopes a statement, but not as a count ("1(-many)-seeded nuts",
 # Ashton_2004)
 stopifnot(

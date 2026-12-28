@@ -165,7 +165,8 @@ flora_trait_data_cols <- c(
 #   - the statement names exactly one term, counting terms with no level:
 #     "symmetric or slightly oblique" is not "all oblique" (.flora_names_alt);
 #   - drop statements scoped to some members ("most", "many", "in some") or
-#     naming a genus in brackets ("(Hydrocleys)");
+#     naming a genus in brackets ("(Hydrocleys)", "(in Rhizophora)"), unless
+#     it is the taxon described ("(in Duabanga)", Bojo_1995 p. 443);
 #   - never numbers; never a "sometimes" or "often" statement from genus level;
 #   - copy only if every member that scores the trait itself includes the level;
 #   - entity_measured (e.g. male / female flowers) is part of the trait: test
@@ -286,12 +287,20 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       !str_detect(trait_value_clean, " ") | coalesce(single_term, FALSE),
       # "many" as a count ("1(-many)-seeded nuts", Ashton_2004; "few- to
       # many-branched", Pereira_1996 p. 135) and "at most" as a limit
-      # ("appendage at most 1½x the length", Vatica) do not scope the statement
+      # ("appendage at most 1½x the length", Vatica) do not scope the statement;
+      # "many" that ends its phrase is a count too ("ovules many", Fagraea,
+      # Wong_1996 p. 191), but not in "in many"
       !str_detect(
         trait_value_raw,
-        "\\b(in some|(?<!at )most|(?<![(\\x{2013}-])many(?!-)|some species)\\b"
+        paste0(
+          "\\b(in some|in many|(?<!at )most|some species|",
+          "(?<![(\\x{2013}-])many(?!-|\\s*([,;.)]|$)))\\b"
+        )
       ),
-      !str_detect(trait_value_raw, "\\([A-Z][a-z]+\\)")
+      !str_detect(
+        str_remove_all(trait_value_raw, fixed(paste0("(in ", block, ")"))),
+        "\\((in )?[A-Z][a-z]+\\)"
+      )
     )
   alt <- map2_lgl(
     higher$trait_value_raw,
