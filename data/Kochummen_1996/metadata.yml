@@ -998,6 +998,15 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'terminal racemose_panicle'
     replace: 'terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'in_the_axils_of_upper_leaves'
+    replace: 'axillary'
+  - trait_name: inflorescence_type
+    find: 'panicle terminal in_the_axils_of_upper_leaves'
+    replace: 'panicle terminal axillary'
+  - trait_name: inflorescence_type
+    find: 'terminal in_the_axils_of_upper_leaves'
+    replace: 'terminal axillary'
 taxonomic_updates:
   - find: Pleiogynium timorense
     replace: Pleiogynium timoriense
