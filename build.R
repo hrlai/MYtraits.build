@@ -117,6 +117,10 @@ DeWilde_2021_config <- dataset_configure("data/DeWilde_2021/metadata.yml", defin
 DeWilde_2021_raw <- dataset_process("data/DeWilde_2021/data.csv", DeWilde_2021_config, schema, resource_metadata, unit_conversions)
 DeWilde_2021 <- dataset_update_taxonomy(DeWilde_2021_raw, taxon_list)
 
+Haron_1996_config <- dataset_configure("data/Haron_1996/metadata.yml", definitions)
+Haron_1996_raw <- dataset_process("data/Haron_1996/data.csv", Haron_1996_config, schema, resource_metadata, unit_conversions)
+Haron_1996 <- dataset_update_taxonomy(Haron_1996_raw, taxon_list)
+
 Hou_2000_config <- dataset_configure("data/Hou_2000/metadata.yml", definitions)
 Hou_2000_raw <- dataset_process("data/Hou_2000/data.csv", Hou_2000_config, schema, resource_metadata, unit_conversions)
 Hou_2000 <- dataset_update_taxonomy(Hou_2000_raw, taxon_list)
@@ -180,6 +184,10 @@ Kochummen_2000 <- dataset_update_taxonomy(Kochummen_2000_raw, taxon_list)
 Kulip_1995_config <- dataset_configure("data/Kulip_1995/metadata.yml", definitions)
 Kulip_1995_raw <- dataset_process("data/Kulip_1995/data.csv", Kulip_1995_config, schema, resource_metadata, unit_conversions)
 Kulip_1995 <- dataset_update_taxonomy(Kulip_1995_raw, taxon_list)
+
+Latiff_1996_config <- dataset_configure("data/Latiff_1996/metadata.yml", definitions)
+Latiff_1996_raw <- dataset_process("data/Latiff_1996/data.csv", Latiff_1996_config, schema, resource_metadata, unit_conversions)
+Latiff_1996 <- dataset_update_taxonomy(Latiff_1996_raw, taxon_list)
 
 Lim_2010_config <- dataset_configure("data/Lim_2010/metadata.yml", definitions)
 Lim_2010_raw <- dataset_process("data/Lim_2010/data.csv", Lim_2010_config, schema, resource_metadata, unit_conversions)
@@ -301,6 +309,10 @@ Wong_1995_2_config <- dataset_configure("data/Wong_1995_2/metadata.yml", definit
 Wong_1995_2_raw <- dataset_process("data/Wong_1995_2/data.csv", Wong_1995_2_config, schema, resource_metadata, unit_conversions)
 Wong_1995_2 <- dataset_update_taxonomy(Wong_1995_2_raw, taxon_list)
 
+Wong_1996_config <- dataset_configure("data/Wong_1996/metadata.yml", definitions)
+Wong_1996_raw <- dataset_process("data/Wong_1996/data.csv", Wong_1996_config, schema, resource_metadata, unit_conversions)
+Wong_1996 <- dataset_update_taxonomy(Wong_1996_raw, taxon_list)
+
 Wong_2010_config <- dataset_configure("data/Wong_2010/metadata.yml", definitions)
 Wong_2010_raw <- dataset_process("data/Wong_2010/data.csv", Wong_2010_config, schema, resource_metadata, unit_conversions)
 Wong_2010 <- dataset_update_taxonomy(Wong_2010_raw, taxon_list)
@@ -316,6 +328,10 @@ Wright_2024_2 <- dataset_update_taxonomy(Wright_2024_2_raw, taxon_list)
 Yao_2010_config <- dataset_configure("data/Yao_2010/metadata.yml", definitions)
 Yao_2010_raw <- dataset_process("data/Yao_2010/data.csv", Yao_2010_config, schema, resource_metadata, unit_conversions)
 Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
+
+Yii_1996_config <- dataset_configure("data/Yii_1996/metadata.yml", definitions)
+Yii_1996_raw <- dataset_process("data/Yii_1996/data.csv", Yii_1996_config, schema, resource_metadata, unit_conversions)
+Yii_1996 <- dataset_update_taxonomy(Yii_1996_raw, taxon_list)
 
 
 MYtraits_raw <- traits.use::bind_databases(
@@ -345,6 +361,7 @@ MYtraits_raw <- traits.use::bind_databases(
   DeWilde_2007,
   DeWilde_2018,
   DeWilde_2021,
+  Haron_1996,
   Hou_2000,
   Hughes_2013,
   Iida_2011,
@@ -361,6 +378,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kochummen_1996,
   Kochummen_2000,
   Kulip_1995,
+  Latiff_1996,
   Lim_2010,
   Mabberley_2007,
   Middleton_2004,
@@ -391,10 +409,12 @@ MYtraits_raw <- traits.use::bind_databases(
   Wilkie_2011,
   Wong_1995,
   Wong_1995_2,
+  Wong_1996,
   Wong_2010,
   Wright_2024,
   Wright_2024_2,
   Yao_2010,
+  Yii_1996,
   NULL)
 
 # Version information

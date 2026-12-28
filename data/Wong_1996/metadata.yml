@@ -46,8 +46,8 @@ dataset:
     of the treatment. The family and genus descriptions were transcribed by
     hand, clause by clause; the species descriptions
     (raw/description_text.csv, verbatim) were read by a clause parser, both in
-    raw/build_trait_data.R. Pages 196, 221 and 223 were compared with page
-    renders: the text layer agrees with them, misreadings included (question
+    raw/build_trait_data.R. Pages 196, 203, 205, 214, 221 and 223 were
+    compared with page renders: the text layer agrees with them, misreadings included (question
     1). Every clause was also checked by script to be a verbatim part of the
     text layer. Each value keeps the
     clause it came from (trait_value_raw), the source term (trait_value) and
@@ -1069,7 +1069,20 @@ substitutions:
   - trait_name: stem_shape
     find: 'quadrangular'
     replace: 'angular'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Fagraea littoralis
+    replace: Fagraea litoralis
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Fagraea teysmannii
+    replace: Fagraea teysmanii
+    reason: 'Manual alignment: spelling variant of the WCVP name (MYtraits curation, 2026-12-28)'
+    taxonomic_resolution: species
+  - find: Norrisia maior
+    replace: Norrisia major
+    reason: 'Manual alignment: spelling variant of the WCVP name (MYtraits curation, 2026-12-28)'
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
