@@ -17,8 +17,8 @@ twigs,colour,41,Buchanania arborescens,Twigs dark brown to blackish,10
 inflorescences,indumentum,40,Androtium,hairy,5
 petals,indumentum,40,Androtium,margin sparsely hairy,5
 calyx lobes,description,39,Buchanania insignis,calyx lobes broadly ovate with obtuse apices,12
-inflorescences,description,37,Mangifera,often crowded at apex of twigs,32
 style,description,37,Anacardiaceae,distinct or obscure,2
+inflorescences,description,36,Mangifera,often crowded at apex of twigs,32
 twigs,size,35,Buchanania insignis,8--12 mm thick,12
 fruits,colour,32,Mangifera,yellow with shades of red,32
 leaf papillae,glands,31,Melanochyla angustifolia,papillae obscure,49
@@ -163,7 +163,6 @@ fruit wing,indumentum,1,Parishia maingayi,enlarged calyx lobes hairy on both sur
 fruit wing,persistence,1,Buchanania sessifolia,with persistent calyx,12
 fruit wing,texture,1,Anacardiaceae,or enlarged fleshy pedicel and receptacle (in Anacardium and Semecarpus),2
 fruits,texture,1,Semecarpus,seated on a distinct fleshy hypocarp (formed by calyx and floral axis),72
-habit,size,1,Rhus borneensis,Shrub or small tree to 3 m high,70
 habit,texture,1,Pegia,Woody climbers,4
 in,description,1,Pegia,In Borneo,4
 infructescens,description,1,Drimycarpus maximus,Infructescens axillary,22

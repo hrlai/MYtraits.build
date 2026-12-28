@@ -77,7 +77,7 @@ dataset:
     inside keys: the introduced, cultivated Mangifera pentandra and M.
     odorata (full descriptions in the key to Mangifera species, pp. 34--35, scored like
     native species with a blank population_region) and Rhus borneensis
-    (short annotation, habit only); the climber genus Pegia is annotated
+    (short note, scored in full); the climber genus Pegia is annotated
     only in the key to genera (habit only, at genus rank; question 1).
     Parishia maingayi var. maingayi and var. minor have nomenclature and
     distribution only and inherit the species values. Pegia sarmentosa,
@@ -88,12 +88,12 @@ dataset:
     (TFSS guide); copied and inherited values have none. Fruit wings
     (enlarged petals or calyx lobes), the Semecarpus hypocarp, fruit stalks
     and infructescences are not scored (questions 2 and 8). Source repairs
-    are in raw/source_fixes.csv (question 5). Of 6,498 rows in
-    raw/trait_data.csv, 3,032 are mapped (2,332 from the taxa's own
-    descriptions, Ecology months and the hand-scored rows; 608 copied from
-    family or genus; 92 inherited by the two varieties) and 3,466 are
-    unmapped: 2,981 description clauses (including the key annotations of
-    Pegia and Rhus borneensis) and 485 sentences of Distribution, Ecology,
+    are in raw/source_fixes.csv (question 5). Of 6,571 rows in
+    raw/trait_data.csv, 3,144 are mapped (2,414 from the taxa's own
+    descriptions, Ecology months and the hand-scored rows; 636 copied from
+    family or genus; 94 inherited by the two varieties) and 3,427 are
+    unmapped: 2,942 description clauses (including the key annotation of
+    Pegia) and 485 sentences of Distribution, Ecology,
     Uses, Notes, Taxonomy, Dermatitis and vernacular names. The most frequent
     unmapped characters are lateral vein number and relief, intercostal
     venation, midrib relief, petal aestivation and indumentum, inner bark
@@ -612,9 +612,9 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Habit noun ('tree', 'shrub', 'treelet', 'climber'); in key annotations
-      'Woody climbers' (Pegia) as climber_woody and 'Shrub or small tree' (Rhus
-      borneensis) by hand (question 1).
+      Habit noun ('tree', 'shrub', 'treelet', 'climber'); in the key
+      annotation of Pegia 'Woody climbers' as climber_woody, by hand
+      (question 1).
   - var_in: plant_height
     unit_in: unit
     trait_name: plant_height
@@ -1026,11 +1026,12 @@ questions:
     description inside the key to Mangifera species (pp. 34--35). They are
     scored like native species (cultivated-plant standing rule) with a blank
     population_region and a note on every row. Rhus borneensis (key to
-    Rhus species, p. 70) and the genus Pegia (key to genera, p. 4) are short
-    annotations: only their habit is scored, by hand (raw/manual_rows.csv),
-    and the rest of each annotation is unmapped. Confirm scoring the two
-    cultivated Mangifera species, and the habit-only treatment of the
-    annotations.
+    Rhus species, p. 70) has a short note, scored in full like the numbered
+    species (user, 2026-12-28); its young fruits are not scored. Of the genus
+    Pegia (key to genera, p. 4) only the habit is scored, by hand
+    (raw/manual_rows.csv), and the rest of the annotation is unmapped.
+    Confirm scoring the two cultivated Mangifera species, and the habit-only
+    treatment of Pegia.
   question2: |
     Fruit wings and hypocarp. In Gluta and Swintonia the petals enlarge into
     wings on the fruit ("enlarged petals reddish when fresh, 4--6 x
