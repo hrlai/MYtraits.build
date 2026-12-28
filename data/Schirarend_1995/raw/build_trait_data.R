@@ -260,7 +260,7 @@ alphitonia_excelsa <- taxon(
   P(308),
   C(
     "Small to medium-sized tree rarely to 30 m high",
-    k("plant_growth_form", q = NA_character_),
+    k("plant_growth_form"),
     v("plant_height", "to 30 m", q = "rarely")
   ),
   C("bole straight to 20 m high", "bole | size"),
