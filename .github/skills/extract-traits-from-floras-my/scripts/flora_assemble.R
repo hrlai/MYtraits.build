@@ -565,6 +565,7 @@ flora_finalise <- function(rows, traits) {
   tn <- names(traits)
   rows |>
     flora_colour_detailed() |>
+    flora_vein_hairs() |>
     mutate(
       entity_type = "species",
       in_traits.yml = if_else(!is.na(trait) & trait %in% tn, "x", ""),
@@ -623,6 +624,148 @@ flora_colour_detailed <- function(
   out <- bind_rows(rows, bind_rows(twins[keep]))
   # each twin sorts just after its flower_colour row
   out[order(c(seq_len(nrow(rows)), fc[keep] + 0.5)), ]
+}
+
+.flora_vein_re <- paste0(
+  "\\b(midribs?|mid-?veins?|midnerves?|veins?|nerves?|venation|",
+  "nervation|costae?)\\b"
+)
+
+# Does a leaf clause state hairs on the midrib or veins of the adult leaf?
+# `organ` is the organ of its unmapped note, for "prominent and hairy beneath"
+# under "midrib". No for alternatives and qualified states ("glabrous or hairy
+# on midrib", "sometimes hairy on veins"), and for hairs in the vein axils or
+# between the veins. Vectorised.
+flora_vein_hairy <- function(x, organ) {
+  no_re <- paste0(
+    "\\bor\\b|glabrous to|to (sub-?)?glabrous|almost|\\baxil|domatia|",
+    "without|between|for some time|\\boutside|\\bedges|^hairs (simple|\\d)|",
+    # the twigs can bear scales (Aglaia, Mabberley_2007)
+    "indumentum (like|similar)|",
+    flora_qual_re
+  )
+  # "and sometimes on the lateral veins" does not qualify the midrib
+  tail_re <- " and (sometimes|occasionally|rarely)( also)? .*$"
+  # "or" between colours or densities is one state
+  same_re <- "\\b(more or less|few or dense|brown or [a-z -]*brown)\\b"
+  not_adult_re <- paste0(
+    flora_age_re,
+    "|expanding|caducous|fugaceous|\\bvar\\.|subsp|",
+    flora_hedge_re
+  )
+  map2_lgl(str_to_lower(x), coalesce(organ, ""), \(x, organ) {
+    ch <- flora_drop_asides(x) |>
+      str_split_1("[,;]") |>
+      str_remove_all(same_re) |>
+      str_remove(tail_re) |>
+      str_squish()
+    on_vein <- str_detect(ch, .flora_vein_re) |
+      str_detect(organ, .flora_vein_re)
+    !str_detect(x, not_adult_re) &&
+      any(on_vein & str_detect(ch, flora_hair_re) & !str_detect(ch, no_re))
+  })
+}
+
+# Hairs on the midrib or veins alone make an adult leaf hairy, with a note
+# saying so (user, 2026-12-28; #295). The dataset scorers leave such clauses
+# unmapped, so they are scored here, once for all: the clause gives the taxon
+# its leaf_hairs_adult_leaves row or turns "glabrous" into hairy, and stays
+# unmapped beside a row that already says hairy. Values copied from a higher
+# rank give way to it, and a silent infraspecific taxon inherits it. Genus and
+# family clauses stay unmapped: copy-down is over. A row a scorer took from
+# midrib hairs alone gets the same note.
+flora_vein_hairs <- function(rows) {
+  tr <- "leaf_hairs_adult_leaves"
+  vein_note <- "Hairs stated on the midrib or veins."
+  organ <- str_match(rows$notes, "^UNMAPPED: ([^|]*?) \\|")[, 2]
+  own <- rows$trait %in% tr & coalesce(rows$rank_scored_from, "own") == "own"
+
+  # "sparsely hairy below and on midrib above" is a hairy blade: no note
+  noted <- which(own & rows$trait_value_clean == "hairy" & is.na(rows$notes))
+  only <- map_lgl(str_to_lower(rows$trait_value_raw[noted]), \(x) {
+    ch <- str_split_1(flora_drop_asides(x), "[,;|]")
+    ch <- ch[str_detect(ch, flora_hair_re)]
+    length(ch) > 0 &&
+      all(str_detect(ch, .flora_vein_re)) &&
+      !any(str_detect(
+        ch,
+        "\\b(below|beneath|surface|blade) and\\b|especially|mainly|all over|rest of"
+      ))
+  })
+  rows$notes[noted[only]] <- vein_note
+
+  hit <- is.na(rows$trait) &
+    rows$taxon_rank %notin% c("family", "genus") &
+    str_detect(
+      coalesce(organ, ""),
+      "leaf|leaves|leaflet|lamina|blade|midrib|vein|venation"
+    ) &
+    str_detect(str_to_lower(rows$trait_value_raw), flora_hair_re) &
+    # "pored, not swollen, pubescent, axillary domatia" (Hopea andersonii)
+    !str_detect(
+      coalesce(lead(rows$trait_value_raw), ""),
+      "^(axillary )?domatia"
+    )
+  hit[hit] <- flora_vein_hairy(rows$trait_value_raw[hit], organ[hit])
+  glabrous <- own &
+    rows$trait_value_clean == "glabrous" &
+    is.na(rows$commonness_qualifier)
+  hit <- hit & rows$taxon_name %notin% rows$taxon_name[own & !glabrous]
+  taxa <- unique(rows$taxon_name[hit])
+  if (!length(taxa)) {
+    return(rows)
+  }
+  from <- hit | glabrous & rows$taxon_name %in% taxa
+  rows$.pos <- seq_len(nrow(rows))
+  scored <- map_dfr(taxa, \(taxon) {
+    d <- rows[from & rows$taxon_name == taxon, ]
+    first <- which.max(!is.na(d$trait))
+    em <- if (!is.na(d$trait[first])) {
+      # the row now speaks for the whole leaf
+      na_if(str_remove(d$entity_measured[first], " ?\\w+ surface$"), "")
+    } else if (str_detect(d$notes[first], "^UNMAPPED: [^|]*leaflet")) {
+      "leaflet"
+    } else {
+      NA_character_
+    }
+    d[first, ] |>
+      mutate(
+        entity_measured = em,
+        trait = tr,
+        trait_value = "hairy",
+        trait_value_clean = "hairy",
+        value_type = "mode",
+        trait_value_raw = paste(unique(d$trait_value_raw), collapse = " | "),
+        notes = vein_note
+      )
+  })
+  silent <- rows |>
+    filter(taxon_rank %notin% c("family", "genus", "species")) |>
+    filter(!any(trait %in% tr), .by = taxon_name) |>
+    summarise(
+      infra_rank = first(taxon_rank),
+      infra_pos = max(.pos) + 0.5,
+      .by = taxon_name
+    ) |>
+    rename(infra = taxon_name) |>
+    mutate(taxon_name = word(infra, 1, 2)) |>
+    inner_join(scored, by = "taxon_name") |>
+    mutate(
+      taxon_name = infra,
+      taxon_rank = infra_rank,
+      .pos = infra_pos,
+      rank_scored_from = "species",
+      source_section = "Species description",
+      notes = paste(vein_note, "Inherited from the species description.")
+    ) |>
+    select(-infra, -infra_rank, -infra_pos)
+  # a clause noted for something else as well ("leaf texture") stays unmapped
+  used <- hit & str_detect(rows$notes, "^UNMAPPED: [^|]*\\| indumentum")
+  rows |>
+    filter(!(used | trait %in% tr & taxon_name %in% taxa)) |>
+    bind_rows(scored, silent) |>
+    arrange(.pos) |>
+    select(-.pos)
 }
 
 # A vein clause that gives a number of veins ("lateral veins 6--10 pairs",
