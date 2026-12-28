@@ -1,0 +1,43 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,8,Nyctaginaceae,"About 26 genera and c. 300 species, mostly American, particularly in South America. In Malesia, 4 genera and 19 species; only Pisonia comprises small native trees. In Sabah and Sarawak, the family ...",251
+fruit,glands,4,Nyctaginaceae,"smooth, or with viscid ribs and glands, sometimes the glands accrescent into prickles",251
+stigma,shape,4,Nyctaginaceae,"style terminal, stigma capitate or frilled to shortly lobed",251
+bracteoles,description,3,Pisonia,"pedicels with 1--3, small, caducous bracteoles",253
+stamens,arrangement,3,Pisonia,"stamens 2--40, in 1--2 whorls, mostly exserted and sterile",253
+fruit,description,2,Nyctaginaceae,enclosed by basal persistent part of the perianth lobes,251
+fruit stalk,size,2,Pisonia grandis,stalks 1--1.5 cm long,255
+inflorescence,arrangement,2,Nyctaginaceae,"terminal, axillary or sometimes borne on the stems",251
+inflorescence,branching,2,Pisonia,"2--8-times umbellately branched, each ultimate branch bearing 1--3 flowers",253
+lateral veins,colour,2,Pisonia grandis,with red or dark coloured veins,255
+perianth,description,2,Nyctaginaceae,"sometimes adnate to the pedicel, the basal part persistent, enclosing the receptacle, clavate or funnel-shaped, the apices partly plaited or valvate in bud, green or variously coloured",251
+seeds,description,2,Nyctaginaceae,embryo straight or folded; endosperm abundant,251
+anthers,count,1,Nyctaginaceae,anthers 2-locular,251
+bark,colour,1,Pisonia,"Bark soft and spongy, brittle, pale cream",252
+bark,texture,1,Pisonia,"Bark soft and spongy, brittle, pale cream",252
+bracts,colour,1,Nyctaginaceae,the bracts often brightly coloured or resembling perianth lobes,251
+bracts,presence,1,Nyctaginaceae,bracts and bracteoles present,251
+fruit,texture,1,Nyctaginaceae,pericarp thin,251
+inflorescence,indumentum,1,Pisonia umbellifera,"3--9 cm across, sericeous or glabrous",255
+inner bark,colour,1,Pisonia umbellifera,"inner bark pale green; sapwood soft, cream",255
+leaf,description,1,Pisonia,drying chartaceous and black to dark brown,252
+leaf,indumentum,1,Pisonia grandis,"sericeous, early glabrescent, tardily so on the veins beneath",255
+midrib,shape,1,Pisonia,midrib flat above,253
+ovary,shape,1,Pisonia,"ovary, elongated, smooth, style longer than the ovary",253
+ovules,description,1,Nyctaginaceae,ovule anatropous,251
+pedicel,presence,1,Nyctaginaceae,"pedicellate, sometimes enclosed by bracts",251
+peduncle,indumentum,1,Pisonia grandis,"peduncles c. 1.5 cm long, light-brown hairy",255
+perianth,colour,1,Nyctaginaceae,"sometimes adnate to the pedicel, the basal part persistent, enclosing the receptacle, clavate or funnel-shaped, the apices partly plaited or valvate in bud, green or variously coloured",251
+perianth,glands,1,Pisonia grandis,limbs with 5 rows of black glands,255
+perianth,indumentum,1,Pisonia umbellifera,limbs with short brown hairs,255
+roots,description,1,Pisonia grandis,with large exposed roots,253
+sapwood,colour,1,Pisonia umbellifera,"inner bark pale green; sapwood soft, cream",255
+seeds,shape,1,Pisonia,Seeds oblong,253
+stamens,count,1,Pisonia,"stamens 2--40, in 1--2 whorls, mostly exserted and sterile",253
+style,arrangement,1,Nyctaginaceae,"style terminal, stigma capitate or frilled to shortly lobed",251
+style,size,1,Pisonia,"ovary, elongated, smooth, style longer than the ovary",253
+thorns,shape,1,Pisonia aculeata,"Scandent climber c. 20 m high, with mostly recurved thorns",253
+twigs,branching,1,Pisonia,Branches sympodial,252
+twigs,colour,1,Pisonia grandis,"Twigs light-coloured, when dry with conspicuous furrows and large leaf scars",255
+twigs,surface,1,Pisonia grandis,"Twigs light-coloured, when dry with conspicuous furrows and large leaf scars",255
+wood,description,1,Nyctaginaceae,wood (in Pisonia) with included phloem,251
+wood,texture,1,Pisonia grandis,wood soft and light,255

@@ -1,0 +1,60 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Fagraea belukar,holotype,SAN,,Saikeh,SAN 72151,,"Beaufort, Beaufort Hill",Sabah,Malaysia,"Type, p.200",
+Fagraea belukar,figure specimen,,,,SAN 72151,,,,,"Fig. 1, p.201",Fig. 1 A to C.
+Fagraea belukar,figure specimen,,,,SAN 72256,,,,,"Fig. 1, p.201",Fig. 1 D.
+Fagraea blumei,type,L,908.127-758,Blume,s.n.,,Java,,Indonesia,"Type, p.202",Printed only as type; Leiden sheet no. 908.127-758.
+Fagraea borneensis,type,K,,Lobb,s.n.,,Sarawak,Sarawak,Malaysia,"Type, p.202",Printed only as type.
+Fagraea caudata,type,K,,Lobb,s.n.,1858,"""Borneo"" (Sarawak)",Sarawak,Malaysia,"Type, p.203",Printed only as type.
+Fagraea collina,holotype,SAN,,Aban,SAN 50747,,"Ranau, copper mining area",Sabah,Malaysia,"Type, p.203",
+Fagraea cuspidata,isotype,L,908.127-738,Blume,s.n.,,"Borneo, Tanjong Java",,,"Type, p.204",
+Fagraea cuspidata,isotype,L,908.127-740,Blume,s.n.,,"Borneo, Tanjong Java",,,"Type, p.204",
+Fagraea cuspidata,isotype,L,944.202-211,Blume,s.n.,,"Borneo, Tanjong Java",,,"Type, p.204",
+Fagraea dulitensis,holotype,SAN,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea dulitensis,isotype,K,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea dulitensis,isotype,KEP,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea dulitensis,isotype,L,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea dulitensis,isotype,MO,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea dulitensis,isotype,SAR,,Tong,S. 34870,,"4th Div., Marudi, Ulu Sg. Tinjar, Dulit Range, near Koyan",Sarawak,Malaysia,"Type, p.205",
+Fagraea floribunda,holotype,SAN,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,BO,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,K,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,KEP,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,L,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,MEL,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,SAR,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,isotype,SING,,Ashton,S. 16743,,"Ulu Anap, Bt. Mersing",Sarawak,Malaysia,"Type, p.206",
+Fagraea floribunda,figure specimen,,,,S. 16743,,,,,"Fig. 2, p.207",Fig. 2 A and B.
+Fagraea floribunda,figure specimen,,,,S. 19455,,,,,"Fig. 2, p.207",Fig. 2 C.
+Fagraea fragrans,type,K,,Hunter,s.n.,,Pullo Penang,Penang,Malaysia,"Type, p.206","Printed only as type; Wallich, Cat. no. 1597E."
+Fagraea gigantea,lectotype,SING,,Ridley,5818,,"Singapore, Gardens Jungle",,Singapore,"Type, p.208",Lectotype chosen by Wong & Sugau (1996).
+Fagraea kinabaluensis,holotype,SAN,,Aban & Meijer,SAN 93260,,"Keningau, Crocker Range FR, mile 16",Sabah,Malaysia,"Type, p.209",
+Fagraea kinabaluensis,isotype,L,,Aban & Meijer,SAN 93260,,"Keningau, Crocker Range FR, mile 16",Sabah,Malaysia,"Type, p.209",
+Fagraea kinabaluensis,figure specimen,,,,SAN 93260,,,,,"Fig. 3, p.210",Fig. 3 A to C.
+Fagraea montana,holotype,SAN,,Aban,SAN 50722,,"Ranau, copper mining area",Sabah,Malaysia,"Type, p.209",
+Fagraea montana,isotype,K,,Aban,SAN 50722,,"Ranau, copper mining area",Sabah,Malaysia,"Type, p.209",
+Fagraea montana,isotype,L,,Aban,SAN 50722,,"Ranau, copper mining area",Sabah,Malaysia,"Type, p.209",
+Fagraea philippinensis,holotype,K,,Ahern's Coll.,For. Bur. 3270,,"Luzon, Rizal",,Philippines,"Type, p.211",
+Fagraea resinosa,holotype,L,,Hallier,3162,,Amai Ambit,,,"Type, p.211",
+Fagraea resinosa,isotype,BO,,Hallier,3162,,Amai Ambit,,,"Type, p.211",
+Fagraea rugulosa,holotype,SAN,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,A,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,BO,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,K,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,KEP,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,L,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,isotype,SING,,Chai & Illias,S. 27929,,"5th Div., Ulu Lawas, near Sg. Telau, Kota FR",Sarawak,Malaysia,"Type, p.212",
+Fagraea rugulosa,figure specimen,,,,S. 27929,,,,,"Fig. 4, p.213",
+Fagraea rugulosa,figure specimen,,,,S. 16603,,,,,"Fig. 4, p.213",Fig. 4 D.
+Fagraea spicata,holotype,K,,Creagh,s.n.,,"British North Borneo, East Coast",Sabah,Malaysia,"Type, p.214",
+Fagraea stenophylla,holotype,PNH,,Native coll.,Bur. Sci. 2828,,"Upper Baram, Selongo",Sarawak,Malaysia,"Type, p.214",Destroyed.
+Fagraea stenophylla,isotype,A,,Native coll.,Bur. Sci. 2828,,"Upper Baram, Selongo",Sarawak,Malaysia,"Type, p.214",
+Fagraea stenophylla,isotype,UC,,Native coll.,Bur. Sci. 2828,,"Upper Baram, Selongo",Sarawak,Malaysia,"Type, p.214",
+Fagraea teysmannii,lectotype,L,,Teysmann,s.n.,,"Karimata, Soengei Tajan",,Indonesia,"Type, p.215",Lectotype chosen by Wong & Sugau (1996).
+Fagraea volubilis,holotype,K,,Jack,s.n.,,E Bencoolen,,Indonesia,"Type, p.215","Sheet marked ""1600 E. Bencoolen""."
+Fagraea volubilis,figure specimen,,,,S. 35683,,,,,"Fig. 5, p.216",Drawn as var. microcalyx.
+Geniostoma rupestre,lectotype,BM,,J.R. & G. Forster,30,,"Tanna, New Hebrides",,Vanuatu,"Type, p.218",Lectotype chosen by A.C. Smith & Stone; source prints Herbrides.
+Geniostoma rupestre,isolectotype,K,,J.R. & G. Forster,s.n.,,"Tanna, New Hebrides",,Vanuatu,"Type, p.218",Believed by the source to be the isolectotype.
+Geniostoma rupestre,figure specimen,,,,RSNB 4708,,,,,"Fig. 6, p.219",
+Norrisia maior,type,K,,s. coll.,s.n.,,Malacca,Malacca,Malaysia,"Type, p.221",Printed only as type.
+Norrisia malaccensis,type,K,,Griffith,s.n.,,Malacca,Malacca,Malaysia,"Type, p.221",Printed only as type.
+Norrisia malaccensis,figure specimen,,,,SAN 131857,,,,,"Fig. 7, p.222",Fig. 7 A to C.

@@ -1,0 +1,54 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Loganiaceae,family,accepted,21,
+Mitrasacme,genus,key annotation,1,"Described only in the key to genera: growth form scored, the rest kept unmapped (#333)."
+Mitreola,genus,key annotation,1,"Described only in the key to genera: growth form scored, the rest kept unmapped (#333)."
+Strychnos,genus,key annotation,2,"Described only in the key to genera: growth form scored, the rest kept unmapped (#333)."
+Gelsemium,genus,key annotation,1,"Described only in the key to genera: growth form scored, the rest kept unmapped (#333)."
+Fagraea,genus,accepted,16,
+Fagraea belukar,species,accepted,51,
+Fagraea blumei,species,accepted,48,
+Fagraea borneensis,species,accepted,52,
+Fagraea caudata,species,accepted,45,
+Fagraea collina,species,accepted,49,
+Fagraea cuspidata,species,accepted,48,
+Fagraea dulitensis,species,accepted,34,Fruit unknown: no fruit or seed value copied down.
+Fagraea elliptica,species,accepted,51,
+Fagraea floribunda,species,accepted,51,
+Fagraea fragrans,species,accepted,54,
+Fagraea gigantea,species,accepted,51,
+Fagraea kinabaluensis,species,accepted,42,
+Fagraea montana,species,accepted,48,
+Fagraea philippinensis,species,accepted,50,
+Fagraea resinosa,species,accepted,48,
+Fagraea rugulosa,species,accepted,46,
+Fagraea spicata,species,accepted,49,
+Fagraea stenophylla,species,accepted,44,
+Fagraea teysmannii,species,accepted,49,
+Fagraea volubilis,species,accepted,50,
+Fagraea macroscypha,species,accepted,23,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea megalantha,species,accepted,13,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea auriculata,species,accepted,25,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea involucrata,species,accepted,23,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea iliasii,species,accepted,14,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea ridleyi,species,accepted,11,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea renae,species,accepted,12,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea kuminii,species,accepted,12,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea acutibracteata,species,accepted,9,Described only in the key to Fagraea species: scored like the numbered species. Corolla unknown: no corolla value copied down.
+Fagraea carnosa,species,accepted,13,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea stonei,species,accepted,14,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea splendens,species,accepted,28,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea tuyukii,species,accepted,15,Described only in the key to Fagraea species: scored like the numbered species. Flower unknown: no flower value copied down.
+Fagraea havilandii,species,accepted,22,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea oreophila,species,accepted,23,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea rarissima,species,accepted,26,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea longipetiolata,species,accepted,11,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea oblonga,species,accepted,12,Described only in the key to Fagraea species: scored like the numbered species.
+Fagraea littoralis,species,accepted,11,Described only in the key to Fagraea species: scored like the numbered species.
+Geniostoma,genus,accepted,15,
+Geniostoma rupestre,species,accepted,54,
+Norrisia,genus,accepted,17,
+Norrisia maior,species,accepted,55,
+Norrisia malaccensis,species,accepted,51,
+Fagraea sp. A,species,unnamed,0,Unnamed species in the key to Fagraea species: not scored (question 2).
+Fagraea volubilis var. volubilis,variety,key annotation,0,"Described only in a key to varieties: not scored, inherits nothing."
+Fagraea volubilis var. microcalyx,variety,key annotation,0,"Described only in a key to varieties: not scored, inherits nothing."

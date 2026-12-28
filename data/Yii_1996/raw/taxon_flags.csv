@@ -1,0 +1,11 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Lythraceae,family,accepted,19,
+Lawsonia,genus,key annotation,1,"Cultivated, described only in the key: growth form scored, the rest kept unmapped (#333)."
+Lagerstroemia,genus,accepted,18,
+Lagerstroemia indica,species,key annotation,1,"Cultivated, described only in the key: growth form scored, the rest kept unmapped (#333)."
+Lagerstroemia floribunda,species,key annotation,1,"Cultivated, described only in the key: growth form scored, the rest kept unmapped (#333)."
+Lagerstroemia piriformis,species,accepted,42,
+Lagerstroemia pustulata,species,accepted,35,
+Lagerstroemia speciosa,species,accepted,45,
+Pemphis,genus,accepted,18,
+Pemphis acidula,species,accepted,42,
