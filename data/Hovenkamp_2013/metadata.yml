@@ -748,7 +748,55 @@ substitutions:
   - trait_name: stem_hairs
     find: hairs
     replace: hairy
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Aglaomorpha acuminata
+    replace: Drynaria speciosa
+    reason: 'Manual alignment: the treatment gives Photinopteris speciosa (Blume) C.Presl as a
+      synonym, which WCVP (version 16) places under Drynaria speciosa; automatic matching
+      followed the type of Acrostichum acuminatum to the American Mickelia nicotianifolia
+      (MYtraits curation, 2026-12-29)'
+    taxonomic_resolution: species
+  - find: Belvisia
+    replace: Lepisorus
+    reason: 'Manual alignment: the treatment describes Belvisia Mirb., which WCVP (version 16)
+      places under Lepisorus; automatic matching took the homonym of Desvaux, a synonym
+      of Napoleonaea (Lecythidaceae) (MYtraits curation, 2026-12-29)'
+    taxonomic_resolution: genus
+  - find: Belvisia mucronata var. mucronata
+    replace: Belvisia mucronata
+    reason: Exact match of the first two words of the taxon name to a synonymous canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Belvisia validinervis var. validinervis
+    replace: Belvisia validinervis
+    reason: Exact match of the first two words of the taxon name to a synonymous canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Christiopteris
+    replace: Christopteris
+    reason: Fuzzy match of the first word of the taxon name to a synonymous genus
+      in WCVP (WCVP version 16)
+    taxonomic_resolution: genus
+  - find: Christiopteris tricuspis
+    replace: Christopteris tricuspis
+    reason: Fuzzy match of taxon name to a synonymous canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Leptochilus macrophyllus var. macrophyllus
+    replace: Leptochilus macrophyllus
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Microsorum fortunei
+    replace: Microsorum sp. [Microsorum fortunei; Hovenkamp_2013]
+    reason: Exact match of the first word of the taxon name to a genus in WCVP (WCVP
+      version 16)
+    taxonomic_resolution: genus
+  - find: Selliguea albido-squamata
+    replace: Selliguea albidosquamata
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1:
