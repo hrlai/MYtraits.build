@@ -1,14 +1,14 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,15,Alangiaceae,"Alangium has in the past been included in the Cornaceae. Eyde l.c. investigating the anatomy of the flower and discussing the relationships of Alangium, concluded that this genus was not closely re...",5
 inner bark,colour,9,Alangium,"inner bark thick, yellowish brown",5
+lateral veins,count,9,Alangium scandens,lateral veins 6--7 pairs,6
 leaf,venation,9,Alangium,"pinnately veined, or sometimes 3--5-veined at the base",5
 stamens,count,9,Alangium,stamens as many as or 2--6-times the number of petals,5
 calyx,persistence,8,Alangium,crowned by the persistent calyx-teeth and disc,6
-lateral veins,count,8,Alangium circulare,"lateral veins 4--5 pairs, slightly raised on both surfaces, glabrous",7
+petiole,indumentum,8,Alangium scandens,"stalk hairy, 1--1.5 cm long",6
 sapwood,colour,8,Alangium circulare,Sapwood pale yellow,7
 style,indumentum,8,Alangium circulare,"style hairy, 22--26 mm long",7
 inflorescence,shape,7,Alangium circulare,"Inflorescence a short cyme, 1--2-times branched",7
-petiole,indumentum,7,Alangium circulare,"stalk glabrous, 7--10 mm long, 2--3 mm diameter, grooved on upper surface",7
 calyx,indumentum,5,Alangium griffithii,"calyx-tube densely hairy, with teeth 0.25--0.5 mm long, limb spreading",8
 calyx,shape,5,Alangium,"calyx-tube connate with the ovary wall, truncate or with 4--10 teeth or lobes",5
 calyx,size,5,Alangium circulare,"calyx funnel-shaped, 3--4 mm long, 3 mm across, finely stellate-pubescent",7
@@ -38,6 +38,7 @@ fruit,colour,1,Alangium griffithii,dark brown when dry,8
 fruit,description,1,Alangium circulare,Fruit and seed unknown,7
 fruit,size,1,Alangium javanicum,"Fruit ellipsoid-ovoid, variable in size",9
 lateral veins,indumentum,1,Alangium circulare,"lateral veins 4--5 pairs, slightly raised on both surfaces, glabrous",7
+leaf,glands,1,Alangium scandens,"Leaf thinly chartaceous, without domatia",6
 ovule,shape,1,Alangium,"ovule 1 in each locule, anatropous",5
 pedicel,presence,1,Alangium,"sessile or stalked (the stalks, if present, articulate)",5
 pedicel,size,1,Alangium nobile,"Flowers 4--5-merous, almost sessile",13

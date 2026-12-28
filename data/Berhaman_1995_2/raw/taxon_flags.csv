@@ -1,6 +1,6 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Alangiaceae,family,accepted,0,One genus; the treatment has no family description.
-Alangium scandens,species,key annotation,1,Described only in the key to species: habit only.
+Alangium scandens,species,accepted,24,Described only in the key to species: scored in full.
 Alangium sp. 1,species,unnamed,0,Unnamed woody climber in the key to species: not scored.
 Alangium javanicum var. javanicum,variety,key annotation,0,"Described only in the key to varieties: not scored, inherits nothing."
 Alangium javanicum var. meyeri,variety,key annotation,0,"Described only in the key to varieties: not scored, inherits nothing."
