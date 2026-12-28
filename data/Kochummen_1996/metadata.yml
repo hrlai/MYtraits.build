@@ -198,7 +198,9 @@ traits:
     replicates: .na
     methods: |
       Ovary 'superior' or 'inferior' (Drimycarpus genus, by hand); 'appearing
-      inferior' (immersed in the disc) not scored.
+      inferior' (immersed in the disc) not scored. Melanochyla 'superior,
+      rarely semi-inferior or inferior' names alternatives, so not copied to
+      species.
   - var_in: flower_perianth_merism
     unit_in: unit
     trait_name: flower_perianth_merism
