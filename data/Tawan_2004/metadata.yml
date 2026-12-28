@@ -616,9 +616,9 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Hairy when a leaf surface is hairy, glabrous when both are; hairs
-      on the midrib only, glabrescent leaves and 'glabrous or hairy'
-      not scored.
+      Hairy when a leaf surface is hairy, glabrous when both are;
+      glabrescent leaves and 'glabrous or hairy' not scored. Hairs only on the midrib or veins count as hairy, with a note
+      (user decision, 2026-12-28).
   - var_in: leaf_intramarginal_vein
     unit_in: .na
     trait_name: leaf_intramarginal_vein

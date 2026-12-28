@@ -624,8 +624,9 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaves stated as glabrous or pubescent; hairs of the midrib alone
-      and sunken scales not scored.
+      Leaves stated as glabrous or pubescent; sunken scales not scored.
+      Hairs only on the midrib or veins count as hairy, with a note
+      (user decision, 2026-12-28).
   - var_in: leaf_intramarginal_vein
     unit_in: .na
     trait_name: leaf_intramarginal_vein

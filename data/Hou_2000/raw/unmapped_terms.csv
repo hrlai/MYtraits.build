@@ -57,7 +57,6 @@ valves,texture,8,Caesalpinioideae,valves chartaceous,119
 bracts,count,7,Crudia,bracts entire or lobed (sometimes 3-lobed with the central lobe redivided),131
 hypanthium,indumentum,7,Afzelia,puberulous outside,124
 leaflet apex,description,7,Crudia bantamensis,abruptly or gradually,132
-leaflet lower surface,indumentum,7,Crudia velutina,rather densely puberulous (when young),138
 leaflets,texture,7,Afzelia,Leaflets chartaceous,124
 stamens,size,7,Sindora affinis,stamens free filaments and staminodes to c. 12 mm long,168
 valves,description,7,Caesalpinioideae,thick,119
@@ -65,6 +64,7 @@ bark,colour,6,Crudia caudata,red-brown but inside dull yellow,134
 calyx lobes,armature,6,Sindora,outer surface often with spiny outgrowths,166
 fruits,colour,6,Sindora affinis,with scattered,168
 fruits,venation,6,Sympetalandra,prominently veined,176
+leaflet lower surface,indumentum,6,Crudia velutina,rather densely puberulous (when young),138
 leaves,description,6,Caesalpinioideae,petiolate,119
 bole,description,5,Dialium,bole columnar,144
 habit,description,5,Crudia,rarely scramblers,131

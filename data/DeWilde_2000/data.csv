@@ -1001,6 +1001,7 @@ Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,male inflorescence,inf
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,female inflorescence,inflorescence_length,x,females 1--1.5 cm long,1,1,minimum,cm,"Description, p.371",43,371,,DeWilde_2000,1,inferred_from_species
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,female inflorescence,inflorescence_length,x,females 1--1.5 cm long,1.5,1.5,maximum,cm,"Description, p.371",43,371,,DeWilde_2000,1.5,inferred_from_species
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,male flower,pedicel_length,x,pedicel c. 0.5 mm long,0.5,0.5,mean,mm,"Description, p.371",43,371,,DeWilde_2000,0.5,inferred_from_species
+Horsfieldia gracilis,species,species,,,,,,leaf_hairs_adult_leaves,x,with persistent tomentum beneath,hairy,hairy,mode,,"Description, p.371",43,371,Hairs stated on the midrib or veins.,DeWilde_2000,hairy,inferred_from_species
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.372",44,372,,DeWilde_2000,glabrous,inferred_from_species
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,,seed_shape,x,Seeds ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.372",44,372,,DeWilde_2000,ellipsoid,inferred_from_species
 Horsfieldia gracilis,species,species,,,Sabah and Sarawak,,male flower bud,bud_length,x,c. 0.6 x 1 mm,0.6,0.6,mean,mm,"Description, p.372",44,372,Dimension 1 of 'c. 0.6 × 1 mm' interpreted as length.,DeWilde_2000,0.6,inferred_from_species

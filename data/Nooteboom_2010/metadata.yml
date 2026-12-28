@@ -327,7 +327,7 @@ traits:
     value_type: value_type
     basis_of_value: expert_score
     replicates: .na
-    methods: 'Per-surface indumentum of the lamina: hairy when a surface is hairy, glabrous only when both are; not scored for young leaves, glabrescent, alternatives (''glabrous or appressed-pubescent beneath''), nearly glabrous or midrib-only hairs.'
+    methods: 'Per-surface indumentum of the lamina: hairy when a surface is hairy, glabrous only when both are; not scored for young leaves, glabrescent, alternatives (''glabrous or appressed-pubescent beneath'') or nearly glabrous. Hairs only on the midrib or veins count as hairy, with a note (user decision, 2026-12-28).'
   - var_in: leaf_length
     unit_in: unit
     trait_name: leaf_length

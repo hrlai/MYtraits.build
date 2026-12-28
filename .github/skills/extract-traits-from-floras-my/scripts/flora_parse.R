@@ -1091,12 +1091,12 @@ flora_match_organ <- function(x, tab) {
 
 flora_hair_re <- paste0(
   "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsut|pilose|",
-  "villous|sericeous|velutinous|woolly|puberul|setose|strigose|lanate|",
+  "villous|sericeous|velutinous|woolly|puberul|setose|strigose|\\blanate|",
   "indumentum|scurfy|felty|velvety"
 )
 flora_age_re <- paste0(
   "glabrescent|when young|young|initially|at first|becoming|soon|",
-  "when mature|with age|later|older|shed"
+  "when mature|with age|\\blater\\b|older|shed"
 )
 
 # Length, width and diameter of one organ ("bud ..., 1.5--1.6 mm long,
