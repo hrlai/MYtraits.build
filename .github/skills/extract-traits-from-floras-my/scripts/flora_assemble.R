@@ -631,12 +631,23 @@ flora_colour_detailed <- function(
   "nervation|costae?)\\b"
 )
 
-# Does a leaf clause state hairs on the midrib or veins of the adult leaf?
+# The part that a hairy clause names: "midrib", "veins" or "midrib and veins".
+.flora_vein_part <- function(x) {
+  x <- paste(x, collapse = " ")
+  mid_re <- "\\b(midribs?|mid-?veins?|midnerves?|costae?)\\b"
+  part <- c(
+    if (str_detect(x, mid_re)) "midrib",
+    if (str_detect(str_remove_all(x, mid_re), .flora_vein_re)) "veins"
+  )
+  if (length(part)) paste(part, collapse = " and ") else NA_character_
+}
+
+# Which part of the adult leaf, midrib or veins, does a leaf clause call hairy?
 # `organ` is the organ of its unmapped note, for "prominent and hairy beneath"
-# under "midrib". No for alternatives and qualified states ("glabrous or hairy
+# under "midrib". NA for alternatives and qualified states ("glabrous or hairy
 # on midrib", "sometimes hairy on veins"), and for hairs in the vein axils or
 # between the veins. Vectorised.
-flora_vein_hairy <- function(x, organ) {
+flora_vein_hairs_on <- function(x, organ) {
   no_re <- paste0(
     "\\bor\\b|glabrous to|to (sub-?)?glabrous|almost|\\baxil|domatia|",
     "without|between|for some time|\\boutside|\\bedges|^hairs (simple|\\d)|",
@@ -653,16 +664,22 @@ flora_vein_hairy <- function(x, organ) {
     "|expanding|caducous|fugaceous|\\bvar\\.|subsp|",
     flora_hedge_re
   )
-  map2_lgl(str_to_lower(x), coalesce(organ, ""), \(x, organ) {
+  map2_chr(str_to_lower(x), coalesce(organ, ""), \(x, organ) {
     ch <- flora_drop_asides(x) |>
       str_split_1("[,;]") |>
       str_remove_all(same_re) |>
       str_remove(tail_re) |>
       str_squish()
-    on_vein <- str_detect(ch, .flora_vein_re) |
-      str_detect(organ, .flora_vein_re)
-    !str_detect(x, not_adult_re) &&
-      any(on_vein & str_detect(ch, flora_hair_re) & !str_detect(ch, no_re))
+    ch <- ch[str_detect(ch, flora_hair_re) & !str_detect(ch, no_re)]
+    named <- ch[str_detect(ch, .flora_vein_re)]
+    if (!length(ch) || str_detect(x, not_adult_re)) {
+      NA_character_
+    } else if (!length(named)) {
+      .flora_vein_part(organ)
+    } else {
+      # "midrib above | and veins below hairy": the list started in the organ
+      .flora_vein_part(c(named, if (str_detect(x, "^and ")) organ))
+    }
   })
 }
 
@@ -676,23 +693,22 @@ flora_vein_hairy <- function(x, organ) {
 # midrib hairs alone gets the same note.
 flora_vein_hairs <- function(rows) {
   tr <- "leaf_hairs_adult_leaves"
-  vein_note <- "Hairs stated on the midrib or veins."
+  vein_note <- \(part) paste0("Hairs stated on the ", part, ".")
   organ <- str_match(rows$notes, "^UNMAPPED: ([^|]*?) \\|")[, 2]
   own <- rows$trait %in% tr & coalesce(rows$rank_scored_from, "own") == "own"
 
   # "sparsely hairy below and on midrib above" is a hairy blade: no note
   noted <- which(own & rows$trait_value_clean == "hairy" & is.na(rows$notes))
-  only <- map_lgl(str_to_lower(rows$trait_value_raw[noted]), \(x) {
+  part <- map_chr(str_to_lower(rows$trait_value_raw[noted]), \(x) {
     ch <- str_split_1(flora_drop_asides(x), "[,;|]")
     ch <- ch[str_detect(ch, flora_hair_re)]
-    length(ch) > 0 &&
-      all(str_detect(ch, .flora_vein_re)) &&
-      !any(str_detect(
-        ch,
-        "\\b(below|beneath|surface|blade) and\\b|especially|mainly|all over|rest of"
-      ))
+    blade_re <-
+      "\\b(below|beneath|surface|blade) and\\b|especially|mainly|all over|rest of"
+    only <- all(str_detect(ch, .flora_vein_re) & !str_detect(ch, blade_re))
+    if (only) .flora_vein_part(ch) else NA_character_
   })
-  rows$notes[noted[only]] <- vein_note
+  noted <- noted[!is.na(part)]
+  rows$notes[noted] <- vein_note(part[!is.na(part)])
 
   hit <- is.na(rows$trait) &
     rows$taxon_rank %notin% c("family", "genus") &
@@ -708,7 +724,9 @@ flora_vein_hairs <- function(rows) {
       coalesce(lead(rows$trait_value_raw), ""),
       "^(axillary )?domatia"
     )
-  hit[hit] <- flora_vein_hairy(rows$trait_value_raw[hit], organ[hit])
+  hairs_on <- rep(NA_character_, nrow(rows))
+  hairs_on[hit] <- flora_vein_hairs_on(rows$trait_value_raw[hit], organ[hit])
+  hit <- !is.na(hairs_on)
   glabrous <- own &
     rows$trait_value_clean == "glabrous" &
     is.na(rows$commonness_qualifier)
@@ -720,7 +738,8 @@ flora_vein_hairs <- function(rows) {
   from <- hit | glabrous & rows$taxon_name %in% taxa
   rows$.pos <- seq_len(nrow(rows))
   scored <- map_dfr(taxa, \(taxon) {
-    d <- rows[from & rows$taxon_name == taxon, ]
+    here <- from & rows$taxon_name == taxon
+    d <- rows[here, ]
     first <- which.max(!is.na(d$trait))
     em <- if (!is.na(d$trait[first])) {
       # the row now speaks for the whole leaf
@@ -738,7 +757,7 @@ flora_vein_hairs <- function(rows) {
         trait_value_clean = "hairy",
         value_type = "mode",
         trait_value_raw = paste(unique(d$trait_value_raw), collapse = " | "),
-        notes = vein_note
+        notes = vein_note(.flora_vein_part(na.omit(hairs_on[here])))
       )
   })
   silent <- rows |>
@@ -763,7 +782,7 @@ flora_vein_hairs <- function(rows) {
       .pos = infra_pos,
       rank_scored_from = "species",
       source_section = "Species description",
-      notes = paste(vein_note, "Inherited from the species description.")
+      notes = paste(notes, "Inherited from the species description.")
     ) |>
     select(-infra, -infra_rank, -infra_pos)
   # a clause noted for something else as well ("leaf texture") stays unmapped
