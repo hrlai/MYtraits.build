@@ -11,22 +11,22 @@ twigs,indumentum,34,Gmelina,pubescent or glabrous,37
 bracteoles,description,32,Vitex,bracteoles triangular,77
 leaf surface,glands,31,Gmelina,usually with conspicuous discoid glands at base beneath,37
 sapwood,colour,31,Callicarpa fulvohirsuta,Sapwood white,19
+veins,description,30,Vitex,venation pinnate,77
 ovary,description,29,Premna,ovary,43
-veins,description,29,Vitex,venation pinnate,77
+ovary,indumentum,28,Callicarpa candicans,ovary glabrous,15
 petiole,shape,28,Vitex,petioles round to laterally flattened in cross-section,77
 stamens,division,28,Lamiaceae,equal or didynamous,1
 calyx,shape,27,Lamiaceae,campanulate (bell-shaped),1
 flower part,glands,27,Vitex,sometimes wholly or only the apex covered with glands,78
-ovary,indumentum,27,Callicarpa erioclona,ovary stellate hairy,18
 bracteoles,persistence,26,Vitex,often not persistent,77
 bracteoles,shape,26,Teijsmanniodendron,bracteoles ovate,50
 fruiting calyx,description,25,Callicarpa erioclona,subtended by calyx,18
+calyx,indumentum,24,Callicarpa candicans,calyx surface with dense stellate hairs,15
 central lobe,division,24,Gmelina,mid-lobe largest,37
 fruiting calyx,size,24,Teijsmanniodendron ahernianum,5--8 mm high,53
 inflorescences,indumentum,24,Callicarpa saccata,indumentum as twigs,29
 midrib,surface,24,Callicarpa anomala,midrib sunken above,17
 stigma,description,24,Lamiaceae,rarely peltate or capitate (in Callicarpa),2
-calyx,indumentum,23,Clerodendrum disparifolium,glabrous to puberulent,36
 calyx lobes,division,23,Callicarpa anomala,lobes triangular,17
 corolla,indumentum,23,Gmelina elliptica,corolla covered with yellow hairs,40
 fruit apex,description,23,Callicarpa kinabaluensis,with slight depression near apex,25
@@ -35,14 +35,14 @@ inner bark,colour,23,Callicarpa fulvohirsuta,inner bark greenish,19
 calyx,description,21,Lamiaceae,calyx actinomorphic (radially symmetrical) to weakly zygomorphic (bilaterally symmetrical),1
 twigs,description,21,Callicarpa erioclona,with slight interpetiolar ridge resembling a stipule scar,18
 anthers,description,20,Lamiaceae,anther thecae parallel or divergent,1
+fruit wall,description,18,Clerodendrum,endocarp tough,34
 veins,surface,18,Vitex,usually prominent below and sunken above,77
-fruit wall,description,17,Clerodendrum,endocarp tough,34
 fruits,glands,16,Callicarpa barbata,outer surface glandular,18
+inflorescences,description,16,Callicarpa,ramiflorous or cauliflorous,13
 bracts,description,15,Lamiaceae,bracts usually present,1
 calyx,colour,15,Clerodendrum adenophysum,calyx green,36
 fruiting calyx,indumentum,15,Teijsmanniodendron ahernianum,outer surface glabrous,53
 fruits,description,15,Lamiaceae,or dry and indehiscent,2
-inflorescences,description,15,Callicarpa,ramiflorous or cauliflorous,13
 bracts,shape,14,Callicarpa anomala,bracts narrowly ovate,17
 fruiting calyx,division,14,Callicarpa anomala,the lobes of which almost covering the upper part of the fruit,17
 leaf surface,description,14,Callicarpa erioclona,almost shiny when dry,18
@@ -73,10 +73,11 @@ stigma,colour,8,Clerodendrum adenophysum,stigma pale green,36
 stigma,division,8,Lamiaceae,stigma bi-lobed,2
 stigma,size,8,Callicarpa erioclona,c. 1 mm wide,18
 style,description,8,Lamiaceae,style terminal or subterminal,2
+anthers,shape,7,Callicarpa candicans,anthers ovoid,15
 axes,size,7,Callicarpa anomala,individual cymes bifurcately branching from a central axis 2--8 cm long,17
 bark,description,7,Callicarpa anomala,Bark cracked,17
+habit,description,7,Lamiaceae,aromatic or not,1
 anterior lip,division,6,Gmelina,anterior lip 3-lobed,37
-anthers,shape,6,Callicarpa erioclona,anthers ellipsoid,18
 axes,description,6,Callicarpa barbata,making the inflorescence becomes more lax,18
 axes,shape,6,Vitex,axis round to flattened in cross-section,77
 corolla,description,6,Lamiaceae,corolla actinomorphic or zygomorphic,1
@@ -85,7 +86,6 @@ filaments,indumentum,6,Premna serratifolia,filaments white with long hairs at ba
 fruiting calyx,colour,6,Callicarpa longifolia,subtended by reduced calyx most of which has broken away,25
 fruits,division,6,Callicarpa,usually not lobed,14
 fruits,surface,6,Teijsmanniodendron ahernianum,smooth when dry,53
-habit,description,6,Lamiaceae,aromatic or not,1
 internodes,description,6,Callicarpa,internodes often variable in length,13
 leaf margin,description,6,Callicarpa erioclona,sometimes irregularly so,18
 leaf surface,surface,6,Callicarpa hispida,on the margins and midrib which is raised,23
@@ -104,6 +104,7 @@ corolla tube,description,5,Lamiaceae,tube straight,1
 fruit wall,surface,5,Premna oblongata,endocarp smooth,44
 fruit wall,texture,5,Teijsmanniodendron,pericarp either thick with scattered schlerenchymatic cells or thin and very brittle,50
 heartwood,colour,5,Premna serratifolia,heartwood brown,46
+leaf surface,colour,5,Callicarpa candicans,appearing pale,15
 midrib,indumentum,5,Callicarpa anomala,with short-branched hairs towards the base,17
 sapwood,texture,5,Teijsmanniodendron sarawakanum,Sapwood hard or soft,68
 seeds,description,5,Lamiaceae,Seeds with or without endosperm,2
@@ -116,7 +117,6 @@ corolla,count,4,Gmelina,corolla more or less 2-lipped,37
 flower part,size,4,Callicarpa havilandii,also with longer simple hairs 1--2 mm long and yellow sessile glands,22
 fruit apex,glands,4,Callicarpa kinabaluensis,outer surface glandular,25
 inner bark,description,4,Callicarpa pentandra,fibrous,26
-leaf surface,colour,4,Premna trichostoma,black to yellow,49
 leaf surface,size,4,Callicarpa hispida,2--4 mm long,23
 petiole,texture,4,Callicarpa,petioles not swollen or thickened at either ends,13
 posterior lip,description,4,Premna,posterior lip usually entire,43
@@ -164,6 +164,7 @@ flowers,size,2,Teijsmanniodendron bintuluense,c. 0.5 mm long,54
 fruits,size,2,Teijsmanniodendron punctatum,1--1.5 cm (immature) diameter,66
 inner bark,texture,2,Teijsmanniodendron bogoriense,slash very hard to brittle,54
 lateral leaflets,description,2,Teijsmanniodendron bullatum,that of lateral leaflets distinctly oblique,56
+leaves,glands,2,Premna,without conspicuous glands at base,42
 ovules,description,2,Premna,sometimes only one ovule developing,43
 peduncle,description,2,Callicarpa kinabaluensis,flowers congested in globose cymes,24
 petiole,surface,2,Teijsmanniodendron hollrungii,smooth,61
@@ -200,6 +201,7 @@ fruit wall,count,1,Clerodendrum,separating into 4 one-seeded pyrenes or a schizo
 fruiting calyx,glands,1,Vitex trifolia,glandular,79
 fruits,colour,1,Teijsmanniodendron hollrungii,covered with sooty yellowish or greenish brown powder which forms a cracked layer when dry,61
 fruits,texture,1,Teijsmanniodendron hollrungii,somewhat fleshy,61
+habit,indumentum,1,Callicarpa clemensorum,indumentum of much-branched hairs with scattered warty growths,16
 heartwood,description,1,Vitex quinata,exudates colourless or ochre,84
 indumentum,description,1,Callicarpa,leaf,13
 indumentum,indumentum,1,Callicarpa,Indumentum of young twig,13
@@ -212,7 +214,6 @@ leaf base,glands,1,Callicarpa,base without conspicuous glands,13
 leaf margin,indumentum,1,Callicarpa barbata,ciliate with branched hairs,17
 leaf margin,texture,1,Callicarpa kinabaluensis,teeth with thickened apices,24
 leaflets,colour,1,Premna trichostoma,pale to dark green,49
-leaves,glands,1,Premna,without conspicuous glands at base,42
 midrib,glands,1,Callicarpa barbata,also with yellow sessile glands,17
 ovary,colour,1,Teijsmanniodendron coriaceum,cream-coloured,58
 ovary,division,1,Lamiaceae,unlobed to shallowly 4-lobed,1

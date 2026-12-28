@@ -838,15 +838,59 @@ parse_description <- function(p) {
 
 # ---- descriptions and later sections -----------------------------------------------
 
-# Native species described in full, but only in the key to species, are scored
-# like the numbered ones (user, 2026-12-27).
-key_species <- c("Vitex negundo", "Vitex trifolia")
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c"),
+  na = ""
+) |>
+  mutate(across(c(pdf_page, printed_page), as.integer))
+
+# Native species described only in the key to species are scored like the
+# numbered ones, in full (Vitex; user, 2026-12-27) or in a short note (user,
+# 2026-12-28). The notes are unmapped rows of manual_rows.csv; the text from the
+# distribution on is not a description.
+key_notes <- c(
+  "Callicarpa candicans",
+  "Callicarpa clemensorum",
+  "Callicarpa coriacea",
+  "Premna clavata"
+)
+key_species <- c("Vitex negundo", "Vitex trifolia", key_notes)
+key_paras <- manual |>
+  filter(taxon_name %in% key_notes, is.na(trait)) |>
+  separate_wider_regex(
+    trait_value_raw,
+    c(
+      Description = ".*?",
+      " (?=Indo-China|Endemic|Apparently endemic)",
+      Annotation = ".*"
+    )
+  ) |>
+  pivot_longer(
+    c(Description, Annotation),
+    names_to = "section",
+    values_to = "text"
+  ) |>
+  transmute(
+    block = taxon_name,
+    rank = taxon_rank,
+    section,
+    text,
+    pdf_page,
+    printed_page,
+    # each note is on one page
+    line_start = list(1),
+    line_pdf_page = as.list(pdf_page),
+    line_printed_page = as.list(printed_page)
+  )
+manual <- filter(manual, taxon_name %notin% key_notes | !is.na(trait))
+paras <- bind_rows(paras, key_paras)
 
 desc_paras <- paras |>
   filter(section == "Description") |>
   mutate(text = flora_apply_fixes(text, fixes))
 # Callicarpa saccata is in two parts
-stopifnot(n_distinct(desc_paras$block) == 60, nrow(desc_paras) == 61)
+stopifnot(n_distinct(desc_paras$block) == 64, nrow(desc_paras) == 65)
 
 own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
@@ -888,15 +932,11 @@ copied <- flora_copy_down(
 )
 rejected <- attr(copied, "rejected")
 
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c"),
-  na = ""
-) |>
-  mutate(across(c(pdf_page, printed_page), as.integer))
-
 out <- bind_rows(
-  own |> mutate(rank_scored_from = NA_character_),
+  # a clause scored by hand is not kept as unmapped
+  own |>
+    anti_join(manual, by = c("block" = "taxon_name", "trait_value_raw")) |>
+    mutate(rank_scored_from = NA_character_),
   copied,
   # season sentences are scored in raw/manual_rows.csv
   later_unmapped |>
@@ -962,7 +1002,7 @@ key_taxa <- manual |>
       taxon_rank == "subspecies" ~
         "Subspecies described only in a key (pp. 79--80): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",
       taxon_rank == "species" ~
-        "Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",
+        "Cultivated plant, described only in the key to species: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",
       TRUE ~
         "Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped."
     )
@@ -975,7 +1015,7 @@ flags <- bind_rows(
       status = "accepted",
       flag = if_else(
         block %in% key_species,
-        "Described only in the key to species, in full: scored like the numbered species (Bramley_2011 question 5).",
+        "Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).",
         ""
       )
     ),

@@ -47,11 +47,15 @@ Teijsmanniodendron subspicatum,species,accepted,,69
 Teijsmanniodendron unifoliolatum,species,accepted,,56
 Teijsmanniodendron zainudinii,species,accepted,,63
 Vitex flava,species,accepted,,53
-Vitex negundo,species,accepted,"Described only in the key to species, in full: scored like the numbered species (Bramley_2011 question 5).",68
+Vitex negundo,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,68
 Vitex pinnata,species,accepted,,74
 Vitex quinata,species,accepted,,69
-Vitex trifolia,species,accepted,"Described only in the key to species, in full: scored like the numbered species (Bramley_2011 question 5).",64
+Vitex trifolia,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,64
 Vitex vestita,species,accepted,,63
+Callicarpa candicans,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,20
+Callicarpa clemensorum,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,10
+Callicarpa coriacea,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,12
+Premna clavata,species,accepted,Described only in the key to species: scored like the numbered species (Bramley_2011 question 5).,15
 Peronema,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
 Petraeovitex,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
 Hosea,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
@@ -74,13 +78,9 @@ Isodon,genus,key annotation,"Genus described only in the key to genera (pp. 3--1
 Orthosiphon,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
 Platostoma,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
 Ocimum,genus,key annotation,"Genus described only in the key to genera (pp. 3--13): habit scored by hand at genus rank (raw/manual_rows.csv), the rest unmapped.",1
-Callicarpa candicans,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",2
-Callicarpa clemensorum,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
-Callicarpa coriacea,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
-Gmelina asiatica,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",2
-Gmelina philippinensis,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
-Gmelina arborea,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
-Premna clavata,species,key annotation,"Described only in the key to species, briefly or as a cultivated plant: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",3
+Gmelina asiatica,species,key annotation,"Cultivated plant, described only in the key to species: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",2
+Gmelina philippinensis,species,key annotation,"Cultivated plant, described only in the key to species: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
+Gmelina arborea,species,key annotation,"Cultivated plant, described only in the key to species: habit (and height) scored by hand (raw/manual_rows.csv), the rest unmapped (Bramley_2011 question 5).",1
 Vitex trifolia subsp. trifolia,subspecies,key annotation,"Subspecies described only in a key (pp. 79--80): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
 Vitex trifolia subsp. litoralis,subspecies,key annotation,"Subspecies described only in a key (pp. 79--80): not scored, inherits nothing; annotation kept as one unmapped row (user, 2026-12-07).",0
 Premna cauliflora,species,excluded,Excluded taxon (p. 49): Callicarpa stapfii.,0
