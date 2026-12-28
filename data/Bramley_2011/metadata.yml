@@ -71,11 +71,12 @@ dataset:
     the columns added by flora_make_data(). Taxon names are as printed. James
     A. Wearn and David J. Mabberley contributed to the account. Scored are
     the family, the 6 genera with a description and their 51 numbered
-    species, and Vitex trifolia and V. negundo, described in full but only in
-    the key to species (pp. 78--81). Seven species described briefly or as
-    cultivated plants in the keys to species, and 22 genera of climbers,
-    herbs and planted trees in the key to genera (pp. 3--13), have their
-    habit only (question 5). The two subspecies of V. trifolia are described
+    species, and six native species described only in the keys to species:
+    Vitex trifolia and V. negundo in full (pp. 78--81), Callicarpa candicans,
+    C. clemensorum, C. coriacea and Premna clavata in short notes (pp. 15, 16
+    and 43). Three cultivated species of Gmelina in the key to species, and 22
+    genera of climbers, herbs and planted trees in the key to genera (pp.
+    3--13), have their habit only (question 5). The two subspecies of V. trifolia are described
     only in a key (pp. 79--80); following the standing rule they are not
     scored and inherit nothing. Premna cauliflora (excluded, = Callicarpa
     stapfii) and P. tomentosa (doubtful) are not scored (p. 49). All are
@@ -1596,6 +1597,21 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'smooth longitudinal_ridges'
     replace: 'smooth ribbed'
+  - trait_name: fruit_shape
+    find: 'globose clavoid'
+    replace: 'globoid clavate'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: stem_hairs
+    find: 'silky'
+    replace: 'hairy'
+  - trait_name: stem_shape
+    find: 'quadrangular'
+    replace: 'angular'
 taxonomic_updates:
   - find: Callicarpa clemensorum
     replace: Callicarpa sp. [Callicarpa clemensorum; Bramley_2011]
@@ -1645,9 +1661,10 @@ questions:
     least parts of its range: does it count as native here? Callicarpa
     candicans, C. clemensorum, C. coriacea and Premna clavata, all native,
     have only two or three lines in the key and no leaf, flower or fruit
-    sizes; only their habit (and height, where given) is scored. Should the
-    few other characters ('leaves leathery', C. coriacea, p. 16) be scored
-    too? The cultivated Gmelina asiatica, G. arborea and G. philippinensis
+    sizes. Should the few other characters ('leaves leathery', C. coriacea,
+    p. 16) be scored too? Answered (maintainer, 2026-12-28): yes, everything
+    the note states is scored, and family and genus values are copied to
+    them. The cultivated Gmelina asiatica, G. arborea and G. philippinensis
     have their habit only.
   question6: |
     Anthers that open by a pore and then a slit. In 12 species of Callicarpa

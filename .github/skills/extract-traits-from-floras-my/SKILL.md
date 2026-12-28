@@ -222,15 +222,15 @@ and silently returns about 190 of the 684 traits.
   same taxon. Excluded, misapplied and out-of-region taxa are not scored.
   In `taxon_flags.csv`, keep the `key annotation` status and count the new
   rows.
-- **Native species described in full, but only in a key: scored in full**
-  (user, 2026-12-27). An annotation as detailed as the numbered species
-  (leaves, flowers and fruits with sizes) is a description: keep its text in
-  `raw/manual_rows.csv` and pass it to the parser (`key_species`,
-  Tawan_2004, Middleton_2004). Family and genus values are copied to it.
-  This does not cover short key notes, cultivated species or infraspecific
-  taxa ("Infraspecific taxa"). Merged datasets that still score only the
-  habit of such species: Kochummen_2000 (72 figs), Jones_1995 and
-  Berhaman_1995_2 (#306).
+- **Native species described only in a key: scored in full** (user,
+  2026-12-27; short notes too, 2026-12-28). Score everything the text states,
+  whether a full description or a short note ("Leaves leathery"). Keep the text
+  in `raw/manual_rows.csv` and pass it to the parser, cut before the
+  distribution (`key_species`, Tawan_2004, Middleton_2004; short notes,
+  Bramley_2011). Add what the parser misses by hand. Family and genus values
+  are copied to it. This does not cover cultivated species or infraspecific
+  taxa ("Infraspecific taxa"). Merged datasets that still score only the habit
+  of such species are listed in #306.
 - **Regional counterparts.** Do not score a value borrowed from another FPM or
   TFSS treatment, even when quoted in the current treatment. That flora will be
   ingested as its own source; retaining the borrowed value would duplicate it.
@@ -268,7 +268,7 @@ invent an unprinted character.
   parse a key lead or its dotted indicator line into `trait_data.csv`. The
   exceptions are the habit of a taxon omitted from detailed treatment
   (standing rule "Habit is scored for every taxon") and native species
-  described in full only in a key (standing rule after it).
+  described only in a key (standing rule after it).
 - Identify labelled blocks before parsing: `Distribution.`, `Ecology.`,
   `Uses.`, and `Taxonomy.` begin on the heading line. Species treatments also
   contain nomenclatural matter (`Basionym:`, `Type:`, `Synonym:` or
@@ -665,9 +665,10 @@ had 60 species-level headings, and contained infraspecific headings.
   key to genera (Kochummen_2000). Match species headings by their number ("12.
   Ficus chaii ...") so these stay inside the key block, cancel `var.` headings
   that fall inside a key to species, and list the annotated taxa in
-  `taxon_flags.csv`. Only their habit is scored, by hand in
-  `raw/manual_rows.csv` (standing rule "Habit is scored for every taxon";
-  answers Kochummen_2000 question 2). The same holds for whole genera:
+  `taxon_flags.csv`. Native species are scored in full
+  (standing rule "Native species described only in a key"). Whole genera have
+  only their habit scored, by hand in `raw/manual_rows.csv` (standing rule
+  "Habit is scored for every taxon"; answers Kochummen_2000 question 2):
   Annonaceae prints full genus descriptions of its eight climbing genera (about
   68 species) only inside the key to genera (habit scored at genus rank), and a
   species outside the region inside a key to species (not scored; Turner_2014

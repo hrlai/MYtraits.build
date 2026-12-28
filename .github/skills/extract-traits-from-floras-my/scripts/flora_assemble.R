@@ -98,7 +98,8 @@ flora_trait_data_cols <- c(
       str_to_lower(raw),
       "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+"
     ),
-    "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?:[a-z]+ly\\s+)?([[:alnum:]-]+)"
+    # not a number: "a nut, to 5 per flower" (Eurycoma, Kulip_1995 p. 431)
+    "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?!\\d+ )(?:[a-z]+ly\\s+)?([[:alnum:]-]+)"
   )[[1]]
   pairs <- pairs[!str_detect(pairs[, 2], "ly$"), , drop = FALSE]
   if (!nrow(pairs)) {
@@ -283,12 +284,12 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       !is.na(trait_value_clean),
       trait_value_clean != "",
       !str_detect(trait_value_clean, " ") | coalesce(single_term, FALSE),
-      # "many" as a count ("1(-many)-seeded nuts", Ashton_2004) and "at most"
-      # as a limit ("appendage at most 1½x the length", Vatica) do not scope
-      # the statement
+      # "many" as a count ("1(-many)-seeded nuts", Ashton_2004; "few- to
+      # many-branched", Pereira_1996 p. 135) and "at most" as a limit
+      # ("appendage at most 1½x the length", Vatica) do not scope the statement
       !str_detect(
         trait_value_raw,
-        "\\b(in some|(?<!at )most|(?<![(\\x{2013}-])many|some species)\\b"
+        "\\b(in some|(?<!at )most|(?<![(\\x{2013}-])many(?!-)|some species)\\b"
       ),
       !str_detect(trait_value_raw, "\\([A-Z][a-z]+\\)")
     )

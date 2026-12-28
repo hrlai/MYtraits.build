@@ -1146,6 +1146,9 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'subrotund cuneate'
     replace: 'rounded cuneate'
+  - trait_name: inflorescence_type
+    find: 'in_the_axils_of_fallen_leaves racemose'
+    replace: 'axillary raceme'
 taxonomic_updates:
   - find: Caesalpinioideae
     replace: Fabaceae sp. [Caesalpinioideae; Hou_2000]

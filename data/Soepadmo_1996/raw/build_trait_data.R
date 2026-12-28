@@ -27,9 +27,10 @@ female <- "female flower"
 male_inf <- "male inflorescence"
 female_inf <- "female inflorescence"
 mixed_inf <- "mixed inflorescence"
-with_unit <- function(f, unit) function(raw) mutate(f(raw), unit = .env$unit)
 ratio <- function(x) {
-  with_unit(n("leaf_length_to_width_ratio", x), "{dimensionless}")
+  \(raw) {
+    mutate(n("leaf_length_to_width_ratio", x)(raw), unit = "{dimensionless}")
+  }
 }
 perianth <- function(x, em) lw("flower_sepal", x, em)
 merism <- function(x, em) n("flower_perianth_merism", x, em)
@@ -57,13 +58,10 @@ anther_diameter <- "anthers | size | diameter"
 female_width <- "female flower | size | width"
 timber <- C(
   "The timber of Trema orientalis and T. tomentosa is soft and light, with density ranging from 415--465 kg/m3 air dry",
-  with_unit(
-    n(
-      "wood_density",
-      "415--465",
-      note = "Air dry; one range for both species; region not stated."
-    ),
-    "kg/m3"
+  v(
+    "wood_density",
+    "415--465 kg/m3",
+    note = "Air dry; one range for both species; region not stated."
   )
 )
 

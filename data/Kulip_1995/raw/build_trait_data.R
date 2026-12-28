@@ -67,10 +67,6 @@ petiolules <- "petiolules | size"
 fruit_number <- "fruit | count | fruits per flower"
 calyx <- "calyx | description"
 female_stamens <- "stamens | size | sterile stamens of female flowers"
-up_to_7 <- function(raw) {
-  n("flower_structural_carpels_count", "7", em = "female flower")(raw) |>
-    mutate(value_type = "maximum")
-}
 no_ripeness <- "Colour as printed; ripeness not stated."
 
 family <- taxon(
@@ -300,8 +296,8 @@ ailanthus_integrifolia <- taxon(
   ),
   C(
     "Inflorescences to c. 40 cm long, glabrous, pedicels to c. 15 mm long",
-    v("inflorescence_length", "to 40 cm"),
-    v("pedicel_length", "to 15 mm"),
+    v("inflorescence_length", "to c. 40 cm"),
+    v("pedicel_length", "to c. 15 mm"),
     "inflorescence | indumentum"
   ),
   C(
@@ -781,9 +777,9 @@ eurycoma <- taxon(
     "style | fusion",
     "stigma | shape"
   ),
-  C("Fruit a nut", k("fruit_type")),
   C(
-    "to 5 per flower, each on a short stalk c. 3 mm long",
+    "Fruit a nut, to 5 per flower, each on a short stalk c. 3 mm long",
+    k("fruit_type"),
     fruit_number,
     "fruit | size | stalk"
   ),
@@ -1016,7 +1012,7 @@ picrasma <- taxon(
   C("disc thick", disc),
   C(
     "carpels up to 7, free, each with 1 ovule, vestigial or absent in male",
-    up_to_7,
+    n("flower_structural_carpels_count", "up to 7", em = "female flower"),
     one_ovule,
     free_carpels
   ),

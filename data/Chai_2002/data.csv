@@ -4027,7 +4027,7 @@ Palaquium obovatum,species,species,,,Sabah and Sarawak,,,leaf_intramarginal_vein
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,obovate | obovate-oblong | or oblong,obovate oblong,obovate oblong,mode,,"Description, p.296",101,296,,Chai_2002,obovate oblong,inferred_from_species
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,,leaf_stipule_presence,x,"Stipules lanceolate to linear, c. 4.5 x 1.5 mm, pubescent outside, glabrous inside, caducous",stipules,stipule_present,mode,,"Description, p.296",101,296,Chai_2002 question 1.,Chai_2002,stipules,inferred_from_species
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.296",101,296,,Chai_2002,tree,inferred_from_species
-Palaquium obovatum,species,species,,,Sabah and Sarawak,,,seed_shape,x,seeds compressed ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.296",101,296,,Chai_2002,ellipsoid,inferred_from_species
+Palaquium obovatum,species,species,,,Sabah and Sarawak,,,seed_shape,x,seeds compressed ellipsoid,compressed_ellipsoid,ellipsoid_flattened,mode,,"Description, p.296",101,296,,Chai_2002,compressed_ellipsoid,inferred_from_species
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.296",101,296,,Chai_2002,40,inferred_from_species
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,leaf bud,bud_length,x,to 20 mm long,20,20,maximum,mm,"Description, p.296",101,296,,Chai_2002,20,inferred_from_species
 Palaquium obovatum,species,species,,,Sabah and Sarawak,,,leaf_stipule_length,x,c. 4.5 mm,4.5,4.5,mean,mm,"Description, p.296",101,296,Dimension 1 of 'c. 4.5 × 1.5 mm' interpreted as length. Chai_2002 question 1.,Chai_2002,4.5,inferred_from_species
@@ -5733,7 +5733,7 @@ Pouteria firma,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,thickly
 Pouteria firma,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,x,margin undulate and recurved,undulate recurved,undulate revolute,mode,,"Description, p.332",137,332,,Chai_2002,undulate recurved,inferred_from_species
 Pouteria firma,species,species,,,Sabah and Sarawak,,,leaf_shape,x,elliptic-oblong to obovate-oblong,elliptic oblong obovate,elliptical oblong obovate,mode,,"Description, p.332",137,332,,Chai_2002,elliptic oblong obovate,inferred_from_species
 Pouteria firma,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.332",137,332,,Chai_2002,tree,inferred_from_species
-Pouteria firma,species,species,,,Sabah and Sarawak,,,seed_shape,x,compressed ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.332",137,332,,Chai_2002,ellipsoid,inferred_from_species
+Pouteria firma,species,species,,,Sabah and Sarawak,,,seed_shape,x,compressed ellipsoid,compressed_ellipsoid,ellipsoid_flattened,mode,,"Description, p.332",137,332,,Chai_2002,compressed_ellipsoid,inferred_from_species
 Pouteria firma,species,species,,,Sabah and Sarawak,,,plant_height,x,to 24 m tall,24,24,maximum,m,"Description, p.332",137,332,,Chai_2002,24,inferred_from_species
 Pouteria firma,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--14 cm,8,8,minimum,cm,"Description, p.332",137,332,Dimension 1 of '8--14 × 4--6 cm' interpreted as length.,Chai_2002,8,inferred_from_species
 Pouteria firma,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--14 cm,14,14,maximum,cm,"Description, p.332",137,332,Dimension 1 of '8--14 × 4--6 cm' interpreted as length.,Chai_2002,14,inferred_from_species

@@ -1354,6 +1354,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'laterally_compressed obovoid ellipsoid'
     replace: 'flattened obovoid ellipsoid'
+  - trait_name: seed_shape
+    find: 'compressed_ellipsoid'
+    replace: 'ellipsoid_flattened'
 taxonomic_updates:
   - find: Isonandra lanceolata var. lanceolata
     replace: Isonandra lanceolata
