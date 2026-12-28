@@ -35,17 +35,16 @@ stigma,description,9,Atuna latifrons,stigma truncate,17
 style,indumentum,9,Maranthes,glabrous except at base,30
 filaments,description,8,Chrysobalanaceae,filaments filiform,13
 leaf blade,description,8,Maranthes,(elsewhere with an arachnoid indumentum),30
-leaf blade,indumentum,8,Licania,lower surface of lamina glabrous,27
 pedicels,size,8,Licania splendens,pedicels c. 1 mm long,29
 petals,count,8,Chrysobalanaceae,5,13
 style,description,8,Chrysobalanaceae,style filiform,13
 inflorescences,description,7,Maranthes,(elsewhere rarely a lax few-flowered thyrse or a raceme of few-flowered monochasial cymes),30
 intercostal veins,venation,7,Atuna latifrons,intercostal veins prominulous,16
+leaf blade,indumentum,7,Licania,lower surface of lamina glabrous,27
 ovary,description,7,Atuna,bilocular becoming unilocular in fruit owing to development of a single ovule,16
 petals,indumentum,7,Atuna,glabrous on both surfaces,15
 sepals,count,7,Chrysobalanaceae,sepals 5,13
 bracts,glands,6,Atuna,eglandular,15
-midrib,indumentum,6,Atuna latifrons,slightly pilose towards base above,16
 cotyledons,description,5,Chrysobalanaceae,cotyledons planoconvex,13
 filaments,colour,5,Maranthes,white,30
 leaf blade,glands,5,Atuna,lamina with a pair of glands on the midrib at or near its base on lower surface,15
@@ -55,6 +54,7 @@ staminodes,description,5,Atuna,staminodes forming a barely visible denticulate m
 flowers,description,4,Chrysobalanaceae,markedly perigynous,13
 inflorescences,indumentum,4,Atuna latifrons,densely brown sericeous,16
 mesocarp,texture,4,Atuna,mesocarp transversely fibrous,16
+midrib,indumentum,4,Parinari elmeri,midrib plane or slightly impressed and pubescent above when young,40
 petals,persistence,4,Chrysobalanaceae,usually caducous,13
 bark,description,3,Maranthes corymbosa,becoming smooth with age,31
 bole,description,3,Atuna nannodes,unbuttressed,17
@@ -71,7 +71,6 @@ epicarp,indumentum,2,Licania,glabrous or verrucose,27
 filaments,indumentum,2,Parastemon,filaments glabrous,33
 habit,size,2,Licania splendens,beginning to flower at 5 m,29
 inflorescences,size,2,Maranthes corymbosa,6--12 cm across,31
-lateral veins,indumentum,2,Atuna latifrons,prominent and pilose beneath,16
 petals,colour,2,Kostermanthus heteropetalus,petals white tinged pink or deep red,24
 sapwood,description,2,Atuna penangiana,sapwood creamy,18
 shoots,description,2,Atuna,ultimate shoots with a complicated system of divaricate branching,15
@@ -101,6 +100,7 @@ immature fruits,size,1,Atuna penangiana,2--3.5 cm long,18
 inflorescences,count,1,Chrysobalanaceae,flowers bracteate and usually 2-bracteolate,13
 inflorescences,texture,1,Parinari parva,sometimes borne on young woody branches,44
 intercostal veins,description,1,Parinari rigida,parallel,45
+lateral veins,indumentum,1,Parinari parva,pilose,44
 leaf lower surface,glands,1,Parinari rigida,with 2 glandular areas at junction of midrib and petiole below,45
 leaf lower surface,venation,1,Atuna,with minute papillae on veins giving a beaded appearance,15
 leaves,glands,1,Maranthes,Leaves with a pair of glands at the junction of the lamina and eglandular petiole,30

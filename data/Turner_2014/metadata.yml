@@ -398,7 +398,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaf surface indumentum in the first Leaves piece: hairy when a surface is hairy, glabrous when both are; glabrescent, 'glabrous or pubescent' alternatives and hairs confined to the midrib, veins or margin ('glabrous except for hairs along midrib') not scored.
+      Leaf surface indumentum in the first Leaves piece: hairy when a surface is hairy, glabrous when both are; glabrescent, 'glabrous or pubescent' alternatives and hairs confined to the margin not scored. Hairs only on the midrib or veins count as hairy, with a note (user decision, 2026-12-28).
   - var_in: leaf_length
     unit_in: unit
     trait_name: leaf_length

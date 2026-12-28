@@ -468,8 +468,9 @@ traits:
     replicates: .na
     methods: |
       Per surface: hairy when a surface is hairy, glabrous when the leaf or
-      both surfaces are; alternatives, hairs on veins only and changes with age
-      not scored.
+      both surfaces are; alternatives and changes with age not scored.
+      Hairs only on the midrib or veins count as hairy, with a note
+      (user decision, 2026-12-28).
   - var_in: leaf_lamina_division
     unit_in: .na
     trait_name: leaf_lamina_division

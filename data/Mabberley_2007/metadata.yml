@@ -480,7 +480,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Leaflets (entity_measured leaflet) or leaves hairy when a surface is hairy, glabrous when only glabrous surfaces are named; hairs only on the midrib or veins, scales (no hair level; question 2), alternatives and changes with age not scored.
+      Leaflets (entity_measured leaflet) or leaves hairy when a surface is hairy, glabrous when only glabrous surfaces are named; scales (no hair level; question 2), alternatives and changes with age not scored. Hairs only on the midrib or veins count as hairy, with a note (user decision, 2026-12-28).
   - var_in: leaf_lamina_division
     unit_in: .na
     trait_name: leaf_lamina_division

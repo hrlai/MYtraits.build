@@ -1,5 +1,5 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
-Aulandra beccarii,species,accepted,39,Description says 'Fruits unknown': no values for those organs copied down.
+Aulandra beccarii,species,accepted,40,Description says 'Fruits unknown': no values for those organs copied down.
 Aulandra longifolia,species,accepted,69,
 Chrysophyllum cainito,species,cultivated,34,"Introduced cultivated tree, described in the key to Chrysophyllum species (p. 210); not native, no regional scope."
 Chrysophyllum roxburghii,species,accepted,51,Only species of its genus in Sabah and Sarawak; heading unnumbered.
@@ -14,7 +14,7 @@ Madhuca borneensis,species,accepted,62,
 Madhuca brochidodroma,species,accepted,50,
 Madhuca burckiana,species,accepted,50,
 Madhuca cheongiana,species,accepted,41,Description says 'Fruits unknown': no values for those organs copied down.
-Madhuca costulata,species,accepted,47,
+Madhuca costulata,species,accepted,48,
 Madhuca crassipes,species,accepted,58,
 Madhuca curtisii,species,accepted,51,
 Madhuca daemonica,species,accepted,49,
@@ -45,9 +45,9 @@ Madhuca pallida,species,accepted,45,
 Madhuca primoplagensis,species,accepted,64,
 Madhuca prolixa,species,accepted,52,
 Madhuca pubicalyx,species,accepted,60,
-Madhuca rufa,species,accepted,48,Description says 'Seeds unknown': no values for those organs copied down.
+Madhuca rufa,species,accepted,49,Description says 'Seeds unknown': no values for those organs copied down.
 Madhuca sandakanensis,species,accepted,44,Description says 'Fruits unknown': no values for those organs copied down.
-Madhuca sarawahensis,species,accepted,57,
+Madhuca sarawahensis,species,accepted,58,
 Madhuca sepilokensis,species,accepted,54,
 Madhuca sericea,species,accepted,55,
 Madhuca sessilis,species,accepted,29,Description says 'Fully developed flowers unknown': no values for those organs copied down.
@@ -62,7 +62,7 @@ Palaquium beccarianum,species,accepted,59,
 Palaquium calophyllum,species,accepted,54,
 Palaquium cochlearifolium,species,accepted,54,
 Palaquium crassifolium,species,accepted,38,Description says 'Fruits and seeds unknown': no values for those organs copied down.
-Palaquium cryptocariifolium,species,accepted,53,
+Palaquium cryptocariifolium,species,accepted,54,
 Palaquium dasyphyllum,species,accepted,58,
 Palaquium decurrens,species,accepted,58,
 Palaquium edenii,species,accepted,49,
@@ -76,7 +76,7 @@ Palaquium kinabaluense,species,accepted,47,Description says 'Seeds unknown': no 
 Palaquium leiocarpum,species,accepted,55,
 Palaquium lisophyllum,species,accepted,39,Description says 'Fruit unknown': no values for those organs copied down.
 Palaquium maingayi,species,accepted,50,
-Palaquium majas,species,accepted,52,
+Palaquium majas,species,accepted,53,
 Palaquium microphyllum,species,accepted,45,
 Palaquium multiflorum,species,accepted,42,Description says 'Fruits unknown': no values for those organs copied down.
 Palaquium obovatum,species,accepted,56,
@@ -89,9 +89,9 @@ Palaquium rigidum,species,accepted,49,Description says 'Seeds unknown': no value
 Palaquium rioense,species,accepted,44,
 Palaquium rivulare,species,accepted,45,Description says 'Fruits unknown': no values for those organs copied down.
 Palaquium rostratum,species,accepted,57,
-Palaquium rufolanigerum,species,accepted,48,
+Palaquium rufolanigerum,species,accepted,49,
 Palaquium sericeum,species,accepted,51,
-Palaquium stellatum,species,accepted,45,
+Palaquium stellatum,species,accepted,46,
 Palaquium stipulare,species,accepted,49,Description says 'Seeds unknown': no values for those organs copied down.
 Palaquium sumatranum,species,accepted,50,
 Palaquium supfianum,species,accepted,37,Description says 'Seeds unknown': no values for those organs copied down.
@@ -102,9 +102,9 @@ Palaquium xanthochymum,species,accepted,47,
 Payena acuminata,species,accepted,64,
 Payena ferruginea,species,accepted,68,
 Payena gigas,species,accepted,64,
-Payena grandistipula,species,accepted,28,Description says 'Flowers unknown': no values for those organs copied down.
+Payena grandistipula,species,accepted,29,Description says 'Flowers unknown': no values for those organs copied down.
 Payena kapitensis,species,accepted,52,Description says 'Fruits unknown': no values for those organs copied down.
-Payena khoonmengiana,species,accepted,50,Description says 'Seeds unknown': no values for those organs copied down.
+Payena khoonmengiana,species,accepted,51,Description says 'Seeds unknown': no values for those organs copied down.
 Payena kinabaluensis,species,accepted,56,
 Payena lamii,species,accepted,58,
 Payena leerii,species,accepted,67,

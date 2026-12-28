@@ -2473,7 +2473,7 @@ Horsfieldia gracilis,species,species,,,,,,,,not scabrous,,,mode,,"Description, p
 Horsfieldia gracilis,species,species,,,,,,,,lower surface tomentose with subpersistent scattered rough hairs 0.3(--0.5) mm long or subglabrous,,,mode,,"Description, p.371",43,371,UNMAPPED: leaf lower surface | indumentum,
 Horsfieldia gracilis,species,species,,,,,,,,without blackish dots or streaks,,,mode,,"Description, p.371",43,371,UNMAPPED: leaf lower surface | glands,
 Horsfieldia gracilis,species,species,,,,,,,,midrib raised above,,,mode,,"Description, p.371",43,371,UNMAPPED: midrib | venation,
-Horsfieldia gracilis,species,species,,,,,,,,with persistent tomentum beneath,,,mode,,"Description, p.371",43,371,UNMAPPED: midrib | indumentum,
+Horsfieldia gracilis,species,species,,,,,,leaf_hairs_adult_leaves,x,with persistent tomentum beneath,hairy,hairy,mode,,"Description, p.371",43,371,Hairs stated on the midrib or veins.,
 Horsfieldia gracilis,species,species,,,,,,,,lateral veins 12--17 pairs,,,mode,,"Description, p.371",43,371,UNMAPPED: lateral veins | count,
 Horsfieldia gracilis,species,species,,,,,,,,slightly raised to flat above,,,mode,,"Description, p.371",43,371,UNMAPPED: lateral veins | venation,
 Horsfieldia gracilis,species,species,,,,,,,,intercostal venation indistinct above,,,mode,,"Description, p.371",43,371,UNMAPPED: intercostal veins | venation,

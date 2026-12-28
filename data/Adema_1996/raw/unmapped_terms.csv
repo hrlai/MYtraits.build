@@ -8,8 +8,8 @@ lateral veins,description,57,Alectryon glaber,ending free or in marginal teeth,2
 leaflets,description,55,Sapindaceae,Leaflets alternate to opposite,263
 petals,description,55,Sapindaceae,free,263
 petiolules,size,55,Alectryon glaber,petiolules 1--8 mm long,273
-leaflets,indumentum,54,Alectryon,Leaflets variably hairy to glabrous,271
 intercostal veins,venation,52,Glenniea,intercostal veins and veinlets finely reticulate,291
+leaflets,indumentum,52,Alectryon,Leaflets variably hairy to glabrous,271
 lateral veins,size,48,Alectryon glaber,lateral veins 0.5--2 cm apart,273
 midrib,description,46,Alectryon glaber,midrib slightly raised above,273
 disc,indumentum,44,Alectryon,glabrous,271
@@ -141,7 +141,6 @@ fruits,colour,4,Alectryon glaber,keeled and shouldered to slightly grooved,273
 habit,size,4,Glenniea philippinensis,Monoecious tree to 18 m tall,292
 leaflets,size,4,Lepisanthes alata,sessile or petiolules to 2 mm long,311
 lobes,colour,4,Lepisanthes kinabaluensis,brown,321
-midrib,indumentum,4,Lepisanthes multijuga,midrib densely fulvous tomentose above,321
 pedicels,indumentum,4,Arytera,pedicels hairy,276
 petal blade,count,4,Mischocarpus,blade basally usually with 2 auricles or scales,329
 pistillode,indumentum,4,Dimocarpus,densely pilose,284
@@ -182,6 +181,7 @@ heartwood,colour,2,Guioa bijuga,heartwood pinkish brown,297
 inflorescences,count,2,Lepisanthes senegalensis,3-flowered,324
 lateral veins,indumentum,2,Paranephelium xestophyllum,sunken or flat to slightly raised in a groove and hairy beneath,355
 lobes,count,2,Litchi,lobes to 0.3--0.5x the length of the tube,327
+midrib,indumentum,2,Lepisanthes multijuga,very sparsely hairy to glabrous beneath,321
 petals,texture,2,Harpullia arborea,petals membranous,307
 petiole and rachis,size,2,Lepisanthes alata,wings 3--8 mm wide,311
 petiolules,indumentum,2,Rhysotoechia koordersii,glabrous,362

@@ -26,10 +26,10 @@ petals,description,89,Annonaceae,hypogynous,1
 flowers apex,description,88,Dasymaschalon,apex acute,26
 seeds,description,86,Annonaceae,Seeds sometimes arillate,2
 leaf intercostal venation,venation,82,Goniothalamus,intercostal venation reticulate or scalariform,42
-leaves,indumentum,79,Dasymaschalon,glabrous to sparsely pubescent,26
 monocarps,colour,74,Phaeanthus,drying black or dark brown,136
 petiole,indumentum,70,Alphonsea havilandii,sparsely pale hairy,12
 flowers apex,indumentum,66,Dasymaschalon dasymaschalum,sparsely covered with short adpressed hairs,27
+leaves,indumentum,63,Dasymaschalon,glabrous to sparsely pubescent,26
 outer petals,indumentum,62,Alphonsea havilandii,densely adpressed brown hairy outside,12
 inner petals,indumentum,61,Meiogyne,generally hairy (short-tomentose to densely villose) except for the grooved and warty (verrucose) lower part inside,80
 bracts,size,60,Alphonsea havilandii,c. 1.5 x 2 mm,12
@@ -65,7 +65,6 @@ monocarps apex,colour,20,Dasymaschalon dasymaschalum,drying brown,27
 petals,indumentum,20,Mezzettia,densely pubescent on both surfaces,85
 petals,persistence,20,Alphonsea,not persistent in fruit,11
 connective,indumentum,19,Goniothalamus borneensis,hairy,46
-leaf midrib,indumentum,19,Dasymaschalon dasymaschalum,prominent and with fine brown tomentum beneath,27
 sepals,texture,19,Disepalum aciculare,sepals chartaceous,31
 flowers,size,18,Trivalvaria,sessile to subsessile (pedicel to 8 mm long),184
 fruiting pedicels,indumentum,18,Maasia glauca,glabrous,75
@@ -109,7 +108,6 @@ stamens,count,7,Annonaceae,spirally arranged or more rarely in a definite number
 stigma,indumentum,7,Marsypopetalum,pilose,78
 twigs,size,7,Anaxagorea borneensis,drying c. 1 mm diameter,19
 flowers,count,6,Pseuduvaria,pistillate flowers with 2--30 carpels,170
-leaf apex,indumentum,6,Goniothalamus velutinus,covered with brown hairs on both surface,68
 leaf blade,colour,6,Meiogyne,blades drying brown to green,80
 monocarps base,description,6,Goniothalamus dolichocarpus,base and apex acute,50
 peduncle,indumentum,6,Mezzettia havilandii,pubescent,86
@@ -119,6 +117,7 @@ twigs,texture,6,Annonaceae,with fibrous bark,1
 carpels,size,5,Goniothalamus dolichocarpus,c. 3 mm long,50
 fruiting pedicels,description,5,Pseuduvaria,Fruiting pedicels relatively slender,170
 inner petals,count,5,Phaeanthus,inner petals 3,136
+leaf midrib,indumentum,5,Dasymaschalon dasymaschalum,midrib sometimes tomentose above and below,27
 monocarp stipe,description,5,Drepananthus biovulatus,drying shrunken irregularly between seeds with some faint longitudinal ridges,36
 staminodes,count,5,Orophea,staminodes 0,125
 wall,description,5,Mezzettia umbellata,wall hard,89
@@ -147,8 +146,8 @@ fruiting pedicels,colour,2,Monoon paradoxum,drying brown,117
 fruiting pedicels,texture,2,Monoon hookerianum,Fruiting pedicels woody,115
 habit,size,2,Mitrephora glabra,but fertile at c. 2 m tall,96
 lateral veins,indumentum,2,Miliusa macropoda,minutely bumpy and sparsely pale short-hairy outside,92
+leaf apex,indumentum,2,Goniothalamus velutinus,covered with brown hairs on both surface,68
 leaf blade,size,2,Polyalthia,with the lateral veins looping well within (3--5 mm) the margin (though the intramarginal vein may be faint),141
-leaf lateral veins,indumentum,2,Polyalthia borneensis,more or less sparsely hairy below,144
 monocarps base,colour,2,Goniothalamus dolichocarpus,drying grey or dark brown,50
 monocarps base,indumentum,2,Goniothalamus dolichocarpus,densely adpressed brown hairy,50
 sepals,size,2,Monoon grandiflorum,more than 4 cm long at anthesis,113

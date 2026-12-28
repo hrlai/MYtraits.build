@@ -1,5 +1,5 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
-Atuna latifrons,species,accepted,33,Known only from the type collection; fruits unknown.
+Atuna latifrons,species,accepted,34,Known only from the type collection; fruits unknown.
 Atuna nannodes,species,accepted,50,
 Atuna penangiana,species,accepted,38,Fruits described from immature material; fruit size not scored.
 Atuna racemosa,species,accepted,40,
@@ -10,10 +10,10 @@ Kostermanthus malayanus,species,accepted,29,Known only from the type collection;
 Licania splendens,species,accepted,37,
 Maranthes corymbosa,species,accepted,41,
 Parastemon urophyllus,species,accepted,36,
-Parinari costata,species,accepted,41,
-Parinari costata subsp. costata,subspecies,accepted,46,Subspecies description gives differences only; other traits inherited from the species description.
-Parinari costata subsp. polyneura,subspecies,accepted,45,Subspecies description gives differences only; other traits inherited from the species description.
-Parinari costata subsp. rubiginosa,subspecies,accepted,45,Subspecies description gives differences only; other traits inherited from the species description.
+Parinari costata,species,accepted,42,
+Parinari costata subsp. costata,subspecies,accepted,47,Subspecies description gives differences only; other traits inherited from the species description.
+Parinari costata subsp. polyneura,subspecies,accepted,46,Subspecies description gives differences only; other traits inherited from the species description.
+Parinari costata subsp. rubiginosa,subspecies,accepted,46,Subspecies description gives differences only; other traits inherited from the species description.
 Parinari elmeri,species,accepted,40,
 Parinari oblongifolia,species,accepted,42,
 Parinari parva,species,accepted,37,
