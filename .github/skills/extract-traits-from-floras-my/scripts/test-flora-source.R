@@ -88,6 +88,14 @@ tryCatch(
       p$text,
       c("Trees. Bracts c. 5 mm long.", "Fruits red.")
     ))
+    # each clause gets the page it starts on; one not found, the page before it
+    cl <- tibble(text = c("Trees", "Bracts c. 5", "5 mm long", "not there"))
+    cl <- flora_chunk_pages(cl, p$text[1], p[1, ])
+    stopifnot(identical(cl$pdf_page, c(1L, 1L, 2L, 2L)))
+    # prep() lengthened the text: the first words of page 2 stay on page 2
+    cl <- tibble(text = c("Trees", NA, "5 mm long"))
+    cl <- flora_chunk_pages(cl, "Trees. Bracts c. 5 mm long and wide.", p[1, ])
+    stopifnot(identical(cl$pdf_page, c(1L, 1L, 2L)))
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)

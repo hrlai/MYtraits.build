@@ -221,3 +221,32 @@ flora_page_at <- function(par_row, pos) {
     printed = par_row$line_printed_page[[1]][k]
   )
 }
+
+# Adds `pdf_page` and `printed_page` to the clause table of one paragraph
+# (`cl$text`, in text order). `text` is the paragraph as split into clauses,
+# `par_row` its row as segmented. Each clause is looked for after the one
+# before it, so a short one ("glabrous") is not found on an earlier page.
+# flora_norm() and a dataset's prep() change the length a little, so the place
+# in `par_row` is estimated by scaling, then moved to the nearest copy of the
+# clause: an estimate alone is wrong at the first words of a page. A copy more
+# than 300 characters away is another clause.
+flora_chunk_pages <- function(cl, text, par_row) {
+  scale <- nchar(par_row$text) / max(nchar(text), 1)
+  from <- 1L
+  pages <- vector("list", nrow(cl))
+  for (i in seq_len(nrow(cl))) {
+    start <- fixed(str_sub(coalesce(cl$text[i], ""), 1, 25))
+    hit <- str_locate(str_sub(text, from), start)[1, 1]
+    from <- from + coalesce(hit, 1L) - 1L
+    pos <- round(from * scale)
+    copies <- str_locate_all(par_row$text, start)[[1]][, 1]
+    copies <- copies[which(abs(copies - pos) <= 300)]
+    if (length(copies)) {
+      pos <- copies[which.min(abs(copies - pos))]
+    }
+    pages[[i]] <- flora_page_at(par_row, pos)
+  }
+  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
+  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl
+}

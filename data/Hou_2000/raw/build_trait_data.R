@@ -892,30 +892,6 @@ leaf_hairs <- function(piece, em) {
   }
 }
 
-character_of <- function(x) {
-  lx <- str_to_lower(flora_strip_specimens(x))
-  case_when(
-    str_detect(lx, paste0(num, "\\s?", unit_re)) ~ "size",
-    str_detect(lx, "glands?\\b|punctate|pellucid") ~ "glands",
-    str_detect(lx, paste0("glabr|scurf|", hair_re)) ~ "indumentum",
-    str_detect(lx, "spin|prickl|thorn|armed") ~ "armature",
-    str_detect(
-      lx,
-      "coriaceous|chartaceous|membranous|woody|crustace|fleshy|hard|fibrous|laminated|granular"
-    ) ~ "texture",
-    str_detect(lx, "vein|venation|reticulat") ~ "venation",
-    str_detect(lx, "caducous|persistent|deciduous|shed") ~ "persistence",
-    str_detect(lx, "connate|united|free|adnate|joined") ~ "fusion",
-    str_detect(lx, "\\d") ~ "count",
-    str_detect(
-      lx,
-      "white|yellow|green|brown|red|black|grey|purple|orange|pink|cream"
-    ) ~ "colour",
-    TRUE ~ "description"
-  )
-}
-
-rare_q <- c("sometimes", "rarely", "occasionally", "very rarely", "less often")
 
 parse_description <- function(p) {
   text <- prep(p$text)
@@ -956,36 +932,14 @@ parse_description <- function(p) {
       cl$hair_done[hair_ids] <- TRUE
     }
   }
-  # locate each chunk after the previous one for its page
-  pos <- rep(NA_integer_, nrow(cl))
-  from <- 1L
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(str_sub(text, from), fixed(str_sub(cl$text[i], 1, 25)))[
-      1,
-      1
-    ]
-    if (!is.na(k)) {
-      pos[i] <- from + k - 1L
-      from <- pos[i]
-    }
-  }
-  pos <- round(coalesce(pos, 1L) * nchar(p$text) / max(nchar(text), 1))
-  pages <- map(pos, \(k) flora_page_at(p, k))
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   scored <- map_lgl(cl$rows, \(r) !is.null(r) && nrow(r) > 0)
   mapped <- cl |>
     filter(scored) |>
     select(id, sentence, piece, pdf_page, printed_page, rows) |>
     unnest(rows) |>
     group_by(sentence, piece, trait, entity_measured) |>
-    mutate(
-      cq = if_else(
-        value_type == "mode" & is.na(cq) & any(cq %in% rare_q),
-        "usually",
-        cq
-      )
-    ) |>
+    mutate(cq = flora_usually(cq, value_type == "mode")) |>
     ungroup() |>
     select(-sentence, -piece)
   # only the first size of a trait in a piece is scored; later sizes of the
@@ -1024,7 +978,7 @@ parse_description <- function(p) {
           organ == "habit" & str_detect(str_to_lower(text), "diam") ~ "habit",
           TRUE ~ organ
         ),
-        character_of(text),
+        flora_character_of(text),
         case_when(
           hedged(text) ~ "hedged",
           str_detect(text, "\\b[A-Z]\\. [a-z]{4,}\\b") ~ "names another taxon",
@@ -1035,10 +989,10 @@ parse_description <- function(p) {
               immature_re
             ) ~ "immature organ; not the mature size or shape",
           organ == "petiole and rachis" &
-            character_of(text) ==
+            flora_character_of(text) ==
               "size" ~ "petiole and rachis together; not petiole_length",
           organ == "pinnae" &
-            character_of(text) == "size" ~ "pinna size; candidate trait",
+            flora_character_of(text) == "size" ~ "pinna size; candidate trait",
           organ %in%
             c("calyx lobes", "petals", "bracts") &
             str_detect(text, "×") ~ "width part of a length x width size",

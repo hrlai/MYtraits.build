@@ -958,7 +958,7 @@ Melicope hookeri,species,species,,,,,leaflet,leaf_apex_shape,x,apex acuminate,ac
 Melicope hookeri,species,species,,,,,leaflet,leaf_base_shape,x,base obtuse to narrowly tapered,obtuse,obtuse,mode,,"Description, p.391",47,391,,Jones_1995,obtuse,inferred_from_species
 Melicope hookeri,species,species,,occasionally,,,,leaf_compoundness,x,occasionally unifoliolate,unifoliolate,compound,mode,,"Description, p.390",46,390,,Jones_1995,unifoliolate,inferred_from_species
 Melicope hookeri,species,species,,usually,,,,leaf_compoundness,x,trifoliolate,foliolate,compound,mode,,"Description, p.390",46,390,,Jones_1995,foliolate,inferred_from_species
-Melicope hookeri,species,species,,,,,leaflet abaxial surface,leaf_hairs_adult_leaves,x,nearly glabrous to hairy below,glabrous hairy,glabrous hairy,mode,,"Description, p.390",46,390,,Jones_1995,glabrous hairy,inferred_from_species
+Melicope hookeri,species,species,,,,,leaflet abaxial surface,leaf_hairs_adult_leaves,x,nearly glabrous to hairy below,glabrous hairy,glabrous hairy,mode,,"Description, p.391",47,391,,Jones_1995,glabrous hairy,inferred_from_species
 Melicope hookeri,species,species,,,,,,leaf_lamina_division,x,trifoliolate,trifoliolate,trifoliate,mode,,"Description, p.390",46,390,,Jones_1995,trifoliolate,inferred_from_species
 Melicope hookeri,species,species,,,,,,leaf_phyllotaxis,x,Leaves opposite,opposite,opposite,mode,,"Description, p.390",46,390,,Jones_1995,opposite,inferred_from_species
 Melicope hookeri,species,species,,,,,leaflet,leaf_shape,x,leaflets ovate to elliptic or obovate,ovate elliptic obovate,ovate elliptical obovate,mode,,"Description, p.390",46,390,,Jones_1995,ovate elliptic obovate,inferred_from_species
@@ -1896,7 +1896,7 @@ Murraya paniculata var. paniculata,variety,species,,,,,,flower_structural_carpel
 Murraya paniculata var. paniculata,variety,species,genus,,,,,flower_structural_sex_type,x,Flowers bisexual,bisexual,bisexual,mode,,"Genus description, p.405",61,405,Copied from the Murraya description.,Jones_1995,bisexual,inferred_from_genus
 Murraya paniculata var. paniculata,variety,species,,,,,,fruit_colour,x,peel shiny red,red,red,mode,,"Description, p.407",63,407,Colour of the pericarp (peel) scored as fruit colour.,Jones_1995,red,inferred_from_species
 Murraya paniculata var. paniculata,variety,species,,,,,,fruit_length,x,c. 12 mm long,12,12,mean,mm,"Description, p.407",63,407,,Jones_1995,12,inferred_from_species
-Murraya paniculata var. paniculata,variety,species,,,,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.406",62,406,,Jones_1995,glabrous,inferred_from_species
+Murraya paniculata var. paniculata,variety,species,,,,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.407",63,407,,Jones_1995,glabrous,inferred_from_species
 Murraya paniculata var. paniculata,variety,species,,,,,,fruit_type,x,Fruit an ovoid berry,berry,berry,mode,,"Description, p.407",63,407,,Jones_1995,berry,inferred_from_species
 Murraya paniculata var. paniculata,variety,species,,,,,,inflorescence_type,x,Inflorescences axillary panicles or cymes,axillary panicles cyme,axillary panicle cyme,mode,,"Description, p.407",63,407,,Jones_1995,axillary panicles cyme,inferred_from_species
 Murraya paniculata var. paniculata,variety,species,,,,,leaflet,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.407",63,407,,Jones_1995,acuminate,inferred_from_species

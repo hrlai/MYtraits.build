@@ -679,20 +679,7 @@ parse_description <- function(p) {
   cl$rows <- map(seq_len(nrow(cl)), \(i) {
     if (scored_taxon) score_chunk(as.list(cl[i, ]), p$rank, flower_measured)
   })
-  # page of each chunk
-  from <- 1L
-  pos <- integer(nrow(cl))
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(str_sub(text, from), fixed(cl$text[i]))[1, 1]
-    from <- from + coalesce(k, 1L) - 1L
-    pos[i] <- from
-  }
-  pages <- map(
-    round(pos * nchar(p$text) / nchar(text)),
-    \(k) flora_page_at(p, k)
-  )
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   scored <- lengths(cl$rows) > 0
   mapped <- if (any(scored)) {
     cl |>

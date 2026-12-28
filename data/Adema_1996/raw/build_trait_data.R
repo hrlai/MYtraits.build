@@ -1006,23 +1006,7 @@ parse_description <- function(p) {
       r
     }
   )
-  # locate each chunk after the previous one, so a short chunk ("glabrous") is
-  # not placed at an earlier occurrence on the previous page
-  pos <- rep(NA_integer_, nrow(cl))
-  from <- 1L
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(str_sub(text, from), fixed(str_sub(cl$text[i], 1, 25)))[
-      1,
-      1
-    ]
-    if (!is.na(k)) {
-      pos[i] <- from + k - 1L
-      from <- pos[i]
-    }
-  }
-  pages <- map(coalesce(pos, 1L), \(k) flora_page_at(p, k))
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   mapped <- cl |>
     filter(map_lgl(rows, \(r) !is.null(r) && nrow(r) > 0)) |>
     select(id, sentence, piece, pdf_page, printed_page, rows) |>

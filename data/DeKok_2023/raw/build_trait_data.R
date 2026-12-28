@@ -795,29 +795,6 @@ score_chunk <- function(cl) {
   out |> mutate(trait_value_raw = coalesce(trait_value_raw, x))
 }
 
-character_of <- function(x) {
-  lx <- str_to_lower(flora_strip_specimens(x))
-  case_when(
-    str_detect(lx, paste0(num, "\\s?", unit_re)) ~ "size",
-    str_detect(lx, paste0("glabr|", hair_re)) ~ "indumentum",
-    str_detect(lx, "accrescent") ~ "size",
-    str_detect(
-      lx,
-      "coriaceous|chartaceous|membran|woody|fleshy|corky|brittle|leafy"
-    ) ~ "texture",
-    str_detect(lx, "vein|venation|reticulat|scalariform|brochido") ~ "venation",
-    str_detect(lx, "gland") ~ "glands",
-    str_detect(lx, "spine") ~ "armature",
-    str_detect(lx, "\\d|solitary|clusters|pairs|rows") ~ "count",
-    str_detect(lx, paste0("\\b(", colour_words, ")")) ~ "colour",
-    str_detect(lx, "valvate|imbricate|overlapping|in two whorls|inserted") ~
-      "arrangement",
-    str_detect(lx, "free|joined|connate|fused") ~ "fusion",
-    TRUE ~ "description"
-  )
-}
-
-rare_q <- c("sometimes", "rarely", "occasionally", "very rarely", "less often")
 
 unmapped_organ <- function(organ, part, sent_organ, sent_text, sex) {
   sx <- if_else(is.na(sex), "", paste0(sex, " "))
@@ -878,7 +855,7 @@ parse_description <- function(p, score = TRUE) {
           str_to_lower(cl$text[i]),
           paste0(
             "^((",
-            paste(rare_q, collapse = "|"),
+            paste(flora_rare_q, collapse = "|"),
             ") )?((up )?to )?(c\\. ?)?[\\d(]"
           )
         )
@@ -904,22 +881,7 @@ parse_description <- function(p, score = TRUE) {
       }
     }
   }
-  pos <- rep(NA_integer_, nrow(cl))
-  from <- 1L
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(str_sub(text, from), fixed(str_sub(cl$text[i], 1, 25)))[
-      1,
-      1
-    ]
-    if (!is.na(k)) {
-      pos[i] <- from + k - 1L
-      from <- pos[i]
-    }
-  }
-  pos <- round(coalesce(pos, 1L) * nchar(p$text) / max(nchar(text), 1))
-  pages <- map(pos, \(k) flora_page_at(p, k))
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   scored <- map_lgl(cl$rows, \(r) !is.null(r) && nrow(r) > 0)
   if (!any(scored)) {
     cl$rows[[1]] <- row("none", NA, raw = NA_character_)
@@ -931,14 +893,11 @@ parse_description <- function(p, score = TRUE) {
     filter(trait %notin% "none") |>
     group_by(sentence, piece, trait, entity_measured) |>
     mutate(
-      cq = if_else(
-        (value_type == "mode" |
+      cq = flora_usually(
+        cq,
+        value_type == "mode" |
           coalesce(unit, "") %in% c("{count}/{count}", "{count}") |
-          trait == "plant_height") &
-          is.na(cq) &
-          any(cq %in% rare_q),
-        "usually",
-        cq
+          trait == "plant_height"
       )
     ) |>
     ungroup()
@@ -954,7 +913,7 @@ parse_description <- function(p, score = TRUE) {
   # only the first size of a trait in a piece is scored, unless it is a rarer
   # alternative ("Tree to 20 m, rarely to 30 m tall")
   dup_size <- mapped |>
-    filter(unit %in% c("mm", "cm", "m"), cq %notin% rare_q) |>
+    filter(unit %in% c("mm", "cm", "m"), cq %notin% flora_rare_q) |>
     arrange(id) |>
     group_by(sentence, piece, trait, entity_measured) |>
     filter(id != first(id)) |>
@@ -974,7 +933,7 @@ parse_description <- function(p, score = TRUE) {
         if_else(
           str_detect(str_to_lower(text), "unknown"),
           "presence",
-          character_of(text)
+          flora_character_of(text)
         ),
         case_when(
           hedged(text) ~ "hedged",

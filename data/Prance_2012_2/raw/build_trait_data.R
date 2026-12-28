@@ -525,19 +525,7 @@ parse_description <- function(p) {
     }
     if (!is.null(r) && nrow(r)) r
   })
-  # locate each chunk after the previous one for its page
-  pos <- integer(nrow(cl))
-  from <- 1L
-  for (i in cl$id) {
-    k <- str_locate(str_sub(text, from), fixed(str_sub(cl$text[i], 1, 25)))[1]
-    from <- if (is.na(k)) from else from + k - 1L
-    pos[i] <- from
-  }
-  pages <- map(round(pos * nchar(p$text) / nchar(text)), \(k) {
-    flora_page_at(p, k)
-  })
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
 
   mapped <- cl |>
     filter(!map_lgl(rows, is.null)) |>

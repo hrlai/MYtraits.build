@@ -26,69 +26,24 @@ species in one run).
   `uvr run .github/scripts/setup_pipeline.R`, and commit `build.R` and
   `remake.yml`. CI fails a PR whose new `data/<id>/` leaves them out of date.
 
-Worked examples, all in this repository:
+Worked examples, one per pattern. Every other finished family is in `data/`; its
+`metadata.yml` questions and `notes` say what it decided. Add a row here only
+for a pattern no row shows, and then drop one that it replaces.
 
 | Dataset | Family | Source | Shows |
 | --- | --- | --- | --- |
-| `data/Coode_2018` | Elaeocarpaceae, FPM vol. 7 | born-digital PDF, 59 taxa | scripted parser, groups, infraspecific taxa, informal forms, excluded species |
-| `data/Lim_2010` | Araucariaceae, FPM vol. 1 | scanned PDF, hand transcription, 2 taxa | transcription workflow, conifer organs, genus over family |
 | `data/Yao_2010` | Pentaphylacaceae, FPM vol. 1 | scanned PDF, 1 taxon | `flora_hand()`, monogeneric copy-down, hedges |
-| `data/NorEzzawanis_2010` | Cibotiaceae, FPM ferns vol. 1 | born-digital PDF, 1 taxon, hand-scored pieces | ground fern (`fern`, not `fern palmoid`); monogeneric family with no description; tripinnatifid lamina; rebuilt 2026-11 to the fern rules |
-| `data/Hughes_2013` | Memecylaceae, FPM vol. 4 | born-digital PDF, image-checked transcription | **PROVISIONAL** for two curator questions in its `notes`; its `source_fixes.csv` repairs are typos in the published text, not OCR slips |
-| `data/Kochummen_1995` | Burseraceae, TFSS vol. 1 | 2007 electronic text (unembedded fonts, no scan); scripted parser, 59 taxa | first TFSS parser; infra annotations under a species description; single-infra taxa; family exceptions by hand; missing-dash source fixes |
-| `data/Berhaman_1995` | Bignoniaceae, TFSS vol. 1 | 2007 electronic text, 5 described taxa | `flora_hand()` for a multi-genus family; hand copy-down table; single-infra taxon; undescribed species and key-only genus flagged |
-| `data/Kiew_2015` | Nymphaeaceae, FPM vol. 5 | born-digital PDF, 5 taxa | `flora_hand()` with `ext()`; aquatic habit; cultivated plants; pollinators; several secondary sources |
-| `data/Wong_2010` | Selaginellaceae, FPM ferns vol. 1 | born-digital PDF, scripted clause parser, 35 taxa | first lycophyte; leaf kinds in `entity_measured`; genus copy-down with no family description; differential-only varieties |
-| `data/Cheek_2012` | Nepenthaceae, FPM vol. 3 | born-digital PDF, 10 species, hand-scored pieces | climbers; hand rows keyed to comma pieces so every unscored piece stays unmapped; named hybrids; values cited in genus paragraphs |
-| `data/Soepadmo_2000` | Fagaceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser, 100 species | large family in one run; plate pages dropped; line-break hyphens rejoined; cupule is not the fruit; per-surface leaf hairs; family statements naming genera not copied |
 | `data/Prance_2012` | Chrysobalanaceae, FPM vol. 3 | born-digital PDF, scripted clause parser, 14 species and 5 subspecies | species and subspecies descriptions both scored; differential-only subspecies inherit; `(elsewhere ...)` asides dropped; receptacle tube; cited Ecology observations |
 | `data/Beentje_2023` | Pandanaceae, FPM vol. 10 | born-digital PDF, scripted clause parser, 50 species | first monocot; syncarp is not the fruit; palmoid growth forms; cultivated and not-native taxa scored with notes; hand rows for clauses whose subject is two chunks back |
-| `data/Prance_1995` | Chrysobalanaceae, TFSS vol. 1 | 2007 electronic text, scripted clause parser, 15 species | subspecies only in a key with annotations; labels after the clause ("cordate at base"); receptacle is not the flower; inflorescence kind and position scored apart; figure specimens from plate captions |
-| `data/Kiew_2010` | Balanophoraceae, FPM vol. 1 | scanned PDF, every page image-checked through the review queue, 7 taxa | `flora_hand()` for a leafless root parasite; male and female organs in `entity_measured`; "Fruits and Seeds unknown" blocks copy-down; genus Ecology values scored on named species |
 | `data/Jaman_2020` | Cyatheaceae, FPM ferns vol. 3 | born-digital PDF, 21 species, hand-scored pieces | tree ferns; fern rules confirmed; pinnae, pinnules and lobes as leaflets by `entity_measured`; multi-level family value copied by hand |
-| `data/Jones_1995` | Rutaceae, TFSS vol. 1 | 2007 electronic text; transcription drafted from the layer; chunk parser after Adema_1996, 43 species | key-only genera and cultivated species flagged; in-key varieties scored; copy-down skips alternatives; dispersal from Ecology by hand |
 | `data/Kochummen_2000` | Moraceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Soepadmo_2000, 99 species and 5 single-infra taxa | figs and syncarps are not fruits (colour only); 77 Ficus taxa annotated only in the key not scored; stranglers as hemiepiphytes; genus Ecology pollinator copied down |
-| `data/DeWilde_2018` | Myristicaceae, FPM vol. 7 | born-digital PDF, scripted clause parser after Prance_2012, 65 species and 24 infraspecific taxa | unisexual flowers described by their buds; fused anthers counted; aril and pericarp; hair lengths inside organ clauses; single-infra taxa carry the description; Sinclair-cited organs get `source_id` |
 | `data/Hou_2000` | Leguminosae-Caesalpinioideae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Ashton_2004, 42 species and 6 infraspecific taxa | compound leaves (leaf vs leaflet sentence, leaflet pairs, bipinnate pinnae); pods; subfamily as the family rank; key-only genera; varieties in a key inherit |
 | `data/Ashton_2004` | Dipterocarpaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Soepadmo_2000, 267 species and 40 subspecies | largest family so far, one run; nut is the fruit, calyx wings unmapped; subspecies in key annotations inherit; descriptions split by figure pages; family Ecology by hand |
 | `data/Nooteboom_2010` | Symplocaceae, FPM vol. 1 | scanned PDF, OCR draft cleaned by script and every page image-checked, scripted clause parser after Prance_2012, 22 species and 18 infraspecific taxa | single-variety species carry the description at variety rank; varieties with no description inherit; calyx lobes as sepals; comma lists of alternatives not scored; a Singapore-only species flagged |
-| `data/Turner_2014` | Annonaceae, TFSS vol. 8 | born-digital PDF, scripted clause parser after Ashton_2004, 160 species | monocarp is the fruit; colours on drying not scored; outer and inner petals by `entity_measured`; climbing genera annotated in the key to genera not scored; male and female flower sentences |
-| `data/Ng_2002` | Ebenaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Turner_2014, 75 species and 16 varieties | one genus; varieties described in the key to varieties scored; calyx lobes as merism; intramarginal vein by the key's definition; fruit calyx is not the fruit; unknown male or female flowers block copy-down |
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
-| `data/Chai_2002` | Sapotaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Wilkie_2011, 118 species, 2 cultivated species described in keys, 4 varieties | sepal whorls by `entity_measured`; stipule presence and size; pericarp as the fruit surface; latex and seed scar unmapped; incompletely known species kept unscored |
-| `data/Mabberley_2007` | Meliaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Ng_2002, 126 species and 15 subspecies | compound leaves with lateral leaflets per side as pairs; scales not hairs; subspecies in keys to subspecies scored; genus rows reviewed before copy-down; planted genera described only in the key to genera; split decimals in the text layer |
-| `data/Ashton_2011` | Myrtaceae s.l., TFSS vol. 7 | born-digital PDF ("×" as U+0001, or U+0003 in italics), scripted clause parser after Chai_2002, 197 species and 38 infraspecific taxa | 170 Syzygium in one run; average-then-range sizes; flower buds measured, not flowers; calyx lobes as merism; "Parts glabrous"; twig cross-section as stem shape; keys to subspecies with couplet-only descriptions; unnamed and unconfirmed species not scored |
-| `data/Tipot_1995` | Olacaceae, TFSS vol. 1 | 2007 electronic text, `flora_hand()`, 9 species, 3 of them described only in the key to genera | clause-by-clause script checked against the text layer; petals and filaments joined; carpels not counted from an incompletely divided ovary |
 | `data/Phoon_2012` | Olacaceae, FPM vol. 3 | born-digital PDF, `flora_hand()`, 10 species and 3 varieties | FPM counterpart of Tipot_1995; varieties in a key and with descriptions; monotypic genera with no description; flowers described from a Laos specimen not scored; cited dispersers get `source_id` |
-| `data/SyahidaEmiza_2013` | Pandaceae, FPM vol. 4 | born-digital PDF, `flora_hand()`, 4 species | male and female flowers in `entity_measured`; "Female flowers and fruits unknown" blocks copy-down; three sizes that look misprinted |
-| `data/DeWilde_2000` | Myristicaceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after DeWilde_2018, 110 species, 25 subspecies, 20 varieties and 2 formae | TFSS counterpart of DeWilde_2018 (same first author, separate source); unlabelled blade piece in the leaf sentence; key-to-varieties annotations scored and inherited; formae as a rank; "dry pericarp" is not fleshiness; flower pedicels scored; months from Ecology |
-| `data/Wilkie_2011` | Sterculiaceae s.l., TFSS vol. 7 | born-digital PDF ("×" printed as U+0001), scripted clause parser after Turner_2014, 48 species and 5 varieties | follicles and samaroid carpels as fruitlets; apetalous flowers (calyx lobes as sepals and merism); anthers of the androgynophore counted; trifoliate and palmately compound leaves; species described only through their one variety; varieties in a key to varieties; key-only climber, shrub and herb taxa |
-| `data/Pinard_2002` | Lecythidaceae, TFSS vol. 4 | born-digital PDF, scripted clause parser after Chai_2002, 23 species | inferior ovary: hypanthium unmapped; calyx lobes joined in bud; cataphylls are not bracts; pseudopedicel is not the pedicel; stamen whorls counted; an unlikely size checked against the other species before a source fix |
-| `data/Kochummen_1995_2` | Celastraceae, TFSS vol. 1 | 2007 electronic text, scripted clause parser after Pinard_2002, 43 species and 1 subspecies | ovary sunk in a disc scored as half inferior; petal fusion apart from perianth fusion; exceptions a genus description names are not copied; a size range printed backwards kept unmapped |
 | `data/Tawan_2004` | Thymelaeaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Kochummen_1995_2, 36 species | one perianth whorl (calyx lobes as sepals and merism, its tube as flower shape); petaloid appendages and parastyles have no trait; immature fruits and incompletely known species ("sp. 1") not scored; sizes that contradict the description kept unmapped; 3 species described in full only in a key, fed to the parser |
-| `data/Kiew_2002` | Oleaceae, TFSS vol. 4 | born-digital PDF (minus sign as range dash), scripted clause parser after Middleton_2004, 32 species, 2 of them only in the key | whole corolla as flower length; marginal vein as intramarginal vein; anther connective apiculate; organs printed as unknown block copy-down; dried colours and immature fruits not scored; male and bisexual flowers described apart |
-| `data/Chung_1995` | Cornaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 5 species and 2 subspecies | single-subspecies species carry the description at subspecies rank; varieties only in a key not scored and inherit nothing |
-| `data/DeWilde_2021` | Cornaceae, FPM vol. 8 | born-digital PDF, clauses typed with `flora_clauses.R`, 7 species and 4 varieties | four species described through one local variety; bud sizes by `entity_measured`; corolla length in bud, calyx limb and flowers per branch unmapped; climbers |
-| `data/Berhaman_1995_2` | Alangiaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 8 species and 1 key-only species | *Alangium* printed as its own family; no family description; key-only climber scored for habit only; a fruit size in cm read as mm |
-| `data/Soepadmo_1996` | Ulmaceae, TFSS vol. 2 | 2007 electronic text, clauses typed with `flora_clauses.R`, 10 species | male, female and mixed flowers and inflorescences by `entity_measured`; perianth lobes as sepals; numbers and units missing in the electronic text; genus season and dispersers copied to species |
-| `data/Middleton_2004` | Apocynaceae, TFSS vol. 5 | born-digital PDF, scripted clause parser after Kochummen_1995_2, 34 species | paired follicles and drupes measured one by one (`entity_measured` follicle or mericarp); corolla sizes in bud unmapped; hairs, colour and seed number after an "apex" clause go back to the whole fruit; 2 native species described in full only in a key, fed to the parser; a cultivated species and 23 genera in keys have their habit only |
-| `data/Prance_2012_2` | Lecythidaceae, FPM vol. 3 | born-digital PDF, scripted clause parser with `flora_clauses.R`, 28 species and 2 subspecies | FPM counterpart of Pinard_2002; subspecies with their own descriptions after a key inherit from the species; organs the source calls unknown block copy-down; a size with no dimension named read as the length of a stalk |
-| `data/DeWilde_2007` | Polygalaceae, TFSS vol. 6 | born-digital PDF, scripted clause parser after Middleton_2004, 52 species | one large genus; axillary bud sizes; sepal whorls and single petals by `entity_measured`; fruit colours scored only when stated fresh or ripe; species whose flowers or fruits are unknown get no copied values; unnamed species not scored |
 | `data/Bramley_2011` | Lamiaceae s.l., TFSS vol. 7 | born-digital PDF (en dash printed as U+0001 in places), scripted clause parser after Middleton_2004, 51 species and 2 key-only species | simple and compound (also unifoliolate) leaves in one family; two-lipped corollas measured lobe by lobe (`entity_measured`); one-seeded pyrenes counted as seeds; locules are half carpels |
-| `data/Wong_1995` | Anisophylleaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 10 species | large and small leaves on one branch, size scored on the larger; a name the author moved to another family not scored; family fruit types not copied where the genus has a winged fruit |
-| `data/Pereira_1996` | Crypteroniaceae, TFSS vol. 2 | 2007 electronic text, clauses typed with `flora_clauses.R`, 9 species and 1 variety | species described through its one local variety; male and female flowers and young and mature bark by `entity_measured`; organs "not seen" get no copied values; sizes that look misprinted left out with a question |
-| `data/Wong_1995_2` | Hypericaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 6 species and 2 mentioned species | marginal vein present or absent; deciduous and evergreen species told apart in the genus Ecology paragraph; genus dispersal copied to species; herbs in the key to genera scored for habit only |
-| `data/Bojo_1995` | Sonneratiaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 4 species | family held in Lythraceae by the taxon list; flower bud sizes; calyx lobes as sepals; flowering hour and pollinators from Ecology paragraphs; breathing roots have no level |
-| `data/Schirarend_1995` | Rhamnaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 12 species | 8 of the 12 species described in full only in keys and scored like the others; genera named in the key with no species not scored; spines and stipules |
-| `data/Kulip_1995` | Simaroubaceae, TFSS vol. 1 | 2007 electronic text, clauses typed with `flora_clauses.R`, 10 species and 1 key-only species | simple and pinnate leaves in one family; free fruitlets and samaras measured singly; two subspecies described only in a key not scored; sizes that contradict each other kept unmapped with a question |
-| `data/SyahidaEmiza_2013_2` | Opiliaceae, FPM vol. 4 | born-digital PDF, clauses typed with `flora_clauses.R`, 4 species and 1 variety | root hemiparasites; one whorl of tepals measured as sepals; bisexual, female and male flowers by `entity_measured`; a species description that covers a variety from outside the region, and the local variety scored apart |
-
-Treat the first four as precedents, not completeness benchmarks: Lim, Yao and
-Nor-Ezzawanis cover only 1--2 taxa. Coode and Lim still have copied parsers and
-inline source fixes. Only Lim, Yao, Kiew_2010 and Nooteboom_2010 are scanned.
-Hughes was transcribed from page images before its PDF was found to be
-born-digital; born-digital sources no longer need that (step 2).
-NorEzzawanis_2010 was too, and was rebuilt from the text layer in 2026-11.
 
 ## Shared scripts
 
@@ -690,14 +645,19 @@ had 60 species-level headings, and contained infraspecific headings.
 ### 4. Parse descriptions (B, with G helpers)
 
 Tiny family (about 1 to 3 taxa) or one taxon paper: create rows directly with
-`flora_hand()` (Yao_2010 pattern), using the verified text source chosen in
-step 2. A one-species family does not require hand transcription when its PDF
-text layer is reliable. Larger family: write `raw/build_trait_data.R` using
+`flora_hand()` (Yao_2010 pattern), using the verified text source chosen in step
+2. A one-species family does not require hand transcription when its PDF text
+layer is reliable. Larger family: write `raw/build_trait_data.R` using
 `flora_parse.R` and the dictionary CSV. The parser itself (organ detection,
 clause rules) is bespoke because families differ; keep it short by reusing the
-helpers. Do not assign with `<<-` (Jarl flags it): collect a scorer's rows
-with `flora_collector()`, walk chunks whose organ carries over in a `for`
-loop, and keep other shared state in an environment made with `new.env()`.
+helpers. In particular, do not write a local copy of `flora_chunk_pages()` (page
+of each clause), `flora_usually()` (a plain state beside a rarer one),
+`flora_character_of()` (what an unscored clause is about) or
+`flora_leaf_hairs()` (hairy or glabrous from the two leaf surfaces;
+`flora_finalise()` adds hairs on the midrib or veins). Do not assign with `<<-`
+(Jarl flags it): collect a scorer's rows with `flora_collector()`, walk chunks
+whose organ carries over in a `for` loop, and keep other shared state in an
+environment made with `new.env()`.
 
 **Survey the phrasing before writing rules.** Split the segmented text into
 sentences tagged with taxon and section, grep keyword families into a scratch

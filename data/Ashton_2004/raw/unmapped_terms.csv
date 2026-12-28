@@ -1,13 +1,13 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,317,Dipterocarpaceae,"Pantropical, with about 500 species in 3 subfamilies and 17 genera",64
-fruit calyx,description,261,Dipterocarpaceae,calyx lobes more or less expanding into spatulate wings,63
+fruit calyx,description,258,Dipterocarpaceae,calyx lobes more or less expanding into spatulate wings,63
 fruit calyx,size,254,Anisoptera costata,calyx tube to 1.2 cm diameter,73
 twigs,size,253,Dipterocarpus acutangulus,Twigs c. 3 mm diameter apically,92
 twigs,description,252,Dipterocarpaceae,Twigs with small or large,63
 leaf lateral veins,description,241,Dipterocarpaceae,often with axillary domatia,63
 leaf lateral veins,count,239,Anisoptera costata,lateral veins 8--22 pairs,73
 leaves,texture,236,Dryobalanops,Leaves coriaceous,127
-nuts,description,226,Anisoptera,Nuts imbedded in the calyx tube but for the apex,72
+nuts,description,225,Anisoptera,Nuts imbedded in the calyx tube but for the apex,72
 petiole,description,217,Anisoptera,petiole relatively long,71
 leaf intercostal venation,venation,209,Dipterocarpaceae,intercostal venation scalariform or reticulate,63
 leaves,colour,204,Parashorea,Leaves drying mauve-grey,184
@@ -16,36 +16,36 @@ stipules,description,201,Dipterocarpaceae,Stipules species-specific in some taxa
 ovary,description,185,Dipterocarpaceae,sometimes semi-inferior,63
 leaf buds,description,179,Anisoptera,Leaf buds ovoid,71
 stipules,size,176,Dipterocarpus acutangulus,Stipules to 5 x 0.8 cm,92
-fruit calyx,count,167,Dipterocarpaceae,5-merous,63
-habit,description,160,Dipterocarpaceae,Mostly large canopy or emergent,63
-indumentum,description,157,Anisoptera,Indumentum on young parts and leaf undersurface in part consists of dense unicellular peltate scales,71
+fruit calyx,count,166,Dipterocarpaceae,5-merous,63
+habit,description,159,Dipterocarpaceae,Mostly large canopy or emergent,63
 rachis,description,147,Anisoptera,rachis lax,72
 style,description,144,Dipterocarpaceae,style generally columnar,63
+indumentum,description,142,Dryobalanops,Parts smelling more or less intensely aromatic of camphor,127
 leaf intercostal venation,description,134,Anisoptera,prominent and raised below,71
 buttresses,description,132,Cotylelobium,stout,79
-inflorescences,description,128,Anisoptera,pendent,72
+inflorescences,description,129,Dipterocarpaceae,furnished with paired modified stipules at nodes,63
+indumentum,indumentum,128,Dipterocarpaceae,Indumentum comprising fascicled hairs,63
 branchlets,count,127,Hopea andersonii,branches with to 9 dense secund flowers,148
-indumentum,indumentum,126,Dipterocarpaceae,Indumentum comprising fascicled hairs,63
 bracteoles,description,119,Anisoptera,bracteoles small,72
 anthers,description,113,Dipterocarpaceae,anthers erect,63
 buds,description,111,Anisoptera,buds lanceolate or globose (in A. laevis),72
 pedicels,size,105,Dipterocarpus coriaceus,pedicels to 7 mm long,100
 stipules,persistence,105,Dipterocarpaceae,generally caducous leaving distinct scars,63
-crown,description,100,Anisoptera,rather narrow,71
+crown,description,97,Anisoptera,rather narrow,71
 bracteoles,size,96,Hopea bracteata,to 2 mm across,150
-leaves,description,94,Anisoptera,Leaves aestivation not plicate,71
+leaves,description,95,Anisoptera,Leaves aestivation not plicate,71
 ovary,indumentum,88,Cotylelobium,pubescent around base,79
 bracteoles,persistence,87,Anisoptera,caducous,72
-inner bark,colour,87,Cotylelobium,inner bark homogeneous pale brown,79
+inner bark,colour,84,Cotylelobium,inner bark homogeneous pale brown,79
 style,indumentum,84,Anisoptera laevis,glabrous,75
 fruit calyx,indumentum,78,Anisoptera costata,puberulent,74
 fruits,description,78,Dipterocarpus,Fruits usually large,85
-petals,description,78,Dipterocarpaceae,petals contorted,63
+petals,description,77,Dipterocarpaceae,petals contorted,63
 connective,description,74,Dipterocarpaceae,variously short or long,63
 sapwood,colour,68,Anisoptera,Sapwood pale yellowish white,71
 petiole,indumentum,67,Anisoptera costata,greyish brown short-hairy,73
 nuts,size,66,Cotylelobium melanoxylon,c. 0.6 cm across,83
-bark,description,62,Cotylelobium,hoop-marked,79
+bark,description,63,Cotylelobium,hoop-marked,79
 leaf apex,description,57,Shorea,rarely caudate,191
 pedicels,description,56,Parashorea,pedicels short,185
 leaf blade,venation,55,Anisoptera,main lateral veins distinctly raised below,71
@@ -54,41 +54,44 @@ leaf acumen,size,51,Dipterocarpus cuspidatus,acumen to 2 cm long,102
 flowers,description,47,Anisoptera,Flowers distichous,72
 fruits,size,47,Anisoptera grossivenia,tube to 1.3 cm diameter,74
 leaf base,description,47,Dipterocarpaceae,base generally terminating abruptly at the frequently geniculate petiole,63
-indumentum,persistence,46,Upuna,Young parts caducous,348
 petiole,colour,45,Anisoptera reticulata,drying black,79
 stylopodium,description,44,Anisoptera costata,stylopodium cylindrical,73
 fruit calyx,texture,43,Upuna,thinly chartaceous,348
 nuts,indumentum,43,Hopea,generally glabrous,139
-bark,colour,41,Hopea,chocolate-brown mottled,139
 petiole,size,41,Dipterocarpus acutangulus,to 2 mm diameter,92
+bark,colour,40,Hopea,chocolate-brown mottled,139
+indumentum,persistence,39,Upuna,Young parts caducous,348
 leaves,venation,39,Anisoptera grossivenia,Leaf venation below,74
 fruits,count,38,Dipterocarpus,tube smooth or adorned with 5 species-specific ribs,86
-leaf blade,description,38,Dipterocarpaceae,blade simple,63
-sapwood,description,38,Anisoptera,siliceous,71
+fruit calyx,fusion,37,Anisoptera,with a subglobose base enclosing and adnate to the nut,72
+leaf blade,description,37,Dipterocarpaceae,blade simple,63
 leaf lateral veins,venation,36,Dipterocarpaceae,"lateral veins very slender (densely parallel in Cotylelobium, Dryobalanops and some Hopea)",63
 style,count,36,Dryobalanops,to 3x the length of ovary,127
 connective,indumentum,34,Hopea,glabrous or minutely tuberculate,139
 leaf margin,description,34,Dipterocarpus,margin usually sinuate towards apex,85
-filaments,description,31,Dipterocarpaceae,filaments generally compressed at base,63
-resin,colour,31,Anisoptera,yellow or white,71
-inner bark,texture,29,Anisoptera,inner bark prominently tangentially laminated,71
+resin,colour,32,Anisoptera,yellow or white,71
+inner bark,texture,30,Anisoptera,inner bark prominently tangentially laminated,71
+filaments,description,29,Dipterocarpaceae,filaments generally compressed at base,63
 midrib,description,29,Dipterocarpus confertus,midrib above,98
-indumentum,venation,27,Dipterocarpus borneensis,leaf venation below and petiole,94
-sepals,description,27,Dipterocarpaceae,sepals free and quincuncial-imbricate or united at base with valvate lobes,63
+indumentum,venation,26,Dipterocarpus borneensis,leaf venation below and petiole,94
 leaf midrib,venation,26,Hopea montana,slender but raised below as also the veins,166
-twigs,colour,26,Hopea,brown,139
-petals,colour,25,Dipterocarpus,cream generally with a pink median stripe,85
+twigs,colour,25,Hopea,brown,139
+sepals,description,24,Dryobalanops,sepals equal or subequal,127
+petals,colour,23,Dipterocarpus,cream generally with a pink median stripe,85
 lamina,indumentum,22,Dipterocarpus sarawakensis,blade margin setose,121
 lamina,description,20,Dipterocarpus lamellatus,leaf blade and fruit calyx sparsely so,113
 resin,description,20,Dipterocarpaceae,resinous trees,63
+sapwood,description,20,Anisoptera,siliceous,71
+sapwood,texture,20,Hopea,Sapwood variously moderately soft to very hard,139
 stamens,description,19,Dipterocarpaceae,hypogynous or subperigynous,63
+branchlets,description,18,Dipterocarpaceae,the branchlets bearing distichous or secund flowers,63
 filaments,indumentum,18,Shorea atrinervosa,filaments sparsely setose,233
+inner bark,description,18,Anisoptera,thick,71
 leaf buds,indumentum,18,Dipterocarpus acutangulus,buff-pubescent but occasionally glabrous and drying black,92
 leaf lateral veins,indumentum,18,Dipterocarpus lowii,prominent and glabrous below,114
-branchlets,description,17,Dipterocarpaceae,the branchlets bearing distichous or secund flowers,63
 buttresses,size,17,Anisoptera costata,to 4 m tall and continuing as ribs up bole to 10 m,73
+indumentum,texture,17,Dryobalanops fusca,Exposed fleshy parts,132
 inflorescences,indumentum,17,Anisoptera costata,pubescent,73
-inner bark,description,15,Anisoptera,thick,71
 stylopodium,indumentum,14,Anisoptera costata,densely pubescent,73
 petiole,persistence,13,Dipterocarpus caudiferus,persistently hispid on the knee,98
 stamens,count,13,Dipterocarpaceae,1--3-verticillate or irregular,63
@@ -101,65 +104,73 @@ petals,indumentum,10,Dipterocarpaceae,almost always partially unicellular-hairy 
 stigma,description,10,Dipterocarpaceae,stigma generally obscure,63
 buds,size,9,Hopea nervosa,to 3 mm diameter,167
 fruits base,description,9,Dipterocarpus acutangulus,base becoming impressed,92
-leaf buds,colour,9,Dipterocarpus caudiferus,occasionally drying black,98
 petiole,venation,9,Dipterocarpus geniculatus,petiole and leaf venation below sparsely more or less caducously so,105
 anthers,count,8,Dipterocarpaceae,2-loculed with (2--)4 pollen sacs,63
 anthers,indumentum,8,Cotylelobium,setose along the margins,79
-inflorescences,persistence,8,Hopea montana,with small deltoid subpersistent bracts,167
+leaf buds,colour,8,Dipterocarpus caudiferus,occasionally drying black,98
 midrib,indumentum,8,Dipterocarpus glabrigemmatus,parts otherwise glabrous,106
 nuts,count,8,Anisoptera,or in a whorl of 4 without stipules,72
+petals,fusion,8,Dipterocarpaceae,weakly connate at base or free,63
 connective,count,7,Hopea pterygota,3--4x the length of anther,174
 fruit calyx,persistence,7,Dipterocarpaceae,calyx persistent,63
+inflorescences,persistence,7,Hopea montana,with small deltoid subpersistent bracts,167
+leaf blade,size,7,Cotylelobium melanoxylon,at c. 2 mm from margin,83
 nuts,persistence,7,Anisoptera,with broad discoid (in A. laevis) or cylindrical stylopodium and persistent columnar (in A. laevis) or short style,72
+rachis,texture,7,Shorea dispar,rachis rigid,249
 twigs,indumentum,7,Hopea latifolia,glabrescent,162
-cotyledons,description,6,Dipterocarpaceae,cotyledons generally fleshy,63
+cotyledons,description,6,Dipterocarpaceae,sometimes laminar,63
+filaments,fusion,6,Dipterocarpaceae,frequently connate to petals,63
 fruits,indumentum,6,Hopea,usually glabrous,139
 lateral veins,venation,6,Dipterocarpus hasseltii,veins below sparsely so,109
 leaf acumen,description,6,Dipterocarpus cuspidatus,slender,102
 leaf blade,indumentum,6,Anisoptera,peltate-lepidote below,71
 ovary,persistence,6,Dipterocarpus lowii,and inflorescence persistently so,114
-rachis,texture,6,Shorea dispar,rachis rigid,249
+sepals,arrangement,6,Anisoptera,sepals imbricate to valvate (in A. laevis),72
 branchlets,size,5,Hopea dryobalanoides,branchlets to 5 cm long,157
-leaf blade,size,5,Cotylelobium melanoxylon,at c. 2 mm from margin,83
-rachis,colour,5,Anisoptera,many-flowered,72
+fruit calyx,arrangement,5,Anisoptera,calyx lobes valvate,72
+nuts,fusion,5,Cotylelobium,Nuts free from calyx base,79
 style,size,5,Anisoptera laevis,style remnant to 8 mm long,75
+crown,fusion,4,Shorea beccariana,crown often golden-suffused from below,235
 filaments,count,4,Cotylelobium melanoxylon,filaments c. 3x the length of anthers,83
 fruit calyx,venation,4,Anisoptera,with 2 long narrowly spatulate untwisted 3-veined lobes and 3 short lobes,72
 indumentum base,description,4,Dipterocarpus validus,base of inflorescence,126
 inflorescences,count,4,Dipterocarpaceae,generally regularly 1--2(--3)- branched,63
 lamina,persistence,4,Dipterocarpus rigidus,blade above fugaceously so,120
 leaf base,size,4,Shorea balanocarpoides,decurrent to 1.5 mm down petiole,234
+leaf blade,colour,4,Hopea beccariana,drying not blackish,149
 midrib,venation,4,Dipterocarpus confertus,venation below,98
 rachis,size,4,Dipterocarpus acutangulus,c. 1.5 mm diameter,92
+sepals,fusion,4,Dipterocarpaceae,sepals free and quincuncial-imbricate or united at base with valvate lobes,63
 stylopodium,size,4,Anisoptera costata,c. 2.5 x 1.5mm,74
+twigs,texture,4,Shorea bullata,becoming papery flaky,238
 buds,persistence,3,Hopea fluvialis,caducous elsewhere,160
 flowers,size,3,Dipterocarpus applanatus,to 4 x 1.5 cm,93
-habit,colour,3,Shorea falcifera,with sea-green diffuse hemispherical crown,255
 lamina,venation,3,Shorea inaequilateralis,and venation below,270
 leaf apex,size,3,Shorea almon,to 0.8 cm long,224
-leaf blade,colour,3,Hopea beccariana,drying not blackish,149
 leaf blade,texture,3,Anisoptera,thinly to thickly coriaceous,71
-leaf lateral veins,colour,3,Hopea andersonii,with prominent pored,148
-leaf midrib,indumentum,3,Dipterocarpus globosus,midrib and veins below fugaceous puberulent,107
 living,indumentum,3,Dipterocarpus gracilis,Living exposed parts and ovary more or less densely rufous scabrid-tomentose,108
-nuts,colour,3,Anisoptera,first leaves paired with interpetiolar stipules,72
 pericarp,count,3,Dryobalanops,splitting into 3 equal valves at germination,128
 pericarp,description,3,Dipterocarpaceae,the pericarp splitting loculicidally or irregularly,63
 sepals,indumentum,3,Dryobalanops aromatica,sepals glabrous,131
 twigs,persistence,3,Dipterocarpus confertus,leaf surface persistently or caducously so,98
 anthers,size,2,Dipterocarpus acutangulus,anthers c. 6 mm long including appendages,92
 buds,venation,2,Cotylelobium lanceolatum,leaf venation below,82
+cotyledons,texture,2,Dipterocarpaceae,cotyledons generally fleshy,63
 crown,persistence,2,Hopea bracteata,crown frequently persistently monopodial,150
 domatia,description,2,Hopea kerangasensis,domatia below,162
 flowers,count,2,Hopea,2 outer sepals ovate,139
 fruits base,size,2,Dryobalanops lanceolata,to 2 cm diameter,134
-inflorescences,colour,2,Dipterocarpaceae,furnished with paired modified stipules at nodes,63
+habit,colour,2,Shorea falcifera,with sea-green diffuse hemispherical crown,255
+habit,fusion,2,Shorea argentifolia,with pale golden-suffused crown with pendent twig endings,229
 inflorescences,size,2,Dipterocarpus eurynchus,Inflorescences to 6 cm,104
-leaf blade,count,2,Dipterocarpus eurynchus,4--6(--10) x 2--3.5(--4. 5) cm,104
 leaf buds,size,2,Shorea isoptera,c. 1.5 mm diameter,274
 leaf domatia,description,2,Hopea depressinerva,domatia obscure or absent,155
+leaf lateral veins,colour,2,Hopea latifolia,drying not blackish,162
+leaf midrib,indumentum,2,Dipterocarpus globosus,midrib and veins below fugaceous puberulent,107
+nuts,colour,2,Shorea laxa,on germination splitting to reveal brilliant red cotyledons,281
 nuts,texture,2,Vatica,thin-walled or corky,351
 nuts apex,description,2,Hopea mesuoides,apex protruding above calyx,165
+ovary,glands,2,Hopea altocollina,with punctate obtuse apex and short style,148
 petals,persistence,2,Hopea tenuinervula,elsewhere caducous,181
 rachis,count,2,Dipterocarpus applanatus,bearing to 5 flowers,93
 rachis,indumentum,2,Dipterocarpus acutangulus,glabrous,92
@@ -170,18 +181,18 @@ stylopodium,count,2,Shorea domatiosa,stylopodium 1½x the length of ovary,251
 twigs,venation,2,Shorea inappendiculata,leaf venation below sparsely so (more dense on young trees),271
 anthers,colour,1,Dryobalanops,anthers bright yellow,127
 bracteoles,venation,1,Shorea andulensis,more sparsely so on venation below and midrib above,226
-branchlets,colour,1,Dryobalanops,"branches with distichous leaf arrangement clustered in false whorls owing to intermittent growth of the vertical leader (compare, e.g., with Diospyros)",128
 complete,description,1,Shorea calcicola,Complete inflorescences unknown,239
-filaments,colour,1,Shorea carapae,shouldered medially,240
+cotyledons,fusion,1,Vatica,if free,352
 fleshy,description,1,Hopea rudiformis,sparse on inflorescence,176
 fleshy,indumentum,1,Hopea rudiformis,Fleshy exposed parts pale tawny puberulent,176
-fleshy,persistence,1,Hopea rudiformis,indumentum persistent on young twigs,176
 fleshy,venation,1,Hopea rudiformis,caducous on leaf venation below and calyx,176
-fruit calyx,colour,1,Shorea collaris,more or less reflexed distally giving a collared appearance,241
+fruits,arrangement,1,Parashorea,mature calyx lobes valvate,185
+fruits,fusion,1,Vatica albiramis,Fruits calyx lobes free,358
 fruits,texture,1,Vatica albiramis,coriaceous,358
 fruits apex,description,1,Shorea induplicata,the apices becoming patent,273
 fruits apex,size,1,Shorea induplicata,to 0.8 x 0.6 cm,273
 fruits base,count,1,Dipterocarpus acutangulus,5-ribbed from base to apex,93
+fruits base,fusion,1,Dryobalanops lanceolata,the base united into a shallow cup with waisted rim,134
 germination,description,1,Parashorea,Germination as in Shorea but seedling leaves linear,185
 habit,count,1,Hopea bullatifolia,to 20 tall,151
 habit,persistence,1,Hopea mesuoides,with persistently monopodial diffuse crown and pendent branches,165
@@ -192,9 +203,9 @@ inflorescences,texture,1,Hopea treubii,rigid,181
 infructescences,count,1,Hopea longirostrata,Infructescences terminal or in axillary clusters of 3,163
 infructescences,description,1,Hopea longirostrata,singly branched,163
 infructescences,size,1,Hopea longirostrata,to 4 cm long,163
+lamina,texture,1,Shorea slootenii,hard and knob-like,335
 lateral veins,indumentum,1,Shorea exelliptica,sometimes glabrescent on midrib above,252
 lateral veins,persistence,1,Dipterocarpus hasseltii,usually caducous,109
-leaf base,colour,1,Shorea multiflora,sometimes with paired basal domatia,295
 leaf base,indumentum,1,Shorea parvifolia,sometimes with one or more pairs of opposite glabrous pale pit- or scale-like basal domatia,307
 leaf blade,persistence,1,Shorea sagittata,persistent except on fruit calyx,328
 leaf buds,persistence,1,Shorea pinanga,usually hidden in subpersistent stipules,314
@@ -208,6 +219,7 @@ mature,description,1,Hopea depressinerva,Mature fruits unknown,155
 nuts apex,indumentum,1,Dipterocarpus,apex pubescent with short style remnant,86
 nuts apex,persistence,1,Hopea mesuoides,crowned by persistent truncate stylopodium,165
 outside,indumentum,1,Dryobalanops keithii,Outside of calyx and inflorescence fugaceous puberulent,133
+ovary,fusion,1,Cotylelobium,ovary free,79
 ovary,venation,1,Dipterocarpus sublamellatus,venation below sparsely caducously so,124
 ovules,count,1,Dipterocarpaceae,ovules 2(–many) per locule,63
 ovules,description,1,Dipterocarpaceae,axile,63
@@ -223,14 +235,17 @@ saplings,description,1,Dryobalanops,Saplings of Massart’s model,128
 seeds,description,1,Upuna,Seeds with arillode,348
 sepals,persistence,1,Vatica brevipes,sepals caducously evenly so,360
 shoot,description,1,Dipterocarpaceae,Shoot growth rhythmic,63
+stamens,fusion,1,Dipterocarpus,connate at base,85
 stigma,count,1,Anisoptera laevis,stigma obscurely 3-lobed,75
 stilt-roots,description,1,Hopea coriacea,stilt roots few or none,154
 stipules,colour,1,Shorea woodii,rich crimson-red,347
+stipules,fusion,1,Shorea quadrinervis,pairs sometimes united at base,319
 stipules,indumentum,1,Dipterocarpus hasseltii,glabrous,109
 stipules base,description,1,Shorea acuminatissima,base obtuse to subcordate,219
 stipules base,persistence,1,Shorea acuminatissima,somewhat persistent in young trees,219
 style,persistence,1,Parashorea,style caducous,185
 terminal,description,1,Dipterocarpus,Terminal (leaf) buds prominent,85
+terminal,indumentum,1,Dipterocarpus,with species-specific shape and indumentum,85
 twigs base,description,1,Shorea stenoptera,base of inflorescence,338
 vegetative,description,1,Shorea hopeifolia,inflorescence,267
 vegetative,indumentum,1,Shorea hopeifolia,Vegetative parts glabrous,267

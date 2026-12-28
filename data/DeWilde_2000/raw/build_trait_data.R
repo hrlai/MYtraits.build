@@ -836,23 +836,7 @@ parse_description <- function(p) {
       cl$hair_done[cl$id %in% h$ids] <- TRUE
     }
   }
-  # locate each chunk after the previous one for its page
-  pos <- rep(NA_integer_, nrow(cl))
-  from <- 1L
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(str_sub(text, from), fixed(str_sub(cl$text[i], 1, 25)))[
-      1,
-      1
-    ]
-    if (!is.na(k)) {
-      pos[i] <- from + k - 1L
-      from <- pos[i]
-    }
-  }
-  pos <- round(coalesce(pos, 1L) * nchar(p$text) / max(nchar(text), 1))
-  pages <- map(pos, \(k) flora_page_at(p, k))
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   # a commonness word earlier in the piece bars the later chunks'
   # higher-rank rows from copy-down ("Bark generally greyish, smooth";
   # Kochummen_2000), but not the chunks before it ("Leaves simple, entire,
