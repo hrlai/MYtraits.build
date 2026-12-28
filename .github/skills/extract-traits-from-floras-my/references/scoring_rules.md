@@ -313,10 +313,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   beneath", Parinari) do not make a surface hairy: leave that surface
   unscored and the clause unmapped.
 - **Hairs on the midrib or veins only** (user, 2026-12-28; #295). "glabrous
-  except for the hairy midrib" -> `leaf_hairs_adult_leaves = hairy`, with the
-  note "Hairs stated on the midrib or veins." Not scored: alternatives and
-  qualified states ("glabrous or hairy on midrib", "sometimes hairy on
-  veins"), young leaves, and hairs in the vein axils (domatia).
+  except for the hairy midrib" -> `leaf_hairs_adult_leaves = hairy`, with a note
+  naming the part: "Hairs stated on the midrib." (or "the veins", "the midrib
+  and veins"). Side veins count like the midrib. Not scored: alternatives and
+  qualified states ("glabrous or hairy on midrib", "sometimes hairy on veins"),
+  young leaves, and hairs in the vein axils (domatia).
 - **Glabrescent** ("becoming glabrous") describes a change with age, not a
   state: never score it, keep it unmapped (user decision, 2026-10, Jutta_2012).
   The shared dictionary blocks it for leaf, stem and fruit hairs. Coode_2018

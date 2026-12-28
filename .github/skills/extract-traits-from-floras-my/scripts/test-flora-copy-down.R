@@ -468,8 +468,36 @@ stopifnot(
   gc$trait_value_clean[9] == "birds bats"
 )
 
-# flora_vein_hairy(): hairs stated on the midrib or veins of the adult leaf
-vh <- \(x, organ = "leaves") flora_vein_hairy(x, organ)
+# flora_vein_hairs_on(): the part of the adult leaf, midrib or veins, that a
+# clause calls hairy
+vh <- \(x, organ = "leaves") !is.na(flora_vein_hairs_on(x, organ))
+stopifnot(identical(
+  flora_vein_hairs_on(
+    c(
+      "hairy on midrib",
+      "hairy on the lateral veins",
+      "hairy on mid-vein",
+      "midrib raised, hairy on midrib and nerves",
+      "midrib raised, veins hairy",
+      "prominent and hairy beneath",
+      "and veins below puberulent",
+      "hairs on the veins and blade",
+      "hairy"
+    ),
+    c(rep("leaves", 5), "midrib", "midrib", "leaves", "leaves")
+  ),
+  c(
+    "midrib",
+    "veins",
+    "midrib",
+    "midrib and veins",
+    "veins",
+    "midrib",
+    "midrib and veins",
+    "veins and blade",
+    NA
+  )
+))
 stopifnot(
   vh("glabrous except for the hairy midrib and lateral veins"),
   vh("prominent and hairy beneath", "midrib"),
@@ -500,6 +528,9 @@ vr <- tribble(
   "A d"          , "species"    , NA                        , "papery, veins hairy"  , "UNMAPPED: lamina | texture"            ,
   "A d"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
   "A e"          , "species"    , "leaf_hairs_adult_leaves" , "hairy on veins below" , NA                                      ,
+  "A f"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
+  "A f"          , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"         ,
+  "A f"          , "species"    , NA                        , "or glabrescent"       , "UNMAPPED: leaves | indumentum"         ,
   "A sp. 1"      , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"
 ) |>
   mutate(
@@ -524,9 +555,16 @@ stopifnot(
   all(vl$trait_value_clean == "hairy"),
   identical(vl$rank_scored_from[1:3], c(NA, "species", NA)),
   vl$trait_value_raw[3] == "glabrous | midrib hairy",
-  identical(is.na(vl$notes), c(FALSE, FALSE, FALSE, TRUE, FALSE, FALSE)),
-  # used clauses go; one beside "hairy", or noted for its texture, stays
-  identical(vo$taxon_name[is.na(vo$trait)], c("A c", "A d", "A sp. 1")),
+  identical(
+    str_match(vl$notes, "^Hairs stated on the (.*?)\\.")[, 2],
+    c("midrib", "midrib", "midrib", NA, "veins", "veins")
+  ),
+  # used clauses go; one beside "hairy", noted for its texture, or with hairs
+  # that are lost, stays
+  identical(
+    vo$taxon_name[is.na(vo$trait)],
+    c("A c", "A d", "A f", "A f", "A sp. 1")
+  ),
   identical(names(vo), names(vr))
 )
 cat("ok\n")
