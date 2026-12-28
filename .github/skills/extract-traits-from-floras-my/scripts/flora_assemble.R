@@ -631,7 +631,8 @@ flora_colour_detailed <- function(
   "nervation|costae?)\\b"
 )
 
-# The part that a hairy clause names: "midrib", "veins" or "midrib and veins".
+# The part that a hairy clause names: "midrib", "veins" or both, and the blade
+# where it is named beside them ("hairs on the veins and blade").
 .flora_vein_part <- function(x) {
   x <- paste(x, collapse = " ")
   mid_re <- "\\b(midribs?|mid-?veins?|midnerves?|costae?)\\b"
@@ -639,7 +640,13 @@ flora_colour_detailed <- function(
     if (str_detect(x, mid_re)) "midrib",
     if (str_detect(str_remove_all(x, mid_re), .flora_vein_re)) "veins"
   )
-  if (length(part)) paste(part, collapse = " and ") else NA_character_
+  if (!length(part)) {
+    return(NA_character_)
+  }
+  if (str_detect(x, "\\b(and blade|blade and|leaf below)\\b")) {
+    part <- c(part, "blade")
+  }
+  str_flatten_comma(part, last = " and ")
 }
 
 # Which part of the adult leaf, midrib or veins, does a leaf clause call hairy?
@@ -719,10 +726,15 @@ flora_vein_hairs <- function(rows) {
       "leaf|leaves|leaflet|lamina|blade|midrib|vein|venation"
     ) &
     str_detect(str_to_lower(rows$trait_value_raw), flora_hair_re) &
-    # "pored, not swollen, pubescent, axillary domatia" (Hopea andersonii)
+    # the next clause takes the hairs back: "pored, not swollen, pubescent,
+    # axillary domatia" (Hopea andersonii), "puberulent, or glabrescent" (H.
+    # ferruginea). "Otherwise glabrescent" is the rest of the leaf.
     !str_detect(
-      coalesce(lead(rows$trait_value_raw), ""),
-      "^(axillary )?domatia"
+      str_to_lower(coalesce(lead(rows$trait_value_raw), "")),
+      paste0(
+        "^(axillary )?domatia|^(?!otherwise)([a-z]+ ){0,2}",
+        "(glabrescent|becoming glabrous( with age)?)$"
+      )
     )
   hairs_on <- rep(NA_character_, nrow(rows))
   hairs_on[hit] <- flora_vein_hairs_on(rows$trait_value_raw[hit], organ[hit])

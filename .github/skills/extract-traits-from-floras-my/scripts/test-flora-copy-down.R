@@ -481,9 +481,10 @@ stopifnot(identical(
       "midrib raised, veins hairy",
       "prominent and hairy beneath",
       "and veins below puberulent",
+      "hairs on the veins and blade",
       "hairy"
     ),
-    c(rep("leaves", 5), "midrib", "midrib", "leaves")
+    c(rep("leaves", 5), "midrib", "midrib", "leaves", "leaves")
   ),
   c(
     "midrib",
@@ -493,6 +494,7 @@ stopifnot(identical(
     "veins",
     "midrib",
     "midrib and veins",
+    "veins and blade",
     NA
   )
 ))
@@ -526,6 +528,9 @@ vr <- tribble(
   "A d"          , "species"    , NA                        , "papery, veins hairy"  , "UNMAPPED: lamina | texture"            ,
   "A d"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
   "A e"          , "species"    , "leaf_hairs_adult_leaves" , "hairy on veins below" , NA                                      ,
+  "A f"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
+  "A f"          , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"         ,
+  "A f"          , "species"    , NA                        , "or glabrescent"       , "UNMAPPED: leaves | indumentum"         ,
   "A sp. 1"      , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"
 ) |>
   mutate(
@@ -554,8 +559,12 @@ stopifnot(
     str_match(vl$notes, "^Hairs stated on the (.*?)\\.")[, 2],
     c("midrib", "midrib", "midrib", NA, "veins", "veins")
   ),
-  # used clauses go; one beside "hairy", or noted for its texture, stays
-  identical(vo$taxon_name[is.na(vo$trait)], c("A c", "A d", "A sp. 1")),
+  # used clauses go; one beside "hairy", noted for its texture, or with hairs
+  # that are lost, stays
+  identical(
+    vo$taxon_name[is.na(vo$trait)],
+    c("A c", "A d", "A f", "A f", "A sp. 1")
+  ),
   identical(names(vo), names(vr))
 )
 cat("ok\n")
