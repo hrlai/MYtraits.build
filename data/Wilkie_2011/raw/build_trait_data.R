@@ -13,9 +13,11 @@
 # starts with, else the organ of its piece or sentence. Scorers run per organ;
 # every chunk that scores nothing stays as an unmapped row. Later sections
 # (Distribution, Ecology, Uses, Notes, vernacular names) are kept one sentence
-# per row. Keys and figure captions are not read. The habit of the taxa
-# annotated only in keys (Byttneria, Abroma, Melochia corchorifolia) and
-# observations from later sections are scored by hand in raw/manual_rows.csv.
+# per row. Keys and figure captions are not read, but Melochia corchorifolia,
+# described only in the key to species, is scored like the numbered species
+# (key_species below). The habit of the genera annotated only in keys
+# (Byttneria, Abroma) and observations from later sections are scored by hand
+# in raw/manual_rows.csv.
 # Names are as printed.
 #
 # Sterculiaceae specifics:
@@ -460,6 +462,13 @@ score_chunk <- function(cl) {
       m <- str_match(lx, paste0("with (", cnt, ")[- ]leaflets"))
       if (!is.na(m[1, 1])) {
         add(count_rows("leaflet_count", x, m[1, 2]))
+      }
+      # "Leaves ovate-lanceolate" with no blade piece
+      if (
+        str_detect(lx, "^leaves [a-z]+-[a-z]+$") &&
+          identical(cl$leaf_kind, "simple")
+      ) {
+        add(cat_rows("leaf_shape", lx))
       }
       # "Leaves papery, 5–16 × 2–16 cm" with no blade piece
       if (!is.null(grab_dims(x)) && identical(cl$leaf_kind, "simple")) {
@@ -1294,10 +1303,36 @@ parse_description <- function(p, leaf_kind, fruit_em_par) {
       printed_page
     )
   bind_rows(mapped |> select(-id), unmapped) |>
-    mutate(block = p$block, rank = p$rank, source_section = "Description")
+    mutate(
+      block = p$block,
+      rank = p$rank,
+      source_section = if (p$block %in% key_species) {
+        "Description in key"
+      } else {
+        "Description"
+      }
+    )
 }
 
 # ---- descriptions ------------------------------------------------------------------
+
+# habit of the taxa annotated only in keys; observations from later sections
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c"),
+  na = ""
+) |>
+  mutate(across(c(pdf_page, printed_page), as.integer))
+
+# Melochia corchorifolia is described in full, but only in the key to
+# Melochia species: scored like the numbered species.
+key_species <- "Melochia corchorifolia"
+paras <- bind_rows(
+  paras,
+  flora_key_paras(manual, key_species, until = "A weedy species") |>
+    mutate(status = "accepted")
+)
+manual <- filter(manual, taxon_name %notin% key_species | !is.na(trait))
 
 desc_paras <- paras |>
   filter(
@@ -1507,7 +1542,9 @@ out <- bind_rows(
       taxon_rank %in%
         c("species", "variety") &
         is.na(rank_scored_from) &
-        !is.na(trait),
+        !is.na(trait) &
+        # recorded in Borneo, with no Sabah or Sarawak locality
+        taxon_name %notin% key_species,
       "Sabah and Sarawak",
       NA_character_
     ),
@@ -1526,13 +1563,6 @@ out <- bind_rows(
     source_id = NA_character_
   )
 
-# habit of the taxa annotated only in keys; observations from later sections
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c"),
-  na = ""
-) |>
-  mutate(across(c(pdf_page, printed_page), as.integer))
 fruits_unknown <- unknown$block[str_detect(unknown$what, "fruit|seed")]
 out <- bind_rows(out, manual) |>
   flora_copy_genus_facts(
@@ -1591,6 +1621,8 @@ flags <- taxa |>
       block %in%
         key_varieties ~ "Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species.",
       block %in%
+        key_species ~ "Herb or shrub described only in the key to Melochia species (p. 362), in full: scored like the numbered species. Recorded in Borneo with no Sabah or Sarawak locality.",
+      block %in%
         sole_species ~ "Only species of its genus in Sabah and Sarawak; heading unnumbered.",
       !is.na(what) ~ paste0(
         "Description says ",
@@ -1602,13 +1634,12 @@ flags <- taxa |>
   ) |>
   bind_rows(
     tibble(
-      taxon_name = c("Byttneria", "Abroma", "Melochia corchorifolia"),
-      taxon_rank = c("genus", "genus", "species"),
+      taxon_name = c("Byttneria", "Abroma"),
+      taxon_rank = "genus",
       status = "key annotation",
       flag = c(
         "Climbing genus (c. 4 species in Sabah and Sarawak) described only as an annotation in the key to genera (pp. 332--333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row.",
-        "Shrubby genus (less than 4 m tall; 'probably only a single variable species, A. augusta') described only as an annotation in the key to genera (p. 333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row.",
-        "Herb or shrub annotated in the key to Melochia species (p. 362), not treated as a tree; in Borneo (no Sabah or Sarawak locality); only its habit is scored, from raw/manual_rows.csv."
+        "Shrubby genus (less than 4 m tall; 'probably only a single variable species, A. augusta') described only as an annotation in the key to genera (p. 333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row."
       )
     ) |>
       left_join(n_mapped, by = "taxon_name") |>

@@ -54,6 +54,6 @@ Sterculia rubiginosa var. rubiginosa,variety,accepted,47,"Variety described in t
 Sterculia rubiginosa var. setistipula,variety,accepted,48,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
 Sterculia scortechinii,species,accepted,34,
 Sterculia stipulata,species,accepted,45,
+Melochia corchorifolia,species,accepted,14,"Herb or shrub described only in the key to Melochia species (p. 362), in full: scored like the numbered species. Recorded in Borneo with no Sabah or Sarawak locality."
 Byttneria,genus,key annotation,1,"Climbing genus (c. 4 species in Sabah and Sarawak) described only as an annotation in the key to genera (pp. 332--333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row."
 Abroma,genus,key annotation,1,"Shrubby genus (less than 4 m tall; 'probably only a single variable species, A. augusta') described only as an annotation in the key to genera (p. 333); only its habit is scored, at genus rank, from raw/manual_rows.csv; the annotation is kept as one unmapped row."
-Melochia corchorifolia,species,key annotation,1,"Herb or shrub annotated in the key to Melochia species (p. 362), not treated as a tree; in Borneo (no Sabah or Sarawak locality); only its habit is scored, from raw/manual_rows.csv."
