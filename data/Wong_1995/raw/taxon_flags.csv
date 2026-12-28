@@ -1,0 +1,15 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Anisophylleaceae,family,accepted,20,
+Anisophyllea,genus,accepted,17,
+Anisophyllea beccariana,species,accepted,38,
+Anisophyllea chartacea,species,accepted,33,Female flowers and fruits unknown; nothing copied for them.
+Anisophyllea corneri,species,accepted,44,
+Anisophyllea disticha,species,accepted,46,
+Anisophyllea ferruginea,species,accepted,42,
+Anisophyllea globosa,species,accepted,24,Inflorescence and flowers unknown; nothing copied for them.
+Anisophyllea impressinervia,species,accepted,24,Inflorescence and flowers unknown; nothing copied for them.
+Anisophyllea nitida,species,accepted,24,Inflorescence and flowers unknown; nothing copied for them.
+Anisophyllea rhomboidea,species,accepted,42,
+Combretocarpus,genus,accepted,20,
+Combretocarpus rotundatus,species,accepted,53,
+Anisophyllea glandulifolia,species,excluded,0,"Shown to be Driessenia microthrix (Melastomataceae), p. 25; not scored."

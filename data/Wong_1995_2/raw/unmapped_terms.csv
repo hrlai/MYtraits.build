@@ -1,0 +1,36 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+petals,description,8,Hypericaceae,"petals 5, free, imbricate, sometimes with scale-like nectar-bearing appendages at the base, glabrous",219
+section,text,8,Hypericaceae,"Seven genera and about 550 species, cosmopolitan except for the Arctic regions. In Malesia, including Borneo, only two genera (Cratoxylum and Hypericum) occur. In Sabah and Sarawak, 6 species of Cr...",219
+seed,count,8,Hypericaceae,"Seeds 1–many, unwinged or winged",219
+seed wing,shape,7,Cratoxylum,winged all round or only on one side,221
+lateral veins,count,6,Cratoxylum arborescens,"lateral veins 30--50 pairs, fine, indistinct, running straight to margin where there is a clear marginal vein",223
+lateral veins,description,6,Cratoxylum arborescens,"lateral veins 30--50 pairs, fine, indistinct, running straight to margin where there is a clear marginal vein",223
+midrib,surface,6,Cratoxylum arborescens,midrib flat to sunken on upper side,223
+petals,glands,6,Cratoxylum arborescens,with punctate glands,223
+sepals,persistence,6,Cratoxylum arborescens,persistent sepals to half or more than half the capsule length,223
+inner bark,colour,4,Cratoxylum arborescens,"inner bark pink to pale brown, finely laminated",223
+leaf,shape,4,Cratoxylum arborescens,apex cuspidate to slightly caudate,223
+sapwood,colour,4,Cratoxylum arborescens,Sapwood pale yellow,223
+bark,texture,3,Cratoxylum arborescens,smooth to fissured-cracking and papery scaly,223
+buttresses,size,2,Cratoxylum arborescens,buttresses if present to 1 m high,223
+flower,arrangement,2,Cratoxylum formosum,"Flowers single, axillary, opposite",224
+inflorescence,count,2,Hypericaceae,"cymose, thyrsoid or paniculate, 1–many-flowered",219
+leaf,glands,2,Hypericaceae,often with trans- lucent or dark glandular dots,219
+ovary,count,2,Hypericaceae,"ovary superior, 3--5-celled or just 1-celled",219
+ovules,count,2,Hypericaceae,ovules 2–many,219
+petals,count,2,Hypericaceae,"petals 5, free, imbricate, sometimes with scale-like nectar-bearing appendages at the base, glabrous",219
+sepals,description,2,Hypericaceae,"sepals 5, free or partially fused, imbricate, often with linear glands, persistent in the fruit",219
+stamens,arrangement,2,Hypericaceae,"stamens 5–many, fused and grouped into 3--5 fascicles",219
+style,fusion,2,Hypericaceae,"styles (2--)3--5, free or partially fused",219
+bark,description,1,Cratoxylum,Bark exuding a yellow resinous sap which dries black,220
+filaments,colour,1,Cratoxylum,filaments white to crimson,220
+flower,description,1,Hypericaceae,in some species with short-styled and long-styled forms,219
+fruit,count,1,Cratoxylum,"Fruits ellipsoid, coriaceous to woody, 3-valved, splitting loculicidally",221
+ovules,arrangement,1,Cratoxylum,"ovules 4–many, attached to the basal part of the placenta, ascending",221
+seed,description,1,Hypericaceae,endosperm none,219
+staminodes,description,1,Cratoxylum,"(sterile) staminodal fascicles 3, short and alternating with the stamen fascicles",220
+staminodes,presence,1,Hypericaceae,staminodal fascicles sometimes present,219
+stigma,shape,1,Cratoxylum,"stigmas small, knob-like",221
+style,count,1,Hypericaceae,"styles (2--)3--5, free or partially fused",219
+style,shape,1,Cratoxylum,"styles 3, free, linear",220
+trunk,shape,1,Cratoxylum maingayi,often crooked,225

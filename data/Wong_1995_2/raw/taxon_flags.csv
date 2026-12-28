@@ -1,0 +1,12 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Hypericaceae,family,accepted,23,
+Hypericum,genus,key annotation,1,Treated only in the family text and the key to genera: habit only.
+Hypericum petiolulatum,species,key annotation,1,Treated only in the family text and the key to genera: habit only.
+Hypericum japonicum,species,key annotation,1,"Herb, naturalised in Borneo; habit only."
+Cratoxylum,genus,accepted,14,
+Cratoxylum arborescens,species,accepted,42,
+Cratoxylum cochinchinense,species,accepted,46,
+Cratoxylum formosum,species,accepted,43,
+Cratoxylum glaucum,species,accepted,43,
+Cratoxylum maingayi,species,accepted,40,
+Cratoxylum sumatranum,species,accepted,42,Taxonomy: the Bornean taxon is subsp. sumatranum; the heading is the species.

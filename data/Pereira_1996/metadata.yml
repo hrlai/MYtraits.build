@@ -1,0 +1,843 @@
+source:
+  dataset:
+    key: Pereira_1996
+    bibtype: InBook
+    year: 1996
+    author: J. T. Pereira
+    title: Crypteroniaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 2
+    editor: E. Soepadmo and K. M. Wong and L. G. Saw
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 135--149
+    isbn: 983-9592-56-4
+    doi: 10.26525/TFSS2006
+contributors:
+  data_collectors:
+    - last_name: Pereira
+      given_name: J. T.
+      ORCID: .na
+      affiliation: Forest Research Centre, Sabah Forestry Department, Sandakan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1996'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the
+    Crypteroniaceae of Sabah and Sarawak, represented by Axinandra (3
+    species), Crypteronia (6 species) and Dactylocladus (1 species), as part
+    of the Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus, species and variety descriptions, one
+    flowering and fruiting sentence of an Ecology paragraph and one timber
+    density of a Uses paragraph. The electronic version is retyped text (no
+    scan). The text layer has no unreadable characters, so only pages with
+    unlikely sizes were compared with page renders: 145, 146 and 149 (PDF pages
+    17, 18 and 21) agree with the text layer (questions 2 to 4), so there is no
+    raw/source_fixes.csv. The renders come from the same electronic file, so a
+    slip made when the 1996 print was retyped would not show. A script checked
+    that every clause is a verbatim part of the text layer and that no word of
+    a description is left out. Keys were not used; the figure captions were
+    used for vouchers only. Each value keeps the clause it came from
+    (trait_value_raw), the source term (trait_value) and the page. Several
+    values are listed in text order, and alternatives qualified by a
+    commonness word (sometimes, rarely) are recorded on separate rows. A
+    measured range is recorded as minimum and maximum values, a single or "c."
+    value as a mean and "to X" as a maximum. Categorical values stated singly
+    and without qualification in the family or genus description are applied
+    to member species whose own descriptions are silent, when every member
+    that describes the trait agrees (trait_scoring_method =
+    inferred_from_family / inferred_from_genus).
+  original_file:
+    Crypteroniaceae.pdf (J.T. Pereira 1996, Tree Flora of Sabah and Sarawak
+    vol. 2, pp. 135--149; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method
+    (from rank_scored_from) and source_id. Taxon names are as printed.
+    Family and genus descriptions are kept as family- and genus-rank records
+    as well as copied to member species. Crypteronia paniculata has one
+    variety in Sabah and Sarawak, var. paniculata, which carries the
+    description, so there are no species-rank records for it; its male and
+    female flowers are kept apart by entity_measured. The fruits of Axinandra
+    alata and the seeds of A. beccariana were not seen, so nothing is copied to
+    them for those organs. Species values have population region Sabah and
+    Sarawak; family, genus, copied and timber density values have none. Every
+    clause with no trait in config/traits.yml stays in raw/trait_data.csv as an
+    unmapped record (summary in raw/unmapped_terms.csv): vein number and
+    relief, colour of dried leaves, acumen and buttress sizes, inner bark and
+    sapwood colour, thickness, branching and hairs of the inflorescence axes,
+    hairs and shapes of bracts, sepals, styles and stigmas, staminodes and
+    pistillodes, valve number and size, shape of the seed wing, raphe, ants in
+    the twigs, and the Distribution, Ecology, Uses and Taxonomy paragraphs
+    (raw/section_text.csv). Type and figure specimens are listed in
+    raw/Pereira_1996_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word is scored. In Dactylocladus the
+      young and the mature bark are kept apart (entity_measured).
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface; fissured scored as furrowed. Cracking and scaly have
+      no level and stay unmapped. In Dactylocladus the young and the mature
+      bark are kept apart (entity_measured).
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed wing ('within its membranous wing').
+  - var_in: flower_androecium_structural_whorls_count
+    unit_in: unit
+    trait_name: flower_androecium_structural_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamen whorls, family description.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther opening as stated.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length; first dimension of 'L x W'. Anthers measured only 'across'
+      are not scored.
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Direction of anther opening as stated.
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bract length.
+  - var_in: flower_bracteole_length
+    unit_in: unit
+    trait_name: flower_bracteole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Bracteole length; in Axinandra the bracteoles of the median flowers. A
+      size with no dimension named (C. elegans) is read as the length.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen number, genus descriptions.
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Family description only: 'parietal, septal or basal'; septal has no
+      level.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_ovary_width
+    unit_in: unit
+    trait_name: flower_ovary_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary diameter ('across').
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules per locule in Dactylocladus, one locule per carpel (question 1);
+      in Axinandra the ovules are printed per half carpel and stay unmapped.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of parts per flower whorl ('n-merous'), or the number of calyx
+      lobes or petals where only that is printed.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Radially symmetrical flowers scored as actinomorphic_general.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length; first dimension of 'L x W' read as length.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal blade shape in Dactylocladus: 'irregularly lobed, suborbicular' as
+      lobed and orbicular.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width.
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sepals of C. glabriflora, 'connate, forming a dome-like structure even in
+      the mature flower'.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Sepal length; first dimension of 'L x W' read as length.
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Sepal width; second dimension of 'L x W', or 'across'.
+  - var_in: flower_stamen_length
+    unit_in: unit
+    trait_name: flower_stamen_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the whole stamen.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number as printed (family, Axinandra), or from the ovary locules
+      in Crypteronia and Dactylocladus, one per carpel (question 1).
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length.
+  - var_in: flower_style_shape
+    unit_in: .na
+    trait_name: flower_style_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Style shape as stated.
+  - var_in: flowering_time
+    unit_in: .na
+    trait_name: flowering_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Months of flowering as printed (y/n for January to December). 'Throughout
+      the year, particularly from May to August' gives May to August
+      (particularly) and every month (occasionally).
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit stated as woody (Axinandra) or chartaceous (Crypteronia).
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits 'splitting' or 'dehiscent' into valves scored as dehiscent.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; first dimension of 'L x W' read as length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; every term is scored; subglobose and globose
+      scored as globoid.
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit hairs as stated; 'papillose' alone is not scored.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit type as stated.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width: second dimension of 'L x W', or 'across'.
+  - var_in: fruiting_time
+    unit_in: .na
+    trait_name: fruiting_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Months of fruiting as printed (y/n for January to December). 'Throughout
+      the year, particularly from May to August' gives May to August
+      (particularly) and every month (occasionally).
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type; 'in the axils of fallen leaves on older
+      branches' is scored as axillary.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex shape. Caudate and cuspidate have no level and stay unmapped;
+      acumen sizes are not scored.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; subcoriaceous scored as coriaceous.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the adult leaf as stated.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) length; first dimension of 'L x W' read as length.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement at the node as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf shape; every term of a compound shape is scored, in text order.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Family description, 'stipules absent (except in saplings)', copied to
+      Axinandra and Dactylocladus only (question 5).
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) width.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower pedicel length; fruit stalks are not scored.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Thickness of the leaf stalk.
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: root_system_type
+    unit_in: .na
+    trait_name: root_system_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Adventitious roots at the trunk base and 'pneumatophores (sharp-pointed
+      aerial roots)' of Dactylocladus, scored as adventitious_roots and
+      aerial_roots.
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape; compressed-, depressed- and flat ellipsoid scored as
+      ellipsoid_flattened.
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Distribution of the sexes on plants as stated.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trunk base stated to have buttresses, with the commonness word; buttress
+      sizes have no trait.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the twigs.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Cross-section of the twigs (entity_measured = twigs); quadrangular scored
+      as angular.
+  - var_in: wood_density
+    unit_in: unit
+    trait_name: wood_density
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Air-dry timber density of Dactylocladus from the Uses paragraph, which
+      cites Burgess (1966) and Wong (1982); region not stated.
+substitutions:
+  - trait_name: bark_colour
+    find: 'brownish grey'
+    replace: 'brown grey'
+  - trait_name: bark_colour
+    find: 'greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'greyish yellowish brown'
+    replace: 'grey yellow brown'
+  - trait_name: bark_colour
+    find: 'reddish brown'
+    replace: 'red brown'
+  - trait_name: bark_colour
+    find: 'reddish brown blackish'
+    replace: 'red brown black'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissured flaky'
+    replace: 'smooth furrowed flaky'
+  - trait_name: dispersal_appendage
+    find: 'wing'
+    replace: 'wings'
+  - trait_name: flower_anther_dehiscence
+    find: 'lengthwise_dehiscent'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_ovary_position
+    find: 'half-inferior'
+    replace: 'half_inferior'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_petal_shape
+    find: 'lobed suborbicular'
+    replace: 'lobed orbicular'
+  - trait_name: fruit_dehiscence
+    find: 'splitting'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'globose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ovoid ellipsoid'
+    replace: 'globoid ovoid ellipsoid'
+  - trait_name: fruit_surface_hairs
+    find: 'glabrous subglabrous'
+    replace: 'glabrous'
+  - trait_name: fruit_surface_hairs
+    find: 'puberulose'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'tomentose'
+    replace: 'hairy'
+  - trait_name: leaf_constitution
+    find: 'coriaceous subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'coriaceous subcoriaceous chartaceous'
+    replace: 'coriaceous chartaceous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'glabrous pubescent'
+    replace: 'glabrous hairy'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate ovate elliptic'
+    replace: 'widely_ovate ovate elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate obovate spathulate'
+    replace: 'elliptical ovate obovate spathulate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic'
+    replace: 'narrowly_elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic'
+    replace: 'ovate elliptical'
+  - trait_name: leaf_stipule_presence
+    find: 'absent'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: seed_shape
+    find: 'compressed-ellipsoid'
+    replace: 'ellipsoid_flattened'
+  - trait_name: seed_shape
+    find: 'depressed-ellipsoid'
+    replace: 'ellipsoid_flattened'
+  - trait_name: seed_shape
+    find: 'ellipsoid_flat'
+    replace: 'ellipsoid_flattened'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+  - trait_name: stem_hairs
+    find: 'glabrous pubescent'
+    replace: 'glabrous hairy'
+  - trait_name: stem_shape
+    find: 'quadrangular'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: 'terete quadrangular winged'
+    replace: 'terete angular winged'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    Carpel number (flower_structural_carpels_count) of Crypteronia (p. 140) and
+    Dactylocladus (p. 147) is not printed; only locules are ("ovary superior,
+    2--4-locular", "(3--)4--5-locular"). Locules are counted as carpels, since
+    the family is "2--4(--5)-carpellate" and the capsules open by the same
+    number of valves. Axinandra has "(2--)3-carpellate, (4--)6-locular" printed,
+    two locules per carpel, so there the printed carpel number is used.
+    Confirm for Crypteronia (7 taxa) and Dactylocladus (1 taxon).
+  question2: |
+    Trunk of Crypteronia paniculata var. paniculata (p. 146) is printed "36 m
+    tall, 105 m diameter", also on the page image. Probably 105 cm. The
+    diameter is left unscored. Score it as 105 cm?
+  question3: |
+    Styles of Crypteronia macrophylla (p. 145) are printed "0.2--3 mm long",
+    against 1--4.5 mm in the other bisexual species. Scored as printed
+    (flower_style_length, 2 rows). A misprint for 2--3 mm?
+  question4: |
+    Petioles of Dactylocladus stenostachys (p. 149) are printed "0.1--0.7 cm
+    long, 0.1--0.3 mm thick", thinner than a sheet of card, against 1--7 mm in
+    the other species. The length is scored; the thickness is left unscored.
+    Score it as 0.1--0.3 cm?
+  question5: |
+    Stipules (leaf_stipule_presence): the family (p. 135) has "stipules absent
+    (except in saplings)", scored as absent, but Crypteronia (p. 140) has
+    "absent or very small". Absent is copied to Axinandra and Dactylocladus
+    only; Crypteronia is left unscored. Agree, or score Crypteronia too?

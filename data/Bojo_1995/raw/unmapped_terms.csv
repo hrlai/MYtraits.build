@@ -1,0 +1,61 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+inner bark,colour,7,Sonneratiaceae,"inner bark soft, brown",443
+section,text,7,Sonneratiaceae,"2 genera with 7 species distributed in the Old World Tropics from East Africa to the Pacific islands. In Sabah and Sarawak, 2 genera with 4 species.",443
+calyx,description,6,Duabanga,"calyx fleshy, green, cup-shaped with triangular segments",445
+bark,surface,5,Duabanga moluccana,"Bark smooth becoming fissured or scaly with age, lenticellate",446
+lateral veins,description,5,Duabanga,"lateral veins prominent beneath, looped at the margin forming intra- marginal veins",445
+flower bud,shape,4,Duabanga moluccana,"Flower-buds 2 x 1.5 cm, ovoid, ribbed, acute",446
+fruit,description,4,Sonneratiaceae,subtended by the persistent calyx-tube,443
+inflorescence,count,4,Duabanga,"Flowers 5–many, in terminal corymbs",445
+petals,description,4,Sonneratiaceae,"petals absent or as many as sepals, broad and wrinkled or very narrow and smooth, alternating with the sepals",443
+trunk,shape,4,Duabanga moluccana,trunk columnar,446
+twigs,arrangement,4,Sonneratia,"Young twigs (branchlets) drooping or erect, distinctly jointed above the nodes",447
+bark,texture,3,Duabanga moluccana,"Bark smooth becoming fissured or scaly with age, lenticellate",446
+filaments,colour,3,Sonneratia alba,filaments white,449
+fruit,count,3,Sonneratiaceae,Fruits many-seeded berries (in Sonneratia) or dehiscent capsules (in Duabanga),443
+sapwood,colour,3,Sonneratiaceae,"Sapwood soft, pale yellow",443
+twigs,shape,3,Duabanga,"Twigs 4-angled or winged, often with an interpetiolar ridge",445
+bark,colour,2,Sonneratiaceae,Bark cream to grey,443
+buttresses,presence,2,Duabanga moluccana,with or without buttresses,446
+calyx,shape,2,Sonneratia alba,"segments 6--7, ovate-oblong, 1.3--2 cm long",449
+flower,phenology,2,Sonneratiaceae,"expand at sunset, last for only one night",443
+petiole,size,2,Sonneratiaceae,"short- stalked, without stipules",443
+seed,description,2,Sonneratiaceae,"Seeds small, without endosperm; embryo straight",443
+stigma,shape,2,Sonneratiaceae,"style 1, long, stout, stigma 1, capitate or slightly lobed",443
+anthers,colour,1,Duabanga moluccana,anthers yellow turning to pale brown,446
+anthers,description,1,Duabanga,anther recurved over one end of the connective,445
+anthers,shape,1,Sonneratiaceae,"anthers 2-celled, kidney- shaped or oblong",443
+bark,description,1,Sonneratia caseolaris,exudate watery,450
+branches,arrangement,1,Duabanga,"crown monopodial, rather open, ultimate branches drooping",445
+crown,branching,1,Sonneratia,with sympodial crown and low branching,447
+crown,shape,1,Sonneratia alba,"crown rather open, more or less broadly oblong, low-branching",449
+filaments,shape,1,Sonneratiaceae,filamens filiform to subulate,443
+flower,size,1,Sonneratiaceae,"Flowers bisexual, pedicelled, rather large, regular",443
+fruit,colour,1,Sonneratia ovata,"dark green when young, turning to yellowish green when ripe",451
+fruit,shape,1,Sonneratia,depressed-globose,447
+inflorescence,arrangement,1,Sonneratiaceae,Inflorescences terminal corymbs or 1--3-flowered fascicles,443
+inflorescence,description,1,Duabanga moluccana,"Inflorescences few to many-flowered, dense or rather lax",446
+inflorescence,indumentum,1,Duabanga moluccana,"pubescent at first, becoming glabrous",446
+leaf,colour,1,Duabanga moluccana,"dark green above, paler beneath",446
+midrib,surface,1,Duabanga moluccana,midrib prominent beneath,446
+ovary,description,1,Sonneratiaceae,"ovary superior, sessile and with a broad base, enclosed by the calyx-base until it expands",443
+ovules,count,1,Sonneratiaceae,"ovules anatropous many, placentation axile",443
+pedicel,presence,1,Sonneratiaceae,"Flowers bisexual, pedicelled, rather large, regular",443
+pericarp,texture,1,Sonneratia,pericarp leathery,447
+petals,persistence,1,Duabanga moluccana,"petals 4, c. 2 x 1.2 cm, yellowish or cream, falling off early",446
+petals,presence,1,Sonneratia ovata,petals absent,451
+plant,indumentum,1,Sonneratia,Small to medium-sized glabrous trees,447
+root,description,1,Sonneratia,surrounded by spindle-shaped breathing roots (pneumatophores),447
+seed,count,1,Sonneratia,"Seeds many, embedded in foul-smelling pulp, not tailed at both ends; embryo straight",447
+seed,shape,1,Duabanga,Seeds tailed at both ends by the extended testa,445
+seed,size,1,Sonneratiaceae,"Seeds small, without endosperm; embryo straight",443
+sepals,description,1,Sonneratiaceae,"sepals persistent, thickly leathery, connate at base to form a tube or cup",443
+sepals,shape,1,Sonneratiaceae,with 4--8 triangular lobes,443
+stamens,arrangement,1,Sonneratiaceae,"inserted on the sepals, 1–many seriate, inflexed in bud",443
+stamens,count,1,Sonneratia,"stamens many, falling off early",447
+stamens,persistence,1,Sonneratia,"stamens many, falling off early",447
+stigma,colour,1,Duabanga moluccana,stigma dark green,446
+style,description,1,Sonneratiaceae,"style 1, long, stout, stigma 1, capitate or slightly lobed",443
+style,shape,1,Sonneratia,"style slender, sinuous in bud",447
+twigs,indumentum,1,Duabanga moluccana,"hairy when young, glabrescent",446
+twigs,size,1,Duabanga moluccana,"Twigs 3--8 mm diameter, slender",446

@@ -1,0 +1,11 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Cratoxylum arborescens,type,C,,Konig,s.n.,,Malacca,Melaka,Malaysia,"Type, p.223",Type of the basionym Hypericum arborescens; collected 1778.
+Cratoxylum cochinchinense,type,BM,,Loureiro,s.n.,,"""in sylvis Cochinchinae""",,Vietnam,"Type, p.223",Type of the basionym Hypericum cochinchinense.
+Cratoxylum cochinchinense,figure specimen,,,SAN,89495,,,,,"Figure caption, p.222",Fig. 1 A; caption read from the page image; series code.
+Cratoxylum cochinchinense,figure specimen,,,SAN,134599,,,,,"Figure caption, p.222",Fig. 1 B; caption read from the page image; series code.
+Cratoxylum formosum,type,K,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.224",Type of the basionym Elodea formosa.
+Cratoxylum glaucum,lectotype,BM,,Muller,L 904,,"Karrau, Doeson",,Indonesia,"Type, p.225",Lectotype of the accepted name.
+Cratoxylum glaucum,isolectotype,W,,Muller,L 904,,"Karrau, Doeson",,Indonesia,"Type, p.225",Lectotype of the accepted name.
+Cratoxylum maingayi,holotype,BM,,Maingay,s.n.,,Penang,Penang,Malaysia,"Type, p.225",Type of the accepted name.
+Cratoxylum maingayi,isotype,L,,Maingay,s.n.,,Penang,Penang,Malaysia,"Type, p.225",Type of the accepted name.
+Cratoxylum sumatranum,type,K,,Jack,s.n.,,"Sumatra, Tello Dalam",,Indonesia,"Type, p.226",Type of the basionym Elodea sumatrana.
