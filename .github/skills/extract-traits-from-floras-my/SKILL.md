@@ -951,6 +951,10 @@ from the other source, then check:
    `database`: `build_align_taxon_names()` writes `taxonomic_updates` in
    `metadata.yml`; review every fuzzy and unmatched name, and fix or delete a
    wrong entry by hand (a fuzzy match that changes the genus is often wrong).
+   Matching ignores authors, so also compare the author of each species heading
+   with the matched name: a homonym can match exactly and be wrong (Andrews_2002
+   p. 17: *Ilex macrophylla* Wall. ex Hook.f. is *I. malayana*, but matched
+   Blume's *I. macrophylla*, a synonym of *I. latifolia*).
    Rerun `dataset_process()`, then `build_update_taxon_list()` adds the new
    aligned names to `config/taxon_list.csv`. Report unmatched names and the
    fuzzy matches kept.
