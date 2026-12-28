@@ -16,8 +16,10 @@
 # vernacular names, notes, infraspecific annotations) are kept one sentence
 # per row; months in Ecology are scored; family and genus Ecology statements
 # on pollination and dispersal are in raw/manual_rows.csv. Keys and figures
-# are not read; the habit of taxa annotated only in keys is scored by hand in
-# raw/manual_rows.csv. Names are as printed.
+# are not read, but the 72 Ficus species described only in the key to species
+# are scored like the numbered ones (key_species below). The habit of other taxa
+# annotated only in keys is scored by hand in raw/manual_rows.csv. Names are as
+# printed.
 #
 # Figs (syconia) and Artocarpus syncarps are compound fruiting structures,
 # not fruits (SKILL.md step 4, "Adjacent organs"): their ripe colour is
@@ -107,29 +109,29 @@ hair_re <- paste0(
 
 # Sentence organs (the description order of the TFSS guide)
 sent_organs <- tribble(
-  ~organ                  , ~re                                                                                    ,
-  "habit"                 , "^(dioecious|monoecious|deciduous|small|medium-sized|tree|trees|treelets?|shrubs?)\\b" ,
-  "indumentum"            , "^(young (shoots|parts|twigs)|all parts)\\b"                                           ,
-  "bark"                  , "^bark"                                                                                ,
-  "sapwood"               , "^sapwood"                                                                             ,
-  "twigs"                 , "^(young )?twigs?"                                                                     ,
-  "buds"                  , "^(terminal )?buds?"                                                                   ,
-  "stipules"              , "^stipules?"                                                                           ,
-  "juvenile leaves"       , "^juvenile leaves"                                                                     ,
-  "leaflets"              , "^leaflets"                                                                            ,
-  "leaves"                , "^leaves|^leaf\\b"                                                                     ,
-  "male inflorescences"   , "^male (\\(staminate\\) )?(inflorescences?|heads?)"                                    ,
-  "female inflorescences" , "^female (\\(pistillate\\) )?(inflorescences?|heads?)"                                 ,
-  "inflorescences"        , "^(inflorescences?|heads)\\b"                                                          ,
-  "male flowers"          , "^male (\\(staminate\\) )?flowers?"                                                    ,
-  "female flowers"        , "^female (\\(pistillate\\) )?(or bisexual )?flowers?"                                  ,
-  "gall flowers"          , "^gall flowers?"                                                                       ,
-  "flowers"               , "^flowers?\\b"                                                                         ,
-  "syconia"               , "^syconia|^syconium"                                                                   ,
-  "tepals"                , "^(tepals?|perianth)\\b"                                                               ,
-  "achenes"               , "^achenes?"                                                                            ,
-  "syncarps"              , "^syncarps?"                                                                           ,
-  "fruits"                , "^fruits?\\b"                                                                          ,
+  ~organ                  , ~re                                                                                               ,
+  "habit"                 , "^(dioecious|monoecious|deciduous|small|medium-sized|large|tall|tree|trees|treelets?|shrubs?)\\b" ,
+  "indumentum"            , "^(young (shoots|parts|twigs)|all parts)\\b"                                                      ,
+  "bark"                  , "^bark"                                                                                           ,
+  "sapwood"               , "^sapwood"                                                                                        ,
+  "twigs"                 , "^(young )?twigs?"                                                                                ,
+  "buds"                  , "^(terminal )?buds?"                                                                              ,
+  "stipules"              , "^stipules?"                                                                                      ,
+  "juvenile leaves"       , "^juvenile leaves"                                                                                ,
+  "leaflets"              , "^leaflets"                                                                                       ,
+  "leaves"                , "^leaves|^leaf\\b"                                                                                ,
+  "male inflorescences"   , "^male (\\(staminate\\) )?(inflorescences?|heads?)"                                               ,
+  "female inflorescences" , "^female (\\(pistillate\\) )?(inflorescences?|heads?)"                                            ,
+  "inflorescences"        , "^(inflorescences?|heads)\\b"                                                                     ,
+  "male flowers"          , "^male (\\(staminate\\) )?flowers?"                                                               ,
+  "female flowers"        , "^female (\\(pistillate\\) )?(or bisexual )?flowers?"                                             ,
+  "gall flowers"          , "^gall flowers?"                                                                                  ,
+  "flowers"               , "^flowers?\\b"                                                                                    ,
+  "syconia"               , "^syconia|^syconium"                                                                              ,
+  "tepals"                , "^(tepals?|perianth)\\b"                                                                          ,
+  "achenes"               , "^achenes?"                                                                                       ,
+  "syncarps"              , "^syncarps?"                                                                                      ,
+  "fruits"                , "^fruits?\\b"                                                                                     ,
   "seeds"                 , "^(seeds?|embryo|germination)\\b"
 )
 # Piece and chunk labels inside a sentence
@@ -277,12 +279,14 @@ hair_core <- \(x) {
 }
 age_re <- "glabrescent|glabrous when|when young|initially|becoming|older|young"
 
-# Syconia and syncarps: colour only from "ripening <colour>"
+# Syconia and syncarps: colour only from "ripening <colour>" and "<colour> when
+# ripe", without the colour of spots ("red with greenish yellow spots")
 ripe_colour <- function(x, em) {
   lx <- str_to_lower(x)
-  if (!str_detect(lx, "^ripening\\b")) {
+  if (!str_detect(lx, "^ripening\\b|\\bwhen ripe$")) {
     return(NULL)
   }
+  lx <- str_remove(lx, " with .*")
   with_note(
     cat_rows("fruit_colour", lx, em = em),
     paste0(
@@ -291,6 +295,21 @@ ripe_colour <- function(x, em) {
       " scored as fruit_colour (provisional, ",
       "Beentje_2023 questions 1--2; Kochummen_2000 question 1)."
     )
+  )
+}
+
+# Blade shape and size: "elliptic", "10--16 x 4--7 cm", "elliptic to oblong
+# 12.5--24 x 5--9.5 cm" (no comma), "10--17.5 cm long" (no width)
+blade_rows <- function(x) {
+  size <- if (!is.null(grab_dims(x))) {
+    dim_rows(c("leaf_length", "leaf_width"), x)
+  } else {
+    l <- grab(x, "long")
+    if (!is.na(l)) num_rows("leaf_length", l, cq_text = x)
+  }
+  bind_rows(
+    cat_rows("leaf_shape", str_extract(str_to_lower(x), "^\\D*")),
+    size
   )
 }
 
@@ -313,6 +332,23 @@ score_chunk <- function(cl) {
       )
       add(cat_rows("plant_growth_form", pre))
       add(cat_rows("plant_growth_substrate", pre))
+      if (str_detect(pre, "\\bcreeper\\b")) {
+        add(row(
+          "plant_growth_form",
+          "creeper",
+          "climber",
+          notes = "'Creeper' scored as climber (user, 2026-12-28; Kochummen_2000 question 2).",
+          raw = x
+        ))
+      }
+      if (str_detect(pre, "\\broot-climber\\b")) {
+        add(row(
+          "plant_climbing_mechanism",
+          "root-climber",
+          "adventitious_roots",
+          raw = x
+        ))
+      }
       add(cat_rows("sex_type", lx))
       add(cat_rows("leaf_phenology", lx))
       add(cat_rows("plant_physical_defence_structures", lx))
@@ -401,15 +437,14 @@ score_chunk <- function(cl) {
         add(cat_rows("leaf_compoundness", lx))
       }
       # "often glaucous below"
-      if (str_detect(lx, "glaucous")) add(cat_rows("leaf_glaucousness", lx))
-    },
-    lamina = if (so == "leaves") {
-      if (!is.null(grab_dims(x))) {
-        add(dim_rows(c("leaf_length", "leaf_width"), x))
-      } else if (!str_detect(lx, "\\d")) {
-        add(cat_rows("leaf_shape", lx))
+      if (str_detect(lx, "glaucous")) {
+        add(cat_rows("leaf_glaucousness", lx))
       }
+      # no texture or hairs before the blade: "Leaves ovate, 12--19 x 5--8 cm"
+      # Not "Leaves of juvenile trees 2--3-times pinnatifid, up to 200 cm long"
+      if (!str_detect(cl$sent_text, "^Leaves of juvenile")) add(blade_rows(x))
     },
+    lamina = if (so == "leaves") add(blade_rows(x)),
     base = if (so == "leaves") add(cat_rows("leaf_base_shape", lx)),
     margin = if (so == "leaves") {
       add(cat_rows("leaf_margin", lx))
@@ -514,7 +549,22 @@ score_chunk <- function(cl) {
     `female flowers` = if (organ == so) {
       l <- grab(x, "long")
       if (!is.na(l)) {
-        add(num_rows("flower_length", l, em = flower_em(so), cq_text = x))
+        # "Female flowers with exserted styles c. 2 mm long" is the style, "with
+        # pedicel up to 1 cm long" the pedicel
+        part <- str_extract(lx, "style|pedicel")
+        add(num_rows(
+          if (is.na(part)) {
+            "flower_length"
+          } else {
+            c(
+              style = "flower_style_length",
+              pedicel = "pedicel_length"
+            )[[part]]
+          },
+          l,
+          em = flower_em(so),
+          cq_text = x
+        ))
       }
     },
     stamens = if (so %in% c("male flowers", "male inflorescences")) {
@@ -653,7 +703,9 @@ leaf_hairs <- function(piece) {
   ch <- str_remove(ch, "^leaves ")
   h <- ch[str_detect(ch, paste0("glabr|", hair_re))]
   if (
-    !length(h) || any(str_detect(h, "glabrescent|young|when")) || hedged(piece)
+    !length(h) ||
+      any(str_detect(h, "glabrescent|young|when|at first|becoming")) ||
+      hedged(piece)
   ) {
     return(NULL)
   }
@@ -810,14 +862,69 @@ parse_description <- function(p) {
       printed_page
     )
   bind_rows(mapped |> select(-id), unmapped) |>
-    mutate(block = p$block, rank = p$rank, source_section = "Description")
+    mutate(
+      block = p$block,
+      rank = p$rank,
+      source_section = if (p$block %in% key_species) {
+        "Description in key"
+      } else {
+        "Description"
+      }
+    )
 }
 
 # ---- descriptions ------------------------------------------------------------------
 
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c", pdf_page = "i", printed_page = "i")
+)
+
+# The climbing and strangling figs are described in full, but only in the key
+# to Ficus species: scored like the numbered species (user, 2026-12-27). Their
+# annotations are unmapped rows of manual_rows.csv.
+key_species <- manual |>
+  filter(
+    is.na(trait),
+    taxon_rank == "species",
+    str_detect(source_section, "^Key to Ficus species")
+  ) |>
+  pull(taxon_name)
+stopifnot(length(key_species) == 72)
+key_paras <- flora_key_paras(
+  manual,
+  key_species,
+  from = "(?<=\\. )((Large|Tall), (mon|di)|Mon|Di)oecious\\b",
+  until = paste0(
+    "(?<=\\. )(Endemic to|(Lower )?Burma|Thailand|Sumatra|Java|Borneo|India|",
+    "Indo-China|Peninsular Malaysia|Sri Lanka|Assam|Sikkim|Andaman Islands)\\b"
+  )
+)
+# an annotation can run over a page turn: the page of each printed line
+turns <- map2(key_paras$text, key_paras$pdf_page, \(text, page) {
+  lines |>
+    filter(between(pdf_page, page, page + 2), nchar(t) > 30) |>
+    mutate(at = str_locate(text, fixed(str_squish(t)))[, 1]) |>
+    filter(!is.na(at))
+})
+stopifnot(all(map_int(turns[key_paras$section == "Description"], nrow) > 0))
+key_paras <- key_paras |>
+  mutate(
+    line_start = map(turns, \(l) if (nrow(l)) l$at else 1),
+    line_pdf_page = map2(turns, pdf_page, \(l, p) {
+      if (nrow(l)) l$pdf_page else p
+    }),
+    line_printed_page = map(line_pdf_page, \(p) p + 174L),
+    pdf_page = map_int(line_pdf_page, 1),
+    printed_page = map_int(line_printed_page, 1)
+  )
+manual <- filter(manual, taxon_name %notin% key_species | !is.na(trait))
+paras <- bind_rows(paras, key_paras)
+
 desc_paras <- paras |>
   filter(section == "Description") |>
   mutate(text = flora_apply_fixes(text, fixes, printed_page))
+stopifnot(!anyDuplicated(desc_paras$block[desc_paras$block %in% key_species]))
 own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 })
@@ -860,7 +967,8 @@ later_sections <- c(
   "Notes",
   "Note",
   "Unlabelled note",
-  "Infraspecific annotation"
+  "Infraspecific annotation",
+  "Annotation"
 )
 later <- paras |>
   filter(section %in% later_sections) |>
@@ -956,17 +1064,13 @@ later_unmapped <- later |>
     printed_page
   )
 
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c", pdf_page = "i", printed_page = "i")
-)
-
 # ---- higher ranks, assembly -------------------------------------------------------
 
 taxa <- paras |>
   filter(rank %in% c("species", "subspecies", "variety")) |>
   distinct(block, rank, status) |>
   mutate(
+    status = if_else(block %in% key_species, "accepted", status),
     genus = word(block, 1),
     species = word(block, 1, 2),
     has_description = block %in% desc_paras$block
@@ -1094,6 +1198,10 @@ flags <- taxa |>
         "Annotation in a key to varieties or subspecies; kept as unmapped rows (as in Kochummen_1995), habit scored where stated; species values not inherited. Kochummen_2000 question 3.",
       block == "Ficus cumingii" ~
         "One variety in the region (var. terminalifolia), printed as a short note after the species description; the note is kept unmapped.",
+      block %in% c("Ficus forstenii", "Ficus subcordata") ~
+        "Described only in the key to Ficus species, in full: scored like the numbered species. The text describes its one variety in the region (var. villosa, var. malayana).",
+      block %in% key_species ~
+        "Described only in the key to Ficus species (pp. 216--256), in full: scored like the numbered species.",
       TRUE ~ ""
     )
   ) |>

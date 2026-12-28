@@ -36,8 +36,8 @@ dataset:
   measurement_remarks: trait_value_raw
   description: |
     Morphological, phenological and pollination traits of the Moraceae of
-    Sabah and Sarawak (6 genera with species treatments, 99 species and 5
-    single infraspecific taxa: Antiaris 1, Artocarpus 23, Ficus 70,
+    Sabah and Sarawak (6 genera with species treatments, 171 species and 5
+    single infraspecific taxa: Antiaris 1, Artocarpus 23, Ficus 142,
     Parartocarpus 4, Prainea 2, Streblus 4), extracted from the family
     treatment in the Tree Flora of Sabah and Sarawak.
   basis_of_record: preserved_specimen
@@ -63,9 +63,11 @@ dataset:
     listing alternatives are not copied. Family and Ficus genus Ecology
     statements on pollination and dispersal are in raw/manual_rows.csv; the
     Ficus fig-wasp statement is copied to the described Ficus species. Keys
-    and figure captions are not trait evidence, except the habit of taxa
-    annotated only in keys, which is scored by hand in raw/manual_rows.csv
-    (standing rule, user 2026-11-04).
+    and figure captions are not trait evidence, with two exceptions. The 72
+    Ficus species described in full only in the key to Ficus species are
+    scored by the same script as the numbered species (key_species; user,
+    2026-12-27). The habit of other taxa annotated only in keys is scored by
+    hand in raw/manual_rows.csv (standing rule, user 2026-11-04).
   original_file: |
     Moraceae.pdf (Kochummen & Go 2000, Tree Flora of Sabah and Sarawak vol.
     3, pp. 181--334; electronic edition 2007)
@@ -73,18 +75,20 @@ dataset:
     data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
     the columns added by flora_make_data(). Taxon names are as printed. The
     treatment counts 8 genera and 179 species for Sabah and Sarawak. Scored
-    are the 99 species with a description (Antiaris 1, Artocarpus 22, Ficus
-    66, Parartocarpus 4, Prainea 2, Streblus 4) and the 5 species whose one
+    are the 99 numbered species with a description (Antiaris 1, Artocarpus
+    22, Ficus 66, Parartocarpus 4, Prainea 2, Streblus 4), the 72 Ficus
+    species described only in the key to species (climbers, stranglers and
+    epiphytes, pp. 216--256; source_section 'Description in key') and the 5
+    species whose one
     infraspecific taxon in the region carries the description (TFSS guide):
     Artocarpus melinoxylus subsp. brevipedunculatus, Ficus racemosa var.
     elongata, F. scortechinii var. lanceata, F. tinctoria subsp. gibbosa and
-    F. virens var. glabella, scored at their own rank. 77 Ficus species and
+    F. virens var. glabella, scored at their own rank. 5 Ficus
     varieties and the climber genera Trophis and Maclura are annotated only
     inside keys (pp. 182--183, 216--256): only their habit is scored
     (plant_growth_form, plant_growth_substrate, plant_climbing_mechanism; for
     Trophis and Maclura on their one species in the region), by hand in
-    raw/manual_rows.csv, and each annotation is kept as one unmapped row;
-    5 Ficus 'creepers' have no habit scored (question 2). The habit of 8
+    raw/manual_rows.csv, and each annotation is kept as one unmapped row. The habit of 8
     varieties in keys to varieties ('Shrub up to 2 m tall', 'Small tree') is
     scored the same way. Not scored, and listed in raw/taxon_flags.csv: the
     cultivated Artocarpus altilis and A. heterophyllus,
@@ -100,10 +104,10 @@ dataset:
     their ripe colour is fruit_colour with entity_measured syconium or
     syncarp, their sizes are unmapped (question 1); Ficus achenes are the
     measured fruits. Source repairs are in raw/source_fixes.csv (question 7).
-    Of 7,844 rows in raw/trait_data.csv, 2,849 are mapped (2,590 from the
+    Of 10,940 rows in raw/trait_data.csv, 4,162 are mapped (3,617 from the
     taxa's own descriptions, Ecology months, the manual Ecology rows and the
-    key-annotation habit rows, and 259 copied from genus) and 4,995 are
-    unmapped: 3,871 description clauses, 79 key annotations and 1,045
+    key-annotation habit rows, and 545 copied from genus) and 6,778 are
+    unmapped: 5,477 description clauses, 7 key annotations and 1,294
     sentences of Distribution, Ecology, Uses, vernacular names, notes and
     infraspecific annotations. The most frequent unmapped
     characters are lateral vein number and relief, midrib relief,
@@ -266,7 +270,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Colour of the ripe fruit; for Ficus syconia and Artocarpus syncarps only the 'ripening <colour>' clause, with entity_measured syconium or syncarp (provisional, Beentje_2023 questions 1--2; Kochummen_2000 question 1). Young fruit and hair colour excluded.
+      Colour of the ripe fruit; for Ficus syconia and Artocarpus syncarps only the 'ripening <colour>' and '<colour> when ripe' clauses, with entity_measured syconium or syncarp (provisional, Beentje_2023 questions 1--2; Kochummen_2000 question 1). Young fruit and hair colour excluded.
   - var_in: fruit_length
     unit_in: unit
     trait_name: fruit_length
@@ -492,6 +496,15 @@ traits:
     replicates: .na
     methods: |
       Second dimension of the leaflet 'L x W'.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      'pedicel X cm long' of the female flower (Streblus macrophyllus).
   - var_in: petiole_length
     unit_in: unit
     trait_name: petiole_length
@@ -509,7 +522,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Key annotations only: 'root-climber' as adventitious_roots; 'twining climbers' (Trophis) as twining.
+      'root-climber' (Ficus species described in the key) as adventitious_roots; 'twining climbers' (Trophis) as twining.
   - var_in: plant_diameter_breast_height
     unit_in: unit
     trait_name: plant_diameter_breast_height
@@ -527,7 +540,7 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Habit noun ('tree', 'shrub', 'treelet', 'climber'); in key annotations also 'woody climber' as climber_woody, 'root-climber' as climber and 'scandent shrub' as shrub and climber.
+      Habit noun ('tree', 'shrub', 'treelet', 'climber'); in species described in the key also 'woody climber' as climber_woody, 'root-climber' and 'creeper' as climber (question 2) and 'scandent shrub' as shrub and climber.
   - var_in: plant_growth_substrate
     unit_in: .na
     trait_name: plant_growth_substrate
@@ -1138,6 +1151,63 @@ substitutions:
   - trait_name: leaf_phyllotaxis
     find: 'subopposite subverticillate'
     replace: 'opposite whorled'
+  - trait_name: fruit_colour
+    find: 'brown purplish'
+    replace: 'brown purple'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric auriculate cordate'
+    replace: 'oblique auriculate cordate'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric cordate auriculate cuneate'
+    replace: 'oblique cordate auriculate cuneate'
+  - trait_name: leaf_base_shape
+    find: 'asymmetric cuneate subcordate'
+    replace: 'oblique cuneate cordate'
+  - trait_name: leaf_base_shape
+    find: 'cordate subcordate'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded broadly_wedge-shaped'
+    replace: 'rounded cuneate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_base_shape
+    find: 'wedge-shaped'
+    replace: 'cuneate'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate oblong'
+    replace: 'elliptical lanceolate oblong'
+  - trait_name: leaf_shape
+    find: 'elliptic lanceolate ovate'
+    replace: 'elliptical lanceolate ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblanceolate'
+    replace: 'elliptical oblanceolate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong narrowly_obovate'
+    replace: 'elliptical oblong narrowly_obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong ovate'
+    replace: 'elliptical oblong ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate narrowly_obovate'
+    replace: 'elliptical ovate narrowly_obovate'
+  - trait_name: leaf_shape
+    find: 'obovate elliptic'
+    replace: 'obovate elliptical'
+  - trait_name: plant_climbing_mechanism
+    find: 'root-climber'
+    replace: 'adventitious_roots'
+  - trait_name: plant_growth_form
+    find: 'creeper'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'scandent shrub'
+    replace: 'climber shrub'
+  - trait_name: plant_growth_form
+    find: 'woody_climber'
+    replace: 'climber_woody'
 taxonomic_updates:
   - find: Artocarpus primackiana
     replace: Artocarpus primackii
@@ -1192,9 +1262,9 @@ questions:
     Prainea syncarp (multiple fruit) are compound fruiting structures. As for
     the Pandanaceae syncarp (Beentje_2023 questions 1--2), their ripe colour
     ("Syconia ... ripening yellow to pink and red") is scored as
-    fruit_colour with entity_measured syconium or syncarp (59 rows),
+    fruit_colour with entity_measured syconium or syncarp (94 rows),
     and their sizes ("depressed globose, 1--1.5 cm across", "Syncarps
-    subglobose, up to 11 x 8 cm") stay unmapped (71 syconium and 43 syncarp size rows,
+    subglobose, up to 11 x 8 cm") stay unmapped (143 syconium and 43 syncarp size rows,
     'candidate fruit_length / fruit_width'). The fruits scored are the
     achenes (fruit_length with entity_measured achene) and drupes.
     traits.yml has fruit_type levels syconium and syncarp, which suggests
@@ -1202,16 +1272,16 @@ questions:
     frugivores. Should fig and syncarp sizes be scored as fruit_length /
     fruit_width with entity_measured syconium / syncarp?
   question2: |
-    'Creeper' in key annotations. The habit of taxa annotated only in keys
-    is now scored (user, 2026-11-04). Five Ficus annotations open with
+    'Creeper' as a habit. Five Ficus annotations open with
     'creeper': F. disticha ('Dioecious creeper', p. 244), F. punctata
     ('Dioecious woody creeper', p. 244), F. ruginervia ('Dioecious creeper,
     with flat stem', p. 248), F. subsidens ('Dioecious creeper with long
     internodes', p. 235) and F. tulipifera ('Dioecious creeper', p. 235).
     Corner's Ficus creepers climb trunks by adventitious roots, but the text
-    does not say they climb, and plant_growth_form has no creeper level, so
-    no habit is scored for them (the annotation is kept unmapped). Should
-    'creeper' be scored as climber (and adventitious_roots)?
+    does not say they climb, and plant_growth_form has no creeper level.
+    Should 'creeper' be scored as climber (and adventitious_roots)? Answered
+    (maintainer, 2026-12-28): climber, with a note; adventitious_roots is not
+    scored, because the text does not state it.
   question3: |
     Annotations in keys to varieties and subspecies. 44 varieties and
     subspecies printed in a "Key to varieties / subspecies" after a species
@@ -1226,15 +1296,15 @@ questions:
   question4: |
     Stranglers and epiphytes. "strangler" (Ficus, e.g. "Dioecious tree, up
     to 15 m tall, or strangler") is scored as plant_growth_substrate =
-    hemiepiphyte and "epiphyte" as epiphyte (8 rows), next to the
+    hemiepiphyte and "epiphyte" as epiphyte (41 rows), next to the
     growth form. "with ... free hanging aerial roots" is scored as
     root_system_type = aerial_roots and "without free hanging aerial roots"
-    as aerial_roots_absent (8 rows). Confirm these mappings (new
+    as aerial_roots_absent (22 rows). Confirm these mappings (new
     seed rows, provisional).
   question5: |
     Fig-wasp pollination. The Ficus genus Ecology statement "Flowers are
     pollinated by fig-wasps which are species-specific" (p. 214) is scored
-    as pollination_vector_known = wasp at genus rank and copied to the 70
+    as pollination_vector_known = wasp at genus rank and copied to the 142
     described Ficus species (inferred_from_genus). Confirm the copy-down of
     an Ecology statement on pollination (seasons and dispersers of a genus
     are copied: user, 2026-12-27).
@@ -1248,7 +1318,10 @@ questions:
     2.5--9.5 cm; Artocarpus elasticus "anthers oblong, c. 0.4 m long"
     (p. 196) is read as 0.4 mm. A Figure 2 caption fragment printed inside
     the Artocarpus genus description (p. 187) was removed. Confirm the two
-    value changes.
+    value changes. The Ficus disticha description has lost words in the
+    electronic text (p. 244): "Dioecious creeper. Two minutely notched" is
+    read as "Leaves minutely notched", and the leaf shape, size, base and
+    margin are missing. Does the printed book give them?
   question8: |
     Tepals. Moraceae flowers have one perianth whorl. Following the
     provisional Cheek_2012 question 4 rule, tepal or perianth length is
@@ -1273,4 +1346,6 @@ questions:
     standing rule scores habit at the printed rank, but here the habit is
     scored on that one species instead (3 rows), because outside Sabah the
     genera are also trees or shrubs, so a genus row would mislead. Should
-    these rows stay at species rank or move to genus rank?
+    these rows stay at species rank or move to genus rank? Answered
+    (maintainer, 2026-12-28): they stay at species rank, growth form only;
+    the rest of the genus-wide text is not scored for the species.
