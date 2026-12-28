@@ -101,7 +101,7 @@ organs <- tribble(
   "leaves"            , "^(the )?leaves|^leaf\\b"                                                                                                                                                                   ,
   "leaflets"          , "^(the )?((lowest|lowermost|lower|upper|uppermost|basal|apical|terminal|lateral|distal|larger) (pair of )?)?leaflets?\\b|^(the )?(lowest|lateral and terminal) ones\\b|^larger laterals\\b" ,
   "base"              , "^bases?\\b"                                                                                                                                                                                ,
-  "margin"            , "^margins?\\b"                                                                                                                                                                              ,
+  "margin"            , "^(with )?margins?\\b"                                                                                                                                                                      ,
   "apex"              , "^(apex|apices)\\b"                                                                                                                                                                         ,
   # the acumen's own tip shape is not the leaf apex shape
   "acumen"            , "^(acumen|tip)\\b"                                                                                                                                                                          ,
@@ -1111,10 +1111,60 @@ parse_description <- function(p) {
       printed_page
     )
   bind_rows(mapped |> select(-id), unmapped, dup_partial) |>
-    mutate(block = p$block, rank = p$rank, source_section = "Description")
+    mutate(
+      block = p$block,
+      rank = p$rank,
+      source_section = if (p$block %in% key_species) {
+        "Description in key"
+      } else {
+        "Description"
+      }
+    )
 }
 
 # ---- run ---------------------------------------------------------------------------
+
+manual <- read_csv(
+  file.path(raw_dir, "manual_rows.csv"),
+  col_types = cols(.default = "c"),
+  na = ""
+)
+# Scandent species described in full, but only in the key to Zanthoxylum
+# species: scored like the numbered species. The distribution is printed
+# before the description; the habit sentence, "Climbing (occasionally suberect)
+# shrub, dioecious.", is scored by hand (raw/manual_rows.csv).
+key_species <- c("Zanthoxylum nitidum", "Zanthoxylum scandens")
+key_paras <- flora_key_paras(manual, key_species, from = "Leaves pinnate") |>
+  mutate(
+    text = if_else(
+      section == "Nomenclature",
+      str_extract(text, "\\bIndia, .*(?= Climbing [(])"),
+      text
+    ),
+    section = if_else(section == "Nomenclature", "Unlabelled note", section)
+  )
+stopifnot(!anyNA(key_paras$text))
+paras <- bind_rows(paras, key_paras)
+manual <- manual |>
+  filter(taxon_name %notin% key_species | !is.na(trait)) |>
+  transmute(
+    block = taxon_name,
+    rank = taxon_rank,
+    trait,
+    cq = commonness_qualifier,
+    trait_value,
+    trait_value_clean,
+    value_type,
+    unit,
+    trait_value_raw,
+    entity_measured,
+    notes,
+    pdf_page = as.integer(pdf_page),
+    printed_page = as.integer(printed_page),
+    rank_scored_from,
+    source_section,
+    source_id
+  )
 
 desc_paras <- paras |>
   filter(
@@ -1174,30 +1224,6 @@ later_unmapped <- later |>
     printed_page
   )
 
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c"),
-  na = ""
-) |>
-  transmute(
-    block = taxon_name,
-    rank = taxon_rank,
-    trait,
-    cq = commonness_qualifier,
-    trait_value,
-    trait_value_clean,
-    value_type,
-    unit,
-    trait_value_raw,
-    entity_measured,
-    notes,
-    pdf_page = as.integer(pdf_page),
-    printed_page = as.integer(printed_page),
-    rank_scored_from,
-    source_section,
-    source_id
-  )
-
 # ---- higher ranks, inheritance, assembly -------------------------------------------
 
 described <- desc_paras |> distinct(block) |> pull(block)
@@ -1243,7 +1269,10 @@ rejected <- attr(copied, "rejected")
 copied <- copied |>
   left_join(
     manual |>
-      filter(!str_detect(source_section, "^Key annotation")) |>
+      filter(
+        rank %in% c("family", "genus"),
+        !str_detect(source_section, "^Key annotation")
+      ) |>
       transmute(
         from_block = block,
         trait,
@@ -1359,9 +1388,7 @@ annotations <- tribble(
   "Clausena lansium"     , "species"   , "Cultivated; annotated only in the key with origin and uses (authority printed 'Lous'); no habit stated, nothing to score."                                                 ,
   "Glycosmis parviflora" , "species"   , "Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."                                                                            ,
   "Murraya koenigii"     , "species"   , "Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."                                                                            ,
-  "Murraya exotica"      , "species"   , "Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."                                                                            ,
-  "Zanthoxylum scandens" , "species"   , "Scandent shrub annotated only in the key; habit scored (raw/manual_rows.csv), rest of the annotation unmapped."                                                            ,
-  "Zanthoxylum nitidum"  , "species"   , "Scandent shrub annotated only in the key; habit scored (raw/manual_rows.csv), rest of the annotation unmapped."
+  "Murraya exotica"      , "species"   , "Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."
 )
 flags <- bind_rows(
   taxa |>
@@ -1389,6 +1416,8 @@ flags <- bind_rows(
           "variety" ~ "Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).",
         block ==
           "Melicope glabra" ~ "Reported once from Sabah (Keith 1952); occurrence needs confirmation according to the author. Scored as treated.",
+        block %in%
+          key_species ~ "Scandent shrub described only in the key to Zanthoxylum species (p. 417), in full: scored like the numbered species.",
         TRUE ~ ""
       )
     ),

@@ -61,7 +61,9 @@ dataset:
     traits. A measured range is recorded as minimum and maximum, a single or
     "c." value as a mean and "to X" as a maximum; parenthetical extremes are
     on extreme_range rows. Keys were not used as trait evidence, except
-    the habit of taxa annotated only in a key (raw/manual_rows.csv).
+    the descriptions of Zanthoxylum scandens and Z. nitidum, printed only in
+    the key to species, and the habit of genera annotated only in a key
+    (raw/manual_rows.csv).
   original_file: |
     Rutaceae.pdf (Jones 1995, Tree Flora of Sabah and Sarawak vol. 1,
     pp. 351--419; electronic edition 2007)
@@ -72,10 +74,11 @@ dataset:
     Clausena excavata, Glycosmis cyanocarpa, G. sapindoides, Lunasia amara,
     Micromelum minutum, Murraya paniculata). The three Glycosmis
     chlorosperma varieties are treated inside the key to varieties; their
-    descriptions are scored at variety rank. The scandent genera Toddalia,
-    Luvunga and Paramignya and the scandent Zanthoxylum scandens and
-    Z. nitidum are annotated only in keys: only their habit is scored (genera
-    at genus rank, not copied down), and each annotation is kept as one
+    descriptions are scored at variety rank. The scandent Zanthoxylum scandens and
+    Z. nitidum are described only in the key to species (p. 417) and scored in
+    full like the numbered species. The scandent genera Toddalia, Luvunga and
+    Paramignya are annotated only in keys: only their habit is scored, at
+    genus rank and not copied down, and each annotation is kept as one
     unmapped row. The cultivated species (eight Citrus, Clausena lansium,
     Glycosmis parviflora, Murraya koenigii, M. exotica) are also annotated
     only in keys, with origin and uses but no habit, so nothing is scored.
@@ -971,6 +974,12 @@ substitutions:
   - trait_name: seed_colour
     find: 'white'
     replace: 'white_cream'
+  - trait_name: inflorescence_type
+    find: 'axillary terminal panicles'
+    replace: 'axillary terminal panicle'
+  - trait_name: inflorescence_type
+    find: 'terminal axillary racemes panicles'
+    replace: 'terminal axillary raceme panicle'
 taxonomic_updates:
   - find: Citrus macroptera var. macroptera
     replace: Citrus macroptera
