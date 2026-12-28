@@ -1575,23 +1575,28 @@ soulamea_amara <- taxon(
   )
 )
 
-# Named only in the key to genera: habit scored, the whole annotation is kept
-# unmapped (section_text.csv).
+# Described only in the key to genera: scored like the numbered species; the
+# whole annotation is also kept unmapped (section_text.csv).
 harrisonia_perforata <- taxon(
   "Harrisonia perforata",
   "species",
   region = region,
   P(422),
-  S("Key to genera (annotation)"),
+  S("Description in key"),
   C(
     "Scandent prickly shrub",
     k(
       "plant_growth_form",
       "scandent shrub",
-      "climber shrub",
-      note = "Habit only; species named only in the key to genera."
-    )
-  )
+      "climber shrub"
+    ),
+    k("plant_physical_defence_structures", "prickly", "prickle")
+  ),
+  C(
+    "branches with thorns",
+    k("plant_physical_defence_structures", "thorns", "thorn")
+  ),
+  C("leaf-stalk winged", "petiole | shape | winged")
 )
 
 own <- bind_rows(
@@ -1618,14 +1623,10 @@ own <- bind_rows(
 )
 flags <- distinct(own, block, rank) |>
   mutate(
-    status = if_else(
-      block == "Harrisonia perforata",
-      "key annotation",
-      "accepted"
-    ),
+    status = "accepted",
     flag = if_else(
       block == "Harrisonia perforata",
-      "Named only in the key to genera; habit scored, nothing inherited.",
+      "Described only in the key to genera: scored like the numbered species.",
       NA_character_
     )
   ) |>
