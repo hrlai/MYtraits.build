@@ -710,30 +710,11 @@ manual <- read_csv(
 # like the numbered ones (user, 2026-12-27). The text from the distribution on
 # is not a description.
 key_species <- "Xanthophyllum crassum"
-key_paras <- manual |>
-  filter(taxon_name == key_species) |>
-  separate_wider_regex(
-    trait_value_raw,
-    c(Description = ".*?", " (?=Endemic in Borneo)", Annotation = ".*")
-  ) |>
-  pivot_longer(
-    c(Description, Annotation),
-    names_to = "section",
-    values_to = "text"
-  ) |>
-  transmute(
-    block = taxon_name,
-    rank = taxon_rank,
-    section,
-    text,
-    pdf_page,
-    printed_page,
-    label_len = 0L,
-    # the annotation is on one page
-    line_start = list(1),
-    line_pdf_page = as.list(pdf_page),
-    line_printed_page = as.list(printed_page)
-  )
+key_paras <- flora_key_paras(
+  manual,
+  key_species,
+  until = "Endemic in Borneo"
+)
 manual <- filter(manual, taxon_name != key_species)
 paras <- bind_rows(paras, key_paras)
 

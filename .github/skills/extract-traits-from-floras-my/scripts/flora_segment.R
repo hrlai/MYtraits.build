@@ -250,3 +250,55 @@ flora_chunk_pages <- function(cl, text, par_row) {
   cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
   cl
 }
+
+# Native species described only in a key ("Native species described only in a
+# key" in SKILL.md) are scored like the numbered ones. Their annotations are
+# kept as unmapped rows of raw/manual_rows.csv; this cuts them into paragraphs
+# as flora_segment() returns them, to bind to `paras`. `from` is a regex for
+# the first words of the description (NULL: the text opens with it), `until`
+# one for the first words after it, such as the distribution (NULL: it runs to
+# the end). The name and type before it are Nomenclature, the text after it
+# Annotation. An annotation that does not match stops the script. All of it
+# gets the page of its row: an annotation over a page turn needs its line_*
+# columns set by the caller.
+flora_key_paras <- function(manual, taxa, until = NULL, from = NULL) {
+  rows <- manual[manual$taxon_name %in% taxa & is.na(manual$trait), ]
+  # as in the segmented text
+  text <- str_replace_all(
+    rows$trait_value_raw,
+    c("--" = "\u2013", "(?<=\\d) x (?=\\d)" = " \u00d7 ")
+  )
+  start <- if (is.null(from)) {
+    rep(1L, nrow(rows))
+  } else {
+    str_locate(text, from)[, 1]
+  }
+  rest <- str_sub(text, start)
+  end <- if (is.null(until)) nchar(rest) + 1L else str_locate(rest, until)[, 1]
+  bad <- c(setdiff(taxa, rows$taxon_name), rows$taxon_name[is.na(start + end)])
+  if (length(bad) || anyDuplicated(rows$taxon_name)) {
+    stop("No single key annotation, or no match: ", toString(bad))
+  }
+  tibble(
+    block = rows$taxon_name,
+    rank = rows$taxon_rank,
+    Nomenclature = str_sub(text, 1, start - 1L),
+    Description = str_sub(rest, 1, end - 1L),
+    Annotation = str_sub(rest, end),
+    pdf_page = as.integer(rows$pdf_page),
+    printed_page = as.integer(rows$printed_page)
+  ) |>
+    pivot_longer(
+      c("Nomenclature", "Description", "Annotation"),
+      names_to = "section",
+      values_to = "text"
+    ) |>
+    mutate(
+      text = str_squish(text),
+      label_len = 0L,
+      line_start = list(1),
+      line_pdf_page = as.list(pdf_page),
+      line_printed_page = as.list(printed_page)
+    ) |>
+    filter(text != "")
+}

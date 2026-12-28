@@ -96,6 +96,34 @@ tryCatch(
     cl <- tibble(text = c("Trees", NA, "5 mm long"))
     cl <- flora_chunk_pages(cl, "Trees. Bracts c. 5 mm long and wide.", p[1, ])
     stopifnot(identical(cl$pdf_page, c(1L, 1L, 2L)))
+    # an annotation in a key is cut into paragraphs; the page is its row's
+    key <- tibble(
+      taxon_name = c("Aus bus", "Aus bus", "Aus cus"),
+      taxon_rank = "species",
+      trait = c("plant_growth_form", NA, NA),
+      trait_value_raw = c(
+        "Tree",
+        "A. bus L. (1753) 1. Tree. Leaves 2--3 x 1 cm. In Sabah.",
+        "Shrub. In Sabah."
+      ),
+      pdf_page = "2",
+      printed_page = "12"
+    )
+    k <- flora_key_paras(key, "Aus bus", until = "In Sabah", from = "Tree")
+    stopifnot(
+      identical(k$section, c("Nomenclature", "Description", "Annotation")),
+      k$text[2] == "Tree. Leaves 2\u20133 \u00d7 1 cm.",
+      k$text[3] == "In Sabah.",
+      identical(k$printed_page, rep(12L, 3)),
+      flora_key_paras(key, "Aus cus")$text == "Shrub. In Sabah."
+    )
+    # a missing taxon, or a cut that matches nothing, is an error
+    fails <- \(...) inherits(try(flora_key_paras(...), TRUE), "try-error")
+    stopifnot(
+      fails(key, c("Aus bus", "Aus dus")),
+      fails(key, "Aus bus", until = "In Sarawak"),
+      fails(key[c(2, 2), ], "Aus bus")
+    )
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)

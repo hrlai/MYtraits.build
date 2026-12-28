@@ -838,33 +838,11 @@ key_notes <- c(
   "Premna clavata"
 )
 key_species <- c("Vitex negundo", "Vitex trifolia", key_notes)
-key_paras <- manual |>
-  filter(taxon_name %in% key_notes, is.na(trait)) |>
-  separate_wider_regex(
-    trait_value_raw,
-    c(
-      Description = ".*?",
-      " (?=Indo-China|Endemic|Apparently endemic)",
-      Annotation = ".*"
-    )
-  ) |>
-  pivot_longer(
-    c(Description, Annotation),
-    names_to = "section",
-    values_to = "text"
-  ) |>
-  transmute(
-    block = taxon_name,
-    rank = taxon_rank,
-    section,
-    text,
-    pdf_page,
-    printed_page,
-    # each note is on one page
-    line_start = list(1),
-    line_pdf_page = as.list(pdf_page),
-    line_printed_page = as.list(printed_page)
-  )
+key_paras <- flora_key_paras(
+  manual,
+  key_notes,
+  until = "Indo-China|Endemic|Apparently endemic"
+)
 manual <- filter(manual, taxon_name %notin% key_notes | !is.na(trait))
 paras <- bind_rows(paras, key_paras)
 

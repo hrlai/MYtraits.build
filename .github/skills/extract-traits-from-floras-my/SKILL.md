@@ -36,7 +36,7 @@ for a pattern no row shows, and then drop one that it replaces.
 | `data/Prance_2012` | Chrysobalanaceae, FPM vol. 3 | born-digital PDF, scripted clause parser, 14 species and 5 subspecies | species and subspecies descriptions both scored; differential-only subspecies inherit; `(elsewhere ...)` asides dropped; receptacle tube; cited Ecology observations |
 | `data/Beentje_2023` | Pandanaceae, FPM vol. 10 | born-digital PDF, scripted clause parser, 50 species | first monocot; syncarp is not the fruit; palmoid growth forms; cultivated and not-native taxa scored with notes; hand rows for clauses whose subject is two chunks back |
 | `data/Jaman_2020` | Cyatheaceae, FPM ferns vol. 3 | born-digital PDF, 21 species, hand-scored pieces | tree ferns; fern rules confirmed; pinnae, pinnules and lobes as leaflets by `entity_measured`; multi-level family value copied by hand |
-| `data/Kochummen_2000` | Moraceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Soepadmo_2000, 99 species and 5 single-infra taxa | figs and syncarps are not fruits (colour only); 77 Ficus taxa annotated only in the key not scored; stranglers as hemiepiphytes; genus Ecology pollinator copied down |
+| `data/Kochummen_2000` | Moraceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Soepadmo_2000, 171 species and 5 single-infra taxa | figs and syncarps are not fruits (colour only); 72 Ficus species described only in the key, fed to the parser; stranglers as hemiepiphytes; genus Ecology pollinator copied down |
 | `data/Hou_2000` | Leguminosae-Caesalpinioideae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Ashton_2004, 42 species and 6 infraspecific taxa | compound leaves (leaf vs leaflet sentence, leaflet pairs, bipinnate pinnae); pods; subfamily as the family rank; key-only genera; varieties in a key inherit |
 | `data/Ashton_2004` | Dipterocarpaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Soepadmo_2000, 267 species and 40 subspecies | largest family so far, one run; nut is the fruit, calyx wings unmapped; subspecies in key annotations inherit; descriptions split by figure pages; family Ecology by hand |
 | `data/Nooteboom_2010` | Symplocaceae, FPM vol. 1 | scanned PDF, OCR draft cleaned by script and every page image-checked, scripted clause parser after Prance_2012, 22 species and 18 infraspecific taxa | single-variety species carry the description at variety rank; varieties with no description inherit; calyx lobes as sepals; comma lists of alternatives not scored; a Singapore-only species flagged |
@@ -59,7 +59,7 @@ Coode_2018 one.
 | `assets/myflora_metadata.csv` | one row per MyFlora PDF: family, flora, volume, year, `text_layer` (`born_digital` or `scanned_ocr`), the page counts behind it and the `md5` of the PDF the datasets were built from; the script that built it is not in the repository, so add a missing PDF's row by hand from `flora_pdf_check()` |
 | `assets/flora_references.csv` | one row per entry of the reference lists printed in the local PDFs (only volume chapters have one; family treatments cite inline): `key` (`Surname_Year`), full `citation`, chapter, flora, volume, `pdf_page`; rebuild with `flora_build_references()` in `scripts/flora_references.R` |
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
-| `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups; heading patterns are a parameter (`assets/heading_config_examples.R`) |
+| `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups, text of species described only in a key (`flora_key_paras()`); heading patterns are a parameter (`assets/heading_config_examples.R`) |
 | `scripts/flora_parse.R` | normalisation, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
@@ -168,7 +168,9 @@ and silently returns about 190 of the 684 traits.
   cultivated taxon named in a key. Score `plant_growth_form`, and
   `plant_growth_substrate` and `plant_climbing_mechanism` when stated, with
   the step 4 habit rules (qualified alternatives, stranglers as
-  hemiepiphytes, root-climbers as `adventitious_roots`). Put the rows in
+  hemiepiphytes, root-climbers as `adventitious_roots`). "Creeper" is `climber`,
+  with a note quoting the word and no climbing mechanism unless stated (user,
+  2026-12-28; Kochummen_2000 question 2). Put the rows in
   `raw/manual_rows.csv` at the taxon's printed rank, with
   `rank_scored_from` blank (`flora_make_data()` labels it by
   `taxon_rank`), `source_section` naming the key or remark, its page, and a
@@ -180,12 +182,11 @@ and silently returns about 190 of the 684 traits.
 - **Native species described only in a key: scored in full** (user,
   2026-12-27; short notes too, 2026-12-28). Score everything the text states,
   whether a full description or a short note ("Leaves leathery"). Keep the text
-  in `raw/manual_rows.csv` and pass it to the parser, cut before the
-  distribution (`key_species`, Tawan_2004, Middleton_2004; short notes,
-  Bramley_2011). Add what the parser misses by hand. Family and genus values
-  are copied to it. This does not cover cultivated species or infraspecific
-  taxa ("Infraspecific taxa"). Merged datasets that still score only the habit
-  of such species are listed in #306.
+  in `raw/manual_rows.csv` and pass it to the parser with `flora_key_paras()`,
+  cut before the distribution (`until`; Kochummen_2000, Tawan_2004,
+  Middleton_2004; short notes, Bramley_2011). Add what the parser misses by
+  hand. Family and genus values are copied to it. This does not cover
+  cultivated species or infraspecific taxa ("Infraspecific taxa").
 - **Regional counterparts.** Do not score a value borrowed from another FPM or
   TFSS treatment, even when quoted in the current treatment. That flora will be
   ingested as its own source; retaining the borrowed value would duplicate it.
@@ -622,7 +623,7 @@ had 60 species-level headings, and contained infraspecific headings.
   `taxon_flags.csv`. Native species are scored in full
   (standing rule "Native species described only in a key"). Whole genera have
   only their habit scored, by hand in `raw/manual_rows.csv` (standing rule
-  "Habit is scored for every taxon"; answers Kochummen_2000 question 2):
+  "Habit is scored for every taxon"):
   Annonaceae prints full genus descriptions of its eight climbing genera (about
   68 species) only inside the key to genera (habit scored at genus rank), and a
   species outside the region inside a key to species (not scored; Turner_2014
