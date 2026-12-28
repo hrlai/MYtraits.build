@@ -1,0 +1,32 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Bruguiera,genus,accepted,20,
+Bruguiera cylindrica,species,accepted,39,
+Bruguiera gymnorrhiza,species,accepted,43,
+Bruguiera parviflora,species,accepted,44,
+Bruguiera sexangula,species,accepted,41,
+Carallia,genus,accepted,19,
+Carallia borneensis,species,accepted,48,
+Carallia brachiata,species,accepted,57,
+Carallia coriifolia,species,accepted,49,
+Carallia sp. 1,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Carallia sp. 2,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Carallia sp. 3,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Carallia sp. 4,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Carallia sp. 5,species,unnamed,0,"Unnamed species: description kept as unmapped rows, not scored."
+Ceriops,genus,accepted,13,
+Ceriops decandra,species,accepted,37,
+Ceriops tagal,species,accepted,35,
+Gynotroches,genus,accepted,15,
+Gynotroches axillaris,species,accepted,36,
+Kandelia,genus,accepted,10,
+Kandelia candel,species,accepted,39,
+Pellacalyx,genus,accepted,14,
+Pellacalyx axillaris,species,accepted,37,
+Pellacalyx cristatus,species,accepted,36,
+Pellacalyx lobbii,species,accepted,38,
+Pellacalyx symphiodiscus,species,accepted,37,
+Rhizophora,genus,accepted,16,
+Rhizophora apiculata,species,accepted,49,
+Rhizophora mucronata,species,accepted,50,
+Rhizophora stylosa,species,accepted,52,
+Rhizophoraceae,family,accepted,16,

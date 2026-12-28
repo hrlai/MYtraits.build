@@ -1,0 +1,27 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Bruguiera parviflora,type,K,,Roxburgh,1246,,,,,"Type, p.325",Type of Rhizophora parviflora Roxb.
+Bruguiera parviflora,figure specimen,,,,SAN 75544,,,,,"Figure caption, p.327",Fig. 1.
+Bruguiera sexangula,type,BM,,Loureiro,s.n.,,,,,"Type, p.326",Type of Rhizophora sexangula Lour.
+Carallia borneensis,type,K,,Creagh,s.n.,,British North Borneo,Sabah,Malaysia,"Type, p.329",
+Carallia borneensis,figure specimen,,,,SAN 103017,,,,,"Figure caption, p.331",Fig. 2.
+Carallia brachiata,type,,,Loureiro,s.n.,,Habitat in sylvis Cochinchinae,,,"Type, p.330",The text cites Merrill (1935): the specimen cannot be found in BM.
+Carallia coriifolia,holotype,K,,Haviland,1797,,"Sarawak, Kuching",Sarawak,Malaysia,"Type, p.332",
+Carallia coriifolia,isotype,L,,Haviland,1797,,"Sarawak, Kuching",Sarawak,Malaysia,"Type, p.332",
+Carallia coriifolia,isotype,SAR,,Haviland,1797,,"Sarawak, Kuching",Sarawak,Malaysia,"Type, p.332",
+Ceriops decandra,type,K,,Griffith,s.n.,,Burma,,Myanmar,"Type, p.335",Type of Bruguiera decandra Griff.
+Ceriops tagal,type,,,Perrottet,,,"Philippines, Zamboanga",,Philippines,"Type, p.335",Type of Rhizophora tagal Pers.; no specimen seen by Merrill (1923).
+Ceriops tagal,figure specimen,,,,SAN 84104,,,,,"Figure caption, p.337",Fig. 3.
+Gynotroches axillaris,type,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.339",
+Gynotroches axillaris,figure specimen,,,,SAN 55769,,,,,"Figure caption, p.338",Fig. 4.
+Kandelia candel,figure specimen,,,,S. 30640,,,,,"Figure caption, p.340",Fig. 5A.
+Kandelia candel,figure specimen,,,,SAN 102906,,,,,"Figure caption, p.340",Fig. 5B.
+Pellacalyx axillaris,type,L,,Korthals,s.n.,,Sumatra,,Indonesia,"Type, p.343",
+Pellacalyx axillaris,figure specimen,,,,SAN 75981,,,,,"Figure caption, p.342",Fig. 6.
+Pellacalyx cristatus,type,G,,Beccari,PB 1258,,Sarawak,Sarawak,Malaysia,"Type, p.344",
+Pellacalyx cristatus,type,K,,Beccari,PB 1258,,Sarawak,Sarawak,Malaysia,"Type, p.344",
+Pellacalyx lobbii,type,K,,Lobb,s.n.,,Brunei,,Brunei,"Type, p.344",
+Pellacalyx symphiodiscus,type,K,,Haviland,2206,,Sarawak,Sarawak,Malaysia,"Type, p.345",
+Rhizophora apiculata,figure specimen,,,,SAN 75507,,,,,"Figure caption, p.346",Fig. 7A.
+Rhizophora apiculata,figure specimen,,,,SAN 81950,,,,,"Figure caption, p.346",Fig. 7B.
+Rhizophora mucronata,type,P,,Commerson,s.n.,,isle de France (Mauritius),,Mauritius,"Type, p.348",
+Rhizophora stylosa,type,K,,Griffith,s.n.,,"Malacca, Pulo Bissar",,Malaysia,"Type, p.348",

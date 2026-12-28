@@ -1,0 +1,88 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,31,Rhizophoraceae,"15 genera with c. 145 species, pantropical",321
+sapwood,colour,18,Bruguiera cylindrica,Sapwood yellowish brown,324
+inner bark,colour,15,Bruguiera cylindrica,inner bark pink,324
+leaf lateral veins,count,15,Bruguiera cylindrica,lateral veins c. 7 pairs,324
+leaf lateral veins,description,15,Bruguiera cylindrica,distinct to obscure on both sides,324
+petals,description,12,Bruguiera,falling off early,323
+stamens,description,11,Bruguiera,stamens twice the number of petals and paired,323
+hypocotyl,description,10,Bruguiera,hypocotyl rounded or obscurely ribbed,323
+hypocotyl,size,10,Bruguiera cylindrica,to 15 cm long,324
+lobes,description,10,Bruguiera,lobes lanceolate-linear,323
+bark,description,8,Rhizophoraceae,"Bark invaginating finely and regularly into the wood in the inland genera (Carallia, Gynotroches, Pellacalyx)",321
+calyx,size,8,Bruguiera cylindrica,3--4 mm long,324
+flowers,description,8,Bruguiera,articulate at the base with the stalk,323
+calyx,description,7,Bruguiera,calyx thick,323
+calyx lobes,description,7,Carallia,deltoid,328
+disc,description,7,Rhizophoraceae,disc usually present,321
+filament,description,6,Pellacalyx,unequal,343
+habit,description,6,Rhizophoraceae,"the mangrove species often with characteristic root formations (branching stilt-roots in Rhizophora, knee pneumatophore-roots in Bruguiera)",321
+inflorescences,description,6,Ceriops,shortly stalked or subsessile,334
+stigma,count,6,Bruguiera,stigma obscurely 2--4-lobed,323
+stigma,description,6,Rhizophoraceae,stigma capitate or lobed,321
+anthers,description,5,Rhizophoraceae,splitting lengthwise or (in Rhizophora) opening by a ventral valve,321
+calyx,indumentum,5,Pellacalyx,tube hairy inside at the lower part,343
+leaf stipules,description,5,Rhizophoraceae,with colleters on the inner side,321
+lobes,count,5,Pellacalyx,lobes (3--)4--5(--6),343
+ovary,count,5,Rhizophoraceae,2--12-celled (cells often incompletely or not separated at floral maturity and then apparently 1-celled),321
+style,description,5,Rhizophoraceae,style simple,321
+calyx,count,4,Ceriops,Flowers with calyx deeply 5--6-lobed,334
+calyx lobes,indumentum,4,Carallia borneensis,shortly white-hairy on inner side,329
+fruits,size,4,Bruguiera cylindrica,Fruits with calyx-tube 1--1.2 cm long,324
+leaf intercostal veins,venation,4,Carallia borneensis,intercostal veins indistinct to slightly distinct on both sides,329
+lobes,indumentum,4,Bruguiera cylindrica,outer margin fringed with white hairs,324
+peduncle,description,4,Carallia coriifolia,peduncle nil or inconspicuous,332
+petals,indumentum,4,Pellacalyx,densely short-hairy outside,343
+seeds,description,4,Rhizophoraceae,pendulous,321
+stamens,fusion,4,Rhizophoraceae,stamens free or (in Pellacalyx) inserted on the calyx-tube,321
+fruits,description,3,Carallia,Fruits small,328
+inner bark,description,3,Carallia,inner bark invaginating finely and regularly into the wood,328
+leaf apex,description,3,Rhizophora apiculata,with a short mucro,347
+leaf intercostal veins,description,3,Carallia brachiata,indistinct on both sides,330
+leaves,colour,3,Bruguiera,finely black-dotted on the lower side,323
+leaves,glands,3,Carallia borneensis,without conspicuous dark gland-dots on the blade,329
+lobes,size,3,Bruguiera cylindrica,each with 1--3 bristles to 1.5 mm long,324
+petals,count,3,Rhizophoraceae,2-fid to fimbriate or fringed with apiculate appendages or lacerate or lobed (rarely entire),321
+calyx lobes,count,2,Rhizophoraceae,calyx-lobes 4--16,321
+disc,texture,2,Rhizophoraceae,fleshy,321
+fruits,count,2,Bruguiera,usually 1-celled,323
+inflorescences,count,2,Ceriops,(2--)4–many-flowered,334
+leaf margin,description,2,Ceriops decandra,margin slightly recurved when dry,335
+leaves,indumentum,2,Pellacalyx,sparsely to densely pubescent with stellate or simple hairs (rarely a mixture of the two),341
+ovary,description,2,Gynotroches,slightly ridged,336
+ovule,count,2,Rhizophoraceae,ovules 2–many per cell,321
+seeds,count,2,Rhizophoraceae,Seeds 1–many per fruit,321
+anthers,count,1,Rhizophoraceae,anthers 4-celled or (in Kandelia) many-celled,321
+buttresses,size,1,Pellacalyx axillaris,buttresses if present to 60 cm high,343
+calyx,persistence,1,Rhizophoraceae,calyx persistent,321
+calyx,texture,1,Rhizophora,calyx leathery,347
+calyx lobes,arrangement,1,Rhizophoraceae,valvate,321
+disc,count,1,Gynotroches axillaris,8--10-lobed,339
+embryo,description,1,Rhizophoraceae,embryo with laminar cotyledons,321
+filament,count,1,Pellacalyx,in 1 or (rarely) 2 series,343
+filament,fusion,1,Pellacalyx,filaments connate at the base or free,343
+fruits,fusion,1,Bruguiera,Fruits included in and adnate to the calyx-tube,323
+fruits,persistence,1,Gynotroches axillaris,persistent calyx-lobes erect or reflexed,339
+germination,description,1,Rhizophoraceae,germination epigeal or in the mangrove species viviparous (while the seed still enclosed in the fruit and the fruit still attached to the tree),321
+habit,size,1,Rhizophora mucronata,210 cm diameter,348
+inner bark,texture,1,Gynotroches axillaris,fibrous,339
+leaf lower surface,colour,1,Rhizophora,lower side usually black-dotted,347
+leaf lower surface,indumentum,1,Pellacalyx cristatus,lower side densely or sparsely covered with simple hairs mixed with a few stellate scales,344
+leaf margin,arrangement,1,Gynotroches,margins overlapping,336
+leaf midrib,description,1,Gynotroches axillaris,midrib flat on upper side,339
+leaf stipules,arrangement,1,Pellacalyx,stipules with margins not overlapping,343
+leaf stipules,persistence,1,Rhizophoraceae,caducous,321
+leaves,description,1,Kandelia,Leaves with linear stipules,339
+leaves,venation,1,Rhizophoraceae,pinnately veined,321
+lenticels,description,1,Bruguiera gymnorrhiza,lenticels conspicuous only when young,325
+ovule,description,1,Rhizophoraceae,pendulous,321
+pedicel,description,1,Gynotroches,stalks jointed,336
+petals,arrangement,1,Pellacalyx,inserted on the margin of the calyx-tube,343
+petals,texture,1,Rhizophoraceae,fleshy,321
+sapwood,description,1,Carallia,Sapwood with conspicuous radiating lines,328
+stamens,arrangement,1,Pellacalyx,inserted on the margin of the calyx-tube,343
+stamens,count,1,Rhizophoraceae,1--3 times the number of petals or (in Kandelia) many,321
+stipules,description,1,Carallia,Stipules lanceolate,328
+style,indumentum,1,Pellacalyx,style columnar and usually hairy,343
+style,size,1,Rhizophora,style obscure or to 6 cm long,347
+twigs,description,1,Rhizophoraceae,Twigs solid or (in Gynotroches and Pellacalyx) hollow,321

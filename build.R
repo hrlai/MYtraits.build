@@ -17,6 +17,10 @@ Adema_1996_config <- dataset_configure("data/Adema_1996/metadata.yml", definitio
 Adema_1996_raw <- dataset_process("data/Adema_1996/data.csv", Adema_1996_config, schema, resource_metadata, unit_conversions)
 Adema_1996 <- dataset_update_taxonomy(Adema_1996_raw, taxon_list)
 
+Andrews_2002_config <- dataset_configure("data/Andrews_2002/metadata.yml", definitions)
+Andrews_2002_raw <- dataset_process("data/Andrews_2002/data.csv", Andrews_2002_config, schema, resource_metadata, unit_conversions)
+Andrews_2002 <- dataset_update_taxonomy(Andrews_2002_raw, taxon_list)
+
 Ashton_2004_config <- dataset_configure("data/Ashton_2004/metadata.yml", definitions)
 Ashton_2004_raw <- dataset_process("data/Ashton_2004/data.csv", Ashton_2004_config, schema, resource_metadata, unit_conversions)
 Ashton_2004 <- dataset_update_taxonomy(Ashton_2004_raw, taxon_list)
@@ -92,6 +96,10 @@ Cheek_2012 <- dataset_update_taxonomy(Cheek_2012_raw, taxon_list)
 Chung_1995_config <- dataset_configure("data/Chung_1995/metadata.yml", definitions)
 Chung_1995_raw <- dataset_process("data/Chung_1995/data.csv", Chung_1995_config, schema, resource_metadata, unit_conversions)
 Chung_1995 <- dataset_update_taxonomy(Chung_1995_raw, taxon_list)
+
+Chung_2002_config <- dataset_configure("data/Chung_2002/metadata.yml", definitions)
+Chung_2002_raw <- dataset_process("data/Chung_2002/data.csv", Chung_2002_config, schema, resource_metadata, unit_conversions)
+Chung_2002 <- dataset_update_taxonomy(Chung_2002_raw, taxon_list)
 
 Coode_2018_config <- dataset_configure("data/Coode_2018/metadata.yml", definitions)
 Coode_2018_raw <- dataset_process("data/Coode_2018/data.csv", Coode_2018_config, schema, resource_metadata, unit_conversions)
@@ -188,6 +196,10 @@ Lim_2010 <- dataset_update_taxonomy(Lim_2010_raw, taxon_list)
 Mabberley_2007_config <- dataset_configure("data/Mabberley_2007/metadata.yml", definitions)
 Mabberley_2007_raw <- dataset_process("data/Mabberley_2007/data.csv", Mabberley_2007_config, schema, resource_metadata, unit_conversions)
 Mabberley_2007 <- dataset_update_taxonomy(Mabberley_2007_raw, taxon_list)
+
+Madani_1995_config <- dataset_configure("data/Madani_1995/metadata.yml", definitions)
+Madani_1995_raw <- dataset_process("data/Madani_1995/data.csv", Madani_1995_config, schema, resource_metadata, unit_conversions)
+Madani_1995 <- dataset_update_taxonomy(Madani_1995_raw, taxon_list)
 
 Middleton_2004_config <- dataset_configure("data/Middleton_2004/metadata.yml", definitions)
 Middleton_2004_raw <- dataset_process("data/Middleton_2004/data.csv", Middleton_2004_config, schema, resource_metadata, unit_conversions)
@@ -320,6 +332,7 @@ Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
 
 MYtraits_raw <- traits.use::bind_databases(
   Adema_1996,
+  Andrews_2002,
   Ashton_2004,
   Ashton_2011,
   Baltzer_2009,
@@ -339,6 +352,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Chai_2002,
   Cheek_2012,
   Chung_1995,
+  Chung_2002,
   Coode_2018,
   DeKok_2023,
   DeWilde_2000,
@@ -363,6 +377,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kulip_1995,
   Lim_2010,
   Mabberley_2007,
+  Madani_1995,
   Middleton_2004,
   Ng_2002,
   Nooteboom_2010,
