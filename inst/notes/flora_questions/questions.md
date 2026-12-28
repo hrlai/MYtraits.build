@@ -5,7 +5,7 @@
 
 <img src="../../figures/logo.png" alt="MYtraits logo" width="120" />
 
-*Updated 2026-12-22.*
+*Updated 2026-12-28.*
 
 **Thank you for helping the MYtraits project.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Your answers decide how we score these cases, in the floras done so far and in every flora we add later.
 
@@ -38,6 +38,22 @@ How to read the botany and the printed text: what a term means, whether a struct
 - *Qualifier*: a word that limits a statement, such as "usually", "mostly", "sometimes" or "except in ...". An *unqualified* statement has none.
 - *Provisional*: how we score the case for now, until you answer.
 - *OCR*: text read by software from scanned page images; it can drop or misread characters.
+
+### `compound_fruit_size`
+
+**For compound fruiting structures (fig, syncarp, Pandanus head, cone-like infructescence, conifer seed cone), should the size and colour of the whole structure be recorded as 'the fruit', or only the individual fruitlets?**
+
+Floras: Beentje_2023, Kochummen_2000, Lim_2010, NorEzzawanis_2010_2 (Araucariaceae, Casuarinaceae, Moraceae, Pandanaceae). Rows affected: 967.
+
+<details>
+<summary>The 4 questions this item covers</summary>
+
+- **Beentje_2023 q1** (Pandanaceae): Syncarp versus fruit. Benstonea and Pandanus fruits are drupes (or phalanges of fused drupes) packed into a syncarp (compound fruiting head); Freycinetia berries likewise. Following the Casuarinaceae cone rule (Pungga_1996), syncarp size, shape and drupe number are unmapped (57 rows, 46 taxa) and the drupe or berry is scored as the fruit (fruit_length, fruit_width). Ripe syncarp colour (e.g. B. affinis "maturing red-orange to brick red", 11 rows) is scored as fruit_colour with entity_measured = syncarp, because the syncarp surface is the exposed drupe tops. Confirm, or decide on an infructescence trait for syncarp size.
+- **Kochummen_2000 q1** (Moraceae): Figs and syncarps. The Ficus fig (syconium, an urn-shaped receptacle enclosing the flowers and achenes) and the Artocarpus, Parartocarpus and Prainea syncarp (multiple fruit) are compound fruiting structures. As for the Pandanaceae syncarp (Beentje_2023 questions 1--2), their ripe colour ("Syconia ... ripening yellow to pink and red") is scored as fruit_colour with entity_measured syconium or syncarp (94 rows), and their sizes ("depressed globose, 1--1.5 cm across", "Syncarps subglobose, up to 11 x 8 cm") stay unmapped (143 syconium and 43 syncarp size rows, 'candidate fruit_length / fruit_width'). The fruits scored are the achenes (fruit_length with entity_measured achene) and drupes. traits.yml has fruit_type levels syconium and syncarp, which suggests AusTraits treats these structures as fruits. Fig size matters for frugivores. Should fig and syncarp sizes be scored as fruit_length / fruit_width with entity_measured syconium / syncarp?
+- **Lim_2010 q3** (Araucariaceae): Seed cones are mapped to fruit traits (fruit_type strobilus, fruit_length, fruit_width, fruit_colour); pollen cones and sporophylls are unmapped. Confirm conifer cones should use the fruit traits.
+- **NorEzzawanis_2010_2 q12** (Casuarinaceae): Infructescence ("cone-like", globose or ovoid-cylindric, to 2 cm long, 1.5 cm diameter) is a multiple structure, not a fruit, so its size is unmapped; only inflorescence_peduncle_length (2--20 mm) is scored, with entity "infructescences". Lim_2010 put conifer seed cones under fruit traits. Decide: map infructescence size to fruit_length and fruit_width with an entity label, or keep unmapped (candidate infructescence traits).
+
+</details>
 
 ### `copy_down_family_statements`
 
@@ -84,22 +100,6 @@ Floras: Beentje_2023, Jones_1995, Turner_2014 (Annonaceae, Pandanaceae, Rutaceae
 - **Beentje_2023 q2** (Pandanaceae): Phalanges. In P. dubius, P. kaida, P. odorifer and P. tectorius the drupes are fused into phalanges (multi-carpellate units that fall as one). Phalange sizes are scored as fruit_length and fruit_width with entity_measured = phalange (17 rows; P. odorifer and P. tectorius by hand in raw/manual_rows.csv because the size is two clauses after the word). AusTraits (ABRS_2023) scores Pandanus polydrupes the same way. P. klossii "drupes ... 60--100 x 20--39 mm" are connate in phalanges but printed as drupes and scored without entity_measured. Confirm.
 - **Jones_1995 q8** (Rutaceae): In Melicope, Lunasia, Tetractomia and Zanthoxylum the fruit is a group of follicles; the follicle size ("follicles 3--5 mm long", "3--6 mm in diameter") is scored as fruit_length / fruit_width with entity_measured follicle. Confirm, or keep follicle sizes unmapped.
 - **Turner_2014 q1** (Annonaceae): Monocarp as the fruit. The Annonaceae fruit is apocarpous: each carpel becomes a free monocarp, often stalked ("Monocarps to 6, ellipsoidal to globose, to 6 cm long, to 4 cm diameter ...; stipes 3--10 mm long"). Monocarp size, ripe colour, indumentum, wall thickness and seeds per monocarp are scored as fruit_length / fruit_width / fruit_colour / fruit_surface_hairs / fruit_wall_thickness / seeds_per_fruit with entity_measured = monocarp (about 640 rows), as the fruitlet of a syncarp is scored elsewhere (Beentje_2023). The number of monocarps per fruit and the monocarp stipe length stay unmapped (candidate traits). Confirm the monocarp as the measured fruit.
-
-</details>
-
-### `compound_fruit_size`
-
-**For compound fruiting structures (fig, syncarp, Pandanus head, cone-like infructescence, conifer seed cone), should the size and colour of the whole structure be recorded as 'the fruit', or only the individual fruitlets?**
-
-Floras: Beentje_2023, Kochummen_2000, Lim_2010, NorEzzawanis_2010_2 (Araucariaceae, Casuarinaceae, Moraceae, Pandanaceae). Rows affected: 607.
-
-<details>
-<summary>The 4 questions this item covers</summary>
-
-- **Beentje_2023 q1** (Pandanaceae): Syncarp versus fruit. Benstonea and Pandanus fruits are drupes (or phalanges of fused drupes) packed into a syncarp (compound fruiting head); Freycinetia berries likewise. Following the Casuarinaceae cone rule (Pungga_1996), syncarp size, shape and drupe number are unmapped (57 rows, 46 taxa) and the drupe or berry is scored as the fruit (fruit_length, fruit_width). Ripe syncarp colour (e.g. B. affinis "maturing red-orange to brick red", 11 rows) is scored as fruit_colour with entity_measured = syncarp, because the syncarp surface is the exposed drupe tops. Confirm, or decide on an infructescence trait for syncarp size.
-- **Kochummen_2000 q1** (Moraceae): Figs and syncarps. The Ficus fig (syconium, an urn-shaped receptacle enclosing the flowers and achenes) and the Artocarpus, Parartocarpus and Prainea syncarp (multiple fruit) are compound fruiting structures. As for the Pandanaceae syncarp (Beentje_2023 questions 1--2), their ripe colour ("Syconia ... ripening yellow to pink and red") is scored as fruit_colour with entity_measured syconium or syncarp (59 rows), and their sizes ("depressed globose, 1--1.5 cm across", "Syncarps subglobose, up to 11 x 8 cm") stay unmapped (71 syconium and 43 syncarp size rows, 'candidate fruit_length / fruit_width'). The fruits scored are the achenes (fruit_length with entity_measured achene) and drupes. traits.yml has fruit_type levels syconium and syncarp, which suggests AusTraits treats these structures as fruits. Fig size matters for frugivores. Should fig and syncarp sizes be scored as fruit_length / fruit_width with entity_measured syconium / syncarp?
-- **Lim_2010 q3** (Araucariaceae): Seed cones are mapped to fruit traits (fruit_type strobilus, fruit_length, fruit_width, fruit_colour); pollen cones and sporophylls are unmapped. Confirm conifer cones should use the fruit traits.
-- **NorEzzawanis_2010_2 q12** (Casuarinaceae): Infructescence ("cone-like", globose or ovoid-cylindric, to 2 cm long, 1.5 cm diameter) is a multiple structure, not a fruit, so its size is unmapped; only inflorescence_peduncle_length (2--20 mm) is scored, with entity "infructescences". Lim_2010 put conifer seed cones under fruit traits. Decide: map infructescence size to fruit_length and fruit_width with an entity label, or keep unmapped (candidate infructescence traits).
 
 </details>
 
@@ -330,6 +330,21 @@ Floras: Adema_1996, Cheek_2012, DeWilde_2018, Hou_2000, Pungga_1996 (Casuarinace
 
 </details>
 
+### `habitat_substrate`
+
+**Are these habitat readings right: strangler as hemiepiphyte, submerged aquatic herb as rooted aquatic, marsh plant as semiaquatic, rock crevices as lithophyte, limestone as calcicole?**
+
+Floras: Jutta_2012, Kiew_2015, Kochummen_2000 (Cycadaceae, Moraceae, Nymphaeaceae). Rows affected: 41.
+
+<details>
+<summary>The 3 questions this item covers</summary>
+
+- **Jutta_2012 q18** (Cycadaceae): Habitat traits. Ecology text is scored plant_growth_substrate = lithophyte for C. cantafolia ("usually roots directly in crevices and cracks in the bare granite rock"; usually) and C. clivicola subsp. clivicola ("growing directly on rock or wedged into crevices"), and plant_tolerance_calcicole = calcicole for the latter ("Restricted to ... limestone outcrops"). Unmapped: C. edentata "Restricted to coastal areas ... sandy beaches or on bare granite rock" (candidate plant_tolerance_salt or lithophyte) and C. macrocarpa soils and rock. Confirm the scored mappings and decide the others.
+- **Kiew_2015 q4** (Nymphaeaceae): Growth habit of aquatics. "Submerged aquatic herb" (B. longifolia, B. motleyi) is scored as stem_growth_habit "submerged rhizomatous" and plant_growth_substrate aquatic_rooted; "marsh plant" (B. rotundifolia and family "rarely marsh plants") is scored semiaquatic. Rhizome statements are scored stem_growth_habit rhizomatous rather than clonal_spread_mechanism rhizome or storage_organ rhizome_fleshy (Barclaya "rhizome fleshy, creeping"). Confirm these mappings.
+- **Kochummen_2000 q4** (Moraceae): Stranglers and epiphytes. "strangler" (Ficus, e.g. "Dioecious tree, up to 15 m tall, or strangler") is scored as plant_growth_substrate = hemiepiphyte and "epiphyte" as epiphyte (41 rows), next to the growth form. "with ... free hanging aerial roots" is scored as root_system_type = aerial_roots and "without free hanging aerial roots" as aerial_roots_absent (22 rows). Confirm these mappings (new seed rows, provisional).
+
+</details>
+
 ### `leaf_hairs`
 
 **Is a leaf 'hairy' when hairs are only on one surface, on veins or axes, in stomatal crypts, or only on young leaves, and how should 'glabrescent' be treated?**
@@ -375,21 +390,6 @@ Floras: Prance_1995, Prance_2012 (Chrysobalanaceae). Rows affected: 11.
 
 </details>
 
-### `habitat_substrate`
-
-**Are these habitat readings right: strangler as hemiepiphyte, submerged aquatic herb as rooted aquatic, marsh plant as semiaquatic, rock crevices as lithophyte, limestone as calcicole?**
-
-Floras: Jutta_2012, Kiew_2015, Kochummen_2000 (Cycadaceae, Moraceae, Nymphaeaceae). Rows affected: 8.
-
-<details>
-<summary>The 3 questions this item covers</summary>
-
-- **Jutta_2012 q18** (Cycadaceae): Habitat traits. Ecology text is scored plant_growth_substrate = lithophyte for C. cantafolia ("usually roots directly in crevices and cracks in the bare granite rock"; usually) and C. clivicola subsp. clivicola ("growing directly on rock or wedged into crevices"), and plant_tolerance_calcicole = calcicole for the latter ("Restricted to ... limestone outcrops"). Unmapped: C. edentata "Restricted to coastal areas ... sandy beaches or on bare granite rock" (candidate plant_tolerance_salt or lithophyte) and C. macrocarpa soils and rock. Confirm the scored mappings and decide the others.
-- **Kiew_2015 q4** (Nymphaeaceae): Growth habit of aquatics. "Submerged aquatic herb" (B. longifolia, B. motleyi) is scored as stem_growth_habit "submerged rhizomatous" and plant_growth_substrate aquatic_rooted; "marsh plant" (B. rotundifolia and family "rarely marsh plants") is scored semiaquatic. Rhizome statements are scored stem_growth_habit rhizomatous rather than clonal_spread_mechanism rhizome or storage_organ rhizome_fleshy (Barclaya "rhizome fleshy, creeping"). Confirm these mappings.
-- **Kochummen_2000 q4** (Moraceae): Stranglers and epiphytes. "strangler" (Ficus, e.g. "Dioecious tree, up to 15 m tall, or strangler") is scored as plant_growth_substrate = hemiepiphyte and "epiphyte" as epiphyte (8 rows), next to the growth form. "with ... free hanging aerial roots" is scored as root_system_type = aerial_roots and "without free hanging aerial roots" as aerial_roots_absent (8 rows). Confirm these mappings (new seed rows, provisional).
-
-</details>
-
 ### `implied_character`
 
 **Should a character clearly implied but not printed be recorded, e.g. holoparasitic for a root parasite without chlorophyll, or unisexual flowers where separate male and female flowers are described?**
@@ -401,6 +401,19 @@ Floras: Kiew_2010, Pungga_1996 (Balanophoraceae, Casuarinaceae). Rows affected: 
 
 - **Kiew_2010 q1** (Balanophoraceae): Holoparasitism is not stated. The family description says "Herbaceous, fleshy root parasites without roots, stems or chlorophyll" (p. 67). This is scored parasitic = root_parasitic and plant_photosynthetic_organ = non-photosynthetic_plant, on the family row and copied to all 7 taxa; holoparasitic is not scored because the word is not printed (skill: score parasitism only as stated). Should a root parasite stated to lack chlorophyll also score parasitic = holoparasitic (8 rows)?
 - **Pungga_1996 q5** (Casuarinaceae): Sex: the family "Dioecious or less commonly monoecious" is scored dioecious (usually) and monoecious (less often). Casuarina and Gymnostoma genera give "dioecious or monoecious" (two levels, not copied), so G. nobile and G. sumatranum have no sex_type; C. equisetifolia is monoecious and C. terminale gets dioecious from the Ceuthostoma genus. Neither the AusTraits flora datasets nor this treatment gives the sex of G. nobile or G. sumatranum; a source for Borneo material is needed. flower_structural_sex_type (unisexual) is implied by the separate male and female flowers but never stated, so it is not scored. Confirm the "less often" label, and decide whether unisexual should be scored at family rank.
+
+</details>
+
+### `leaf_index`
+
+**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
+
+Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
 
 </details>
 
@@ -465,20 +478,6 @@ Floras: Berhaman_1995, Jutta_2012, Kiew_2010, Kiew_2015 (Balanophoraceae, Bignon
 - **Jutta_2012 q11** (Cycadaceae): Pollinators. Genus Ecology "Pollination is by weevils (Family Curculionidae)" (p. 150) is unhedged and is scored pollination_vector_possible = beetle, copied to 4 taxa (rule pending Kiew_2015 questions 17--18). It is a genus-wide statement, not an observation in Peninsular Malaysia. Confirm vector_possible versus vector_known, and whether to copy a genus-wide pollinator to species.
 - **Kiew_2010 q8** (Balanophoraceae): Pollination stated with reasons, not observation. "The flowers are insect pollinated – the scale leaves and inflorescences are coloured, the male flowers produce conspicuous sticky white pollen, and the female inflorescences produce glistening droplets of nectar" (Balanophora genus Ecology, pp. 68--69) is scored pollination_syndrome = insect and copied to the 6 Balanophora species; pollination_vector_known is not scored because the same paragraph says whether the observed insects "are pollinators is not known". Confirm syndrome rather than known vector.
 - **Kiew_2015 q17** (Nymphaeaceae): Hedged statements are not scored (default; the skill asks before scoring any): Barclaya rotundifolia fly pollination ("suggested ... a possible pollinator", Williamson & Schneider 1994); B. motleyi beetle pollination ("suggesting", and inferred from flower structure); N. nouchali bee pollination ("suggesting"); N. pubescens beetles ("possibly beetles"); B. motleyi seasonal flowering ("suggesting"); B. rotundifolia peak flowering February--April and August ("appears"); Barclaya fruit dispersal by water and seeds on fur or feathers ("may be"). The pollinator statements could go to pollination_vector_possible, which exists for uncertain vectors. Score them there, or leave them unscored?
-
-</details>
-
-### `climber_terms`
-
-**Does 'creeper' in a Ficus annotation mean a climber, and do hooked flower stalks (Artabotrys) count as a climbing mechanism?**
-
-Floras: Kochummen_2000, Turner_2014 (Annonaceae, Moraceae). Rows affected: not counted.
-
-<details>
-<summary>The 2 questions this item covers</summary>
-
-- **Kochummen_2000 q2** (Moraceae): 'Creeper' in key annotations. The habit of taxa annotated only in keys is now scored (user, 2026-11-04). Five Ficus annotations open with 'creeper': F. disticha ('Dioecious creeper', p. 244), F. punctata ('Dioecious woody creeper', p. 244), F. ruginervia ('Dioecious creeper, with flat stem', p. 248), F. subsidens ('Dioecious creeper with long internodes', p. 235) and F. tulipifera ('Dioecious creeper', p. 235). Corner's Ficus creepers climb trunks by adventitious roots, but the text does not say they climb, and plant_growth_form has no creeper level, so no habit is scored for them (the annotation is kept unmapped). Should 'creeper' be scored as climber (and adventitious_roots)?
-- **Turner_2014 q3** (Annonaceae): Climbing genera in the key. The eight climbing genera (Uvaria, Artabotrys, Desmos, Sphaerocoryne, Friesodielsia, Fissistigma, Pyramidanthe, Mitrella; about 68 species in Sabah and Sarawak) have a full genus description printed only as an annotation in the key to genera (pp. 7--10), with no species treatment. Under the standing rule (user, 2026-11-04) their habit is now scored at genus rank (plant_growth_form climber_woody; Desmos and Sphaerocoryne "or scandent shrubs" -\> climber_woody shrub); other clauses stay unmapped. Artabotrys "thick woody peduncles that form reflexed ... hooks that assist with climbing" (p. 8) is scored plant_climbing_mechanism hooks, although the traits.yml level describes hooks as stem outgrowths and these are inflorescence axes. Confirm the hooks mapping. Pseuduvaria bruneiensis (key annotation, p. 171) has nomenclature only and is known only from Brunei; it is listed but not scored.
 
 </details>
 
@@ -658,7 +657,7 @@ Floras: Ashton_2004, Cheek_2012, Coode_2018, DeWilde_2018, Kochummen_2000, Turne
 - **Cheek_2012 q5**: Source issues. (a) N. gracillima tepals "3.5--4 x 2;" (p. 263) has no unit; mm was added in raw/source_fixes.csv and scored as sepal length 3.5--4 mm. (b) N. gracilis "Fruits: valves 42--27(--35) mm long" (p. 260) has a minimum larger than the maximum and is not scored. Confirm (a), and supply the intended N. gracilis range for (b) if known (e.g. from Flora Malesiana).
 - **Coode_2018 q5** (Elaeocarpaceae): Source fix in raw/build_trait_data.R. E. fraseri lamina "14--18.5 x (7--)9--12" has no unit; read as cm, as in every other lamina.
 - **DeWilde_2018 q2** (Myristicaceae): Source typo. Myristica wyatt-smithii (printed 255) reads 'Tree 9--23 cm tall'; repaired to '9--23 m' in raw/source_fixes.csv (a tree, and the bole is described). This changes the plant_height value. Confirm the repair.
-- **Kochummen_2000 q7** (Moraceae): Source repairs that change a value (raw/source_fixes.csv). Ficus pseudotarennifolia lamina "9.5--2.5 x 1--3.5 cm" (p. 297) is read as 2.5--9.5 cm; Artocarpus elasticus "anthers oblong, c. 0.4 m long" (p. 196) is read as 0.4 mm. A Figure 2 caption fragment printed inside the Artocarpus genus description (p. 187) was removed. Confirm the two value changes.
+- **Kochummen_2000 q7** (Moraceae): Source repairs that change a value (raw/source_fixes.csv). Ficus pseudotarennifolia lamina "9.5--2.5 x 1--3.5 cm" (p. 297) is read as 2.5--9.5 cm; Artocarpus elasticus "anthers oblong, c. 0.4 m long" (p. 196) is read as 0.4 mm. A Figure 2 caption fragment printed inside the Artocarpus genus description (p. 187) was removed. Confirm the two value changes. The Ficus disticha description has lost words in the electronic text (p. 244): "Dioecious creeper. Two minutely notched" is read as "Leaves minutely notched", and the leaf shape, size, base and margin are missing. Does the printed book give them?
 - **Turner_2014 q5** (Annonaceae): Source repairs that change values (raw/source_fixes.csv). Meiogyne virgata seeds "c. 15 cm long, c. 10 mm wide" in a monocarp "c. 5 cm long" (p. 83) read as 15 mm; Monoon paradoxum monocarp "c. 30 cm long, c. 18 mm diameter" (p. 117) read as 30 mm; Xylopia kuchingensis seeds "c. 10 cm long" in a monocarp "c. 4 cm long" (p. 196) read as 10 mm. Confirm the three repairs.
 
 </details>
@@ -762,7 +761,7 @@ Floras: Ashton_2004, Jones_1995, Kiew_2015, Kochummen_2000, Prance_1995, Soepadm
 - **Jones_1995 q7** (Rutaceae): The family Ecology paragraph (p. 352) names dispersal agents by genus ("birds (Melicope, Zanthoxylum), wind (Tetractomia), water (Merope), and fruit- and seed-eating animals (Citrus, Clausena, Glycosmis, Micromelum, Severinia, and most other Aurantioideae)"). These are scored as genus rows and copied to every described species of the named genera (Merope and Zanthoxylum from their own Ecology paragraphs). The "most other Aurantioideae" part is not scored. Confirm.
 - **Kiew_2015 q5** (Nymphaeaceae): plant_growth_substrate is not scored for the two Nymphaea species: their descriptions are silent, and the family Ecology "Confined to freshwater ... rooted in mud" (p. 207) cannot be copied down because B. rotundifolia is semiaquatic. Should Nymphaea nouchali and N. pubescens receive aquatic_rooted from the family Ecology statement?
 - **Kiew_2015 q26** (Nymphaeaceae): Family-rank values from general statements: "Waterlilies are insect pollinated either by bees ... or beetles" (family Ecology) is scored as family pollination_syndrome "bee beetle", and the family numeric ranges (stamens 14 to many, carpels 3--40) include genera not in the region. Keep these family-rank rows?
-- **Kochummen_2000 q5** (Moraceae): Fig-wasp pollination. The Ficus genus Ecology statement "Flowers are pollinated by fig-wasps which are species-specific" (p. 214) is scored as pollination_vector_known = wasp at genus rank and copied to the 70 described Ficus species (inferred_from_genus). Confirm the copy-down of an Ecology statement (the copy-down rule was written for descriptions).
+- **Kochummen_2000 q5** (Moraceae): Fig-wasp pollination. The Ficus genus Ecology statement "Flowers are pollinated by fig-wasps which are species-specific" (p. 214) is scored as pollination_vector_known = wasp at genus rank and copied to the 142 described Ficus species (inferred_from_genus). Confirm the copy-down of an Ecology statement on pollination (seasons and dispersers of a genus are copied: user, 2026-12-27).
 - **Prance_1995 q4** (Chrysobalanaceae): Pollination and dispersal. The family Ecology paragraph (p. 155) says "The flowers are pollinated mainly by insects and in a few cases by bats, and the fruits are dispersed by birds, mammals and water"; it names no genus or species and describes the family worldwide, so it is not scored or copied down. Maranthes corymbosa Ecology (p. 169): "The fruit is eaten by many birds which probably disperse the seed" is hedged and not scored (dispersers). Should either be scored (for example pollination_vector_known and dispersers at family rank, or the hedge as an exception)?
 - **Soepadmo_2000 q5** (Fagaceae): Family Ecology statements (p. 2) are scored only at the rank they name and are not copied to species: pollination_vector_known insect (Castanopsis, Lithocarpus, Trigonobalanus) and wind (Quercus), at genus rank; dispersers vertebrates ("arboreal vertebrates such as squirrels"), flowering_time April--June ("Floral anthesis occurs during the following dry season (April--June)"), at family rank. Confirm, or copy the genus pollination vectors down to species?
 
@@ -902,19 +901,6 @@ Floras: Chai_2002 (Sapotaceae). Rows affected: 29.
 
 </details>
 
-### `leaf_index`
-
-**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
-
-Floras: Prance_2012 (Chrysobalanaceae). Rows affected: 4.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
-
-</details>
-
 ### `basal_or_parietal_placentation`
 
 **Scyphostegia's ovules sit on the base of the ovary, yet the flora calls the placentation parietal. Should we record it as parietal, as basal, or not at all?**
@@ -939,6 +925,19 @@ Floras: NorEzzawanis_2010_2 (Casuarinaceae). Rows affected: 1.
 
 - **NorEzzawanis_2010_2 q1** (Casuarinaceae): Fruit length (C. equisetifolia, p. 90): "Samaroid nut ... c. 3.5 cm long". Tree Flora of Sabah and Sarawak vol. 2 (1996) gives "Samara 0.6--0.8 cm long" for the same species, and Figure 1C (reproduced from that flora) has a 3 cm scale bar. The value looks like a typo, but the intended value cannot be read from the source, so fruit_length is not scored (one unmapped row). Decide: score 35 mm as printed, score a corrected value, or leave unscored.
 - **NorEzzawanis_2010_2 q13** (Casuarinaceae): sex_type is scored as printed: species "usually dioecious, rarely monoecious" (p. 88), family "dioecious or less commonly monoecious". Tree Flora of Sabah and Sarawak vol. 2 describes the same species as "Monoecious trees". Confirm FPM's wording is to be kept as a separate observation.
+
+</details>
+
+### `climber_terms`
+
+**Does 'creeper' in a Ficus annotation mean a climber, and do hooked flower stalks (Artabotrys) count as a climbing mechanism?**
+
+Floras: Turner_2014 (Annonaceae). Rows affected: not counted.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Turner_2014 q3** (Annonaceae): Climbing genera in the key. The eight climbing genera (Uvaria, Artabotrys, Desmos, Sphaerocoryne, Friesodielsia, Fissistigma, Pyramidanthe, Mitrella; about 68 species in Sabah and Sarawak) have a full genus description printed only as an annotation in the key to genera (pp. 7--10), with no species treatment. Under the standing rule (user, 2026-11-04) their habit is now scored at genus rank (plant_growth_form climber_woody; Desmos and Sphaerocoryne "or scandent shrubs" -\> climber_woody shrub); other clauses stay unmapped. Artabotrys "thick woody peduncles that form reflexed ... hooks that assist with climbing" (p. 8) is scored plant_climbing_mechanism hooks, although the traits.yml level describes hooks as stem outgrowths and these are inflorescence axes. Confirm the hooks mapping. Pseuduvaria bruneiensis (key annotation, p. 171) has nomenclature only and is known only from Brunei; it is listed but not scored.
 
 </details>
 
@@ -1037,7 +1036,7 @@ These need a new trait or level in the AusTraits Plant Dictionary. They go to it
 Scope and data-format choices we make ourselves; no reply needed.
 
 <details>
-<summary>Questions for the MYtraits team (22)</summary>
+<summary>Questions for the MYtraits team (21)</summary>
 
 - **Adema_1996 q10** \[`conditional_values`\]: Two description chunks give a second value for a trait already scored in the same context (Xerospermum laevigatum inflorescences 'to 20 cm long if solitary' vs 'to 5 cm long if tufted'; Lepisanthes amoena 'Tree to 10 m tall, or shrub to 6 m'). The first is scored; the other is an unmapped row noting 'second statement'. Decide whether to add a context (e.g. growth form) and score them.
 - **Adema_1996 q13** \[`type_status_vocabulary`\]: Vouchers: 21 type rows are printed with a repository but no status word ('Type: ... (L)'); they use specimen_status 'type', which is not in the shared voucher vocabulary. Decide whether to add 'type' or map these to 'holotype'/'possible holotype'.
@@ -1053,7 +1052,6 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **Kiew_2015 q24** \[`unlocalised_observations`\]: B. motleyi seeds "germinate within 48--72 hours on wet mud but do not germinate when submerged (Lok et al., Nature in Singapore 2 (2009) 237)" is unmapped: the cited study could not be verified (title unknown) and was probably made in Singapore. Score seed_germination_time 2--3 d with that source, or leave unmapped?
 - **Kiew_2015 q25** \[`cultivated_or_outside_region`\]: Scent: B. motleyi "produces a strong stink at night" (pers. comm.) and B. rotundifolia "pungent fermenting odour" (Williamson & Schneider 1994) and "smelling of rotten meat" (specimen Poore 6415) are scored as flower_scent_production scent_produced. B. longifolia smelling of "decomposing prawns" in Thailand is outside the flora region and not scored. Confirm.
 - **Kochummen_1995 q8** \[`higher_rank_records`\]: Family and genus descriptions are kept as family- and genus-rank records in data.csv (taxon names Burseraceae, Canarium, ...), in addition to the copies on member taxa. Coode_2018 kept only the copies. Keep both?
-- **Kochummen_2000 q10** \[`key_only_genera`\]: Trophis and Maclura habit rank. Both genera are annotated only in the key to genera ("Dioecious, unarmed twining climbers (in Sabah)", p. 182; "Dioecious climbers (in Sabah)", p. 183), with a genus remark naming one species in Sabah and Sarawak (T. scandens, M. cochinchinensis). The standing rule scores habit at the printed rank, but here the habit is scored on that one species instead (3 rows), because outside Sabah the genera are also trees or shrubs, so a genus row would mislead. Should these rows stay at species rank or move to genus rank?
 - **Nooteboom_2010 q1** \[`cultivated_or_outside_region`\]: Symplocos theifolia is described in full but 'Not yet collected from Peninsular Malaysia'; it is known in the flora region only from Singapore (Kranji), and the family Distribution says it 'is also included in this account'. Its rows (31 mapped) are scored with a blank population_region and a note. Decide: keep them so, give them population_region Singapore, or drop them as outside the region.
 - **NorEzzawanis_2010_2 q11** \[`unlocalised_observations`\]: nitrogen_fixing = nitrogen_fixer is scored at genus rank from the family Ecology sentence "Root nodules, containing symbiotic nitrogen-fixing bacteria, enable Casuarina species to grow ..." (citing Corner 1988), with source_id Corner_1988, and copied to C. equisetifolia. Confirm the source attribution (FPM text vs Corner).
 - **NorEzzawanis_2010_2 q14** \[`copy_down_numbers`\]: Stamen number: the family says "stamen 1" (male flowers), scored at family rank only (numbers are not copied down); the species says "stamens with filaments 1.2--3 mm long". Should flower_fertile_stamens_count = 1 also be applied to C. equisetifolia?
@@ -1064,4 +1062,4 @@ Scope and data-format choices we make ourselves; no reply needed.
 
 </details>
 
-*57 newer question(s) are not yet sorted and are not shown above.*
+*195 newer question(s) are not yet sorted and are not shown above.*
