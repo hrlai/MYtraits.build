@@ -1,0 +1,54 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Asplenium affine,holotype,S,,Gröndahl,s.n.,,"Mascarene Islands, Mauritius",,Mauritius,"Type, p.174",None designated in the protologue; 'generally taken to be' this specimen.
+Asplenium affine,holotype,K,,Cuming,210,,Luzon,,Philippines,"Type, p.174",Type of the synonym Asplenium spathulinum J.Sm. ex Hook.
+Asplenium batuense,holotype,L,,Raap,674,,"Sumatra, Batu Islands",,Indonesia,"Type, p.176",
+Asplenium borneense,holotype,K,,Low,s.n.,,banks of Dakumbuy river at 2000 ft,Sabah,Malaysia,"Type, p.177",
+Asplenium longissimum,isotype,L,,Blume,s.n.,,"""crescit in ….."", probably Java or Sulawesi",,Indonesia,"Type, p.178",
+Asplenium longissimum,isotype,BM,,Blume,s.n.,,"""crescit in ….."", probably Java or Sulawesi",,Indonesia,"Type, p.178",
+Asplenium longissimum,isotype,K,,Blume,s.n.,,"""crescit in ….."", probably Java or Sulawesi",,Indonesia,"Type, p.178",
+Asplenium macrophyllum,holotype,S,,Gröndahl,s.n.,,Mauritius,,Mauritius,"Type, p.179",None designated in the protologue.
+Asplenium macrophyllum,possible type,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.179","Usually cited as the type of the synonym Asplenium paradoxum Blume, for which none is indicated; the label (L0051027) has no data apart from the taxon name."
+Asplenium macrophyllum,holotype,K,,Hance,s.n.,,Penang,Penang,Malaysia,"Type, p.179",Type of the synonym Asplenium zamioides Hook.
+Asplenium merapohense,holotype,KEP,,Imin et al.,FRI 81479,,,,Malaysia,"Type, p.181","No locality printed with the type; type locality is the Merapoh region, Pahang (etymology)."
+Asplenium merapohense,isotype,K,,Imin et al.,FRI 81479,,,,Malaysia,"Type, p.181","No locality printed with the type; type locality is the Merapoh region, Pahang (etymology)."
+Asplenium merapohense,isotype,SAN,,Imin et al.,FRI 81479,,,,Malaysia,"Type, p.181","No locality printed with the type; type locality is the Merapoh region, Pahang (etymology)."
+Asplenium merapohense,isotype,SING,,Imin et al.,FRI 81479,,,,Malaysia,"Type, p.181","No locality printed with the type; type locality is the Merapoh region, Pahang (etymology)."
+Asplenium merapohense,isotype,UKMB,,Imin et al.,FRI 81479,,,,Malaysia,"Type, p.181","No locality printed with the type; type locality is the Merapoh region, Pahang (etymology)."
+Asplenium nidus,lectotype,LINN,,Osbeck,49,,,,,"Type, p.183","Printed 'Osbeck 49, Herb. Linn. No. 1250.6'."
+Asplenium nidus var. musifolium,isotype,GH,,Cuming,59,,[probably Luzon],,Philippines,"Type, p.184",59 is probably a misprint for 89 (author); holotype lost at Leipzig. Type cited before the basionym Asplenium musifolium Mett.
+Asplenium nidus var. musifolium,isotype,K,,Cuming,59,,[probably Luzon],,Philippines,"Type, p.184",59 is probably a misprint for 89 (author); holotype lost at Leipzig. Type cited before the basionym Asplenium musifolium Mett.
+Asplenium nitidum,holotype,BO,,Nieuwenhuis,864,,Borneo,,,"Type, p.185",Type of the synonym Asplenium glaucophyllum Alderw.; no type is indicated for A. nitidum itself.
+Asplenium normale,holotype,BM,,Buchanan-Hamilton,s.n.,,Narainhetty,,Nepal,"Type, p.187",
+Asplenium obscurum,holotype,L,,Blume,s.n.,,"Java, Burangrang Mts",,Indonesia,"Type, p.188",
+Asplenium oxyphyllum,holotype,BM,,Cuming,42,,Luzon,,Philippines,"Type, p.190",
+Asplenium oxyphyllum,isotype,K,,Cuming,42,,Luzon,,Philippines,"Type, p.190",
+Asplenium oxyphyllum,isotype,P,,Cuming,42,,Luzon,,Philippines,"Type, p.190",
+Asplenium oxyphyllum,isotype,L,,Cuming,42,,Luzon,,Philippines,"Type, p.190",
+Asplenium oxyphyllum,isotype,US,,Cuming,42,,Luzon,,Philippines,"Type, p.190",
+Asplenium oxyphyllum,holotype,K,,Porter,Wall. Cat. 192,,Penang,Penang,Malaysia,"Type, p.190",Type of the synonym Asplenium macrophyllum var. urophyllum Hook.; printed 'Porter in Wall. Cat. 192'.
+Asplenium pellucidum,holotype,P,,Commerson,s.n.,,Mauritius [Ile de France],,Mauritius,"Type, p.192",
+Asplenium pellucidum,holotype,K,,Mactier,s.n.,,Penang,Penang,Malaysia,"Type, p.192",Type of the synonym Asplenium subavenium Hook.
+Asplenium perakense,possible holotype,BAS,,Matthew,36,1908-02-06,"G. Hijau, Taiping",Perak,Malaysia,"Type, p.193",Printed '?holotype BAS'. K specimen has a note 'frond detached from type specimen sent to Dr Christ'.
+Asplenium perakense,isotype,K,,Matthew,36,1908-02-06,"G. Hijau, Taiping",Perak,Malaysia,"Type, p.193",Printed '?holotype BAS'. K specimen has a note 'frond detached from type specimen sent to Dr Christ'.
+Asplenium phyllitidis,lectotype,BM,,E. Gardner,s.n.,1818-01,Kathmandu,,Nepal,"Type, p.194",Collected for Wallich; lectotype chosen by Fraser-Jenkins (2017).
+Asplenium phyllitidis subsp. malesicum,holotype,K,,Cuming,319,,Samar,,Philippines,"Type, p.194",
+Asplenium robustum,holotype,L,,Blume,s.n.,,"""crescit in sylvis montis Salak Javae occidentalis"" [Java, Mt Salak]",,Indonesia,"Type, p.195",
+Asplenium salignum,holotype,L,,Blume,s.n.,,"""in umbrosis montium Javae insulae""",,Indonesia,"Type, p.196",
+Asplenium salignum,holotype,K,,Mactier,s.n.,,Penang,Penang,Malaysia,"Type, p.196",Type of the synonym Asplenium mactieri Bedd.
+Asplenium scalare,holotype,S,,Winkler,73a,,"Sumatra, ""in terra Batacorum""",,Indonesia,"Type, p.197",
+Asplenium scalare,holotype,BO,,,,,"introduced to Buitenzorg from ""Malacca""",,,"Type, p.197","Type of the synonym Asplenium subscalare Alderw.; a cultivated plant, no collector or number printed."
+Asplenium scolopendrioides,isotype,K,,Cuming,318,,Leyte,,Philippines,"Type, p.198",
+Asplenium scortechinii,holotype,K,,Scortechini,s.n.,,Perak,Perak,Malaysia,"Type, p.199",
+Asplenium tenerum,lectotype,UPS,,Forster,s.n.,,Pacific Islands,,,"Type, p.201",Lectotype chosen by Nicolson & Fosberg (2004).
+Asplenium tenerum,holotype,BM,,Clemens & Clemens,27746,,Mt Kinabalu,Sabah,Malaysia,"Type, p.201",Type of the synonym Asplenium tenerum var. retusum C.Chr.
+Asplenium thunbergii,holotype,UPS,,Thunberg,s.n.,,Cape of Good Hope,,South Africa,"Type, p.203",
+Asplenium truncatum,holotype,L,,Blume,s.n.,,"""crescit in umbrosis montium"", Java",,Indonesia,"Type, p.205",
+Asplenium unilaterale,holotype,P,,Commerson,s.n.,,Mauritius [Ile de France],,Mauritius,"Type, p.206",
+Asplenium unilaterale,holotype,PNH,,Copeland,236,,"Luzon, Bataan, Lamao River",,Philippines,"Type, p.206",Type of the synonym Asplenium subnormale Copel.; the holotype at PNH was destroyed in 1945.
+Asplenium unilaterale,isotype,MICH,,Copeland,236,,"Luzon, Bataan, Lamao River",,Philippines,"Type, p.206",Type of the synonym Asplenium subnormale Copel.; the holotype at PNH was destroyed in 1945.
+Asplenium vittaeforme,holotype,MA,,Née,s.n.,,"Luzon, Mauban",,Philippines,"Type, p.207",
+Asplenium vittaeforme,holotype,L,,Blume,s.n.,,"""crescit in Provincia Bantam Javae""",,Indonesia,"Type, p.207",Type of the synonym Asplenium squamulatum Blume.
+Asplenium merapohense,figure specimen,,,FRI,81479,,,,,"Figure caption, p.182",Figure 1; series code.
+Asplenium normale,figure specimen,,,FRI,66406,,,,,"Figure caption, p.189",Figure 2; series code.
+Asplenium scortechinii,figure specimen,,,FRI,81314,,,,,"Figure caption, p.200",Figure 3; series code.
+Asplenium thunbergii,figure specimen,,,FRI,68156,,,,,"Figure caption, p.204",Figure 4; series code.
