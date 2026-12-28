@@ -13,6 +13,14 @@
 #     C("leaves 6--13 x 3--7 cm", lw("leaf", "6--13 x 3--7 cm")),
 #     C("disc absent", "disc | presence"))
 
+# Stops a scorer that read nothing: "7" without a unit gave no row (Picrasma,
+# Kulip_1995 p. 435).
+scored <- function(r, trait, x) {
+  if (is.null(r) || !nrow(r)) {
+    stop("Not scored: ", trait, " in '", x, "'")
+  }
+  r
+}
 to_print <- function(x) {
   str_replace_all(
     x,
@@ -36,16 +44,14 @@ k <- function(trait, x = NULL, clean = NULL, em = NA, q = NULL, note = NA) {
     } else {
       flora_row(trait, x, clean, em = as.character(em), raw = raw)
     }
-    if (is.null(r)) {
-      stop("Not scored: ", trait, " in '", raw, "'")
-    }
-    r |> set_q(q) |> add_note(note)
+    scored(r, trait, raw) |> set_q(q) |> add_note(note)
   }
 }
-# Numeric value with its unit, "to 30 m".
+# Numeric value with its unit, "to 30 m", "495--610 kg/m3".
 v <- function(trait, x, em = NA, q = NULL, note = NA) {
   function(raw) {
     flora_value_rows(trait, to_print(x), em = as.character(em)) |>
+      scored(trait, x) |>
       set_q(q) |>
       add_note(note)
   }
@@ -58,18 +64,21 @@ lw <- function(organ, x, em = NA) {
       to_print(x),
       flora_grab_dims,
       em = as.character(em)
-    )
+    ) |>
+      scored(organ, x)
   }
 }
-# Count: "4--5".
+# Count: "4--5", "to 7"; "12 to many" and "5--many" give the minimum only.
 n <- function(trait, x, em = NA, q = NULL, note = NA) {
   function(raw) {
+    x <- str_replace(x, "(\\d)(--|-? (to|or) )many", "\\1 or more")
     flora_count_rows(
       trait,
       to_print(x),
       to_print(x),
       em = as.character(em)
     ) |>
+      scored(trait, x) |>
       set_q(q) |>
       add_note(note)
   }

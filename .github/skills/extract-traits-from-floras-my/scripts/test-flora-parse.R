@@ -407,7 +407,21 @@ stopifnot(
     "leaves opposite-decussate sometimes with dark spots"
   )),
   cq_of("stem_base_form", "bole sometimes with buttresses") == "sometimes",
-  cq_of("stem_base_form", "Occasionally with buttresses") == "occasionally"
+  cq_of("stem_base_form", "Occasionally with buttresses") == "occasionally",
+  # ... and before a size, only the size (Schirarend_1995 p. 308)
+  is.na(cq_of("plant_growth_form", "Medium-sized tree rarely to 30 m high"))
+)
+# "to c. N" is an upper limit, for one size and for both of a pair (Kulip_1995)
+stopifnot(
+  flora_value_rows("leaf_length", "to c. 40 cm")$value_type == "maximum",
+  flora_dim_rows(
+    c("leaf_length", "leaf_width"),
+    "to c. 5 × 3 cm",
+    flora_grab_dims
+  )$value_type ==
+    "maximum",
+  flora_parse_dims("to c. 5 × 3 cm")$len$value_type == "maximum",
+  flora_parse_dims("to c. 5 × 3 cm")$wid$value_type == "maximum"
 )
 # a range printed backwards is not scored; beside a good dimension it stays as
 # an unmapped row
@@ -540,7 +554,17 @@ stopifnot(
   is.null(lev("fruit_surface_reflectivity", "dull red")),
   is.null(lev("fruit_shape", "not laterally compressed")),
   is.null(lev("flower_colour", "drying reddish")),
-  lev("dispersal_appendage", "inappendiculate") == "none"
+  lev("dispersal_appendage", "inappendiculate") == "none",
+  # terms of the round 4 families (#319)
+  lev("leaf_phenology", "deciduous or semi-deciduous") ==
+    "deciduous semi_deciduous",
+  lev("seed_shape", "compressed-ellipsoid") == "ellipsoid_flattened",
+  is.null(lev("inflorescence_type", "panicle-like")),
+  lev("inflorescence_type", "in the axils of fallen leaves") == "axillary",
+  is.null(lev("inflorescence_type", "in the axils of bracts")),
+  lev("leaf_stipule_presence", "without stipules") == "stipule_absent",
+  is.null(lev("flower_ovary_position", "ovary semi-inferior")),
+  is.null(lev("flower_scent_production", "without odour"))
 )
 
 cat("ok\n")

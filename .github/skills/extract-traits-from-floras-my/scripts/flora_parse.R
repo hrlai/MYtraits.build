@@ -231,12 +231,12 @@ flora_sub_re <- paste0(
 # ---- numbers ------------------------------------------------------------------------
 
 .flora_num <- "\\d+(?:\\.\\d+)?"
-# (a-)b-c(-d) with optional "c." / "to" and an optional unit
+# (a-)b-c(-d) with optional "c." / "to" / "to c." and an optional unit
 .flora_range_re <- paste0(
   "(?:\\((",
   .flora_num,
   ")\u2013\\)\\s?)?", # 1 extreme min
-  "(c\\.\\s?|to\\s)?", # 2 c. / to
+  "(to\\sc\\.\\s?|c\\.\\s?|to\\s)?", # 2 c. / to / to c.
   "(",
   .flora_num,
   ")", # 3 low
@@ -246,7 +246,7 @@ flora_sub_re <- paste0(
   "(?:\\s?\\(\u2013(",
   .flora_num,
   ")\\))?", # 5 extreme max
-  "\\s?(mm|cm|m)?\\b" # 6 unit
+  "\\s?(kg/m3|mm|cm|m)?\\b" # 6 unit
 )
 
 flora_parse_range <- function(s) {
@@ -275,7 +275,8 @@ flora_parse_range <- function(s) {
 }
 
 # Rows for one numeric value. Typical range -> minimum + maximum; single or
-# "c." value -> mean; "c. a-b" -> minimum + maximum; "to X" -> maximum;
+# "c." value -> mean; "c. a-b" -> minimum + maximum; "to X" and "to c. X"
+# (Ailanthus integrifolia, Kulip_1995 p. 424) -> maximum;
 # "to a-b" -> minimum + maximum.
 # Parenthetical extremes go on commonness_qualifier = extreme_range rows, and
 # the typical rows become `usually` (the convention used by all three FPM
@@ -288,7 +289,7 @@ flora_num_rows <- function(r, unit = r$unit) {
   ap <- coalesce(str_trim(r$approx), "")
   if (ap == "c." && is.na(r$hi)) {
     out[[1]] <- tibble(value = r$lo, value_type = "mean", cq = NA_character_)
-  } else if (ap == "to" && is.na(r$hi)) {
+  } else if (str_starts(ap, "to") && is.na(r$hi)) {
     # "to a-b" is a range, not a maximum of a (Hughes_2013 "to 10-15 m tall").
     out[[1]] <- tibble(value = r$lo, value_type = "maximum", cq = NA_character_)
   } else if (is.na(r$hi)) {
@@ -336,9 +337,7 @@ flora_parse_dims <- function(s) {
   if (is.na(m[1, 1])) {
     return(NULL)
   }
-  # shortcut: "to c. a x b" stays two means, as before; Jaman_2020 question 6
-  # asks whether it should be two maxima.
-  if (str_detect(m[, 2], "^to [\\d(]") && !str_detect(m[, 3], "^\\s*c\\.")) {
+  if (str_detect(m[, 2], "^to [\\dc(]") && !str_detect(m[, 3], "^\\s*c\\.")) {
     m[, 3] <- paste("to", str_squish(m[, 3]))
   }
   a <- flora_parse_range(paste0(str_squish(m[, 2]), " ", m[, 4]))
@@ -360,7 +359,7 @@ flora_parse_dims <- function(s) {
 .flora_dim_part <- paste0(
   "(?:\\(",
   .flora_num,
-  "–\\)\\s?)?(?:c\\.\\s?|to\\s)?",
+  "–\\)\\s?)?(?:to\\s(?:c\\.\\s?)?|c\\.\\s?)?",
   .flora_num,
   "(?:–",
   .flora_num,
@@ -442,14 +441,15 @@ flora_load_dict <- function(file) {
 
 # A commonness word before "with" governs only the phrase after it: "leaves
 # opposite-decussate sometimes with dark spots" (Kochummen_1995_2 p. 114)
-# leaves "opposite" unqualified.
+# leaves "opposite" unqualified. The same holds before a size: "tree rarely to
+# 30 m high" (Alphitonia excelsa, Schirarend_1995 p. 308).
 .flora_qual_with_re <- paste0(
   "(?i)\\b(",
   paste(flora_qual_words, collapse = "|"),
-  ") with(out)?\\b"
+  ") (with(out)?\\b|(up )?to (c\\. ?)?\\d)"
 )
 # Score one clause for one trait. Alternatives split on commas, before
-# "<commonness word> with" and on "or/and/to <commonness word>". Values keep
+# "<commonness word> with" or "... to <number>", and on "or/and/to <commonness word>". Values keep
 # text order. Any commonness word moves that chunk to its own row; the unqualified chunk then becomes `usually`.
 # A chunk holding a hedge word is skipped. With `negation_re`, a term with a
 # negation word before it in its chunk gets no level, unless its level matches
@@ -785,7 +785,7 @@ flora_dim_rows <- function(
     return(NULL)
   }
   labels <- c("length", "width", "height")
-  lead <- str_extract(d$parts[1], "^(to |c\\.\\s?)")
+  lead <- str_extract(d$parts[1], "^(to (c\\. ?)?|c\\.\\s?)")
   if (!is.na(lead)) {
     d$parts[-1] <- if_else(
       str_detect(d$parts[-1], "^(to |c\\.)"),

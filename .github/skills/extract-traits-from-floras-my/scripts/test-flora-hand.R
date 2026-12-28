@@ -145,6 +145,15 @@ g <- taxon(
   C("leaves 6--13 x 3--7 cm", lw("leaf", "6--13 x 3--7 cm")),
   C("disc absent", "disc | presence")
 )
+# an open upper end gives the minimum; a scorer that reads nothing stops
+stopifnot(
+  n("flower_fertile_stamens_count", "12 to many")("x")$value_type == "minimum",
+  n("flower_fertile_stamens_count", "5--many")("x")$value_type == "minimum",
+  n("flower_fertile_stamens_count", "to 7")("x")$value_type == "maximum",
+  v("wood_density", "495--610 kg/m3")("x")$unit == "kg/m3",
+  inherits(try(v("leaf_length", "up to 7")("x"), silent = TRUE), "try-error"),
+  inherits(try(lw("leaf", "5 x 3")("x"), silent = TRUE), "try-error")
+)
 stopifnot(
   "flower_petal_fusion" %in% g$trait,
   sum(g$trait %in% c("leaf_length", "leaf_width")) == 4,

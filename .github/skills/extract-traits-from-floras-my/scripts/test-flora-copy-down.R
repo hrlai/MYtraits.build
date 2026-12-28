@@ -86,6 +86,19 @@ stopifnot(
   )) ==
     1,
   nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary, few- to many-branched"),
+    own2,
+    mem
+  )) ==
+    1,
+  # a number after "to" is not an alternative (Eurycoma, Kulip_1995 p. 431)
+  nrow(flora_copy_down(
+    mutate(h2, trait_value_raw = "axillary, to 5 per branch"),
+    own2,
+    mem
+  )) ==
+    1,
+  nrow(flora_copy_down(
     mutate(h2, trait_value_raw = "axillary in most species"),
     own2,
     mem
