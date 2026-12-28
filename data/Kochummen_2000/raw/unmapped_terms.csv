@@ -87,7 +87,6 @@ indumentum,indumentum,5,Ficus acamptophylla,Young twigs purplish hairy at first,
 inflorescences bracts,count,5,Ficus,basal bracts usually 3,213
 inner bark,description,5,Antiaris toxicaria,inner bark whitish,185
 leaf blade,description,5,Moraceae,simple,181
-males,description,5,Antiaris,or the males below a single female in the leaf axil,185
 midrib,colour,5,Artocarpus excelsus,midrib black on drying,197
 stigmas,size,5,Antiaris toxicaria,stigmatic arms 1.3--1.7 cm long,185
 syconia,count,5,Ficus aurata,up to 1(--2) cm diameter,259
@@ -101,6 +100,7 @@ leaf blade,venation,4,Moraceae,pinnately veined or with distinct basal pair(s) o
 leaf margin,description,4,Ficus sinuata,margin sinuate,305
 male flowers,count,4,Moraceae,Male (staminate) flowers with (1--)4(--8) stamens opposite the tepals,181
 male inflorescences peduncle,indumentum,4,Artocarpus sarawakensis,scabrid with scattered long hairs,210
+males,description,4,Artocarpus,males generally smaller than the females,188
 syncarps,indumentum,4,Artocarpus annulatus,short-hairy processes intermixed with numerous intrafloral bracts,194
 anthers,size,3,Artocarpus longifolius,c. 0.2 mm across,202
 buds,description,3,Moraceae,Buds small to very large,181
