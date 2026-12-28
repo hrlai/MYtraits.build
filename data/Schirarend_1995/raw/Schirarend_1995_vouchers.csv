@@ -1,0 +1,17 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Alphitonia excelsa,type,K,,Cunningham,s.n.,,"Queensland, Brisbane, Moreton Bay",Queensland,Australia,"Type, p.308",Type of the basionym Colubrina excelsa; printed only as type.
+Alphitonia excelsa,figure specimen,,,,SAN A 364,,,,,"Fig. 1, p.309",Fig. 1 A and B.
+Alphitonia excelsa,figure specimen,,,Schirarend,5,,,,,"Fig. 1, p.309",Fig. 1 C to E.
+Colubrina beccariana,holotype,B,,Warburg,20187,,Dutch New Guinea,,,"Type, p.312",Printed as destroyed.
+Colubrina beccariana,isotype,A,,Warburg,20187,,Dutch New Guinea,,,"Type, p.312",
+Colubrina beccariana,figure specimen,,,Sinclair et al.,8946,,,,,"Fig. 2, p.310",Fig. 2 A.
+Colubrina beccariana,figure specimen,,,,SAN 54539,,,,,"Fig. 2, p.310",Fig. 2 B.
+Colubrina beccariana,figure specimen,,,,SAN 15374,,,,,"Fig. 2, p.310",Fig. 2 C.
+Colubrina beccariana,figure specimen,,,Kostermans,21228,,,,,"Fig. 2, p.310",Fig. 2 D.
+Rhamnus borneensis,type,L,,Clemens,27876,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.313",Type of the accepted name; printed only as type.
+Rhamnus borneensis,figure specimen,,,,SAN 56276,,,,,"Fig. 3, p.315",All of Fig. 3.
+Ziziphus angustifolius,syntype,L,,Miquel,HB 758,,Sumatra West Coast,,Indonesia,"Type, p.318",Type of the basionym Solenostigma angustifolium.
+Ziziphus angustifolius,syntype,L,,Miquel,HB 2501,,Sumatra West Coast,,Indonesia,"Type, p.318",Type of the basionym Solenostigma angustifolium.
+Ziziphus angustifolius,figure specimen,,,van Steenis,3396,,,,,"Fig. 4, p.316",Fig. 4 A.
+Ziziphus angustifolius,figure specimen,,,Ramos,1656,,,,,"Fig. 4, p.316",Fig. 4 B.
+Ziziphus angustifolius,figure specimen,,,de Vogel & Vermeulen,6607,,,,,"Fig. 4, p.316",Fig. 4 C and D.

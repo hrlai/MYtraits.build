@@ -1,0 +1,23 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Simaroubaceae,family,accepted,23,
+Ailanthus,genus,accepted,25,
+Ailanthus integrifolia,species,accepted,41,
+Ailanthus triphysa,species,accepted,39,
+Allantospermum,genus,accepted,14,
+Allantospermum borneense,species,accepted,57,
+Brucea,genus,accepted,14,
+Brucea javanica,species,accepted,32,
+Eurycoma,genus,accepted,19,
+Eurycoma longifolia,species,accepted,37,
+Irvingia,genus,accepted,17,
+Irvingia malayana,species,accepted,38,
+Picrasma,genus,accepted,17,
+Picrasma javanica,species,accepted,53,
+Quassia,genus,accepted,11,
+Quassia borneensis,species,accepted,42,
+Quassia indica,species,accepted,37,
+Soulamea,genus,accepted,18,
+Soulamea amara,species,accepted,44,
+Harrisonia perforata,species,key annotation,1,"Named only in the key to genera; habit scored, nothing inherited."
+Allantospermum borneense subsp. borneense,subspecies,key annotation,0,Described only in the key to subspecies; not scored and nothing inherited.
+Allantospermum borneense subsp. rostratrum,subspecies,key annotation,0,Described only in the key to subspecies; not scored and nothing inherited.

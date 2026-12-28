@@ -1,0 +1,31 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Ailanthus integrifolia,type,,,Rumphius,"Herb. Amb. 3:205, t. 132",,,,,"Type, p.423",Type is a plate; printed only as type.
+Ailanthus triphysa,type,,,Dennst.,"Schluss. Hort. Mal. (1818) t. 32",,,,,"Type, p.424",Type of the basionym Adenanthera triphysa; a plate.
+Ailanthus triphysa,figure specimen,,,,SAN 59251,,,,,"Fig. 1, p.425",Fig. 1 A.
+Ailanthus triphysa,figure specimen,,,,SAN 49456,,,,,"Fig. 1, p.425",Fig. 1 B.
+Allantospermum borneense,holotype,K,,Galau,S. 15262,,"1st Div., Semengoh Forest Reserve",Sarawak,Malaysia,"Type, p.427",Type of the accepted name.
+Allantospermum borneense,isotype,L,,Galau,S. 15262,,"1st Div., Semengoh Forest Reserve",Sarawak,Malaysia,"Type, p.427",
+Allantospermum borneense,isotype,SAN,,Galau,S. 15262,,"1st Div., Semengoh Forest Reserve",Sarawak,Malaysia,"Type, p.427",
+Allantospermum borneense,isotype,SAR,,Galau,S. 15262,,"1st Div., Semengoh Forest Reserve",Sarawak,Malaysia,"Type, p.427",
+Allantospermum borneense subsp. borneense,figure specimen,,,,S. 15016,,,,,"Fig. 2, p.426",All of Fig. 2.
+Allantospermum borneense subsp. rostratrum,holotype,L,,Agama,SAN 36068,,"Lahad Datu, Pulau Sakar",Sabah,Malaysia,"Key to subspecies, p.429",
+Allantospermum borneense subsp. rostratrum,isotype,K,,Agama,SAN 36068,,"Lahad Datu, Pulau Sakar",Sabah,Malaysia,"Key to subspecies, p.429",
+Allantospermum borneense subsp. rostratrum,isotype,SAN,,Agama,SAN 36068,,"Lahad Datu, Pulau Sakar",Sabah,Malaysia,"Key to subspecies, p.429",
+Brucea javanica,type,L,,Osbeck,s.n.,,Java,,Indonesia,"Type, p.429",Type of the basionym Rhus javanica; printed only as type.
+Brucea javanica,figure specimen,,,Zainuddin,1713,,,,,"Fig. 3, p.428",All of Fig. 3.
+Eurycoma longifolia,holotype,K,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.433",Type of the accepted name.
+Eurycoma longifolia,figure specimen,,,,SAN 88096,,,,,"Fig. 4, p.430",Fig. 4 A to D.
+Eurycoma longifolia,figure specimen,,,,SAN 73999,,,,,"Fig. 4, p.430",Fig. 4 E.
+Irvingia malayana,holotype,K,,Maingay,298,,Malacca,,Malaysia,"Type, p.434",Type of the accepted name.
+Irvingia malayana,figure specimen,,,,SAN 43118,,,,,"Fig. 5, p.432",Fig. 5 A to C.
+Irvingia malayana,figure specimen,,,,SAN 63884,,,,,"Fig. 5, p.432",Fig. 5 D.
+Irvingia malayana,figure specimen,,,,SAN 74993,,,,,"Fig. 5, p.432",Fig. 5 E.
+Picrasma javanica,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.435",Type of the accepted name.
+Picrasma javanica,figure specimen,,,de Wilde & de Wilde-Duyfjes,14843,,,,,"Fig. 6, p.437","Fig. 6 A; B to E are after FM 1, 6 (1962) 213, fig. 15."
+Quassia borneensis,holotype,L,,Meijer,SAN 20499,,,Sabah,Malaysia,"Type, p.439",Type of the accepted name.
+Quassia borneensis,isotype,K,,Meijer,SAN 20499,,,Sabah,Malaysia,"Type, p.439",
+Quassia borneensis,isotype,SAN,,Meijer,SAN 20499,,,Sabah,Malaysia,"Type, p.439",
+Quassia indica,type,,,Gaertner,"Fruct. 2 (1791) 352, t. 156, f. 3",,,,,"Type, p.439",Type of the basionym Samadera indica; a plate.
+Quassia indica,figure specimen,,,,S. 42968,,,,,"Fig. 7, p.438",Fig. 7 A.
+Quassia indica,figure specimen,,,,S. 16407,,,,,"Fig. 7, p.438",Fig. 7 B.
+Soulamea amara,type,L,,Rumphius,Herb. Amb. t. 415,,,,,"Type, p.442","Type is a plate; printed only as type. Fig. 8 is after FM 1, 6 (1962) 222, fig. 21."

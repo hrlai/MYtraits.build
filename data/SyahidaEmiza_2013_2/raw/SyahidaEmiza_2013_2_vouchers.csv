@@ -1,0 +1,34 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Cansjera rheedei,holotype,P,Herb. Jussieu 3926,Sonnerat,s.n.,,Inde (fl.),,India,"Type, p.327",Type of the accepted name; herbarium printed as P-Ju.
+Cansjera rheedei,lectotype,K,000575594 & 000575595,Griffith,Herb. Griffith 823,,Melaka [Malacca],Melaka,Malaysia,"Type, p.327",Type of the synonym Cansiera zizyphifolia Griff.
+Cansjera rheedei,isolectotype,C,,Griffith,Herb. Griffith 823,,Melaka [Malacca],Melaka,Malaysia,"Type, p.327",Type of the synonym Cansiera zizyphifolia Griff.; not seen by the author (n.v.).
+Cansjera rheedei,isolectotype,CAL,,Griffith,Herb. Griffith 823,,Melaka [Malacca],Melaka,Malaysia,"Type, p.327",Type of the synonym Cansiera zizyphifolia Griff.; not seen by the author (n.v.).
+Cansjera rheedei,isolectotype,FI,,Griffith,Herb. Griffith 823,,Melaka [Malacca],Melaka,Malaysia,"Type, p.327",Type of the synonym Cansiera zizyphifolia Griff.; not seen by the author (n.v.).
+Cansjera rheedei,isolectotype,GH,00035920,Griffith,Herb. Griffith 823,,Melaka [Malacca],Melaka,Malaysia,"Type, p.327",Type of the synonym Cansiera zizyphifolia Griff.; not seen by the author (n.v.).
+Cansjera rheedei,figure specimen,,,S,38642,,,,,"Figure caption, p.328",Fig. 1 A–B; series code
+Cansjera rheedei,figure specimen,,,KL,3190,,,,,"Figure caption, p.328",Fig. 1 C; series code
+Cansjera rheedei,figure specimen,,,,1863,,,,,"Figure caption, p.328",Fig. 1 D–H; printed as a number only.
+Champereia manillana,holotype,L,0039100,G.S. Perrottet,2125,,"Luzon, Manila",,Philippines,"Type, p.329",Type of the basionym Cansjera manillana Blume; image seen by the author.
+Champereia manillana,holotype,K,000575593,Griffith,937,,Mergui,,Myanmar,"Type, p.329",Type of the synonym Champereia griffithii Planch. ex Kurz.
+Champereia manillana var. manillana,figure specimen,,,SAN,118505,,,,,"Figure caption, p.331",Fig. 2 A–C; series code
+Champereia manillana var. manillana,figure specimen,,,SAN,86783,,,,,"Figure caption, p.331",Fig. 2 D–F; series code
+Champereia manillana var. manillana,figure specimen,,,SAN,26129,,,,,"Figure caption, p.331",Fig. 2 G–I; series code
+Lepionurus sylvestris,holotype,L,0039105,Blume,s.n.,,Java,,Indonesia,"Type, p.334",Type of the accepted name.
+Lepionurus sylvestris,isotype,K,000685039,Blume,s.n.,,Java,,Indonesia,"Type, p.334",Type of the accepted name.
+Lepionurus sylvestris,holotype,K,000575592,Griffith,s.n.,,Assam,,India,"Type, p.334",Type of the synonym Leptonium oblongifolium Griff.; printed '(=Herb. Hooker)'.
+Lepionurus sylvestris,holotype,K,000685040,Robinson,s.n.,18 April 1913,G. Korbu,Perak,Malaysia,"Type, p.334",Type of the synonym Lepionurus oblongifolius var. angustifolius Ridl.
+Lepionurus sylvestris,isotype,SING,,Robinson,s.n.,18 April 1913,G. Korbu,Perak,Malaysia,"Type, p.334",Type of the synonym Lepionurus oblongifolius var. angustifolius Ridl.
+Lepionurus sylvestris,figure specimen,,,SAN,142644,,,,,"Figure caption, p.333",Fig. 3 A–C; series code
+Lepionurus sylvestris,figure specimen,,,SAN,35141,,,,,"Figure caption, p.333",Fig. 3 D–G; series code
+Melientha suavis,lectotype,P,,Pierre,557,April 1870,"Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.335",Type of the accepted name; not seen by the author (n.v.).
+Melientha suavis,isolectotype,A,00035924,Pierre,557,April 1870,"Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.335",Type of the accepted name; not seen by the author (n.v.).
+Melientha suavis,isolectotype,C,,Pierre,557,April 1870,"Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.335",Type of the accepted name.
+Melientha suavis,isolectotype,K,000685037,Pierre,557,April 1870,"Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.335",Type of the accepted name.
+Melientha suavis,isolectotype,L,0039106,Pierre,557,April 1870,"Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.335",Type of the accepted name.
+Melientha suavis,holotype,B,,RSNB,2518,,"Ulu Liwagu and Ulu Mesilau, Mt. Kinabalu",Sabah,Malaysia,"Type, p.335",Type of the new synonym Melientha suavis subsp. macrocarpa Hiepko; not seen by the author (n.v.); series code
+Melientha suavis,isotype,BO,,RSNB,2518,,"Ulu Liwagu and Ulu Mesilau, Mt. Kinabalu",Sabah,Malaysia,"Type, p.335",Type of the new synonym Melientha suavis subsp. macrocarpa Hiepko; not seen by the author (n.v.); series code
+Melientha suavis,isotype,K,000685036,RSNB,2518,,"Ulu Liwagu and Ulu Mesilau, Mt. Kinabalu",Sabah,Malaysia,"Type, p.335",Type of the new synonym Melientha suavis subsp. macrocarpa Hiepko; series code
+Melientha suavis,isotype,KEP,149080,RSNB,2518,,"Ulu Liwagu and Ulu Mesilau, Mt. Kinabalu",Sabah,Malaysia,"Type, p.335",Type of the new synonym Melientha suavis subsp. macrocarpa Hiepko; series code
+Melientha suavis,isotype,SING,505566,RSNB,2518,,"Ulu Liwagu and Ulu Mesilau, Mt. Kinabalu",Sabah,Malaysia,"Type, p.335",Type of the new synonym Melientha suavis subsp. macrocarpa Hiepko; accession number; series code
+Melientha suavis,figure specimen,,,RSNB,2518,,,,,"Figure caption, p.336",Fig. 4 A–C; series code
+Melientha suavis,figure specimen,,,KEP,80403,,,,,"Figure caption, p.336",Fig. 4 D; series code
