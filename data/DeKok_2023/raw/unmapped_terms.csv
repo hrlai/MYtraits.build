@@ -1,25 +1,25 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,74,Ebenaceae,"Three genera of small to large trees: Diospyros (including Royena L., c. 730 species worldwide), Euclea L. (12 species in Africa) and Lissocarpa Benth. (8 species in North and South America)",7
-fruit calyx,size,66,Diospyros,Fruit calyx often accrescent,9
+fruit calyx,description,65,Diospyros,Fruit calyx often accrescent,9
 leaf intercostal venation,venation,65,Diospyros adenophora,intercostal venation distinct beneath,22
-fruit calyx,description,64,Diospyros adenophora,apex rounded,23
 fruits,description,63,Diospyros,and an outer exocarp (skin),9
 leaf midrib,description,62,Diospyros adenophora,midrib sunken above,22
+petiole,indumentum,62,Diospyros adenophora,glabrous,22
+fruit calyx,size,61,Diospyros adenophora,lobes 6.5--7.8 x 7.5--11 mm,23
 petiole,description,61,Diospyros adenophora,petiole half-terete,22
-petiole,indumentum,61,Diospyros adenophora,glabrous,22
 leaf lateral veins,count,60,Diospyros adenophora,14--18 on either side of the midrib,22
 resting bud,description,58,Diospyros adenophora,resting buds minute,22
-leaf lateral veins,venation,57,Diospyros adenophora,lateral veins slender,22
 fruit calyx,indumentum,56,Diospyros andamanica,velutinous outside,24
 twigs,indumentum,56,Diospyros andamanica,Twigs velutinous when young,24
+leaf lateral veins,description,54,Diospyros adenophora,brochidodromus,22
 fruits,indumentum,50,Diospyros adenophora,densely hairy when young,22
-leaf lateral veins,description,50,Diospyros andamanica,distinct beneath,24
 male flower calyx,description,50,Diospyros adenophora,triangular,22
 twig hairs,indumentum,49,Diospyros andamanica,hairs appressed,24
 male flower calyx lobes,arrangement,47,Diospyros apiculata,slightly overlapping,25
 sapwood,colour,47,Diospyros adenophora,sapwood white to yellow,22
 male flower stamens,indumentum,46,Diospyros adenophora,glabrous,22
 female inflorescences,description,45,Diospyros adenophora,Female inflorescences clustered,22
+leaf lateral veins,venation,45,Diospyros adenophora,lateral veins slender,22
 male flower corolla,description,45,Diospyros adenophora,apex acute,22
 female flower calyx,description,43,Diospyros adenophora,calyx campanulate,22
 fruit stalk,size,43,Diospyros andamanica,stalks 3--15 mm long,24
@@ -35,9 +35,9 @@ female flower calyx lobes,arrangement,39,Diospyros adenophora,overlapping,22
 twig hairs,colour,39,Diospyros andamanica,brown and long,24
 male flower calyx lobes,indumentum,38,Diospyros apiculata,densely hairy outside,25
 female flower calyx lobes,description,36,Diospyros adenophora,lobes triangular,22
-male flower stamens,count,34,Diospyros,stamens (3)--12--20(--100),8
+male flower stamens,description,35,Diospyros,attached to the base of corolla tube,8
 male flower stamens,size,34,Diospyros adenophora,2--2.5 mm long,22
-male inflorescence bracts,description,34,Diospyros andamanica,bracts and bracteoles triangular,24
+male inflorescence bracts,description,33,Diospyros andamanica,bracts and bracteoles triangular,24
 male inflorescences,indumentum,33,Diospyros adenophora,densely hairy when young,22
 fruit calyx,count,31,Diospyros adenophora,calyx 4--5-lobed,23
 male inflorescence bracts,size,31,Diospyros andamanica,1.8--2 mm long,24
@@ -49,15 +49,14 @@ male inflorescence bracts,indumentum,29,Diospyros andamanica,velutinous,24
 male flower corolla lobes,description,28,Diospyros adenophora,lobes elliptic,22
 female flower pistil,count,27,Diospyros adenophora,style 5,22
 female flower corolla lobes,indumentum,26,Diospyros adenophora,velutinous outside,22
-female inflorescence bracts,description,26,Diospyros adenophora,bracts and bracteoles ovoid to triangular,22
-male flower stamens,description,26,Diospyros,attached to the base of corolla tube,8
 twig hairs,description,26,Diospyros andamanica,short,24
 female inflorescence bracts,size,25,Diospyros adenophora,2--3 mm long,22
-fruit calyx,texture,25,Diospyros adenophora,woody,23
+female inflorescence bracts,description,24,Diospyros adenophora,bracts and bracteoles ovoid to triangular,22
 female flower corolla lobes,description,23,Diospyros adenophora,lobes elliptic,22
 female inflorescence bracts,indumentum,23,Diospyros adenophora,glabrous,22
+fruit calyx,texture,23,Diospyros adenophora,woody,23
+leaf blade,description,22,Diospyros andamanica,not bullate,24
 female inflorescences,count,21,Diospyros adenophora,several (2--5) together on short shoots on older (leafless) parts of twigs,22
-leaf blade,description,21,Diospyros andamanica,not bullate,24
 male flower calyx tube,size,21,Diospyros apiculata,tube 0.7--1.2 mm,25
 leaf blade,glands,17,Diospyros adenophora,usually bearing a number of pitted glands beneath,22
 male flower corolla lobes,count,17,Diospyros andamanica,lobes 4,24
@@ -69,21 +68,23 @@ female flower pistil,size,12,Diospyros andamanica,c. 2.4 mm long,24
 fruit calyx,arrangement,12,Diospyros adenophora,valvate,23
 leaf blade,colour,12,Diospyros argentea,pale to dark green above,28
 female flower corolla tube,indumentum,11,Diospyros confertiflora,sparsely hairy outside,42
-leaf blade,venation,11,Diospyros andamanica,pitted gland along major vein,24
 male flower calyx,indumentum,11,Diospyros adenophora,sparsely hairy,22
 female flower corolla lobes,count,10,Diospyros brandisiana,lobes 4,36
+leaf blade,venation,10,Diospyros apiculata,denser on major veins,25
 male flower corolla,indumentum,10,Diospyros apiculata,densely hairy,25
 female flower calyx,indumentum,9,Diospyros areolata,calyx densely hairy,27
+male flower stamens,count,9,Diospyros,stamens (3)--12--20(--100),8
 female flowers,presence,8,Diospyros bibracteata,Female flowers unknown,31
 infructescence,description,8,Diospyros apiculata,Infructescences axillary on young twigs,26
 leaf intercostal venation,description,8,Diospyros andamanica,distinct beneath,24
 male flower calyx lobes,count,8,Diospyros argentea,lobes 4,28
-male flower stamens,arrangement,8,Diospyros,often in two whorls,8
+male flower stamens,fusion,8,Diospyros blumutensis,single or joined in pairs,33
 female flower calyx lobes,count,7,Diospyros argentea,lobes 4,28
 female flower corolla,indumentum,7,Diospyros andamanica,densely hairy,24
 female flower corolla,presence,7,Diospyros areolata,corolla unknown,27
 fruits,texture,7,Ebenaceae,Fruit fleshy,7
 male flower calyx tube,indumentum,7,Diospyros apiculata,densely hairy,25
+male flower stamens,arrangement,7,Diospyros andamanica,inserted at receptacle,24
 seeds,presence,7,Diospyros areolata,Seeds unknown,27
 female flower calyx lobes,fusion,6,Diospyros apiculata,almost free to base,26
 female flower staminodes,description,6,Diospyros andamanica,staminodes absent,24
@@ -100,11 +101,11 @@ twigs,description,5,Diospyros argentea,Twigs slender,28
 bark,description,4,Diospyros foxworthyi,Bark dark,51
 female flower corolla lobes,arrangement,4,Diospyros cauliflora,overlapping,39
 female inflorescences,colour,4,Diospyros conformis,reddish,43
+fruit calyx,persistence,4,Diospyros bibracteata,persistent,31
 fruit calyx,venation,4,Diospyros dictyoneura,prominently veined,45
 fruits,size,4,Diospyros gambleana,1.5--2.5 cm,54
 leaf blade,size,4,Diospyros confertiflora,2.5--11 x 1--5 cm,41
 male flower calyx lobes,fusion,4,Diospyros clavigera,free,40
-male flower stamens,fusion,4,Diospyros ellipsoidea,usually joined into a central column,48
 male flowers,count,4,Ebenaceae,sometimes in clusters or solitary,7
 male flowers,description,4,Ebenaceae,Male flowers often in cymes,7
 resting bud,arrangement,4,Diospyros johorensis,imbricate,60
@@ -133,7 +134,8 @@ female flower pistil,fusion,2,Diospyros argentea,free,28
 female flower staminodes,indumentum,2,Diospyros dictyoneura,glabrous,45
 female flowers,arrangement,2,Diospyros toposioides,valvate,103
 female flowers,indumentum,2,Diospyros toposioides,glabrous outside and inside,103
-flower calyx,description,2,Ebenaceae,persistent,7
+female inflorescence bracts,persistence,2,Diospyros toposia,bracts and bracteoles caducous,102
+flower calyx,persistence,2,Ebenaceae,persistent,7
 leaf margin,venation,2,Diospyros,pinniveined,8
 leaf midrib,venation,2,Diospyros clavigera,lateral veins 3--8 on either side of the midrib,40
 male flower calyx lobes,size,2,Diospyros bejaudii,2--4 mm,30
@@ -148,7 +150,7 @@ seeds,count,2,Diospyros bejaudii,Seeds to 4 or 8,30
 seeds,description,2,Ebenaceae,Seeds usually oblong,7
 bark,indumentum,1,Diospyros venosa var. venosa,Twigs glabrous when young,112
 female flower calyx lobes,colour,1,Diospyros singaporensis,lobes green,93
-female flower calyx lobes,texture,1,Diospyros sumatrana,leafy,99
+female flower calyx lobes,texture,1,Diospyros maingayi,leathery,70
 female flower corolla,count,1,Diospyros buxifolia,corolla 4--5-merous,37
 female flower corolla lobes,colour,1,Diospyros toposioides,yellow,103
 female flower corolla tube,size,1,Diospyros variegata,6--7 x 2--3 mm,109
@@ -158,14 +160,15 @@ female inflorescence bracts,glands,1,Diospyros adenophora,pitted glands present,
 female inflorescences,size,1,Diospyros clavigera,10--25 mm long,40
 flower calyx,arrangement,1,Diospyros,the lobes imbricate (overlapping) or valvate (not overlapping),8
 flower calyx,count,1,Ebenaceae,calyx 3--8-lobed,7
+flower calyx,description,1,Diospyros,distally divided into lobes or teeth,8
 flower calyx,fusion,1,Diospyros,calyx joined at base,8
 flower calyx lobes,arrangement,1,Ebenaceae,lobes valvate or overlapping in bud,7
 flower corolla,count,1,Ebenaceae,corolla 3--8-lobed,7
 flower corolla,description,1,Diospyros,corolla with a narrow (salver-form) or bulging (urceolate) tube bearing spreading lobes at the mouth,8
 flower corolla lobes,arrangement,1,Ebenaceae,rarely overlapping or valvate,7
 flower corolla lobes,description,1,Ebenaceae,lobes convolute,7
-flower filaments,count,1,Ebenaceae,filaments free or joined in pairs,7
 flower filaments,description,1,Ebenaceae,in female flowers not fully developed or absent,7
+flower filaments,fusion,1,Ebenaceae,filaments free or joined in pairs,7
 flower pistil,count,1,Ebenaceae,2--16-locular,7
 flower pistil,description,1,Ebenaceae,in male flowers pistil rudimentary or absent,7
 flower pistil,fusion,1,Ebenaceae,free or basally joined,7
@@ -183,17 +186,19 @@ leaf blade,count,1,Diospyros styraciformis,4--9 on either side of the midrib,96
 leaf intercostal venation,indumentum,1,Diospyros brandisiana,glabrescent,36
 leaf midrib,count,1,Diospyros latisepala,4--10 on either side of the midrib,66
 male flower calyx,fusion,1,Diospyros apiculata,calyx campanulate but lobes almost free to base,25
-male flower calyx lobes,texture,1,Diospyros sumatrana,leafy,99
 male flower corolla,colour,1,Diospyros foxworthyi,white or ‘brick pink’ (FRI 20027),51
 male flower corolla,texture,1,Diospyros argentea,fleshy,28
 male flower corolla lobes,colour,1,Diospyros sumatrana,lobes orange to yellow,99
 male flower corolla tube,colour,1,Diospyros sumatrana,tube pale yellowish to white,99
-male flower filaments,count,1,Diospyros,filaments free or joined in pairs,9
+male flower filaments,count,1,Diospyros,2-locular,9
 male flower filaments,description,1,Diospyros,triads or larger fascicles,9
+male flower filaments,fusion,1,Diospyros,filaments free or joined in pairs,9
 male flower pistil,description,1,Diospyros,pistillode represented by a small sterile lump of tissue or absent,9
 male flowers,colour,1,Diospyros ferrea var. ferrea,cream-colured to yellowish,50
 male flowers,presence,1,Diospyros tristis,Male flowers unknown,105
+male inflorescence bracts,persistence,1,Diospyros toposioides,bracts and bracteoles caducous,103
 male inflorescences,glands,1,Diospyros adenophora,2--2.3 each with pitted glands,22
+male inflorescences,persistence,1,Diospyros adenophora,persistent,22
 male inflorescences,size,1,Diospyros subrhomboidea,3--4 x 2--2.5 mm,97
 resting bud,count,1,Diospyros johorensis,3.4--3.6 x 3--3.2,60
 resting bud,size,1,Diospyros longipilosa,resting buds linear 4--7 x 3.5--4 mm,68

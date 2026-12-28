@@ -122,7 +122,7 @@ leaf base,description,7,Horsfieldia macilenta,(rounded to short),162
 male flower,description,7,Horsfieldia,reniform,145
 male flower androecium,count,7,Horsfieldia flocculosa,1.2--1.5(--2) mm long,156
 male flower androphore,count,7,Horsfieldia crassifolia,androphore 0.2(--0.3) mm long,154
-male flower synandrium,description,7,Endocomia,synandrium small,131
+male flower synandrium,description,7,Endocomia,(depressed),131
 peduncle,description,7,Myristica depressa,slightly flattened,241
 pericarp,description,7,Endocomia,pericarp thin or thick,132
 aril,colour,6,Knema communis,ripening bright red,192
@@ -221,7 +221,7 @@ leaf blade,count,2,Knema furfuracea,(10--),198
 leaf lower surface,count,2,Myristica guatteriifolia,with scattered emergents 0.5(--2) mm long,246
 lobes,size,2,Endocomia canarioides,lobes inside with pale hairs 0.2--0.3 mm long,133
 male flower,count,2,Horsfieldia grandis,1.2--1.8(--2) mm diameter,159
-male flower androecium,indumentum,2,Endocomia,glabrous,131
+male flower androecium,indumentum,2,Endocomia,glabrous,132
 male flower anther locules,indumentum,2,Myristica cinnamomea,minutely pubescent,237
 male flower base,count,2,Horsfieldia flocculosa,often faintly 4-angular in cross section,156
 male flower bud,indumentum,2,Knema curtisii var. paludosa,partially tending to become glabrescent,198
