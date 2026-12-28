@@ -487,6 +487,16 @@ row (step 6), and the undecided cases ("Open questions for the user").
   growth form stays `fern`. A length smaller than the width of a narrow organ
   ("narrowly ovate 6--9 x 6--25 mm") is a unit slip: score the width, keep the
   length unmapped and ask.
+  Provisional (Aspleniaceae, Beentje_2020 questions 3--7): "3-pinnatisect" ->
+  `bipinnate` and "4-pinnatisect" -> `tripinnate`; fronds "tufted in groups of
+  8--20" -> `leaf_count`, as "7--12 per plant"; "proliferous" fronds (plantlets
+  or buds near the apex) -> `vegetative_reproduction_ability = vegetative` and
+  `clonal_spread_mechanism = viviparous` (a "bulbil" -> `aboveground_clonal`),
+  "not proliferous" unmapped; a pinna base or margin described side by side
+  ("basiscopic base cuneate, acroscopic base truncate") -> one row per side,
+  with `entity_measured = pinnae basiscopic side` or `pinnae acroscopic side`;
+  "marginal vein" -> `leaf_intramarginal_vein`. "Dimidiate" pinnae have no
+  level.
 - **Rheophytes** (stream-side plants). The word alone is no level: score the
   substrate the text prints ("lithophytic rheophyte on rock faces ... by
   streams" -> `lithophyte`, *Oreogrammitis universa*, Parris_2010). Add
