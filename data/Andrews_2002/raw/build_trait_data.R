@@ -34,14 +34,8 @@ dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary
 local_terms <- list(
   plant_growth_form = c("\\bclimbing$" = "climber"),
-  plant_growth_substrate = c("\\bterrestrial\\b" = "terrestrial"),
   stem_growth_habit = c("\\berect shrub\\b" = "erect"),
-  stem_branching_form = c("\\bmultistemmed\\b" = "multi-stemmed"),
-  leaf_margin = c("\\bteeth\\b" = "toothed"),
-  leaf_glaucousness = c("\\bsomewhat glaucous\\b" = "subglaucous"),
-  leaf_petiole_presence = c("\\b(sub)?sessile\\b" = "petiole_absent"),
-  fruit_type = c("\\bberry-like\\b" = ""),
-  flower_gynoecium_placentation = c("\\bpendent from the apex\\b" = "apical")
+  leaf_margin = c("\\bteeth\\b" = "toothed")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -409,9 +403,6 @@ parse_description <- function(p) {
     # an unqualified state beside a rarer one is the usual state
     mutate(
       cq = flora_usually(cq, value_type == "mode"),
-      # not beside "more often" (I. spicata)
-      cq = if ("more often" %in% cq) na_if(cq, "usually") else cq,
-
       .by = c(sentence, piece, trait, entity_measured)
     ) |>
     select(-sentence, -piece)
