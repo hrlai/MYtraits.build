@@ -1,0 +1,46 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,10,Caprifoliaceae,"Fifteen genera with about 400 species, cosmopolitan, mostly in the temperate regions of N America and E Asia and montane tropical areas. In Sabah and Sarawak, represented by 2 genera with 8 species.",107
+leaf,venation,8,Viburnum,pinnately or palmately (non-Bornean taxa) veined,108
+stigma,description,8,Caprifoliaceae,style simple with capitate or lobed stigma,107
+fruit,shape,7,Viburnum amplificatum,bilobed in cross-section,110
+lateral veins,count,7,Viburnum amplificatum,"lateral veins 5--8 pairs, visible but not prominent on both surfaces",109
+midrib,shape,7,Viburnum amplificatum,"midrib flat and slightly sunken above, raised and rounded beneath",109
+ovary,shape,7,Viburnum amplificatum,ovary slightly oblong,110
+stamens,arrangement,7,Caprifoliaceae,"stamens inserted on the corolla tube, usually as many as corolla lobes",107
+young parts,indumentum,7,Viburnum amplificatum,Young parts sparsely hairy to almost glabrous,109
+calyx lobes,shape,6,Viburnum amplificatum,"lobes 5, narrowly ellipsoid",110
+flower buds,shape,6,Viburnum amplificatum,Flower buds ovoid to subglobose,110
+leaf,shape,6,Viburnum amplificatum,apex cuspidate,109
+calyx,size,5,Viburnum amplificatum,calyx tube c. 1.5 mm long,110
+inner bark,colour,4,Viburnum amplificatum,inner bark pale cream,109
+leaf,glands,4,Viburnum beccarii,"midrib flat beneath, at base on both sides without distinct glands",110
+leaf,surface,4,Viburnum beccarii,"Leaves thick-coriaceous, densely punctate on both surfaces, not shiny above",110
+bracteoles,presence,3,Viburnum hispidulum,bracteoles present,113
+bracts,size,2,Viburnum,"bracts and bracteoles usually small, caducous",108
+calyx,shape,2,Viburnum,"calyx tube turbinate or cylindrical, limb 5-toothed",108
+fruit,colour,2,Viburnum beccarii,"green with reddish base when young, ripening blackish red",110
+fruit,description,2,Viburnum,crowned by persistent calyx and style,108
+inflorescence,count,2,Viburnum amplificatum,primary rays to 7,110
+ovary,indumentum,2,Viburnum beccarii,"ovary glabrous, cylindrical",110
+ovules,count,2,Caprifoliaceae,"ovules 1 to numerous, pendulous, anatropous",107
+sapwood,colour,2,Viburnum amplificatum,Sapwood white,109
+seeds,shape,2,Viburnum,Seeds oblong,108
+seeds,texture,2,Caprifoliaceae,"testa bony, rarely membranous",107
+style,size,2,Viburnum,"style short, conical",108
+anthers,count,1,Caprifoliaceae,"2-locular, the locules parallel",107
+bracts,persistence,1,Viburnum,"bracts and bracteoles usually small, caducous",108
+bracts,presence,1,Viburnum lutescens,"bracts and bracteoles present, hairy",115
+calyx,colour,1,Viburnum vernicosum,"calyx green, narrowly triangular",117
+calyx,fusion,1,Caprifoliaceae,"calyx (4--)5-lobed or toothed, the lobes usually small, calyx tube fused to the ovary",107
+calyx lobes,count,1,Caprifoliaceae,"calyx (4--)5-lobed or toothed, the lobes usually small, calyx tube fused to the ovary",107
+corolla,shape,1,Caprifoliaceae,"corolla (3--)5-lobed or sometimes 2-limbed, lobes imbricate in bud, corolla tube variable from very short to long and narrow",107
+corolla lobes,count,1,Caprifoliaceae,"corolla (3--)5-lobed or sometimes 2-limbed, lobes imbricate in bud, corolla tube variable from very short to long and narrow",107
+corolla lobes,shape,1,Viburnum beccarii,"petals white, tubular, lobes 5, acute",110
+filaments,shape,1,Viburnum vernicosum,"filaments thick, attached to the base of corolla",117
+ovary,count,1,Viburnum,ovary 1-locular,108
+seeds,count,1,Caprifoliaceae,Seeds one to several per fruit,107
+seeds,description,1,Viburnum,testa horny or stony; endosperm often hard and copiously folded,108
+stamens,count,1,Caprifoliaceae,"stamens inserted on the corolla tube, usually as many as corolla lobes",107
+stigma,count,1,Viburnum,stigmas 3,108
+stipule,presence,1,Caprifoliaceae,sometimes with stipules,107
+style,division,1,Caprifoliaceae,style simple with capitate or lobed stigma,107

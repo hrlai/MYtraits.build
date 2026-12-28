@@ -1,0 +1,6 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Pisonia grandis,type,BM,,R. Brown,s.n.,,north coast of Australia,,Australia,"Type, p.253",Printed only as type.
+Pisonia umbellifera,type,BM,,Forster,s.n.,,Tanna,,,"Type, p.255",Type of the basionym Ceodes umbellifera; printed only as type.
+Pisonia umbellifera,figure specimen,,,Podzorski,SMHI 985,,,,,"Fig. 1, p.254",Fig. 1 A and B.
+Pisonia umbellifera,figure specimen,,,Leonardo Co,3410,,,,,"Fig. 1, p.254",Fig. 1 C and D.
+Pisonia umbellifera,figure specimen,,,Saw et al.,FRI 40010,,,,,"Fig. 1, p.254",Fig. 1 E.
