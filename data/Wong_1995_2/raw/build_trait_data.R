@@ -104,7 +104,7 @@ family <- taxon(
   ),
   C(
     "stamens 5--many, fused and grouped into 3--5 fascicles",
-    n("flower_fertile_stamens_count", "5"),
+    n("flower_fertile_stamens_count", "5--many"),
     filament_fusion("fused", "connate"),
     "stamens | arrangement | fascicles"
   ),
@@ -607,15 +607,7 @@ own <- bind_rows(
   glaucum,
   maingayi,
   sumatranum
-) |>
-  # "5--many" gives the lower bound only
-  mutate(
-    value_type = if_else(
-      trait %in% "flower_fertile_stamens_count",
-      "minimum",
-      value_type
-    )
-  )
+)
 flags <- distinct(own, block, rank) |>
   mutate(
     status = if_else(
