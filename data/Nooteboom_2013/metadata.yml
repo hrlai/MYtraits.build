@@ -1,0 +1,431 @@
+source:
+  dataset:
+    key: Nooteboom_2013
+    bibtype: InBook
+    year: 2013
+    author: H. P. Nooteboom
+    title: Davalliaceae
+    booktitle:
+      'Flora of Peninsular Malaysia, Series I: Ferns and Lycophytes, Volume 2'
+    editor: B. S. Parris and R. Kiew and R. C. K. Chung and L. G. Saw
+    series: Malayan Forest Records No. 48
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 73--96
+    isbn: 978-967-5221-94-1
+    doi: 10.26525/FPM12008
+  source:
+  - key: Holttum_1968
+    bibtype: Book
+    year: 1968
+    author: R. E. Holttum
+    title: 'A Revised Flora of Malaya 2: Ferns of Malaya'
+    edition: 2nd
+    publisher: Government Printing Office
+    place: Singapore
+contributors:
+  data_collectors:
+    - last_name: Nooteboom
+      given_name: H. P.
+      ORCID: .na
+      affiliation: Netherlands Centre for Biodiversity Naturalis (Section NHN), Leiden University, Leiden, The Netherlands
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2013'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description:
+    Davalliaceae (Davallia, 13 species of mostly epiphytic ferns) of Peninsular
+    Malaysia and Singapore.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF text
+    layer (pdf pages 7--30, printed 73--96) read with flora_read_pdf_lines()
+    and segmented by raw/segment_source.R. No page was image-checked:
+    flora_layer_flags() flagged only the front matter, the four figure pages,
+    the short last text page, the plates and a blank page. Descriptions were
+    split into ";" clauses and "," pieces outside parentheses;
+    raw/build_trait_data.R scores named pieces by hand (Jaman_2020 pattern)
+    and keeps every other piece verbatim as an unmapped row. Substrate and
+    height above ground come from the Ecology paragraphs. Fern mappings follow
+    SKILL.md step 4 (stipe to petiole, lamina to leaf, pinnae, pinnules and
+    segments to leaflet traits with entity_measured). Ranges are minimum and
+    maximum; parenthetical extremes are extreme_range rows. Growth form, frond
+    arrangement and rhizome habit of the genus are copied down. Population
+    region is Peninsular Malaysia (FPM guide) for the species' own rows, except
+    D. parvula, which is known in the region only from Singapore.
+  original_file:
+    Davalliaceae.pdf (Nooteboom 2013, Flora of Peninsular Malaysia Series I
+    vol. 2, pp. 73--96)
+  notes: |
+    Mapped and unmapped rows share raw/trait_data.csv; raw/unmapped_terms.csv
+    summarises the unmapped rows. Unmapped characters with no trait in
+    config/traits.yml: rhizome diameter, wax and scales; stipe colour, scales
+    and groove; petiolule length; false veins; sori, indusia, receptacles and
+    gametophytes. Colour of young fronds (D. divaricata "bright red when
+    young", D. heterophylla) is unmapped: leaf_surface_colour_juvenile_leaves
+    is for juvenile-phase leaves, not young adult leaves. Distribution,
+    Ecology (altitude, forest type, light), Conservation status, Uses,
+    Taxonomy and Notes are kept as unmapped sentences, including those with a
+    scored statement. D. denticulata and D. solida have one variety each in
+    the region, which holds the description. The two varieties of D.
+    trichomanoides inherit the species values. Types, types of synonyms and
+    figure specimens are in raw/Nooteboom_2013_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: form
+    category: entity_context
+    var_in: form
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Apex of the ultimate segments (entity_measured), where both printed states are levels.'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fronds ''alternately in two ranks'' on the rhizome (genus) scored as distichous and copied to every taxon.'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Pinnate to tripinnate and 3-foliate laminae scored as compound; sterile and fertile fronds kept apart by entity_measured where described apart.'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina ''glabrous'' or ''bearing multicellular hairs or glabrous'' (entity_measured lamina). Hairs on scales and stipes not scored.'
+  - var_in: leaf_heterophylly
+    unit_in: .na
+    trait_name: leaf_heterophylly
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Strongly dimorphic sterile and fertile fronds scored as anisophyllous (Nooteboom_2013 question 2).'
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Division of the lamina as printed; one level per printed term (Nooteboom_2013 question 5).'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina length, stipe excluded; entity_measured lamina or sterile fronds (SKILL.md step 4, Ferns).'
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Margin of sterile fronds (D. heterophylla) and sterile lateral pinnae (D. triphylla).'
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'D. solida, cited from Holttum (1968); all leaves dropped and replaced almost at once scored as brevi_deciduous (Nooteboom_2013 question 7).'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outline of laminae, pinnae, pinnules and ultimate pinnae; entity_measured names the division. Deltoid scored as deltate (Nooteboom_2013 question 12).'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina width; entity_measured lamina, sterile fronds or fertile fronds.'
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of pinnae, pinnules and segments; entity_measured names the division as printed (longest pinnae, longest pinnules, ultimate segments). First dimension of ''a x b'' is length.'
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Width of pinnae, pinnules and segments; second dimension of ''a x b''.'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe length (SKILL.md step 4, Ferns). ''to'' values are maxima.'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fern, from the ferns volume; scored at genus rank and copied to every taxon (Nooteboom_2013 question 1).'
+  - var_in: plant_growth_substrate
+    unit_in: .na
+    trait_name: plant_growth_substrate
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Epiphytic, lithophytic or terrestrial, from the Ecology paragraphs; one row per commonness word.'
+  - var_in: plant_height_epiphyte
+    unit_in: unit
+    trait_name: plant_height_epiphyte
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Height above ground at which the plant grows on trees, from the Ecology paragraphs; ''to'' values are maxima.'
+  - var_in: rhizome_form
+    unit_in: .na
+    trait_name: rhizome_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Rhizome ''creeping, long'' (genus) scored as long_creeping and copied to every taxon (Nooteboom_2013 question 1).'
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Rhizome ''creeping'' (genus), copied to every taxon (Nooteboom_2013 question 1).'
+substitutions:
+  - trait_name: leaf_arrangement
+    find: in_two_ranks
+    replace: distichous
+  - trait_name: leaf_compoundness
+    find: imparipinnate simple
+    replace: compound simple
+  - trait_name: leaf_compoundness
+    find: pinnate
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: simple trifoliate
+    replace: simple compound
+  - trait_name: leaf_hairs_adult_leaves
+    find: hairs glabrous
+    replace: hairy glabrous
+  - trait_name: leaf_heterophylly
+    find: dimorphic
+    replace: anisophyllous
+  - trait_name: leaf_heterophylly
+    find: dimorphous
+    replace: anisophyllous
+  - trait_name: leaf_lamina_division
+    find: imparipinnate pinnatilobed
+    replace: pinnately_compound pinnately_lobed
+  - trait_name: leaf_lamina_division
+    find: lobed_almost_to_the_midrib
+    replace: pinnatisect
+  - trait_name: leaf_lamina_division
+    find: pinnate
+    replace: pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: pinnate bipinnate tripinnate pinnatifid 3-foliate
+    replace: pinnately_compound bipinnate tripinnate pinnatifid trifoliate
+  - trait_name: leaf_lamina_division
+    find: pinnatilobed
+    replace: pinnately_lobed
+  - trait_name: leaf_margin_posture
+    find: recurved revolute
+    replace: revolute
+  - trait_name: leaf_phenology
+    find: drops_all_its_leaves
+    replace: brevi_deciduous
+  - trait_name: leaf_shape
+    find: deltoid
+    replace: deltate
+  - trait_name: leaf_shape
+    find: deltoid linear oblong
+    replace: deltate linear oblong
+  - trait_name: leaf_shape
+    find: deltoid linear oblong ovate
+    replace: deltate linear oblong ovate
+  - trait_name: leaf_shape
+    find: deltoid linear triangular narrowly_ovate
+    replace: deltate linear triangular narrowly_ovate
+  - trait_name: leaf_shape
+    find: deltoid linear triangular narrowly_ovate ovate
+    replace: deltate linear triangular narrowly_ovate ovate
+  - trait_name: leaf_shape
+    find: deltoid narrowly_ovate ovate
+    replace: deltate narrowly_ovate ovate
+  - trait_name: leaf_shape
+    find: deltoid ovate
+    replace: deltate ovate
+  - trait_name: leaf_shape
+    find: deltoid rhomboid linear triangular narrowly_ovate ovate
+    replace: deltate rhomboidal linear triangular narrowly_ovate ovate
+  - trait_name: leaf_shape
+    find: linear oblong rhomboid
+    replace: linear oblong rhomboidal
+  - trait_name: plant_growth_form
+    find: fronds
+    replace: fern
+  - trait_name: plant_growth_substrate
+    find: epiphyte lithophytic
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: epiphytes
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic lithophytic
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: lithophytic
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_rocks epiphytic
+    replace: lithophyte epiphyte
+  - trait_name: rhizome_form
+    find: creeping_long
+    replace: long_creeping
+taxonomic_updates:
+  - find: Davallia denticulata var. denticulata
+    replace: Davallia denticulata
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Davallia hymenophylloides
+    replace: Davallia affinis
+    reason: 'Manual alignment: the treatment names Davallia hymenophylloides (Blume) Kuhn, which
+      WCVP (version 16) places under Davallia affinis; automatic matching took the homonym
+      (Blume) Baker, a synonym of Lindsaea pectinata (MYtraits curation, 2026-12-29)'
+    taxonomic_resolution: species
+  - find: Davallia trichomanoides var. trichomanoides
+    replace: Davallia trichomanoides
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1:
+    'Growth form and rhizome: the description never says "fern"; growth form is
+    scored fern because the family is in the ferns volume. The genus rhizome
+    "creeping, long" (p. 73) is scored as stem_growth_habit = creeping and
+    rhizome_form = long_creeping. All three are copied from the genus to the 15
+    described taxa. Confirm.'
+  question2:
+    'Dimorphic fronds: "strongly dimorphic" sterile and fertile fronds (D.
+    dimorpha, D. heterophylla) and the "dimorphous" fronds of the form of D.
+    repens formerly named D. vestita are scored leaf_heterophylly =
+    anisophyllous (3 rows). "Not or slightly dimorphic" and "slightly to
+    strongly dimorphic" fronds are unmapped. Jaman_2020 question 9 left
+    dimorphic pinnules unmapped. Confirm, or leave all unmapped.'
+  question3:
+    'Unit slips: three sizes give a length smaller than the width for a narrow
+    shape: fertile lamina of D. heterophylla "4--16 x 5--25 mm" (p. 83), and D.
+    triphylla (p. 95) sterile terminal pinnae "9--35 x 10--40 mm" and lateral
+    pinnae "narrowly ovate 6--9 x 6--25 mm". The lengths are probably in cm.
+    Widths are scored in mm and lengths are unmapped. Confirm cm for the
+    lengths.'
+  question4:
+    'Margin of part of the lamina: "margins distinctly crenulate to dentate at
+    least towards apex" (D. angustata p. 76, D. triphylla p. 95) is unmapped,
+    as in Jaman_2020. Confirm, or score toothed_crenate and toothed_dentate.'
+  question5:
+    'Division terms with no level in leaf_lamina_division: "quadripinnate" (D.
+    denticulata, D. trichomanoides) and "pectinate" (D. pectinata, D. repens)
+    are dropped and the other printed levels are scored. "Pinnatilobed" (D.
+    angustata, D. heterophylla, D. triphylla) is scored pinnately_lobed.
+    Confirm, or add levels centrally.'
+  question6:
+    'Lobes and single fronds as leaflets: D. pectinata has a simple, pinnatifid
+    lamina, but its lobes are called "longest pinnae" and are scored as leaflet
+    length and width. In D. triphylla "terminal pinna or simple frond" gives
+    one size for a leaflet or a whole lamina, scored as leaflet. Confirm.'
+  question7:
+    'Brief leaf shedding: D. solida "at intervals it drops all its leaves which
+    are replaced almost at once by new growth" (cited from Holttum 1968) is
+    scored leaf_phenology = brevi_deciduous (1 row). Confirm.'
+  question8:
+    'D. parvula is known in the region only from Singapore. Its values are
+    scored with a blank population_region, and its substrate comes from
+    "Elsewhere epiphytic or lithophytic" (p. 86), stated for plants outside
+    Peninsular Malaysia. Confirm, or drop the substrate row.'
+  question9:
+    'D. trichomanoides var. lorrainii "grows in similar habitats to var.
+    trichomanoides" (epiphyte or lithophytic). The substrate is not scored for
+    var. lorrainii. Decide whether such a comparison carries the value over.'
+  question10:
+    'Informal forms of D. repens: the Note describes a "common form" (fronds
+    lobed almost to the midrib) and a form formerly named D. vestita (pinnate,
+    dimorphous fronds). Four rows are scored with these names in the form
+    context, "almost to the midrib" as pinnatisect. Confirm.'
+  question11:
+    'Candidate traits (no fitting trait in config/traits.yml): rhizome diameter
+    without scales (12 taxa), petiolule length (8 taxa), rhizome scales, false
+    veins, and desiccation tolerance ("fronds curl up", D. repens p. 88). All
+    unmapped. Decide whether any should become traits centrally.'
+  question12:
+    'Deltoid: "deltoid" laminae, pinnae and pinnules are scored leaf_shape =
+    deltate. The shared dictionary does not map deltoid, because of a use in
+    Adema_1996. Confirm for ferns.'
