@@ -233,6 +233,10 @@ Numata_2000_config <- dataset_configure("data/Numata_2000/metadata.yml", definit
 Numata_2000_raw <- dataset_process("data/Numata_2000/data.csv", Numata_2000_config, schema, resource_metadata, unit_conversions)
 Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
 
+Parris_2010_config <- dataset_configure("data/Parris_2010/metadata.yml", definitions)
+Parris_2010_raw <- dataset_process("data/Parris_2010/data.csv", Parris_2010_config, schema, resource_metadata, unit_conversions)
+Parris_2010 <- dataset_update_taxonomy(Parris_2010_raw, taxon_list)
+
 Pereira_1996_config <- dataset_configure("data/Pereira_1996/metadata.yml", definitions)
 Pereira_1996_raw <- dataset_process("data/Pereira_1996/data.csv", Pereira_1996_config, schema, resource_metadata, unit_conversions)
 Pereira_1996 <- dataset_update_taxonomy(Pereira_1996_raw, taxon_list)
@@ -402,6 +406,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010,
   NorEzzawanis_2010_2,
   Numata_2000,
+  Parris_2010,
   Pereira_1996,
   Phoon_2012,
   Pinard_2002,
