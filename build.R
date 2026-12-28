@@ -353,6 +353,10 @@ Yao_2010_config <- dataset_configure("data/Yao_2010/metadata.yml", definitions)
 Yao_2010_raw <- dataset_process("data/Yao_2010/data.csv", Yao_2010_config, schema, resource_metadata, unit_conversions)
 Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
 
+Yao_2015_config <- dataset_configure("data/Yao_2015/metadata.yml", definitions)
+Yao_2015_raw <- dataset_process("data/Yao_2015/data.csv", Yao_2015_config, schema, resource_metadata, unit_conversions)
+Yao_2015 <- dataset_update_taxonomy(Yao_2015_raw, taxon_list)
+
 Yii_1996_config <- dataset_configure("data/Yii_1996/metadata.yml", definitions)
 Yii_1996_raw <- dataset_process("data/Yii_1996/data.csv", Yii_1996_config, schema, resource_metadata, unit_conversions)
 Yii_1996 <- dataset_update_taxonomy(Yii_1996_raw, taxon_list)
@@ -444,6 +448,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Wright_2024,
   Wright_2024_2,
   Yao_2010,
+  Yao_2015,
   Yii_1996,
   NULL)
 

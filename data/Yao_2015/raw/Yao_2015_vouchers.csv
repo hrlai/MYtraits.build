@@ -1,0 +1,82 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aristolochia acuminata,holotype,P-LA,,Commerson,s.n.,,"cultivé au Jardin de Mr Poivre, Mauritius [Inde, Isle de France]",,Mauritius,"Type, p.9",
+Aristolochia acuminata,isotype,P,,Commerson,s.n.,,"cultivé au Jardin de Mr Poivre, Mauritius [Inde, Isle de France]",,Mauritius,"Type, p.9",
+Aristolochia acuminata,isotype,P-JU,3908,Commerson,s.n.,,"cultivé au Jardin de Mr Poivre, Mauritius [Inde, Isle de France]",,Mauritius,"Type, p.9",
+Aristolochia acuminata,type,MPU,18735,Chamisso,s.n.,,"Cavite Province, Romanzoff Expedition",Luzon,Philippines,"Type, p.9",Type of the synonym Aristolochia tagala Cham.
+Aristolochia acuminata,type,K,978959; 978960; 978961; 978962,Wallich,2705,,Irawaddi,,Myanmar,"Type, p.9",Type of the synonym Aristolochia roxburghiana Klotzsch.
+Aristolochia acuminata,figure specimen,,,,FRI 65588,,,,,"Figure caption, p.10",Fig. 1 A--B; collector not printed
+Aristolochia curtisii,lectotype,K,674010,Curtis,330,,Government Hill,Penang,Malaysia,"Type, p.11",Designated here (Yao 2015).
+Aristolochia curtisii,isolectotype,BM,950682,Curtis,330,,Government Hill,Penang,Malaysia,"Type, p.11",
+Aristolochia curtisii,isolectotype,SING,59536,Curtis,330,,Government Hill,Penang,Malaysia,"Type, p.11",
+Aristolochia curtisii,description specimen,CAL,,King's Collector,1453,,,,,"Note, p.12",Flower described from Gamble's drawing on this sheet.
+Aristolochia foveolata,type,BM,,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,type,BO,acc. no. 108745,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,type,K,820368; 820369,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,type,L,38884,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,type,NY,285567,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,type,US,105833,Ramos,BS 30370,,Catanduanes,,Philippines,"Type, p.12",
+Aristolochia foveolata,figure specimen,,,,FRI 57891,,,,,"Figure caption, p.10",Fig. 1 C--D; collector not printed
+Aristolochia jackii,possible type,,,Jack,s.n.,,"West Coast, Natal",Sumatra,Indonesia,"Type, p.13",Type of Aristolochia hastata Jack nom. illeg.; specimen probably lost.
+Aristolochia jackii,lectotype,K,820376,Motley,233,,Labuan Is.,Borneo,Malaysia,"Type, p.13",Lectotype of the synonym Aristolochia ungulifolia Mast. designated here (Yao 2015).
+Aristolochia minutiflora,lectotype,K,674005,Ridley,8022,,"Dindings, Lumut",Perak,Malaysia,"Type, p.14",Designated here (Yao 2015).
+Aristolochia minutiflora,isolectotype,BM,950684,Ridley,8022,,"Dindings, Lumut",Perak,Malaysia,"Type, p.14",
+Aristolochia minutiflora,isolectotype,SING,59493,Ridley,8022,,"Dindings, Lumut",Perak,Malaysia,"Type, p.14",
+Aristolochia minutiflora,lectotype,K,674001,Wray,2997,,Bt. Larut [Maxwell Hill],Perak,Malaysia,"Type, p.14",Lectotype of the synonym var. dolabrata Gamble designated here (Yao 2015).
+Aristolochia minutiflora,isolectotype,SING,116680,Wray,2997,,Bt. Larut [Maxwell Hill],Perak,Malaysia,"Type, p.14",Type of the synonym var. dolabrata Gamble.
+Aristolochia vallisicola,holotype,SING,78162,Kiew,RK 4879,1999-11-26,"Genting Highlands, Awana Waterfall",Pahang,Malaysia,"Type, p.16",
+Aristolochia vallisicola,figure specimen,,,Kiew,RK 4879,,,,,"Figure caption, p.10",Fig. 1 E--F
+Thottea anthonysamyi,holotype,SING,15182,Anthonysamy,s.n.,1987-10-13,"Tapah, disturbed forest in [a] rubber estate",Perak,Malaysia,"Type, p.19",Also the source of Fig. 2 B.
+Thottea anthonysamyi,isotype,SING,15183,Anthonysamy,s.n.,1987-10-13,"Tapah, disturbed forest in [a] rubber estate",Perak,Malaysia,"Type, p.19",
+Thottea anthonysamyi,isotype,SING,15178,Anthonysamy,s.n.,1987-10-13,"Tapah, disturbed forest in [a] rubber estate",Perak,Malaysia,"Type, p.19",Also the source of Fig. 2 A.
+Thottea anthonysamyi,isotype,SING,15179,Anthonysamy,s.n.,1987-10-13,"Tapah, disturbed forest in [a] rubber estate",Perak,Malaysia,"Type, p.19",Also the source of Fig. 2 C--D.
+Thottea dependens,holotype,K,575923,Lobb,289,,"'Singapore' (see notes)",,,"Type, p.21",Type of the basionym Lobbia dependens Planch.
+Thottea dependens,isotype,K,575922; 575924,Lobb,289,,"'Singapore' (see notes)",,,"Type, p.21",Type of the basionym Lobbia dependens Planch.
+Thottea dependens,isotype,BM,950665,Lobb,289,,"'Singapore' (see notes)",,,"Type, p.21",Type of the basionym Lobbia dependens Planch.
+Thottea dependens,isotype,E,317719; 317720,Lobb,289,,"'Singapore' (see notes)",,,"Type, p.21",Type of the basionym Lobbia dependens Planch.
+Thottea dependens,holotype,K-W,575918,Wallich,6648B,,,Penang,Malaysia,"Type, p.21",Type of the synonym Piper arborescens Roxb. ex Wall.
+Thottea grandiflora,holotype,C,,Koenig,s.n.,,,Melaka,Malaysia,"Type, p.23",
+Thottea grandiflora,isotype,C,,Koenig,s.n.,,,Melaka,Malaysia,"Type, p.23",2 sheets
+Thottea grandiflora,isotype,BM,950666,Koenig,s.n.,,,Melaka,Malaysia,"Type, p.23",
+Thottea kamarudiniana,holotype,UKMB,,Sani et al.,SM 449,2004-06-06,"Pasir Raja FR [Kampung Pasir Raja], Track to big Chengal",Terengganu,Malaysia,"Type, p.24",2 sterile sheets with a colour photograph; also the source of Fig. 3 B.
+Thottea kamarudiniana,figure specimen,,,,FRI 65595,,,,,"Figure caption, p.25",Fig. 3 A; collector not printed
+Thottea longipedunculata,holotype,KEP,78121,Motan,KEP 94538,1960-07-13,"Tanah Merah, Kemahang FR, Compartment 65",Kelantan,Malaysia,"Type, p.26",Also the source of Fig. 4.
+Thottea papilionis,holotype,KEP,192442,Yao et al.,FRI 65421,2009-03-31,"Tapah, orchard on Sg. Batang Padang north bank",Perak,Malaysia,"Type, p.29",Also the source of Fig. 5.
+Thottea papilionis,isotype,K,,Yao et al.,FRI 65421,2009-03-31,"Tapah, orchard on Sg. Batang Padang north bank",Perak,Malaysia,"Type, p.29",
+Thottea papilionis,isotype,L,,Yao et al.,FRI 65421,2009-03-31,"Tapah, orchard on Sg. Batang Padang north bank",Perak,Malaysia,"Type, p.29",
+Thottea parviflora,lectotype,SING,97415,Ridley,14580,,Temenggor [Temango],Perak,Malaysia,"Type, p.29",
+Thottea parviflora,isolectotype,BM,950667,Ridley,14580,,Temenggor [Temango],Perak,Malaysia,"Type, p.29",
+Thottea parviflora,isolectotype,K,634535,Ridley,14580,,Temenggor [Temango],Perak,Malaysia,"Type, p.29",
+Thottea piperiformis,holotype,K,634532,Griffith,s.n.,,Ayer Panas [Ayer Punnus],Melaka,Malaysia,"Type, p.30",Type of the basionym Asiphonia piperiformis Griff.
+Thottea piperiformis,isotype,K,634533,Griffith,s.n.,,Ayer Panas [Ayer Punnus],Melaka,Malaysia,"Type, p.30",Type of the basionym Asiphonia piperiformis Griff.
+Thottea piperiformis,isotype,BM,950672,Griffith,s.n.,,Ayer Panas [Ayer Punnus],Melaka,Malaysia,"Type, p.30",Type of the basionym Asiphonia piperiformis Griff.
+Thottea piperiformis,lectotype,K,634530,Cuming,2333,,,Melaka,Malaysia,"Type, p.30",Lectotype of the synonym Strakaea melastomaefolia C.Presl designated here (Yao 2015).
+Thottea piperiformis,isolectotype,BM,,Cuming,2333,,,Melaka,Malaysia,"Type, p.30",Type of the synonym Strakaea melastomaefolia C.Presl.
+Thottea piperiformis,isolectotype,K,634529; 634531,Cuming,2333,,,Melaka,Malaysia,"Type, p.30",Type of the synonym Strakaea melastomaefolia C.Presl.
+Thottea piperiformis,isolectotype,L,38895,Cuming,2333,,,Melaka,Malaysia,"Type, p.30",Type of the synonym Strakaea melastomaefolia C.Presl.
+Thottea piscodora,holotype,KEP,192446,Yao et al.,FRI 65443,2009-04-08,"Kemaman, Rasau Kerteh FR",Terengganu,Malaysia,"Type, p.32",Also the source of Fig. 6.
+Thottea piscodora,isotype,K,,Yao et al.,FRI 65443,2009-04-08,"Kemaman, Rasau Kerteh FR",Terengganu,Malaysia,"Type, p.32",
+Thottea piscodora,isotype,L,,Yao et al.,FRI 65443,2009-04-08,"Kemaman, Rasau Kerteh FR",Terengganu,Malaysia,"Type, p.32",
+Thottea piscodora,isotype,SING,,Yao et al.,FRI 65443,2009-04-08,"Kemaman, Rasau Kerteh FR",Terengganu,Malaysia,"Type, p.32",
+Thottea praetermissa,holotype,KEP,192448,Anthonysamy,SA 917,,Asahan,Melaka,Malaysia,"Type, p.34",Also the source of Fig. 7 A--B.
+Thottea praetermissa,isotype,SING,15180,Anthonysamy,SA 917,,Asahan,Melaka,Malaysia,"Type, p.34",
+Thottea praetermissa,figure specimen,,,Gwee et al.,SING-MS 20,,,,,"Figure caption, p.35",Fig. 7 C--E
+Thottea reflexa,holotype,KEP,192444,Yao et al.,FRI 65597,2011-06-29,Lata Tembakah Recreational Forest,Terengganu,Malaysia,"Type, p.36",Also the source of Fig. 8.
+Thottea reflexa,isotype,K,,Yao et al.,FRI 65597,2011-06-29,Lata Tembakah Recreational Forest,Terengganu,Malaysia,"Type, p.36",
+Thottea reflexa,isotype,L,,Yao et al.,FRI 65597,2011-06-29,Lata Tembakah Recreational Forest,Terengganu,Malaysia,"Type, p.36",
+Thottea ruthiae,holotype,KEP,192449,Kiew,RK 2703,1988-05-09,"Jertih, hydro-intake across river from Kampung La",Terengganu,Malaysia,"Type, p.38",A rehydrated flower preserved in spirit; also the source of Fig. 9.
+Thottea sumatrana,holotype,NY,285523,Rahmat si Boeea,5259,,,Sumatra,Indonesia,"Type, p.40",Type of the basionym Apama sumatrana Merr. (printed '(not si Toroes)').
+Thottea sumatrana,isotype,MICH,1000100A; 1000100B,Rahmat si Boeea,5259,,,Sumatra,Indonesia,"Type, p.40",Type of the basionym Apama sumatrana Merr.
+Thottea sumatrana,isotype,MIN,1002810,Rahmat si Boeea,5259,,,Sumatra,Indonesia,"Type, p.40",Type of the basionym Apama sumatrana Merr.
+Thottea sumatrana,isotype,UC,530356,Rahmat si Boeea,5259,,,Sumatra,Indonesia,"Type, p.40",Type of the basionym Apama sumatrana Merr.
+Thottea sumatrana,isotype,US,105817,Rahmat si Boeea,5259,,,Sumatra,Indonesia,"Type, p.40",Type of the basionym Apama sumatrana Merr.
+Thottea terengganuensis,holotype,KEP,192450,Sam & Mohd Aidil,FRI 68960,2009-04-21,"Dungun, Jengai FR",Terengganu,Malaysia,"Type, p.41","Also the source of Fig. 10 A, C--E."
+Thottea terengganuensis,isotype,K,,Sam & Mohd Aidil,FRI 68960,2009-04-21,"Dungun, Jengai FR",Terengganu,Malaysia,"Type, p.41",
+Thottea terengganuensis,isotype,L,,Sam & Mohd Aidil,FRI 68960,2009-04-21,"Dungun, Jengai FR",Terengganu,Malaysia,"Type, p.41",
+Thottea terengganuensis,figure specimen,,,,FRI 65444,,,,,"Figure caption, p.42",Fig. 10 B; collector not printed
+Thottea tomentosa,lectotype,L,38821,Blume,'1690',,Java,,Indonesia,"Type, p.43",Type of the basionym Ceramium tomentosum Blume.
+Thottea tomentosa,isolectotype,L,38822,Blume,'1690',,Java,,Indonesia,"Type, p.43",Type of the basionym Ceramium tomentosum Blume.
+Thottea tomentosa,holotype,K,634536,Kurz,s.n.,,South Andaman,,India,"Type, p.43",Type of the synonym Bragantia tomentosa var. lanuginosa Hook. f.
+Thottea tricornis,holotype,K,575919,Maingay,1819,,,Melaka,Malaysia,"Type, p.45",Also numbered Kew Distr. No. 1319.
+Thottea tricornis,isotype,BM,950668,Maingay,1819,,,Melaka,Malaysia,"Type, p.45",Also numbered Kew Distr. No. 1319.
+Thottea tricornis,isotype,K,575920; 575921,Maingay,1819,,,Melaka,Malaysia,"Type, p.45",Also numbered Kew Distr. No. 1319.
+Thottea tricornis,isotype,L,38825,Maingay,1819,,,Melaka,Malaysia,"Type, p.45",Also numbered Kew Distr. No. 1319.

@@ -1,0 +1,2 @@
+pattern,replacement,page,reason
+"outline,(?=12\.5)","outline, ",11,"space missing after the comma before a size (A. curtisii lamina)"
