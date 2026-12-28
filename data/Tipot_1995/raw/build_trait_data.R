@@ -1055,22 +1055,8 @@ sections <- read_csv(
     )
   )
 
-members <- flags |>
-  filter(rank == "species") |>
-  mutate(genus = word(block, 1), group = NA_character_, species = block)
-stopifnot(all(sections$block %in% flags$block))
-copied <- own |>
-  mutate(pdf_page = printed_page - page_offset) |>
-  (\(d) {
-    flora_copy_down(
-      filter(d, rank %in% c("family", "genus")),
-      filter(d, rank == "species"),
-      members
-    )
-  })()
-message("Not copied down:")
-print(attr(copied, "rejected"), n = 50)
-
+# Three species described only in the key to genera, scored by hand; they
+# take the family values as the numbered species do.
 manual <- read_csv(
   file.path(raw_dir, "manual_rows.csv"),
   col_types = cols(
@@ -1080,11 +1066,38 @@ manual <- read_csv(
   ),
   na = ""
 )
+members <- bind_rows(
+  flags,
+  distinct(manual, block = taxon_name, rank = taxon_rank)
+) |>
+  filter(rank == "species") |>
+  mutate(genus = word(block, 1), group = NA_character_, species = block)
+stopifnot(all(sections$block %in% flags$block))
+copied <- own |>
+  mutate(pdf_page = printed_page - page_offset) |>
+  (\(d) {
+    flora_copy_down(
+      filter(d, rank %in% c("family", "genus")),
+      bind_rows(
+        filter(d, rank == "species"),
+        rename(
+          filter(manual, !is.na(trait)),
+          block = taxon_name,
+          rank = taxon_rank,
+          cq = commonness_qualifier
+        )
+      ),
+      members
+    )
+  })()
+message("Not copied down:")
+print(attr(copied, "rejected"), n = 50)
 
 out <- bind_rows(own, sections, copied) |>
   transmute(
     taxon_name = block,
-    taxon_rank = flags$rank[match(block, flags$block)],
+    taxon_rank = members$rank[match(block, members$block)] |>
+      coalesce(flags$rank[match(block, flags$block)]),
     entity_type = "species",
     rank_scored_from,
     commonness_qualifier = cq,
@@ -1121,7 +1134,7 @@ write_csv(
   na = ""
 )
 
-key_flag <- "Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
+key_flag <- "Described only in an annotation in the key to genera; scored in full by hand (raw/manual_rows.csv)."
 flags |>
   transmute(
     taxon_name = block,
@@ -1135,7 +1148,7 @@ flags |>
   ) |>
   bind_rows(
     distinct(manual, taxon_name, taxon_rank) |>
-      mutate(status = "key annotation", flag = key_flag)
+      mutate(status = "accepted", flag = key_flag)
   ) |>
   left_join(
     out |>

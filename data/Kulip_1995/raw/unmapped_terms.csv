@@ -33,6 +33,7 @@ flower,size,3,Simaroubaceae,"Flowers usually small, regular, unisexual or bisexu
 inflorescence,indumentum,3,Ailanthus integrifolia,"Inflorescences to c. 40 cm long, glabrous, pedicels to c. 15 mm long",424
 lateral veins,arrangement,3,Irvingia malayana,"midrib raised above; lateral veins 10--16 pairs, looping and joining at margin, prominent on both surfaces",434
 ovules,arrangement,3,Simaroubaceae,"ovule one in each carpel, anatropous, placentation axile",421
+petiole,shape,3,Allantospermum borneense,"stalks blackish, channelled above, 0.5--4.4 cm long",429
 seed,shape,3,Ailanthus,"Seeds flat, orbicular or obovate or somewhat triangular, without endosperm",423
 sepals,arrangement,3,Allantospermum borneense,"sepals white, boat-shaped, 3--4 x 2 mm, rounded at the apex, reflexed at anthesis",429
 sepals,count,3,Simaroubaceae,"sepals 3--5, almost always partly united",421
@@ -55,7 +56,6 @@ leaflet,shape,2,Ailanthus integrifolia,"base very oblique or sickle-shaped, apex
 ovary,indumentum,2,Ailanthus integrifolia,"ovary 5, usually densely puberulous",424
 petals,count,2,Ailanthus,"petals 5--6, induplicate-valvate in bud, concave",423
 petals,size,2,Quassia,"petals imbricate or contorted in bud, longer than the calyx, sometimes very long",436
-petiole,shape,2,Allantospermum borneense,"stalks blackish, channelled above, 0.5--4.4 cm long",429
 plant,branching,2,Eurycoma longifolia,"Spindly unbranched tree or shrub, to 8 m tall and 15 cm diameter, or with a few upright branches, each crowned by an umbrella-like rosette of leaves",433
 sepals,indumentum,2,Picrasma javanica,"sepals glabrous to puberulous, triangular to ovate, c. 1 mm",435
 sepals,shape,2,Allantospermum borneense,"sepals white, boat-shaped, 3--4 x 2 mm, rounded at the apex, reflexed at anthesis",429

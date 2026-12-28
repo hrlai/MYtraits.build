@@ -33,7 +33,7 @@ dataset:
   description: |
     To describe the morphology, distribution and ecology of the Alangiaceae of
     Sabah and Sarawak, represented by Alangium (8 described species and 2
-    climbers treated only in the key), as part of the Tree Flora of Sabah and
+    climbers described only in the key), as part of the Tree Flora of Sabah and
     Sarawak.
   basis_of_record: preserved_specimen
   life_stage: adult
@@ -48,7 +48,7 @@ dataset:
     from the same electronic file, so a slip made when the 1995 print was
     retyped would not show; one such slip is suspected (question 1). Every
     clause was also checked by script to be a verbatim part of the text layer.
-    Keys were used only for the growth form of A. scandens, and the figure
+    Keys were used only for the description of A. scandens, and the figure
     caption (read from the image) for vouchers only. Each value keeps the
     clause it came from (trait_value_raw), the source term (trait_value) and
     the page. Several values are listed in text order, and alternatives
@@ -75,7 +75,8 @@ dataset:
     names here are kept as printed. The three varieties of A. javanicum are
     described only in the key to varieties: they are not scored and inherit
     nothing; their annotations are kept as unmapped records. A. scandens is
-    described only in the key to species, so only its growth form is scored;
+    described only in the key to species and scored in full, from its key lead
+    and the text after its name;
     the unnamed "Alangium sp. 1" is not scored. The excluded A. kinabaluense
     is not scored. The fruit and seed of A. circulare are unknown, so no fruit
     or seed value is copied to it. Species values have population region Sabah
@@ -684,6 +685,9 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttresses'
     replace: 'buttressed'
+  - trait_name: leaf_base_shape
+    find: 'subcordate rounded'
+    replace: 'cordate rounded'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

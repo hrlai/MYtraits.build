@@ -39,9 +39,9 @@ dataset:
     (11 genera, 48 species), extracted from the family treatment in the Tree
     Flora of Sabah and Sarawak. The treatment keeps the traditional family;
     the World Checklist of Vascular Plants places these genera in Malvaceae.
-    The climbing genus Byttneria, the shrubby genus Abroma and the herb or
-    shrub Melochia corchorifolia are annotated only in keys; only their
-    habit is included.
+    The climbing genus Byttneria and the shrubby genus Abroma are annotated
+    only in keys; only their habit is included. The herb or shrub Melochia
+    corchorifolia, described only in a key, is included in full.
   basis_of_record: preserved_specimen
   life_stage: adult
   sampling_strategy: |
@@ -55,7 +55,8 @@ dataset:
     p. 342 confirmed; flora_read_pdf_lines() reads it as the sign.
     raw/segment_source.R segments the text; keys, running heads and figure
     captions are dropped, except the descriptions of the three varieties of
-    Sterculia rubiginosa printed inside the key to varieties.
+    Sterculia rubiginosa printed inside the key to varieties and that of
+    Melochia corchorifolia in the key to Melochia species.
     raw/build_trait_data.R splits each family, genus, species and variety
     description into sentences, ';' pieces and ',' clauses, assigns each
     clause to an organ and scores configured traits. Every unscored clause
@@ -89,11 +90,12 @@ dataset:
     have nomenclature only and are not scored. The climbing genus Byttneria
     (c. 4 species) and the shrubby genus Abroma (less than 4 m tall) are
     described only by genus annotations in the key to genera (pp.
-    332--333), and Melochia corchorifolia (herbs or shrubs, recorded in
-    Borneo with no Sabah or Sarawak locality) only in the key to Melochia
-    species (p. 362). Only their habit is scored, at their own rank and not
+    332--333). Only their habit is scored, at their own rank and not
     copied down (raw/manual_rows.csv; standing rule, user 2026-11-04); each
-    annotation is kept as one unmapped row. All are listed in
+    annotation is kept as one unmapped row. Melochia corchorifolia (herbs or
+    shrubs) is described only in the key to Melochia species (p. 362) and
+    scored in full; it is recorded in Borneo with no Sabah or Sarawak
+    locality, so its population region is blank. All are listed in
     raw/taxon_flags.csv. Family and genus descriptions are kept as family-
     and genus-rank records as well as copied to member taxa. Species and
     variety description values have population region Sabah and Sarawak
@@ -104,12 +106,12 @@ dataset:
     are not traits. Sizes of winged seeds (Pterospermum, Pterygota,
     Melochia) include the wing and are not scored. Kleinhovia hospita
     prints its leaves as "(3--)6--16 x (--3)6--16 cm", a source typo whose
-    intended value is not certain; the size stays unmapped. Of 5,022 rows
-    in raw/trait_data.csv, 2,229 are mapped (1,945 from the taxa's own
-    descriptions and the hand rows, 45 copied from the family, 107 from
-    genera, 132 inherited by the Sterculia rubiginosa varieties) and 2,793
-    are unmapped: 2,306 description clauses, 484 sentences of Distribution,
-    Ecology, Uses, Notes and vernacular names, and the 3 key annotations.
+    intended value is not certain; the size stays unmapped. Of 5,067 rows
+    in raw/trait_data.csv, 2,339 are mapped (1,991 from the taxa's own
+    descriptions and the hand rows, 46 copied from the family, 164 from
+    genera, 138 inherited by the Sterculia rubiginosa varieties) and 2,728
+    are unmapped: 2,240 description clauses, 484 sentences of Distribution,
+    Ecology, Uses, Notes and vernacular names, and 4 key annotation rows.
     The most frequent unmapped characters are leaf texture, stipule
     persistence, lateral vein number, petiole indumentum, sapwood and inner
     bark colour, calyx form and lobe shape, androgynophore size and
@@ -1264,6 +1266,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'ovoid laterally_compressed'
     replace: 'ovoid flattened'
+  - trait_name: inflorescence_type
+    find: 'capitate'
+    replace: 'head'
 taxonomic_updates:
   - find: Sterculia coccinea var. coccinea
     replace: Sterculia coccinea

@@ -29,11 +29,11 @@ filaments,description,17,Rutaceae,filaments free or fused basally,351
 inflorescences,indumentum,17,Pleiospermium,hairy,407
 trichomes,indumentum,17,Lunasia,All vegetative and reproductive parts with grey to reddish brown scale-like and/or star-shaped hairs,379
 fruit wall,glands,16,Rutaceae,usually glandular,351
+leaflets,count,16,Clausena,usually 5--9(--31),369
 leaflets,description,15,Burkillanthus,becoming stiff when older,361
 leaflets,texture,15,Burkillanthus,leaflets thinly leathery,361
 style,indumentum,15,Burkillanthus,glabrous,361
 disc,indumentum,14,Clausena,glabrous,369
-leaflets,count,14,Clausena,usually 5--9(--31),369
 anthers,glands,13,Rutaceae,often gland-tipped,351
 embryo,description,12,Rutaceae,embryo straight or curved,351
 buds,indumentum,11,Glycosmis chlorosperma,minutely hairy,373
@@ -153,6 +153,7 @@ margin,venation,1,Tetractomia,pinnately veined,412
 ovules,description,1,Rutaceae,rarely more,351
 pedicels,size,1,Monanthocitrus oblanceolata,on pedicels to 1 cm long,405
 peduncles,size,1,Murraya paniculata var. paniculata,peduncle 1--4 cm long,407
+petals,colour,1,Zanthoxylum scandens,petals occasionally purple-margined,417
 pulp,count,1,Citrus macroptera var. macroptera,segments 10--12,366
 rachis,indumentum,1,Clausena calciphila,rachis glabrescent,370
 seeds,colour,1,Micromelum minutum var. minutum,Seeds with green,400

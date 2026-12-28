@@ -50,7 +50,7 @@ dataset:
     file, so a slip made when the 1995 print was retyped would not show;
     all ranges ascend and none looks run together. Every clause was
     also checked by script to be a verbatim part of the text layer. Keys
-    were not used, except the habit of the three species described only in
+    were not used, except the text on the three species described only in
     the key to genera; figure captions were used for vouchers only. Each
     value keeps the clause it came from (trait_value_raw), the source term
     (trait_value) and the page. Several values are listed in text order, and
@@ -73,9 +73,9 @@ dataset:
     Family and genus descriptions are kept as family- and genus-rank records
     as well as copied to member species. Erythropalum scandens, Olax
     imbricata and Ximenia americana are described only in annotations of the
-    key to genera: only their habit is scored (raw/manual_rows.csv), and no
-    family values are copied to them. Species values have population region
-    Sabah and Sarawak; family, genus and copied values have none. Every
+    key to genera: everything the annotation states is scored by hand
+    (raw/manual_rows.csv), and family values are copied to them. Species
+    values have population region Sabah and Sarawak; family, genus and copied values have none. Every
     clause with no trait in config/traits.yml stays in raw/trait_data.csv as
     an unmapped record (summary in raw/unmapped_terms.csv): vein number and
     relief, pellucid dots, twig form, inner bark and sapwood colour, trunk
@@ -854,6 +854,9 @@ substitutions:
   - trait_name: stem_base_form
     find: 'fluted buttress'
     replace: 'fluted buttressed'
+  - trait_name: fruit_colour
+    find: 'reddish'
+    replace: 'red'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

@@ -52,6 +52,8 @@ Severinia paniculata,species,accepted,31,
 Tetractomia tetrandrum,species,accepted,39,
 Zanthoxylum avicennae,species,accepted,34,
 Zanthoxylum myriacanthum,species,accepted,39,
+Zanthoxylum scandens,species,accepted,15,"Scandent shrub described only in the key to Zanthoxylum species (p. 417), in full: scored like the numbered species."
+Zanthoxylum nitidum,species,accepted,16,"Scandent shrub described only in the key to Zanthoxylum species (p. 417), in full: scored like the numbered species."
 Toddalia,genus,annotation only,1,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."
 Luvunga,genus,annotation only,1,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."
 Paramignya,genus,annotation only,2,"Scandent genus annotated only in the key to native genera; habit scored at genus rank (raw/manual_rows.csv), rest of the annotation unmapped."
@@ -67,5 +69,3 @@ Clausena lansium,species,annotation only,0,"Cultivated; annotated only in the ke
 Glycosmis parviflora,species,annotation only,0,"Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."
 Murraya koenigii,species,annotation only,0,"Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."
 Murraya exotica,species,annotation only,0,"Cultivated; annotated only in the key with origin and uses; no habit stated, nothing to score."
-Zanthoxylum scandens,species,annotation only,1,"Scandent shrub annotated only in the key; habit scored (raw/manual_rows.csv), rest of the annotation unmapped."
-Zanthoxylum nitidum,species,annotation only,1,"Scandent shrub annotated only in the key; habit scored (raw/manual_rows.csv), rest of the annotation unmapped."

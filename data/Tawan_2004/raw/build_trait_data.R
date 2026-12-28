@@ -668,37 +668,11 @@ key_species <- c(
   "Wikstroemia brachyantha",
   "Wikstroemia indica"
 )
-key_paras <- manual |>
-  filter(taxon_name %in% key_species) |>
-  separate_wider_regex(
-    trait_value_raw,
-    c(
-      Description = ".*?",
-      " (?=Borneo, Java|Borneo and the Phil|India, SE Asia)",
-      Annotation = ".*"
-    )
-  ) |>
-  pivot_longer(
-    c(Description, Annotation),
-    names_to = "section",
-    values_to = "text"
-  ) |>
-  transmute(
-    block = taxon_name,
-    rank = taxon_rank,
-    section,
-    # as in the segmented text
-    text = str_replace_all(
-      text,
-      c("--" = "\u2013", "(?<=\\d) x (?=\\d)" = " \u00d7 ")
-    ),
-    pdf_page,
-    printed_page,
-    # each annotation is on one page
-    line_start = list(1),
-    line_pdf_page = as.list(pdf_page),
-    line_printed_page = as.list(printed_page)
-  )
+key_paras <- flora_key_paras(
+  manual,
+  key_species,
+  until = "Borneo, Java|Borneo and the Phil|India, SE Asia"
+)
 manual <- filter(manual, taxon_name %notin% key_species)
 paras <- bind_rows(paras, key_paras)
 

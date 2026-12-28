@@ -985,21 +985,38 @@ rotundifolium <- taxon(
   C("reddish when ripe", k("fruit_colour", note = ripe))
 )
 
+# Described only in the key to species: the lead (leaf texture, domatia,
+# inflorescence) and the annotation after it are its whole description.
 scandens <- taxon(
   "Alangium scandens",
   "species",
   region = region,
-  S("Key to Alangium species"),
+  S("Description in key"),
   P(6),
+  C("Woody climber", k("plant_growth_form", "woody_climber", "climber_woody")),
   C(
-    "Woody climber",
-    k(
-      "plant_growth_form",
-      "woody_climber",
-      "climber_woody",
-      note = "Described only in the key to species."
-    )
-  )
+    "Leaves ovate to ovate-elliptic, 8--15.5 x 3.5--6 cm",
+    k("leaf_shape", "ovate elliptic", "ovate elliptical"),
+    lw("leaf", "8--15.5 x 3.5--6 cm")
+  ),
+  C("chartaceous to thinly coriaceous", k("leaf_constitution")),
+  C("Leaf thinly chartaceous, without domatia", "leaf | domatia | absent"),
+  C(
+    "base subcordate to rounded",
+    k("leaf_base_shape", "subcordate rounded", "cordate rounded")
+  ),
+  C("apex acuminate", k("leaf_apex_shape")),
+  C("lateral veins 6--7 pairs", veins),
+  C(
+    "stalk hairy, 1--1.5 cm long",
+    v("petiole_length", "1--1.5 cm"),
+    "petiole | indumentum"
+  ),
+  C(
+    "Inflorescence with stalk up to 4 cm long",
+    v("inflorescence_peduncle_length", "to 4 cm")
+  ),
+  C("17--30 flowers", n("flowers_per_inflorescence", "17--30"))
 )
 
 own <- bind_rows(
@@ -1018,7 +1035,7 @@ key_var <- "Described only in the key to varieties: not scored, inherits nothing
 flags <- tribble(
   ~block                              , ~rank     , ~status          , ~flag                                                      ,
   "Alangiaceae"                       , "family"  , "accepted"       , "One genus; the treatment has no family description."      ,
-  "Alangium scandens"                 , "species" , "key annotation" , "Described only in the key to species: habit only."        ,
+  "Alangium scandens"                 , "species" , "accepted"       , "Described only in the key to species: scored in full."    ,
   "Alangium sp. 1"                    , "species" , "unnamed"        , "Unnamed woody climber in the key to species: not scored." ,
   "Alangium javanicum var. javanicum" , "variety" , "key annotation" , key_var                                                    ,
   "Alangium javanicum var. meyeri"    , "variety" , "key annotation" , key_var                                                    ,
@@ -1079,11 +1096,9 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# The fruit and seed of A. circulare are unknown; A. scandens is known here
-# only from the key, so it takes no genus values.
+# The fruit and seed of A. circulare are unknown.
 copied <- filter(
   copied,
-  block != "Alangium scandens",
   !(block == "Alangium circulare" & str_detect(trait, "^(fruit|seed)"))
 )
 out <- bind_rows(own, sections, copied) |>

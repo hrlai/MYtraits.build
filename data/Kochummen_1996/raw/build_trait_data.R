@@ -32,8 +32,9 @@
 # - Mangifera pentandra and M. odorata are described inside the key to
 #   Mangifera species as introduced, cultivated species; they are scored like
 #   native species with a note and a blank population_region (standing rule).
-#   Rhus borneensis is described inside the key to Rhus species: only its
-#   habit is scored (raw/manual_rows.csv), as for Pegia in the key to genera.
+#   Rhus borneensis is described inside the key to Rhus species and scored
+#   like the numbered species. Only the habit of the genus Pegia, in the key
+#   to genera, is scored (raw/manual_rows.csv).
 # - Colours on dried specimens are not scored.
 suppressPackageStartupMessages(library(tidyverse))
 source("data/Kochummen_1996/raw/segment_source.R")
@@ -52,8 +53,8 @@ fixes <- read_csv(
   col_types = cols(.default = "c", page = "i")
 )
 
-# key-described taxa: habit by hand only; their text stays unmapped
-key_only <- c("Pegia", "Rhus borneensis")
+# key-described genus: habit by hand only; its text stays unmapped
+key_only <- "Pegia"
 cultivated <- c("Mangifera pentandra", "Mangifera odorata")
 cultivated_note <- paste(
   "Introduced species known only in cultivation, described inside the key to",
@@ -1371,7 +1372,7 @@ flags <- taxa |>
       block %in% cultivated ~
         "Introduced, known only in cultivation; described inside the key to Mangifera species (pp. 34--35); scored like a native species with a blank population_region (Kochummen_1996 question 1).",
       block == "Rhus borneensis" ~
-        "Described only inside the key to Rhus species (p. 70); habit scored by hand (raw/manual_rows.csv), the rest unmapped (Kochummen_1996 question 1).",
+        "Described only inside the key to Rhus species (p. 70): scored like the numbered species (Kochummen_1996 question 1).",
       block %in% sole_species ~
         "Only species of its genus in Sabah and Sarawak; heading unnumbered.",
       rank == "variety" ~

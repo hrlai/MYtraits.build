@@ -11,6 +11,6 @@ Scorodocarpus borneensis,species,accepted,49,
 Strombosia,genus,accepted,15,
 Strombosia javanica,species,accepted,47,
 Strombosia ceylanica,species,accepted,46,
-Erythropalum scandens,species,key annotation,2,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
-Ximenia americana,species,key annotation,1,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
-Olax imbricata,species,key annotation,1,"Described only in an annotation in the key to genera; growth form scored at species rank (raw/manual_rows.csv), rest of the annotation unmapped."
+Erythropalum scandens,species,accepted,10,Described only in an annotation in the key to genera; scored in full by hand (raw/manual_rows.csv).
+Ximenia americana,species,accepted,8,Described only in an annotation in the key to genera; scored in full by hand (raw/manual_rows.csv).
+Olax imbricata,species,accepted,7,Described only in an annotation in the key to genera; scored in full by hand (raw/manual_rows.csv).
