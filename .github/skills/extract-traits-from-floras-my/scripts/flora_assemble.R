@@ -696,6 +696,8 @@ flora_vein_hairs <- function(rows) {
 
   hit <- is.na(rows$trait) &
     rows$taxon_rank %notin% c("family", "genus") &
+    # a taxon kept unscored on purpose stays so ("Aquilaria sp. 1", Tawan_2004)
+    rows$taxon_name %in% rows$taxon_name[!is.na(rows$trait)] &
     str_detect(
       coalesce(organ, ""),
       "leaf|leaves|leaflet|lamina|blade|midrib|vein|venation"
@@ -741,7 +743,12 @@ flora_vein_hairs <- function(rows) {
   })
   silent <- rows |>
     filter(taxon_rank %notin% c("family", "genus", "species")) |>
-    filter(!any(trait %in% tr), .by = taxon_name) |>
+    # only where the dataset lets it inherit: not a subspecies given only in a
+    # key (Prance_1995)
+    filter(
+      !any(trait %in% tr) & any(rank_scored_from %in% "species"),
+      .by = taxon_name
+    ) |>
     summarise(
       infra_rank = first(taxon_rank),
       infra_pos = max(.pos) + 0.5,

@@ -485,23 +485,31 @@ stopifnot(
 )
 
 # flora_vein_hairs(): a midrib clause gives a value, turns glabrous into hairy,
-# is inherited, and leaves a leaf already scored hairy alone
+# is inherited, and leaves a leaf already scored hairy alone. A taxon with no
+# scored row, or an infraspecific taxon that inherits nothing, stays as it is.
 vr <- tribble(
   ~taxon_name    , ~taxon_rank  , ~trait                    , ~trait_value_raw       , ~notes                                  ,
   "A a"          , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"         ,
+  "A a"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
   "A a subsp. x" , "subspecies" , "leaf_length"             , "5 cm"                 , NA                                      ,
+  "A a subsp. y" , "subspecies" , "leaf_length"             , "6 cm"                 , NA                                      ,
   "A b"          , "species"    , "leaf_hairs_adult_leaves" , "glabrous"             , NA                                      ,
   "A b"          , "species"    , NA                        , "midrib hairy"         , "UNMAPPED: leaflet midrib | indumentum" ,
   "A c"          , "species"    , "leaf_hairs_adult_leaves" , "hairy below"          , NA                                      ,
   "A c"          , "species"    , NA                        , "midrib hairy"         , "UNMAPPED: midrib | indumentum"         ,
   "A d"          , "species"    , NA                        , "papery, veins hairy"  , "UNMAPPED: lamina | texture"            ,
-  "A e"          , "species"    , "leaf_hairs_adult_leaves" , "hairy on veins below" , NA
+  "A d"          , "species"    , "leaf_length"             , "5 cm"                 , NA                                      ,
+  "A e"          , "species"    , "leaf_hairs_adult_leaves" , "hairy on veins below" , NA                                      ,
+  "A sp. 1"      , "species"    , NA                        , "hairy on midrib"      , "UNMAPPED: leaves | indumentum"
 ) |>
   mutate(
-    trait_value = c(NA, "5", "glabrous", NA, "hairy", NA, NA, "hairy"),
+    trait_value = case_when(
+      trait == "leaf_length" ~ "5",
+      !is.na(trait) ~ str_extract(trait_value_raw, "glabrous|hairy")
+    ),
     trait_value_clean = trait_value,
     value_type = "mode",
-    rank_scored_from = NA_character_,
+    rank_scored_from = if_else(taxon_name == "A a subsp. x", "species", NA),
     commonness_qualifier = NA_character_,
     entity_measured = NA_character_,
     source_section = "Description"
@@ -518,7 +526,7 @@ stopifnot(
   vl$trait_value_raw[3] == "glabrous | midrib hairy",
   identical(is.na(vl$notes), c(FALSE, FALSE, FALSE, TRUE, FALSE, FALSE)),
   # used clauses go; one beside "hairy", or noted for its texture, stays
-  identical(vo$taxon_name[is.na(vo$trait)], c("A c", "A d")),
+  identical(vo$taxon_name[is.na(vo$trait)], c("A c", "A d", "A sp. 1")),
   identical(names(vo), names(vr))
 )
 cat("ok\n")
