@@ -485,6 +485,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   are `leaf_heterophylly = anisophyllous`. "Suberect" ("arched ascending")
   is `stem_growth_habit = decumbent`. Rhizophores, strobilus symmetry,
   sporophylls, arista length and spores have no trait: keep them unmapped.
+- **Small epiphytic ferns** (Grammitidaceae; provisional, Parris_2010
+  questions 2, 5, 8, 9 and 11). Read how the introduction defines its density
+  words: "occasional, < 1/mm2" hairs are a density, not a commonness word.
+  "Deeply pinnately divided" or "lobed" -> `pinnatipartite`; with "to
+  pinnate" or "or pinnate" both levels are one value and `leaf_compoundness`
+  stays unscored. "Stipes in whorls" -> `leaf_phyllotaxis = whorled`, "in two
+  rows" -> `leaf_arrangement = distichous`. "Stipes winged to base" ->
+  `petiole_shape = decurrent`. "Epiphyte 1--2 m up" is
+  `plant_height_epiphyte`, without a zero minimum. "110--510+ mm" keeps the
+  maximum, with a note that it is a lower bound. Fertile pinnae given both
+  unfolded and folded are scored unfolded.
 
 ## Sections other than the Description
 
