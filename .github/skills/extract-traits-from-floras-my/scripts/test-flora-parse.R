@@ -582,7 +582,25 @@ stopifnot(
   lev("flower_ovary_position", "ovary inferior") == "inferior",
   lev("flower_ovary_position", "half-inferior") == "half_inferior",
   lev("flower_anther_dehiscence", "by lengthwise slits") == "longitudinal_slit",
-  lev("leaf_lobation", "unlobed or lobed") == "unlobed lobed"
+  lev("leaf_lobation", "unlobed or lobed") == "unlobed lobed",
+  # fern terms of wave 6 round 2 (#348)
+  lev("leaf_shape", "narrowly lanceolate") == "narrowly_lanceolate",
+  lev("leaf_shape", "linear-oblanceolate") == "narrowly_oblanceolate",
+  lev("leaf_shape", "linear-lanceolate") == "linear lanceolate",
+  lev("leaf_shape", "linear-elliptic") == "linear_elliptical",
+  lev("leaf_shape", "narrowly triangular-oblong") ==
+    "narrowly_triangular oblong",
+  lev("leaf_shape", "deltoid to ovate") == "deltate ovate",
+  lev("leaf_lamina_division", "deeply pinnately divided") == "pinnatipartite",
+  lev("leaf_lamina_division", "entire to pinnatilobed") == "pinnately_lobed",
+  is.null(lev("leaf_lamina_division", "pinnately divided")),
+  lev("leaf_lamina_division", "3-foliate") == "trifoliate",
+  lev("leaf_heterophylly", "strongly dimorphic") == "anisophyllous",
+  is.null(lev("leaf_heterophylly", "not or slightly dimorphic")),
+  lev("rhizome_form", "short- to long-creeping") ==
+    "short_creeping long_creeping",
+  lev("plant_growth_substrate", "epiphytic or lithophytic") ==
+    "epiphyte lithophyte"
 )
 
 # wave 6 round 1 script fixes (#338)
