@@ -962,8 +962,8 @@ substitutions:
     find: 'elliptic'
     replace: 'elliptical'
   - trait_name: leaf_shape
-    find: 'elliptic lanceolate oblanceolate obovate broadly_ovate'
-    replace: 'elliptical lanceolate oblanceolate obovate widely_ovate'
+    find: 'strap-shaped elliptic lanceolate oblanceolate obovate broadly_ovate'
+    replace: 'strap-shaped elliptical lanceolate oblanceolate obovate widely_ovate'
   - trait_name: leaf_shape
     find: 'elliptic narrowly_obovate'
     replace: 'elliptical narrowly_obovate'

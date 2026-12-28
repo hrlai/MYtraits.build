@@ -54,7 +54,7 @@ Fagraea,genus,species,,,,,,inflorescence_type,x,"either without any branches (wi
 Fagraea,genus,species,,,,,,leaf_constitution,x,thin- to thick-coriaceous,coriaceous,coriaceous,mode,,"Description, p.191",9,191,,
 Fagraea,genus,species,,mostly,,,,leaf_hairs_adult_leaves,x,mostly glabrous,glabrous,glabrous,mode,,"Description, p.191",9,191,,
 Fagraea,genus,species,,mostly,,,,leaf_margin,x,margin mostly entire or crenulate (F. crenulata),entire,entire,mode,,"Description, p.191",9,191,,
-Fagraea,genus,species,,,,,,leaf_shape,x,"Leaves strap-shaped, elliptic, lanceolate, oblanceolate, obovate to broadly ovate",elliptic lanceolate oblanceolate obovate broadly_ovate,elliptical lanceolate oblanceolate obovate widely_ovate,mode,,"Description, p.191",9,191,,
+Fagraea,genus,species,,,,,,leaf_shape,x,"Leaves strap-shaped, elliptic, lanceolate, oblanceolate, obovate to broadly ovate",strap-shaped elliptic lanceolate oblanceolate obovate broadly_ovate,strap-shaped elliptical lanceolate oblanceolate obovate widely_ovate,mode,,"Description, p.191",9,191,,
 Fagraea,genus,species,,,,,,plant_growth_form,x,"Trees, shrubs, woody climbers, stranglers or epiphytes",trees shrubs woody_climbers,tree shrub climber_woody,mode,,"Description, p.191",9,191,,
 Fagraea,genus,species,,,,,,plant_growth_substrate,x,"Trees, shrubs, woody climbers, stranglers or epiphytes",stranglers epiphytes,hemiepiphyte epiphyte,mode,,"Description, p.191",9,191,,
 Fagraea,genus,species,,,,,,,,buttresses absent or very small,,,mode,,"Description, p.191",9,191,UNMAPPED: buttresses | presence,
