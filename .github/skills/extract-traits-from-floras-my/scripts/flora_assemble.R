@@ -928,6 +928,53 @@ flora_unmapped_character <- function(wording) {
   })
 }
 
+# Commonness of the rows of one trait in one piece of a sentence: a plain state
+# beside a rarer one is the `usually` state ("shrub, rarely climbing").
+# `applies` marks the rows the rule is for, such as `value_type == "mode"`.
+flora_rare_q <- c(
+  "sometimes",
+  "rarely",
+  "occasionally",
+  "very rarely",
+  "less often"
+)
+flora_usually <- function(cq, applies = TRUE) {
+  if_else(applies & is.na(cq) & any(cq %in% flora_rare_q), "usually", cq)
+}
+
+# The character an unscored clause is about, from its own words, for
+# flora_unmapped_note(). The first pattern that fits wins. Vectorised.
+flora_character_of <- function(x) {
+  lx <- str_to_lower(flora_strip_specimens(x))
+  case_when(
+    str_detect(lx, "\\d\\)?\\s?(µm|mm|cm|m)\\b") ~ "size",
+    str_detect(lx, "\\bglands?\\b|punctate|pellucid") ~ "glands",
+    str_detect(lx, paste0("glabr|lepidot|", flora_hair_re)) ~ "indumentum",
+    str_detect(lx, "\\bspin(es?|y|ous)\\b|prickl|thorn|armed") ~ "armature",
+    str_detect(
+      lx,
+      paste0(
+        "coriaceous|chartaceous|membran|papery|leathery|woody|fleshy|corky|",
+        "crustace|horny|bony|\\bhard\\b|rigid|brittle|fibrous|laminated|granular"
+      )
+    ) ~ "texture",
+    str_detect(lx, "vein|venation|reticulat|scalariform") ~ "venation",
+    str_detect(lx, "caducous|persistent|fugaceous|deciduous") ~ "persistence",
+    str_detect(lx, "connate|united|\\bfree\\b|adnate|joined|fused") ~ "fusion",
+    str_detect(lx, "\\d|solitary") ~ "count",
+    # word starts only: "paired" and "flowered" are not red
+    str_detect(
+      lx,
+      paste0(
+        "\\b(whit|yellow|green|brown|red|black|grey|purpl|orange|pink|cream|",
+        "crimson|mauve|violet|tawny|ochre)"
+      )
+    ) ~ "colour",
+    str_detect(lx, "valvate|imbricate|overlapping|inserted") ~ "arrangement",
+    .default = "description"
+  )
+}
+
 # Notes of an unmapped row: "UNMAPPED: <organ> | <character> | <detail>". The
 # organ is required (`section` for a whole Distribution, Ecology, ... paragraph
 # or sentence). A `character` wording that is not a listed character moves into

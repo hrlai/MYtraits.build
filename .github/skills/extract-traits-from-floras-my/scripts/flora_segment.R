@@ -221,3 +221,28 @@ flora_page_at <- function(par_row, pos) {
     printed = par_row$line_printed_page[[1]][k]
   )
 }
+
+# Adds `pdf_page` and `printed_page` to the clause table of one paragraph
+# (`cl$text`, in text order). `text` is the paragraph as split into clauses,
+# `par_row` its row as segmented: positions are scaled, since flora_norm() and
+# a dataset's prep() change the length a little. Each clause is looked for after
+# the one before it, so a short one ("glabrous") is not found on an earlier
+# page; one not found takes the page of the one before it.
+flora_chunk_pages <- function(cl, text, par_row) {
+  from <- 1L
+  pos <- integer(nrow(cl))
+  for (i in seq_len(nrow(cl))) {
+    start <- fixed(str_sub(coalesce(cl$text[i], ""), 1, 25))
+    from <- from +
+      coalesce(str_locate(str_sub(text, from), start)[1, 1], 1L) -
+      1L
+    pos[i] <- from
+  }
+  pages <- map(
+    round(pos * nchar(par_row$text) / max(nchar(text), 1)),
+    \(k) flora_page_at(par_row, k)
+  )
+  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
+  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl
+}

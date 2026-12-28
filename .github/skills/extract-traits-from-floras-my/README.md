@@ -304,7 +304,7 @@ new trait. See
 | Ferns | `data/Jaman_2020` | fern organs as leaf and leaflet traits |
 | Compound leaves | `data/Hou_2000` | leaf, leaflet and pinna sentences |
 
-`SKILL.md` lists every finished dataset and what each shows.
+`SKILL.md` lists a few more, one per pattern.
 
 ## What an LLM does, and how to audit it
 

@@ -1012,10 +1012,7 @@ parse_description <- function(p) {
       r
     }
   )
-  pos <- str_locate(text, fixed(str_sub(cl$text, 1, 25)))[, 1]
-  pages <- map(coalesce(pos, 1L), \(k) flora_page_at(p, k))
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   mapped <- cl |>
     filter(map_lgl(rows, \(r) !is.null(r) && nrow(r) > 0)) |>
     select(id, sentence, piece, piece_text, pdf_page, printed_page, rows) |>

@@ -88,6 +88,10 @@ tryCatch(
       p$text,
       c("Trees. Bracts c. 5 mm long.", "Fruits red.")
     ))
+    # each clause gets the page it starts on; one not found, the page before it
+    cl <- tibble(text = c("Trees", "Bracts c. 5", "5 mm long", "not there"))
+    cl <- flora_chunk_pages(cl, p$text[1], p[1, ])
+    stopifnot(identical(cl$pdf_page, c(1L, 1L, 2L, 2L)))
     cat("flora_source tests passed\n")
   },
   finally = unlink(dir, recursive = TRUE)

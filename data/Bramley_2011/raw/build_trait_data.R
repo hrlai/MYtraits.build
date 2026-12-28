@@ -761,25 +761,7 @@ parse_description <- function(p) {
     }
   }
   cl <- filter(cl, !is.na(text) | lengths(rows) > 0)
-  # page of each chunk
-  from <- 1L
-  pos <- integer(nrow(cl))
-  for (i in seq_len(nrow(cl))) {
-    k <- str_locate(
-      str_sub(text, from),
-      fixed(str_sub(coalesce(cl$text[i], ""), 1, 25))
-    )[1, 1]
-    if (!is.na(k)) {
-      from <- from + k - 1L
-    }
-    pos[i] <- from
-  }
-  pages <- map(
-    round(pos * nchar(p$text) / nchar(text)),
-    \(k) flora_page_at(p, k)
-  )
-  cl$pdf_page <- map_int(pages, \(x) as.integer(x[["pdf"]]))
-  cl$printed_page <- map_int(pages, \(x) as.integer(x[["printed"]]))
+  cl <- flora_chunk_pages(cl, text, p)
   scored <- lengths(cl$rows) > 0
   mapped <- cl |>
     filter(scored) |>

@@ -56,6 +56,19 @@ stopifnot(
     )),
     c("presence", "count", "size", "venation", "description")
   ),
+  identical(
+    flora_character_of(c(
+      "to 5 mm long, hairy",
+      "applanate, hairy",
+      "red-brown",
+      "paired",
+      "5-merous"
+    )),
+    c("size", "indumentum", "colour", "description", "count")
+  ),
+  identical(flora_usually(c(NA, "rarely")), c("usually", "rarely")),
+  identical(flora_usually(c(NA, "rarely"), FALSE), c(NA, "rarely")),
+  identical(flora_usually(c(NA, "often")), c(NA, "often")),
   # a scalar character keeps one detail per row
   identical(
     flora_unmapped_note("x", "description", c("a", "b")),
