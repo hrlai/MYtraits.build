@@ -118,7 +118,7 @@ family <- taxon(
   ),
   C(
     "stamens 12 to many",
-    n("flower_fertile_stamens_count", "12")
+    n("flower_fertile_stamens_count", "12 to many")
   ),
   C(
     "inserted on the sepals, 1--many seriate, inflexed in bud",
@@ -233,7 +233,7 @@ duabanga <- taxon(
   ),
   C(
     "stamens 12 or many, 1-seriate",
-    n("flower_fertile_stamens_count", "12"),
+    n("flower_fertile_stamens_count", "12 or many"),
     n("flower_androecium_structural_whorls_count", "1")
   ),
   C(
@@ -420,7 +420,7 @@ sonneratia <- taxon(
     "stamens | count",
     "stamens | persistence"
   ),
-  ovary("ovary 10- to many-celled", "10"),
+  ovary("ovary 10- to many-celled", "10- to many"),
   C("style slender, sinuous in bud", "style | shape"),
   C(
     "Fruits indehiscent berries",
@@ -669,16 +669,7 @@ own <- bind_rows(
   alba,
   caseolaris,
   ovata
-) |>
-  # "12 to many", "12 or many" and "10- to many" give the lower bound only
-  mutate(
-    value_type = if_else(
-      str_detect(trait_value_raw, "\\d(-? to| or) many") &
-        str_detect(coalesce(trait, ""), "(stamens|carpels)_count$"),
-      "minimum",
-      value_type
-    )
-  )
+)
 flags <- distinct(own, block, rank) |>
   mutate(
     status = "accepted",
