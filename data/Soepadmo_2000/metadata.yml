@@ -185,6 +185,15 @@ traits:
     replicates: .na
     methods: |
       Family description 'ovules ..., 2 per locule'.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Family description ('ovary inferior'), copied to species.
   - var_in: flower_perianth_parts_count
     unit_in: unit
     trait_name: flower_perianth_parts_count
