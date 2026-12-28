@@ -7,7 +7,7 @@ Pandanaceae,family,species,,less often,,,,plant_growth_form,x,less often climber
 Pandanaceae,family,species,,usually,,,,plant_growth_form,x,Arborescent or shrubs,arborescent shrubs,tree palmoid shrub palmoid,mode,,"Description, p.117",8,117,,Beentje_2023,arborescent shrubs,inferred_from_family
 Pandanaceae,family,species,,less often,,,,plant_growth_substrate,x,less often climbers or lianas (Freycinetia) or epiphytic shrubs (in Benstonea),epiphytic,epiphyte,mode,,"Description, p.117",8,117,,Beentje_2023,epiphytic,inferred_from_family
 Benstonea,genus,species,,,,,,fruit_type,x,Syncarps of simple drupes,drupes,drupe,mode,,"Description, p.128",19,128,,Beentje_2023,drupes,inferred_from_genus
-Benstonea,genus,species,,,,,,leaf_shape,x,Leaves strap-shaped to linear,linear,linear,mode,,"Description, p.128",19,128,,Beentje_2023,linear,inferred_from_genus
+Benstonea,genus,species,,,,,,leaf_shape,x,Leaves strap-shaped to linear,strap-shaped linear,strap-shaped linear,mode,,"Description, p.128",19,128,,Beentje_2023,strap-shaped linear,inferred_from_genus
 Benstonea,genus,species,,rarely,,,,plant_growth_form,x,rarely tall arborescent pandans,arborescent,tree palmoid,mode,,"Description, p.128",19,128,,Beentje_2023,arborescent,inferred_from_genus
 Benstonea,genus,species,,usually,,,,plant_growth_form,x,Acaulescent or short-stemmed shrubs or epiphytes,shrubs,shrub palmoid,mode,,"Description, p.128",19,128,,Beentje_2023,shrubs,inferred_from_genus
 Benstonea,genus,species,,,,,,plant_growth_substrate,x,Acaulescent or short-stemmed shrubs or epiphytes,epiphytes,epiphyte,mode,,"Description, p.128",19,128,,Beentje_2023,epiphytes,inferred_from_genus
@@ -877,6 +877,7 @@ Pandanus rostratus,species,species,,,Peninsular Malaysia,,,fruit_width,x,20--32 
 Pandanus scortechinii,species,species,family,,,,,leaf_compoundness,x,simple,simple,simple,mode,,"Family description, p.117",8,117,Copied from the Pandanaceae description.,Beentje_2023,simple,inferred_from_family
 Pandanus scortechinii,species,species,genus,,,,male inflorescence,flower_scent_production,x,fragrant,fragrant,scent_produced,mode,,"Genus description, p.169",60,169,Copied from the Pandanus description.,Beentje_2023,fragrant,inferred_from_genus
 Pandanus scortechinii,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate with somewhat caudate tip 3--7 cm long,acuminate,acuminate,mode,,"Description, p.207",98,207,,Beentje_2023,acuminate,inferred_from_species
+Pandanus scortechinii,species,species,,,Peninsular Malaysia,,,leaf_shape,x,Leaves strap-shaped,strap-shaped,strap-shaped,mode,,"Description, p.207",98,207,,Beentje_2023,strap-shaped,inferred_from_species
 Pandanus scortechinii,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Clustering shrubs,shrubs,shrub palmoid,mode,,"Description, p.207",98,207,,Beentje_2023,shrubs,inferred_from_species
 Pandanus scortechinii,species,species,,,Peninsular Malaysia,,,root_system_type,x,prop/stilt roots to 40 cm long,prop/stilt roots,stilt_roots prop_roots,mode,,"Description, p.207",98,207,,Beentje_2023,prop/stilt roots,inferred_from_species
 Pandanus scortechinii,species,species,,,Peninsular Malaysia,,,stem_growth_habit,x,thicket-forming and ‘flopping’ or decumbent,decumbent,decumbent,mode,,"Description, p.207",98,207,,Beentje_2023,decumbent,inferred_from_species
