@@ -24,7 +24,6 @@ carpels <- "flower_structural_carpels_count"
 locules <- "Ovary locules counted as carpels."
 # terms of this treatment not in the shared dictionary
 local_terms <- list(
-  flower_shape = c("\\binfundibular\\b" = "funnelform"),
   flower_petal_shape = c(
     "\\bsemi-orbicular\\b" = "semicircular",
     "\\bovate\\b" = "ovate",
@@ -661,9 +660,6 @@ by_hand <- list(
       "terrestrial epiphyte"
     )
   ),
-  # flora_hedge_re misses a capital "Probably"
-  "Probably epiphytic shrub to small tree" = "habit | description | hedged",
-  "Probably shrub or epiphyte" = "habit | description | hedged",
   "with white hoop marks" = "bark | colour | hoop marks",
   "1.5–4 × 6–12 cm" = misprint("leaf"),
   "2.5–4.5 × 2.5–9.5 cm" = misprint("leaf"),

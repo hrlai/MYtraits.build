@@ -136,17 +136,20 @@ row (step 6), and the undecided cases ("Open questions for the user").
   in a metadata question). Score the length trait; if no width trait exists,
   write the width as an unmapped row ("candidate flower_sepal_width").
 - **Commonness rows.** Any commonness word splits the trait into rows (`usually`
-  for the unqualified value). Several equal-weight values stay in one
-  space-delimited cell in text order. Parenthetical extremes `(a--)b--c(--d)` go
-  on `extreme_range` rows with the typical range on `usually` rows
-  (`flora_hand()`: `ext()`; `tri()` is for a typical mean, `rng()` for a plain
-  range). `commonness_qualifier` holds the printed commonness word in lower case
-  (`less commonly`, not a near-synonym such as `less often`). The parser's word
-  list is `flora_qual_words` in `flora_parse.R`. Add a new printed word there
-  rather than recoding it to an existing word. The context has no fixed level
-  list. Hand rows may use a printed word the list lacks (Kiew_2010: `most`,
-  `a few`, `predominately`). Add such a word to the list only when a parser
-  meets it: broad words such as `most` also match "at most".
+  for the unqualified value, or blank when the other state is the commoner one
+  and none is rarer: "shrub or tree, or more often epiphytic", Andrews_2002 p.
+  23; "terminal but mostly axillary", Ashton_2011). Several equal-weight values
+  stay in one space-delimited cell in text order. Parenthetical extremes
+  `(a--)b--c(--d)` go on `extreme_range` rows with the typical range on
+  `usually` rows (`flora_hand()`: `ext()`; `tri()` is for a typical mean,
+  `rng()` for a plain range). `commonness_qualifier` holds the printed
+  commonness word in lower case (`less commonly`, not a near-synonym such as
+  `less often`). The parser's word list is `flora_qual_words` in
+  `flora_parse.R`. Add a new printed word there rather than recoding it to an
+  existing word. The context has no fixed level list. Hand rows may use a
+  printed word the list lacks (Kiew_2010: `most`, `a few`, `predominately`). Add
+  such a word to the list only when a parser meets it: broad words such as
+  `most` also match "at most".
 - **Dictionary row order is priority.** Within a trait, `flora_score_cat()`
   tries rows from top to bottom, and each match blanks out the text it used.
   A general row therefore claims text inside compound or prefixed words

@@ -39,12 +39,7 @@ local_terms <- list(
     "\\bfinely cracked\\b" = "",
     "\\b(rough|cracking)-fissured\\b" = "furrowed"
   ),
-  leaf_constitution = c("\\bsucculent\\b" = "fleshy"),
-  leaf_intramarginal_vein = c(
-    "\\bsubmarginal vein\\b" = "intramarginal_vein_present"
-  ),
   inflorescence_type = c(
-    "\\bin (each|a) leaf axil\\b|\\bin leaf[- ]axils\\b" = "axillary",
     "\\bin the axils of leaf-scars\\b" = "axillary"
   ),
   flower_petal_shape = c(
@@ -53,16 +48,10 @@ local_terms <- list(
     "\\bobovate\\b" = "obovate",
     "\\belliptic\\b" = "elliptical"
   ),
-  flower_ovary_position = c(
-    "\\bsemi-inferior\\b" = "half_inferior",
-    "\\binferior\\b" = "inferior"
-  ),
+  flower_ovary_position = c("\\bsemi-inferior\\b" = "half_inferior"),
   flower_style_shape = c("\\bconical\\b" = "conical"),
-  flower_gynoecium_placentation = c("\\bapically attached\\b" = "apical"),
   fruit_shape = c("\\bobpyriform\\b.*" = ""),
-  fruit_fleshiness = c("\\bpulpy\\b" = "fleshy"),
-  dispersal_unit = c("\\bviviparous\\b" = "seedling"),
-  seedling_germination_location = c("\\bepigeal\\b" = "epigeal")
+  dispersal_unit = c("\\bviviparous\\b" = "seedling")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -364,13 +353,7 @@ score_chunk <- function(cl) {
 calyx_note <- "Calyx lobes counted (petal number not stated here)."
 
 parse_description <- function(p) {
-  # minus signs in ranges ("2− 8 cm" is broken over two lines), "x" in sizes
-  text <- p$text |>
-    str_replace_all("−", "–") |>
-    str_replace_all("(?<=\\d–) (?=\\d)", "") |>
-    str_replace_all("(?<=\\d) x (?=\\d)", " × ") |>
-    str_replace("but sometimes male", "or sometimes male") |>
-    flora_norm()
+  text <- flora_norm(p$text)
   cl <- split_clauses(text)
   cl$count_calyx <- !any(str_detect(cl$text, petal_count_re))
   cl$rows <- map(seq_len(nrow(cl)), \(i) score_chunk(as.list(cl[i, ])))

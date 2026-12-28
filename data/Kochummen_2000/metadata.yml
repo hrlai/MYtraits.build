@@ -650,6 +650,18 @@ traits:
     methods: |
       Twig indumentum where the clause is indumentum only; glabrescent or age-dependent clauses excluded.
 substitutions:
+  - trait_name: inflorescence_type
+    find: 'capitate solitary in_the_leaf_axils'
+    replace: 'head solitary axillary'
+  - trait_name: inflorescence_type
+    find: 'in_the_leaf_axil capitate'
+    replace: 'axillary head'
+  - trait_name: inflorescence_type
+    find: 'solitary in_leaf_axils'
+    replace: 'solitary axillary'
+  - trait_name: inflorescence_type
+    find: 'solitary in_the_leaf_axils'
+    replace: 'solitary axillary'
   - trait_name: leaf_base_shape
     find: 'wedge-shaped rounded'
     replace: 'cuneate rounded'

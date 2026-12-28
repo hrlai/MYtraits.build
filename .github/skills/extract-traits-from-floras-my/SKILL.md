@@ -383,7 +383,8 @@ misreads; image checking is for scans.
     treatment boundaries or page mapping from the image.
   - `low_text`: a plate, map, or text set as a picture. Plates need nothing
     unless a caption supplies a voucher; transcribe any treatment text that is
-    a picture.
+    a picture. The caption can be part of the picture (Madani_1995 pp. 327,
+    331, 337), so look at the image of every flagged plate.
   - `bad_glyphs`: characters the layer could not map (often an en dash or
     multiplication sign from an unembedded font), plus the Symbol-font dot
     operator `⋅` (U+22C5) used for the multiplication sign in Adema_1996,
@@ -573,10 +574,11 @@ had 60 species-level headings, and contained infraspecific headings.
   signs in sizes. `flora_read_pdf_lines()` reads it as a space
   (Kochummen_1996).
 - Many PDFs (43 of the local FPM and TFSS files) print a minus sign U+2212
-  for some range dashes ("sepals 4−5", "stipels 0.5−2 mm"). `flora_norm()`
-  reads it as a range dash between digits, so a build script needs no local
-  replacement (Chai_2002 p. 344; Kochummen_1995, Kochummen_2000,
-  Prance_1995, Soepadmo_2000 and Jones_1995 each carried one).
+  for some range dashes ("sepals 4−5", "5(−6)"), and some print the letter x
+  for the multiplication sign ("7−17 x 2−8 cm", Madani_1995 p. 324).
+  `flora_norm()` reads both, except a minus sign between two words, so a build
+  script needs no local replacement (Chai_2002 p. 344; Kochummen_1995,
+  Kochummen_2000, Prance_1995, Soepadmo_2000 and Jones_1995 each carried one).
 - A description interrupted by a figure page or a page turn after a sentence
   end restarts with an organ word ("Twigs ...", "Leaves ...") and is
   labelled "Unlabelled note". Relabel it Description when it follows one,
@@ -896,7 +898,8 @@ from the other source, then check:
   current scan.
 - `contexts`: `commonness_qualifier`, `population_region`, `entity_measured`,
   `trait_scoring_method`, plus `form` when forms are merged. Declare every
-  context actually used in `data.csv`.
+  context actually used in `data.csv`, and no other: a listed context with no
+  value fails `dataset_test()` with "not detected in context values: 'NA'".
 - `traits:` entries use `unit_in: unit` for measured values and an appropriate
   `basis_of_value` (`measurement` for dimensions, `expert_score` for scored
   categorical values). Generate a draft once in the console from `data.csv`,

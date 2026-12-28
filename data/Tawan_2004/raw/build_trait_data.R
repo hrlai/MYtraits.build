@@ -728,7 +728,10 @@ copied <- copied |>
     !(block == "Gonystylus nobilis" & str_detect(trait, "^flower_")),
     # "fibrous, woody" fruits of Gonystylus: half of it would contradict the
     # species with a "pericarp fibrous"
-    trait != "fruit_constitution"
+    trait != "fruit_constitution",
+    # "pericarp membranaceous, pulpy, coriaceous or fibrous" (family, p. 433)
+    # names alternatives
+    !(trait == "fruit_fleshiness" & rank_scored_from == "family")
   )
 
 out <- bind_rows(own, copied, later) |>

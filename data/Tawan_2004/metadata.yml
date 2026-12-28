@@ -476,7 +476,8 @@ traits:
     replicates: .na
     methods: |
       Phaleria 'exocarp and mesocarp fibrous and fleshy' as fleshy,
-      copied to species.
+      copied to species; family 'pulpy' as fleshy, one of several states,
+      not copied.
   - var_in: fruit_length
     unit_in: unit
     trait_name: fruit_length
@@ -880,6 +881,12 @@ traits:
     methods: |
       Twig cross-section ('terete', 'angular'), entity_measured twigs.
 substitutions:
+  - trait_name: fruit_fleshiness
+    find: 'pulpy'
+    replace: 'fleshy'
+  - trait_name: inflorescence_type
+    find: 'terminal in_the_leaf_axils'
+    replace: 'terminal axillary'
   - trait_name: bark_colour
     find: 'dark_brown'
     replace: 'brown_dark'

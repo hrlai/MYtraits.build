@@ -15,7 +15,7 @@ Moraceae,family,species,,,,,,pollination_vector_known,x,"The flowers are either 
 Antiaris,genus,species,,,,,,bark_colour,x,grey,grey,grey,mode,,"Description, p.185",11,185,,Kochummen_2000,grey,inferred_from_genus
 Antiaris,genus,species,,,,,,bark_texture,x,Bark smooth,smooth,smooth,mode,,"Description, p.185",11,185,,Kochummen_2000,smooth,inferred_from_genus
 Antiaris,genus,species,,,,,female inflorescence,inflorescence_type,x,the females solitary,solitary,solitary,mode,,"Description, p.185",11,185,,Kochummen_2000,solitary,inferred_from_genus
-Antiaris,genus,species,,,,,male inflorescence,inflorescence_type,x,Male inflorescences discoid-capitate,capitate,head,mode,,"Description, p.185",11,185,,Kochummen_2000,capitate,inferred_from_genus
+Antiaris,genus,species,,,,,male inflorescence,inflorescence_type,x,or the males below a single female in the leaf axil | Male inflorescences discoid-capitate,in_the_leaf_axil capitate,axillary head,mode,,"Description, p.185",11,185,,Kochummen_2000,in_the_leaf_axil capitate,inferred_from_genus
 Antiaris,genus,species,,,,,,leaf_arrangement,x,Leaves distichous,distichous,distichous,mode,,"Description, p.185",11,185,,Kochummen_2000,distichous,inferred_from_genus
 Antiaris,genus,species,,,,,,leaf_base_shape,x,base rounded or cordate,rounded cordate,rounded cordate,mode,,"Description, p.185",11,185,,Kochummen_2000,rounded cordate,inferred_from_genus
 Antiaris,genus,species,,,,,,leaf_phenology,x,Monoecious or deciduous trees,deciduous,deciduous,mode,,"Description, p.185",11,185,,Kochummen_2000,deciduous,inferred_from_genus
@@ -63,7 +63,7 @@ Ficus,genus,species,,,,,,pollination_vector_known,x,Flowers are pollinated by fi
 Parartocarpus,genus,species,,,,,,bark_texture,x,Bark smooth or scaly,smooth,smooth,mode,,"Description, p.318",144,318,,Kochummen_2000,smooth,inferred_from_genus
 Parartocarpus,genus,species,,,,,,fruit_type,x,Fruits drupaceous,drupaceous,drupe,mode,,"Description, p.318",144,318,,Kochummen_2000,drupaceous,inferred_from_genus
 Parartocarpus,genus,species,,,,,inflorescence,inflorescence_type,x,capitate,capitate,head,mode,,"Description, p.318",144,318,,Kochummen_2000,capitate,inferred_from_genus
-Parartocarpus,genus,species,,,,,male inflorescence,inflorescence_type,x,solitary or paired in leaf axils,solitary,solitary,mode,,"Description, p.318",144,318,,Kochummen_2000,solitary,inferred_from_genus
+Parartocarpus,genus,species,,,,,male inflorescence,inflorescence_type,x,solitary or paired in leaf axils,solitary in_leaf_axils,solitary axillary,mode,,"Description, p.318",144,318,,Kochummen_2000,solitary in_leaf_axils,inferred_from_genus
 Parartocarpus,genus,species,,,,,,leaf_arrangement,x,spirally arranged,spiral,spiral,mode,,"Description, p.318",144,318,,Kochummen_2000,spiral,inferred_from_genus
 Parartocarpus,genus,species,,,,,,leaf_compoundness,x,Leaves simple,simple,simple,mode,,"Description, p.318",144,318,,Kochummen_2000,simple,inferred_from_genus
 Parartocarpus,genus,species,,,,,,plant_growth_form,x,Medium-sized to large trees,trees,tree,mode,,"Description, p.318",144,318,,Kochummen_2000,trees,inferred_from_genus
@@ -73,7 +73,7 @@ Parartocarpus,genus,species,,,,,male flower,flower_fertile_stamens_count,x,stame
 Parartocarpus,genus,species,,,,,male flower,flower_fertile_stamens_count,x,stamens 1--3 in each receptacle cavity,3,3,maximum,{count},"Description, p.318",144,318,,Kochummen_2000,3,inferred_from_genus
 Prainea,genus,species,,,,,,bark_colour,x,Bark reddish brown,reddish brown,red brown,mode,,"Description, p.326",152,326,,Kochummen_2000,reddish brown,inferred_from_genus
 Prainea,genus,species,,,,,,fruit_type,x,Fruits drupaceous,drupaceous,drupe,mode,,"Description, p.326",152,326,,Kochummen_2000,drupaceous,inferred_from_genus
-Prainea,genus,species,,,,,inflorescence,inflorescence_type,x,capitate | solitary or paired in the leaf axils,capitate solitary,head solitary,mode,,"Description, p.326",152,326,,Kochummen_2000,capitate solitary,inferred_from_genus
+Prainea,genus,species,,,,,inflorescence,inflorescence_type,x,capitate | solitary or paired in the leaf axils,capitate solitary in_the_leaf_axils,head solitary axillary,mode,,"Description, p.326",152,326,,Kochummen_2000,capitate solitary in_the_leaf_axils,inferred_from_genus
 Prainea,genus,species,,,,,,leaf_arrangement,x,spirally arranged or distichous,spiral distichous,spiral distichous,mode,,"Description, p.326",152,326,,Kochummen_2000,spiral distichous,inferred_from_genus
 Prainea,genus,species,,,,,,leaf_compoundness,x,Leaves simple,simple,simple,mode,,"Description, p.326",152,326,,Kochummen_2000,simple,inferred_from_genus
 Prainea,genus,species,,,,,,plant_growth_form,x,Trees or woody climbers (not in Sabah and Sarawak),trees woody_climbers,tree climber_woody,mode,,"Description, p.326",152,326,,Kochummen_2000,trees woody_climbers,inferred_from_genus
@@ -3916,7 +3916,7 @@ Streblus glaber,species,species,,,Sabah and Sarawak,,,flowering_time,x,Flowering
 Streblus glaber,species,species,,,Sabah and Sarawak,,,fruit_colour,x,ripening dark purple,purple,purple,mode,,"Description, p.331",157,331,,Kochummen_2000,purple,inferred_from_species
 Streblus glaber,species,species,,,Sabah and Sarawak,,,fruit_surface_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.331",157,331,,Kochummen_2000,glabrous,inferred_from_species
 Streblus glaber,species,species,,,Sabah and Sarawak,,,fruiting_time,x,Flowering from January–May; fruiting from March–August.,March–August,nnyyyyyynnnn,mode,,"Ecology, p.331",157,331,Months as printed; from herbarium collections.,Kochummen_2000,nnyyyyyynnnn,inferred_from_species
-Streblus glaber,species,species,,,Sabah and Sarawak,,female inflorescence,inflorescence_type,x,Female inflorescences solitary or paired in the leaf axils,solitary,solitary,mode,,"Description, p.331",157,331,,Kochummen_2000,solitary,inferred_from_species
+Streblus glaber,species,species,,,Sabah and Sarawak,,female inflorescence,inflorescence_type,x,Female inflorescences solitary or paired in the leaf axils,solitary in_the_leaf_axils,solitary axillary,mode,,"Description, p.331",157,331,,Kochummen_2000,solitary in_the_leaf_axils,inferred_from_species
 Streblus glaber,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex sharply acuminate,acuminate,acuminate,mode,,"Description, p.331",157,331,,Kochummen_2000,acuminate,inferred_from_species
 Streblus glaber,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.331",157,331,,Kochummen_2000,cuneate,inferred_from_species
 Streblus glaber,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"Leaves thin-coriaceous, glabrous",glabrous,glabrous,mode,,"Description, p.331",157,331,,Kochummen_2000,glabrous,inferred_from_species
