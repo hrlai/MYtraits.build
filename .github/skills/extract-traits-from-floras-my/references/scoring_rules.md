@@ -467,17 +467,32 @@ row (step 6), and the undecided cases ("Open questions for the user").
   basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
   apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
   NorEzzawanis_2010 also applies questions 2 and 3.
-  Provisional (Nooteboom_2013 questions 1, 2, 5 and 12): "creeping, long"
-  rhizomes -> `stem_growth_habit = creeping` and `rhizome_form =
-  long_creeping`; "strongly dimorphic" sterile and fertile fronds ->
-  `leaf_heterophylly = anisophyllous` ("slightly" or "not or slightly"
-  dimorphic unmapped); "pinnatilobed" -> `pinnately_lobed`; "quadripinnate"
-  and "pectinate" have no level (score the other printed levels); "deltoid" ->
-  `leaf_shape = deltate`. Take `plant_growth_substrate`, and the height above
-  ground of an epiphyte (`plant_height_epiphyte`), from the Ecology paragraph,
-  one row per commonness word. A length smaller than the width of a narrow
-  organ ("narrowly ovate 6--9 x 6--25 mm") is a unit slip: score the width,
-  keep the length unmapped and ask (Nooteboom_2013 question 3).
+  Confirmed on two or three of the wave 6 families (Davalliaceae,
+  Nooteboom_2013; Grammitidaceae, Parris_2010; Polypodiaceae,
+  Hovenkamp_2013): fronds in two rows -> `leaf_arrangement = distichous`;
+  "creeping, long" or "long-creeping" rhizomes ->
+  `rhizome_form = long_creeping`; "strongly dimorphic" fronds ->
+  `leaf_heterophylly = anisophyllous`, "monomorphic" -> `isophyllous`
+  ("slightly", "weakly" or "not or slightly" dimorphic unmapped); a stipe
+  "winged to base" or a lamina "decurrent to a long wing" ->
+  `petiole_shape = decurrent`. Keep the two kinds of frond of one species
+  apart in `entity_measured`: sterile and fertile, nest and foliage, simple
+  and dissected (*Microsorum insigne*, Hovenkamp_2013 p. 147). Take
+  `plant_growth_substrate`, and the height above ground of an epiphyte
+  (`plant_height_epiphyte`), from the Ecology paragraph, one row per
+  commonness word.
+  Provisional (Nooteboom_2013 questions 3 and 5; Hovenkamp_2013 question 9):
+  "quadripinnate" and "pectinate" have no level (score the other printed
+  levels). A "climbing" rhizome -> `stem_growth_habit = climbing`, and the
+  growth form stays `fern`. A length smaller than the width of a narrow organ
+  ("narrowly ovate 6--9 x 6--25 mm") is a unit slip: score the width, keep the
+  length unmapped and ask.
+- **Rheophytes** (stream-side plants). The word alone is no level: score the
+  substrate the text prints ("lithophytic rheophyte on rock faces ... by
+  streams" -> `lithophyte`, *Oreogrammitis universa*, Parris_2010). Add
+  `semiaquatic` only when the text says that the plant is under water for a
+  time ("often submerged", *Microsorum pteropus*, Hovenkamp_2013 question 8);
+  the level means a plant that spends part of its life in water.
 - **Lycophytes** (Selaginellaceae, Wong_2010; provisional, Wong_2010
   questions 2, 3 and 8). Score every leaf kind (lateral, median, axillary,
   main-stem and basal stem leaves) into the leaf traits and name it in
