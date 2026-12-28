@@ -1,0 +1,11 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Caprifoliaceae,family,accepted,24,
+Sambucus,genus,key annotation,2,"Described only in the key; its one species in Sabah (S. javanicus) is introduced: growth form scored, the rest kept unmapped (#333)."
+Viburnum,genus,accepted,15,
+Viburnum amplificatum,species,accepted,40,
+Viburnum beccarii,species,accepted,42,
+Viburnum clemensae,species,accepted,35,
+Viburnum hispidulum,species,accepted,42,
+Viburnum lutescens,species,accepted,42,
+Viburnum sambucinum,species,accepted,39,
+Viburnum vernicosum,species,accepted,38,

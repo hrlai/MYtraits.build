@@ -1,0 +1,15 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Viburnum amplificatum,holotype,G,,Elmer,21741,,"North Borneo, Tawao, Elphinstone Prov.",Sabah,Malaysia,"Type, p.109",
+Viburnum amplificatum,isotype,L,,Elmer,21741,,"North Borneo, Tawao, Elphinstone Prov.",Sabah,Malaysia,"Type, p.109",
+Viburnum amplificatum,isotype,S,,Elmer,21741,,"North Borneo, Tawao, Elphinstone Prov.",Sabah,Malaysia,"Type, p.109",
+Viburnum beccarii,type,,,Scortechini,375b,,Peninsular Malaysia,,Malaysia,"Type, p.110",Printed only as type; n.v. (not seen).
+Viburnum beccarii,figure specimen,,,,S. 32934,,,,,"Fig. 1, p.111",Fig. 1 A to H.
+Viburnum clemensae,type,A,,Clemens,29978,,"North Borneo, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.110",Printed only as type.
+Viburnum clemensae,figure specimen,,,,SAN 48000,,,,,"Fig. 2, p.112",Fig. 2 A to H.
+Viburnum hispidulum,holotype,B,,Clemens,31902,,"North Borneo, Mt. Kinabalu, Upper Kinataki River",Sabah,Malaysia,"Type, p.113",
+Viburnum hispidulum,isotype,L,,Clemens,31902,,"North Borneo, Mt. Kinabalu, Upper Kinataki River",Sabah,Malaysia,"Type, p.113",
+Viburnum hispidulum,figure specimen,,,,S. 50970,,,,,"Fig. 3, p.114",Fig. 3 A to G.
+Viburnum lutescens,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.113",
+Viburnum sambucinum,type,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.115",Printed only as type.
+Viburnum vernicosum,type,BM,,Gibbs,3990,,"North Borneo, Mt. Kinabalu, Kiau",Sabah,Malaysia,"Type, p.115",Printed only as type.
+Viburnum vernicosum,figure specimen,,,,RSNB 4410,,,,,"Fig. 4, p.116",Fig. 4 A to G.
