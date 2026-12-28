@@ -62,7 +62,7 @@ flora_pdf_check <- function(file) {
 # number or an offset unlike the treatment's usual one, or unmapped glyphs.
 # Returns flagged pages only; none means no image check is needed for these
 # reasons.
-flora_layer_flags <- function(file, pages = NULL, min_chars = 500) {
+flora_layer_flags <- function(file, pages = NULL) {
   txt <- pdftools::pdf_text(file)
   pages <- pages %||% seq_along(txt)
   d <- tibble(pdf_page = pages, text = txt[pages]) |>
@@ -83,7 +83,7 @@ flora_layer_flags <- function(file, pages = NULL, min_chars = 500) {
   }
   d |>
     mutate(
-      low_text = chars < min_chars,
+      low_text = chars < 500,
       odd_page_number = coalesce(offset != usual, TRUE)
     ) |>
     filter(low_text | odd_page_number | bad_glyphs > 0) |>
@@ -201,7 +201,6 @@ flora_read_pdf_lines <- function(
   running_head_re = NULL,
   caption_re = "^(Map \\d+|Figure \\d+( \\(continued\\))?)\\.",
   side_caption_re = "^(subsp|var)\\. [a-z]+.*\\.$|\\(\\)",
-  side_indent = 30,
   drop_pages = NULL,
   soft_hyphen = NULL
 ) {
@@ -251,7 +250,7 @@ flora_read_pdf_lines <- function(
           str_detect(t, running_head_re %||% "(?!x)x")) |
         str_detect(t, "^\\d{1,3}$") |
         pdf_page %in% drop_pages |
-        (indent > side_indent & str_detect(t, side_caption_re))
+        (indent > 30 & str_detect(t, side_caption_re))
     ) |>
     select(-text)
 }

@@ -166,7 +166,7 @@ if (sys.nframe() == 0L) {
       }
     }
   }
-  if (any(res$result != "ok")) {
+  if (!all(startsWith(res$result, "ok"))) {
     quit(status = 1L)
   }
 }

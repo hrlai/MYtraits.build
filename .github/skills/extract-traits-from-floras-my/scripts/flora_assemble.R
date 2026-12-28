@@ -561,7 +561,7 @@ flora_merge_duplicate_keys <- function(d) {
 # Final shape of raw/trait_data.csv. Mapped and unmapped records share the file:
 # unmapped rows have a blank `trait`, blank levels and notes starting
 # "UNMAPPED:". Verbatim text is kept for every row.
-flora_finalise <- function(rows, traits, source_default = NA_character_) {
+flora_finalise <- function(rows, traits) {
   tn <- names(traits)
   rows |>
     flora_colour_detailed() |>
@@ -851,9 +851,10 @@ flora_unmapped_summary <- function(trait_data) {
 # scored from several ranks (genus + group, species + group). The most specific
 # source wins: own text > species > species_group > genus > family. Coode_2018
 # kept both (23 pairs); the build accepts that, but the table is cleaner
-# without it.
+# without it. Stops on a source it cannot rank, whose rows would be dropped.
 flora_drop_redundant_ranks <- function(d) {
   order_rank <- c("own", "species", "species_group", "genus", "family")
+  stopifnot(d$rank_scored_from %in% c(NA, "", order_rank))
   d |>
     mutate(
       .lvl = match(coalesce(na_if(rank_scored_from, ""), "own"), order_rank)

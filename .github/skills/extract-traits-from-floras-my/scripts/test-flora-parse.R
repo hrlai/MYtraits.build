@@ -304,6 +304,8 @@ stopifnot(
   flora_calendar("Flowering in March–May and September") == "nnyyynnnynnn",
   flora_calendar("fruiting from November to February") == "yynnnnnnnnyy",
   flora_calendar("Flowering throughout the year") == strrep("y", 12),
+  flora_calendar("Flowering Mar.–May, Sept.") == "nnyyynnnynnn",
+  is.na(flora_calendar("Flowering not throughout the year")),
   is.na(flora_calendar("Flowering in the wet season")),
   flora_calendar("Flowers in June, fruits in August") == "nnnnnynynnnn",
   # wording from the former local copies (Soepadmo_2000, Kochummen_2000,
@@ -495,7 +497,10 @@ stopifnot(
   ct("more than 30 per inflorescence") == "minimum",
   ct("fewer than 30 flowers") == "maximum",
   # "more than 300" does not bound 30
-  is.na(.flora_than("more than 300", 30))
+  is.na(.flora_than("more than 300", 30)),
+  ct("at least 30 per inflorescence") == "minimum",
+  ct("to at least 30 per inflorescence") == "maximum",
+  is.na(.flora_than("at least 300", 30))
 )
 
 # terms from the wave 5 round 2 families
@@ -521,7 +526,11 @@ stopifnot(
   identical(om("4–6 cm", "4–6(or more) cm diameter")$value_type, "minimum"),
   om("4–6 cm", "4–6(or more) cm diameter")$trait_value == "4",
   om("50 cm", "stipes 50 cm or more")$value_type == "minimum",
+  om("100 cm", "100 cm diameter (or more)")$value_type == "minimum",
   om("5 mm", "5 mm or more or less")$value_type == "mean",
+  flora_count_rows("seeds_per_fruit", "seeds 5 to more than 100", "5") |>
+    pull(value_type) ==
+    "minimum",
   om("5 mm", "15 mm or more")$value_type == "mean",
   nrow(om("4–6 cm", "4–6 cm diameter")) == 2,
   flora_count_rows("seeds_per_fruit", "Seeds 8 or more", "8")$value_type ==

@@ -55,8 +55,7 @@ flora_segment <- function(
   ),
   cancel_header = NULL,
   ignore_header = NULL,
-  post_blocks = NULL,
-  rejoin_hyphens = TRUE
+  post_blocks = NULL
 ) {
   # Vocabulary for rejoining words split at a line end: every word of the
   # treatment's text lines. A split word never appears whole in its own
@@ -150,7 +149,7 @@ flora_segment <- function(
       # ("coria- ceous"); otherwise it stays (a real compound, "elliptic-
       # oblong").
       sep = list(c(flora_line_sep(t), "")),
-      t = list(if (rejoin_hyphens) flora_unhyphen_lines(t, vocab) else t),
+      t = list(flora_unhyphen_lines(t, vocab)),
       text = paste0(unlist(t), unlist(sep), collapse = ""),
       line_start = list(
         cumsum(c(1, head(nchar(unlist(t)) + nchar(unlist(sep)), -1)))
