@@ -30,21 +30,8 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary
 local_terms <- list(
-  leaf_petiole_presence = c(
-    "\\bsessile\\b" = "petiole_absent",
-    "\\bpetiol(ed|ate)\\b" = "petiole_present"
-  ),
-  leaf_lobation = c("\\bunlobed\\b" = "unlobed"),
   leaf_margin = c("\\bteeth\\b" = "toothed"),
-  leaf_base_shape = c("\\bnearly auriculate\\b" = ""),
-  leaf_intramarginal_vein = c(
-    "\\bintramarginal veins?\\b" = "intramarginal_vein_present"
-  ),
-  flower_anther_dehiscence = c("\\blengthwise\\b" = "longitudinal_slit"),
-  flower_gynoecium_placentation = c("\\bfrom top of the cavity\\b" = "apical"),
-  fruit_shape = c("\\bflattened laterally\\b" = "flattened"),
-  fruit_surface_texture = c("\\bvertical ribs\\b" = "ribbed"),
-  seed_shape = c("\\bhemispheric(al)?\\b" = "hemispheric")
+  flower_gynoecium_placentation = c("\\bfrom top of the cavity\\b" = "apical")
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])

@@ -649,7 +649,7 @@ substitutions:
     find: 'apiculate'
     replace: 'present_general'
   - trait_name: flower_anther_dehiscence
-    find: 'lengthwise'
+    find: 'dehiscing_lengthwise'
     replace: 'longitudinal_slit'
   - trait_name: flower_filament_fusion_categorical
     find: 'connate with tepals'
