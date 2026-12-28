@@ -102,7 +102,8 @@ flora_sources <- unique(traits$dataset_id[traits$source == "Flora"]) |>
     tibble(
       dataset_id = id,
       flora = str_extract(src$booktitle, "^[^,]+"),
-      family = src$title
+      # Bramley_2011 is titled "Lamiaceae s.l."; the metadata has Lamiaceae.
+      family = str_remove(src$title, " s\\.l\\.$")
     )
   }) |>
   list_rbind()
@@ -343,15 +344,37 @@ n_untreated <- field_matched |>
 # datasets once its PRs are merged. A wave's expected gain counts only flora
 # data from datasets outside that wave and later ones.
 waves <- tribble(
-  ~dataset_id,      ~wave,
-  "Ng_2002",        4,
-  "DeKok_2023",     4,
-  "Mabberley_2007", 4,
-  "Kochummen_1996", 4,
-  "Wilkie_2011",    4,
-  "Chai_2002",      4,
-  "DeWilde_2000",   4,
-  "Ashton_2011",    4
+  ~dataset_id,            ~wave,
+  "Ng_2002",              4,
+  "DeKok_2023",           4,
+  "Mabberley_2007",       4,
+  "Kochummen_1996",       4,
+  "Wilkie_2011",          4,
+  "Chai_2002",            4,
+  "DeWilde_2000",         4,
+  "Ashton_2011",          4,
+  "Pinard_2002",          5,
+  "Kochummen_1995_2",     5,
+  "Tipot_1995",           5,
+  "Phoon_2012",           5,
+  "SyahidaEmiza_2013",    5,
+  "Tawan_2004",           5,
+  "Middleton_2004",       5,
+  "Prance_2012_2",        5,
+  "Chung_1995",           5,
+  "DeWilde_2021",         5,
+  "Berhaman_1995_2",      5,
+  "Soepadmo_1996",        5,
+  "DeWilde_2007",         5,
+  "Bramley_2011",         5,
+  "Kiew_2002",            5,
+  "Wong_1995",            5,
+  "Pereira_1996",         5,
+  "Wong_1995_2",          5,
+  "Bojo_1995",            5,
+  "Schirarend_1995",      5,
+  "Kulip_1995",           5,
+  "SyahidaEmiza_2013_2",  5
 ) |>
   left_join(extracted, by = "dataset_id")
 stopifnot(!anyNA(waves$treatment))
