@@ -1,0 +1,20 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Davallia,genus,accepted,7,
+Davallia angustata,species,accepted,16,
+Davallia corniculata,species,accepted,31,
+Davallia denticulata,species,accepted,0,One variety in the region; the description is scored at var. denticulata.
+Davallia denticulata var. denticulata,variety,accepted,32,
+Davallia dimorpha,species,accepted,24,
+Davallia divaricata,species,accepted,33,
+Davallia heterophylla,species,accepted,22,
+Davallia hymenophylloides,species,accepted,30,
+Davallia parvula,species,accepted,19,Known in the region only from Singapore; not collected in Peninsular Malaysia.
+Davallia pectinata,species,accepted,20,
+Davallia repens,species,accepted,47,
+Davallia solida,species,accepted,0,One variety in the region; the description is scored at var. solida.
+Davallia solida var. solida,variety,accepted,31,
+Davallia trichomanoides,species,accepted,29,
+Davallia trichomanoides var. lorrainii,variety,accepted,29,Own description covers rhizome scales and indusia only; other values inherited from the species. Substrate not scored ('similar habitats to var. trichomanoides').
+Davallia trichomanoides var. trichomanoides,variety,accepted,30,Own description covers rhizome scales and indusia only; other values inherited from the species.
+Davallia triphylla,species,accepted,27,
+Davalliaceae,family,accepted,0,One genus; no description of its own.

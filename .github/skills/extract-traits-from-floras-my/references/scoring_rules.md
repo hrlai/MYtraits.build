@@ -467,6 +467,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
   apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
   NorEzzawanis_2010 also applies questions 2 and 3.
+  Provisional (Nooteboom_2013 questions 1, 2, 5 and 12): "creeping, long"
+  rhizomes -> `stem_growth_habit = creeping` and `rhizome_form =
+  long_creeping`; "strongly dimorphic" sterile and fertile fronds ->
+  `leaf_heterophylly = anisophyllous` ("slightly" or "not or slightly"
+  dimorphic unmapped); "pinnatilobed" -> `pinnately_lobed`; "quadripinnate"
+  and "pectinate" have no level (score the other printed levels); "deltoid" ->
+  `leaf_shape = deltate`. Take `plant_growth_substrate`, and the height above
+  ground of an epiphyte (`plant_height_epiphyte`), from the Ecology paragraph,
+  one row per commonness word. A length smaller than the width of a narrow
+  organ ("narrowly ovate 6--9 x 6--25 mm") is a unit slip: score the width,
+  keep the length unmapped and ask (Nooteboom_2013 question 3).
 - **Lycophytes** (Selaginellaceae, Wong_2010; provisional, Wong_2010
   questions 2, 3 and 8). Score every leaf kind (lateral, median, axillary,
   main-stem and basal stem leaves) into the leaf traits and name it in

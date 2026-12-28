@@ -1,0 +1,48 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Davallia angustata,holotype,K,,Wallich,242,,Penang [Prince of Wales Is.],Penang,Malaysia,"Type, p.76",Type cited after the synonyms Humata angustata and Pachypleuria angustata (the type of D. angustata itself).
+Davallia angustata,isotype,BR,,Wallich,242,,Penang [Prince of Wales Is.],Penang,Malaysia,"Type, p.76",Type cited after the synonyms Humata angustata and Pachypleuria angustata (the type of D. angustata itself).
+Davallia angustata,isotype,P,,Wallich,242,,Penang [Prince of Wales Is.],Penang,Malaysia,"Type, p.76",Type cited after the synonyms Humata angustata and Pachypleuria angustata (the type of D. angustata itself).
+Davallia angustata,type,BM,,Henderson,1825,,"P. Tioman, G. Kajang",Pahang,Malaysia,"Type, p.76","Type of the synonym Humata angustata var. hastata C.Chr.; no status word printed (""BM, SING"")."
+Davallia angustata,type,SING,,Henderson,1825,,"P. Tioman, G. Kajang",Pahang,Malaysia,"Type, p.76","Type of the synonym Humata angustata var. hastata C.Chr.; no status word printed (""BM, SING"")."
+Davallia corniculata,holotype,K,,Lobb,220,,Java,,Indonesia,"Type, p.77",
+Davallia corniculata,isotype,BM,,Lobb,220,,Java,,Indonesia,"Type, p.77",
+Davallia corniculata,isotype,L,,Lobb,220,,Java,,Indonesia,"Type, p.77",
+Davallia denticulata,type,,,Plukenet,,,,,,"Type, p.78","Type printed as Pluk., Phytogr. 3 (1692) 151, t. 180 f. 4: an illustration, no herbarium; no status word. Type of the basionym Adiantum denticulatum Burm. f."
+Davallia denticulata,holotype,BR,,Wallich,253,,Penang,Penang,Malaysia,"Type, p.78",Type of the synonym Trichomanes lucidum Roxb.; n.v.: not seen by the author.
+Davallia denticulata,isotype,K,,Wallich,253,,Penang,Penang,Malaysia,"Type, p.78",Type of the synonym Trichomanes lucidum Roxb.
+Davallia denticulata,lectotype,K,,Lobb,,,Singapore,,Singapore,"Type, p.78",Type of the synonym Davallia elegans var. pulchra Hook.; no number printed.
+Davallia dimorpha,holotype,SING,,Holttum,SFN 31289,,Cameron Highlands,Pahang,Malaysia,"Type, p.80",
+Davallia dimorpha,isotype,BM,,Holttum,SFN 31289,,Cameron Highlands,Pahang,Malaysia,"Type, p.80",
+Davallia dimorpha,isotype,BO,,Holttum,SFN 31289,,Cameron Highlands,Pahang,Malaysia,"Type, p.80",
+Davallia dimorpha,isotype,K,,Holttum,SFN 31289,,Cameron Highlands,Pahang,Malaysia,"Type, p.80",
+Davallia divaricata,holotype,L,908.333-153,Blume,s.n.,,"Java, G. Burangrang",,Indonesia,"Type, p.81",
+Davallia divaricata,isotype,K,,Blume,s.n.,,"Java, G. Burangrang",,Indonesia,"Type, p.81",
+Davallia divaricata,holotype,K,,Lobb,,,Singapore,,Singapore,"Type, p.81",Type of the synonym Davallia polyantha Hook.; no number printed.
+Davallia divaricata,figure specimen,,,FRI,54497,,,,,"Figure caption, p.82",Fig. 1 A–C; series code
+Davallia heterophylla,lectotype,BM,,Charles Miller,1778,,?locality,,,"Type, p.83","Printed ""Charles Miller 1778, ?locality"": 1778 may be a year, not a collection number."
+Davallia heterophylla,holotype,K,,Wallich,241,,Penang,Penang,Malaysia,"Type, p.83",Type of the synonym Davallia longicauda H.Christ.
+Davallia heterophylla,isotype,P,,Wallich,241,,Penang,Penang,Malaysia,"Type, p.83",Type of the synonym Davallia longicauda H.Christ.
+Davallia heterophylla,figure specimen,,,FRI,66634,,,,,"Figure caption, p.84",Fig. 2 A–C; series code
+Davallia hymenophylloides,holotype,L,909.30-114,Blume,s.n.,,"Java, G. Burangrang",,Indonesia,"Type, p.85",Type of the basionym Aspidium hymenophylloides Blume.
+Davallia hymenophylloides,holotype,G,,Dalhousie,,,Penang,Penang,Malaysia,"Type, p.85",Type of the synonym Cystopteris dalhousiana Fée; in Herb. Delessert; no number printed.
+Davallia hymenophylloides,isotype,K,,Dalhousie,,,Penang,Penang,Malaysia,"Type, p.85",Type of the synonym Cystopteris dalhousiana Fée; no number printed.
+Davallia parvula,holotype,K,,Wallich,247,,Singapore,,Singapore,"Type, p.86",
+Davallia parvula,isotype,BM,,Wallich,247,,Singapore,,Singapore,"Type, p.86",
+Davallia parvula,isotype,L,,Wallich,247,,Singapore,,Singapore,"Type, p.86",
+Davallia parvula,isotype,P,,Wallich,247,,Singapore,,Singapore,"Type, p.86",
+Davallia pectinata,type,,,Hurloch,1786,,India Orientalis,,,"Type, p.87","Printed ""Hurloch 1786, India Orientalis (not located)"": no status word; 1786 may be a year, not a collection number."
+Davallia pectinata,holotype,K,,Wallich,251,,Singapore,,Singapore,"Type, p.87",Type of the synonym Davallia parallela Wall. ex Hook.
+Davallia pectinata,isotype,P,,Wallich,251,,Singapore,,Singapore,"Type, p.87",Type of the synonym Davallia parallela Wall. ex Hook.
+Davallia repens,holotype,LINN-SMITH,1635.21,Sonnerat par Thouin,37,,Mauritius ‘Ile de France’,,Mauritius,"Type, p.88",Type of the basionym Adiantum repens L.f.
+Davallia repens,holotype,L,908.275-969,Blume,s.n.,,"Java, G. Burangrang",,Indonesia,"Type, p.88",Type of the synonym Davallia vestita Blume.
+Davallia solida,holotype,BM,,Forster,308,,Pacific Is.,,,"Type, p.89",Type of the basionym Trichomanes solidum G.Forst.
+Davallia solida,isotype,P,,Forster,308,,Pacific Is.,,,"Type, p.89",Type of the basionym Trichomanes solidum G.Forst.
+Davallia solida,holotype,K,,Wallich,246,,Penang,Penang,Malaysia,"Type, p.89",Type of the synonym Davallia solida var. ornata Mett. ex Kuhn.
+Davallia solida,isotype,P,,Wallich,246,,Penang,Penang,Malaysia,"Type, p.89",Type of the synonym Davallia solida var. ornata Mett. ex Kuhn.
+Davallia solida var. solida,figure specimen,,,KEP,9483,,,,,"Figure caption, p.90",Fig. 3 A–C; series code
+Davallia trichomanoides,holotype,L,908.332:946,Blume,s.n.,,Java,,Indonesia,"Type, p.92","Accession number as printed (""908.332:946"")."
+Davallia trichomanoides var. trichomanoides,figure specimen,,,FRI,58579,,,,,"Figure caption, p.93",Fig. 4 A–C; series code
+Davallia trichomanoides var. lorrainii,holotype,BM,,Lorrain,1732,,Penang,Penang,Malaysia,"Type, p.94",Type of the basionym Davallia lorrainii Hance.
+Davallia trichomanoides var. lorrainii,figure specimen,,,Mohd. Nur,SFN 32591,,,,,"Figure caption, p.93",Fig. 4 D–E
+Davallia triphylla,holotype,K,,Cuming,366,,Singapore,,Singapore,"Type, p.95",
+Davallia triphylla,isotype,P,,Cuming,366,,Singapore,,Singapore,"Type, p.95",
