@@ -1,0 +1,85 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Aglaomorpha,genus,accepted,,9
+Aglaomorpha acuminata,species,accepted,,28
+Aglaomorpha coronans,species,accepted,,19
+Aglaomorpha drynarioides,species,accepted,,27
+Aglaomorpha heraclea,species,accepted,,24
+Belvisia,genus,accepted,,10
+Belvisia annamensis,species,accepted,,18
+Belvisia mucronata,species,accepted,Species description includes varieties of other regions (question 3).,15
+Belvisia mucronata var. mucronata,variety,accepted,,18
+Belvisia spicata,species,accepted,,20
+Belvisia validinervis,species,accepted,Species description includes varieties of other regions; largest sizes not scored (question 3).,17
+Belvisia validinervis var. validinervis,variety,accepted,,20
+Christiopteris,genus,accepted,,6
+Christiopteris tricuspis,species,accepted,,22
+Drynaria,genus,accepted,,13
+Drynaria bonii,species,accepted,,31
+Drynaria quercifolia,species,accepted,"Pinna length misprinted, not scored (question 4).",33
+Drynaria rigidula,species,accepted,,34
+Drynaria sparsisora,species,accepted,,35
+Goniophlebium,genus,accepted,,9
+Goniophlebium korthalsii,species,accepted,,22
+Goniophlebium percussum,species,accepted,,26
+Goniophlebium persicifolium,species,accepted,,26
+Goniophlebium prainii,species,accepted,,20
+Goniophlebium subauriculatum,species,accepted,,26
+Lecanopteris,genus,accepted,,10
+Lecanopteris crustacea,species,accepted,,31
+Lecanopteris pumila,species,accepted,,26
+Lecanopteris sinuosa,species,accepted,,21
+Lemmaphyllum,genus,accepted,,8
+Lemmaphyllum accedens,species,accepted,,25
+Lepisorus,genus,accepted,,12
+Lepisorus longifolius,species,accepted,,20
+Leptochilus,genus,accepted,,7
+Leptochilus axillaris,species,accepted,,29
+Leptochilus decurrens,species,accepted,,25
+Leptochilus macrophyllus,species,accepted,,24
+Leptochilus macrophyllus var. macrophyllus,variety,accepted,,24
+Leptochilus macrophyllus var. pedunculatus,variety,accepted,,25
+Microsorum,genus,accepted,,5
+Microsorum congregatifolium,species,accepted,,18
+Microsorum fortunei,species,accepted,,18
+Microsorum heterocarpum,species,accepted,,25
+Microsorum insigne,species,accepted,,35
+Microsorum lucidum,species,accepted,,23
+Microsorum membranifolium,species,accepted,,31
+Microsorum normale,species,accepted,,21
+Microsorum pteropus,species,accepted,Rheophyte scored as semiaquatic (question 8).,35
+Microsorum punctatum,species,accepted,,23
+Microsorum rubidum,species,accepted,,29
+Microsorum sarawakense,species,accepted,,19
+Microsorum scolopendria,species,accepted,,38
+Microsorum superficiale,species,accepted,,23
+Microsorum zippelii,species,accepted,,21
+Platycerium,genus,accepted,,6
+Platycerium coronarium,species,accepted,,16
+Platycerium holttumii,species,accepted,,16
+Platycerium ridleyi,species,accepted,,16
+Polypodiaceae,family,accepted,,10
+Pyrrosia,genus,accepted,,8
+Pyrrosia angustata,species,accepted,,24
+Pyrrosia lanceolata,species,accepted,,29
+Pyrrosia longifolia,species,accepted,,20
+Pyrrosia nummulariifolia,species,accepted,,23
+Pyrrosia penangiana,species,accepted,,14
+Pyrrosia piloselloides,species,accepted,,23
+Pyrrosia rasamalae,species,accepted,,17
+Pyrrosia stigmosa,species,accepted,,17
+Selliguea,genus,accepted,,7
+Selliguea albido-squamata,species,accepted,,18
+Selliguea ceratophylla,species,accepted,,14
+Selliguea enervis,species,accepted,,13
+Selliguea heterocarpa,species,accepted,,23
+Selliguea laciniata,species,accepted,,21
+Selliguea lateritia,species,accepted,,19
+Selliguea metacoela,species,accepted,,21
+Selliguea platyphylla,species,accepted,,13
+Selliguea stenophylla,species,accepted,,17
+Selliguea subsparsa,species,accepted,,19
+Selliguea taeniata,species,accepted,,17
+Selliguea triloba,species,accepted,,31
+Thylacopteris,genus,accepted,,8
+Thylacopteris papillosa,species,accepted,,15
+Leptochilus minor,species,not included,"Mentioned under Leptochilus (p. 135) only; no description, not scored.",0
