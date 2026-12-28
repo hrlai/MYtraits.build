@@ -225,6 +225,10 @@ Nooteboom_2010_config <- dataset_configure("data/Nooteboom_2010/metadata.yml", d
 Nooteboom_2010_raw <- dataset_process("data/Nooteboom_2010/data.csv", Nooteboom_2010_config, schema, resource_metadata, unit_conversions)
 Nooteboom_2010 <- dataset_update_taxonomy(Nooteboom_2010_raw, taxon_list)
 
+Nooteboom_2013_config <- dataset_configure("data/Nooteboom_2013/metadata.yml", definitions)
+Nooteboom_2013_raw <- dataset_process("data/Nooteboom_2013/data.csv", Nooteboom_2013_config, schema, resource_metadata, unit_conversions)
+Nooteboom_2013 <- dataset_update_taxonomy(Nooteboom_2013_raw, taxon_list)
+
 NorEzzawanis_2010_config <- dataset_configure("data/NorEzzawanis_2010/metadata.yml", definitions)
 NorEzzawanis_2010_raw <- dataset_process("data/NorEzzawanis_2010/data.csv", NorEzzawanis_2010_config, schema, resource_metadata, unit_conversions)
 NorEzzawanis_2010 <- dataset_update_taxonomy(NorEzzawanis_2010_raw, taxon_list)
@@ -236,6 +240,10 @@ NorEzzawanis_2010_2 <- dataset_update_taxonomy(NorEzzawanis_2010_2_raw, taxon_li
 Numata_2000_config <- dataset_configure("data/Numata_2000/metadata.yml", definitions)
 Numata_2000_raw <- dataset_process("data/Numata_2000/data.csv", Numata_2000_config, schema, resource_metadata, unit_conversions)
 Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
+
+Parris_2010_config <- dataset_configure("data/Parris_2010/metadata.yml", definitions)
+Parris_2010_raw <- dataset_process("data/Parris_2010/data.csv", Parris_2010_config, schema, resource_metadata, unit_conversions)
+Parris_2010 <- dataset_update_taxonomy(Parris_2010_raw, taxon_list)
 
 Pereira_1996_config <- dataset_configure("data/Pereira_1996/metadata.yml", definitions)
 Pereira_1996_raw <- dataset_process("data/Pereira_1996/data.csv", Pereira_1996_config, schema, resource_metadata, unit_conversions)
@@ -404,9 +412,11 @@ MYtraits_raw <- traits.use::bind_databases(
   Middleton_2004,
   Ng_2002,
   Nooteboom_2010,
+  Nooteboom_2013,
   NorEzzawanis_2010,
   NorEzzawanis_2010_2,
   Numata_2000,
+  Parris_2010,
   Pereira_1996,
   Phoon_2012,
   Pinard_2002,

@@ -1,0 +1,557 @@
+source:
+  dataset:
+    key: Parris_2010
+    bibtype: InBook
+    year: 2010
+    author: B. S. Parris
+    title: Grammitidaceae
+    booktitle:
+      'Flora of Peninsular Malaysia, Series I: Ferns and Lycophytes, Volume 1'
+    editor:
+      B. S. Parris and R. Kiew and R. C. K. Chung and L. G. Saw and E. Soepadmo
+    series: Malayan Forest Records No. 48
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 131--206
+    isbn: 978-967-5221-24-8
+    doi: 10.26525/FPM11009
+contributors:
+  data_collectors:
+    - last_name: Parris
+      given_name: B. S.
+      ORCID: .na
+      affiliation: Fern Research Foundation, Bay of Islands, New Zealand
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2010'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description:
+    Grammitidaceae (12 genera, 52 species of small ferns) of Peninsular
+    Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF text
+    layer (pdf pages 7--82, printed 131--206) read with flora_read_pdf_lines()
+    and segmented by raw/segment_source.R. No page was image-checked:
+    flora_layer_flags() flagged only the front matter, the full-page Figures
+    1--12 (drawings and captions), the short last page, the plates (pdf
+    84--90, printed 228--234, photographs with captions) and a blank page; no
+    bad glyphs. The species descriptions follow one template, so
+    raw/build_trait_data.R reads sizes, shapes, apices, bases, margins and
+    division from the first clause of the stipe and lamina sentences with the
+    shared dictionary and a few terms of its own. Hairs, substrate, height on
+    the host and all genus and family statements are scored by hand, each
+    checked against the text. Every other clause is kept verbatim as an
+    unmapped row. Fern mappings follow SKILL.md step 4 (stipe to petiole,
+    lamina to leaf, pinnae and lobes to leaflet traits with entity_measured,
+    pinna pairs in unit pairs). Lamina sizes and longest pinna sizes are kept
+    apart by entity_measured. Ranges are minimum and maximum; 'up to' values
+    are maxima; parenthetical extremes are extreme_range rows. Unqualified
+    single-level genus and family values are copied down to species silent on
+    the trait. Population region is Peninsular Malaysia (FPM guide) for the
+    species' own rows.
+  original_file:
+    PolypodiaceaeSubfamGrammitidoideae.pdf (Parris 2010, Flora of Peninsular
+    Malaysia Series I vol. 1, pp. 131--206)
+  notes: |
+    Mapped and unmapped rows share raw/trait_data.csv; raw/unmapped_terms.csv
+    summarises the unmapped rows. The treatment prints the family as
+    Grammitidaceae; WCVP places the genera in Polypodiaceae. Hair density
+    words are defined on p. 132 as hairs per mm2: occasional < 1, sparse 1--2,
+    scattered 3--5, frequent 6--10, dense > 10; hairs abrade with age.
+    "Occasional hairs" is therefore a density, not a commonness word, and the
+    whole hair clause (type, length, colour, density and position of each hair
+    type) is also kept as an unmapped row. Leaves are scored hairy when hairs
+    are stated on the lamina surface or on its midvein or pinna midveins (then
+    with the note "Hairs stated on the midrib."); see question 3 for species
+    left unscored. Unmapped characters with no trait in config/traits.yml:
+    rhizome symmetry, phyllopodia and rhizome scales; wing along rachis and
+    pinna midvein; folding of fertile pinnae (Calymmodon, Acrosorus);
+    hydathodes; vein branching; sori, sporangia and their setae, spores and
+    gametophytes (fern rule). Size and shape of folded fertile pinnae
+    (Calymmodon) and lobes of pinnae are unmapped too. "Shape of apex unknown"
+    (Oreogrammitis crispatula) blocks any copied apex. Seven species have
+    "Ecology. Unknown." and get no substrate from their genus. Distribution,
+    Conservation status, Ecology, Taxonomy and Chromosome number are kept as
+    unmapped sentences; the count "n = c. 37" of Tomophyllum subminutum is
+    gametic and approximate. Printing slips left as they are in unmapped rows:
+    Oreogrammitis reinwardtii lacks the word "Sori" (p. 166), Oreogrammitis
+    caespitosa sori lack a unit (p. 160) and Prosaptia barathrophylla sori are
+    "0.2--0.1 mm" wide (p. 174). Types, types of synonyms and figure specimens
+    are in raw/Parris_2010_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Apex of the lamina, pinnae or lobes; entity_measured names the part. Bluntly acute scored as acute. Emarginate has no level and stays unmapped.'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus statement "stipes in two rows" on a dorsiventral rhizome scored as distichous and copied to the species (Parris_2010 question 5).'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Base of the lamina. Long-attenuate scored as attenuate, long-cuneate and narrowly cuneate as cuneate.'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Pinnate laminae scored as compound where pinnate is the only state. Entire and deeply lobed laminae are not scored as simple (Parris_2010 question 10).'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina texture stated for the genus. Thinly and thickly coriaceous scored as coriaceous; copied to species only where it is the single level.'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairs on the lamina surface or on its midvein or pinna midveins (then noted). Glandular hairs scored as glandular_pubescent. Hairs on the rachis or margin only are not scored (Parris_2010 question 3).'
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Pinnate scored as pinnately_compound, "deeply pinnately divided" or "lobed" as pinnatipartite (Parris_2010 question 2).'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina length (stipe excluded), entity_measured lamina (SKILL.md step 4, Ferns). Maxima printed with "+" are lower bounds (Parris_2010 question 9).'
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Laminae stated only as deeply pinnately divided scored as lobed_deep; "very shallowly lobed" as lobed_shallow.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Margin of undivided laminae, pinnae or lobes; entity_measured names the part. Crenate and crenulate scored as toothed_crenate. In "entire or lobed" only entire is scored.'
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"Sometimes undulate at margin" (Oreogrammitis adspersa).'
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus statement "stipes in whorls" on a radial rhizome scored as whorled and copied to the species (Parris_2010 question 5).'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outline of the lamina, pinnae or lobes; entity_measured names the part. Linear-lanceolate and similar terms mapped to the narrow levels (Parris_2010 question 1). Fertile pinnae of Calymmodon scored as unfolded.'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina width, second dimension of "a x b".'
+  - var_in: leaflet_count
+    unit_in: unit
+    trait_name: leaflet_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Pairs of pinnae or lamina lobes (unit pairs, converted by config/unit_conversions.csv); primary and secondary lobes of Themelium counted per pinna and per primary lobe.'
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the longest pinnae or lamina lobes (Parris_2010 question 4; Parris_2010 question 7), entity_measured as printed.'
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Width of the longest pinnae or lamina lobes, second dimension of "a x b".'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe length (SKILL.md step 4, Ferns). "Up to" values are maxima.'
+  - var_in: petiole_shape
+    unit_in: .na
+    trait_name: petiole_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"Stipes winged to base" scored as decurrent, whose listed synonym is winged (Parris_2010 question 11).'
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe width, second dimension of "a x b" (Parris_2010 question 11).'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'All members are ferns; family statement copied to every species (Parris_2010 question 6).'
+  - var_in: plant_growth_substrate
+    unit_in: .na
+    trait_name: plant_growth_substrate
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Epiphyte, lithophyte or terrestrial from the Ecology section. Genus and family statements kept at their rank, not copied.'
+  - var_in: plant_height_epiphyte
+    unit_in: unit
+    trait_name: plant_height_epiphyte
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Height above the ground at which plants were seen, "1--2 m up" (Parris_2010 question 8).'
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '"Mat-forming" (Oreogrammitis universa, Ecology).'
+substitutions:
+  - trait_name: leaf_arrangement
+    find: in_two_rows
+    replace: distichous
+  - trait_name: leaf_base_shape
+    find: long-attenuate
+    replace: attenuate
+  - trait_name: leaf_compoundness
+    find: pinnate
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: simple tripinnatifid
+    replace: simple compound
+  - trait_name: leaf_constitution
+    find: membranous_to_coriaceous
+    replace: membranous coriaceous
+  - trait_name: leaf_constitution
+    find: membranous_to_thinly_coriaceous
+    replace: membranous coriaceous
+  - trait_name: leaf_constitution
+    find: thinly_coriaceous_to_coriaceous
+    replace: coriaceous
+  - trait_name: leaf_constitution
+    find: thinly_to_thickly_coriaceous
+    replace: coriaceous
+  - trait_name: leaf_constitution
+    find: thinly_to_very_thickly_coriaceous
+    replace: coriaceous
+  - trait_name: leaf_hairs_adult_leaves
+    find: glabrous hairs
+    replace: glabrous hairy
+  - trait_name: leaf_hairs_adult_leaves
+    find: hairs
+    replace: hairy
+  - trait_name: leaf_lamina_division
+    find: deeply_divided pinnately_compound
+    replace: pinnatipartite pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: deeply_pinnately_divided
+    replace: pinnatipartite
+  - trait_name: leaf_lamina_division
+    find: deeply_pinnately_lobed
+    replace: pinnatipartite
+  - trait_name: leaf_lamina_division
+    find: pinnate
+    replace: pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: pinnate deeply_pinnately_divided
+    replace: pinnately_compound pinnatipartite
+  - trait_name: leaf_lamina_division
+    find: pinnate deeply_pinnately_lobed
+    replace: pinnately_compound pinnatipartite
+  - trait_name: leaf_lamina_division
+    find: pinnately divided
+    replace: pinnately_lobed
+  - trait_name: leaf_lobation
+    find: deeply pinnately divided
+    replace: lobed_deep
+  - trait_name: leaf_lobation
+    find: deeply pinnately lobed
+    replace: lobed_deep
+  - trait_name: leaf_lobation
+    find: very shallowly lobed
+    replace: lobed_shallow
+  - trait_name: leaf_margin
+    find: crenulate
+    replace: toothed_crenate
+  - trait_name: leaf_margin
+    find: entire crenate
+    replace: entire toothed_crenate
+  - trait_name: leaf_margin
+    find: entire crenulate
+    replace: entire toothed_crenate
+  - trait_name: leaf_phyllotaxis
+    find: in_whorls
+    replace: whorled
+  - trait_name: leaf_shape
+    find: linear linear-lanceolate linear-oblanceolate narrowly_elliptic narrowly_oblanceolate
+    replace: linear narrowly_lanceolate narrowly_oblanceolate narrowly_elliptical
+  - trait_name: leaf_shape
+    find: linear linear-oblanceolate linear-elliptic
+    replace: linear narrowly_oblanceolate linear_elliptical
+  - trait_name: leaf_shape
+    find: linear linear-oblanceolate linear-elliptic linear-lanceolate
+    replace: linear narrowly_oblanceolate linear_elliptical narrowly_lanceolate
+  - trait_name: leaf_shape
+    find: linear narrowly_lanceolate elliptic narrowly_elliptic narrowly_oblanceolate
+    replace: linear narrowly_lanceolate elliptical narrowly_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: linear-elliptic linear-lanceolate
+    replace: linear_elliptical narrowly_lanceolate
+  - trait_name: leaf_shape
+    find: linear-elliptic linear-oblanceolate
+    replace: linear_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: linear-lanceolate
+    replace: narrowly_lanceolate
+  - trait_name: leaf_shape
+    find: linear-oblanceolate
+    replace: narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: linear-oblanceolate linear-elliptic
+    replace: narrowly_oblanceolate linear_elliptical
+  - trait_name: leaf_shape
+    find: linear-oblanceolate narrowly_oblanceolate
+    replace: narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic
+    replace: narrowly_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear
+    replace: narrowly_elliptical linear
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear linear-lanceolate linear-oblanceolate
+    replace: narrowly_elliptical linear narrowly_lanceolate narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear-elliptic
+    replace: narrowly_elliptical linear_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear-elliptic linear-oblanceolate
+    replace: narrowly_elliptical linear_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear-elliptic linear-oblanceolate narrowly_oblanceolate
+    replace: narrowly_elliptical linear_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear-elliptic narrowly_oblanceolate linear-oblanceolate
+    replace: narrowly_elliptical linear_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic linear-lanceolate linear-elliptic linear-oblanceolate
+    replace: narrowly_elliptical narrowly_lanceolate linear_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic narrowly_lanceolate
+    replace: narrowly_elliptical narrowly_lanceolate
+  - trait_name: leaf_shape
+    find: narrowly_elliptic narrowly_oblanceolate linear-oblanceolate
+    replace: narrowly_elliptical narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_lanceolate narrowly_elliptic
+    replace: narrowly_lanceolate narrowly_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_lanceolate narrowly_elliptic linear-elliptic
+    replace: narrowly_lanceolate narrowly_elliptical linear_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_oblanceolate linear-oblanceolate
+    replace: narrowly_oblanceolate
+  - trait_name: leaf_shape
+    find: narrowly_oblong narrowly_elliptic linear-oblanceolate linear-elliptic
+    replace: narrowly_oblong narrowly_elliptical narrowly_oblanceolate linear_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_oblong narrowly_lanceolate linear-lanceolate
+    replace: narrowly_oblong narrowly_lanceolate
+  - trait_name: leaf_shape
+    find: narrowly_oblong narrowly_triangular-oblong
+    replace: narrowly_oblong narrowly_triangular
+  - trait_name: leaf_shape
+    find: narrowly_oblong spathulate-oblong
+    replace: narrowly_oblong spathulate oblong
+  - trait_name: leaf_shape
+    find: narrowly_triangular narrowly_triangular-oblong oblong narrowly_oblong linear
+    replace: narrowly_triangular narrowly_oblong oblong linear
+  - trait_name: leaf_shape
+    find: narrowly_triangular-oblong
+    replace: narrowly_triangular narrowly_oblong
+  - trait_name: leaf_shape
+    find: narrowly_triangular-oblong narrowly_oblong
+    replace: narrowly_triangular narrowly_oblong
+  - trait_name: petiole_shape
+    find: winged
+    replace: decurrent
+  - trait_name: plant_growth_form
+    find: ferns
+    replace: fern
+taxonomic_updates:
+  - find: Grammitidaceae
+    replace: Polypodiaceae sp. [Grammitidaceae; Parris_2010]
+    reason: 'Manual alignment: Grammitidaceae is included in Polypodiaceae in WCVP; no automatic match (MYtraits curation, 2026-12-29)'
+    taxonomic_resolution: family
+  - find: Xiphopterella govidjoaense
+    replace: Xiphopterella govidjoaensis
+    reason: Fuzzy match of taxon name to a synonymous canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1:
+    'Narrow outline terms: "linear-lanceolate" and "narrowly lanceolate" are
+    scored narrowly_lanceolate, "linear-oblanceolate" and "narrowly
+    oblanceolate" narrowly_oblanceolate, "linear-elliptic"
+    linear_elliptical, "(very) narrowly triangular-oblong"
+    narrowly_triangular and narrowly_oblong, and "broadly triangular"
+    triangular. The two linear- forms lose the difference the author makes
+    between them and the narrowly forms. Confirm.'
+  question2:
+    '"Deeply pinnately divided" or "deeply pinnately lobed" to a wing 0.1--3.6
+    mm wide is scored leaf_lamina_division pinnatipartite (14 species and 6
+    genera). The key separates these laminae as cut half-way or more to the
+    midvein; most are cut nearly to the rachis (wing 0.1--0.5 mm), which could
+    be pinnatisect. Xiphopterella sparsipilosa, cut about 60% of the way, is
+    pinnately_lobed. Confirm, or give a threshold for pinnatisect.'
+  question3:
+    'Hairs on the rachis or margin only: eight species have hairs only on the
+    rachis or margin, or are "glabrous or with" such hairs (Calymmodon curtus,
+    Ctenopterella khaoluangensis, Prosaptia davalliacea, Radiogrammitis
+    subpinnatifida, Tomophyllum inconspicuum and Xiphopterella except X.
+    gracilis), and Scleroglossum debile and Xiphopterella gracilis can be
+    glabrous. None is scored for leaf hairs. Decide whether rachis hairs make a
+    fern leaf hairy.'
+  question4:
+    'Lamina lobes as leaflets: Oreogrammitis setulifera and Radiogrammitis
+    subpinnatifida have laminae cut nearly to the rachis into "lobes" instead
+    of "pinnae". Lobe pairs, sizes, shapes and margins are scored as leaflet
+    traits with entity_measured lobes, like the primary and secondary lobes of
+    Themelium tenuisectum pinnae (same threshold as Jaman_2020 question 3).
+    Lobes of Xiphopterella sparsipilosa and lobes of pinnae elsewhere are
+    unmapped. Confirm.'
+  question5:
+    'Frond arrangement on the rhizome: "stipes in whorls" on a radial rhizome
+    is scored leaf_phyllotaxis whorled (7 genera, copied to their species) and
+    "stipes in two rows" on a dorsiventral rhizome leaf_arrangement distichous
+    (5 genera). The traits are defined for leaves on a stem, and fern stipes
+    in whorls may be close spirals. Confirm, or leave unmapped.'
+  question6:
+    'Growth form: no sentence calls the family ferns outright. The family
+    Ecology "growing with Hymenophyllaceae and other small epiphytic ferns" is
+    the evidence for plant_growth_form fern, copied to all 52 species.
+    Confirm.'
+  question7:
+    'Longest pinnae: "longest pinnae 1--5 x 1--3 mm" gives the range of the
+    longest pinna among plants, scored as minimum and maximum leaflet_length
+    and leaflet_width with entity_measured longest pinnae, not as typical
+    pinna size. Confirm.'
+  question8:
+    'Height on the host: "epiphyte 1--2 m up on tree trunks" (22 species) is
+    scored plant_height_epiphyte, defined as the maximum height above ground
+    at which an epiphyte grows in a location. The flora gives the heights at
+    which plants were seen or collected, probably biased to what a collector
+    can reach. Both ends are kept, and a zero minimum ("0--2 m up") is
+    dropped. Confirm, or keep the upper value only.'
+  question9:
+    'Open maxima: sizes and pinna pairs printed with "+", such as "Laminae
+    110--510+ x 10--42 mm" (12 species), come from incomplete fronds. The
+    largest value is scored as a maximum with a note that it is a lower bound.
+    Confirm, or drop these maxima.'
+  question10:
+    'Entire laminae: "Laminae ... entire" (Oreogrammitis, Radiogrammitis,
+    Scleroglossum) is scored as leaf_margin entire. It also implies an undivided
+    lamina, but leaf_compoundness simple is not scored, because the word
+    describes the margin. Decide whether to add simple.'
+  question11:
+    'Stipe width and wing: the second dimension of "Stipes 4--40 x 0.3--0.6 mm" is
+    scored petiole_width. It may be a diameter or include the wing. Other "a x
+    b" pairs are read as length by width. "Stipes winged to base" (8 species and
+    Scleroglossum) is scored petiole_shape decurrent, since traits.yml lists
+    winged as its synonym; "+/- winged to base" is not scored. Confirm.'
+  question12:
+    'Candidate traits, all unmapped: presence of hydathodes at vein endings
+    (all genera, used in the genus key); hair density and hair length per
+    surface (nearly all species, with density defined per mm2); phyllopodia
+    and rhizome symmetry; rheophyte as a habit (Calymmodon asiaticus,
+    Oreogrammitis universa, Xiphopterella gracilis). Decide whether any should
+    be proposed to AusTraits.'
