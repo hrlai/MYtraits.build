@@ -1374,11 +1374,8 @@ trait_data <- out |>
     value_type
   ) |>
   distinct() |>
-  mutate(source_section = coalesce(source_section, "Description")) |>
-  flora_finalise(traits)
+  mutate(source_section = coalesce(source_section, "Description"))
 
-
-stopifnot(all(trait_data$in_traits.yml == "x"))
 # ---- unmapped rows and summary -------------------------------------------------------------------
 rank_of <- paras |> distinct(block, rank)
 unmapped_rows <- bind_rows(
@@ -1422,12 +1419,15 @@ unmapped_rows <- bind_rows(
     notes = flora_unmapped_note(organ, character, detail),
     source_id = NA_character_
   ) |>
-  distinct() |>
-  flora_finalise(traits)
+  distinct()
+# in one step: hairs on the midrib are scored from the unmapped rows of a taxon
+# that has scored rows
 trait_data <- bind_rows(
   mutate(trait_data, across(everything(), as.character)),
   unmapped_rows
-)
+) |>
+  flora_finalise(traits)
+stopifnot(all(trait_data$in_traits.yml[!is.na(trait_data$trait)] == "x"))
 write_csv(trait_data, "data/Coode_2018/raw/trait_data.csv", na = "")
 write_csv(
   flora_unmapped_summary(trait_data),
