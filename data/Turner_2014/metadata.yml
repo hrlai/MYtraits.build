@@ -598,6 +598,21 @@ traits:
     methods: |
       Twig indumentum from the Twigs sentence; glabrescent, young and dried states not scored.
 substitutions:
+  - trait_name: inflorescence_type
+    find: 'in_leaf_axils'
+    replace: 'axillary'
+  - trait_name: inflorescence_type
+    find: 'terminal thyrsoid'
+    replace: 'terminal panicle'
+  - trait_name: seed_shape
+    find: 'globose hemispherical'
+    replace: 'globoid hemispheric'
+  - trait_name: seed_shape
+    find: 'hemispherical'
+    replace: 'hemispheric'
+  - trait_name: seed_shape
+    find: 'hemispherical globose'
+    replace: 'hemispheric globoid'
   - trait_name: bark_colour
     find: 'blackish grey dark_brown'
     replace: 'black grey brown_dark'
