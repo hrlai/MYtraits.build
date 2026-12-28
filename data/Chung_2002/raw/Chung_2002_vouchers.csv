@@ -1,0 +1,92 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Helicia attenuata,holotype,K,,Jack,Herb. Wallich 1040.1,,"Peninsular Malaysia, Penang",,Malaysia,"Type, p.173",Type of Roupala attenuata Jack.
+Helicia attenuata,isotype,BM,,Jack,Herb. Wallich 1040.1,,"Peninsular Malaysia, Penang",,Malaysia,"Type, p.173",Type of Roupala attenuata Jack.
+Helicia excelsa,holotype,BM,,Roxburgh,s.n.,,"India, E Bengal, Chittagong",,,"Type, p.174",Type of Roupala excelsa Roxb.
+Helicia fuscotomentosa,holotype,M,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,A,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,B,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,BO,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,BM,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,K,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,L,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,isotype,NY,,Clemens,28724,,"Borneo, Sabah, Mt. Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.175",
+Helicia fuscotomentosa,figure specimen,,,,S 12782,,,,,"Figure caption, p.176",Fig. 1.
+Helicia fuscotomentosa,figure specimen,,,,SAN 51362,,,,,"Figure caption, p.176",Fig. 1.
+Helicia fuscotomentosa,figure specimen,,,,RSNB 1841,,,,,"Figure caption, p.176",Fig. 1.
+Helicia fuscotomentosa,figure specimen,,,,S 35995,,,,,"Figure caption, p.176",Fig. 1.
+Helicia maxwelliana,holotype,BM,,Gibbs,3137,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai spur",Sabah,Malaysia,"Type, p.177",
+Helicia maxwelliana,figure specimen,,,Nais et al.,SNP 5164,,,,,"Figure caption, p.178",Fig. 2.
+Helicia obovata,holotype,BM,,Horsfield,s.n.,,Java,,,"Type, p.177",
+Helicia obovata,isotype,K,,Horsfield,s.n.,,Java,,,"Type, p.177",
+Helicia obovata,figure specimen,,,,SAN 132690,,,,,"Figure caption, p.179",Fig. 3.
+Helicia obovata,figure specimen,,,,SAN 122694,,,,,"Figure caption, p.179",Fig. 3.
+Helicia obovata,figure specimen,,,,S 52402,,,,,"Figure caption, p.179",Fig. 3.
+Helicia petiolaris,holotype,K,,Jack,Herb. Wallich 1041.1,,"Peninsular Malaysia, Penang",,Malaysia,"Type, p.180",
+Helicia petiolaris,isotype,BM,,Jack,Herb. Wallich 1041.1,,"Peninsular Malaysia, Penang",,Malaysia,"Type, p.180",
+Helicia petiolaris,figure specimen,,,,SAN 27726,,,,,"Figure caption, p.181",Fig. 4.
+Helicia petiolaris,figure specimen,,,,S 39729,,,,,"Figure caption, p.181",Fig. 4.
+Helicia pterygota,holotype,L,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia pterygota,isotype,A,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia pterygota,isotype,BM,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia pterygota,isotype,BO,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia pterygota,isotype,K,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia pterygota,isotype,NY,,Clemens,28070,,"Borneo, Sabah, Mt. Kinabalu, Tenompok jungle",Sabah,Malaysia,"Type, p.182",The Distribution paragraph prints 'SAN 28070'.
+Helicia robusta var. robusta,holotype,BM,,Roxburgh,s.n.,,"India, Assam, Silhet",,,"Type, p.183",Type of Roupala robusta Roxb.
+Helicia rufescens,lectotype,K,,Kunstler,8504,,"Peninsular Malaysia, Perak, Taiping waterfall",,Malaysia,"Type, p.184","Printed as holotype, chosen by Sleumer (1955)."
+Helicia rufescens,figure specimen,,,,S 27236,,,,,"Figure caption, p.185",Fig. 5.
+Helicia serrata var. serrata,holotype,BM,,Chr. Smith,s.n.,,"Moluccas, Ambon, Nusalaut",,,"Type, p.186",Type of Roupala serrata R.Br.
+Helicia sessilifolia,holotype,KEP,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,isotype,K,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,isotype,L,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,isotype,MO,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,isotype,SAN,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,isotype,SAR,,Lee,S 52436,,"Borneo, Sarawak, Limbang Division, Lawas, Ulu Trusan, Bt. Tebunan",Sarawak,Malaysia,"Type, p.187",
+Helicia sessilifolia,figure specimen,,,,S 52436,,,,,"Figure caption, p.188",Fig. 6.
+Helicia sessilifolia,figure specimen,,,,S 52434,,,,,"Figure caption, p.188",Fig. 6.
+Helicia symplocoides,holotype,SAN,,Chew & Corner,RSNB 4786,,"Borneo, Sabah, Mt. Kinabalu, Mesilau Cave",Sabah,Malaysia,"Type, p.187",
+Helicia symplocoides,isotype,K,,Chew & Corner,RSNB 4786,,"Borneo, Sabah, Mt. Kinabalu, Mesilau Cave",Sabah,Malaysia,"Type, p.187",
+Helicia symplocoides,isotype,L,,Chew & Corner,RSNB 4786,,"Borneo, Sabah, Mt. Kinabalu, Mesilau Cave",Sabah,Malaysia,"Type, p.187",
+Heliciopsis artocarpoides,holotype,PNH,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",Destroyed.
+Heliciopsis artocarpoides,isotype,A,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,B,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,BM,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,BO,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,E,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,K,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,L,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,M,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,isotype,NY,,Elmer,12946,,"Philippines, Palawan, Puerto Princessa, Mt. Pulgar",,,"Type, p.191",
+Heliciopsis artocarpoides,figure specimen,,,,S 40002,,,,,"Figure caption, p.192",Fig. 7.
+Heliciopsis artocarpoides,figure specimen,,,,KEP 80440,,,,,"Figure caption, p.192",Fig. 7.
+Heliciopsis litseifolia,holotype,SAR,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,B,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,CANB,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,G,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,K,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,L,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,S,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,isotype,US,,Jacobs,5401,,"Borneo, Sarawak, Kapit, Belaga",Sarawak,Malaysia,"Type, p.193",
+Heliciopsis litseifolia,figure specimen,,,,SAN 67659,,,,,"Figure caption, p.194",Fig. 8.
+Heliciopsis litseifolia,figure specimen,,,,S 34497,,,,,"Figure caption, p.194",Fig. 8.
+Heliciopsis litseifolia,figure specimen,,,Jacobs,5401,,,,,"Figure caption, p.194",Fig. 8.
+Heliciopsis mahmudii,holotype,SAR,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,isotype,K,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,isotype,KEP,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,isotype,L,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,isotype,MO,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,isotype,SAN,,Chai,S 33791,,"Borneo, Sarawak, Lanjak-Entimau Wildlife Sanctuary",Sarawak,Malaysia,"Type, p.195",Type of Helicia mahmudii P.Chai.
+Heliciopsis mahmudii,figure specimen,,,,S 33791,,,,,"Figure caption, p.196",Fig. 9.
+Heliciopsis montana,holotype,KEP,,Kochummen,FRI 16172,,"Peninsular Malaysia, Pahang, Fraser's Hill",,Malaysia,"Type, p.195",
+Heliciopsis percoriacea,holotype,KEP,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",Sheet 1.
+Heliciopsis percoriacea,isotype,KEP,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",Sheet 2.
+Heliciopsis percoriacea,isotype,K,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",
+Heliciopsis percoriacea,isotype,L,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",
+Heliciopsis percoriacea,isotype,MO,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",
+Heliciopsis percoriacea,isotype,SAN,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",
+Heliciopsis percoriacea,isotype,SAR,,Othman et al.,S 49967,,"Borneo, Sarawak, Lundu, G. Pueh",Sarawak,Malaysia,"Type, p.197",
+Heliciopsis percoriacea,figure specimen,,,,S 49967,,,,,"Figure caption, p.198",Fig. 10; sheet 1.
+Heliciopsis percoriacea,figure specimen,,,Nais et al.,SNP 4891,,,,,"Figure caption, p.198",Fig. 10.
+Heliciopsis rufidula,holotype,KEP,,Browne,FMS 43457,,"Peninsular Malaysia, Perak, Trolak FR",,Malaysia,"Type, p.199",
+Heliciopsis velutina,holotype,K,,Kunstler,7316,,"Peninsular Malaysia, Perak, Larut, G. Bubu",,Malaysia,"Type, p.199",Type of Helicia velutina Prain.
+Heliciopsis velutina,figure specimen,,,,SAN 134087,,,,,"Figure caption, p.200",Fig. 11.
+Heliciopsis velutina,figure specimen,,,,SAN 91494,,,,,"Figure caption, p.200",Fig. 11.

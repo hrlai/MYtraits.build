@@ -1,0 +1,119 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,25,Proteaceae,"About 60 genera, with c. 1300 species",169
+bracts,description,21,Proteaceae,bracts minute,169
+leaf intercostal veins,venation,21,Helicia,intercostal venation reticulate,171
+limb,description,20,Helicia,limb straight,171
+disc,glands,19,Proteaceae,disk with 4 free or variously united glands around ovary and alternating with stamens,169
+leaf lateral veins,count,19,Helicia attenuata,lateral veins 7--9(--10) pairs,173
+leaf lateral veins,description,19,Helicia attenuata,curving and joining near leaf margin,173
+leaf midrib,description,19,Helicia attenuata,midrib prominent on both surfaces,173
+leaves,colour,19,Helicia attenuata,greenish or yellowish brown or sometimes pale brown when dry,173
+twigs,colour,19,Helicia attenuata,light brown,173
+leaf petiole,indumentum,18,Helicia attenuata,glabrous,173
+limb,size,18,Helicia attenuata,1--1.5 mm diameter,173
+ovary,description,18,Proteaceae,sessile or stipitate,169
+pedicel,description,18,Heliciopsis,pedicel mostly in pairs,189
+pedicel,indumentum,18,Helicia attenuata,pedicels glabrous,173
+perianth,indumentum,18,Helicia attenuata,glabrous,173
+rachis,indumentum,18,Helicia attenuata,glabrous,173
+rachis,size,18,Helicia attenuata,1--1.5(--2) mm diameter,173
+leaf petiole,description,17,Helicia attenuata,swollen and wrinkled at base,173
+leaves,description,17,Helicia attenuata,not shining above,173
+ovary,indumentum,17,Helicia attenuata,glabrous,173
+bracts,indumentum,16,Helicia attenuata,glabrous,173
+fruits,description,16,Helicia,sometimes very tardily splitting irregularly along ventral suture when dry,171
+inflorescences,count,16,Helicia attenuata,solitary,173
+leaf petiole,colour,16,Helicia attenuata,greyish brown,173
+pedicel,size,16,Helicia attenuata,connate to about 1.5--2.5 mm from base,173
+disc,fusion,15,Heliciopsis,free,190
+fruits,colour,15,Helicia attenuata,dull brown to dirty brown when dry,173
+sapwood,colour,14,Helicia attenuata,Sapwood yellow,173
+disc,description,13,Proteaceae,rarely absent,169
+inflorescences,size,13,Helicia attenuata,laxly flowered except for 1.5--3 cm from base,173
+rachis,description,13,Helicia attenuata,rachis terete,173
+stalk,size,13,Helicia attenuata,stalks 4--5(--8) mm long,173
+inner bark,colour,12,Helicia attenuata,inner bark orange-yellow,173
+stalk,persistence,12,Helicia attenuata,persistent,173
+twigs,indumentum,11,Helicia excelsa,"reddish-brown tomentose at tips, becoming glabrescent and finally glabrous",174
+bracts,persistence,10,Proteaceae,early caducous,169
+tip,size,9,Helicia attenuata,tip 1--2 mm long,173
+inflorescences,description,8,Helicia,many-flowered,171
+bark,description,7,Helicia attenuata,cracked or scaly,173
+stipe,size,7,Helicia attenuata,at base contracted into a short stipe of 2--3 mm long,173
+exocarp,texture,6,Heliciopsis,leathery,190
+mesocarp,description,6,Heliciopsis,sometimes early dissolved or nearly absent,190
+twigs,description,6,Helicia maxwelliana,young parts subangular,177
+endocarp,texture,5,Heliciopsis,endocarp hard,190
+inner bark,texture,5,Helicia attenuata,granular,173
+mesocarp,size,5,Heliciopsis artocarpoides,soft brown fibres c. 3 mm long,193
+pedicel,fusion,5,Helicia,free or partially connate at base,171
+endocarp,size,4,Heliciopsis artocarpoides,c. 1 mm thick,193
+exocarp,size,4,Heliciopsis litseifolia,c. 1 mm thick,193
+leaf intercostal veins,description,4,Helicia maxwelliana,conspicuous below,177
+leaves,indumentum,4,Helicia excelsa,"reddish-brown tomentose on both surfaces when very young, soon-glabrescent or glabrous",174
+lobed leaves,description,4,Heliciopsis litseifolia,Deeply lobed leaves unknown,193
+anthers,description,3,Helicia,anthers oblong,171
+bracteole,description,3,Proteaceae,bracteoles very small,169
+exocarp,description,3,Helicia,exocarp and endocarp usually not clearly differentiated,171
+flowers,description,3,Proteaceae,torus flat or oblique,169
+leaf lateral veins,venation,3,Helicia attenuata,intermediate veins sometimes conspicuous,173
+leaf lobes,count,3,Heliciopsis artocarpoides,lobes in 2--8 pairs,191
+stigma,description,3,Proteaceae,stigma small,169
+anthers,size,2,Heliciopsis mahmudii,anthers 1.5--2 mm long,195
+cotyledons,description,2,Helicia,rugulose in the upper part,171
+cotyledons,texture,2,Helicia,cotyledons fleshy,171
+endocarp,description,2,Heliciopsis,mostly thick,190
+endocarp,venation,2,Heliciopsis,outer face reticulate-lacunose,190
+inner bark,description,2,Helicia fuscotomentosa,invaginating into sapwood,175
+leaf apex,description,2,Heliciopsis artocarpoides,apex shortly acuminate,191
+leaf lamina,description,2,Helicia excelsa,smaller at high elevations,174
+leaf lateral veins,fusion,2,Helicia robusta var. robusta,curved upwards and joined near leaf margin,183
+leaf lobes,description,2,Heliciopsis artocarpoides,narrowly oblong or lanceolate,191
+leaf midrib,indumentum,2,Heliciopsis percoriacea,"reddish-brown hairy, soon-glabrescent",197
+leaf sinuses,size,2,Heliciopsis artocarpoides,sinuses rounded and mostly 1--3 cm distant from common midrib,191
+mesocarp,texture,2,Helicia,mesocarp without fibrous tissue,171
+ovule,description,2,Helicia,anatropous,171
+pedicel,count,2,Helicia,pedicels mostly in pairs or solitary,171
+perianth,description,2,Helicia,perianth-tube straight,171
+pericarp,description,2,Helicia petiolaris,pericarp with a tiny vertical rib surrounding fruit,182
+segments,description,2,Proteaceae,with a distinctly broadened limb,169
+stamens,arrangement,2,Helicia,inserted at the inner base of perianth limb,171
+stamens,description,2,Helicia,nearly sessile,171
+stipe,description,2,Helicia attenuata,or subglobose,173
+style,description,2,Proteaceae,style thickened at apex,169
+testa,description,2,Helicia,testa thin,171
+tip,description,2,Helicia excelsa,without stipe,174
+anthers,count,1,Proteaceae,2-loculed,169
+bracteole,persistence,1,Heliciopsis,caducous,189
+bracts,size,1,Heliciopsis rufidula,2.5--3 mm long,199
+bracts,texture,1,Helicia pterygota,membranaceous,182
+bud,description,1,Proteaceae,buds usually cylindric,169
+buttresses,description,1,Proteaceae,without buttress,169
+connective,description,1,Proteaceae,connective often prolonged,169
+disc,size,1,Heliciopsis mahmudii,0.2--0.4 mm apart from each others,195
+female inflorescences,count,1,Heliciopsis mahmudii,solitary,195
+female inflorescences,description,1,Heliciopsis montana,Female inflorescences and female flowers unknown,197
+female inflorescences,size,1,Heliciopsis mahmudii,Female inflorescences borne on stem c. 30 cm above ground,195
+filament,description,1,Proteaceae,sometimes very short,169
+habit,description,1,Helicia robusta var. robusta,frequently coppicing,183
+habit,size,1,Helicia petiolaris,sometimes treelets of only 3 m tall and 8 cm diameter may become reproductively matured,180
+inflorescences,colour,1,Helicia petiolaris,blackish when dry,180
+leaf lateral veins,indumentum,1,Heliciopsis rufidula,hairy,199
+leaf lobes,size,1,Heliciopsis rufidula,12--18 x 5--8 cm,199
+leaf petiole,size,1,Heliciopsis artocarpoides,petiole (0.5--)0.8--1.4 mm long,191
+leaves,count,1,Heliciopsis,generally of 2 forms,189
+male inflorescences,count,1,Heliciopsis montana,solitary,197
+male inflorescences,description,1,Heliciopsis mahmudii,Male inflorescences,195
+male inflorescences,size,1,Heliciopsis montana,laxly flowered except for c. 3 cm from base,197
+mesocarp,persistence,1,Heliciopsis,persistent,190
+ovule,arrangement,1,Helicia,inserted at the inner base of ovary or laterally attached to the wall on ventral suture,171
+pedicel,texture,1,Helicia pterygota,mostly with very distinct membranaceous wing on both sides,182
+perianth,size,1,Heliciopsis rufidula,perianth 4--5 mm long,199
+pericarp,count,1,Heliciopsis,pericarp differentialed into 3 distinct layers,190
+pericarp,texture,1,Helicia,pericarp mostly thickly coriaceous and rather hard when dry,171
+seeds,description,1,Heliciopsis,wrinkled in the upper part,190
+seeds,texture,1,Proteaceae,with fleshy cotyledons,169
+segments,arrangement,1,Proteaceae,valvate,169
+segments,fusion,1,Helicia,becoming free and twisted at anthesis,171
+stalk,description,1,Helicia petiolaris,stalks branched or unbranched,182
+style,indumentum,1,Heliciopsis,glabrous,190
