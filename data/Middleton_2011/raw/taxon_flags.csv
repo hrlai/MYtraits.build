@@ -1,0 +1,59 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Aganosma wallichii,species,accepted,,41
+Amphineurion marginatum,species,accepted,,57
+Anodendron axillare,species,accepted,,43
+Anodendron candolleanum,species,accepted,,57
+Anodendron coriaceum,species,accepted,,55
+Anodendron gracile,species,accepted,,43
+Anodendron nervosum,species,accepted,"Presumed to occur, not yet recorded in Peninsular Malaysia: scored with a blank region (question 2).",58
+Anodendron paniculatum,species,accepted,,58
+Anodendron pauciflorum,species,accepted,,55
+Anodendron tubulosum,species,accepted,,49
+Anodendron wrayi,species,accepted,,52
+Beaumontia murtonii,species,accepted,,60
+Chonemorpha fragrans,species,accepted,,61
+Chonemorpha verrucosa,species,accepted,,59
+Cleghornia malaccensis,species,accepted,,57
+Epigynum auritum,species,accepted,,62
+Epigynum griffithianum,species,accepted,,61
+Epigynum ridleyi,species,accepted,,57
+Eucorymbia alba,species,accepted,,58
+Holarrhena curtisii,species,accepted,,54
+Holarrhena pubescens,species,accepted,"Presumed to occur, not yet recorded in Peninsular Malaysia: scored with a blank region (question 2).",57
+Ichnocarpus frutescens,species,accepted,,59
+Kibatalia arborea,species,accepted,,64
+Kibatalia laurifolia,species,accepted,,58
+Kibatalia maingayi,species,accepted,,65
+Kibatalia villosa,species,accepted,,58
+Micrechites polyanthus,species,accepted,,59
+Micrechites serpyllifolius,species,accepted,,60
+Parameria densiflora,species,accepted,,59
+Parameria laevigata,species,accepted,,60
+Parameria polyneura,species,accepted,,59
+Parsonsia alboflavescens,species,accepted,,61
+Parsonsia celebica,species,accepted,,60
+Parsonsia curvisepala,species,accepted,,66
+Parsonsia penangiana,species,accepted,,54
+Parsonsia philippinensis,species,accepted,,56
+Pottsia laxiflora,species,accepted,,57
+Spirolobium cambodianum,species,accepted,,53
+Strophanthus caudatus,species,accepted,,54
+Strophanthus perakensis,species,accepted,,57
+Strophanthus singaporianus,species,accepted,,62
+Strophanthus wallichii,species,accepted,,60
+Trachelospermum asiaticum,species,accepted,,57
+Urceola brachysepala,species,accepted,,61
+Urceola elastica,species,accepted,,63
+Urceola lucida,species,accepted,,63
+Urceola malayana,species,accepted,,40
+Urceola micrantha,species,accepted,,62
+Urceola rosea,species,accepted,,58
+Urceola torulosa,species,accepted,,57
+Vallariopsis lancifolia,species,accepted,,59
+Wrightia dubia,species,accepted,,55
+Wrightia laevis,species,accepted,,62
+Wrightia pubescens subsp. lanitii,subspecies,accepted,The only subspecies in the region; the species has no description of its own.,65
+Wrightia religiosa,species,accepted,,58
+Anodendron lanceolatum,species,incompletely known,Species incompletely known (p. 130): not scored.,0
+Strophanthus gratus,species,cultivated,West African shrub named under Uses of the genus (p. 181): habit only.,1
+Kopsia majumdarii,species,excluded,"Excluded species (p. 206), = Kayea kunstleri (Guttiferae).",0
