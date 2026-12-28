@@ -285,7 +285,7 @@ Symplocos calycodactylos,species,species,,,,,,,,long ciliate,,,mode,,"Descriptio
 Symplocos calycodactylos,species,species,,,,,,,,acumen 5--18 mm long,,,mode,,"Description, p.228",17,228,UNMAPPED: leaf acumen | size,
 Symplocos calycodactylos,species,species,,,,,,,,lateral veins 7--8 pairs,,,mode,,"Description, p.228",17,228,UNMAPPED: lateral veins | count,
 Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,,fruit_surface_hairs,x,densely brown long-hairy,hairy,hairy,mode,,"Description, p.229",18,229,,
-Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,,inflorescence_type,x,Inflorescences with up to 3 flowers in the leaf axil or in a fascicle or raceme or flowers solitary,raceme solitary,raceme solitary,mode,,"Description, p.229",18,229,,
+Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,,inflorescence_type,x,Inflorescences with up to 3 flowers in the leaf axil or in a fascicle or raceme or flowers solitary,in_the_leaf_axil raceme solitary,axillary raceme solitary,mode,,"Description, p.229",18,229,,
 Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,bract and bracteole,flower_bract_length,x,bracts and bracteoles to 7 mm long,7,7,maximum,mm,"Description, p.229",18,229,,
 Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,,pedicel_length,x,5--13 mm long,5,5,minimum,mm,"Description, p.229",18,229,,
 Symplocos calycodactylos,species,species,,,Peninsular Malaysia,,,pedicel_length,x,5--13 mm long,13,13,maximum,mm,"Description, p.229",18,229,,

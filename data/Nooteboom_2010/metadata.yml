@@ -433,6 +433,9 @@ traits:
     replicates: .na
     methods: 'Twig indumentum when stated without age (''Twigs glabrous''); comma lists of alternatives (''glabrous, pubescent or tomentose'') and ''at least when young'' not scored.'
 substitutions:
+  - trait_name: inflorescence_type
+    find: 'in_the_leaf_axil raceme solitary'
+    replace: 'axillary raceme solitary'
   - trait_name: flower_anther_dehiscence
     find: 'dehiscing_longitudinally'
     replace: 'longitudinal_slit'
