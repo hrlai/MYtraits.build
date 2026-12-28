@@ -1,0 +1,8 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Lagerstroemia piriformis,type,,,Cuming,1675,,,,Philippines,"Type, p.228",Printed only as type; n.v. (not seen).
+Lagerstroemia pustulata,holotype,SING,,Muin Chai,SAN 26006,,"Lahad Datu, Segam Sarai",Sabah,Malaysia,"Type, p.228",
+Lagerstroemia pustulata,isotype,SAN,,Muin Chai,SAN 26006,,"Lahad Datu, Segam Sarai",Sabah,Malaysia,"Type, p.228",
+Lagerstroemia pustulata,isotype,SAR,,Muin Chai,SAN 26006,,"Lahad Datu, Segam Sarai",Sabah,Malaysia,"Type, p.228",
+Lagerstroemia pustulata,figure specimen,,,,SAN 26006,,,,,"Fig. 1, p.229",Fig. 1 A to F; also the type number.
+Lagerstroemia speciosa,type,,,Rheede,,,,,,"Type, p.230","Type is a plate: Katou-Adamboe Rheede, Hort. Mal. 4 (1683) 45, t. 22, p.p."
+Pemphis acidula,figure specimen,,,,S. 21437,,,,,"Fig. 2, p.231",Fig. 2 A to H.

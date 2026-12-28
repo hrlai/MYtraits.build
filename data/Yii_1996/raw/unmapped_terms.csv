@@ -1,0 +1,58 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,10,Lythraceae,"About 25 genera and 550 species, chiefly tropical. In Sabah and Sarawak, represented by 3 genera and 7 species.",225
+ovary,shape,5,Lagerstroemia,"ovary globose or ellipsoid, fused to the base of calyx cup",226
+stamens,count,5,Lythraceae,"stamens twice as many as petals or numerous, inserted on the inside of receptacle",225
+calyx,shape,4,Lythraceae,"calyx bell-shaped or tubular, smooth or ridged, free from ovary, persistent in fruit",225
+calyx lobes,shape,4,Lagerstroemia,"lobes acute or acuminate, valvate",226
+fruiting calyx,description,4,Lythraceae,adnate to the base of the persistent calyx,225
+stamens,arrangement,4,Lythraceae,"stamens twice as many as petals or numerous, inserted on the inside of receptacle",225
+calyx,size,3,Lagerstroemia piriformis,calyx c. 8 x 5 mm,228
+inflorescence,indumentum,3,Lagerstroemia piriformis,"Inflorescences 7--20 cm long, 7--15 cm across, minutely velvety hairy",228
+lateral veins,count,3,Lagerstroemia piriformis,lateral veins 6--8 pairs,228
+ovary,indumentum,3,Lagerstroemia piriformis,"ovary ovoid, glabrous",228
+petals,shape,3,Lagerstroemia piriformis,"petals obovate, c. 6 x 4 mm, margins frilly or wavy",228
+seeds,shape,3,Lythraceae,"Seeds numerous, straight and small",225
+stigma,shape,3,Lythraceae,"style one, stigma capitate",225
+calyx,indumentum,2,Lagerstroemia pustulata,"calyx pustulate and hairy, 10--12 mm deep (including 4--6 mm obconical base), ribs 6, distinct",228
+flower buds,description,2,Lagerstroemia piriformis,"obscurely apiculate at the apex, ridges 6, superficial, straight in the developing buds, slightly angular in the lower parts, slightly thickened along the suture at the top, finely furrowed",228
+fruit,shape,2,Lagerstroemia piriformis,"Fruits broadly ellipsoid, c. 15 x 11 mm, conspicuously beaked",228
+inner bark,colour,2,Lagerstroemia,"inner bark fibrous or laminated, grey fawn, staining purple",226
+inner bark,texture,2,Lagerstroemia,"inner bark fibrous or laminated, grey fawn, staining purple",226
+ovules,count,2,Lythraceae,ovules numerous,225
+petals,texture,2,Lagerstroemia,"delicate, crinkled",226
+seeds,count,2,Lythraceae,"Seeds numerous, straight and small",225
+anthers,count,1,Lythraceae,anthers 2-locular,225
+anthers,size,1,Lagerstroemia,"filaments slender, anthers minute",226
+axillary buds,shape,1,Lagerstroemia,"Axillary buds conspicuous, elongated and pointed",226
+bole,shape,1,Pemphis acidula,stem usually short and stocky,232
+buttresses,presence,1,Lagerstroemia,buttresses small or absent,226
+calyx,arrangement,1,Lythraceae,"calyx lobes 3--6, valvate",225
+calyx,persistence,1,Lythraceae,"calyx bell-shaped or tubular, smooth or ridged, free from ovary, persistent in fruit",225
+calyx,texture,1,Lagerstroemia,"calyx funnel- or bell-shaped, coriaceous, smooth or ridged",226
+crown,shape,1,Lagerstroemia,crown usually bushy and spreading,226
+filaments,shape,1,Lagerstroemia,"filaments slender, anthers minute",226
+filaments,size,1,Lythraceae,filaments equal or unequal,225
+flower,colour,1,Lagerstroemia,"Flowers large, showy, pink-mauve, fading white",226
+flower buds,shape,1,Lagerstroemia speciosa,"Flower buds subglobose or pyriform, 10--15 x 6--10 mm",230
+flowers,arrangement,1,Pemphis,"Flowers axillary, solitary or rarely in pairs",230
+fruit,arrangement,1,Pemphis,"Fruits obovoid or ellipsoid capsules, inserted inside the calyx tube",230
+fruit,colour,1,Pemphis acidula,"Fruits c. 1.5 x 1 cm, reddish green and ripening brown",232
+lateral veins,arrangement,1,Lagerstroemia speciosa,"lateral veins 8--15 pairs, distinctly looped and joined to the next pair",230
+leaf,colour,1,Lagerstroemia,often withering orange or red before falling,226
+leaf,shape,1,Lagerstroemia piriformis,"base asymmetric or rarely symmetric and cuneate, shortly decurrent",228
+leaf,surface,1,Lagerstroemia pustulata,glabrous with distinct pustules on both surfaces,228
+ovary,count,1,Pemphis,"ovary sessile, globose, 1-locular",230
+ovary,fusion,1,Lagerstroemia,"ovary globose or ellipsoid, fused to the base of calyx cup",226
+pedicel,size,1,Pemphis,short-stalked,230
+petals,count,1,Lythraceae,"petals as many as calyx lobes, crinkled and usually caducous or absent (Ammannia, Peplis & Rotala, not in Borneo)",225
+petals,persistence,1,Lythraceae,"petals as many as calyx lobes, crinkled and usually caducous or absent (Ammannia, Peplis & Rotala, not in Borneo)",225
+petiole,presence,1,Pemphis,"Leaves decussate, succulent, subsessile",230
+sapwood,colour,1,Lagerstroemia,Sapwood white to pale yellowish brown,226
+seeds,description,1,Lythraceae,endosperm absent,225
+seeds,presence,1,Lythraceae,with or without wings,225
+stems,shape,1,Pemphis,stems and branches usually twisted,230
+stipule,presence,1,Lythraceae,stipules minute or absent,225
+style,count,1,Lythraceae,"style one, stigma capitate",225
+style,size,1,Lagerstroemia pustulata,"ovary glabrous, ovoid, gradually narrowed into a conical apex, style long",228
+twigs,colour,1,Pemphis acidula,"Twigs pale-colured, nodes prominent",232
+twigs,shape,1,Pemphis acidula,"Twigs pale-colured, nodes prominent",232
