@@ -132,12 +132,11 @@ family <- taxon(
     "stipules absent (except in saplings)",
     k("leaf_stipule_presence", "absent", "stipule_absent")
   ),
-  # Split here and in Crypteronia: "many" in a clause stops the copy-down.
   C(
-    "Inflorescences terminal and axillary panicles",
-    k("inflorescence_type")
+    "Inflorescences terminal and axillary panicles, few- to many-branched",
+    k("inflorescence_type"),
+    "inflorescence | branching"
   ),
-  C("few- to many-branched", "inflorescence | branching"),
   C(
     "Flowers bisexual or unisexual (plant dioecious)",
     k("flower_structural_sex_type"),
@@ -1358,9 +1357,9 @@ stenostachys <- taxon(
   S("Uses"),
   C(
     "The timber is moderately hard and moderately heavy, with density ranging from 495 to 610 kg/m3 air dry",
-    n(
+    v(
       "wood_density",
-      "495--610",
+      "495--610 kg/m3",
       note = "Air dry; the paragraph cites Burgess (1966) and Wong (1982); region not stated."
     )
   )
@@ -1383,7 +1382,6 @@ own <- bind_rows(
   stenostachys
 )
 density <- own$trait %in% "wood_density"
-own$unit[density] <- "kg/m3"
 own$population_region[density] <- NA
 flags <- distinct(own, block, rank) |>
   mutate(
