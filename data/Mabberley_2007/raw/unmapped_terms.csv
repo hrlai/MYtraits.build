@@ -22,8 +22,8 @@ staminal tube,size,74,Aglaia angustifolia,staminal tube c. 0.8 x 1 mm,38
 inflorescences,size,72,Aglaia crassinervia,to 60 cm wide,43
 leaflet intercostal venation,venation,72,Aglaia angustifolia,intercostal venation usually faintly visible,38
 ovary,indumentum,72,Aglaia beccarii,with dense stellate scales,41
-leaflets,indumentum,69,Aglaia,glabrous or sparsely to densely covered with hairs and/or scales,25
 twigs,size,69,Aglaia crassinervia,less than 0.25 mm diameter,43
+leaflets,indumentum,65,Aglaia,glabrous or sparsely to densely covered with hairs and/or scales,25
 fruits,description,64,Meliaceae,Fruit a capsule,18
 leaflets,description,64,Meliaceae,leaflets usually entire,17
 leaflet acumen,size,60,Aglaia argentea,to 10 mm long,39
@@ -103,12 +103,10 @@ pedicels,indumentum,11,Chisocheton crustularii,hispid,121
 lateral leaflets,indumentum,10,Aglaia lancifolia,below with dense reddish brown stellate hair or scales on the midrib,64
 leaflet apex,description,10,Aglaia angustifolia,apex caudate,38
 leaflet lateral veins,colour,10,Aglaia cucullata,rarely black when dry,44
-leaflet midrib,indumentum,10,Aglaia densisquama,midrib and lateral veins on the upper surface and the entire lower leaflet surface densely covered with scales like that of the twigs,47
 petals,size,10,Chukrasia,12--16 mm long,143
 petiolules,count,10,Aglaia edulis,petiolules 0.5--1.2(--2) cm long,48
 rachis,indumentum,10,Aglaia beccarii,rachis and petiolules without or with few scales or hairs like that of the twigs,41
 anthers,count,9,Meliaceae,anthers 3--10(--30) in 1 or,18
-leaves,indumentum,9,Aglaia foveolata,scales or hairs like that of twigs few or dense on the midrib on both surfaces and absent to numerous on the rest of the lower surface,58
 stigma,colour,9,Aglaia forbesii,black and shiny,57
 female inflorescences,description,8,Aglaia,females less-branched and bearing fewer flowers,25
 indumentum,description,8,Meliaceae,Indumentum of simple,17
@@ -116,7 +114,9 @@ leaf intercostal venation,venation,8,Aglaia luzoniensis,intercostal venation fai
 leaf lateral veins,count,8,Aglaia luzoniensis,lateral veins 5--18 on each side of midrib,72
 leaflet intercostal venation,description,8,Aglaia beccarii,faint or subprominent below,41
 leaflet lateral veins,venation,8,Aglaia edulis,sometimes with shorter veins in between,48
+leaflet midrib,indumentum,8,Aglaia densisquama,midrib and lateral veins on the upper surface and the entire lower leaflet surface densely covered with scales like that of the twigs,47
 leaflets,venation,8,Aglaia leptantha,sparsely so on the lateral veins and rarely on the surface in between,70
+leaves,indumentum,8,Aglaia foveolata,scales or hairs like that of twigs few or dense on the midrib on both surfaces and absent to numerous on the rest of the lower surface,58
 ovary,count,8,Meliaceae,(1--)2--6(--20)-locular,18
 filaments,indumentum,7,Toona ciliata,glabrous to pilose-villous,200
 leaf lateral veins,description,7,Aglaia luzoniensis,curving upwards,72
@@ -233,7 +233,6 @@ lateral,description,1,Dysoxylum crassum,Lateral buds supra-axillary,158
 lateral,indumentum,1,Dysoxylum crassum,pubescent,158
 lateral leaflets,count,1,Chisocheton sarawakanus,flushing in up to 3 pairs at a time,138
 latex,indumentum,1,Chisocheton maxilla-pisticis,fulvous-tomentellous,128
-leaf lateral veins,indumentum,1,Aglaia sterculioides,lateral veins on lower surface and petioles with numerous to dense cover of hairs like that of the twigs,99
 leaf midrib,indumentum,1,Aglaia luzoniensis,the midrib below densely covered with peltate scales like that of the twigs and sparsely or densely so on the lower surface and sometimes interspersed with paler brown scales,72
 leaf midrib,size,1,Aglaia sessilifolia,with a 5--10 mm long pulvinus-like swelling at 5--12 mm from the leaf base,89
 leaflet base,colour,1,Dysoxylum arborescens,drying blackish,152

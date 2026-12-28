@@ -17,12 +17,11 @@ fruit calyx,texture,33,Diospyros alatella,lobes coriaceous,40
 twigs,colour,32,Diospyros andamanica,rusty brown or blackish,40
 fruits,indumentum,27,Diospyros alatella,densely velvety when young,40
 fruits,texture,26,Diospyros,pericarp fibrous or fleshy,30
-leaves,indumentum,25,Diospyros blancoi,young leaves densely appressed silky-hairy below,44
+leaves,indumentum,23,Diospyros blancoi,young leaves densely appressed silky-hairy below,44
 leaves,venation,22,Diospyros britanno-borneensis,not bullate between veins,47
 twigs,description,21,Diospyros blancoi,growing and flowering in flushes,44
 male inflorescences,description,20,Diospyros cauliflora,each bearing several to numerous tiny flowers,48
 fruit calyx,count,18,Diospyros andamanica,remaining small and 3-lobed,40
-leaf midrib,indumentum,16,Diospyros andamanica,groove often filled with hairs,40
 male inflorescences,count,16,Diospyros andamanica,each bearing 6--30 or more flowers,40
 fruit calyx,venation,13,Diospyros britanno-borneensis,unveined,47
 leaves,description,13,Diospyros discocalyx,not bullate,56
@@ -35,6 +34,7 @@ leaf intercostal venation,description,11,Diospyros areolata,areolate,41
 female flower calyx,description,10,Diospyros areolata,broadly triangular-auriculate erect lobes,41
 female inflorescences and flowers,presence,10,Diospyros coriacea,Female inflorescences and flowers unknown,51
 lateral veins,venation,10,Diospyros alatella,veins very faint to invisible,40
+leaf midrib,indumentum,10,Diospyros andamanica,groove often filled with hairs,40
 male flower corolla,size,9,Diospyros cauliflora,corolla less than 0.2 cm long,48
 fruit calyx,indumentum,8,Diospyros alatella,velvety,40
 leaf blade,description,8,Diospyros clementium,parallel-sided,49

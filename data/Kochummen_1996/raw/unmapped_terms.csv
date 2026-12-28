@@ -30,9 +30,9 @@ calyx,description,26,Anacardiaceae,sometimes calyptriform (hood-like) or splitti
 petals,count,26,Anacardiaceae,petals 5 or 4,1
 disc,count,25,Drimycarpus,5 or 4-notched,20
 stigma,description,25,Anacardiaceae,distinct or obscure,2
-leaf blade,indumentum,24,Dracontomelon,often with hairy domatia in the axils of lateral veins,17
 bracts,description,23,Mangifera khoonmengiana,bracteoles lanceolate,40
 leaf base,description,23,Dracontomelon,symmetric,17
+leaf blade,indumentum,23,Dracontomelon,often with hairy domatia in the axils of lateral veins,17
 leaf margin,description,23,Drimycarpus,margins thickened,20
 leaves,colour,21,Gluta oba,drying chocolate-brown,27
 pedicels,description,21,Anacardiaceae,pedicels distinct,1
@@ -107,7 +107,6 @@ leaf rachis,description,6,Koordersiodendron pinnatum,rachis not swollen at base,
 ovary,size,6,Parishia insignis,c. 1.5 mm diameter,61
 flowers,count,5,Mangifera,4-or 5-merous,32
 leaf petiole,size,5,Buchanania sessifolia,petioles absent or 1.5--3 cm long,12
-leaf surface,indumentum,5,Melanochyla elmeri,upper surface glabrous,55
 leaflets,indumentum,5,Dracontomelon dao,Leaflets glabrous or sparsely hairy below,18
 anthers,count,4,Anacardiaceae,2-locular with 4 pollen sacs,1
 calyx lobes,colour,4,Mangifera magnifica,sepals yellowish white or with red tinge when fresh,42
@@ -115,6 +114,7 @@ fruit stalk,description,4,Gluta laxiflora,stalks obscure,26
 fruit wing,colour,4,Gluta wallichii,with enlarged bright red wings,30
 hypocarp,size,4,Semecarpus angustifolius,c. 3 mm long,75
 leaf blade,colour,4,Melanochyla castaneifolia,drying to yellowish green,54
+leaf surface,indumentum,4,Melanochyla elmeri,upper surface glabrous,55
 leaflet petiolules,description,4,Parishia insignis,petiolules very short,61
 petals,persistence,4,Anacardiaceae,"caducous or persistent and enlarged in fruit (Gluta in part, Swintonia)",1
 seeds,count,4,Campnosperma,Seeds 1 per fruit,13

@@ -40,9 +40,9 @@ seed scar,size,37,Madhuca borneensis,scar c. 17 x 5 mm,228
 corolla lobes,indumentum,35,Pouteria,ciliate or papillose,329
 flowers apex,indumentum,34,Madhuca barbata,dark hairs,227
 stipules,description,33,Sapotaceae,Stipules present,203
-leaves,indumentum,32,Aulandra beccarii,glabrous on both surfaces except for the sparsely tomentose basal part of midrib above and along midrib below,207
 pericarp,description,32,Chrysophyllum,pericarp thin,210
 outer sepals,indumentum,29,Payena,densely to sparsely hairy,312
+leaves,indumentum,28,Aulandra longifolia,sparsely reddish-brown tomentose,208
 leaves,texture,27,Madhuca barbata,subcoriaceous,227
 inner sepals,indumentum,26,Aulandra longifolia,glabrous,208
 inner sepals,description,25,Madhuca,inner sepals imbricate,221
@@ -60,13 +60,13 @@ sapwood,colour,18,Chrysophyllum roxburghii,Sapwood yellowish,211
 corolla tube,indumentum,16,Diploknema,corolla tube hairy or glabrous,213
 inner bark,texture,15,Diploknema sebifera,inner bark fibrous or laminated,213
 ovary,count,15,Diploknema,ovary (5--)6--15-loculed,213
-leaf midrib,indumentum,14,Palaquium lisophyllum,densely tomentose,292
 pedicels,size,14,Madhuca crassipes,to 3.5 cm long in fruit,233
 petiole,size,14,Madhuca utilis,less than 2 cm long,267
 bark,description,13,Madhuca curtisii,Bark coarse,233
 fruit stalk,indumentum,13,Madhuca crassipes,glabrous,233
-leaf lateral veins,indumentum,13,Palaquium stellatum,rusty stellate-tomentose on both sides,306
+leaf midrib,indumentum,13,Palaquium lisophyllum,densely tomentose,292
 fruits,indumentum,12,Madhuca engkikiana,densely brownish-tomentose,238
+leaf lateral veins,indumentum,12,Payena acuminata,faint and golden appressed-hairy beneath,315
 fruit persistent calyx or style,size,11,Payena acuminata,persistent outer sepals 5--9 x 4--5 mm,315
 inflorescences,count,11,Chrysophyllum,Inflorescences 1–many-flowered fascicles,210
 pericarp,texture,11,Madhuca,woody or fleshy,221
@@ -115,7 +115,6 @@ corolla,size,3,Aulandra beccarii,corolla to 3 mm long in bud,207
 fruit stalk,description,3,Madhuca crassipes,stalk stout,233
 fruits apex,count,3,Diploknema sebifera,1--4-seeded,215
 fruits apex,indumentum,3,Diploknema sebifera,glabrescent,215
-leaf blade,indumentum,3,Isonandra lanceolata,glabrous above,220
 leaf blade,size,3,Madhuca utilis,(leaves of saplings to 18 x 6 cm),267
 seed testa,indumentum,3,Madhuca kuchingensis,testa thin and glabrous,244
 seeds apex,description,3,Diploknema sebifera,apex obtuse,215
@@ -139,6 +138,7 @@ fruits base,description,2,Madhuca malaccensis,base cuneate,246
 fully,description,2,Madhuca monticola,Fully developed flowers unknown,249
 habit,size,2,Madhuca crassipes,with steep plank buttresses to 2.5 m high,231
 leaf acumen,description,2,Madhuca costulata,sharp-pointed,231
+leaf blade,indumentum,2,Isonandra lanceolata,glabrous above,220
 leaf lateral veins,size,2,Madhuca multinervia,arching and joining into vein-loops at 1--2 mm from leaf margin,252
 leaf midrib,colour,2,Palaquium obovatum,characteristically dark brown in dried specimens,296
 leaf midrib,venation,2,Pouteria obovata,midrib and lateral veins slightly raised on both sides,340

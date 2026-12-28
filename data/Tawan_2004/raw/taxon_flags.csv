@@ -7,12 +7,12 @@ Aquilaria,genus,accepted,,21
 Aquilaria beccariana,species,accepted,,42
 Aquilaria malaccensis,species,accepted,,51
 Aquilaria microcarpa,species,accepted,,52
-Aquilaria sp. 1,species,incompletely known,Described but not scored; its description is kept as unmapped rows (question 4).,0
+Aquilaria sp. 1,species,incompletely known,Described but not scored; its description is kept as unmapped rows (question 4).,1
 Gonystylus,genus,accepted,,33
 Gonystylus affinis,species,accepted,,62
-Gonystylus areolatus,species,accepted,"Fruits unknown: no fruit, seed or dispersal value copied down.",51
+Gonystylus areolatus,species,accepted,"Fruits unknown: no fruit, seed or dispersal value copied down.",52
 Gonystylus augescens,species,accepted,,68
-Gonystylus bancanus,species,accepted,,66
+Gonystylus bancanus,species,accepted,,67
 Gonystylus borneënsis,species,accepted,,62
 Gonystylus brunnescens,species,accepted,,62
 Gonystylus calophylloides,species,accepted,,58
@@ -34,8 +34,8 @@ Gonystylus pendulus,species,accepted,"Fruits unknown: no fruit, seed or dispersa
 Gonystylus sp. 1,species,incompletely known,Described but not scored; its description is kept as unmapped rows (question 4).,0
 Gonystylus spectabilis,species,accepted,"Fruits unknown: no fruit, seed or dispersal value copied down.",51
 Gonystylus stenosepalus,species,accepted,"Fruits unknown: no fruit, seed or dispersal value copied down.",48
-Gonystylus velutinus,species,accepted,,71
-Gonystylus xylocarpus,species,accepted,,72
+Gonystylus velutinus,species,accepted,,72
+Gonystylus xylocarpus,species,accepted,,73
 Phaleria,genus,accepted,,17
 Phaleria capitata,species,accepted,,39
 Phaleria perrottetiana,species,accepted,,42

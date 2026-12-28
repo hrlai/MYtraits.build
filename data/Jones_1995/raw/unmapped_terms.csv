@@ -54,12 +54,12 @@ ovary,glands,8,Burkillanthus,glandular on upper half,361
 twigs,indumentum,8,Glycosmis,Shoot tips and young inflorescences densely hairy,371
 branches,indumentum,7,Acronychia pedunculata,axes glabrous or nearly so,358
 fruits,count,7,Melicope,grading to a 4-locular capsule,384
-leaflets,indumentum,7,Melicope bonwickii,glabrous or sparsely hairy on veins below,388
 leaves,description,7,Severinia,often rigid,410
 rachis,description,7,Clausena,rachis sometimes winged,369
 testa,description,7,Maclurodendron,inner testa bony,380
 testa,texture,7,Rutaceae,testa firm or membranous,351
 carpels,description,6,Rutaceae,completely to partially fused or free except for the united styles,351
+leaflets,indumentum,6,Melicope bonwickii,glabrous or sparsely hairy on veins below,388
 leaves,texture,6,Merope,leathery,395
 petiolules,description,6,Burkillanthus malaccensis,pulvinoid,362
 stamens,count,6,Rutaceae,stamens 4--5 or 8--10 or more (to 60),351
@@ -85,7 +85,6 @@ buds,size,3,Clausena calciphila,c. 2 mm long,370
 filaments,colour,3,Tetractomia,tapered,412
 inflorescences,size,3,Clausena calciphila,to 40 cm long in fruit,370
 leaves,colour,3,Maclurodendron parviflorum,drying pale green,381
-midrib,indumentum,3,Melicope accedens,midrib sometimes velvety above and below,386
 ovary,size,3,Burkillanthus malaccensis,ovary 6.5--7 mm long,362
 petals,glands,3,Acronychia,pellucid-dotted,358
 petiole,indumentum,3,Melicope glabra,petioles glabrous,390
@@ -110,8 +109,8 @@ fruit wall,size,2,Acronychia pedunculata,epicarp when dry to 3 mm thick,361
 fruits,glands,2,Rutaceae,with or without oil-droplets,351
 fruits,indumentum,2,Tetractomia tetrandrum,glabrous or nearly so.,414
 fruits,size,2,Severinia disticha,to 1.5 cm wide,411
-leaves,indumentum,2,Maclurodendron pubescens,pubescent below especially on the midrib and veins,382
 midrib,description,2,Merope angulata,midrib prominent below,395
+midrib,indumentum,2,Melicope accedens,midrib sometimes velvety above and below,386
 ovary,count,2,Burkillanthus,fluted with 5 grooves,361
 pedicels,description,2,Burkillanthus,pedicels short,361
 seeds,texture,2,Monanthocitrus,with or without thin membranous margin,402

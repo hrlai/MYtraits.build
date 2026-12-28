@@ -648,8 +648,9 @@ traits:
     replicates: .na
     methods: |
       Hairs of the blade or leaflet; hairy when either surface is hairy,
-      glabrous when both are glabrous; hairs of the veins only, young
-      leaves and 'glabrescent' are not scored.
+      glabrous when both are glabrous; young leaves and 'glabrescent' are
+      not scored. Hairs only on the midrib or veins count as hairy, with a note
+      (user decision, 2026-12-28).
   - var_in: leaf_heterophylly
     unit_in: .na
     trait_name: leaf_heterophylly

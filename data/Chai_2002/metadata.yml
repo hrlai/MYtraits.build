@@ -565,8 +565,9 @@ traits:
     methods: |
       Leaf indumentum per surface ('glabrous above, densely rusty-brown
       tomentose below' -> hairy); glabrous only when both surfaces are;
-      glabrescent, alternative ('glabrous or sparsely tomentose beneath') or
-      vein-only hairs not scored.
+      glabrescent or alternative ('glabrous or sparsely tomentose beneath')
+      hairs not scored. Hairs only on the midrib or veins count as hairy, with a note
+      (user decision, 2026-12-28).
   - var_in: leaf_intramarginal_vein
     unit_in: .na
     trait_name: leaf_intramarginal_vein
