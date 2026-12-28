@@ -1,0 +1,79 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,14,Crypteroniaceae,"Three genera with about 12 species, distributed in tropical SE Asia and Malesia. In Sabah and Sarawak, three genera with 10 species.",135
+intercostal veins,venation,12,Axinandra,prominent on one or both sides,137
+lateral veins,arrangement,12,Axinandra,lateral veins ascending and joining to form looped marginal veins,136
+midrib,surface,12,Axinandra,"midrib flattened above, prominent beneath",136
+sepals,description,12,Crypteroniaceae,"sepals valvate, triangular, persistent or caducous",135
+bracteoles,description,11,Axinandra alata,"bracteoles of median flowers 1--1.5 mm long, narrowly triangular, densely hairy, persistent",138
+inflorescence axis,description,11,Axinandra,axes more or less angular,137
+stigma,shape,11,Crypteroniaceae,stigmas capitate to punctate,135
+style,description,11,Axinandra,"style (subulate-)terete, sometimes protruding from mature buds, glabrous, caducous in fruit",137
+bracts,description,10,Axinandra alata,"bracts c. 1 mm long, sparsely pubescent, caducous",138
+lateral veins,count,10,Axinandra alata,"lateral veins 12--14 pairs, distinctly looping towards the margin",137
+leaf,colour,10,Axinandra alata,"Leaves drying brown-green above, brown below",137
+pedicel,description,10,Axinandra alata,"pedicels 1--2 mm long, c. 0.5 mm thick, pubescent",138
+seed wing,shape,10,Axinandra,located basally and obliquely in the narrowly oblong wing,137
+leaf,size,9,Axinandra alata,acumen 0.3--0.7 cm long,137
+seed,arrangement,9,Crypteroniaceae,"located basally, apically, centrally or laterally within its membranous wing",135
+inner bark,colour,8,Axinandra coriacea,inner bark pale brown to red-brown,138
+petiole,indumentum,8,Axinandra alata,"petioles 3--5 mm long, 1--2 mm thick, glabrous",138
+anthers,size,7,Crypteronia borneensis,anthers 0.25--0.5 x 0.2--0.8 mm,142
+sapwood,colour,7,Axinandra coriacea,Sapwood whitish to brown,138
+fruit,count,5,Crypteroniaceae,loculicidally dehiscent into 2--6 valves,135
+fruit,size,5,Axinandra,"Fruits large, woody, globose to ellipsoid",137
+fruit,surface,5,Crypteroniaceae,impressed at the septum,135
+leaf,shape,5,Axinandra,Leaves: apex acuminate to caudate or cuspidate,136
+buttresses,size,4,Axinandra coriacea,buttresses to 2 m tall and 0.5 m wide,138
+inflorescence,branching,4,Crypteroniaceae,few- to many-branched,135
+ovary,indumentum,4,Axinandra,"(2--)3-carpellate, (4--)6-locular, glabrous",137
+seed,description,4,Crypteroniaceae,raphe running freely within the wing; embryo straight,135
+anther connective,description,3,Crypteroniaceae,"connective broadly to narrowly divergent, conduplicate or not, sometimes with a dorsal tubercle or a large outgrowth",135
+anthers,shape,3,Crypteroniaceae,"anthers adnate, linear to suborbicular",135
+bark,texture,3,Crypteronia glabriflora,"Bark reddish brown, cracking",143
+filaments,shape,3,Axinandra,filaments terete to more or less flattened,137
+ovules,arrangement,3,Axinandra,"ovules 1 or 2 per locule, inserted basally to the septum",137
+petals,description,3,Crypteroniaceae,"petals present or absent (in Crypteronia), if present, valvate or rarely imbricate, alternate with the sepals, in bud hood-shaped and enveloping the stamens, caducous",135
+seed,count,3,Crypteroniaceae,"Seeds 1 to many, compressed-ellipsoid",135
+twigs,shape,3,Crypteroniaceae,"Twigs with swollen nodes marked by a transverse line, internodes finely ridged or winged",135
+fruit,persistence,2,Crypteroniaceae,sometimes with persistent style and stigma at the apex (Crypteronia),135
+ovary,count,2,Crypteroniaceae,"2--4(--5)-carpellate, 1--6-locular",135
+ovules,count,2,Axinandra,"ovules 1 or 2 per locule, inserted basally to the septum",137
+sepals,persistence,2,Axinandra,"sepals (4--)5, caducous in fruit",137
+stamens,description,2,Crypteroniaceae,"stamens inflexed in bud, persistent or caducous",135
+stamens,persistence,2,Axinandra,"stamens (8--)10, 1.5--3.5 mm long, caducous",137
+twigs,presence,2,Axinandra beccariana,internodes not winged,138
+anthers,fusion,1,Crypteroniaceae,"anthers adnate, linear to suborbicular",135
+bole,presence,1,Dactylocladus,without buttresses,147
+bole,size,1,Crypteronia paniculata var. paniculata,"Tree to 36 m tall, 105 m diameter",146
+bracteoles,count,1,Axinandra,"bracteoles 3 per flower, the two lateral ones often tiny",137
+bracteoles,size,1,Axinandra,"bracteoles 3 per flower, the two lateral ones often tiny",137
+bracts,count,1,Crypteronia,bracts 1 per flower,140
+bracts,shape,1,Axinandra,bracts triangular,137
+filaments,size,1,Crypteroniaceae,filaments sometimes very short,135
+fruit,description,1,Axinandra,"receptacle with distinct encircling rim; valves triangular, coarse, glabrous",137
+fruit,presence,1,Axinandra alata,Fruits not seen,138
+inflorescence,count,1,Crypteronia,"branching 1--3 orders, many-flowered",140
+lateral veins,surface,1,Axinandra alata,"flattened above, raised below",138
+leaf,venation,1,Crypteroniaceae,"Leaves simple, opposite, pinnately veined",135
+ovary,arrangement,1,Crypteroniaceae,"placentation parietal, septal or basal",135
+ovary,description,1,Dactylocladus,"ovary half-inferior, lower part adnate to the receptacle, puberulose",147
+ovary,fusion,1,Crypteroniaceae,septa not or rarely only partly connate,135
+ovary,surface,1,Crypteronia glabriflora,densely minutely papillose,143
+ovules,description,1,Crypteroniaceae,"ovules inserted horizontally or vertically on the septum, 1 to many per locule, anatropous",135
+pedicel,size,1,Dactylocladus,pedicels short,147
+petals,presence,1,Crypteronia,petals absent,140
+petiole,size,1,Dactylocladus stenostachys,"petioles 0.1--0.7 cm long, 0.1--0.3 mm thick, glabrous",149
+pistillode,size,1,Crypteronia paniculata var. paniculata,pistillodes 0.5--1 mm long,146
+plant,sex,1,Crypteroniaceae,Flowers bisexual or unisexual (plant dioecious),135
+receptacle,indumentum,1,Axinandra,"receptacle pubescent in flower, glabrous in fruit",137
+root,description,1,Dactylocladus stenostachys,"pneumatophores (sharp-pointed aerial roots) yellowish, appearing at the base or around the tree",147
+seed,presence,1,Axinandra beccariana,Seeds not seen,138
+seed,size,1,Crypteronia,"Seeds many, tiny, ovoid-ellipsoid",140
+sepals,shape,1,Crypteronia glabriflora,"sepals triangular, connate, forming a dome-like structure even in the mature flower",143
+stamens,arrangement,1,Crypteroniaceae,in one or two epipetalous whorls,135
+stamens,indumentum,1,Crypteronia,"functional stamens 1.5--4 mm long, glabrous",140
+staminodes,size,1,Crypteronia paniculata var. paniculata,females: staminodes 0.5--1 mm long,146
+stipules,presence,1,Crypteronia,Stipules absent or very small,140
+style,indumentum,1,Crypteronia,"style terete, glabrous to hairy",140
+style,persistence,1,Crypteroniaceae,"style terminal, terete, mostly persistent",135
+twigs,size,1,Axinandra alata,"wings 1--3 mm wide, ending in acute, often upward- curved processes",137

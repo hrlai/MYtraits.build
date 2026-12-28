@@ -1,0 +1,794 @@
+source:
+  dataset:
+    key: Bojo_1995
+    bibtype: InBook
+    year: 1995
+    author: O. Bojo
+    title: Sonneratiaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 443--451
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1028
+contributors:
+  data_collectors:
+    - last_name: Bojo
+      given_name: Othman
+      ORCID: .na
+      affiliation: Universiti Malaysia Sarawak, Kota Samarahan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the
+    Sonneratiaceae of Sabah and Sarawak, represented by Duabanga (1 species)
+    and Sonneratia (3 species), as part of the Tree Flora of Sabah and
+    Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and sentences on
+    flowering, pollination and dispersal in the family and genus Ecology
+    paragraphs. The electronic version is retyped text (no scan). The pages
+    with species descriptions (446 and 449 to 451; PDF pages 10 and 13 to 15)
+    were compared with page renders: every range and measurement agrees with
+    the text layer and no dash is missing, so there is no
+    raw/source_fixes.csv. The renders come from the same electronic file, so a
+    slip made when the 1995 print was retyped would not show. A script checked
+    that every clause is a verbatim part of the text layer and that no word of
+    a description is left out. Keys were not used; the captions of the two
+    figures were read from the page images, for vouchers only. Each value
+    keeps the clause it came from (trait_value_raw), the source term
+    (trait_value) and the page. Several values are listed in text order, and
+    alternatives qualified by a commonness word (rarely, occasionally) are
+    recorded on separate rows. A measured range is recorded as minimum and
+    maximum values, a single or "c." value as a mean and "to X" as a maximum.
+    Categorical values stated singly and without qualification in the family
+    or genus description are applied to member species whose own descriptions
+    are silent, when every member that describes the trait agrees
+    (trait_scoring_method = inferred_from_family / inferred_from_genus). Wind
+    or water dispersal, stated for a whole genus, is applied to its species
+    the same way.
+  original_file:
+    Sonneratiaceae.pdf (Othman Bojo 1995, Tree Flora of Sabah and Sarawak vol.
+    1, pp. 443--451; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method
+    (from rank_scored_from) and source_id. Taxon names are as printed; the
+    family Sonneratiaceae is now part of the Lythraceae, which the shared taxon
+    list gives. Family and genus descriptions are kept as family- and
+    genus-rank records as well as copied to member species. Sonneratia ovata
+    is not recorded with certainty in Sabah (p. 451). Hybrids of Sonneratia
+    alba (p. 447) are only mentioned and not scored. Species values have
+    population region Sabah and Sarawak; family, genus and copied values have
+    none. Every clause with no trait in config/traits.yml stays in
+    raw/trait_data.csv as an unmapped record (summary in
+    raw/unmapped_terms.csv): inner bark and sapwood colour, posture of the
+    twigs, shape of trunks and flower buds, lateral veins, breathing roots
+    (question 4), shape, size and colour of the calyx, filament and stigma
+    colour, persistent calyx and style on the fruit, and the Distribution,
+    Ecology, Uses and Taxonomy paragraphs (raw/section_text.csv). Type and
+    figure specimens are listed in raw/Bojo_1995_vouchers.csv; the types of S.
+    alba and S. caseolaris are plates in Rumphius's Herbarium Amboinense, not
+    specimens, and are left out.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word with a level is scored (cream has
+      none). In S. caseolaris the young and the mature bark are kept apart
+      (entity_measured).
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface; fissured scored as furrowed. Cracked and scaly have
+      no level and stay unmapped. In S. caseolaris the young and the mature
+      bark are kept apart (entity_measured).
+  - var_in: bud_length
+    unit_in: unit
+    trait_name: bud_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud length (entity_measured = flower bud).
+  - var_in: bud_width
+    unit_in: unit
+    trait_name: bud_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower bud width (entity_measured = flower bud).
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Dispersed by wind' (Duabanga) scored as anemochory and 'water-dispersed'
+      (Sonneratia) as hydrochory, from the genus Ecology paragraphs, copied to
+      the species.
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Wind (Duabanga) or water (Sonneratia), from the genus Ecology paragraphs,
+      copied to the species.
+  - var_in: flower_androecium_structural_whorls_count
+    unit_in: unit
+    trait_name: flower_androecium_structural_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamen series, Duabanga ('1-seriate').
+  - var_in: flower_anther_colour
+    unit_in: .na
+    trait_name: flower_anther_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther colour in the fresh flower; 'turning to pale brown' is not scored.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther opening as stated.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour; dark red scored as red_brown, cream as white_cream.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour as stated.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen number; '12 to many' and '12 or many' give the minimum only.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Placentation as stated.
+  - var_in: flower_opening_time
+    unit_in: .na
+    trait_name: flower_opening_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers that 'expand at sunset' (family Ecology) scored as evening.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of parts ('6--8-merous') or of calyx lobes.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Radially symmetrical flowers scored as actinomorphic_general.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length; first dimension of 'L x W' read as length.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal shape as stated; both terms of 'linear-lanceolate' are scored.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers with a 'sour to musty odour' scored as scent_produced (question
+      3).
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sepals 'connate at base to form a tube or cup' scored as connate.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the calyx lobes (entity_measured = calyx lobe); for Duabanga
+      moluccana their depth.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number from the ovary cells, one per carpel (question 1); '10- to
+      many-celled' gives the minimum only.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: flower_style_colour
+    unit_in: .na
+    trait_name: flower_style_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Style colour as stated.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length.
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit colour; for S. ovata the ripe fruit, for S. alba and S. caseolaris
+      the colour printed without a stage (question 2).
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits as stated to be dehiscent or indehiscent, genus descriptions.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; first dimension of 'L x W' read as length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; every term is scored; subglobose and globose
+      scored as globoid.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Berries (Sonneratia) and capsules (Duabanga), as stated in the family
+      description.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter ('across').
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type as stated; clusters and fascicles have no
+      level.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex shape; blunt scored as obtuse, subacuminate as acuminate.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'biseriate' scored as distichous, family description.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape; heart-shaped and subcordate scored as cordate.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; leathery scored as coriaceous.
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lower leaf surface 'glaucous beneath' (entity_measured = lower surface).
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lateral veins 'joined near the margin to form an intra-marginal vein'
+      scored as present.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) length; first dimension of 'L x W' read as length.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin as stated.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement at the node as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf shape; every term of a compound shape is scored, in text order;
+      broadly ovate or obovate scored as widely_ovate or widely_obovate.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves stated to be without stipules, family description.
+  - var_in: leaf_surface_colour
+    unit_in: .na
+    trait_name: leaf_surface_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Upper leaf surface colour (entity_measured = upper surface); 'paler
+      beneath' has no level.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) width.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: plant_canopy_form
+    unit_in: .na
+    trait_name: plant_canopy_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Crown 'rather open' scored as open-crowned.
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: pollination_syndrome
+    unit_in: .na
+    trait_name: pollination_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Pollinators as stated without a hedge: bats (family), bats and birds
+      (Sonneratia).
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trunk base with buttresses (Duabanga) or fluted (Sonneratia); 'with or
+      without buttresses' (D. moluccana) is not scored.
+  - var_in: stem_branching_form
+    unit_in: .na
+    trait_name: stem_branching_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Crown 'monopodial' (Duabanga); sympodial has no level.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Cross-section of the twigs (entity_measured = twigs); 4-angled scored as
+      angular; 'becoming terete with age' is not scored.
+substitutions:
+  - trait_name: bark_colour
+    find: 'greenish grey'
+    replace: 'green grey'
+  - trait_name: bark_colour
+    find: 'grey brownish'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'grey green brownish grey'
+    replace: 'grey green brown'
+  - trait_name: bark_colour
+    find: 'pale_brown'
+    replace: 'brown_light'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissued'
+    replace: 'smooth furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: dispersal_syndrome
+    find: 'dispersed by wind'
+    replace: 'anemochory'
+  - trait_name: dispersal_syndrome
+    find: 'water-dispersed'
+    replace: 'hydrochory'
+  - trait_name: flower_anther_dehiscence
+    find: 'lengthwise'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'red'
+    replace: 'red_brown'
+  - trait_name: flower_colour
+    find: 'white pink'
+    replace: 'white_cream pink'
+  - trait_name: flower_colour
+    find: 'white yellow'
+    replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow cream'
+    replace: 'yellow_orange white_cream'
+  - trait_name: flower_opening_time
+    find: 'sunset'
+    replace: 'evening'
+  - trait_name: flower_perianth_symmetry
+    find: 'regular'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_scent_production
+    find: 'mild sour to musty odour'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'musty odour'
+    replace: 'scent_produced'
+  - trait_name: fruit_colour
+    find: 'yellowish green'
+    replace: 'yellow green'
+  - trait_name: fruit_type
+    find: 'berries'
+    replace: 'berry'
+  - trait_name: fruit_type
+    find: 'berries capsule'
+    replace: 'berry capsule'
+  - trait_name: leaf_apex_shape
+    find: 'blunt subacuminate'
+    replace: 'obtuse acuminate'
+  - trait_name: leaf_arrangement
+    find: 'biseriate'
+    replace: 'distichous'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped'
+    replace: 'cordate'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intra-marginal vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_shape
+    find: 'broadly_obovate'
+    replace: 'widely_obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'ovate orbicular broadly_ovate'
+    replace: 'ovate orbicular widely_ovate'
+  - trait_name: leaf_stipule_presence
+    find: 'without_stipules'
+    replace: 'stipule_absent'
+  - trait_name: leaf_surface_colour
+    find: 'dark green'
+    replace: 'dark_green'
+  - trait_name: plant_canopy_form
+    find: 'open'
+    replace: 'open-crowned'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: pollination_syndrome
+    find: 'nectar-feeding bats and birds'
+    replace: 'bat bird'
+  - trait_name: pollination_syndrome
+    find: 'nectarivorous bats'
+    replace: 'bat'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+  - trait_name: stem_shape
+    find: '4-angled'
+    replace: 'angular'
+  - trait_name: stem_shape
+    find: '4-angled winged'
+    replace: 'angular winged'
+taxonomic_updates:
+  - find: Sonneratiaceae
+    replace: Lythraceae sp. [Sonneratiaceae; Bojo_1995]
+    reason: 'Manual alignment: Sonneratiaceae is included in Lythraceae in WCVP; no automatic match (MYtraits curation, 2026-12-28)'
+    taxonomic_resolution: family
+exclude_observations: .na
+questions:
+  question1: |
+    Carpel number (flower_structural_carpels_count, 6 taxa) is not printed;
+    only the cells of the ovary are ("ovary 14--18-celled", S. alba, p. 449;
+    "4--8-celled", Duabanga, p. 445). One cell is counted as one carpel, as in
+    other families with axile placentation. Confirm.
+  question2: |
+    Fruits of Sonneratia alba (p. 449) and S. caseolaris (p. 450) are printed
+    "dark green" with no stage; S. ovata (p. 451) is "dark green when young,
+    turning to yellowish green when ripe". Green is scored as the fruit colour
+    of the first two, yellow green for S. ovata. Are the ripe fruits of S. alba
+    and S. caseolaris still green?
+  question3: |
+    Flowers of the family (p. 443) "produce a mild sour to musty odour" and
+    Duabanga moluccana (p. 446) has "musty odour". Scored as
+    flower_scent_production = scent_produced, as for an unpleasant smell in
+    Wilkie_2011. Agree?
+  question4: |
+    Sonneratia (p. 447) has "spindle-shaped breathing roots (pneumatophores)".
+    root_system_type has no level for them, so they are left unmapped.
+    Dactylocladus (Pereira_1996) prints "pneumatophores (sharp-pointed aerial
+    roots)" and is scored as aerial_roots. Should breathing roots be scored as
+    aerial_roots, or wait for a level of their own?

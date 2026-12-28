@@ -1,0 +1,34 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Anisophyllea beccariana,lectotype,K,,Beccari,PB 1001,,,Sarawak,Malaysia,"Type, p.18","Type of the accepted name; lectotype ""here chosen""."
+Anisophyllea beccariana,isolectotype,G,,Beccari,PB 1001,,,Sarawak,Malaysia,"Type, p.18","Type of the accepted name; lectotype ""here chosen""."
+Anisophyllea beccariana,isolectotype,P,,Beccari,PB 1001,,,Sarawak,Malaysia,"Type, p.18","Type of the accepted name; lectotype ""here chosen""."
+Anisophyllea chartacea,holotype,KEP,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,A,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,BO,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,K,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,L,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,MEL,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,SAR,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea chartacea,isotype,SING,,Othman,S. 29055,,"3rd Division, Kapit, Ulu Balleh, Ng. Mengiong",Sarawak,Malaysia,"Type, p.18",Type of the accepted name.
+Anisophyllea corneri,holotype,SING,,Corner,SFN 25927,,"Malay Peninsula, Trengganu",Terengganu,Malaysia,"Type, p.19",Type of the accepted name.
+Anisophyllea corneri,isotype,BO,,Corner,SFN 25927,,"Malay Peninsula, Trengganu",Terengganu,Malaysia,"Type, p.19",Type of the accepted name.
+Anisophyllea corneri,isotype,KEP,,Corner,SFN 25927,,"Malay Peninsula, Trengganu",Terengganu,Malaysia,"Type, p.19",Type of the accepted name.
+Anisophyllea disticha,lectotype,L,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.19","Type of the basionym Haloragis disticha; lectotype ""here chosen""."
+Anisophyllea disticha,isolectotype,FI,,Jack,s.n.,,Sumatra,,Indonesia,"Type, p.19","Type of the basionym Haloragis disticha; lectotype ""here chosen""."
+Anisophyllea ferruginea,holotype,BO,,bb.,25118,,E Borneo,,Indonesia,"Type, p.21",Type of the accepted name.
+Anisophyllea ferruginea,isotype,L,,bb.,25118,,E Borneo,,Indonesia,"Type, p.21",Type of the accepted name.
+Anisophyllea globosa,holotype,SAN,,Shea & Minjulu,SAN 76131,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea globosa,isotype,K,,Shea & Minjulu,SAN 76131,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea globosa,isotype,L,,Shea & Minjulu,SAN 76131,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea globosa,figure specimen,,,SAN,76131,,,,,"Figure caption, p.20",Fig. 1; caption read from the page image; the type number.
+Anisophyllea impressinervia,holotype,SAN,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea impressinervia,isotype,A,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea impressinervia,isotype,K,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea impressinervia,isotype,L,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea impressinervia,isotype,SAR,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea impressinervia,isotype,SING,,Shea & Minjulu,SAN 76094,,"Kudat, Bengkoka Peninsula",Sabah,Malaysia,"Type, p.22",Type of the accepted name.
+Anisophyllea nitida,holotype,SAN,,Ampuria,SAN 40249,,Kuala Penyu,Sabah,Malaysia,"Type, p.23",Type of the accepted name.
+Anisophyllea rhomboidea,lectotype,G,,Beccari,PB 1514,,,Sarawak,Malaysia,"Type, p.23","Type of the accepted name; lectotype ""here chosen""."
+Combretocarpus rotundatus,type,L,,Teijsmann,s.n.,,Sumatra,,Indonesia,"Type, p.25",Type of the basionym Macrosolen rotundatus; kind of type not stated.
+Combretocarpus rotundatus,type,U,,Teijsmann,s.n.,,Sumatra,,Indonesia,"Type, p.25",Type of the basionym Macrosolen rotundatus; kind of type not stated.
+Combretocarpus rotundatus,figure specimen,,,SAN,80519,,,,,"Figure caption, p.24",Fig. 2; caption read from the page image; parts A and B.

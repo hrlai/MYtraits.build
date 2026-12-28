@@ -1,0 +1,58 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,13,Anisophylleaceae,"4 genera and c. 35 species, tropical Africa to S America and Malesia. In Sabah and Sarawak, 2 genera, Anisophyllea and Combretocarpus, with 10 species.",15
+intercostal veins,venation,10,Anisophyllea beccariana,intercostal veins forming only a loose network or somewhat obscure,18
+midrib,surface,10,Anisophyllea beccariana,"midrib conspicuously thicker than lateral veins, flat to slightly depressed on the upper side",18
+lateral veins,arrangement,9,Anisophyllea beccariana,"lateral veins (one or both pairs) arising from the midrib away from the base of the blade, flat or elevated on upper side, elevated on lower side",18
+leaf,glands,9,Anisophyllea beccariana,lower side with scattered tiny but conspicuous dot-glands,18
+leaf,surface,9,Anisophyllea beccariana,drying matt or slightly glossy on upper surface,18
+sapwood,colour,9,Anisophyllea,"Sapwood pale to reddish brown, with conspicuous pale radiating lines",16
+fruit,surface,8,Anisophyllea beccariana,smooth on the surface when dry,18
+leaf,description,8,Anisophylleaceae,often (in Anisophyllea) dimorphic,15
+styles,count,8,Anisophylleaceae,style single or (mostly) several and free,15
+calyx,indumentum,7,Anisophyllea beccariana,"calyx pubescent outside, lobes 4",18
+inner bark,colour,7,Anisophyllea beccariana,inner bark brownish,18
+inflorescence axis,indumentum,6,Anisophyllea beccariana,axes minutely pale- brown pubescent,18
+leaf,shape,6,Anisophyllea beccariana,apex abruptly caudate,18
+bark,texture,5,Anisophyllea,Bark smooth or minutely cracked or flaky,16
+pistillode,presence,5,Anisophyllea beccariana,replaced by pistillode (pistil rudiments) in the male,18
+staminodes,presence,5,Anisophyllea beccariana,replaced by staminodes (stamen rudiments) in the female,18
+flower,presence,4,Anisophyllea chartacea,female unknown. Fruit unknown,18
+leaf,arrangement,4,Anisophylleaceae,"(2- ranked in Combretocarpus, basically 4-ranked in Anisophyllea)",15
+petals,division,4,Anisophylleaceae,"lobed or laciniate, rarely entire",15
+leaf,venation,3,Anisophylleaceae,3--7-veined from the base or (in Combretocarpus) pinnately veined,15
+root,description,3,Anisophylleaceae,very rarely (in Combretocarpus) with small stilt-roots or pneumatophore (“breathing”) roots,15
+bark,description,2,Anisophylleaceae,Bark invaginating finely and regularly into wood in most species,15
+disc,shape,2,Anisophylleaceae,"disc annular, lobed",15
+fruit,count,2,Anisophyllea disticha,Fruit usually one per raceme,21
+fruit,description,2,Anisophylleaceae,"Fruit a drupe or (in Combretocarpus) a dry, 3-winged structure",15
+inflorescence,sex,2,Anisophylleaceae,"multiflorous, bisexual or (rarely) unisexual",15
+leaf,size,2,Anisophyllea disticha,the smaller leaf form 0.5--0.7 x 0.1--0.3 cm,19
+petiole,presence,2,Anisophyllea disticha,"stalk none or very short, 0--1 mm long",21
+stamens,arrangement,2,Anisophyllea,"stamens epipetalous and episepalous, usually unequal in length",16
+anthers,count,1,Anisophylleaceae,"anthers 4-celled, dorsifixed, splitting lengthwise",15
+anthers,shape,1,Combretocarpus rotundatus,"anthers ovoid, c. 0.3 mm long",26
+axillary buds,arrangement,1,Anisophyllea,axillary buds several in a series in each leaf axil,16
+axillary buds,presence,1,Anisophylleaceae,supernumerary axillary buds present (in Anisophyllea) or not,15
+bole,presence,1,Anisophyllea,trunk not buttressed but sometimes fluted at base,16
+branches,arrangement,1,Anisophyllea,Branches developing on the young stem in widely separated tiers,16
+branches,description,1,Anisophylleaceae,"Branches highly differentiated architecturally from the trunk, twigs solid, branch nodes not swollen",15
+calyx,arrangement,1,Anisophylleaceae,calyx valvate,15
+calyx,shape,1,Combretocarpus rotundatus,"calyx-cup conical with 3 sides, 2.5--4 x 2 mm, glabrous",26
+calyx,size,1,Combretocarpus rotundatus,"calyx-cup conical with 3 sides, 2.5--4 x 2 mm, glabrous",26
+fruit,presence,1,Anisophyllea chartacea,female unknown. Fruit unknown,18
+fruit,texture,1,Anisophyllea,fruit- wall usually hard and fibrous (fleshy in A. disticha),16
+fruit wings,shape,1,Combretocarpus rotundatus,"wings semicircular, membranous",26
+inflorescence,count,1,Anisophylleaceae,"multiflorous, bisexual or (rarely) unisexual",15
+inflorescence,surface,1,Combretocarpus rotundatus,the base becoming tuberculate with age,25
+infructescence,indumentum,1,Anisophyllea nitida,Infructescence axis covered in persistent velvety purple-brown hairs,23
+inner bark,description,1,Anisophyllea,inner bark invaginating finely and regularly into the wood,16
+lateral veins,count,1,Combretocarpus rotundatus,"lateral veins 6--10 pairs, flat on upper side, raised on lower side",25
+lateral veins,surface,1,Combretocarpus rotundatus,"lateral veins 6--10 pairs, flat on upper side, raised on lower side",25
+leaf,persistence,1,Anisophyllea,(but reduced leaves of the two upper ranks hard to notice or fall away early in most species),16
+ovary,shape,1,Combretocarpus,"ovary inferior, 3-sided, 3(--4)-locular",25
+plant,sex,1,Anisophylleaceae,"Flower unisexual (Anisophyllea, but plants monoecious) or bisexual (Combretocarpus)",15
+seed,description,1,Anisophylleaceae,without endosperm; embryo a solid structure with reduced or no cotyledons,15
+seed,shape,1,Combretocarpus rotundatus,"Seed solitary in each fruit, elongate to spindle-shaped",26
+stamens,count,1,Anisophylleaceae,2- times the number of petals,15
+stamens,fusion,1,Anisophylleaceae,stamens free or (in Anisophyllea) epipetalous and episepalous,15
+stamens,size,1,Anisophyllea,"stamens epipetalous and episepalous, usually unequal in length",16

@@ -45,6 +45,10 @@ Berhaman_1995_2_config <- dataset_configure("data/Berhaman_1995_2/metadata.yml",
 Berhaman_1995_2_raw <- dataset_process("data/Berhaman_1995_2/data.csv", Berhaman_1995_2_config, schema, resource_metadata, unit_conversions)
 Berhaman_1995_2 <- dataset_update_taxonomy(Berhaman_1995_2_raw, taxon_list)
 
+Bojo_1995_config <- dataset_configure("data/Bojo_1995/metadata.yml", definitions)
+Bojo_1995_raw <- dataset_process("data/Bojo_1995/data.csv", Bojo_1995_config, schema, resource_metadata, unit_conversions)
+Bojo_1995 <- dataset_update_taxonomy(Bojo_1995_raw, taxon_list)
+
 Both_2019_config <- dataset_configure("data/Both_2019/metadata.yml", definitions)
 Both_2019_raw <- dataset_process("data/Both_2019/data.csv", Both_2019_config, schema, resource_metadata, unit_conversions)
 Both_2019 <- dataset_update_taxonomy(Both_2019_raw, taxon_list)
@@ -209,6 +213,10 @@ Numata_2000_config <- dataset_configure("data/Numata_2000/metadata.yml", definit
 Numata_2000_raw <- dataset_process("data/Numata_2000/data.csv", Numata_2000_config, schema, resource_metadata, unit_conversions)
 Numata_2000 <- dataset_update_taxonomy(Numata_2000_raw, taxon_list)
 
+Pereira_1996_config <- dataset_configure("data/Pereira_1996/metadata.yml", definitions)
+Pereira_1996_raw <- dataset_process("data/Pereira_1996/data.csv", Pereira_1996_config, schema, resource_metadata, unit_conversions)
+Pereira_1996 <- dataset_update_taxonomy(Pereira_1996_raw, taxon_list)
+
 Phoon_2012_config <- dataset_configure("data/Phoon_2012/metadata.yml", definitions)
 Phoon_2012_raw <- dataset_process("data/Phoon_2012/data.csv", Phoon_2012_config, schema, resource_metadata, unit_conversions)
 Phoon_2012 <- dataset_update_taxonomy(Phoon_2012_raw, taxon_list)
@@ -285,6 +293,14 @@ Wilkie_2011_config <- dataset_configure("data/Wilkie_2011/metadata.yml", definit
 Wilkie_2011_raw <- dataset_process("data/Wilkie_2011/data.csv", Wilkie_2011_config, schema, resource_metadata, unit_conversions)
 Wilkie_2011 <- dataset_update_taxonomy(Wilkie_2011_raw, taxon_list)
 
+Wong_1995_config <- dataset_configure("data/Wong_1995/metadata.yml", definitions)
+Wong_1995_raw <- dataset_process("data/Wong_1995/data.csv", Wong_1995_config, schema, resource_metadata, unit_conversions)
+Wong_1995 <- dataset_update_taxonomy(Wong_1995_raw, taxon_list)
+
+Wong_1995_2_config <- dataset_configure("data/Wong_1995_2/metadata.yml", definitions)
+Wong_1995_2_raw <- dataset_process("data/Wong_1995_2/data.csv", Wong_1995_2_config, schema, resource_metadata, unit_conversions)
+Wong_1995_2 <- dataset_update_taxonomy(Wong_1995_2_raw, taxon_list)
+
 Wong_2010_config <- dataset_configure("data/Wong_2010/metadata.yml", definitions)
 Wong_2010_raw <- dataset_process("data/Wong_2010/data.csv", Wong_2010_config, schema, resource_metadata, unit_conversions)
 Wong_2010 <- dataset_update_taxonomy(Wong_2010_raw, taxon_list)
@@ -311,6 +327,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Beentje_2023,
   Berhaman_1995,
   Berhaman_1995_2,
+  Bojo_1995,
   Both_2019,
   Both_2019_2,
   Both_2021,
@@ -352,6 +369,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010,
   NorEzzawanis_2010_2,
   Numata_2000,
+  Pereira_1996,
   Phoon_2012,
   Pinard_2002,
   Prance_1995,
@@ -371,6 +389,8 @@ MYtraits_raw <- traits.use::bind_databases(
   Tipot_1995,
   Turner_2014,
   Wilkie_2011,
+  Wong_1995,
+  Wong_1995_2,
   Wong_2010,
   Wright_2024,
   Wright_2024_2,

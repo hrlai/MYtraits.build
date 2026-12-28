@@ -1,0 +1,690 @@
+source:
+  dataset:
+    key: Wong_1995_2
+    bibtype: InBook
+    year: 1995
+    author: K. M. Wong
+    title: Hypericaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 219--226
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1015
+contributors:
+  data_collectors:
+    - last_name: Wong
+      given_name: K. M.
+      ORCID: .na
+      affiliation: Forest Research Centre, Sabah Forestry Department, Sandakan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the woody
+    Hypericaceae of Sabah and Sarawak, represented by Cratoxylum (6 species),
+    as part of the Tree Flora of Sabah and Sarawak. The two herbaceous species
+    of Hypericum are only mentioned.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and sentences on
+    seed dispersal and leaf fall in the Ecology paragraphs. The electronic
+    version is retyped text (no scan). The pages with species descriptions
+    (223 to 226; PDF pages 11 to 14) were compared with page renders: every
+    range and measurement agrees with the text layer and no dash is missing
+    in a description, so there is no raw/source_fixes.csv. One dash is missing
+    in the key on p. 223 ("stalks 610 mm long", 6--10), which is not used. The
+    renders come from the same electronic file, so a slip made when the 1995
+    print was retyped would not show. A script checked that every clause is a
+    verbatim part of the text layer and that no word of a description is left
+    out. Keys were not used, except for the habit of Hypericum; the figure
+    caption was read from the page image, for vouchers only. Each value keeps
+    the clause it came from (trait_value_raw), the source term (trait_value)
+    and the page. Several values are listed in text order, and alternatives
+    qualified by a commonness word (sometimes, rarely) are recorded on
+    separate rows. A measured range is recorded as minimum and maximum values,
+    a single or "c." value as a mean and "to X" as a maximum. Categorical
+    values stated singly and without qualification in the family or genus
+    description are applied to the Cratoxylum species whose own descriptions
+    are silent, when every member that describes the trait agrees
+    (trait_scoring_method = inferred_from_family / inferred_from_genus). Wind
+    dispersal, stated for the whole genus, is applied to its species the same
+    way.
+  original_file:
+    Hypericaceae.pdf (K.M. Wong 1995, Tree Flora of Sabah and Sarawak vol. 1,
+    pp. 219--226; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method
+    (from rank_scored_from) and source_id. Taxon names are as printed.
+    Family and genus descriptions are kept as family- and genus-rank records
+    as well as copied to member species. Hypericum petiolulatum and H.
+    japonicum (naturalised) have no description: only their habit is scored
+    and nothing is copied to them. Cratoxylum sumatranum is represented by
+    subsp. sumatranum (p. 226, Taxonomy); its values stay under the species
+    heading, as printed. Species values have population region Sabah and
+    Sarawak; family, genus and copied values have none. Every clause with no
+    trait in config/traits.yml stays in raw/trait_data.csv as an unmapped
+    record (summary in raw/unmapped_terms.csv): number and course of the
+    lateral veins, inner bark and sapwood colour, bark sap, glandular dots and
+    lines, basal scale of the petals, stamen and staminode fascicles, length of
+    the persistent sepals, seeds per locule, shape of the seed wing, buttress
+    sizes, and the Distribution, Ecology, Uses and Taxonomy paragraphs
+    (raw/section_text.csv). Type and figure specimens are listed in
+    raw/Wong_1995_2_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word is scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface; fissured scored as furrowed. Cracking and scaly have
+      no level and stay unmapped.
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed wing; 'unwinged' (family) scored as none.
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'The light seeds are wind-dispersed' (family Ecology, about Cratoxylum),
+      scored on the genus and copied to its species.
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Wind, from 'the light seeds are wind-dispersed' (family Ecology, about
+      Cratoxylum), scored on the genus and copied to its species.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_anther_colour
+    unit_in: .na
+    trait_name: flower_anther_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther colour, genus description: 'white to crimson' as white and red.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour; crimson scored as red_brown, lilac as blue_purple.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour; crimson scored as red.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen number, family description: '5--many' gives the minimum only.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stamens 'fused and grouped into 3--5 fascicles' scored as connate.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Placentation as stated.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of sepals; flowers '5-merous'.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Radially symmetrical flowers scored as actinomorphic_general.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Whether petals are free or joined to each other, as stated.
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Family description: sepals 'free or partially fused', both scored.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number from the parietal placentas (family, '2--5') or the styles
+      (Cratoxylum, 3), one per carpel (question 1).
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit texture as stated ('coriaceous to woody').
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits 'splitting' or 'dehiscent' into valves scored as dehiscent.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; first dimension of 'L x W' read as length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; every term is scored; subglobose and globose
+      scored as globoid.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Capsular fruits scored as capsule.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter ('across').
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type; thyrse scored as panicle, 'single'
+      flowers as solitary.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex shape; blunt scored as obtuse. Cuspidate, caudate and notched
+      have no level and stay unmapped.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; thinly coriaceous scored as coriaceous.
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lower leaf surface 'glaucous beneath' (entity_measured = lower surface).
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'A clear marginal vein' scored as present; lateral veins 'not joining to
+      form a marginal vein' as absent (question 2).
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) length; first dimension of 'L x W' read as length.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin as stated.
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the Ecology paragraphs: evergreen or 'deciduous or semi-deciduous'
+      (genus paragraph, applied to the species it covers); 'can be fully
+      deciduous' as deciduous (sometimes); 'often bare of leaves for a short
+      time' as brevi_deciduous (question 3).
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement at the node as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf shape; every term of a compound shape is scored, in text order;
+      broadly elliptic scored as widely_elliptical.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves stated to be without stipules, family description.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) width.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: plant_diameter_breast_height
+    unit_in: unit
+    trait_name: plant_diameter_breast_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated; 'tree, sometimes a shrub' is two records. Hypericum:
+      from the family text and the key to genera only.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height; 'to 10 m tall, rarely to 25 m' is two maxima (usually,
+      rarely).
+  - var_in: plant_physical_defence_structures
+    unit_in: .na
+    trait_name: plant_physical_defence_structures
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trunk 'sometimes spiny' scored as spine (entity_measured = trunk).
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape as stated.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trunk base stated to have buttresses, with the commonness word; buttress
+      sizes have no trait.
+substitutions:
+  - trait_name: bark_colour
+    find: 'grey dark_brown'
+    replace: 'grey brown_dark'
+  - trait_name: bark_colour
+    find: 'grey dark_brown reddish brown'
+    replace: 'grey brown_dark red brown'
+  - trait_name: bark_colour
+    find: 'pale_brown reddish brown'
+    replace: 'brown_light red brown'
+  - trait_name: bark_colour
+    find: 'reddish brown'
+    replace: 'red brown'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissured flaky'
+    replace: 'smooth furrowed flaky'
+  - trait_name: bark_texture
+    find: 'smooth fissured papery'
+    replace: 'smooth furrowed papery'
+  - trait_name: dispersal_appendage
+    find: 'unwinged winged'
+    replace: 'none wings'
+  - trait_name: dispersal_appendage
+    find: 'wing'
+    replace: 'wings'
+  - trait_name: dispersal_appendage
+    find: 'winged'
+    replace: 'wings'
+  - trait_name: dispersal_syndrome
+    find: 'wind-dispersed'
+    replace: 'anemochory'
+  - trait_name: flower_anther_colour
+    find: 'white crimson'
+    replace: 'white red'
+  - trait_name: flower_colour
+    find: 'crimson'
+    replace: 'red_brown'
+  - trait_name: flower_colour
+    find: 'pink crimson'
+    replace: 'pink red_brown'
+  - trait_name: flower_colour
+    find: 'white lilac'
+    replace: 'white_cream blue_purple'
+  - trait_name: flower_colour
+    find: 'white pink crimson'
+    replace: 'white_cream pink red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'crimson'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'pink crimson'
+    replace: 'pink red'
+  - trait_name: flower_colour_detailed
+    find: 'white pink crimson'
+    replace: 'white pink red'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'fused'
+    replace: 'connate'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_sepal_fusion
+    find: 'free fused'
+    replace: 'free connate'
+  - trait_name: fruit_dehiscence
+    find: 'splitting'
+    replace: 'dehiscent'
+  - trait_name: fruit_type
+    find: 'capsular'
+    replace: 'capsule'
+  - trait_name: inflorescence_type
+    find: 'cymose thyrsoid paniculate'
+    replace: 'cyme panicle'
+  - trait_name: inflorescence_type
+    find: 'panicle thyrse'
+    replace: 'panicle'
+  - trait_name: inflorescence_type
+    find: 'single axillary'
+    replace: 'solitary axillary'
+  - trait_name: leaf_apex_shape
+    find: 'rounded blunt'
+    replace: 'rounded obtuse'
+  - trait_name: leaf_intramarginal_vein
+    find: 'marginal vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_intramarginal_vein
+    find: 'no marginal vein'
+    replace: 'intramarginal_vein_absent'
+  - trait_name: leaf_phenology
+    find: 'bare_of_leaves_for_a_short_time'
+    replace: 'brevi_deciduous'
+  - trait_name: leaf_phenology
+    find: 'deciduous semi-deciduous'
+    replace: 'deciduous semi_deciduous'
+  - trait_name: leaf_phenology
+    find: 'deciduous semi-deciduous evergreen'
+    replace: 'deciduous semi_deciduous evergreen'
+  - trait_name: leaf_shape
+    find: 'broadly_elliptic'
+    replace: 'widely_elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate'
+    replace: 'elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic'
+    replace: 'ovate elliptical'
+  - trait_name: leaf_stipule_presence
+    find: 'without_stipules'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'herbs'
+    replace: 'herb'
+  - trait_name: plant_growth_form
+    find: 'shrubs trees'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs herbs'
+    replace: 'tree shrub herb'
+  - trait_name: plant_physical_defence_structures
+    find: 'spiny'
+    replace: 'spine'
+  - trait_name: stem_base_form
+    find: 'buttresses'
+    replace: 'buttressed'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    Carpel number (flower_structural_carpels_count) is not printed. The family
+    (p. 219) has "placentas 2--5, parietal", scored as 2 to 5 carpels, and
+    Cratoxylum (p. 220) has "ovary incompletely 3-celled; styles 3" with
+    3-valved fruits, scored as 3 (genus row only). Confirm.
+  question2: |
+    Leaf veins of Cratoxylum (leaf_intramarginal_vein, 4 species). C.
+    arborescens and C. glaucum (pp. 223, 225) have "a clear marginal vein",
+    scored as present; C. cochinchinense and C. sumatranum (pp. 224, 226) have
+    lateral veins "not joining to form a marginal vein", scored as absent. C.
+    formosum and C. maingayi have vein-loops towards the margin and are left
+    unscored. Agree?
+  question3: |
+    Leaf fall of Cratoxylum (leaf_phenology, 7 taxa). The genus Ecology
+    paragraph (p. 221) has "deciduous or semi-deciduous except for the
+    evergreen C. arborescens and C. glaucum". Both terms are scored on C.
+    cochinchinense and C. sumatranum. C. maingayi (p. 226), "often bare of
+    leaves for a short time", is scored as briefly deciduous (often), and C.
+    formosum (p. 224), "can be fully deciduous", as deciduous (sometimes).
+    Which term fits C. cochinchinense and C. sumatranum in Borneo?
