@@ -573,7 +573,49 @@ stopifnot(
   is.null(lev("inflorescence_type", "in the axils of bracts")),
   lev("leaf_stipule_presence", "without stipules") == "stipule_absent",
   is.null(lev("flower_ovary_position", "ovary semi-inferior")),
-  is.null(lev("flower_scent_production", "without odour"))
+  is.null(lev("flower_scent_production", "without odour")),
+  # terms of the wave 6 round 1 families (#338)
+  lev("fruit_type", "a berry-like drupe") == "drupe",
+  is.null(lev("leaf_base_shape", "nearly auriculate")),
+  lev("flower_perianth_symmetry", "radially or bilaterally symmetrical") ==
+    "actinomorphic_general zygomorphic",
+  lev("flower_ovary_position", "ovary inferior") == "inferior",
+  lev("flower_ovary_position", "half-inferior") == "half_inferior",
+  lev("flower_anther_dehiscence", "by lengthwise slits") == "longitudinal_slit",
+  lev("leaf_lobation", "unlobed or lobed") == "unlobed lobed"
+)
+
+# wave 6 round 1 script fixes (#338)
+cat_q <- \(trait, x) {
+  r <- flora_cat_rows(trait, x, seed_dict)
+  set_names(coalesce(r$cq, "-"), r$trait_value_clean)
+}
+stopifnot(
+  # the commoner state is named second (Ilex spicata, Andrews_2002 p. 23)
+  identical(
+    cat_q("plant_growth_form", "shrub or tree, or more often a climber"),
+    c("shrub tree" = "-", climber = "more often")
+  ),
+  # (Syzygium chloranthum, Ashton_2011), but a rarer state keeps `usually`
+  # (Trema tomentosa, Soepadmo_1996)
+  identical(
+    cat_q("inflorescence_type", "terminal but mostly axillary"),
+    c(terminal = "-", axillary = "mostly")
+  ),
+  identical(
+    cat_q("leaf_base_shape", "base cordate, rarely rounded, mostly cuneate"),
+    c(cordate = "usually", rounded = "rarely", cuneate = "mostly")
+  ),
+  # (Gynotroches axillaris, Madani_1995 p. 339)
+  identical(
+    cat_q("leaf_apex_shape", "apex obtuse but sometimes acute"),
+    c(obtuse = "usually", acute = "sometimes")
+  ),
+  is.null(flora_cat_rows("plant_growth_form", "Probably a shrub", seed_dict)),
+  flora_norm("7\u221217 x 2\u22128 cm") == "7\u201317 \u00d7 2\u20138 cm",
+  flora_norm("5(\u22126)") == "5(\u20136)",
+  flora_norm("(2\u2212)3") == "(2\u2013)3",
+  om("20 cm", "Tree to 20 m tall, 20 cm diameter")$value_type == "maximum"
 )
 
 cat("ok\n")

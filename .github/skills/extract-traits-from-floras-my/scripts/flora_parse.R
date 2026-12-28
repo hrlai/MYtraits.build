@@ -83,12 +83,19 @@ flora_norm <- function(x) {
       "(\\d\\s?(?:mm|cm|m)) (\\((?:rarely|or) more\\)) (tall|high|diameter)",
       "\\1 \\3 \\2"
     ) |>
+    # a minus sign is a dash, but not between words: "5(\u22126)", "2\u2212many"
+    # (Madani_1995 pp. 321, 339)
+    str_replace_all("(?<![a-z])\u2212|\u2212(?![a-z])", "\u2013") |>
     str_replace_all("\u2013 ", "\u2013") |>
-    # a hyphen, minus sign (U+2212) or figure dash (U+2012) between digits
-    # is a range ("4-5 flowers", "sepals 4\u22125", Chai_2002 p. 344;
-    # "Lamina 9\u201228 cm long", FPM fern volumes)
-    str_replace_all("(?<=\\d)\\s?[\u2212\u2012]\\s?(?=\\d)", "\u2013") |>
+    # a hyphen or figure dash (U+2012) between digits is a range ("4-5
+    # flowers", "Lamina 9\u201228 cm long", FPM fern volumes)
+    str_replace_all("(?<=\\d)\\s?\u2012\\s?(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)-(?=\\d)", "\u2013") |>
+    # "7\u201317 x 2\u20138 cm" (Bruguiera cylindrica, Madani_1995 p. 324)
+    str_replace_all(
+      "(?<=[\\d)])\\s?x\\s?(?=\\(?\\d|(c\\.|to) ?\\d)",
+      " \u00d7 "
+    ) |>
     str_replace_all("(?<=\\d)\\s?\u2013\\s?(?=\\d)", "\u2013") |>
     # a font that prints the dash as "\u00d7": "4\u00d75-lobed" is a count, not
     # a size (Gmelina, Bramley_2011 p. 37)
@@ -191,6 +198,7 @@ flora_qual_words <- c(
   "more frequently",
   "less frequently",
   "less commonly",
+  "more commonly",
   "commonly",
   "exceptionally",
   "very rarely",
@@ -201,7 +209,8 @@ flora_qual_words <- c(
   "seldom"
 )
 flora_qual_re <- paste0("\\b(", paste(flora_qual_words, collapse = "|"), ")\\b")
-flora_hedge_re <- "\\b(probably|perhaps|apparently|possibly|presumably|seemingly)\\b"
+# any case: "Probably epiphytic shrub" (Fagraea tuyukii, Wong_1996 p. 197)
+flora_hedge_re <- "\\b((?i:probably|perhaps|apparently|possibly|presumably|seemingly))\\b"
 # A negation word before a term in its chunk ("without buttresses", "not
 # auricled") stops flora_cat_rows() scoring that term (standing rule
 # "Negative phrases"). "but" ends the negation: "not cuneate but rounded".
@@ -449,8 +458,12 @@ flora_load_dict <- function(file) {
   ") (with(out)?\\b|(up )?to (c\\. ?)?\\d)"
 )
 # Score one clause for one trait. Alternatives split on commas, before
-# "<commonness word> with" or "... to <number>", and on "or/and/to <commonness word>". Values keep
-# text order. Any commonness word moves that chunk to its own row; the unqualified chunk then becomes `usually`.
+# "<commonness word> with" or "... to <number>", and on "or/and/to/but
+# <commonness word>". Values keep text order. Any commonness word moves that
+# chunk to its own row; the unqualified chunk then becomes `usually`, unless the
+# other state is the commoner one ("or more often epiphytic", Ilex spicata,
+# Andrews_2002 p. 23; "terminal but mostly axillary", Syzygium, Ashton_2011) and
+# no state is rarer.
 # A chunk holding a hedge word is skipped. With `negation_re`, a term with a
 # negation word before it in its chunk gets no level, unless its level matches
 # flora_absence_level_re. Returns one row per commonness qualifier: cq,
@@ -460,9 +473,9 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
   chunks <- unlist(str_split(
     txt,
     paste0(
-      ",\\s*|\\s(?=(or|and|to) (",
+      ",\\s*|\\s(?=(or|and|to|but) (",
       paste(flora_qual_words, collapse = "|"),
-      ")\\b)|(?<!\\b(?:or|and|to|less|more|very))\\s(?=",
+      ")\\b)|(?<!\\b(?:or|and|to|but|less|more|very))\\s(?=",
       .flora_qual_with_re,
       ")"
     )
@@ -548,11 +561,23 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
   }
   out <- bind_rows(out)
   out$cq <- .flora_carry_qual(chunks, out$ci, out$cq)
+  other_commoner <- any(
+    str_detect(
+      out$cq,
+      "^(more |mostly|generally|typically)"
+    ),
+    na.rm = TRUE
+  ) &&
+    !any(str_detect(out$cq, "rarely|seldom|some|occas|less"), na.rm = TRUE)
   out <- out |>
     arrange(ci, pos) |>
     mutate(
       term = str_replace_all(str_to_lower(term), " ", "_"),
-      cq = if (!all(is.na(cq))) coalesce(cq, "usually") else cq
+      cq = if (!all(is.na(cq)) && !other_commoner) {
+        coalesce(cq, "usually")
+      } else {
+        cq
+      }
     )
   res <- out |>
     group_by(cq) |>
@@ -611,14 +636,15 @@ flora_row <- function(
 }
 
 # "less than 5" makes the value a maximum and "more than 5" a minimum; "not
-# more than 1 mm" is a maximum; "to 15 m tall and 25 cm" makes 25 a maximum.
+# more than 1 mm" is a maximum; "to 15 m tall and 25 cm" and "to 20 m tall, 20
+# cm" (Fagraea blumei, Wong_1996 p. 202) make the second size a maximum.
 # "at least 7" is a minimum, but "to at least 12" is the largest seen, so a
 # maximum. NA without such words before `value`.
 .flora_than <- function(text, value) {
   if (
     str_detect(
       text,
-      paste0("(?i)\\bto [\\d.]+ m (tall|high) and ", value, " cm")
+      paste0("(?i)\\bto [\\d.]+ m (tall|high)(,| and|, and) ", value, " cm")
     )
   ) {
     return("maximum")
