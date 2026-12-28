@@ -1176,8 +1176,8 @@ substitutions:
     find: 'elliptic ovate'
     replace: 'elliptical ovate'
   - trait_name: leaf_shape
-    find: 'lanceolate elliptic oblong'
-    replace: 'lanceolate elliptical oblong'
+    find: 'narrowly_lanceolate elliptic oblong'
+    replace: 'narrowly_lanceolate elliptical oblong'
   - trait_name: leaf_shape
     find: 'narrowly_elliptic'
     replace: 'narrowly_elliptical'
