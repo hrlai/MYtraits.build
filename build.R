@@ -121,6 +121,10 @@ DeWilde_2007_config <- dataset_configure("data/DeWilde_2007/metadata.yml", defin
 DeWilde_2007_raw <- dataset_process("data/DeWilde_2007/data.csv", DeWilde_2007_config, schema, resource_metadata, unit_conversions)
 DeWilde_2007 <- dataset_update_taxonomy(DeWilde_2007_raw, taxon_list)
 
+DeWilde_2012_config <- dataset_configure("data/DeWilde_2012/metadata.yml", definitions)
+DeWilde_2012_raw <- dataset_process("data/DeWilde_2012/data.csv", DeWilde_2012_config, schema, resource_metadata, unit_conversions)
+DeWilde_2012 <- dataset_update_taxonomy(DeWilde_2012_raw, taxon_list)
+
 DeWilde_2018_config <- dataset_configure("data/DeWilde_2018/metadata.yml", definitions)
 DeWilde_2018_raw <- dataset_process("data/DeWilde_2018/data.csv", DeWilde_2018_config, schema, resource_metadata, unit_conversions)
 DeWilde_2018 <- dataset_update_taxonomy(DeWilde_2018_raw, taxon_list)
@@ -402,6 +406,7 @@ MYtraits_raw <- traits.use::bind_databases(
   DeKok_2023,
   DeWilde_2000,
   DeWilde_2007,
+  DeWilde_2012,
   DeWilde_2018,
   DeWilde_2021,
   Haron_1996,
