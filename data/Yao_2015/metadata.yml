@@ -1,0 +1,1184 @@
+source:
+  dataset:
+    key: Yao_2015
+    bibtype: InBook
+    year: 2015
+    author: T. L. Yao
+    title: Aristolochiaceae
+    booktitle: 'Flora of Peninsular Malaysia, Series II: Seed Plants, Volume 5'
+    editor: R. Kiew and R. C. K. Chung and L. G. Saw and E. Soepadmo
+    series: Malayan Forest Records No. 49
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 5--46
+    isbn: 978-967-0622-39-2
+    doi: 10.26525/FPM25001
+  source:
+  - key: Hou_1984
+    bibtype: Article
+    year: 1984
+    author: D. Hou
+    title: Aristolochiaceae
+    journal: Flora Malesiana - Series 1, Spermatophyta
+    volume: 10
+    number: 1
+    pages: 53--108
+contributors:
+  data_collectors:
+    - last_name: Yao
+      given_name: T. L.
+      ORCID: .na
+      affiliation: Forest Research Institute Malaysia, Kepong, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2015'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Aristolochiaceae of Peninsular Malaysia (2
+    genera and 22 species), extracted from the family treatment in the
+    Flora of Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    The PDF (inst/extdata/myflora/pdf/FPM/Aristolochiaceae.pdf, PDF pages
+    8--49, printed 5--46) is born-digital. Rows come from its text layer
+    (flora_read_pdf_lines()); the text-layer checks flagged only figure
+    pages and front matter. raw/segment_source.R segments the text and
+    drops the keys and figure pages; raw/build_trait_data.R splits each
+    family, genus and species description into sentences, ';' pieces and
+    ',' clauses, assigns each clause to an organ and scores configured
+    traits. Every unscored clause stays in raw/trait_data.csv as an
+    unmapped row, as do the later paragraphs (Distribution, Conservation
+    status, Ecology, Uses, Notes; one row per sentence). Unqualified
+    single-level family and genus values are copied to member species
+    silent on the trait when every member that states the trait agrees
+    (trait_scoring_method inferred_from_family or inferred_from_genus);
+    numbers are not copied, and 'Capsule and seed unknown' blocks copying
+    of fruit and seed values. Values from the Ecology, the Notes and the
+    explanation of names, and the winged seeds of Aristolochia from the
+    family text, are scored by hand (raw/manual_rows.csv).
+  original_file: |
+    Aristolochiaceae.pdf (Yao 2015, Flora of Peninsular Malaysia, Series
+    II, vol. 5, pp. 5--46)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R)
+    with the columns added by flora_make_data(). Taxon names are as
+    printed. Scored are the family, 2 genera and 22 species (Aristolochia
+    6, Thottea 16), all with a heading. Cultivated Aristolochia named in
+    the genus Uses (p. 8) have no description and are not scored. The
+    undetermined Thottea specimen Littke WL 698 (p. 46) is one unmapped
+    row under the genus. Species description values have population region
+    Peninsular Malaysia; copied values have none. The capsule and seeds of
+    T. parviflora, described from a Thai specimen (p. 30), are unmapped.
+    The seeds of A. jackii, adapted from Hou (1984), have source_id
+    Hou_1984 and no population region. The family Ecology names birdwing
+    butterflies: their larvae eat the leaves, so they are not scored as
+    flower visitors. Source repairs are in raw/source_fixes.csv.
+    Of 3,124 rows in raw/trait_data.csv, 1,569 are mapped (1,310 from the
+    taxa's own text and the hand-scored rows; 259 copied from family or
+    genus) and 1,555 are unmapped: 1,273 description clauses and 282
+    sentences of the later paragraphs.
+    The most frequent unmapped characters are hairs of single organs, vein
+    number and relief, the shape and size of the perianth base (cup or
+    utricle), pedicel and ovary measured together, and leaf colour on
+    drying (summary in raw/unmapped_terms.csv). Type and figure specimens
+    are in raw/Yao_2015_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Bark of old stems of climbing Aristolochia ('old stem bark corky,
+      deeply fissured'; fissured as furrowed). Copied from the genus
+      where the species is silent.
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed wings of Aristolochia. The family statement is scored for
+      the genus and not copied, because two species have seeds 'not
+      winged' (question 9).
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'The seeds are dispersed by wind' (genus Aristolochia, p. 7),
+      copied to its species with known fruits (question 9).
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'The seeds are dispersed by wind' (genus Aristolochia, p. 7),
+      copied to its species with known fruits (question 9).
+  - var_in: flower_androecium_structural_merism
+    unit_in: unit
+    trait_name: flower_androecium_structural_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens in the upper and in the lower whorl of Thottea;
+      entity_measured names the whorl (question 5).
+  - var_in: flower_androecium_structural_whorls_count
+    unit_in: unit
+    trait_name: flower_androecium_structural_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamen whorls ('stamens 15--20 in 2 whorls').
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('longitudinally dehiscing').
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length; the width is unmapped.
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('extrorse').
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of the bracts of the inflorescence.
+  - var_in: flower_bract_width
+    unit_in: unit
+    trait_name: flower_bract_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of the bracts of the inflorescence.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ground colour of the perianth, without tinges, patches, veins and
+      rims; compound colours score every word ('purple-red' as
+      blue_purple and red_brown). entity_measured is perianth, or its
+      outer or inner surface where the text separates them (question
+      8).
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      The same colour terms as flower_colour, at the finer levels of
+      this trait.
+  - var_in: flower_diameter
+    unit_in: unit
+    trait_name: flower_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Diameter of the perianth (entity_measured perianth), or of its
+      limb in Aristolochia vallisicola (question 1).
+  - var_in: flower_dichogamy
+    unit_in: .na
+    trait_name: flower_dichogamy
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'The flowers are protogynous' in the Ecology of both genera;
+      genus rank only.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens; in Aristolochia vallisicola the number of
+      anthers (question 5).
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stamens joined to the style column: 'adnate to and merged with
+      style column' (genus Aristolochia, copied); 'free or adnate'
+      (genus Thottea, not copied).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length as printed.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('placentation parietal').
+  - var_in: flower_length
+    unit_in: unit
+    trait_name: flower_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the perianth without pedicel and ovary (entity_measured
+      perianth; question 1).
+  - var_in: flower_orientation
+    unit_in: .na
+    trait_name: flower_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Flowers pendent' as down, 'erect' as up, 'held horizontally' as
+      lateral.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('ovary inferior').
+  - var_in: flower_ovary_width
+    unit_in: unit
+    trait_name: flower_ovary_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary thickness ('ovary c. 1 mm thick'). The length is given only
+      together with the pedicel and is unmapped.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of perianth lobes ('3-lobed'); the 2-lobed limb of most
+      Aristolochia is a lip shape and unmapped (question 1).
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Bilaterally symmetrical' (Aristolochia) and 'radially
+      symmetrical' (Thottea), copied from the genus.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Statements on smell ('smell of carrion, or rotten fruit') in the
+      Ecology, and in the explanation of the name of Thottea piscodora.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of a perianth lobe of Thottea (entity_measured
+      perianth lobe; questions 1 and 6).
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of a perianth lobe of Thottea (entity_measured
+      perianth lobe; questions 1 and 6).
+  - var_in: flower_shape
+    unit_in: .na
+    trait_name: flower_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the whole perianth ('bell-shaped' as campanulate,
+      'funnel-shaped' as funnelform, 'urn-shaped' as urceolate).
+  - var_in: flower_stigma_length
+    unit_in: unit
+    trait_name: flower_stigma_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of a stigmatic lobe (entity_measured stigmatic lobe); the
+      number of lobes is unmapped.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      From the number of ovary locules, at genus rank.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('flowers bisexual').
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the style column of Thottea (entity_measured style
+      column).
+  - var_in: flower_tube_length
+    unit_in: unit
+    trait_name: flower_tube_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the perianth tube of Aristolochia, between the utricle
+      and the limb (entity_measured perianth tube; question 1).
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Colour of the ripe capsule ('ripening brown').
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Capsules opening by valves ('septicidally dehiscing',
+      'loculicidally dehiscing').
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the capsule; the stalk is unmapped.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the capsule ('oblong in outline', 'straight', 'twisted',
+      'curved'); '4-angled' has no level.
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the capsule; hairs lost with age are unmapped.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Surface of the capsule ('smooth', 'transversely wrinkled').
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Capsule', from the species or copied from the genus.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width or thickness of the capsule.
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Peduncle length as printed.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Position (axillary, terminal) and, at genus and family rank, kind
+      of inflorescence. 'Solitary' is one inflorescence at a node, not
+      a single flower, and is not scored; positions on the bare stem
+      have no level.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lamina apex; 'blunt' as obtuse; 'mucronate' has no level; apices
+      of leaf lobes are unmapped.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lamina base; the auricles beside the sinus are unmapped.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('leaves simple').
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lamina texture ('papery' as chartaceous, 'leathery' as
+      coriaceous).
+  - var_in: leaf_count
+    unit_in: unit
+    trait_name: leaf_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of foliage leaves on one stem (question 4).
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Glaucous' and 'slightly glaucous' (as subglaucous), stated for
+      the lower surface.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the lamina; hairy when the lower surface is hairy
+      (question 4).
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of the lamina; the smaller first foliage leaf of
+      Thottea has its own entity_measured.
+  - var_in: leaf_length_to_width_ratio
+    unit_in: unit
+    trait_name: leaf_length_to_width_ratio
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ratios given for four species in the Note under Thottea (p. 18).
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Not lobed' as unlobed and 'deeply 3-lobed' as lobed_deep
+      (Aristolochia only; Thottea does not state it).
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lamina margin ('entire').
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('petiolate').
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('alternate').
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lamina shape; 'broadly lanceolate' as lanceolate. The first
+      foliage leaf of Thottea has its own entity_measured.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      From the family description ('stipules absent').
+  - var_in: leaf_surface_colour
+    unit_in: .na
+    trait_name: leaf_surface_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Colour of the fresh lamina per surface (entity_measured upper or
+      lower surface); the colour on drying is unmapped.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of the lamina; the smaller first foliage leaf of
+      Thottea has its own entity_measured.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length as printed.
+  - var_in: petiole_shape
+    unit_in: .na
+    trait_name: petiole_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Petiole slender'; 'stout' has no level.
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole thickness as printed.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      First sentence of each description; 'climbing shrub' as shrub and
+      climber, 'undershrub' as subshrub, 'creeper' as climber (question
+      2).
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Height of the shrubs ('1.5--1.8 m tall').
+  - var_in: plant_height_climbing_plant
+    unit_in: unit
+    trait_name: plant_height_climbing_plant
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Height reached by climbing Aristolochia, scored as a maximum.
+  - var_in: pollination_syndrome
+    unit_in: .na
+    trait_name: pollination_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Generally adapted to fly pollination' in the Ecology of the
+      family and of Aristolochia; not copied to species (question 9).
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      First dimension of the seed (question 6).
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Ovoid' or 'ellipsoid'; '3-angled' and outlines have no level.
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed surface ('warty' and 'pimply' as bumpy, 'wrinkled',
+      'smooth'); entity_measured names the surface where the two sides
+      differ.
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Second dimension of the seed (question 6).
+  - var_in: stem_branching_form
+    unit_in: .na
+    trait_name: stem_branching_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Scarcely branched' as sparsely-branched, 'much branched' as
+      much-branched, 'not branched' as unbranched (question 3).
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stem diameter of the Thottea shrubs; position on the stem not
+      stated (question 3).
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Erect' or 'decumbent' stem of Thottea.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the stem; 'glabrescent' is not scored.
+  - var_in: stem_length
+    unit_in: unit
+    trait_name: stem_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the creeping or climbing stem of Aristolochia curtisii
+      (question 2).
+substitutions:
+  - trait_name: bark_texture
+    find: 'corky fissured'
+    replace: 'corky furrowed'
+  - trait_name: dispersal_appendage
+    find: 'winged'
+    replace: 'wings'
+  - trait_name: dispersal_syndrome
+    find: 'dispersed by wind'
+    replace: 'anemochory'
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinally_dehiscing'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'blue pink'
+    replace: 'blue_purple pink'
+  - trait_name: flower_colour
+    find: 'cream'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'cream purple red'
+    replace: 'white_cream blue_purple red_brown'
+  - trait_name: flower_colour
+    find: 'creamy white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'crimson'
+    replace: 'red_brown'
+  - trait_name: flower_colour
+    find: 'orange'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'purple'
+    replace: 'blue_purple'
+  - trait_name: flower_colour
+    find: 'purple red'
+    replace: 'blue_purple red_brown'
+  - trait_name: flower_colour
+    find: 'red light_grey'
+    replace: 'red_brown grey'
+  - trait_name: flower_colour
+    find: 'violet'
+    replace: 'blue_purple'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white red'
+    replace: 'white_cream red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
+  - trait_name: flower_colour_detailed
+    find: 'crimson'
+    replace: 'red'
+  - trait_name: flower_colour_detailed
+    find: 'red light_grey'
+    replace: 'red grey'
+  - trait_name: flower_orientation
+    find: 'erect'
+    replace: 'up'
+  - trait_name: flower_orientation
+    find: 'erect held_horizontally'
+    replace: 'up lateral'
+  - trait_name: flower_orientation
+    find: 'held_horizontally'
+    replace: 'lateral'
+  - trait_name: flower_orientation
+    find: 'pendent'
+    replace: 'down'
+  - trait_name: flower_perianth_symmetry
+    find: 'bilaterally_symmetrical'
+    replace: 'zygomorphic'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially bilaterally_symmetrical'
+    replace: 'actinomorphic_general zygomorphic'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_scent_production
+    find: 'smell of carrion or rotten fruit'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'smell of rotten fish'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'smell of rotten fruit'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'smell unpleasant'
+    replace: 'scent_produced'
+  - trait_name: flower_shape
+    find: 'bell-shaped'
+    replace: 'campanulate'
+  - trait_name: flower_shape
+    find: 'bell-shaped urn-shaped'
+    replace: 'campanulate urceolate'
+  - trait_name: flower_shape
+    find: 'funnel-shaped'
+    replace: 'funnelform'
+  - trait_name: fruit_dehiscence
+    find: 'dehisc'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'loculicidal dehisc'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'septicidal dehisc'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'globose oblong'
+    replace: 'globoid oblong'
+  - trait_name: fruit_surface_hairs
+    find: 'puberulent'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'villose'
+    replace: 'hairy'
+  - trait_name: fruit_type
+    find: 'capsular'
+    replace: 'capsule'
+  - trait_name: fruit_type
+    find: 'capsulate'
+    replace: 'capsule'
+  - trait_name: inflorescence_type
+    find: 'cymose racemose terminal axillary'
+    replace: 'cyme raceme terminal axillary'
+  - trait_name: inflorescence_type
+    find: 'in_axils_of_foliage_leaves'
+    replace: 'axillary'
+  - trait_name: inflorescence_type
+    find: 'in_leaf_axils'
+    replace: 'axillary'
+  - trait_name: leaf_apex_shape
+    find: 'blunt acute'
+    replace: 'obtuse acute'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'membranous papery'
+    replace: 'membranous chartaceous'
+  - trait_name: leaf_constitution
+    find: 'papery'
+    replace: 'chartaceous'
+  - trait_name: leaf_constitution
+    find: 'papery leathery'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_glaucousness
+    find: 'slightly_glaucous'
+    replace: 'subglaucous'
+  - trait_name: leaf_glaucousness
+    find: 'slightly_glaucous glaucous'
+    replace: 'subglaucous glaucous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'puberulent'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'puberulent pubescent'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'tomentose'
+    replace: 'hairy'
+  - trait_name: leaf_lobation
+    find: 'deeply_3-lobed'
+    replace: 'lobed_deep'
+  - trait_name: leaf_lobation
+    find: 'entire lobed'
+    replace: 'unlobed lobed'
+  - trait_name: leaf_lobation
+    find: 'not_lobed'
+    replace: 'unlobed'
+  - trait_name: leaf_petiole_presence
+    find: 'petiolate'
+    replace: 'petiole_present'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate narrowly_oblanceolate oblanceolate'
+    replace: 'widely_ovate narrowly_oblanceolate oblanceolate'
+  - trait_name: leaf_shape
+    find: 'narrowly_ovate ovate broadly_ovate'
+    replace: 'narrowly_ovate ovate widely_ovate'
+  - trait_name: leaf_shape
+    find: 'ovate broadly_ovate oblanceolate'
+    replace: 'ovate widely_ovate oblanceolate'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules_absent'
+    replace: 'stipule_absent'
+  - trait_name: leaf_surface_colour
+    find: 'bluish_green'
+    replace: 'blue_green'
+  - trait_name: plant_growth_form
+    find: 'climbing_or_scandent_shrub'
+    replace: 'shrub climber'
+  - trait_name: plant_growth_form
+    find: 'climbing_shrub'
+    replace: 'shrub climber'
+  - trait_name: plant_growth_form
+    find: 'climbing_shrubs'
+    replace: 'shrub climber'
+  - trait_name: plant_growth_form
+    find: 'climbing_undershrubs_or_shrubs herbs'
+    replace: 'subshrub shrub climber herb'
+  - trait_name: plant_growth_form
+    find: 'creeper'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'creeper_or_climber'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'lianas'
+    replace: 'climber_woody'
+  - trait_name: plant_growth_form
+    find: 'shrubs undershrubs'
+    replace: 'shrub subshrub'
+  - trait_name: pollination_syndrome
+    find: 'fly pollination'
+    replace: 'fly'
+  - trait_name: seed_surface_texture
+    find: 'pimply'
+    replace: 'bumpy'
+  - trait_name: seed_surface_texture
+    find: 'pimply wrinkled'
+    replace: 'bumpy wrinkled'
+  - trait_name: seed_surface_texture
+    find: 'warty'
+    replace: 'bumpy'
+  - trait_name: seed_surface_texture
+    find: 'warty wrinkled'
+    replace: 'bumpy wrinkled'
+  - trait_name: stem_branching_form
+    find: 'much_branched'
+    replace: 'much-branched'
+  - trait_name: stem_branching_form
+    find: 'scarcely_branched'
+    replace: 'sparsely-branched'
+  - trait_name: stem_branching_form
+    find: 'unbranched sparsely_branched'
+    replace: 'unbranched sparsely-branched'
+  - trait_name: stem_hairs
+    find: 'puberulent'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    One perianth whorl. The flower has a petal-like perianth of one whorl
+    and no corolla. Its length and diameter are scored as flower_length
+    and flower_diameter (entity_measured perianth). The 3 perianth lobes
+    are scored as flower_perianth_merism, and the size of a lobe in
+    Thottea ('perianth lobes broadly ovate, 6--10 x 9--13 mm') as
+    flower_sepal_length and flower_sepal_width with entity_measured
+    'perianth lobe', as in Cheek_2012 (question 4) and Tawan_2004. In
+    Aristolochia the tube length is scored as flower_tube_length;
+    unmapped are the utricle (the swollen chamber at the base), its
+    stalk, and the front and rear lobes of the limb, as is the cup at the
+    base of the Thottea perianth. Should lobe sizes move to
+    flower_tepal_length and flower_tepal_width? That change would reach
+    other datasets (deferred).
+  question2: |
+    Creepers. Aristolochia curtisii ('Small creeper, 3--4.5 m long', p.
+    11) and A. minutiflora ('Slender creeper or climber to 10 m high', p.
+    14) are scored as climber, because the genus is described as climbing
+    shrubs (p. 7) and both have twisted petioles. Is A. curtisii a
+    climber or a plant that creeps on the ground?
+  question3: |
+    Thottea stems. 'Scarcely branched' (15 species) is scored as
+    sparsely-branched; the genus text says 'not branched or in some
+    sparsely branched' (p. 17). The stem diameter ('4--8 mm') is scored
+    as stem_diameter, which is defined at the base of the plant, but the
+    text does not say where it was measured. The stem thickness of the
+    climbing Aristolochia is unmapped. Confirm both.
+  question4: |
+    Leaves. (a) The hairs are described under the leaf ('indumentum
+    beneath puberulent') and the genus Thottea is 'glabrous above' (p.
+    17): scored as hairy, and T. piscodora ('beneath glabrous') as
+    glabrous. (b) Aristolochia jackii 'surface above smooth, below
+    pustulate, glabrous' (p. 14) does not say whether both sides are
+    glabrous, and A. vallisicola is 'glabrescent' above and puberulent
+    below (p. 16): not scored. (c) The first foliage leaf of Thottea is
+    smaller: its size and shape have entity_measured 'first foliage
+    leaf'. (d) 'Foliage leaves 6--10 on one stem' is scored as
+    leaf_count, per stem. Confirm.
+  question5: |
+    Stamens. Aristolochia vallisicola has 'anthers 9, congregated in 3
+    per group' (p. 16), but the genus has 'stamens 6 (rarely more
+    elsewhere)' (p. 7). Scored as 9 stamens for the species. Is 9
+    correct? In Thottea the number of stamens in the upper and the lower
+    whorl is scored as flower_androecium_structural_merism, with the
+    whorl in entity_measured. Confirm.
+  question6: |
+    Sizes that look misprinted. Not scored, because they contradict the
+    same description: Thottea piperiformis perianth lobes 'broadly ovate,
+    2--5 x 0.5 mm' (p. 31; 5 mm wide?) and T. tricornis perianth lobes
+    'faintly deltoid, c. 20 x 2 mm' in a perianth 1.4--1.5 cm long (p.
+    45; 2 x 20 mm?). Scored as printed, first number as length: seeds of
+    T. praetermissa 'ovoid, 2.3--2.6 x 4--4.3 mm' (p. 34) and of
+    Aristolochia acuminata 'obovate in outline, 7--8 x 9--10 mm' (p. 9),
+    wider than long. Give the intended values if known.
+  question7: |
+    Flowers not described from fresh or complete material. Scored with a
+    note: Aristolochia curtisii (from a drawing, p. 12), A. jackii
+    (partly from Ridley 1924, p. 14), Thottea anthonysamyi (the largest
+    flower 'might not be fully developed', p. 21) and T. kamarudiniana
+    (only photographs, p. 26). Should the flower sizes of T. anthonysamyi
+    (perianth c. 0.4 cm long, c. 0.7 cm wide) be left out?
+  question8: |
+    Flower colour. Only the ground colour is scored, not tinges, patches,
+    veins or rims; 'purple-red' is scored as both blue_purple and
+    red_brown. In T. kamarudiniana 'venation distinct, dark purple-red'
+    (p. 24) is read as the colour of the veins. The inner surface in T.
+    terengganuensis is cream or entirely dark purple-red (Note, p. 43).
+    Confirm the reading of T. kamarudiniana.
+  question9: |
+    Pollination and dispersal. 'The seeds are dispersed by wind' (genus
+    Aristolochia, p. 7) is copied to the five species with known fruits,
+    but A. curtisii and A. minutiflora have seeds 'not winged' (pp. 11,
+    15). Are those two also dispersed by wind? 'Generally adapted to fly
+    pollination' is scored for the family and Aristolochia only. The
+    pollination of Thottea ('possibly pollinated by flies or beetles', p.
+    17) and birds eating its seeds ('might attract', pp. 17, 23) are
+    guesses in the text and not scored.
