@@ -659,7 +659,9 @@ of each clause), `flora_usually()` (a plain state beside a rarer one),
 `flora_leaf_hairs()` (hairy or glabrous from the two leaf surfaces;
 `flora_finalise()` adds hairs on the midrib or veins). Do not assign with `<<-`
 (Jarl flags it): collect a scorer's rows with `flora_collector()`, walk chunks
-whose organ carries over in a `for` loop, and keep other shared state in an
+whose organ carries over in a `for` loop (take the organ of a `;` piece from
+its first chunk: matched on the whole piece, "petiole 8--30 mm long, glands
+small" goes to the glands, Middleton_2011_2), and keep other shared state in an
 environment made with `new.env()`.
 
 **Survey the phrasing before writing rules.** Split the segmented text into
@@ -700,25 +702,27 @@ skill").
   ("syconia ... solitary, in pairs or clustered" scored solitary, copied to 70
   Ficus species before the fix in Kochummen_2000) is not caught: check those in
   the parser. Nor is a list whose terms go to two traits ("Rhizomes erect,
-  short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the
-  others a `rhizome_form`), which copied an erect rhizome to creeping species
-  before the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
-  higher-rank rows. Two words for one level ("climbers or scramblers",
-  *Anodendron*, Middleton_2011 p. 120) are one value, but the function
-  rejects them: drop the second word from the text while copying (see
-  `Middleton_2011`). A commonness word earlier in the piece also qualifies the
-  unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
-  universal); set the row's `piece_qualified` column to TRUE and
-  `flora_copy_down()` bars it. A qualified row that adds no level is not an
-  alternative: Syzygium "leaves opposite, rarely subopposite or partially in
-  3s" scores `opposite` twice, so its `usually` row is copied (user,
-  2026-12-08, #273; the unscored "in 3s" does not stop it). Chunks before
-  the word stay unqualified: "Leaves
-  simple, entire, alternate, usually distichous" copies simple, entire and
-  alternate (provisional, DeWilde_2018 question 11). Most specific rank wins
-  (group, genus, family), counting every row that states the trait: when that
-  rank's row is rejected, nothing is copied (genus Castanopsis "spirally
-  arranged or distichous" stops the family "spirally arranged", Soepadmo_2000).
+  short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the others
+  a `rhizome_form`), which copied an erect rhizome to creeping species before
+  the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
+  higher-rank rows. Check the leaf arrangement of every family for this: "leaves
+  opposite or in whorls or spirally arranged" (Middleton_2011_2, p. 14) gives
+  `spiral` alone in `leaf_arrangement`, because the other two words are
+  `leaf_phyllotaxis`. Two words for one level ("climbers or scramblers",
+  *Anodendron*, Middleton_2011 p. 120) are one value, but the function rejects
+  them: drop the second word from the text while copying (see `Middleton_2011`).
+  A commonness word earlier in the piece also qualifies the unqualified chunks
+  after it ("Bark generally greyish, smooth": smooth is not universal); set the
+  row's `piece_qualified` column to TRUE and `flora_copy_down()` bars it. A
+  qualified row that adds no level is not an alternative: Syzygium "leaves
+  opposite, rarely subopposite or partially in 3s" scores `opposite` twice, so
+  its `usually` row is copied (user, 2026-12-08, #273; the unscored "in 3s" does
+  not stop it). Chunks before the word stay unqualified: "Leaves simple, entire,
+  alternate, usually distichous" copies simple, entire and alternate
+  (provisional, DeWilde_2018 question 11). Most specific rank wins (group,
+  genus, family), counting every row that states the trait: when that rank's row
+  is rejected, nothing is copied (genus Castanopsis "spirally arranged or
+  distichous" stops the family "spirally arranged", Soepadmo_2000).
   `entity_measured` is part of the trait: male and female (or other entity)
   values are tested and copied separately, so give higher-rank rows the same
   `entity_measured` labels as the species rows. `attr(, "rejected")` lists
