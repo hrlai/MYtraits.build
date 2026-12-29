@@ -132,6 +132,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   the range on `extreme_range` rows, as `tri()`: rewrite it to "(18--)c.
   40(--45) x (6--)c. 11(--16) cm" before parsing (provisional, Ashton_2011
   question 1).
+  Check which noun a flower count belongs to: "male inflorescences with 1(--3)
+  short raceme(s) with the flowers crowded" (*Scopellaria*, DeWilde_2012 p. 116)
+  counts racemes, so it is not `flowers_per_inflorescence`.
 - **Dimension pairs `L x W`.** First dimension is length (state the assumption
   in a metadata question). Score the length trait; if no width trait exists,
   write the width as an unmapped row ("candidate flower_sepal_width").
@@ -300,7 +303,10 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `stipule_present` (alternatives such as "present or absent" not scored); sepal
   whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014. Provisional (Ashton_2011
+  `inner sepals`, as the petal whorls of Turner_2014; "sepals narrowly
+  triangular, 10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width` (or
+  `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
+  DeWilde_2012). Provisional (Ashton_2011
   question 7): twig cross-section ("round in cross-section", "4-angled",
   "narrowly 4-winged") -> `stem_shape` (terete, angular, winged, flattened) with
   `entity_measured = twigs`; the dictionary rows block "hardly winged";
