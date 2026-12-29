@@ -1097,6 +1097,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'subglobose ellipsoid'
     replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'torulose'
+    replace: 'constricted'
   - trait_name: fruit_surface_hairs
     find: 'brownish pubescent'
     replace: 'hairy'
@@ -1262,6 +1265,9 @@ substitutions:
   - trait_name: plant_growth_form
     find: 'trees shrubs climbers'
     replace: 'tree shrub climber'
+  - trait_name: plant_growth_form
+    find: 'undershrubs'
+    replace: 'subshrub'
   - trait_name: seed_colour
     find: 'brown'
     replace: 'red_brown'
