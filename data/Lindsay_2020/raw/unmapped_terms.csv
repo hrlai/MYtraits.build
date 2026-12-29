@@ -1,0 +1,47 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,33,Adiantaceae,"The Adiantaceae, as here defined, is recognised as Pteridaceae subfamily Vittarioideae in the most recent classification system of all ferns (PPG I, 2016)",113
+venation,venation,33,Adiantaceae,"veins free and dichotomously branched, or of only a midrib and oblique lateral veins anastomosing at margin, or variously anastomosing to form areoles without included veinlets",113
+lamina,description,28,Adiantum,"sometimes with pedate branches, rarely reduced to one pinnule and therefore a simple frond (not in Malaysia), pinnae alternately arranged",115
+scales,size,27,Adiantum capillus-veneris,"rhizome scales pale brown, concolorous, narrowly triangular, (1.5--)2.7--3 x 0.3--0.5 mm, apices long filiform, margins entire",118
+sori,size,24,Adiantum alleniae,"Sori at the apices of the leaflet lobes, up to 6 per leaflet, including on basal leaflets, usually one per major lobe, 0.9--1.1 x 1.2 mm",117
+frond,description,12,Adiantaceae,"Fronds crowded, more rarely widely spaced",113
+paraphyses,count,12,Antrophyum callifolium,"paraphyses copious, ribbon-like, long, flat, twisted, translucent orangey-brown or reddish brown, 10--16 times longer than wide in Peninsular Malaysia (elsewhere sometimes longer), rounded at the a...",132
+leaflets,description,11,Adiantum,leaflets usually thin,115
+spores,description,11,Adiantaceae,sporangia often accompanied by paraphyses of various shapes,113
+stipe,indumentum,11,Adiantum alleniae,"shiny, dark reddish brown to nearly black, sparsely scaly and sparsely hairy on all sides at the base, becoming glabrous upwards",117
+rachis,indumentum,9,Adiantum alleniae,"rachis terete, not winged, densely hairy above, the hairs short, stiff, acicular, uniseriate, reddish brown, glabrous below and at the sides",117
+petiolules,size,7,Adiantum capillus-veneris,"stalks 0.6--2.7 mm, stalk of terminal leaflet to 6.5 mm, distal end not dilated to form a saucer-like structure, glabrous",118
+rhizome,description,7,Adiantum alleniae,Rhizomes short,117
+frond,size,6,Adiantum soboliferum,wing 0.3--0.5 mm wide,125
+sori,venation,6,Adiantaceae,"Sori borne at margin of leaflets and covered with a flap of the leaflet margin to form a false indusium, or sori linear along the margin or immersed in a groove on the undersurface of the lamina, o...",113
+stipe,description,6,Adiantum alleniae,terete,117
+indusia,indumentum,5,Adiantum,"false indusium variable in shape but often elongate, oblong or reniform, glabrous or pubescent",115
+lamina,indumentum,5,Adiantum alleniae,"above with few long, brown, acicular, uniseriate hairs, glabrescent with age",117
+leaflets,persistence,5,Adiantum alleniae,"leaflets articulate, caducous, rachis and stalk pegs persistent",117
+scales,description,5,Adiantaceae,"scales clathrate or not, concolorous or paler at margins, generally narrowly triangular, basifixed",113
+spores,colour,5,Adiantaceae,"Spores bean-shaped and monolete or tetrahedral and trilete, brown, yellow, or rarely colourless",113
+leaflets,size,4,Adiantum alleniae,"leaflets subsessile, if appearing stalked then stalk less than 1 mm long, thin, shape variable",117
+paraphyses,description,4,Adiantum,paraphyses absent,115
+rhizome,size,4,Adiantum latifolium,"2--3 mm diameter, fronds 0.9--2.2 cm apart, young fronds pink",121
+frond,colour,3,Adiantum flabellulatum,"fronds closely spaced, young fronds pink",119
+hairs,indumentum,3,Adiantum alleniae,"all of one type, pale, patent, acicular unicellular hairs (few longer brown hairs towards margin, similar to those above, when juvenile but these caducous with age)",117
+paraphyses,colour,3,Antrophyum parvulum,"paraphyses copious, capitate, the filiform stalks pale brown, the large terminal cells obovoid with a short stalk-like base, slightly longer than wide, translucent red or reddish brown turning opaq...",134
+rachis,size,3,Adiantum philippense,"rachis terete, not winged, glabrous, leaflet stalks (0.15--)1--14 mm long, glabrous",122
+stipe,size,3,Adiantum siamense,"terete, dark brown, with sporadic long uniseriate hairs to 1.5 mm long",124
+hairs,size,2,Adiantum siamense,uniseriate hairs to 1.5 mm long along margins and sporadically on both surfaces of lamina,124
+indusia,description,2,Haplopteris,"true indusium absent, sometimes a false indusium developing from recurved lamina margin or arising as a laminal flap attached to midrib",138
+lamina,colour,2,Haplopteris elongata,"midrib slightly raised on the upper surface, particularly in the lower half of the frond, becoming flat towards the apex, slightly raised on the lower surface only near the base, otherwise flat and...",143
+leaflets,count,2,Adiantum philippense,"sometimes both on same plant, (0--)4--7-lobed, basal leaflets largest",123
+scales,colour,2,Adiantum,"scales golden brown to dark brown, small, triangular, usually narrowly so, not clathrate, entire, toothed or fimbriate at margins",115
+sori,description,2,Adiantum,"Sori superficial, in grooves, or marginal, exindusiate but often protected by a laminar flap or a false indusium formed from the folded margin of leaflets",115
+stipe,count,2,Adiantaceae,"stipes not articulated to the rhizome, with two vascular strands at the base that may join to form a 4-angled strand, terete or grooved above",113
+gametophytes,colour,1,Adiantaceae,"Gametophytes, (where known), green, above ground",113
+gametophytes,description,1,Adiantaceae,"cordate and non-gemmiferous in Adiantum, ribbon-shaped and gemmiferous in Antrophyum, Haplopteris and Vaginularia",113
+lamina,size,1,Haplopteris hirta,"their edges more-or-less level with the surface of the strongly raised midrib or extending a little beyond it, forming a deep groove on each side of the midrib, apex of young fronds densely hairy, ...",147
+lamina,venation,1,Haplopteris sessilifrons,"sometimes with revolute sections, raised on the upper surface as much as or more than the midrib for the entire length of the frond, the lower surface of the laminae more-or-less flat between the r...",152
+leaflets,indumentum,1,Adiantum malesianum,"above with long, brown, uniseriate hairs and sometimes also paler and smaller hairs",121
+rachis,description,1,Adiantum latifolium,"rachis grooved above, covered with narrow scales which are fimbriate at base",121
+scales,count,1,Vaginularia trichoidea,"Scales small, consisting of 15--25 cells, spreading, the thickened cell walls reddish brown, the thin walls colourless, transparent and very shiny",153
+sori,count,1,Vaginularia,"Sori linear, 1--4, each in a shallow groove along middle of frond, usually interrupted, in a groove",153
+stipe,colour,1,Adiantum latifolium,"grooved above, dark brown, with narrow fimbriate scales throughout",121
+stipe,texture,1,Adiantum,"stipes brown to black, terete or grooved above, brittle",115

@@ -1,0 +1,35 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Adiantaceae,family,accepted,,10
+Adiantum,genus,accepted,,8
+Adiantum alleniae,species,accepted,,33
+Adiantum capillus-veneris,species,accepted,Native or naturalised status in Peninsular Malaysia uncertain (Lindsay_2020 question 9),34
+Adiantum caudatum,species,accepted,,34
+Adiantum flabellulatum,species,accepted,,25
+Adiantum latifolium,species,accepted,Naturalised in Peninsular Malaysia.,38
+Adiantum malesianum,species,accepted,,35
+Adiantum philippense,species,accepted,,33
+Adiantum siamense,species,accepted,The description is for the species throughout its range (Lindsay_2020 question 10),32
+Adiantum soboliferum,species,accepted,,33
+Adiantum stenochlamys,species,accepted,,35
+Adiantum tenerum,species,accepted,Naturalised in Peninsular Malaysia.,35
+Adiantum trapeziforme,species,accepted,Garden escape at one locality in Peninsular Malaysia (Lindsay_2020 question 9),33
+Adiantum zollingeri,species,accepted,,35
+Antrophyum,genus,accepted,,6
+Antrophyum callifolium,species,accepted,,20
+Antrophyum latifolium,species,accepted,,25
+Antrophyum parvulum,species,accepted,,20
+Antrophyum semicostatum,species,accepted,,19
+Haplopteris,genus,accepted,,8
+Haplopteris angustifolia,species,accepted,,17
+Haplopteris angustissima,species,accepted,,17
+Haplopteris dareicarpa,species,accepted,Sterile and fertile fronds differ in shape (question 7).,19
+Haplopteris elongata,species,accepted,,26
+Haplopteris ensiformis,species,accepted,,21
+Haplopteris flexuosa,species,accepted,,19
+Haplopteris hirta,species,accepted,,16
+Haplopteris malayensis,species,accepted,,18
+Haplopteris scolopendrina,species,accepted,,19
+Haplopteris sessilifrons,species,accepted,,17
+Vaginularia,genus,accepted,,4
+Vaginularia trichoidea,species,accepted,,18
+Adiantum hispidulum,species,not included,"Named in the Notes of the genus (p. 115) only; no description, not scored.",0
