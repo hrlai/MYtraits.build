@@ -82,12 +82,12 @@ male flower stamens,fusion,8,Diospyros blumutensis,single or joined in pairs,33
 female flower calyx lobes,count,7,Diospyros argentea,lobes 4,28
 female flower corolla,indumentum,7,Diospyros andamanica,densely hairy,24
 female flower corolla,presence,7,Diospyros areolata,corolla unknown,27
+female flower staminodes,description,7,Diospyros,staminodes reduced to a single whorl of sterile epipetalous lobes or absent,9
 fruits,texture,7,Ebenaceae,Fruit fleshy,7
 male flower calyx tube,indumentum,7,Diospyros apiculata,densely hairy,25
 male flower stamens,arrangement,7,Diospyros andamanica,inserted at receptacle,24
 seeds,presence,7,Diospyros areolata,Seeds unknown,27
 female flower calyx lobes,fusion,6,Diospyros apiculata,almost free to base,26
-female flower staminodes,description,6,Diospyros andamanica,staminodes absent,24
 fruit calyx,fusion,6,Diospyros apiculata,free or nearly free,26
 fruit stalk,indumentum,6,Diospyros andamanica,hairy,24
 fruits,count,6,Diospyros kurzii,Fruits 1--4 per infructescence. globose to ellipsoid,64
@@ -154,7 +154,6 @@ female flower calyx lobes,texture,1,Diospyros maingayi,leathery,70
 female flower corolla,count,1,Diospyros buxifolia,corolla 4--5-merous,37
 female flower corolla lobes,colour,1,Diospyros toposioides,yellow,103
 female flower corolla tube,size,1,Diospyros variegata,6--7 x 2--3 mm,109
-female flower staminodes,colour,1,Diospyros,staminodes reduced to a single whorl of sterile epipetalous lobes or absent,9
 female flowers,count,1,Diospyros dictyoneura,Female flowers with calyx divided into 5 valvate lobes,45
 female inflorescence bracts,glands,1,Diospyros adenophora,pitted glands present,22
 female inflorescences,size,1,Diospyros clavigera,10--25 mm long,40

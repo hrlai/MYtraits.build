@@ -84,7 +84,6 @@ leaf blade,venation,9,Eugenia,pinnately veined,100
 pseudostalk,size,9,Syzygium acuminatissimum,pseudostalk c. 3 mm long,165
 bark,colour,8,Syzygium,Bark smooth and usually with a green scrape,123
 inflorescences,size,8,Syzygium anthicum,congested terminal or axillary panicle to 1 cm long,167
-leaves,indumentum,8,Leptospermum recurvum,glossy and glabrous above,105
 ovary,count,8,Myrtaceae,each locule with 1–many anatropous or campylotropous ovules,87
 pedicels,size,8,Syzygium filiforme,pedicel c. 5--7 mm long,207
 peduncle,description,8,Uromyrtus,peduncles recurved,323
@@ -93,6 +92,7 @@ testa,description,8,Baeckea,testa thin or thick,94
 bark,texture,7,Leptospermum,Bark fibrous,102
 flower bud,colour,7,Syzygium adenophyllum,drying dark brown,165
 leaf blade,glands,7,Myrtaceae,mostly with pits above and gland dots or pimples beneath,87
+leaves,indumentum,7,Leptospermum recurvum,glossy and glabrous above,105
 pedicels,description,7,Leptospermum,pedicels usually distinct,102
 plant,persistence,7,Leptospermum javanicum,caducous,103
 stilt roots,description,7,Syzygium,stilt roots frequently present,123

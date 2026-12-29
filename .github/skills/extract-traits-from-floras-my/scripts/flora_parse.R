@@ -89,7 +89,9 @@ flora_norm <- function(x) {
     str_replace_all("\u2013 ", "\u2013") |>
     # a hyphen or figure dash (U+2012) between digits is a range ("4-5
     # flowers", "Lamina 9\u201228 cm long", FPM fern volumes)
-    str_replace_all("(?<=\\d)\\s?\u2012\\s?(?=\\d)", "\u2013") |>
+    # also before a bracketed extreme ("26\u201339(\u201253) pairs", Asplenium
+    # normale, Beentje_2020)
+    str_replace_all("(?<=[\\d(])\\s?\u2012\\s?(?=\\d)", "\u2013") |>
     str_replace_all("(?<=\\d)-(?=\\d)", "\u2013") |>
     # "7\u201317 x 2\u20138 cm" (Bruguiera cylindrica, Madani_1995 p. 324)
     str_replace_all(
@@ -105,7 +107,8 @@ flora_norm <- function(x) {
     ) |>
     str_replace_all(
       "\\) by \\(|(?<=\\d) by (?=[\\d(])",
-      \(m) if (str_detect(m, "^\\)")) ") \u00d7 (" else " \u00d7 "
+      # several in one clause: "30 by 8 mm ... 35 by 8 mm" (Yao_2015 p. 16)
+      \(m) if_else(str_detect(m, "^\\)"), ") \u00d7 (", " \u00d7 ")
     ) |>
     str_squish()
 }
@@ -255,7 +258,8 @@ flora_sub_re <- paste0(
   "(?:\\s?\\(\u2013(",
   .flora_num,
   ")\\))?", # 5 extreme max
-  "\\s?(kg/m3|mm|cm|m)?\\b" # 6 unit
+  # a closing bracket may end the text: "12\u201325(\u201332)" (Beentje_2020 p. 206)
+  "\\s?(kg/m3|mm|cm|m)?(?:\\b|(?<=\\)))" # 6 unit
 )
 
 flora_parse_range <- function(s) {
@@ -1117,7 +1121,7 @@ flora_match_organ <- function(x, tab) {
 
 flora_hair_re <- paste0(
   "pubescen|tomentose|tomentum|tomentellous|hairy|hairs|hirsut|pilose|",
-  "villous|sericeous|velutinous|woolly|puberul|setose|strigose|\\blanate|",
+  "villous|villose|sericeous|velutinous|woolly|puberul|setose|strigose|\\blanate|",
   "indumentum|scurfy|felty|velvety"
 )
 flora_age_re <- paste0(

@@ -636,4 +636,26 @@ stopifnot(
   om("20 cm", "Tree to 20 m tall, 20 cm diameter")$value_type == "maximum"
 )
 
+# wave 6 round 3 (#350 to #353)
+stopifnot(
+  # a figure dash before a bracketed extreme (Asplenium normale, Beentje_2020)
+  flora_norm("26\u201339(\u201253) pairs") == "26\u201339(\u201353) pairs",
+  # two sizes with "by" in one clause (Yao_2015 p. 16)
+  flora_norm("30 by 8 mm or 35 by 8 mm") == "30 \u00d7 8 mm or 35 \u00d7 8 mm",
+  flora_norm("(2\u2013)3 by (1\u2013)2 cm") ==
+    "(2\u2013)3 \u00d7 (1\u2013)2 cm",
+  # the closing extreme ends the text (Beentje_2020 p. 206)
+  flora_parse_range("12\u201325(\u201332)")$xmax == 32,
+  flora_parse_range("12\u201325(\u201332) pairs")$xmax == 32,
+  lev("plant_growth_form", "shrubs or undershrubs") == "shrub subshrub",
+  lev("leaf_shape", "leaflets crescent-shaped or diamond-shaped") ==
+    "falcate rhomboidal",
+  lev("leaf_shape", "thread-like") == "filiform",
+  lev("leaf_lobation", "not lobed") == "unlobed",
+  lev("leaf_base_shape", "auricled") == "auriculate",
+  lev("fruit_type", "capsulate") == "capsule",
+  lev("inflorescence_type", "axillary umbelliform cymes") == "axillary cyme",
+  lev("inflorescence_type", "terminal, umbelliform") == "terminal umbel"
+)
+
 cat("ok\n")

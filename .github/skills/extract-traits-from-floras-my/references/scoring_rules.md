@@ -233,6 +233,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   7--11") -> `flower_fertile_stamens_count`, one stamen per anther; anther
   locule counts stay unmapped. Perianth lobes of a gamophyllous, one-whorled
   perianth ("lobes 3 or 4", "perianth 3-lobed") -> `flower_perianth_merism`.
+  Provisional (Yao_2015 question 1): in a pipevine flower the whole perianth ->
+  `flower_length` and `flower_diameter`, the lobes of *Thottea* -> sepal sizes
+  with `entity_measured = perianth lobe`, the tube of *Aristolochia* ->
+  `flower_tube_length`; the swollen chamber (utricle), its stalk and the limb
+  lobes stay unmapped.
   Provisional (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or
   female flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
   `entity_measured = male flower` or `female flower`; a corolla length "in bud"

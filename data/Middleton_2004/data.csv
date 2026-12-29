@@ -131,7 +131,8 @@ Rauvolfia,genus,species,,,,,,leaf_margin,x,margin entire,entire,entire,mode,,"De
 Rauvolfia,genus,species,,sometimes,,,,leaf_phyllotaxis,x,sometimes opposite on the lower nodes,opposite,opposite,mode,,"Description, p.46",52,46,,Middleton_2004,opposite,inferred_from_genus
 Rauvolfia,genus,species,,usually,,,,leaf_phyllotaxis,x,leaves in whorls of 3--7,in_whorls,whorled,mode,,"Description, p.46",52,46,,Middleton_2004,in_whorls,inferred_from_genus
 Rauvolfia,genus,species,,very rarely,,,,leaf_phyllotaxis,x,very rarely all opposite,opposite,opposite,mode,,"Description, p.46",52,46,,Middleton_2004,opposite,inferred_from_genus
-Rauvolfia,genus,species,,,,,,plant_growth_form,x,shrubs | trees or sometimes rhizomatous undershrubs,shrubs trees,shrub tree,mode,,"Description, p.46",52,46,,Middleton_2004,shrubs trees,inferred_from_genus
+Rauvolfia,genus,species,,sometimes,,,,plant_growth_form,x,trees or sometimes rhizomatous undershrubs,undershrubs,subshrub,mode,,"Description, p.46",52,46,,Middleton_2004,undershrubs,inferred_from_genus
+Rauvolfia,genus,species,,usually,,,,plant_growth_form,x,shrubs | trees or sometimes rhizomatous undershrubs,shrubs trees,shrub tree,mode,,"Description, p.46",52,46,,Middleton_2004,shrubs trees,inferred_from_genus
 Rauvolfia,genus,species,,,,,,flower_filament_fusion_categorical,x,stamens free from each other or from the pistil,free from each other,free,mode,,"Description, p.47",53,47,,Middleton_2004,free from each other,inferred_from_genus
 Rauvolfia,genus,species,,,,,,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Description, p.47",53,47,,Middleton_2004,superior,inferred_from_genus
 Rauvolfia,genus,species,,,,,,flower_sepal_fusion,x,sepals connate only at base,connate,connate,mode,,"Description, p.47",53,47,Joined at the base only; Middleton_2004 question 5.,Middleton_2004,connate,inferred_from_genus
@@ -153,7 +154,8 @@ Tabernaemontana,genus,species,,,,,,leaf_shape,x,elliptic to obovate,elliptic obo
 Tabernaemontana,genus,species,,,,,,plant_growth_form,x,shrubs or small trees,shrubs trees,shrub tree,mode,,"Description, p.50",56,50,,Middleton_2004,shrubs trees,inferred_from_genus
 Tabernaemontana,genus,species,,,,,,flower_structural_carpels_count,x,ovary of two separate carpels united into a common style,2,2,mean,{count},"Description, p.50",56,50,,Middleton_2004,2,inferred_from_genus
 Tabernaemontana,genus,species,,,,,,dispersal_appendage,x,seeds covered in a fleshy aril,aril,aril,mode,,"Description, p.51",57,51,,Middleton_2004,aril,inferred_from_genus
-Tabernaemontana,genus,species,,,,,follicle,fruit_shape,x,obliquely ellipsoid to somewhat elongated,ellipsoid,ellipsoid,mode,,"Description, p.51",57,51,,Middleton_2004,ellipsoid,inferred_from_genus
+Tabernaemontana,genus,species,,sometimes,,,follicle,fruit_shape,x,sometimes torulose,torulose,constricted,mode,,"Description, p.51",57,51,,Middleton_2004,torulose,inferred_from_genus
+Tabernaemontana,genus,species,,usually,,,follicle,fruit_shape,x,obliquely ellipsoid to somewhat elongated,ellipsoid,ellipsoid,mode,,"Description, p.51",57,51,,Middleton_2004,ellipsoid,inferred_from_genus
 Tabernaemontana,genus,species,,,,,follicle,fruit_surface_texture,x,ridged or smooth,ridged smooth,ribbed smooth,mode,,"Description, p.51",57,51,,Middleton_2004,ridged smooth,inferred_from_genus
 Tabernaemontana,genus,species,,,,,,fruit_type,x,fruits of paired follicles,follicles,follicle,mode,,"Description, p.51",57,51,,Middleton_2004,follicles,inferred_from_genus
 Thevetia,genus,species,,,,,,plant_growth_form,x,Small trees or shrubs,tree shrub,tree shrub,mode,,"Key to genera (annotation), p.3",9,3,"Genus described only in the key to genera; habit scored at genus rank, not copied down (standing rule, user 2026--11--04).",Middleton_2004,tree shrub,inferred_from_genus

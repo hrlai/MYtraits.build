@@ -593,4 +593,10 @@ stopifnot(
   ),
   identical(names(vo), names(vr))
 )
+
+# "to and" offers no choice (Aristolochia, Yao_2015 p. 7)
+stopifnot(
+  !.flora_names_alt("adnate to and merged with style column", "adnate"),
+  .flora_names_alt("adnate to free", "adnate")
+)
 cat("ok\n")

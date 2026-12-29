@@ -703,7 +703,10 @@ skill").
   short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the
   others a `rhizome_form`), which copied an erect rhizome to creeping species
   before the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
-  higher-rank rows. A commonness word earlier in the piece also qualifies the
+  higher-rank rows. Two words for one level ("climbers or scramblers",
+  *Anodendron*, Middleton_2011 p. 120) are one value, but the function
+  rejects them: drop the second word from the text while copying (see
+  `Middleton_2011`). A commonness word earlier in the piece also qualifies the
   unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
   universal); set the row's `piece_qualified` column to TRUE and
   `flora_copy_down()` bars it. A qualified row that adds no level is not an
@@ -725,7 +728,8 @@ skill").
 - Do not copy a value for an organ to a species whose description says the
   organ is unknown or not seen in the region ("Male inflorescence unknown"):
   filter the copied rows by `entity_measured` (Beentje_2023 question 12).
-  "Flowers unknown" (Kiew_2002 p. 137) and "Fruits and Seeds unknown" block
+  "Flowers unknown" (Kiew_2002 p. 137), "Fruits and Seeds unknown" and fruits
+  or seeds "not seen" (*Aganosma wallichii*, Middleton_2011 p. 115) block
   the copy-down for those organs the same way (Kiew_2010:
   family "1-seeded achenes" kept at family rank only).
 - An exception that names a species stops the copy to that species: "axillary
