@@ -1,0 +1,723 @@
+source:
+  dataset:
+    key: Beentje_2020
+    bibtype: InBook
+    year: 2020
+    author: H. J. Beentje
+    title: Aspleniaceae
+    booktitle:
+      'Flora of Peninsular Malaysia, Series I: Ferns and Lycophytes, Volume 3'
+    editor: B. S. Parris and R. Kiew and R. C. K. Chung and Y. H. Cheah
+    series: Malayan Forest Records No. 48
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 171--209
+    isbn: 978-967-2149-64-4
+    doi: 10.26525/FPM13007
+contributors:
+  data_collectors:
+    - last_name: Beentje
+      given_name: H. J.
+      ORCID: .na
+      affiliation: Royal Botanic Gardens, Kew, Richmond, Surrey, U.K.
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2020'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description:
+    Aspleniaceae (Asplenium, 24 species, 2 varieties and 1 subspecies of ferns)
+    of Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF text
+    layer (pdf pages 7--45, printed 171--209) read with flora_read_pdf_lines()
+    and segmented by raw/segment_source.R. No page was image-checked:
+    flora_layer_flags() flagged only the front matter, figure pages, the plates
+    (pdf 47--57, photographs with captions) and blank pages; there are no bad
+    glyphs in the treatment. Descriptions were split into ";" clauses and ","
+    pieces outside parentheses. Pieces are scored by hand in
+    raw/build_trait_data.R, which matches them to the text; every other piece
+    is kept verbatim as an unmapped row. Statements of the Ecology paragraphs
+    are scored in the same script. Fern mappings follow the "Ferns" rules
+    (stipe to petiole, lamina to leaf, pinnae, pinnules and segments to leaflet
+    traits). The author measured fertile fronds only, and pinna sizes refer to
+    the larger pinnae (note above the key, p. 172). Simple (or entire) and
+    pinnate fronds of A. salignum and A. macrophyllum are kept apart by
+    entity_measured and never merged. Ranges are minimum and maximum; "to a" is
+    a maximum; numbers in parentheses are extreme_range rows; "80+ cm" (A.
+    vittaeforme) keeps the 80 as a maximum. Population region is Peninsular
+    Malaysia for the taxa's own rows.
+  original_file:
+    Aspleniaceae.pdf (Beentje 2020, Flora of Peninsular Malaysia Series I
+    vol. 3, pp. 171--209)
+  notes: |
+    Mapped and unmapped rows share raw/trait_data.csv; raw/unmapped_terms.csv
+    summarises the unmapped rows. Unmapped characters with no trait in
+    config/traits.yml: rhizome length and thickness, rhizome scales, spacing
+    and posture of fronds, stipe colour and scales, rachis, dimidiate pinnae,
+    pinna stalks, vein forking and spacing, sori, indusia and spores (fern
+    rule), herbaceous texture, and litter collecting. The family values also
+    stand for the genus, whose description is "as for the family" (p. 172).
+    The family habit ("epiphytic, lithophytic or terrestrial") and other
+    alternatives are not copied to the species. Values stated for other
+    regions ("to 50 cm in Java", "elsewhere also on rocks") are not scored.
+    "Not proliferous" is unmapped. The two forms of A. tenerum described only
+    in a "key" in its Notes (p. 202) are not scored. Asplenium excisum (p. 190)
+    and the Excluded Taxa (p. 209) are not scored. Types, types of synonyms and
+    figure specimens are in raw/Beentje_2020_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: clonal_spread_mechanism
+    unit_in: .na
+    trait_name: clonal_spread_mechanism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Plantlets or proliferous buds on the frond scored as viviparous, a bulbil as aboveground_clonal (Beentje_2020 question 5).'
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Apex of the lamina, or of the pinnae, pinnules or segments named by entity_measured. Attenuate, caudate and truncate have no level and are left out.'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Tufted fronds are fasciculate; stipes or fronds in two rows are distichous (scoring rules, Ferns).'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Base of the lamina or of the pinnae or pinnules named by entity_measured; basiscopic and acroscopic sides of a pinna base are kept apart (Beentje_2020 question 6).'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Simple, or compound when the lamina is 1- to 3-pinnate.'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Texture of the lamina or pinnae. Leathery is coriaceous, papyraceous is chartaceous; herbaceous has no level.'
+  - var_in: leaf_count
+    unit_in: unit
+    trait_name: leaf_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Fronds per plant or per tuft (Beentje_2020 question 4).'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Glabrous lamina, pinnae or pinnules. Scales are not hairs (Hovenkamp_2013 question 6); glabrescent is not scored.'
+  - var_in: leaf_heterophylly
+    unit_in: .na
+    trait_name: leaf_heterophylly
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Monomorphic fronds of the family scored as isophyllous and copied to the species (Beentje_2020 question 8).'
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Marginal vein that joins the lateral veins (Beentje_2020 question 7).'
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Printed division of the lamina; 3-pinnatisect and 4-pinnatisect have no level (Beentje_2020 question 3).'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina length without the stipe. Measured on fertile fronds only (p. 172).'
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lobing of the pinnae or pinnules: deep when the lobes reach more than halfway to the costa.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Margin of the lamina, pinnae, pinnules or lobes named by entity_measured. Subentire, sinuous and sinuate are not scored.'
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Undulate margin of the lamina.'
+  - var_in: leaf_pendulousness
+    unit_in: .na
+    trait_name: leaf_pendulousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Pendulous fronds.'
+  - var_in: leaf_secondary_vein_angle
+    unit_in: unit
+    trait_name: leaf_secondary_vein_angle
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Printed angle between the veins and the midrib or costa.'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outline of the lamina, pinnae, pinnules, lobes or segments named by entity_measured. Deltoid is deltate, subtriangular is triangular.'
+  - var_in: leaf_surface_colour
+    unit_in: .na
+    trait_name: leaf_surface_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of the living lamina, by surface where the text gives it. Colours of dry fronds are not scored.'
+  - var_in: leaf_surface_reflectivity
+    unit_in: .na
+    trait_name: leaf_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Shiny, glossy or matt lamina, by surface where the text gives it.'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Lamina width. Measured on fertile fronds only (p. 172).'
+  - var_in: leaflet_count
+    unit_in: unit
+    trait_name: leaflet_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Pairs of pinnae or pinnules, or leaflets on each side of a pinnule, as named by entity_measured.'
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of pinnae, pinnules or segments, as named by entity_measured. Pinna sizes refer to the larger pinnae (p. 172).'
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Width of pinnae, pinnules, lobes or segments, as named by entity_measured. Pinna sizes refer to the larger pinnae (p. 172).'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe length (scoring rules, Ferns).'
+  - var_in: petiole_shape
+    unit_in: .na
+    trait_name: petiole_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Winged stipe, or stipe that merges with a decurrent lamina base, is decurrent; wingless is not decurrent.'
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipe thickness at the base.'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family of ferns; copied to the species.'
+  - var_in: plant_growth_substrate
+    unit_in: .na
+    trait_name: plant_growth_substrate
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'From the first words of the description and from the Ecology paragraph, one row per commonness word.'
+  - var_in: plant_height_epiphyte
+    unit_in: unit
+    trait_name: plant_height_epiphyte
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Height above ground on the host tree, from the Ecology paragraph.'
+  - var_in: rhizome_form
+    unit_in: .na
+    trait_name: rhizome_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Long-creeping, short-creeping, slender, stout or thick rhizome.'
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Direction of the rhizome; ascending and suberect are decumbent.'
+  - var_in: vegetative_reproduction_ability
+    unit_in: .na
+    trait_name: vegetative_reproduction_ability
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fronds that bear plantlets or proliferous buds (Beentje_2020 question 5).'
+substitutions:
+  - trait_name: clonal_spread_mechanism
+    find: bulbil
+    replace: aboveground_clonal
+  - trait_name: clonal_spread_mechanism
+    find: proliferous
+    replace: viviparous
+  - trait_name: leaf_apex_shape
+    find: round acute
+    replace: rounded acute
+  - trait_name: leaf_apex_shape
+    find: round obtuse
+    replace: rounded obtuse
+  - trait_name: leaf_arrangement
+    find: in_two_rows
+    replace: distichous
+  - trait_name: leaf_arrangement
+    find: in_two_rows tufted
+    replace: distichous fasciculate
+  - trait_name: leaf_arrangement
+    find: spirally_arranged in_two_rows
+    replace: spiral distichous
+  - trait_name: leaf_arrangement
+    find: tufted
+    replace: fasciculate
+  - trait_name: leaf_base_shape
+    find: auricled
+    replace: auriculate
+  - trait_name: leaf_base_shape
+    find: auricled subtruncate
+    replace: auriculate truncate
+  - trait_name: leaf_base_shape
+    find: cuneate round auricled
+    replace: cuneate rounded auriculate
+  - trait_name: leaf_base_shape
+    find: cuneate truncate auricled
+    replace: cuneate truncate auriculate
+  - trait_name: leaf_base_shape
+    find: rounded auricled
+    replace: rounded auriculate
+  - trait_name: leaf_base_shape
+    find: truncate auricled
+    replace: truncate auriculate
+  - trait_name: leaf_base_shape
+    find: unequal
+    replace: oblique
+  - trait_name: leaf_base_shape
+    find: unequally_cuneate
+    replace: oblique cuneate
+  - trait_name: leaf_compoundness
+    find: 1-pinnate
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: 2-pinnate 3-pinnatisect
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: 3-pinnate 4-pinnatisect
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: entire
+    replace: simple
+  - trait_name: leaf_compoundness
+    find: entire 1-pinnate
+    replace: simple compound
+  - trait_name: leaf_compoundness
+    find: pinnae
+    replace: compound
+  - trait_name: leaf_compoundness
+    find: simple pinnate
+    replace: simple compound
+  - trait_name: leaf_compoundness
+    find: simple pinnately_dissected
+    replace: simple compound
+  - trait_name: leaf_constitution
+    find: chartaceous leathery
+    replace: chartaceous coriaceous
+  - trait_name: leaf_constitution
+    find: chartaceous papyraceous
+    replace: chartaceous
+  - trait_name: leaf_constitution
+    find: chartaceous sub-coriaceous
+    replace: chartaceous coriaceous
+  - trait_name: leaf_constitution
+    find: leathery
+    replace: coriaceous
+  - trait_name: leaf_constitution
+    find: papyraceous
+    replace: chartaceous
+  - trait_name: leaf_constitution
+    find: papyraceous chartaceous
+    replace: chartaceous
+  - trait_name: leaf_heterophylly
+    find: monomorphic
+    replace: isophyllous
+  - trait_name: leaf_intramarginal_vein
+    find: marginal_vein
+    replace: intramarginal_vein_present
+  - trait_name: leaf_lamina_division
+    find: 1-pinnate
+    replace: pinnately_compound
+  - trait_name: leaf_lamina_division
+    find: 2-pinnate 3-pinnatisect
+    replace: bipinnate
+  - trait_name: leaf_lamina_division
+    find: 3-pinnate 4-pinnatisect
+    replace: tripinnate
+  - trait_name: leaf_lamina_division
+    find: pinnate
+    replace: pinnately_compound
+  - trait_name: leaf_lobation
+    find: lobed_for_a_third_to_three_quarters
+    replace: lobed_shallow lobed_deep
+  - trait_name: leaf_lobation
+    find: lobed_nearly_to_costa
+    replace: lobed_deep
+  - trait_name: leaf_lobation
+    find: lobed_to_1/4--1/3 deeply_lobed
+    replace: lobed_shallow lobed_deep
+  - trait_name: leaf_margin
+    find: crenate
+    replace: toothed_crenate
+  - trait_name: leaf_margin
+    find: dentate
+    replace: toothed_dentate
+  - trait_name: leaf_margin
+    find: entire dentate serrate
+    replace: entire toothed_dentate toothed_serrate
+  - trait_name: leaf_margin
+    find: entire serrate
+    replace: entire toothed_serrate
+  - trait_name: leaf_margin
+    find: serrate
+    replace: toothed_serrate
+  - trait_name: leaf_margin
+    find: serrate dentate
+    replace: toothed_serrate toothed_dentate
+  - trait_name: leaf_shape
+    find: elliptic
+    replace: elliptical
+  - trait_name: leaf_shape
+    find: linear narrowly_elliptic
+    replace: linear narrowly_elliptical
+  - trait_name: leaf_shape
+    find: narrowly_elliptic
+    replace: narrowly_elliptical
+  - trait_name: leaf_shape
+    find: oblong narrowly_oblong subdeltoid
+    replace: oblong narrowly_oblong deltate
+  - trait_name: leaf_shape
+    find: oblong subtriangular
+    replace: oblong triangular
+  - trait_name: leaf_shape
+    find: rhombic falcate
+    replace: rhomboidal falcate
+  - trait_name: leaf_surface_colour
+    find: bright_green
+    replace: green
+  - trait_name: leaf_surface_colour
+    find: bright_green dark_green
+    replace: green dark_green
+  - trait_name: leaf_surface_colour
+    find: light_green dark_green
+    replace: pale_green dark_green
+  - trait_name: leaf_surface_colour
+    find: medium_green dark_green
+    replace: green dark_green
+  - trait_name: leaf_surface_colour
+    find: mid_green dark_green
+    replace: green dark_green
+  - trait_name: leaf_surface_colour
+    find: mid_green dark_green yellowish_green
+    replace: green dark_green green_yellow
+  - trait_name: leaf_surface_colour
+    find: very_pale_green
+    replace: pale_green
+  - trait_name: leaf_surface_colour
+    find: yellowish_green dark_green
+    replace: green_yellow dark_green
+  - trait_name: leaf_surface_colour
+    find: yellowish_green green
+    replace: green_yellow green
+  - trait_name: leaf_surface_reflectivity
+    find: matt
+    replace: dull
+  - trait_name: petiole_shape
+    find: winged
+    replace: decurrent
+  - trait_name: petiole_shape
+    find: wingless
+    replace: not_decurrent
+  - trait_name: plant_growth_form
+    find: ferns
+    replace: fern
+  - trait_name: plant_growth_substrate
+    find: epiphyte lithophyte on_rocks
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte on_rocks
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte on_tree_trunks
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: epiphyte terrestrial lithophyte on_rocks
+    replace: epiphyte terrestrial lithophyte
+  - trait_name: plant_growth_substrate
+    find: epiphytic lithophytic terrestrial
+    replace: epiphyte lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: lithophyte epiphyte on_rocks
+    replace: lithophyte epiphyte
+  - trait_name: plant_growth_substrate
+    find: lithophyte on_boulders on_limestone_cliffs
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: lithophyte on_rock_surface
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: lithophyte on_rocks
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: lithophyte terrestrial epiphyte on_rocks
+    replace: lithophyte terrestrial epiphyte
+  - trait_name: plant_growth_substrate
+    find: on_boulders
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_ground
+    replace: terrestrial
+  - trait_name: plant_growth_substrate
+    find: on_rock
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_rocks
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_rocks terrestrial
+    replace: lithophyte terrestrial
+  - trait_name: plant_growth_substrate
+    find: on_tree_trunks on_rocks
+    replace: epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: on_trees
+    replace: epiphyte
+  - trait_name: plant_growth_substrate
+    find: on_walls on_rock_faces
+    replace: lithophyte
+  - trait_name: plant_growth_substrate
+    find: terrestrial epiphyte lithophyte on_rocks
+    replace: terrestrial epiphyte lithophyte
+  - trait_name: plant_growth_substrate
+    find: terrestrial in_soil
+    replace: terrestrial
+  - trait_name: plant_growth_substrate
+    find: terrestrial lithophyte epiphyte on_rock_faces
+    replace: terrestrial lithophyte epiphyte
+  - trait_name: plant_growth_substrate
+    find: terrestrial on_rocks
+    replace: terrestrial lithophyte
+  - trait_name: rhizome_form
+    find: long-creeping
+    replace: long_creeping
+  - trait_name: rhizome_form
+    find: short-creeping
+    replace: short_creeping
+  - trait_name: rhizome_form
+    find: short-creeping long-creeping
+    replace: short_creeping long_creeping
+  - trait_name: rhizome_form
+    find: short-creeping slender
+    replace: short_creeping slender
+  - trait_name: rhizome_form
+    find: stout short-creeping
+    replace: stout short_creeping
+  - trait_name: rhizome_form
+    find: thick
+    replace: stout
+  - trait_name: stem_growth_habit
+    find: ascending
+    replace: decumbent
+  - trait_name: stem_growth_habit
+    find: creeping suberect
+    replace: creeping decumbent
+  - trait_name: stem_growth_habit
+    find: erect ascending
+    replace: erect decumbent
+  - trait_name: stem_growth_habit
+    find: suberect
+    replace: decumbent
+  - trait_name: stem_growth_habit
+    find: suberect creeping
+    replace: decumbent creeping
+  - trait_name: vegetative_reproduction_ability
+    find: proliferous
+    replace: vegetative
+taxonomic_updates:
+  - find: Asplenium nidus var. nidus
+    replace: Asplenium nidus
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
+  - find: Asplenium unilaterale
+    replace: Hymenasplenium unilaterale
+    reason: 'Manual alignment: the treatment gives Asplenium unilaterale Lam., which WCVP
+      (version 16) places under Hymenasplenium unilaterale; automatic matching took the
+      unplaced homonym of Colla (MYtraits curation, 2026-12-29)'
+    taxonomic_resolution: species
+exclude_observations: .na
+questions:
+  question1:
+    'Rank of the description of A. phyllitidis (p. 194): only subsp. malesicum
+    occurs in Peninsular Malaysia, but the species has its own full description
+    and the subspecies a short one (rhizome scales, sori). The description is
+    scored for the species and inherited by the subspecies. The guide of the
+    flora would give it to the subspecies only. Confirm.'
+  question2:
+    'Varieties of A. nidus (pp. 183--184): the species description covers both
+    varieties. Var. musifolium has its own frond width ("25--30(--40) cm") and
+    apex ("broadly rounded"); its base ("abruptly narrowed") has no level. The
+    key separates var. nidus by the same three characters. So var. nidus does
+    not inherit leaf width, apex and base shape from the species, var.
+    musifolium does not inherit the base, and both inherit all other values.
+    Confirm.'
+  question3:
+    'Division terms with no level in leaf_lamina_division: "2-pinnate to
+    3-pinnatisect" (A. affine, A. nitidum, A. thunbergii) is scored bipinnate,
+    and "3-pinnate to 4-pinnatisect" (A. robustum) tripinnate, as in
+    NorEzzawanis_2010 question 1. "Sub-3-pinnate at base" is not scored.
+    Confirm, or add levels centrally.'
+  question4:
+    'Number of fronds (13 species): "7--12 per plant" and "tufted in groups of
+    8--20", "up to 20 in a close group" or "in a tuft of 6--15" are all scored
+    as leaf_count, one tuft taken as one plant. "More than 20" (A. nidus) is a
+    minimum of 20. Confirm, or keep only the counts printed "per plant".'
+  question5:
+    'Plantlets on the frond: "proliferous near apex" or "with a bud on the
+    midrib" (9 species and the family) is scored
+    vegetative_reproduction_ability = vegetative and clonal_spread_mechanism =
+    viviparous. The "proliferous bulbil" of A. longissimum (p. 178) is scored
+    aboveground_clonal, whose definition names bulbils. "Not proliferous" (A. obscurum, A. oxyphyllum, A. truncatum, A.
+    unilaterale) is unmapped, because these ferns still have creeping rhizomes.
+    Confirm both.'
+  question6:
+    'Pinnae with two unequal sides: the base or margin of the side towards the
+    frond base (basiscopic) and of the side towards the frond apex (acroscopic)
+    are scored apart, named in entity_measured ("pinnae acroscopic side").
+    "Unequal" bases are scored oblique, and "dimidiate" is unmapped. Confirm,
+    or merge the two sides into one value.'
+  question7:
+    'Marginal vein: the veins of A. nidus and A. phyllitidis are "united just
+    before margin with a marginal vein" (pp. 183, 194), scored
+    leaf_intramarginal_vein = intramarginal_vein_present, also for their
+    varieties and subspecies. Confirm for ferns.'
+  question8:
+    'Monomorphic fronds: the family description (p. 171) says "monomorphic",
+    scored leaf_heterophylly = isophyllous and copied to the species. It is not
+    copied to A. salignum, whose simple and pinnate fronds "often co-exist on a
+    single rhizome" (p. 197); that sentence is unmapped. Confirm, or score A.
+    salignum anisophyllous.'
+  question9:
+    'Unclear numbers: pinnae of A. unilaterale "(5--7--)12--25(--32) pairs"
+    (p. 206) is read as (5--)12--25(--32). A. batuense is a low epiphyte "up to
+    1 m high?" (p. 177); the height is printed with a question mark and is not
+    scored. Confirm both.'
+  question10:
+    'Limestone: A. merapohense is known only from two limestone hills (p. 181)
+    and A. oxyphyllum grows "on limestone rocks" (p. 191). Neither is printed as
+    restricted to limestone, so plant_tolerance_calcicole is not scored and the
+    text is kept unmapped. Confirm, or score both calcicole.'

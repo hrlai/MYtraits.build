@@ -1,0 +1,89 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,31,Aspleniaceae,Family with a single genus.,171
+rhizome scales,size,24,Asplenium affine,3--4 x 0.6 mm,174
+sori,size,24,Asplenium affine,2--5 mm long,175
+stipe,colour,24,Asplenium affine,dark green on upper surface to dark brown on lower surface,175
+sori,venation,22,Aspleniaceae,Sori borne on the costal side of a vein,171
+stipe,indumentum,22,Aspleniaceae,with scales as on the rhizome (especially near base) or glabrous,171
+veins,venation,22,Aspleniaceae,veins free or (in A. nidus and A. phyllitidis) anastomosing marginally,171
+rhizome scales,colour,21,Aspleniaceae,these usually dark-coloured,171
+fronds,arrangement,20,Aspleniaceae,Fronds tufted or widely spaced,171
+indusia,size,19,Asplenium affine,0.7 mm wide,175
+indusia,texture,19,Asplenium affine,stiff and persistent,175
+rhizome,size,19,Asplenium affine,to 5 cm long and 4--9 mm diameter,174
+indusia,colour,17,Asplenium affine,indusia pale green drying pale brown,175
+pinnae,arrangement,17,Aspleniaceae,the basal pinnae reducing or the same size as the median ones,171
+rhizome scales,shape,15,Asplenium affine,scales linear,174
+midrib,surface,13,Asplenium batuense,distinctly raised below with wings,176
+rhizome scales,indumentum,13,Aspleniaceae,with clathrate narrowly triangular rhizome scales,171
+sori,colour,13,Asplenium nidus,brown,183
+rhizome,indumentum,11,Asplenium affine,densely covered with scales at apex,174
+rachis,colour,10,Asplenium affine,rachis dark green on upper surface to dark brown on lower surface,175
+rachis,indumentum,10,Asplenium borneense,scaly with dark brown scales,177
+indusia,arrangement,9,Asplenium batuense,reflexed at maturity,176
+lamina,shape,9,Asplenium batuense,broadest at middle or above,176
+pinnae,shape,9,Aspleniaceae,sometimes dimidiate,171
+indusia,division,8,Asplenium nidus,entire,183
+rachis,surface,8,Aspleniaceae,rachis often sulcate adaxially,171
+pinnae,description,7,Aspleniaceae,pinnae variously shaped,171
+sori,count,7,Asplenium borneense,1--5 per pinna,177
+sori,description,7,Asplenium affine,Sori many,175
+sori,shape,7,Aspleniaceae,elliptic to linear,171
+lamina,colour,6,Asplenium batuense,paler beneath,176
+rhizome scales,division,6,Asplenium affine,entire,174
+fronds,size,5,Asplenium batuense,to 1 cm apart,176
+indusia,shape,5,Aspleniaceae,with a (cup-shaped to) linear indusium (or indusium obsolete) opening on one side,171
+pinnae,colour,5,Asplenium borneense,lighter on lower surface,177
+rhizome scales,texture,5,Asplenium batuense,clathrate,176
+indusia,description,4,Asplenium robustum,folded back at maturity (but not rolled),195
+lamina,indumentum,4,Asplenium batuense,glabrous on upper surface,176
+midrib,indumentum,4,Asplenium nitidum,glabrous,186
+pinnae,division,4,Aspleniaceae,the apical pinnae reducing and confluent into a lobed apical pinna or sometimes with ?indefinite growth (as in A. borneense),171
+pinnae,size,4,Asplenium macrophyllum,with stalks 3--10 mm long,179
+rhizome,description,4,Asplenium batuense,sometimes very shortly so,176
+rhizome scales,description,4,Asplenium nitidum,scales narrow,185
+stipe,surface,4,Asplenium merapohense,grooved above,181
+veins,surface,4,Asplenium affine,veins distinct on both surfaces,175
+indusia,persistence,3,Asplenium longissimum,persistent,178
+lamina,description,3,Asplenium obscurum,not proliferous,188
+rhizome,colour,3,Asplenium phyllitidis,pale reddish brown,194
+veins,size,3,Asplenium batuense,spaced 1.5--3 mm,176
+lobes,description,2,Asplenium perakense,oblique,193
+midrib,colour,2,Asplenium batuense,midrib dark near base on lower surface,176
+midrib,description,2,Asplenium salignum,hardly so above,197
+midrib,venation,2,Asplenium borneense,costa not very clear,177
+pinnae,indumentum,2,Asplenium tenerum,glabrescent,201
+pinnules,arrangement,2,Asplenium affine,shortly stalked or subsessile,175
+stipe,description,2,Aspleniaceae,stipes not articulated to the rhizome,171
+terminal pinna,description,2,Asplenium macrophyllum,terminal pinna larger than lateral pinnae,179
+veins,description,2,Asplenium nitidum,visible on both surfaces,186
+veins,division,2,Asplenium merapohense,the free unbranched veins terminating slightly below the lobe/tooth,181
+veins,indumentum,2,Asplenium nidus,veins and costa scaly when young,183
+apical pinna,description,1,Asplenium oxyphyllum,apical pinna similar to lateral pinnae,190
+apical pinna,division,1,Asplenium oxyphyllum,sometimes with 2 basal lobes,191
+fronds,description,1,Asplenium nidus var. musifolium,abruptly narrowed at base,184
+fronds,texture,1,Aspleniaceae,thin to leathery,171
+gametophyte,colour,1,Aspleniaceae,Gametophytes green,171
+gametophyte,description,1,Aspleniaceae,above ground,171
+lamina,division,1,Asplenium tenerum,frond apex narrow and lobed,201
+lamina,surface,1,Asplenium nidus,almost flat beneath,183
+lobes,shape,1,Asplenium affine,acute,175
+lobes,venation,1,Asplenium thunbergii,basal acroscopic ones once or twice forked,203
+pinnae,surface,1,Asplenium thunbergii,shortly stalked with narrowly winged stalks,203
+pinnae,texture,1,Asplenium unilaterale,herbaceous,206
+pinnae,venation,1,Asplenium unilaterale,basiscopic base absent (= costa),206
+pinnules,division,1,Asplenium robustum,the basal ones lobed once or twice or pinnatisect,195
+pinnules,shape,1,Asplenium robustum,leaflets trapezoid,195
+plant,description,1,Asplenium nidus,forming large clumps,183
+rhizome scales,arrangement,1,Asplenium salignum,scales appressed,196
+sori,arrangement,1,Asplenium truncatum,slightly overlapping,205
+sori,division,1,Asplenium truncatum,occasionally with a few distant ones and rarely with 1--2 at wider angles in the acroscopic lobe,205
+sporangia,description,1,Aspleniaceae,sporangia with long uniseriate stalks,171
+spores,count,1,Aspleniaceae,Spores usually 64 per sporangium,171
+spores,description,1,Aspleniaceae,monolete,171
+stipe,arrangement,1,Asplenium pellucidum,or reduced auricle-like pinnae placed just above the rhizome,192
+stipe,count,1,Aspleniaceae,with 2 vascular strands at base,171
+stipe,size,1,Asplenium pellucidum,to 8 mm long,192
+stipe,texture,1,Asplenium obscurum,Stipes often fleshy,188
+terminal pinna,shape,1,Asplenium macrophyllum,attenuate at apex,179
+veins,colour,1,Asplenium pellucidum,the main ones reddish brown on lower surface,192
