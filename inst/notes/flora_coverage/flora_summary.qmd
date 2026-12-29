@@ -102,8 +102,13 @@ flora_sources <- unique(traits$dataset_id[traits$source == "Flora"]) |>
     tibble(
       dataset_id = id,
       flora = str_extract(src$booktitle, "^[^,]+"),
-      # Bramley_2011 is titled "Lamiaceae s.l."; the metadata has Lamiaceae.
-      family = str_remove(src$title, " s\\.l\\.$")
+      # Titles that differ from the metadata: Bramley_2011, Middleton_2011 and
+      # Parris_2010.
+      family = str_replace_all(src$title, c(
+        " s\\.l\\.$" = "",
+        "subfam\\. Apocynoideae" = "Subfam. Apocynoideae",
+        "^Grammitidaceae$" = "Polypodiaceae subfam. Grammitidoideae"
+      ))
     )
   }) |>
   list_rbind()
@@ -374,7 +379,21 @@ waves <- tribble(
   "Bojo_1995",            5,
   "Schirarend_1995",      5,
   "Kulip_1995",           5,
-  "SyahidaEmiza_2013_2",  5
+  "SyahidaEmiza_2013_2",  5,
+  "Yii_1996",             6,
+  "Latiff_1996",          6,
+  "Haron_1996",           6,
+  "Wong_1996",            6,
+  "Andrews_2002",         6,
+  "Chung_2002",           6,
+  "Madani_1995",          6,
+  "Nooteboom_2013",       6,
+  "Parris_2010",          6,
+  "Hovenkamp_2013",       6,
+  "Lindsay_2020",         6,
+  "Beentje_2020",         6,
+  "Yao_2015",             6,
+  "Middleton_2011",       6
 ) |>
   left_join(extracted, by = "dataset_id")
 stopifnot(!anyNA(waves$treatment))
