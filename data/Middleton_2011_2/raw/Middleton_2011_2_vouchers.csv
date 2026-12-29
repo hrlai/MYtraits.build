@@ -1,0 +1,315 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Allamanda cathartica,neotype,LINN,298.1,,,,,,,"Type, p.15",
+Alstonia angustifolia,lectotype,G-DC,,Wallich,1650,,,Singapore,Singapore,"Type, p.17",
+Alstonia angustifolia,isolectotype,G,,Wallich,1650,,,Singapore,Singapore,"Type, p.17",
+Alstonia angustifolia,isolectotype,K-W,,Wallich,1650,,,Singapore,Singapore,"Type, p.17",
+Alstonia angustifolia,isolectotype,SING,,Wallich,1650,,,Singapore,Singapore,"Type, p.17",
+Alstonia angustifolia,holotype,CAL,,Curtis,s.n.,,,Penang,Malaysia,"Type, p.17",type of synonym Alstonia angustifolia var. elliptica; n.v.
+Alstonia angustifolia,lectotype,L,,Maingay,1070/1,,,Penang,Malaysia,"Type, p.17",type of synonym Alstonia angustifolia var. latifolia
+Alstonia angustifolia,isolectotype,BO,,Maingay,1070/1,,,Penang,Malaysia,"Type, p.17",type of synonym Alstonia angustifolia var. latifolia
+Alstonia angustifolia,isolectotype,K,,Maingay,1070/1,,,Penang,Malaysia,"Type, p.17",type of synonym Alstonia angustifolia var. latifolia
+Alstonia angustiloba,lectotype,L,,Blume,910,,,Java,Indonesia,"Type, p.19","isolectotypes printed 'L, 3 sheets'"
+Alstonia angustiloba,isolectotype,L,,Blume,910,,,Java,Indonesia,"Type, p.19","isolectotypes printed 'L, 3 sheets'"
+Alstonia macrophylla,lectotype,K-W,,Wallich,1648,,Hort. Bot. Calcutta,,India,"Type, p.20",
+Alstonia macrophylla,isolectotype,P,,Wallich,1648,,Hort. Bot. Calcutta,,India,"Type, p.20",
+Alstonia macrophylla,lectotype,K-W,,Wallich,1649,,,Penang,Malaysia,"Type, p.20",type of synonym Alstonia costata
+Alstonia macrophylla,isolectotype,K,,Wallich,1649,,,Penang,Malaysia,"Type, p.20",type of synonym Alstonia costata
+Alstonia macrophylla,lectotype,CAL,,Scortechini,1024,,Pangkor Island,Perak,Malaysia,"Type, p.20",type of synonym Alstonia pangkorensis
+Alstonia macrophylla,isolectotype,BM,,Scortechini,1024,,Pangkor Island,Perak,Malaysia,"Type, p.20",type of synonym Alstonia pangkorensis
+Alstonia penangiana,holotype,L,,Whitmore,FRI 20548,,"Penang Hill, Moniots Road",Penang,Malaysia,"Type, p.22",
+Alstonia penangiana,isotype,K,,Whitmore,FRI 20548,,"Penang Hill, Moniots Road",Penang,Malaysia,"Type, p.22",
+Alstonia penangiana,isotype,KEP,,Whitmore,FRI 20548,,"Penang Hill, Moniots Road",Penang,Malaysia,"Type, p.22",
+Alstonia pneumatophora,lectotype,L,,Endert,28E.iP.505,,Banjoeasin [Banyuasin],S Sumatra,Indonesia,"Type, p.23",
+Alstonia pneumatophora,isolectotype,BO,,Endert,28E.iP.505,,Banjoeasin [Banyuasin],S Sumatra,Indonesia,"Type, p.23",
+Alstonia pneumatophora,isolectotype,U,,Endert,28E.iP.505,,Banjoeasin [Banyuasin],S Sumatra,Indonesia,"Type, p.23",
+Alstonia pneumatophora,holotype,L,,Endert,28E.iP.537,,"Palembang, Bayung Lincir, Banjoeasin [Banyuasin]",S Sumatra,Indonesia,"Type, p.23",type of synonym Alstonia pneumatophora var. petiolata
+Alstonia pneumatophora,isotype,BO,,Endert,28E.iP.537,,"Palembang, Bayung Lincir, Banjoeasin [Banyuasin]",S Sumatra,Indonesia,"Type, p.23",type of synonym Alstonia pneumatophora var. petiolata
+Alstonia pneumatophora,isotype,U,,Endert,28E.iP.537,,"Palembang, Bayung Lincir, Banjoeasin [Banyuasin]",S Sumatra,Indonesia,"Type, p.23",type of synonym Alstonia pneumatophora var. petiolata
+Alstonia rostrata,holotype,K,,Parkinson,6563,,"Thanton, Yatheytaung",,Myanmar,"Type, p.24",
+Alstonia rostrata,holotype,KEP,,Kochummen,FRI 32505,,G. Jerai,Kedah,Malaysia,"Type, p.24",type of synonym Alstonia undulifolia
+Alstonia rostrata,isotype,A,,Kochummen,FRI 32505,,G. Jerai,Kedah,Malaysia,"Type, p.24",type of synonym Alstonia undulifolia
+Alstonia rostrata,isotype,K,,Kochummen,FRI 32505,,G. Jerai,Kedah,Malaysia,"Type, p.24",type of synonym Alstonia undulifolia
+Alstonia rostrata,isotype,L,,Kochummen,FRI 32505,,G. Jerai,Kedah,Malaysia,"Type, p.24",type of synonym Alstonia undulifolia
+Alstonia rostrata,isotype,SAN,,Kochummen,FRI 32505,,G. Jerai,Kedah,Malaysia,"Type, p.24",type of synonym Alstonia undulifolia
+Alstonia scholaris,holotype,LINN,302.2,,,,,,type of basionym Echites scholaris,"Type, p.25",
+Alstonia scholaris,holotype,SING,,Holttum,SFN 24680,,,Pahang,Malaysia,"Type, p.25",type of synonym Alstonia scholaris var. velutina
+Alstonia scholaris,isotype,NY,,Holttum,SFN 24680,,,Pahang,Malaysia,"Type, p.25",type of synonym Alstonia scholaris var. velutina
+Alstonia spatulata,holotype,L,"898,129-143",Blume,s.n.,,near Rompin,W Java,Indonesia,"Type, p.26",
+Alyxia angustifolia,lectotype,K,,Ridley,16060,,G. Tahan,Pahang,Malaysia,"Type, p.29",
+Alyxia angustifolia,isolectotype,A,,Ridley,16060,,G. Tahan,Pahang,Malaysia,"Type, p.29",scrap
+Alyxia angustifolia,isolectotype,BM,,Ridley,16060,,G. Tahan,Pahang,Malaysia,"Type, p.29",
+Alyxia angustifolia,isolectotype,SING,,Ridley,16060,,G. Tahan,Pahang,Malaysia,"Type, p.29",
+Alyxia ganophylla,neotype,L,,Buwalda,7781,,Sampit,Kalimantan Tengah,Indonesia,"Type, p.30","isoneotype L as printed, same herbarium as the neotype"
+Alyxia ganophylla,isoneotype,A,,Buwalda,7781,,Sampit,Kalimantan Tengah,Indonesia,"Type, p.30","isoneotype L as printed, same herbarium as the neotype"
+Alyxia ganophylla,isoneotype,BO,,Buwalda,7781,,Sampit,Kalimantan Tengah,Indonesia,"Type, p.30","isoneotype L as printed, same herbarium as the neotype"
+Alyxia ganophylla,isoneotype,K,,Buwalda,7781,,Sampit,Kalimantan Tengah,Indonesia,"Type, p.30","isoneotype L as printed, same herbarium as the neotype"
+Alyxia ganophylla,isoneotype,L,,Buwalda,7781,,Sampit,Kalimantan Tengah,Indonesia,"Type, p.30","isoneotype L as printed, same herbarium as the neotype"
+Alyxia oleifolia,lectotype,K,,Wray,3846,,G. Bubu,Perak,Malaysia,"Type, p.31",
+Alyxia pilosa,lectotype,K,,Scortechini,s.n.,,,Perak,Malaysia,"Type, p.32",type of synonym Alyxia scortechinii; no type is printed for Alyxia pilosa itself
+Alyxia pilosa,lectotype,K,,Ridley,8558,,Batu Caves [Gua Batu],Selangor,Malaysia,"Type, p.32",type of synonym Alyxia selangorica
+Alyxia pilosa,isolectotype,SING,,Ridley,8558,,Batu Caves [Gua Batu],Selangor,Malaysia,"Type, p.32",type of synonym Alyxia selangorica
+Alyxia reinwardtii,lectotype,L,,Blume,s.n.,,,Java,Indonesia,"Type, p.33",
+Alyxia reinwardtii,isolectotype,GH,,Blume,s.n.,,,Java,Indonesia,"Type, p.33",
+Alyxia reinwardtii,isolectotype,NY,,Blume,s.n.,,,Java,Indonesia,"Type, p.33",
+Alyxia reinwardtii,lectotype,K-W,,Wallich,1605.1,,,Java,Indonesia,"Type, p.33","type of synonym Alyxia lucida; isolectotype K-W as printed, same herbarium as the lectotype"
+Alyxia reinwardtii,isolectotype,A,,Wallich,1605.1,,,Java,Indonesia,"Type, p.33","type of synonym Alyxia lucida; isolectotype K-W as printed, same herbarium as the lectotype; scrap"
+Alyxia reinwardtii,isolectotype,BM,,Wallich,1605.1,,,Java,Indonesia,"Type, p.33","type of synonym Alyxia lucida; isolectotype K-W as printed, same herbarium as the lectotype"
+Alyxia reinwardtii,isolectotype,K,,Wallich,1605.1,,,Java,Indonesia,"Type, p.33","type of synonym Alyxia lucida; isolectotype K-W as printed, same herbarium as the lectotype"
+Alyxia reinwardtii,isolectotype,K-W,,Wallich,1605.1,,,Java,Indonesia,"Type, p.33","type of synonym Alyxia lucida; isolectotype K-W as printed, same herbarium as the lectotype"
+Alyxia reinwardtii,holotype,K-W,,Wallich,1606,,between Chappedong and Amherst,Tenasserim,Myanmar,"Type, p.33",type of synonym Alyxia odorata
+Alyxia reinwardtii,isotype,G-DC,,Wallich,1606,,between Chappedong and Amherst,Tenasserim,Myanmar,"Type, p.33",type of synonym Alyxia odorata
+Alyxia reinwardtii,lectotype,K,,Lobb,s.n.,,G. Ledang [Mt Ophir],Johor,Malaysia,"Type, p.33",type of synonym Alyxia pumila
+Alyxia reinwardtii,lectotype,K-W,,Wallich,1604.1,,,Penang,Malaysia,"Type, p.35",type of synonym Alyxia forbesii
+Alyxia reinwardtii,lectotype,K,,Robinson,s.n.,,G. Mengkuang,Selangor,Malaysia,"Type, p.35",type of synonym Alyxia oleifolia var. tenuifolia
+Alyxia reinwardtii,isolectotype,BM,,Robinson,s.n.,,G. Mengkuang,Selangor,Malaysia,"Type, p.35",type of synonym Alyxia oleifolia var. tenuifolia
+Alyxia reinwardtii,isolectotype,SING,,Robinson,s.n.,,G. Mengkuang,Selangor,Malaysia,"Type, p.35",type of synonym Alyxia oleifolia var. tenuifolia
+Alyxia reinwardtii,holotype,SING,,Seimund,s.n.,,Pulau Lalang,Perak,Malaysia,"Type, p.35",type of synonym Alyxia reinwardtii var. insularis
+Alyxia reinwardtii,isotype,BO,,Seimund,s.n.,,Pulau Lalang,Perak,Malaysia,"Type, p.35",type of synonym Alyxia reinwardtii var. insularis
+Alyxia reinwardtii,isotype,UC,,Seimund,s.n.,,Pulau Lalang,Perak,Malaysia,"Type, p.35",type of synonym Alyxia reinwardtii var. insularis
+Carissa spinarum,lectotype,LINN,295.2,Koenig,s.n.,,sine loc,,India,"Type, p.37",
+Cerbera manghas,lectotype,LINN,298.2,Osbeck,s.n.,,,,,"Type, p.39",
+Chilocarpus costatus,lectotype,L,,'Kajoetanem',HB 988,,'Getah Mantjie',Sumatra,Indonesia,"Type, p.44",collector name printed in quotation marks
+Chilocarpus costatus,isolectotype,BO,,'Kajoetanem',HB 988,,'Getah Mantjie',Sumatra,Indonesia,"Type, p.44",collector name printed in quotation marks
+Chilocarpus costatus,isolectotype,U,,'Kajoetanem',HB 988,,'Getah Mantjie',Sumatra,Indonesia,"Type, p.44",collector name printed in quotation marks
+Chilocarpus costatus,lectotype,K,,Maingay,2565,,Melaka [Malacca],Melaka,Malaysia,"Type, p.44","type of synonym Chilocarpus maingayi; = Kew Distr. No. 1046; isolectotype K as printed, same herbarium as the lectotype"
+Chilocarpus costatus,isolectotype,K,,Maingay,2565,,Melaka [Malacca],Melaka,Malaysia,"Type, p.44","type of synonym Chilocarpus maingayi; = Kew Distr. No. 1046; isolectotype K as printed, same herbarium as the lectotype"
+Chilocarpus decipiens,lectotype,K,,Maingay,1713,,Melaka [Malacca],Melaka,Malaysia,"Type, p.45",= Kew Distr. No. 1060
+Chilocarpus decipiens,isolectotype,GH,,Maingay,1713,,Melaka [Malacca],Melaka,Malaysia,"Type, p.45",= Kew Distr. No. 1060
+Chilocarpus decipiens,isolectotype,L,,Maingay,1713,,Melaka [Malacca],Melaka,Malaysia,"Type, p.45",= Kew Distr. No. 1060
+Chilocarpus denudatus,lectotype,L,898 110-10,Blume,s.n.,,,Java,Indonesia,"Type, p.46",
+Chilocarpus denudatus,isolectotype,L,898 110-11,Blume,s.n.,,,Java,Indonesia,"Type, p.46",
+Chilocarpus denudatus,isolectotype,A,,Blume,s.n.,,,Java,Indonesia,"Type, p.46",scrap
+Chilocarpus denudatus,lectotype,K-W,,Gomez in Wallich,1614,,Tavoy,,Myanmar,"Type, p.46",type of synonym Hunteria atroviridis
+Chilocarpus denudatus,isolectotype,G-DC,,Gomez in Wallich,1614,,Tavoy,,Myanmar,"Type, p.46",type of synonym Hunteria atroviridis
+Chilocarpus denudatus,isolectotype,K,,Gomez in Wallich,1614,,Tavoy,,Myanmar,"Type, p.46",type of synonym Hunteria atroviridis
+Chilocarpus denudatus,lectotype,K,,King’s Coll.,7550,,Larut,Perak,Malaysia,"Type, p.46",type of synonym Chilocarpus minutiflorus
+Chilocarpus denudatus,isolectotype,BM,,King’s Coll.,7550,,Larut,Perak,Malaysia,"Type, p.46",type of synonym Chilocarpus minutiflorus
+Chilocarpus denudatus,isolectotype,CGE,,King’s Coll.,7550,,Larut,Perak,Malaysia,"Type, p.46",type of synonym Chilocarpus minutiflorus
+Chilocarpus denudatus,holotype,K,,Kloss,s.n.,,Rantau Panjang,Selangor,Malaysia,"Type, p.46",type of synonym Alstonia micrantha
+Chilocarpus obtusifolius,holotype,NY,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,BO,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,K,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,L,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,MICH,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,SING,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus obtusifolius,isotype,US,,Bartlett,7349,,"East Coast, Karo Plateau [near Aek Kanopan, Kuala]",Sumatra,Indonesia,"Type, p.48",
+Chilocarpus rostratus,holotype,K,,Haviland & Hose,3490,,near Kuching,Sarawak,Malaysia,"Type, p.49",
+Chilocarpus rostratus,isotype,BM,,Haviland & Hose,3490,,near Kuching,Sarawak,Malaysia,"Type, p.49",
+Chilocarpus rostratus,isotype,L,,Haviland & Hose,3490,,near Kuching,Sarawak,Malaysia,"Type, p.49",
+Chilocarpus rostratus,holotype,L,,Bünnemeyer,1136,,Tanang Talu,Sumatra,Indonesia,"Type, p.49",type of synonym Chilocarpus tuberculatus
+Chilocarpus rostratus,isotype,BO,,Bünnemeyer,1136,,Tanang Talu,Sumatra,Indonesia,"Type, p.49",type of synonym Chilocarpus tuberculatus
+Chilocarpus rostratus,isotype,K,,Bünnemeyer,1136,,Tanang Talu,Sumatra,Indonesia,"Type, p.49",type of synonym Chilocarpus tuberculatus
+Chilocarpus rostratus,isotype,U,,Bünnemeyer,1136,,Tanang Talu,Sumatra,Indonesia,"Type, p.49",type of synonym Chilocarpus tuberculatus
+Chilocarpus vernicosus,lectotype,L,898110-65,Korthals,s.n.,,Borneo,Kalimantan,Indonesia,"Type, p.50","isolectotype L as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,isolectotype,A,,Korthals,s.n.,,Borneo,Kalimantan,Indonesia,"Type, p.50","isolectotype L as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,isolectotype,BO,,Korthals,s.n.,,Borneo,Kalimantan,Indonesia,"Type, p.50","isolectotype L as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,isolectotype,L,,Korthals,s.n.,,Borneo,Kalimantan,Indonesia,"Type, p.50","isolectotype L as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,isolectotype,U,,Korthals,s.n.,,Borneo,Kalimantan,Indonesia,"Type, p.50","isolectotype L as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,lectotype,K,,Maingay,3063,,Melaka [Malacca],Melaka,Malaysia,"Type, p.50","type of synonym Chilocarpus enervis; = Kew Distr. No. 1044; isolectotype K as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,isolectotype,K,,Maingay,3063,,Melaka [Malacca],Melaka,Malaysia,"Type, p.50","type of synonym Chilocarpus enervis; = Kew Distr. No. 1044; isolectotype K as printed, same herbarium as the lectotype"
+Chilocarpus vernicosus,lectotype,K,,Cantley,227,,,Perak,Malaysia,"Type, p.50",type of synonym Chilocarpus cantleyi
+Chilocarpus vernicosus,lectotype,SING,,Curtis,1040,,West Hill,Penang,Malaysia,"Type, p.50","type of synonym Chilocarpus nigrescens, 'p.p.'; Curtis 1040 from Penang is also cited as the type of Melodinus coriaceus (p. 81)"
+Chilocarpus vernicosus,isolectotype,K,,Curtis,1040,,West Hill,Penang,Malaysia,"Type, p.50","type of synonym Chilocarpus nigrescens, 'p.p.'; Curtis 1040 from Penang is also cited as the type of Melodinus coriaceus (p. 81)"
+Chilocarpus vernicosus,isolectotype,SING,,Curtis,1040,,West Hill,Penang,Malaysia,"Type, p.50","type of synonym Chilocarpus nigrescens, 'p.p.'; Curtis 1040 from Penang is also cited as the type of Melodinus coriaceus (p. 81)"
+Dyera costulata,lectotype,U,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.52",type of basionym Alstonia costulata
+Dyera costulata,isolectotype,K,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.52",type of basionym Alstonia costulata
+Dyera costulata,isolectotype,L,,Diepenhorst,HB 1114,,Priaman,Sumatra,Indonesia,"Type, p.52",type of basionym Alstonia costulata
+Dyera costulata,lectotype,U,,Teijsmann,HB 4044,,Palembang,Sumatra,Indonesia,"Type, p.52",type of synonym Alstonia grandifolia
+Dyera costulata,isolectotype,K,,Teijsmann,HB 4044,,Palembang,Sumatra,Indonesia,"Type, p.52",type of synonym Alstonia grandifolia
+Dyera costulata,isolectotype,L,,Teijsmann,HB 4044,,Palembang,Sumatra,Indonesia,"Type, p.52",type of synonym Alstonia grandifolia
+Dyera costulata,lectotype,K,,Cantley,226,,,Singapore,Singapore,"Type, p.52",type of synonym Dyera laxiflora
+Dyera costulata,isolectotype,P,,Cantley,226,,,Singapore,Singapore,"Type, p.52",type of synonym Dyera laxiflora
+Hunteria zeylanica,lectotype,LD,,Koenig,s.n.,,Ceylon,,Sri Lanka,"Type, p.55",type of basionym Cameraria zeylanica
+Hunteria zeylanica,isolectotype,BM,,Koenig,s.n.,,Ceylon,,Sri Lanka,"Type, p.55",type of basionym Cameraria zeylanica
+Hunteria zeylanica,isolectotype,C,,Koenig,s.n.,,Ceylon,,Sri Lanka,"Type, p.55",type of basionym Cameraria zeylanica
+Hunteria zeylanica,isolectotype,K-W,,Koenig,s.n.,,Ceylon,,Sri Lanka,"Type, p.55",type of basionym Cameraria zeylanica; Wallich 1608
+Hunteria zeylanica,isolectotype,MO,,Koenig,s.n.,,Ceylon,,Sri Lanka,"Type, p.55",type of basionym Cameraria zeylanica
+Hunteria zeylanica,holotype,BM,,Hunter,s.n.,,,Bengal,India,"Type, p.55",type of synonym Hunteria corymbosa
+Kopsia arborea,lectotype,L,898.110-313,Blume,s.n.,,Mt Salak,Java,Indonesia,"Type, p.59",
+Kopsia arborea,isolectotype,L,898.110-305,Blume,s.n.,,Mt Salak,Java,Indonesia,"Type, p.59",
+Kopsia arborea,lectotype,SING,,Scortechini,1878,,Bujang Melaka [Bujang Malacca],Perak,Malaysia,"Type, p.59","type of synonym Kopsia scortechinii; Distribution (p. 60) prints 'Scortechini s.n., 1878'"
+Kopsia arborea,isolectotype,CAL,,Scortechini,1878,,Bujang Melaka [Bujang Malacca],Perak,Malaysia,"Type, p.59","type of synonym Kopsia scortechinii; Distribution (p. 60) prints 'Scortechini s.n., 1878'"
+Kopsia deverrei,holotype,P,,Deverre,25,,km 87 from Mersing to Johor Bahru,Johor,Malaysia,"Type, p.60","isotype P as printed, same herbarium as the holotype"
+Kopsia deverrei,isotype,P,,Deverre,25,,km 87 from Mersing to Johor Bahru,Johor,Malaysia,"Type, p.60","isotype P as printed, same herbarium as the holotype"
+Kopsia grandifolia,holotype,A,,Burkill,4230,,"Sg. Mupor, off 32nd mile Johor Bahru-Mersing Road",Johor,Malaysia,"Type, p.61",
+Kopsia grandifolia,isotype,K,,Burkill,4230,,"Sg. Mupor, off 32nd mile Johor Bahru-Mersing Road",Johor,Malaysia,"Type, p.61",
+Kopsia grandifolia,isotype,L,,Burkill,4230,,"Sg. Mupor, off 32nd mile Johor Bahru-Mersing Road",Johor,Malaysia,"Type, p.61",
+Kopsia grandifolia,isotype,SAR,,Burkill,4230,,"Sg. Mupor, off 32nd mile Johor Bahru-Mersing Road",Johor,Malaysia,"Type, p.61",
+Kopsia grandifolia,isotype,SING,,Burkill,4230,,"Sg. Mupor, off 32nd mile Johor Bahru-Mersing Road",Johor,Malaysia,"Type, p.61",
+Kopsia griffithii,lectotype,CAL,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.63",
+Kopsia griffithii,isolectotype,BO,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.63",
+Kopsia griffithii,isolectotype,K,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.63",
+Kopsia griffithii,isolectotype,L,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.63",
+Kopsia griffithii,isolectotype,M,,Griffith,s.n.,,Melaka [Malacca],Melaka,Malaysia,"Type, p.63",
+Kopsia griffithii,lectotype,UC,,King’s Coll.,10707,,,Perak,Malaysia,"Type, p.63",type of synonym Kopsia griffithii var. paucinervia
+Kopsia griffithii,isolectotype,BO,,King’s Coll.,10707,,,Perak,Malaysia,"Type, p.63",type of synonym Kopsia griffithii var. paucinervia
+Kopsia griffithii var. pubescens,holotype,SING,,Lake & Kelsall,s.n.,1892-10-30,Sg. Hulu Sembrong,Johor,Malaysia,"Type, p.65",
+Kopsia larutensis,lectotype,CAL,,Wray,2736,,Larut,Perak,Malaysia,"Type, p.66","isolectotype CAL as printed, same herbarium as the lectotype"
+Kopsia larutensis,isolectotype,CAL,,Wray,2736,,Larut,Perak,Malaysia,"Type, p.66","isolectotype CAL as printed, same herbarium as the lectotype"
+Kopsia larutensis,isolectotype,SING,,Wray,2736,,Larut,Perak,Malaysia,"Type, p.66","isolectotype CAL as printed, same herbarium as the lectotype"
+Kopsia macrophylla,holotype,K,,Lobb,s.n.,,,Singapore,Singapore,"Type, p.66",Ridley (1923) noted that the locality should be Penang (p. 67)
+Kopsia macrophylla,isotype,BM,,Lobb,s.n.,,,Singapore,Singapore,"Type, p.66",Ridley (1923) noted that the locality should be Penang (p. 67)
+Kopsia macrophylla,lectotype,K,,Ridley,10093,,Perhentian Tinggi,Negeri Sembilan,Malaysia,"Type, p.66",type of synonym Kopsia ridleyana
+Kopsia macrophylla,isolectotype,SING,,Ridley,10093,,Perhentian Tinggi,Negeri Sembilan,Malaysia,"Type, p.66",type of synonym Kopsia ridleyana
+Kopsia pauciflora,holotype,K,,Maingay,KD 1056,,"G. Ledang [Malacca, Mt Ophir]",Johor,Malaysia,"Type, p.68","isotype K as printed, same herbarium as the holotype"
+Kopsia pauciflora,isotype,K,,Maingay,KD 1056,,"G. Ledang [Malacca, Mt Ophir]",Johor,Malaysia,"Type, p.68","isotype K as printed, same herbarium as the holotype"
+Kopsia pauciflora,isotype,L,,Maingay,KD 1056,,"G. Ledang [Malacca, Mt Ophir]",Johor,Malaysia,"Type, p.68","isotype K as printed, same herbarium as the holotype; scrap"
+Kopsia pauciflora,isotype,A,,Maingay,KD 1056,,"G. Ledang [Malacca, Mt Ophir]",Johor,Malaysia,"Type, p.68","isotype K as printed, same herbarium as the holotype; photo"
+Kopsia pauciflora,lectotype,K,,Nur,SFN 18948,,"Pulau Tioman, Ayer Surin",Pahang,Malaysia,"Type, p.68",type of synonym Kopsia alba
+Kopsia pauciflora,isolectotype,BO,,Nur,SFN 18948,,"Pulau Tioman, Ayer Surin",Pahang,Malaysia,"Type, p.68",type of synonym Kopsia alba
+Kopsia pauciflora,isolectotype,SING,,Nur,SFN 18948,,"Pulau Tioman, Ayer Surin",Pahang,Malaysia,"Type, p.68",type of synonym Kopsia alba
+Kopsia pauciflora,isolectotype,UC,,Nur,SFN 18948,,"Pulau Tioman, Ayer Surin",Pahang,Malaysia,"Type, p.68",type of synonym Kopsia alba
+Kopsia profunda,holotype,L,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,isotype,B,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,isotype,E,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,isotype,K,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,isotype,SING,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,isotype,US,,Sinclair,39917,,Belara FR,Terengganu,Malaysia,"Type, p.69",
+Kopsia profunda,holotype,P,,Wiart & Teo,KL 4432,,Dungun,Terengganu,Malaysia,"Type, p.69","type of synonym Kopsia terengganensis; isotype P as printed, same herbarium as the holotype"
+Kopsia profunda,isotype,KEP,,Wiart & Teo,KL 4432,,Dungun,Terengganu,Malaysia,"Type, p.69","type of synonym Kopsia terengganensis; isotype P as printed, same herbarium as the holotype"
+Kopsia profunda,isotype,P,,Wiart & Teo,KL 4432,,Dungun,Terengganu,Malaysia,"Type, p.69","type of synonym Kopsia terengganensis; isotype P as printed, same herbarium as the holotype"
+Kopsia rosea,holotype,A,,"Soejarto, Santisuk, Taylor & Nantasan",5945,,"Ao Luk, Thanbok Khorani National Park",Krabi,Thailand,"Type, p.70",
+Kopsia rosea,isotype,F,,"Soejarto, Santisuk, Taylor & Nantasan",5945,,"Ao Luk, Thanbok Khorani National Park",Krabi,Thailand,"Type, p.70",
+Kopsia rosea,isotype,L,,"Soejarto, Santisuk, Taylor & Nantasan",5945,,"Ao Luk, Thanbok Khorani National Park",Krabi,Thailand,"Type, p.70",
+Kopsia rosea,isotype,MO,,"Soejarto, Santisuk, Taylor & Nantasan",5945,,"Ao Luk, Thanbok Khorani National Park",Krabi,Thailand,"Type, p.70",
+Kopsia rosea,isotype,NY,,"Soejarto, Santisuk, Taylor & Nantasan",5945,,"Ao Luk, Thanbok Khorani National Park",Krabi,Thailand,"Type, p.70",
+Kopsia singapurensis,lectotype,K,,Ridley,s.n.,,Chan Chu Kang,Singapore,Singapore,"Type, p.71",
+Kopsia teoi,holotype,P,,Rem & Teo,KL 3976,,Kluang,Johor,Malaysia,"Type, p.73",
+Kopsia teoi,isotype,KEP,49567,Rem & Teo,KL 3976,,Kluang,Johor,Malaysia,"Type, p.73",
+Kopsia teoi,isotype,KLU,,Rem & Teo,KL 3976,,Kluang,Johor,Malaysia,"Type, p.73",n.v.
+Leuconotis anceps,neotype,L,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,A,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,BISH,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,MICH,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,S,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,UC,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis anceps,isoneotype,US,,Rahmat si Toroes,3292,,"East Coast, Langga Pajoeng",Sumatra,Indonesia,"Type, p.75",
+Leuconotis eugeniifolia,lectotype,BM,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis eugeniifolia,isolectotype,E,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis eugeniifolia,isolectotype,G-DC,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis eugeniifolia,isolectotype,K-W,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis eugeniifolia,isolectotype,NY,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis eugeniifolia,isolectotype,P,,Wallich,1616,,,Penang,Malaysia,"Type, p.76",type of basionym Melodinus eugeniifolius
+Leuconotis griffithii,lectotype,K,,Maingay,KD 1051,,,Peninsular Malaysia [Malaya],Malaysia,"Type, p.77",
+Leuconotis griffithii,isolectotype,L,,Maingay,KD 1051,,,Peninsular Malaysia [Malaya],Malaysia,"Type, p.77",
+Leuconotis griffithii,holotype,K,,Maingay,KD 935,,,Singapore,Singapore,"Type, p.77",type of synonym Leuconotis maingayi
+Melodinus cochinchinensis,neotype,P,,J. Clemens & M.S. Clemens,3427,,"Truoi, S of Huê",Thua Thien-Huê,Vietnam,"Type, p.80",type of basionym Oncinus cochinchinensis
+Melodinus cochinchinensis,isoneotype,K,,J. Clemens & M.S. Clemens,3427,,"Truoi, S of Huê",Thua Thien-Huê,Vietnam,"Type, p.80",type of basionym Oncinus cochinchinensis
+Melodinus cochinchinensis,isoneotype,MO,,J. Clemens & M.S. Clemens,3427,,"Truoi, S of Huê",Thua Thien-Huê,Vietnam,"Type, p.80",type of basionym Oncinus cochinchinensis
+Melodinus cochinchinensis,isoneotype,NY,,J. Clemens & M.S. Clemens,3427,,"Truoi, S of Huê",Thua Thien-Huê,Vietnam,"Type, p.80",type of basionym Oncinus cochinchinensis
+Melodinus orientalis,lectotype,L,"898,111-15",Blume,s.n.,,,Java,Indonesia,"Type, p.81",
+Melodinus orientalis,lectotype,K-W,,Wallich,1610,,,Penang,Malaysia,"Type, p.81",type of synonym Alyxia coriacea
+Melodinus orientalis,isolectotype,BM,,Wallich,1610,,,Penang,Malaysia,"Type, p.81",type of synonym Alyxia coriacea
+Melodinus orientalis,isolectotype,G,,Wallich,1610,,,Penang,Malaysia,"Type, p.81",type of synonym Alyxia coriacea
+Melodinus orientalis,isolectotype,K,,Wallich,1610,,,Penang,Malaysia,"Type, p.81",type of synonym Alyxia coriacea
+Melodinus orientalis,lectotype,G-DC,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,BR,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,C,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,E,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,G,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,K,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,K-W,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,MEL,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,NY,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,P,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,isolectotype,W,,Wallich,1609,,,Penang,Malaysia,"Type, p.81",type of synonym Hunteria cuspidata
+Melodinus orientalis,lectotype,K,,Maingay,KD 1090,,,Singapore,Singapore,"Type, p.81",type of synonym Melodinus micranthus
+Melodinus orientalis,isolectotype,L,,Maingay,KD 1090,,,Singapore,Singapore,"Type, p.81",type of synonym Melodinus micranthus
+Melodinus orientalis,lectotype,K,,Curtis,1040,,,Penang,Malaysia,"Type, p.81",type of synonym Melodinus coriaceus; Curtis 1040 from Penang is also cited as the type of Chilocarpus nigrescens (p. 50)
+Melodinus orientalis,isolectotype,SING,,Curtis,1040,,,Penang,Malaysia,"Type, p.81",type of synonym Melodinus coriaceus; Curtis 1040 from Penang is also cited as the type of Chilocarpus nigrescens (p. 50)
+Melodinus orientalis,lectotype,K,,King’s Coll.,6525,,near Larut,Perak,Malaysia,"Type, p.81","type of synonym Melodinus citriformis; isolectotype K as printed, same herbarium as the lectotype"
+Melodinus orientalis,isolectotype,CAL,,King’s Coll.,6525,,near Larut,Perak,Malaysia,"Type, p.81","type of synonym Melodinus citriformis; isolectotype K as printed, same herbarium as the lectotype; n.v."
+Melodinus orientalis,isolectotype,K,,King’s Coll.,6525,,near Larut,Perak,Malaysia,"Type, p.81","type of synonym Melodinus citriformis; isolectotype K as printed, same herbarium as the lectotype"
+Melodinus orientalis,lectotype,K,,King’s Coll.,7031,,,Perak,Malaysia,"Type, p.81",type of synonym Melodinus perakensis
+Melodinus orientalis,figure specimen,,,Wiart & Teo,KL 4436,,,,,"Figure caption, p.82",Fig. 10 A--G
+Melodinus orientalis,figure specimen,,,Tay et al.,91-003,,,,,"Figure caption, p.82",Fig. 10 H; the caption lists parts A--G only
+Rauvolfia sumatrana,neotype,K,,Diepenhorst,s.n.,,Pariaman,W Sumatra,Indonesia,"Type, p.87",
+Rauvolfia sumatrana,lectotype,L,,Teijsmann,s.n.,1867,Hortus Buitenzorg (= Bogor),Java,Indonesia,"Type, p.87",type of synonym Rauvolfia reflexa
+Rauvolfia verticillata,lectotype,BM,,Loureiro,s.n.,,Guangzhou [Canton],,China,"Type, p.88",type of basionym Dissolena verticillata
+Rauvolfia verticillata,isolectotype,P,,Loureiro,s.n.,,Guangzhou [Canton],,China,"Type, p.88",type of basionym Dissolena verticillata
+Rauvolfia verticillata,lectotype,K,,Scortechini,8410,,,Perak,Malaysia,"Type, p.88",type of synonym Rauvolfia perakensis
+Rauvolfia verticillata,figure specimen,,,,FRI 29104,,,,,"Figure caption, p.89",Fig. 12 A; collector not printed
+Rauvolfia verticillata,figure specimen,,,,FMS 14514,,,,,"Figure caption, p.89",Fig. 12 B--G; collector not printed
+Rauvolfia verticillata,figure specimen,,,,FRI 29164,,,,,"Figure caption, p.89",Fig. 12 H; collector not printed
+Tabernaemontana corymbosa,lectotype,K-W,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,isolectotype,BM,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,isolectotype,CGE,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,isolectotype,E,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,isolectotype,K,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,isolectotype,SING,,Wallich,1572,,,Penang,Malaysia,"Type, p.92",
+Tabernaemontana corymbosa,holotype,K,,Maingay,KD 1059,,sine loc.,Peninsular Malaysia,Malaysia,"Type, p.92",type of synonym Ervatamia hirta
+Tabernaemontana corymbosa,lectotype,BM,,King’s Coll.,4830,,"Larut, Gopeng",Perak,Malaysia,"Type, p.92",type of synonym Ervatamia corymbosa var. pubescens
+Tabernaemontana corymbosa,isolectotype,BO,,King’s Coll.,4830,,"Larut, Gopeng",Perak,Malaysia,"Type, p.92",type of synonym Ervatamia corymbosa var. pubescens
+Tabernaemontana corymbosa,isolectotype,K,,King’s Coll.,4830,,"Larut, Gopeng",Perak,Malaysia,"Type, p.92",type of synonym Ervatamia corymbosa var. pubescens
+Tabernaemontana corymbosa,isolectotype,SING,,King’s Coll.,4830,,"Larut, Gopeng",Perak,Malaysia,"Type, p.92",type of synonym Ervatamia corymbosa var. pubescens
+Tabernaemontana corymbosa,lectotype,SING,,Ridley,s.n.,,Genting Sempah [Ginting Sempah],Selangor,Malaysia,"Type, p.92",type of synonym Ervatamia pauciflora
+Tabernaemontana corymbosa,isolectotype,BM,,Ridley,s.n.,,Genting Sempah [Ginting Sempah],Selangor,Malaysia,"Type, p.92",type of synonym Ervatamia pauciflora
+Tabernaemontana corymbosa,isolectotype,K,,Ridley,s.n.,,Genting Sempah [Ginting Sempah],Selangor,Malaysia,"Type, p.92",type of synonym Ervatamia pauciflora
+Tabernaemontana corymbosa,lectotype,SING,,Ridley,13033,,Bt. Tangga,Negeri Sembilan,Malaysia,"Type, p.92","type of synonym Ervatamia pauciflora var. minor; isolectotype SING as printed, same herbarium as the lectotype"
+Tabernaemontana corymbosa,isolectotype,K,,Ridley,13033,,Bt. Tangga,Negeri Sembilan,Malaysia,"Type, p.92","type of synonym Ervatamia pauciflora var. minor; isolectotype SING as printed, same herbarium as the lectotype"
+Tabernaemontana corymbosa,isolectotype,SING,,Ridley,13033,,Bt. Tangga,Negeri Sembilan,Malaysia,"Type, p.92","type of synonym Ervatamia pauciflora var. minor; isolectotype SING as printed, same herbarium as the lectotype"
+Tabernaemontana corymbosa,lectotype,SING,,Yeop,FMS 836,,"Kuantan [Kwantan], Baloh Res.",Pahang,Malaysia,"Type, p.93",type of synonym Ervatamia jasminiflora
+Tabernaemontana corymbosa,isolectotype,K,,Yeop,FMS 836,,"Kuantan [Kwantan], Baloh Res.",Pahang,Malaysia,"Type, p.93",type of synonym Ervatamia jasminiflora
+Tabernaemontana corymbosa,isolectotype,KEP,,Yeop,FMS 836,,"Kuantan [Kwantan], Baloh Res.",Pahang,Malaysia,"Type, p.93",type of synonym Ervatamia jasminiflora
+Tabernaemontana macrocarpa,neotype,L,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana macrocarpa,isoneotype,BO,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana macrocarpa,isoneotype,K,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana macrocarpa,isoneotype,KEP,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana macrocarpa,isoneotype,US,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana macrocarpa,isoneotype,Z,,de Wilde,14396,,near Bengkulu,Sumatra,Indonesia,"Type, p.94",
+Tabernaemontana pandacaqui,lectotype,P-LA,,Sonnerat,s.n.,,near Manila,Luzon,Philippines,"Type, p.96",
+Tabernaemontana pandacaqui,isolectotype,P,,Sonnerat,s.n.,,near Manila,Luzon,Philippines,"Type, p.96",
+Tabernaemontana pauciflora,lectotype,L,"908,335-748",Blume,73,,near Rompein,Java,Indonesia,"Type, p.97",
+Tabernaemontana pauciflora,lectotype,K,,Maingay,KD 1061,,Melaka [Malacca],Melaka,Malaysia,"Type, p.97",type of synonym Tabernaemontana malaccensis
+Tabernaemontana pauciflora,isolectotype,GH,,Maingay,KD 1061,,Melaka [Malacca],Melaka,Malaysia,"Type, p.97",type of synonym Tabernaemontana malaccensis
+Tabernaemontana pauciflora,isolectotype,L,,Maingay,KD 1061,,Melaka [Malacca],Melaka,Malaysia,"Type, p.97",type of synonym Tabernaemontana malaccensis
+Tabernaemontana peduncularis,lectotype,K-W,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,BM,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,CGE,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,E,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,G,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,K,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana peduncularis,isolectotype,SING,,Wallich,1575,,,Penang,Malaysia,"Type, p.99",
+Tabernaemontana polyneura,lectotype,CAL,,Scortechini,1867,,G. Bujang Melaka [Bujoy Malacca],Perak,Malaysia,"Type, p.100",type of basionym Ervatamia polyneura; n.v.
+Tabernaemontana polyneura,isolectotype,K,,Scortechini,1867,,G. Bujang Melaka [Bujoy Malacca],Perak,Malaysia,"Type, p.100",type of basionym Ervatamia polyneura
+Tabernaemontana polyneura,lectotype,SING,,Ridley,15739,,Sempang,Selangor,Malaysia,"Type, p.100",type of synonym Ervatamia coriacea
+Tabernaemontana polyneura,isolectotype,BM,,Ridley,15739,,Sempang,Selangor,Malaysia,"Type, p.100",type of synonym Ervatamia coriacea
+Tabernaemontana polyneura,isolectotype,K,,Ridley,15739,,Sempang,Selangor,Malaysia,"Type, p.100",type of synonym Ervatamia coriacea
+Tabernaemontana rostrata,lectotype,K-W,,Wallich,1578,,"Segaing, Irawaddy River",,Myanmar,"Type, p.101",
+Tabernaemontana rostrata,isolectotype,BM,,Wallich,1578,,"Segaing, Irawaddy River",,Myanmar,"Type, p.101",
+Tabernaemontana rostrata,isolectotype,G-DC,,Wallich,1578,,"Segaing, Irawaddy River",,Myanmar,"Type, p.101",
+Tabernaemontana rostrata,isolectotype,K,,Wallich,1578,,"Segaing, Irawaddy River",,Myanmar,"Type, p.101",
+Tabernaemontana rostrata,lectotype,CAL,,Kelsall,1992,,Bt. Hitam [Bukit Etam],Selangor,Malaysia,"Type, p.101",type of synonym Ervatamia corymbosa var. kelsallii
+Tabernaemontana rostrata,isolectotype,BM,,Kelsall,1992,,Bt. Hitam [Bukit Etam],Selangor,Malaysia,"Type, p.101",type of synonym Ervatamia corymbosa var. kelsallii
+Tabernaemontana rostrata,isolectotype,SING,,Kelsall,1992,,Bt. Hitam [Bukit Etam],Selangor,Malaysia,"Type, p.101",type of synonym Ervatamia corymbosa var. kelsallii
+Tabernaemontana rostrata,lectotype,K,,Wray,2806,,,Perak,Malaysia,"Type, p.101",type of synonym Ervatamia cylindrocarpa
+Tabernaemontana rostrata,lectotype,CAL,,Curtis,1775,,,Penang,Malaysia,"Type, p.101",type of synonym Ervatamia curtisii
+Tabernaemontana rostrata,isolectotype,K,,Curtis,1775,,,Penang,Malaysia,"Type, p.101",type of synonym Ervatamia curtisii
+Willughbeia angustifolia,lectotype,U,,Diepenhorst,2088,,Priaman,Sumatra,Indonesia,"Type, p.104",type of basionym Vahea angustifolia
+Willughbeia angustifolia,isolectotype,L,,Diepenhorst,2088,,Priaman,Sumatra,Indonesia,"Type, p.104",type of basionym Vahea angustifolia
+Willughbeia angustifolia,lectotype,K,,Maingay,1092,,Melaka [Malacca],Melaka,Malaysia,"Type, p.104","type of synonyms Willughbeia rufescens and W. flavescens var. rufescens; isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia angustifolia,isolectotype,K,,Maingay,1092,,Melaka [Malacca],Melaka,Malaysia,"Type, p.104","type of synonyms Willughbeia rufescens and W. flavescens var. rufescens; isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia coriacea,holotype,K-W,,Wallich,1620,,,Singapore,Singapore,"Type, p.105",
+Willughbeia coriacea,holotype,L,,Korthals,1042,,,Sumatra,Indonesia,"Type, p.105",type of synonym Willughbeia firma
+Willughbeia coriacea,figure specimen,,,Ando et al.,AKK 402,,,,,"Figure caption, p.106",Fig. 15 A & F
+Willughbeia coriacea,figure specimen,,,Gadoh,KL 1585,,,,,"Figure caption, p.106",Fig. 15 B--E
+Willughbeia edulis,lectotype,K-W,,Wallich,1619,,Martaban,,Myanmar,"Type, p.107","type of synonym Willughbeia martabanica; isolectotype K-W as printed, same herbarium as the lectotype"
+Willughbeia edulis,isolectotype,BM,,Wallich,1619,,Martaban,,Myanmar,"Type, p.107","type of synonym Willughbeia martabanica; isolectotype K-W as printed, same herbarium as the lectotype"
+Willughbeia edulis,isolectotype,G-DC,,Wallich,1619,,Martaban,,Myanmar,"Type, p.107","type of synonym Willughbeia martabanica; isolectotype K-W as printed, same herbarium as the lectotype"
+Willughbeia edulis,isolectotype,K-W,,Wallich,1619,,Martaban,,Myanmar,"Type, p.107","type of synonym Willughbeia martabanica; isolectotype K-W as printed, same herbarium as the lectotype"
+Willughbeia edulis,isolectotype,K,,Wallich,1619,,Martaban,,Myanmar,"Type, p.107","type of synonym Willughbeia martabanica; isolectotype K-W as printed, same herbarium as the lectotype"
+Willughbeia edulis,holotype,SING,,Ridley,1022,,Pekan,Pahang,Malaysia,"Type, p.107",type of synonym Willughbeia dulcis
+Willughbeia edulis,holotype,P,,Curtis,s.n.,,,Penang,Malaysia,"Type, p.107",type of synonym Ancylocladus curtisianus
+Willughbeia flavescens,lectotype,K,,Murton,120,,near Botanic Gardens,Singapore,Singapore,"Type, p.110","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia flavescens,isolectotype,A,,Murton,120,,near Botanic Gardens,Singapore,Singapore,"Type, p.110","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia flavescens,isolectotype,K,,Murton,120,,near Botanic Gardens,Singapore,Singapore,"Type, p.110","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia flavescens,lectotype,K,,Burkill,789,,"Melaka [Malacca], Selandar FR",Melaka,Malaysia,"Type, p.110",type of synonym Melodinus cymosus
+Willughbeia flavescens,isolectotype,SING,,Burkill,789,,"Melaka [Malacca], Selandar FR",Melaka,Malaysia,"Type, p.110",type of synonym Melodinus cymosus
+Willughbeia grandiflora,lectotype,L,,Maingay,1047,,Melaka [Malacca],Melaka,Malaysia,"Type, p.111",
+Willughbeia grandiflora,isolectotype,K,,Maingay,1047,,Melaka [Malacca],Melaka,Malaysia,"Type, p.111",
+Willughbeia oblonga,lectotype,K,,Maingay,1089,,Melaka [Malacca],Melaka,Malaysia,"Type, p.111","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia oblonga,isolectotype,K,,Maingay,1089,,Melaka [Malacca],Melaka,Malaysia,"Type, p.111","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia tenuiflora,lectotype,K,,Maingay,1049,,Melaka [Malacca],Melaka,Malaysia,"Type, p.112","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia tenuiflora,isolectotype,L,,Maingay,1049,,Melaka [Malacca],Melaka,Malaysia,"Type, p.112","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia tenuiflora,isolectotype,A,,Maingay,1049,,Melaka [Malacca],Melaka,Malaysia,"Type, p.112","isolectotype K as printed, same herbarium as the lectotype"
+Willughbeia tenuiflora,isolectotype,K,,Maingay,1049,,Melaka [Malacca],Melaka,Malaysia,"Type, p.112","isolectotype K as printed, same herbarium as the lectotype"
