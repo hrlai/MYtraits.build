@@ -98,8 +98,9 @@ flora_trait_data_cols <- c(
       str_to_lower(raw),
       paste0(
         "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+|",
-        # an extent, not a choice: "winged to base" (Parris_2010 p. 188)
-        "\\bto (the )?(base|apex|wing)\\b"
+        # an extent, not a choice: "winged to base" (Parris_2010 p. 188);
+        # "adnate to and merged with" (Aristolochia, Yao_2015 p. 7)
+        "\\bto ((the )?(base|apex|wing)|and)\\b"
       )
     ),
     # not a number: "a nut, to 5 per flower" (Eurycoma, Kulip_1995 p. 431)
@@ -806,7 +807,7 @@ flora_vein_hairs <- function(rows) {
     ) |>
     summarise(
       infra_rank = first(taxon_rank),
-      infra_pos = max(.pos) + 0.5,
+      infra_pos = max(.pos, -Inf) + 0.5,
       .by = taxon_name
     ) |>
     rename(infra = taxon_name) |>
@@ -1024,11 +1025,11 @@ flora_character_of <- function(x) {
     str_detect(lx, "caducous|persistent|fugaceous|deciduous") ~ "persistence",
     str_detect(lx, "connate|united|\\bfree\\b|adnate|joined|fused") ~ "fusion",
     str_detect(lx, "\\d|solitary") ~ "count",
-    # word starts only: "paired" and "flowered" are not red
+    # word starts only: "paired" and "flowered" are not red, nor is "reduced"
     str_detect(
       lx,
       paste0(
-        "\\b(whit|yellow|green|brown|red|black|grey|purpl|orange|pink|cream|",
+        "\\b(whit|yellow|green|brown|red(?!uc)|black|grey|purpl|orange|pink|cream|",
         "crimson|mauve|violet|tawny|ochre)"
       )
     ) ~ "colour",

@@ -61,10 +61,18 @@ stopifnot(
       "to 5 mm long, hairy",
       "applanate, hairy",
       "red-brown",
+      "reduced to bract-like structures",
       "paired",
       "5-merous"
     )),
-    c("size", "indumentum", "colour", "description", "count")
+    c(
+      "size",
+      "indumentum",
+      "colour",
+      "description",
+      "description",
+      "count"
+    )
   ),
   identical(flora_usually(c(NA, "rarely")), c("usually", "rarely")),
   identical(flora_usually(c(NA, "rarely"), FALSE), c(NA, "rarely")),
