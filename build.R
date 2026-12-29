@@ -225,6 +225,10 @@ Middleton_2004_config <- dataset_configure("data/Middleton_2004/metadata.yml", d
 Middleton_2004_raw <- dataset_process("data/Middleton_2004/data.csv", Middleton_2004_config, schema, resource_metadata, unit_conversions)
 Middleton_2004 <- dataset_update_taxonomy(Middleton_2004_raw, taxon_list)
 
+Middleton_2011_config <- dataset_configure("data/Middleton_2011/metadata.yml", definitions)
+Middleton_2011_raw <- dataset_process("data/Middleton_2011/data.csv", Middleton_2011_config, schema, resource_metadata, unit_conversions)
+Middleton_2011 <- dataset_update_taxonomy(Middleton_2011_raw, taxon_list)
+
 Ng_2002_config <- dataset_configure("data/Ng_2002/metadata.yml", definitions)
 Ng_2002_raw <- dataset_process("data/Ng_2002/data.csv", Ng_2002_config, schema, resource_metadata, unit_conversions)
 Ng_2002 <- dataset_update_taxonomy(Ng_2002_raw, taxon_list)
@@ -424,6 +428,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Mabberley_2007,
   Madani_1995,
   Middleton_2004,
+  Middleton_2011,
   Ng_2002,
   Nooteboom_2010,
   Nooteboom_2013,
