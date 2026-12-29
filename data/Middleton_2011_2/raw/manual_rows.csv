@@ -1,0 +1,10 @@
+taxon_name,taxon_rank,rank_scored_from,commonness_qualifier,population_region,form,entity_measured,trait,trait_value_raw,trait_value,trait_value_clean,value_type,unit,source_section,pdf_page,printed_page,notes,source_id
+Alstonia,genus,,,,,,leaf_phenology,"Corner (1988) noted that alstonias are generally fast-growing and that they are deciduous, shedding their leaves at irregular intervals",deciduous,deciduous,mode,,Ecology,9,16,Observation cited from Corner (1988).,Corner_1988
+Cerbera,genus,,,,,,flowering_time,Malaysian Cerbera species flower and fruit throughout the year,throughout the year,yyyyyyyyyyyy,mode,,Ecology,32,39,Stated as throughout the year.,
+Cerbera,genus,,,,,,fruiting_time,Malaysian Cerbera species flower and fruit throughout the year,throughout the year,yyyyyyyyyyyy,mode,,Ecology,32,39,Stated as throughout the year.,
+Cerbera,genus,,,,,,dispersers,Their fibrous fruits are dispersed by water and are commonly found in strand flotsam,water,water,mode,,Ecology,32,39,,
+Dyera costulata,species,,,Peninsular Malaysia,,,leaf_phenology,It is deciduous and flowers for c. 10 days on the bare branches immediately after the leaves are shed,deciduous,deciduous,mode,,Ecology,45,52,,
+Dyera costulata,species,,,Peninsular Malaysia,,,flower_opening_time,"The flowers are nocturnal, opening between 5–7 p.m. and falling early next morning",nocturnal,night,mode,,Ecology,45,52,The flowers open at dusk (5--7 p.m.) and fall early the next morning (question 5).,
+Dyera costulata,species,,,Peninsular Malaysia,,,dispersers,Its light winged seeds are dispersed by wind,wind,wind,mode,,Ecology,45,52,,
+Ochrosia oppositifolia,species,,,Peninsular Malaysia,,,dispersers,The fruits are dispersed by sea currents and the seeds can often be found in the seashore flotsam,sea currents,water_currents,mode,,Ecology,77,84,,
+Alyxia reinwardtii,species,,,,,,flower_scent_production,"Earlier, Ridley (1923) reported that it was often cultivated for its fragrant flowers and bark",fragrant,scent_produced,mode,,Uses,29,36,Observation cited from Ridley (1923); cultivated plants.,Ridley_1923
