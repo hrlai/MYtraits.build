@@ -968,6 +968,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'oblong oblanceolate subelliptic'
     replace: 'oblong oblanceolate elliptical'
+  - trait_name: leaf_shape
+    find: 'oblong ovate lanceolate crescent-shaped'
+    replace: 'oblong ovate lanceolate falcate'
   - trait_name: flower_colour_detailed
     find: 'purplish'
     replace: 'purple'
