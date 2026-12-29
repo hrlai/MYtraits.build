@@ -1,0 +1,49 @@
+taxon_name,taxon_rank,status,flag,n_mapped_rows
+Alsomitra macrocarpa,species,accepted,,78
+Bayabusua clarkei,species,accepted,,68
+Coccinia grandis,species,accepted,,55
+Gymnopetalum chinense,species,accepted,,70
+Gymnopetalum scabrum,species,accepted,,65
+Gynostemma pentaphyllum,species,accepted,,77
+Hodgsonia macrocarpa,species,accepted,,63
+Kedrostis monosperma,species,accepted,,63
+Luffa aegyptiaca,species,cultivated or naturalised,"Cultivated and naturalised, not native.",55
+Melothria pendula,species,cultivated or naturalised,"Introduced and naturalised, not native.",66
+Momordica charantia forma abbreviata,forma,accepted,,75
+Momordica clarkeana,species,accepted,,49
+Momordica cochinchinensis,species,accepted,,80
+Momordica denticulata,species,accepted,,75
+Momordica subangulata subsp. subangulata,subspecies,accepted,,71
+Mukia maderaspatana,species,accepted,,62
+Neoachmandra indica,species,accepted,,63
+Neoalsomitra clavigera,species,accepted,,66
+Pilogyne bodinieri,species,accepted,,54
+Scopellaria marginata,species,accepted,,72
+Scopellaria marginata var. marginata,variety,accepted,,70
+Scopellaria marginata var. penangense,variety,accepted,,68
+Siraitia siamensis var. siamensis,variety,accepted,,61
+Solena heterophylla subsp. heterophylla,subspecies,accepted,,65
+Trichosanthes borneensis,species,accepted,,72
+Trichosanthes elmeri,species,accepted,,70
+Trichosanthes emarginata,species,accepted,,49
+Trichosanthes pilosa var. pilosa,variety,accepted,,80
+Trichosanthes quinquangulata,species,accepted,,76
+Trichosanthes tricuspidata subsp. javanica,subspecies,accepted,,76
+Trichosanthes wawrae,species,accepted,,71
+Zanonia indica subsp. orientalis,subspecies,accepted,,79
+Benincasa pruriens forma hispida,forma,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Citrullus lanatus,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Cucumis melo,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Cucumis sativus forma sativus,forma,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,1
+Cucurbita maxima,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Cucurbita moschata,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,1
+Cucurbita pepo,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Lagenaria siceraria,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Luffa acutangula,species,cultivated,Cultivated; compared with L. aegyptiaca in the genus Note (p. 92).,3
+Momordica charantia forma charantia,forma,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,1
+Sechium edule,species,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,0
+Trichosanthes cucumerina var. anguina,variety,cultivated,Cultivated; named only under the family's Uses (pp. 58--59).,3
+Gynostemma pentaphyllum forma simplicifolium,forma,named only,Occurs with the typical form; only 'simple leaves' is stated (p. 85).,1
+Siraitia grosvenorii,species,not scored,"Imported dried fruit only (pp. 59, 121).",0
+Mukia javanica,species,not scored,Not yet found in Peninsular Malaysia (p. 107).,0
+Diplocyclos palmatus,species,not scored,"Likely, but not recorded from Peninsular Malaysia (p. 60).",0
