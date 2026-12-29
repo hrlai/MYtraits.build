@@ -7,7 +7,7 @@ lamina,size,51,Aglaomorpha acuminata,index 2--4,100
 frond,description,43,Aglaomorpha acuminata,frond bases not forming individual nests (in material examined),100
 lamina,description,38,Belvisia annamensis,"base gradually narrowed, apex more-or-less abruptly and asymmetrically truncate",105
 pinnae,size,23,Aglaomorpha acuminata,index 2--3.5,100
-pinnae,description,21,Aglaomorpha,apical pinna straight,99
+pinnae,description,22,Aglaomorpha,apical pinna straight,99
 internodes,size,19,Belvisia annamensis,"internodes not elongated, 2--4 mm thick, fronds not tufted",105
 hairs,indumentum,17,Lecanopteris pumila,"hairs glandular, simple or sometimes branched",127
 hydathodes,description,17,Goniophlebium,hydathodes present,118
@@ -61,7 +61,6 @@ nectaries,description,1,Aglaomorpha acuminata,sometimes also at the acroscopic s
 nest frond,persistence,1,Drynaria rigidula,"nest fronds spreading, mostly overlapping, rachises persistent",116
 paraphyses,description,1,Belvisia spicata,"paraphyses usually translucent, with irregularly branched and lobed blades, laterally affixed blades nearly always present, cells with thick walls",108
 paraphyses,size,1,Belvisia validinervis,"paraphyses usually translucent with laterally affixed or peltate blades or irregularly lobed, laterally affixed blades flat or cylindrical, 0.10--0.30 x 0.04--0.20 mm, peltate blades 0.25--0.65 mm ...",109
-pinnae,colour,1,Drynaria bonii,"pinnae with basal constriction, all equally long or the lowermost pinnae sometimes reduced",114
 pinnae,fusion,1,Selliguea taeniata,"the lowest pinnae of well-developed fronds often free, others adnate",194
 pinnae,venation,1,Aglaomorpha,pinnae articulated to the rachis by an abscission vein,99
 rhizome,persistence,1,Selliguea,"slightly to strongly glaucous, dense with persistent or occasionally deciduous non-clathrate scales",180
