@@ -551,7 +551,7 @@ score_chunk <- function(cl, block, rank) {
         trait,
         str_remove(x, paste0("^(", label, ")")),
         em = em,
-        notes = "Dimension not printed; read as the length (question 4)."
+        notes = "Dimension not printed; read as the length (Middleton_2011_2 question 4)."
       ))
     } else {
       size(trait, "long", em = em)
@@ -1058,7 +1058,7 @@ parse_description <- function(p) {
         ),
         case_when(
           map2_lgl(organ, text, \(o, t) is_doubtful(p$block, o, t)) ~
-            "size in doubt (question 1)",
+            "size in doubt (Middleton_2011_2 question 1)",
           organ == "immature fruit" ~ "immature fruit",
           str_detect(str_to_lower(text), dry_re) ~
             "state of the dried specimen",
@@ -1180,7 +1180,7 @@ print(attr(copied, "rejected"), n = 50)
 no_region <- c(
   "Allamanda cathartica" = "Cultivated, not native (p. 15).",
   "Catharanthus roseus" = "Cultivated and naturalised, not native (p. 38).",
-  "Carissa spinarum" = "Not yet recorded in Peninsular Malaysia (question 2)."
+  "Carissa spinarum" = "Not yet recorded in Peninsular Malaysia (Middleton_2011_2 question 2)."
 )
 
 out <- bind_rows(
