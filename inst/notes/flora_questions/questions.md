@@ -5,7 +5,7 @@
 
 <img src="../../figures/logo.png" alt="MYtraits logo" width="120" />
 
-*Updated 2026-12-28.*
+*Updated 2026-12-29.*
 
 **Thank you for helping the MYtraits project.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Your answers decide how we score these cases, in the floras done so far and in every flora we add later.
 
@@ -97,14 +97,15 @@ Floras: Ashton_2004, DeWilde_2000, DeWilde_2007, DeWilde_2018, DeWilde_2021 (Cor
 
 **When a fruit falls apart into units (Annonaceae monocarps, follicles, Pandanus phalanges), is the single unit the right thing to measure as the fruit?**
 
-Floras: Beentje_2023, Jones_1995, Middleton_2004, Turner_2014, Wilkie_2011 (Annonaceae, Apocynaceae, Pandanaceae, Rutaceae, Sterculiaceae). Rows affected: 657.
+Floras: Beentje_2023, Jones_1995, Middleton_2004, Middleton_2011, Turner_2014, Wilkie_2011 (Annonaceae, Apocynaceae, Pandanaceae, Rutaceae, Sterculiaceae). Rows affected: 657.
 
 <details>
-<summary>The 5 questions this item covers</summary>
+<summary>The 6 questions this item covers</summary>
 
 - **Beentje_2023 q2** (Pandanaceae): Phalanges. In P. dubius, P. kaida, P. odorifer and P. tectorius the drupes are fused into phalanges (multi-carpellate units that fall as one). Phalange sizes are scored as fruit_length and fruit_width with entity_measured = phalange (17 rows; P. odorifer and P. tectorius by hand in raw/manual_rows.csv because the size is two clauses after the word). AusTraits (ABRS_2023) scores Pandanus polydrupes the same way. P. klossii "drupes ... 60--100 x 20--39 mm" are connate in phalanges but printed as drupes and scored without entity_measured. Confirm.
 - **Jones_1995 q8** (Rutaceae): In Melicope, Lunasia, Tetractomia and Zanthoxylum the fruit is a group of follicles; the follicle size ("follicles 3--5 mm long", "3--6 mm in diameter") is scored as fruit_length / fruit_width with entity_measured follicle. Confirm, or keep follicle sizes unmapped.
 - **Middleton_2004 q3** (Apocynaceae): What a fruit is. The two carpels usually ripen into separate parts. In Alstonia, Dyera, Kibatalia, Tabernaemontana and Voacanga sizes and shapes are of one follicle (entity_measured follicle, as in Wilkie_2011), and in Ochrosia of one drupe of the pair (entity_measured mericarp, the source's word). Fruits of Kopsia and Ochrosia have three sizes ('14--42.4 x 5.5--15.5 x 8--22 mm', K. arborea, p. 37), scored as length, width and height in the printed order (8 species), although the third is often larger than the second in Kopsia. Confirm the part measured and the order.
+- **Middleton_2011 q4**: What a fruit is. The two carpels ripen into a pair of separate parts, and sizes and shapes are of one of them (entity_measured follicle), as in Middleton_2004 question 3. The fruit of Parsonsia is one follicle made of both carpels and has the same label. The two joined follicles of Wrightia pubescens subsp. lanitii have entity_measured connate follicles. Confirm.
 - **Turner_2014 q1** (Annonaceae): Monocarp as the fruit. The Annonaceae fruit is apocarpous: each carpel becomes a free monocarp, often stalked ("Monocarps to 6, ellipsoidal to globose, to 6 cm long, to 4 cm diameter ...; stipes 3--10 mm long"). Monocarp size, ripe colour, indumentum, wall thickness and seeds per monocarp are scored as fruit_length / fruit_width / fruit_colour / fruit_surface_hairs / fruit_wall_thickness / seeds_per_fruit with entity_measured = monocarp (about 640 rows), as the fruitlet of a syncarp is scored elsewhere (Beentje_2023). The number of monocarps per fruit and the monocarp stipe length stay unmapped (candidate traits). Confirm the monocarp as the measured fruit.
 - **Wilkie_2011 q1** (Sterculiaceae): Follicle and fruit carpel as the fruit. Most genera have an apocarpous fruit: free follicles from one flower (Sterculia, Firmiana, Scaphium, Pterocymbium, Pterygota; "Fruit a cluster of 1--5 red woody follicles; follicles oblong, c. 9 cm long, c. 5 cm wide") or free samaroid or woody carpels (Heritiera; "Fruit carpels samaroid, ... 4--8 cm long, 1.5--3 cm diameter"). Follicle and carpel size, colour, shape, indumentum, dehiscence and seeds per follicle are scored as the fruit traits with entity_measured = follicle or fruit carpel, as the Annonaceae monocarp (Turner_2014 question 1); "samaroid" carpels give fruit_type = samara. The number of follicles per fruit, the follicle stalk and the nut and wing sizes of a samaroid carpel stay unmapped. Confirm the follicle and fruit carpel as the measured fruit.
 
@@ -129,35 +130,56 @@ Floras: Ashton_2011, Chai_2002, DeKok_2023, Mabberley_2007, Ng_2002, Pinard_2002
 
 **In flowers with a single perianth whorl (tepals, no petals), may tepal or perianth-lobe length and number be recorded as sepal length and perianth part count?**
 
-Floras: CampbellGasis_1996, Cheek_2012, DeWilde_2018, Kiew_2010, Kochummen_2000, Soepadmo_1996, Soepadmo_2000, Tawan_2004, Wilkie_2011 (Balanophoraceae, Fagaceae, Moraceae, Myristicaceae, Scyphostegiaceae, Sterculiaceae, Thymelaeaceae, Ulmaceae). Rows affected: 524.
+Floras: CampbellGasis_1996, Cheek_2012, DeWilde_2018, Kiew_2010, Kochummen_2000, Latiff_1996, Soepadmo_1996, Soepadmo_2000, Tawan_2004, Wilkie_2011, Yao_2015 (Aristolochiaceae, Balanophoraceae, Fagaceae, Moraceae, Myristicaceae, Nyctaginaceae, Scyphostegiaceae, Sterculiaceae, Thymelaeaceae, Ulmaceae). Rows affected: 529.
 
 <details>
-<summary>The 8 questions this item covers</summary>
+<summary>The 10 questions this item covers</summary>
 
 - **CampbellGasis_1996 q4** (Scyphostegiaceae): Perianth counts from "perianth 6-lobed (3 outer and 3 inner tepals), ... connate" (p. 375): flower_perianth_parts_count 6, flower_perianth_whorls_count 2 and flower_perianth_merism 3, all at genus rank only (numbers are not copied down). Confirm that the lobes of a connate perianth count as parts. flower_perianth_fusion_categorical is not scored: male lobes are "shorter than the tube" and female lobes "longer than the tube". Should it be scored (for example perianth_parts_partially_fused, by sex)?
 - **Cheek_2012 q4**: Tepals and valves. Nepenthes flowers have one whorl of four tepals and no petals; male-flower tepal length is scored as flower_sepal_length (10 species, entity_measured male flower). Capsule valve length ("Fruits: valves 25--29 x 2.2--2 mm") is scored as fruit_length (7 species); N. ampullaria and N. benstonei give fruit length directly. Confirm both mappings or keep them unmapped pending tepal and valve traits.
 - **DeWilde_2018 q5** (Myristicaceae): Perianth lobes. 'lobes 3 or 4 (or 5)' and 'perianth 3-lobed' (a uniseriate, gamophyllous perianth) are scored as flower_perianth_merism, per sex in entity_measured. Confirm.
 - **Kiew_2010 q5** (Balanophoraceae): Mapping checks for male flowers. (a) The bract under each male flower ("bracts truncate, c. 5 x 4 mm", "upper bracts ... 3--4 mm long") is scored as flower_bract_length for 5 Balanophora species (7 rows); spadicles of the female inflorescence are not. (b) B. fungosa var. indica "anthers (3--)4--5(--6)" (p. 72), anthers united in a synandrium, is scored as flower_fertile_stamens_count (4 rows). (c) Tepal lengths are scored as flower_sepal_length (provisional Cheek_2012 rule), with median and lateral tepals as separate entity_measured values for B. hansenii, B. latisepala and B. papuana. Confirm or change these three mappings.
+- **Latiff_1996 q1** (Nyctaginaceae): One perianth whorl. The flowers have a perianth and no separate petals, as in Tawan_2004 question 1. The number of perianth lobes is scored as flower_perianth_merism (5 rows), the tube shape as flower_shape, its colour as flower_colour, and the length of the whole perianth ("perianth 2.5--7 mm long", p. 255) as flower_length with entity_measured = perianth (3 rows, Pisonia grandis and P. umbellifera). Confirm, or leave the length unscored?
 - **Soepadmo_1996 q4** (Ulmaceae): Perianth lobes (one whorl, no petals) are scored as sepals: length and width to flower_sepal_length and flower_sepal_width, number to flower_perianth_merism, as in Soepadmo_2000 question 1. Confirm.
 - **Soepadmo_2000 q1** (Fagaceae): Perianth lobes. Fagaceae flowers have one perianth whorl of lobes (tepals) and no petals. Lobe length ("perianth lobes acute, c. 2 x 1 mm") is scored as flower_sepal_length (130 rows, male and female flowers in entity_measured), following the provisional Cheek_2012 question 4 rule, and "perianth 6-lobed" as flower_perianth_parts_count (66 rows). Confirm both mappings (a second family for the Cheek_2012 rule).
 - **Tawan_2004 q1** (Thymelaeaceae): One perianth whorl. The family has 'corolla absent or represented by petaloid appendages' (p. 433). The perianth is therefore read as one whorl, the calyx: the number of calyx lobes is scored as flower_perianth_merism (14 rows, family, genera and Gonystylus othmanii), and the size of a free lobe ('lobes deltoid, 3--5 x 2--3 mm') as flower_sepal_length and flower_sepal_width with entity_measured 'calyx lobe' (115 rows, 34 species). The shape of the calyx tube ('cupular', 'cylindrical') is scored as flower_shape. Confirm, or say that the lobes of a calyx tube should not be scored as sepals.
 - **Wilkie_2011 q2** (Sterculiaceae): Calyx as the perianth. Most genera have no corolla ("corolla absent"). Calyx lobe length ("calyx campanulate, c. 4 mm long, 5-lobed, lobes ovate, acute, c. 1 mm long") is scored as flower_sepal_length with entity_measured = calyx lobe, as Nooteboom_2010 question 2; the whole calyx or tube length ("calyx tubular, 15--30 mm long", Firmiana malayana) stays unmapped as a candidate flower_length. Calyx lobe number ("calyx (4--)5-lobed") is scored as flower_perianth_merism only when the flower has no corolla (DeWilde_2018 question 4 for a one-whorled perianth); with a corolla, its lobes are counted. Confirm, and decide whether the whole calyx length of an apetalous flower should be flower_length (entity_measured calyx).
+- **Yao_2015 q1** (Aristolochiaceae): One perianth whorl. The flower has a petal-like perianth of one whorl and no corolla. Its length and diameter are scored as flower_length and flower_diameter (entity_measured perianth). The 3 perianth lobes are scored as flower_perianth_merism, and the size of a lobe in Thottea ('perianth lobes broadly ovate, 6--10 x 9--13 mm') as flower_sepal_length and flower_sepal_width with entity_measured 'perianth lobe', as in Cheek_2012 (question 4) and Tawan_2004. In Aristolochia the tube length is scored as flower_tube_length; unmapped are the utricle (the swollen chamber at the base), its stalk, and the front and rear lobes of the limb, as is the cup at the base of the Thottea perianth. Should lobe sizes move to flower_tepal_length and flower_tepal_width? That change would reach other datasets (deferred).
 
 </details>
 
 ### `wing_in_size`
 
-**Should fruit or seed sizes that include a wing (or wing-like calyx lobes) be recorded as fruit or seed size, or only sizes of the body without the wing?**
+**Should fruit or seed sizes that include a wing, a beak or wing-like calyx lobes be recorded as fruit or seed size, or only sizes of the body without them?**
 
-Floras: Ashton_2004, Berhaman_1995, Hou_2000, Kochummen_1995_2 (Bignoniaceae, Celastraceae, Dipterocarpaceae). Rows affected: 455.
+Floras: Ashton_2004, Berhaman_1995, Hou_2000, Kochummen_1995_2, Middleton_2011 (Bignoniaceae, Celastraceae, Dipterocarpaceae). Rows affected: 455.
 
 <details>
-<summary>The 4 questions this item covers</summary>
+<summary>The 5 questions this item covers</summary>
 
 - **Ashton_2004 q1** (Dipterocarpaceae): Winged fruit size. The dipterocarp fruit is a nut held in a persistent calyx whose lobes expand into wings ("Fruits: calyx lobes unequal, 3 longer lobes spatulate, to 15 x 2.8 cm ... Nuts ovoid, to 3 x 2 cm"). The nut size is scored as fruit_length / fruit_width with entity_measured = nut (441 rows); the wing (calyx lobe) sizes stay unmapped (601 unmapped 'fruit calyx \| size' rows). Confirm the nut as the measured fruit, and decide whether a fruit-wing length trait should be added to traits.yml (it is the main dispersal character of the family).
 - **Berhaman_1995 q9** (Bignoniaceae): Seed sizes are inconsistent about the wing: included for D. spathacea and O. indicum ("including the wing"), excluded for R. ramiflora ("the wing 6--7 mm" given separately), not stated for Deplanchea bancana and R. pinnata subsp. acuminata. All are scored as seed_length and seed_width with the wing status in notes. Keep all, or drop the sizes that include or may include the wing?
 - **Hou_2000 q4**: Winged fruit sizes. Koompassia "8--12.5 x 2--3.5 cm (including the wing)" and Peltophorum "10--15 x 2--4 cm (including wing-like extension of 4--5 mm wide)" are scored as fruit_length and fruit_width with a note that the wing is included (5 species). Confirm, or keep sizes that include a wing unmapped as for Dipterocarpaceae calyx wings (Ashton_2004).
 - **Kochummen_1995_2 q4** (Celastraceae): Seed size with the wing. Seeds of Kokoona littoralis, K. ovatolanceolata, K. reflexa, Lophopetalum beccarianum and L. rigidum are measured 'including the wing' (13 seed_length and seed_width rows, e.g. '9--11 x 2.5 cm including the wing', p. 129). Kokoona leucoclada ('c. 12 x 2.5 cm', p. 125) and seven other Lophopetalum species are of similar size but do not say so. All are scored as seed length and width, with a note where the wing is stated. Should sizes that include the wing be left out of seed_length and seed_width, and do the unlabelled ones include it too?
+- **Middleton_2011 q3**: What a seed length covers. Most seeds have a long beak that carries the hairs. Where the text measures the 'seed grain' the beak is left out, and the rows have entity_measured seed grain. 'Seeds 13--35 x 4--7 mm with a beak 4--19 mm long' (Chonemorpha fragrans, p. 133) and 'seed grains 11--30 x 3--4.8 mm of which rostrate apex 3.2--19 mm long' (C. verrucosa, p. 134) seem to include it. All are scored as seed_length. Confirm, or say that lengths with the beak should be left out.
+
+</details>
+
+### `unnamed_species`
+
+**Have these unnamed species ('sp. 1', 'incompletely known species') been identified since, and should described but unnamed species be recorded?**
+
+Floras: Ashton_2011, Chai_2002, Chung_2002, Kiew_2002, Madani_1995, Tawan_2004, Wong_1996 (Loganiaceae, Myrtaceae, Oleaceae, Proteaceae, Rhizophoraceae, Sapotaceae, Thymelaeaceae). Rows affected: 421.
+
+<details>
+<summary>The 6 questions this item covers</summary>
+
+- **Chai_2002 q5** (Sapotaceae): Incompletely known species. Pouteria sp. 1 ("Incompletely known species", p. 342; two Sandakan collections) has a full description but no name. Following the skill it is not scored: its description is kept as unmapped rows and it is not a copy-down member. Decide whether described, unnamed species should be scored under their printed label.
+- **Chung_2002 q2** (Proteaceae): An unnamed species. 'Helicia sp. A' (p. 189, Clemens 55095, from c. 3400 m on Mt. Kinabalu) is not scored. Has it been named since?
+- **Kiew_2002 q7** (Oleaceae): Incompletely known species. Chionanthus sp. 1, sp. 2 and sp. 3 (pp. 158--159) have no name and are described but not scored (48 unmapped rows), as for Gonystylus sp. 1 in Tawan_2004. Two of their specimens are also cited under a named species: Wong WKM 1394 under C. curvicarpus (p. 140) and sp. 2, Haviland 2167 under C. palustris (p. 147) and sp. 3. Have these species been identified since 2002?
+- **Madani_1995 q2** (Rhizophoraceae): Unnamed species. Carallia sp. 1 to 5 (pp. 332--334) are described but not scored. Have any been named since?
+- **Tawan_2004 q4** (Thymelaeaceae): Incompletely known species. Aquilaria sp. 1 (p. 447) and Gonystylus sp. 1 (p. 474), each without a name and known from few collections, are described but not scored; their descriptions are 145 unmapped rows, as for Pouteria sp. 1 in Chai_2002. Have they been identified since 2004?
+- **Wong_1996 q2** (Loganiaceae): Fagraea sp. A (p. 193), an epiphytic shrub of riverside forest in Sarawak with winged petioles, had no name in 1996 and is not scored. Has it been named since? If so, its growth form and leaf base can be added.
 
 </details>
 
@@ -165,10 +187,10 @@ Floras: Ashton_2004, Berhaman_1995, Hou_2000, Kochummen_1995_2 (Bignoniaceae, Ce
 
 **Are these nearest-category matches of flora terms acceptable, e.g. fissured to furrowed, rugose to rough, hesperidium to berry, nodding to pendent, partly deciduous to semi-deciduous, lamellar to laminar placentation?**
 
-Floras: Adema_1996, Ashton_2004, Ashton_2011, Berhaman_1995, Bojo_1995, CampbellGasis_1996, Chai_2002, Cheek_2012, Hou_2000, Jones_1995, Kochummen_1995, Ng_2002, NorEzzawanis_2010_2, Pinard_2002, Prance_2012_2, Pungga_1996, SyahidaEmiza_2013_2, Wilkie_2011, Wong_1995, Yao_2010 (Anisophylleaceae, Bignoniaceae, Burseraceae, Casuarinaceae, Dipterocarpaceae, Ebenaceae, Lecythidaceae, Myrtaceae, Opiliaceae, Rutaceae, Sapindaceae, Sapotaceae, Scyphostegiaceae, Sonneratiaceae, Sterculiaceae). Rows affected: 413.
+Floras: Adema_1996, Ashton_2004, Ashton_2011, Berhaman_1995, Bojo_1995, CampbellGasis_1996, Chai_2002, Cheek_2012, Chung_2002, Hou_2000, Jones_1995, Kochummen_1995, Middleton_2011, Ng_2002, NorEzzawanis_2010_2, Pinard_2002, Prance_2012_2, Pungga_1996, SyahidaEmiza_2013_2, Wilkie_2011, Wong_1995, Yao_2010 (Anisophylleaceae, Bignoniaceae, Burseraceae, Casuarinaceae, Dipterocarpaceae, Ebenaceae, Lecythidaceae, Myrtaceae, Opiliaceae, Proteaceae, Rutaceae, Sapindaceae, Sapotaceae, Scyphostegiaceae, Sonneratiaceae, Sterculiaceae). Rows affected: 414.
 
 <details>
-<summary>The 24 questions this item covers</summary>
+<summary>The 26 questions this item covers</summary>
 
 - **Adema_1996 q14** (Sapindaceae): The family description says anthers are 'introrse or latero-introrse'. Latero-introrse is scored as introrse, so both words give one level and flower_anther_orientation = introrse is copied from the family to 59 member taxa that do not state anther orientation (#121). Confirm, or keep latero-introrse as a separate term so the family statement is not copied.
 - **Ashton_2004 q5** (Dipterocarpaceae): Crown shape. Habit clauses such as "crown hemispherical, rather even" and "crown dark, dense, hemispherical" are scored as plant_canopy_form (hemispherical, spreading; dense -\> dense-crowned; open -\> open-crowned; 100 rows). Confirm these mappings.
@@ -179,9 +201,11 @@ Floras: Adema_1996, Ashton_2004, Ashton_2011, Berhaman_1995, Bojo_1995, Campbell
 - **Chai_2002 q4** (Sapotaceae): Pericarp and testa. The fruit sentence is followed by a pericarp piece ("Fruits subglobose, 2--2.5 x 1--1.5 cm, 1-seeded; pericarp thin, densely yellowish tomentose") and the seed sentence by a testa piece ("testa glabrous, brown"; family "testa glossy, brown to black"). Pericarp indumentum is scored as fruit_surface_hairs, "pericarp fleshy" as fruit_fleshiness = fleshy, pericarp thickness as fruit_wall_thickness and a ripening pericarp colour as fruit_colour; testa colour, gloss and hairs as seed_colour, seed_surface_reflectivity and seed_surface_hairs. The family "testa glossy" is copied down to member species. Confirm the pericarp and testa as the fruit and seed surfaces.
 - **Cheek_2012 q6**: Seed surface. The central seed body is "papillate" (N. gracilis) or "tuberculate" (N. macfarlanei, N. ramispina), scored as seed_surface_texture bumpy; "rugose" (N. sanguinea) as rough; "smooth" (N. gracillima) as smooth. The appendages are not described for texture. Confirm these mappings.
 - **Cheek_2012 q7**: Genus mappings copied to all ten species: "a paniculoid thyrse or raceme" scored as inflorescence_type panicle raceme (genus only; "terminal" copied); "placentation lamellar" as laminar; "obligate outbreeders" (Reproductive biology) as breeding_system allogamy; male flowers lacking a gynoecium and female flowers lacking an androecium as flower_structural_sex_type unisexual. Confirm.
+- **Chung_2002 q4** (Proteaceae): 'Subterminal' inflorescences. They are scored as terminal (Helicia excelsa, H. obovata, H. pterygota; pp. 174--182). Confirm.
 - **Hou_2000 q3**: Fruit type. "pod" is scored as fruit_type legume (Copaifera "dehiscent pods", Crudia "Fruits (pods)", subfamily "usually a pod"; new shared dictionary row) and "drupaceous" as drupe (shared row; Dialium and Uittienia, indehiscent with a crustaceous exocarp). The other genera print no type word (Afzelia, Intsia, Sindora, Saraca, Sympetalandra: dehiscent 2-valved woody pods; Cassia, Cynometra, Peltophorum: indehiscent; Koompassia: winged) and get no fruit_type. Should all Caesalpinioideae fruits be legume (dehiscent) or legume_indehiscent, and should drupaceous legumes be drupe or legume_indehiscent?
 - **Jones_1995 q5** (Rutaceae): Mapping misfits: "hesperidium" (Citrus) is scored as fruit_type berry; white embryo or cotyledons (Citrus) as embryo_colour colourless; "scandent" as plant_growth_form climber (Zanthoxylum); birds and "fruit- and seed-eating animals" as dispersal_syndrome zoochory. Confirm these levels.
 - **Kochummen_1995 q7** (Burseraceae): Mapping decisions from the family description: "anthers dehiscing inwards" scored as introrse; "disc ... nectariferous" scored as nectar_produced and copied to all taxa; seedling "first 2 leaves opposite or alternate" scored as paired/single (Santiria species: paired); "male and female on separate trees" scored as dioecious. Confirm.
+- **Middleton_2011 q8**: Torulose fruits. 'Torulose' (swollen at each seed; Urceola torulosa, Parameria and Epigynum) is scored fruit_shape = constricted, 'elongate and constricted between the seeds'. The level moniliform means deeply constricted, like a string of beads. Confirm.
 - **Ng_2002 q4** (Ebenaceae): "not subglaucous below". Several species say the leaves are "not subglaucous below" to contrast them with close relatives. This is scored leaf_glaucousness not_glaucous, and "subglaucous below" as glaucous. Confirm the negative score; elsewhere a negation only blocks the glaucous rows.
 - **NorEzzawanis_2010_2 q8** (Casuarinaceae): Judgement mappings to check: bark greyish brown -\> brown; inner bark pale brown -\> brown_light, pinkish -\> pink; bark scaly-fissured -\> furrowed; scale-leaf apex narrowly acute -\> acute; spike-like -\> spike; samaroid nut -\> samara (not nut); fruit pale yellow-brown -\> brown; anther golden brown (in life) -\> brown; crown "initially conical, then spreading with age" -\> spreading (conical has no level).
 - **Pinard_2002 q5** (Lecythidaceae): Leaves at the ends of twigs. "Leaves tufted at ends of twigs" (B. havilandii p. 112; "towards ends", B. hallieri p. 111) is scored as leaf_arrangement = clustered, like "clustered at ends of twigs" in the other species, as the key to genera uses the two words as alternatives; crowded and fasciculate both list tufted as a synonym. "Leaves in two or more whorls at ends of twigs" (B. macrocarpa p. 115) is scored as leaf_phyllotaxis = whorled, though these may be false whorls of spirally arranged leaves (the family description says spirally arranged). Confirm both.
@@ -201,15 +225,16 @@ Floras: Adema_1996, Ashton_2004, Ashton_2011, Berhaman_1995, Bojo_1995, Campbell
 
 **When sepals or petals are fused, should the length of the free lobes or of the whole calyx or corolla be recorded as sepal or petal length?**
 
-Floras: Chai_2002, DeKok_2023, DeWilde_2021, Kiew_2015, Middleton_2004, Nooteboom_2010 (Apocynaceae, Cornaceae, Ebenaceae, Nymphaeaceae, Sapotaceae, Symplocaceae). Rows affected: 406.
+Floras: Chai_2002, DeKok_2023, DeWilde_2021, Kiew_2015, Madani_1995, Middleton_2004, Nooteboom_2010 (Apocynaceae, Cornaceae, Ebenaceae, Nymphaeaceae, Rhizophoraceae, Sapotaceae, Symplocaceae). Rows affected: 406.
 
 <details>
-<summary>The 7 questions this item covers</summary>
+<summary>The 8 questions this item covers</summary>
 
 - **Chai_2002 q3** (Sapotaceae): Corolla lobes. Corolla lobe sizes ("corolla lobes oblong, c. 2.5 x 1 mm", "corolla c. 12 mm long, lobes 12--16, lanceolate") are scored as flower_petal_length and flower_petal_width with entity_measured = corolla lobe, following DeKok_2023 question 4. config/traits.yml now has flower_corolla_lobe_length ("the length of the free lobes of a fused (sympetalous) corolla"), which fits these rows better. Decide whether corolla lobe lengths should move to flower_corolla_lobe_length in this and the earlier datasets (DeKok_2023, Ng_2002 and others); the lobe width has no corolla-lobe trait.
 - **DeKok_2023 q4** (Ebenaceae): Corolla lobes and tube. The male and female corollas are measured by their tube ("corolla salver-form, white, tube c. 4 mm long") and their lobes ("lobes elliptic, 2--2.5 x 0.8--1.2 mm"); the flower itself is not measured. The tube length is scored as flower_tube_length with entity_measured "<sex> flower corolla tube" (141 rows; an unlabelled corolla length as "<sex> flower corolla", 19 rows), and the lobe length as flower_petal_length with entity_measured "<sex> flower corolla lobe" (145 rows). Confirm flower_petal_length for the lobes of a gamopetalous corolla, or ask for them to be unmapped.
 - **DeWilde_2021 q2** (Cornaceae): Length of the free calyx limb (11 unmapped rows; e.g. A. nobile, p. 158, "limb c. 2 mm long, ... lobes 5 (or 6), ... 1.5--2 mm long"). Lobe length is scored as flower_sepal_length (entity measured: calyx lobe); the limb and the "ovary and calyx" lengths have no trait. Is that right for a calyx that is joined to the ovary?
 - **Kiew_2015 q8** (Nymphaeaceae): In Barclaya the petals are connate into a tube; corolla-lobe length ("lobes 12--15, 7--9 x 3--5 mm") is scored as flower_petal_length and tube length as flower_tube_length (3 species). Confirm that corolla lobes count as petals for flower_petal_length.
+- **Madani_1995 q5** (Rhizophoraceae): Calyx lobes as sepals. The length and width of the calyx lobes are scored as sepal length and width; the length of the calyx tube is not scored. Confirm.
 - **Middleton_2004 q7** (Apocynaceae): Shape of corolla lobes. The lobes of the joined corolla are described for most species ('lobes elliptic or oblong', Kopsia arborea, p. 37) but left unscored: the trait list has a petal shape and no corolla lobe shape. Recommended: score them as flower_petal_shape with entity_measured corolla lobe, as the lobe width already is.
 - **Nooteboom_2010 q2** (Symplocaceae): Calyx. The calyx is printed as a whole ('calyx glabrous, 1.5--2.5 mm long') and by its lobes ('lobes 1--1.5 mm long'). The lobe length is scored as flower_sepal_length with entity_measured calyx lobe (47 rows); the whole calyx (limb) length stays unmapped (25 rows). Confirm, or score the calyx length instead.
 - **Nooteboom_2010 q7** (Symplocaceae): Corolla length. 'corolla 2--5 mm long' is scored as flower_length with entity_measured corolla (67 rows), by the user rule for corolla length. In subgen. Symplocos the corolla is 'divided nearly to the base' and petals are 'connate only at the very base', so the corolla length is in effect the petal length. Confirm flower_length, or score these as flower_petal_length.
@@ -232,21 +257,6 @@ Floras: Hou_2000, Jutta_2012, Kochummen_1995, Kochummen_1996, Mabberley_2007 (An
 
 </details>
 
-### `unnamed_species`
-
-**Have these unnamed species ('sp. 1', 'incompletely known species') been identified since, and should described but unnamed species be recorded?**
-
-Floras: Ashton_2011, Chai_2002, Kiew_2002, Tawan_2004 (Myrtaceae, Oleaceae, Sapotaceae, Thymelaeaceae). Rows affected: 369.
-
-<details>
-<summary>The 3 questions this item covers</summary>
-
-- **Chai_2002 q5** (Sapotaceae): Incompletely known species. Pouteria sp. 1 ("Incompletely known species", p. 342; two Sandakan collections) has a full description but no name. Following the skill it is not scored: its description is kept as unmapped rows and it is not a copy-down member. Decide whether described, unnamed species should be scored under their printed label.
-- **Kiew_2002 q7** (Oleaceae): Incompletely known species. Chionanthus sp. 1, sp. 2 and sp. 3 (pp. 158--159) have no name and are described but not scored (48 unmapped rows), as for Gonystylus sp. 1 in Tawan_2004. Two of their specimens are also cited under a named species: Wong WKM 1394 under C. curvicarpus (p. 140) and sp. 2, Haviland 2167 under C. palustris (p. 147) and sp. 3. Have these species been identified since 2002?
-- **Tawan_2004 q4** (Thymelaeaceae): Incompletely known species. Aquilaria sp. 1 (p. 447) and Gonystylus sp. 1 (p. 474), each without a name and known from few collections, are described but not scored; their descriptions are 145 unmapped rows, as for Pouteria sp. 1 in Chai_2002. Have they been identified since 2004?
-
-</details>
-
 ### `connective_appendage_length`
 
 **Dipterocarp anthers often have an appendage on the connective. Is recording it as present enough, or should its length relative to the anther (short or long) be recorded too?**
@@ -264,12 +274,13 @@ Floras: Ashton_2004 (Dipterocarpaceae). Rows affected: 308.
 
 **When does a vein along the leaf edge count as an intramarginal vein (vein loops, 'marginal vein', arching veins that fade out), and from what distance is it remote from the margin?**
 
-Floras: Ashton_2011, Chai_2002, Kiew_2002, Ng_2002, Wong_1995_2 (Ebenaceae, Hypericaceae, Myrtaceae, Oleaceae, Sapotaceae). Rows affected: 295.
+Floras: Ashton_2011, Beentje_2020, Chai_2002, Kiew_2002, Ng_2002, Wong_1995_2 (Aspleniaceae, Ebenaceae, Hypericaceae, Myrtaceae, Oleaceae, Sapotaceae). Rows affected: 300.
 
 <details>
-<summary>The 4 questions this item covers</summary>
+<summary>The 5 questions this item covers</summary>
 
 - **Ashton_2011 q4** (Myrtaceae): Intramarginal vein. Almost every Myrtaceae leaf description has an intramarginal vein piece ("intramarginal vein 2--3 mm within margin, looped"; "intramarginal veins 1(or 3), 3--6 mm within margin"). When it is described and not obscure, absent or hedged, it is scored as leaf_intramarginal_vein = intramarginal_vein_present (143 taxa). Its distance from the margin is not scored as leaf_intramarginal_vein_position (close_to_margin or remote_from_margin) because the treatment gives no threshold; the distance stays unmapped. Confirm presence, and decide whether a distance (e.g. "c. 1 mm within margin") should give a position level.
+- **Beentje_2020 q7** (Aspleniaceae): Marginal vein: the veins of A. nidus and A. phyllitidis are "united just before margin with a marginal vein" (pp. 183, 194), scored leaf_intramarginal_vein = intramarginal_vein_present, also for their varieties and subspecies. Confirm for ferns.
 - **Kiew_2002 q3** (Oleaceae): Marginal vein. The 'marginal vein 2--3 mm from margin' of Chionanthus and Olea is read as an intramarginal vein, a vein running along the leaf edge that joins the side veins (24 rows). Its distance from the edge has no numeric trait and is unmapped; the position (close to or remote from the margin) is not scored, because the source gives millimetres and no term. Confirm, and say which distance would count as remote.
 - **Ng_2002 q3** (Ebenaceae): Intramarginal vein. Ng's key to species (couplet 17, p. 34) defines "pronounced intramarginal veins" as lateral veins inarching and linking up, the linked portions strengthened as a continuous vein, and their absence as lateral veins "diminishing till inconspicuous", or arches not strengthened. Following that definition, descriptions saying the lateral veins are "(arching and) diminishing toward leaf margin" are scored leaf_intramarginal_vein absent, and veins "joining to form an intramarginal vein" present, with leaf_intramarginal_vein_position from "close to the margin" or "at a distance from the margin" (45 and 2 rows). Vein-loops, hedged statements and alternatives are not scored. Confirm the absent reading, and whether intramarginal vein-loops should count as an intramarginal vein.
 - **Wong_1995_2 q2** (Hypericaceae): Leaf veins of Cratoxylum (leaf_intramarginal_vein, 4 species). C. arborescens and C. glaucum (pp. 223, 225) have "a clear marginal vein", scored as present; C. cochinchinense and C. sumatranum (pp. 224, 226) have lateral veins "not joining to form a marginal vein", scored as absent. C. formosum and C. maingayi have vein-loops towards the margin and are left unscored. Agree?
@@ -280,7 +291,7 @@ Floras: Ashton_2011, Chai_2002, Kiew_2002, Ng_2002, Wong_1995_2 (Ebenaceae, Hype
 
 **Where a flora gives the angle between the lateral veins and the midrib, in degrees (40-60 degrees) or words ('almost perpendicular'), may we record it as the secondary vein angle?**
 
-Floras: Chai_2002, DeWilde_2000, DeWilde_2018, Middleton_2004, Soepadmo_2000, Wilkie_2011 (Apocynaceae, Fagaceae, Myristicaceae, Sapotaceae, Sterculiaceae). Rows affected: 281.
+Floras: Chai_2002, DeWilde_2000, DeWilde_2018, Middleton_2004, Middleton_2011, Soepadmo_2000, Wilkie_2011 (Apocynaceae, Fagaceae, Myristicaceae, Sapotaceae, Sterculiaceae). Rows affected: 283.
 
 <details>
 <summary>The 2 questions this item covers</summary>
@@ -307,11 +318,12 @@ Floras: Turner_2014 (Annonaceae). Rows affected: 270.
 
 **When a flora says only 'Parts glabrous', may we record both the leaves and the twigs as hairless?**
 
-Floras: Ashton_2011, Kochummen_2000 (Moraceae, Myrtaceae). Rows affected: 222.
+Floras: Andrews_2002, Ashton_2011, Kochummen_2000 (Aquifoliaceae, Moraceae, Myrtaceae). Rows affected: 226.
 
 <details>
-<summary>The question this item covers</summary>
+<summary>The 2 questions this item covers</summary>
 
+- **Andrews_2002 q4** (Aquifoliaceae): 'Glabrous climber' (Ilex stapfiana, p. 4; I. poiensis, p. 7). The leaves and twigs of these two species are not described separately as glabrous; both are scored glabrous from the habit sentence, with a note, as in Ashton_2011 question 3. Confirm.
 - **Ashton_2011 q3** (Myrtaceae): "Parts glabrous". 96 species descriptions say only "Parts glabrous." (the whole plant). It is scored as stem_hairs = glabrous and leaf_hairs_adult_leaves = glabrous on those species. "Young parts glabrous", "Exposed living parts ... hairy" and other whole-plant or multi-organ indumentum sentences stay unmapped (skill open question on indumentum sentences listing several organs, \#171). Confirm the "Parts glabrous" mapping.
 
 </details>
@@ -416,14 +428,30 @@ Floras: CampbellGasis_1996, Coode_2018, DeWilde_2000, DeWilde_2018, DeWilde_2021
 
 **Which colour should count as flower colour: the inside of the perianth, the corolla tube versus lobes, or tepals hidden inside a fig?**
 
-Floras: DeWilde_2018, Kiew_2015, Kochummen_2000 (Moraceae, Myristicaceae, Nymphaeaceae). Rows affected: 109.
+Floras: DeWilde_2018, Kiew_2015, Kochummen_2000, Yao_2015 (Aristolochiaceae, Moraceae, Myristicaceae, Nymphaeaceae). Rows affected: 109.
 
 <details>
-<summary>The 3 questions this item covers</summary>
+<summary>The 4 questions this item covers</summary>
 
 - **DeWilde_2018 q7** (Myristicaceae): Perianth colour. Most perianth colours follow an 'inside' clause ('inside glabrous, greenish creamy, pink or red', Knema genus; 'lobes inside greenish to yellowish'), so it is unclear whether they are the inside or the whole perianth; these stay unmapped and only a few flower colours are scored. Decide whether the inside colour of the perianth should be scored as flower_colour.
 - **Kiew_2015 q9** (Nymphaeaceae): Barclaya flower colour is scored from the corolla tube only (B. longifolia "deep purple or deep red", B. motleyi "dark red, purplish or greenish yellow", B. rotundifolia "deep violet-pink, dark red, pinkish maroon or brownish"). The lobes are coloured by series (outermost greenish, middle four magenta or pink-magenta, innermost white) and are unmapped. Mappings: violet-pink to pink; dark red, pinkish maroon and brownish to red_brown; purplish to blue_purple; greenish yellow to yellow_orange. Should the lobe colours be added, and are the mappings acceptable?
 - **Kochummen_2000 q8** (Moraceae): Tepals. Moraceae flowers have one perianth whorl. Following the provisional Cheek_2012 question 4 rule, tepal or perianth length is scored as flower_sepal_length (24 rows), tepal number as flower_perianth_parts_count (109 rows) and tepal colour as flower_colour (38 rows). In Ficus the tepals ("Tepals 4--7, free, red") sit inside the closed fig and are never seen by visitors; is flower_colour appropriate for them, or should Ficus tepal colour stay unmapped?
+- **Yao_2015 q8** (Aristolochiaceae): Flower colour. Only the ground colour is scored, not tinges, patches, veins or rims; 'purple-red' is scored as both blue_purple and red_brown. In T. kamarudiniana 'venation distinct, dark purple-red' (p. 24) is read as the colour of the veins. The inner surface in T. terengganuensis is cream or entirely dark purple-red (Note, p. 43). Confirm the reading of T. kamarudiniana.
+
+</details>
+
+### `leaf_index`
+
+**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
+
+Floras: Hovenkamp_2013, Prance_2012, Wilkie_2011 (Chrysobalanaceae, Polypodiaceae, Sterculiaceae). Rows affected: 109.
+
+<details>
+<summary>The 3 questions this item covers</summary>
+
+- **Hovenkamp_2013 q2** (Polypodiaceae): Index values: "index 2--4" after a lamina, pinna, scale or sorus is length divided by width. All 105 rows are unmapped, as the extraction issue asked, although leaf_length_to_width_ratio is scored from printed ratios in Prance_2012. Decide whether the lamina index should be scored as leaf_length_to_width_ratio.
+- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
+- **Wilkie_2011 q7** (Sterculiaceae): Leaf length to width ratio. Scaphium blades are "1.7--2 times as long as wide"; this is scored as leaf_length_to_width_ratio (unit {dimensionless}), as the printed leaf index of Prance_2012 question 7. Confirm.
 
 </details>
 
@@ -467,17 +495,98 @@ Floras: Adema_1996, Berhaman_1995, CampbellGasis_1996, Cheek_2012, DeKok_2023, H
 
 </details>
 
+### `suspect_values`
+
+**These printed values look like misprints (unit slips, lost decimals, width larger than length, reversed ranges); should each be kept as printed, corrected, or dropped?**
+
+Floras: Adema_1996, Andrews_2002, Ashton_2004, Ashton_2011, Beentje_2023, Berhaman_1995, Chung_2002, DeWilde_2000, DeWilde_2007, Hou_2000, Hovenkamp_2013, Jones_1995, Jutta_2012, Kiew_2002, Kiew_2010, Kochummen_1995_2, Kochummen_1996, Kochummen_2000, Kulip_1995, Madani_1995, Middleton_2011, Nooteboom_2013, NorEzzawanis_2010, Pereira_1996, Phoon_2012, Pinard_2002, Prance_1995, Prance_2012_2, Schirarend_1995, SyahidaEmiza_2013, Tawan_2004, Wong_1995, Wong_1996, Yao_2015 (Anacardiaceae, Anisophylleaceae, Aquifoliaceae, Aristolochiaceae, Balanophoraceae, Bignoniaceae, Celastraceae, Chrysobalanaceae, Cibotiaceae, Crypteroniaceae, Cycadaceae, Davalliaceae, Dipterocarpaceae, Lecythidaceae, Loganiaceae, Moraceae, Myristicaceae, Myrtaceae, Olacaceae, Oleaceae, Pandaceae, Pandanaceae, Polygalaceae, Polypodiaceae, Proteaceae, Rhamnaceae, Rhizophoraceae, Rutaceae, Sapindaceae, Simaroubaceae, Thymelaeaceae). Rows affected: 54.
+
+<details>
+<summary>The 44 questions this item covers</summary>
+
+- **Adema_1996 q7** (Sapindaceae): Zollingeria borneensis (p.374): bracts and bracteoles printed '0.6-12 x 0.1-0.4 mm'. 12 mm is implausible for acicular bracts 0.1-0.4 mm wide; it may be a lost decimal point (0.6-1.2). Rows are scored as printed (maximum 12 mm). Keep, correct via source_fixes.csv, or drop?
+- **Adema_1996 q8** (Sapindaceae): Lepisanthes ramiflora (p.322): 'Small tree or shrub to 22 m tall' is scored plant_height maximum 22 m as printed, although a small tree to 22 m is odd. Keep or flag as a probable slip?
+- **Andrews_2002 q2** (Aquifoliaceae): A fruit size that looks misprinted. Ilex revoluta has fruits '0.5--0.8 mm diameter' (p. 6), far smaller than in any other species (2--10 mm). Not scored. Is it 0.5--0.8 cm?
+- **Ashton_2004 q9** (Dipterocarpaceae): Width larger than length. Dipterocarpus costulatus flower "buds to 3 x 5 cm" (p. 101) is scored as printed (bud_length 3 cm, bud_width 5 cm); other Dipterocarpus buds are 0.5--2 cm wide, so "3 x 0.5 cm" may be intended. Decide whether to repair it or drop the width. Likewise Vatica globosa "petiole 0.7--1.5 mm long" (p. 367; other Vatica petioles are 0.5--2 cm) is scored as printed; 0.7--1.5 cm may be intended.
+- **Ashton_2011 q6** (Myrtaceae): Possible misprints. Two printed values may be misprints whose intended value is not certain; they are not scored and stay unmapped. (a) The Osbornia genus description (p. 110, PDF 31; page image checked) prints "Seeds 12, obovoid", while its ovary is "imperfectly 1--2-locular" (seeds_per_fruit; 1--2?). (b) Syzygium fossiramulosum (p. 209) is a "Subcanopy tree to 8 m tall, c. 12 mm diameter" (plant_diameter_breast_height; 12 cm?). Decide the value to score for each, or leave them unscored. (c) Six leaf blade sizes print an average outside its own range and are scored as printed: Syzygium houttuynii width c. 3 (3.5--9) cm, S. jaherii width c. 3 (1.5--2.5) cm, S. peregrinum width c. 16 (2--7) cm, S. valdecoriaceum length c. 18 (8--15) and width c. 9 (3--6) cm, and Tristaniopsis anomala width c. 1.1 (3--6.7) cm. Keep the averages, or drop them and keep the ranges?
+- **Beentje_2023 q10** (Pandanaceae): Source inconsistency. F. imbricata "berry to 10--26 x 24 mm" (p. 161) is wider than its syncarp ("2.5--4.5 x 1.5--1.7 cm") and is not scored. Supply the intended berry size if known.
+- **Berhaman_1995 q2** (Bignoniaceae): R. ramiflora flowers are "erect on curved pedicels of c. 20 cm long" (p. 44) in racemes 11--14 cm long. A 20 cm pedicel is longer than the inflorescence, so the unit may be mm. The clause is kept unmapped and pedicel_length is not scored. Should it be scored as 20 mm, or stay unmapped?
+- **Chung_2002 q1** (Proteaceae): Measurements that look misprinted. The unlobed leaves of Heliciopsis artocarpoides have a petiole '(0.5--)0.8--1.4 mm long' and 1--3 mm thick, while the key gives 8--14 cm (both p. 191). The length is not scored. Should it be 8--14 cm? The perianth of Helicia obovata is printed '(12--16--)25--28 mm' (p. 177); only 25--28 mm is scored. Is 12--16 mm the length in bud?
+- **DeWilde_2000 q8** (Myristicaceae): Source typo. Horsfieldia sterilis (printed 392) reads "Fruits 4--10 per spike-like infructescence, ellipsoid, 2.2--1.8 cm long", a range printed high to low; perhaps a size "2.2 x 1.8 cm". The clause is kept unmapped and no fruit size is scored for this species. Decide: leave unmapped, or repair (and to what).
+- **DeWilde_2007 q5** (Polygalaceae): Pistil of X. rectum 'c. 3 m long' (p. 278) must be a misprint, probably for 3 mm. The petals are c. 8 mm long. It is left unscored. Confirm the unit.
+- **Hou_2000 q9**: Peltophorum dasyrhachis seeds "4--8, flat, 0.1--1.2 x 0.5 cm" (p. 159). A 1 mm seed length is unlikely next to P. pterocarpum "1--1.2 x 0.5 cm"; 0.1 may be a typo for 1. It is scored as printed (seed_length minimum 0.1 cm). Fix to 1, drop the minimum, or keep?
+- **Hovenkamp_2013 q4** (Polypodiaceae): Probable misprints and a contradiction: not scored are the fertile lamina of Leptochilus macrophyllus var. pedunculatus "8 x 21.5 cm" (p. 140, perhaps 8--21.5 cm long), pinna length of Drynaria quercifolia "1--25(--30) x 2--4.5 cm, index 4--6" (p. 115), rhizome thickness of Microsorum scolopendria "8--7 mm" (p. 159) and scale index of Goniophlebium prainii "3.5--2.2" (p. 124). Scored as printed are sterile stipes of Pyrrosia lanceolata "to 3(--5) mm" next to fertile stipes in cm (p. 171) and fertile stipes of P. piloselloides "to 0.5(--1) mm" (p. 178). Ecology of P. longifolia (p. 174) gives rocks as usual ("epiphytes ... as well as lithophytic") and then as rare ("rarely lithophytic"); the first is scored. Give the intended values.
+- **Jones_1995 q2** (Rutaceae): Burkillanthus malaccensis fruits are printed "10--8 x 8--11 cm" (p. 362), a reversed range. Fruit length is not scored; fruit width (8--11 cm) is. Confirm, or drop the width as well.
+- **Jones_1995 q3** (Rutaceae): Maclurodendron pubescens sepals are printed "c. 7 mm long" (p. 382), against petals c. 2 mm long and flowers 1.5--2 mm wide in bud; the genus has minute sepals and the two other species have sepals 0.5--1 mm. The value (7 mm) is scored as printed. Keep, drop, or read as 0.7 mm?
+- **Jutta_2012 q4** (Cycadaceae): Probable source typo. C. clivicola subsp. clivicola pinnae are printed "to 27 x 12 mm" (p. 156), but its leaves are to 200 cm, the genus gives pinnae to 50 x 2.5 cm, and the other species have pinnae 220--500 mm long. 27 cm (270 mm) is likely intended. The size is not scored. Confirm a source fix (27 mm -\> 27 cm) or leave unscored.
+- **Kiew_2002 q1** (Oleaceae): Sizes that look misprinted. Schrebera kusnotoi (p. 168): bracts '5--5 x 1.5--2 mm' and fruits 'expanding to 3.3--2.7 cm long and c. 1.5 cm wide'. The bract length and the fruit widths are not scored; the bract width is. Scored as printed: Chionanthus sabahensis bracts 'c. 0.75 cm long' (p. 157), where the scarious bracts of the other Chionanthus species are 1--4 mm long, and Ligustrum glomeratum bracts 'c. 3 cm long' (p. 161; mm?). Give the intended values if known.
+- **Kiew_2010 q4** (Balanophoraceae): Probable source typo, B. hansenii (p. 74): "median tepals broad, truncate, 2.5--4 x 2--3.5 cm" and "synandrium white, 0.5--2.5 cm long", beside "lateral tepals ... 2--4 x 1--3 mm" and "pedicels 2--10 mm". The flowers are under 1 cm elsewhere in the genus, so mm is likely, but it is not certain, so no repair was made: the median tepal size and the synandrium length stay unmapped, and only the lateral tepals are scored. Should cm be repaired to mm (2 values) and the median tepals scored?
+- **Kochummen_1995_2 q6** (Celastraceae): Reversed seed-width range. Lophopetalum beccarianum seeds are printed '4.5 x 1.5--1.2 cm' (p. 132), with the minimum above the maximum. The width is unmapped; the length (4.5 cm) is scored. Was 1.2--1.5 cm meant?
+- **Kochummen_1996 q6** (Anacardiaceae): Reversed leaf-length range. Gluta macrocarpa leaves "oblanceolate or elliptic, 7.5--2 x 2.5--5 cm, rarely larger to 25 cm x 9.5 cm" (p. 27): the length range is printed with the minimum above the maximum (perhaps 7.5--20 cm). The leaf length is unmapped; the width (2.5--5 cm) is scored. Check the printed edition and give the intended range, or confirm leaving it unmapped.
+- **Kochummen_2000 q6** (Moraceae): Ficus cumingii height. The habit is printed "Dioecious shrub, up to 4 cm tall" (p. 268), probably a misprint for 4 m. The height is not scored and the clause is kept unmapped. Score it as 4 m, or leave it?
+- **Kulip_1995 q1** (Simaroubaceae): Height of Allantospermum borneense (plant_height, 1 row; p. 427): "Tree, to 90 m tall and 60 cm diameter". This would be among the tallest trees in Borneo, on a thin trunk. Scored 90 m as printed. Is it a slip (50 or 60 m), and should it be excluded?
+- **Kulip_1995 q2** (Simaroubaceae): Two sizes of Allantospermum borneense (p. 429) that look misprinted. "Flowers with a stalk 7--9 cm long" is longer than the whole inflorescence (3.3--5.9 cm), so mm may be meant. "Seeds cylindrical ... 2--2.5 x 4--6 mm" is wider than long, so "2--2.5 cm x 4--6 mm" may be meant (fruits are 2.8--4.2 cm long). Neither is scored (pedicel_length, seed_length, seed_width). Confirm the units?
+- **Kulip_1995 q3** (Simaroubaceae): Leaves of Quassia indica (p. 439): "12--13 x 4--12 cm". The length range is very narrow next to the width; "12--23" or "12--30" may be meant. Scored as printed (leaf_length and leaf_width, 4 rows). Keep, or exclude the length?
+- **Kulip_1995 q4** (Simaroubaceae): Trunk diameter of Quassia indica (plant_diameter_breast_height, 1 row; p. 439): "to 20 m and 8 cm diameter". This is thin for a 20 m tree, and "80 cm" may be meant. Scored as printed. Keep, or exclude?
+- **Madani_1995 q1** (Rhizophoraceae): Measurements that look misprinted. The trunk of Rhizophora mucronata is '210 cm diameter' (p. 348); the other trees of the family are 10 to 75 cm. The style of Rhizophora is 'obscure or to 6 cm long' (p. 347), while its species have 0.5--6 mm. Neither is scored. Should they be 21 cm and 6 mm?
+- **Middleton_2011 q1**: Two printed units look wrong. Strophanthus caudatus anthers '13--25 x 0.8--1.6 cm of which acumen 10--19 mm long' (p. 182) are read as mm: the sterile tip is part of the length, and the key to species gives anthers 13--25 mm long. Urceola rosea petiole '0.8--2.2 mm long' (p. 196) is probably cm, as in the other six species (0.6--3.4 cm), but nothing in the text proves it, so it is not scored. Confirm the first, and say whether the second may be read as cm.
+- **Nooteboom_2013 q3** (Davalliaceae): Unit slips: three sizes give a length smaller than the width for a narrow shape: fertile lamina of D. heterophylla "4--16 x 5--25 mm" (p. 83), and D. triphylla (p. 95) sterile terminal pinnae "9--35 x 10--40 mm" and lateral pinnae "narrowly ovate 6--9 x 6--25 mm". The lengths are probably in cm. Widths are scored in mm and lengths are unmapped. Confirm cm for the lengths.
+- **NorEzzawanis_2010 q3** (Cibotiaceae): Pinnule size: "the largest pinnules 5--20 x 3--4 mm" (C. barometz, p. 120) is scored as printed (leaflet_length 5--20 mm, leaflet_width 3--4 mm, entity_measured largest pinnules). It is small beside pinnae to 94 x 33 cm and lobes 2--5 mm apart, so it may describe the lobes or carry a unit slip (cm). Confirm the printed reading or decide a repair.
+- **Pereira_1996 q2** (Crypteroniaceae): Trunk of Crypteronia paniculata var. paniculata (p. 146) is printed "36 m tall, 105 m diameter", also on the page image. Probably 105 cm. The diameter is left unscored. Score it as 105 cm?
+- **Pereira_1996 q3** (Crypteroniaceae): Styles of Crypteronia macrophylla (p. 145) are printed "0.2--3 mm long", against 1--4.5 mm in the other bisexual species. Scored as printed (flower_style_length, 2 rows). A misprint for 2--3 mm?
+- **Pereira_1996 q4** (Crypteroniaceae): Petioles of Dactylocladus stenostachys (p. 149) are printed "0.1--0.7 cm long, 0.1--0.3 mm thick", thinner than a sheet of card, against 1--7 mm in the other species. The length is scored; the thickness is left unscored. Score it as 0.1--0.3 cm?
+- **Phoon_2012 q3** (Olacaceae): Olax imbricata (p. 314): the seed is printed larger ("15--24 mm long, 13--20 mm diameter") than the drupe that holds it ("18--20 mm long, 11--15 mm diameter"). Scored as printed with a note. The key (p. 313) also gives seeds "at least 15 mm long". Which figures are wrong?
+- **Phoon_2012 q4** (Olacaceae): Strombosia ceylanica var. ceylanica (p. 322): the drupe is printed "1--19 mm diameter" for a length of 7--22 mm, and the seed of S. javanica (p. 325) "1--13 mm diameter" for a length of 3--18 mm. The minimum of 1 mm looks like a misprint (11 mm?). Scored as printed.
+- **Pinard_2002 q8** (Lecythidaceae): Numbers that look wrong in print, kept as printed. B. sarcostachys leaves "2--100 x 4.5--15 cm" (p. 122; perhaps 20--100 cm); B. pendula rachis "(2--)3.2--4.1(--11) cm long" for a pendulous spike (p. 116; perhaps dm or a lost digit); B. sarawakensis petals "c. 6 x 8 mm", shorter than the calyx lobes and wider than long (p. 121); B. scortechinii petals "12--18 x 7--10 mm", the same as its calyx lobes (p. 124). Decide for each: keep, correct or exclude.
+- **Prance_1995 q3** (Chrysobalanaceae): Parinari costata fruit (p. 175): "Fruits ellipsoid, to 3.5 x 4.5 cm" gives a width larger than the length, which does not fit an ellipsoid fruit; the key (p. 157) gives "Fruits ellipsoid, 3.5--4.5 cm long". Scored as printed (fruit_length maximum 3.5 cm, fruit_width maximum 4.5 cm). Decide whether to repair it as a source typo (for example "3.5--4.5 cm long") or keep it.
+- **Prance_2012_2 q6** (Lecythidaceae): Numbers that look wrong in print, kept as printed. B. zainudiniana petioles "10--12 cm" against leaf blades "10--14 x 2--3 cm", and petals the same size as its sepals ("5--6 x 4--5 mm", p. 210; the author did not find the type). B. latiffiana fruits "ovoid ..., 2--3 cm long, 3--5 cm wide" (p. 194). B. asiatica bracteoles "1.5--5 x 4--15 mm long" (p. 184). B. macrocarpa seed "0.75 cm wide and 1.5 cm thick" (p. 196). B. maxwelliana "Seeds 2--4" (p. 199), but "Fruits 3--5-seeded" in the key. Decide for each: keep, correct or exclude.
+- **Schirarend_1995 q4** (Rhamnaceae): Bark of Ziziphus angustifolius (p. 318) is "about 0.2 mm thick" on a tree to 30 m high and 40 cm in diameter. Scored bark_thickness = 0.2 mm as printed. This may be a slip for 2 mm. Keep, or exclude?
+- **SyahidaEmiza_2013 q1** (Pandaceae): Microdesmis caseariifolia (p. 349): the longer stamens are printed "12--13 mm long" in a male flower only 2--5 mm across with petals 1--1.5 mm long. Probably 1.2--1.3 mm. Not scored (1 clause, kept unmapped). Can the figure be confirmed from a specimen?
+- **SyahidaEmiza_2013 q2** (Pandaceae): Galearia maingayi (p. 345): the trunk is printed "1.6--2 m diameter" for a medium-sized tree 20--27 m tall. Scored as printed with a note (plant_diameter_breast_height, 2 rows). Is it a misprint, for example of girth or of 16--20 cm?
+- **SyahidaEmiza_2013 q3** (Pandaceae): Galearia fulva (p. 344): the seed is printed "c. 1 mm long" in a drupe 1--1.2 cm long; the seed of G. maingayi is c. 7.5 mm long. Probably 1 cm. Not scored (kept unmapped). Confirm the seed length?
+- **Tawan_2004 q3** (Thymelaeaceae): Sizes that look misprinted. Not scored, because they contradict the same description: Gonystylus augescens seeds 'c. 2.5 x 0.8 mm' in a fruit 3--5 cm long (p. 454; cm?); G. macrophyllus anthers 'c. 10 x 0.5 mm' with stamens 2--2.5 mm long (p. 464; 1.0?); G. nervosus filaments 'c. 5 mm long' with stamens 1--1.5 mm long (p. 467; 0.5?); Wikstroemia indica ovary 'c. 1.5 cm long' with fruits c. 6 mm long (p. 480; mm?). Scored as printed: Aquilaria malaccensis leaves '6--7 x 3--4 cm' (p. 445), where the key to species gives 4--12 x 1.5--5 cm. Of no effect on the data: G. affinis anthers '0.5--1 x 5 mm' (only the length is scored) and G. bancanus inner bark '3--5 cm thick'. Give the intended values if known.
+- **Wong_1995 q2** (Anisophylleaceae): Petals of Anisophyllea corneri (p. 19) and A. ferruginea (p. 21) are printed as "0.1--0.2 mm long" (flower_petal_length, 2 rows), against 0.6--2 mm in the other four species, and shorter than their own stamens (0.3--0.5 mm). Scored as printed. Misprints for 1--2 mm, or right?
+- **Wong_1996 q1** (Loganiaceae): Sizes that look misprinted, not scored (kept unmapped with a note). The text layer and the page image agree, so only the printed book of 1996 can settle them. Leaves of Fagraea caudata "1.5--4 x 6--12 cm" (p. 203; probably length and width swapped), F. dulitensis "5--1.5 x 2--4.5 cm" (p. 205; the width is scored) and Norrisia maior "2.5--4.5 x 2.5--9.5 cm" (p. 221; wider than long). Inflorescence of F. stenophylla "3.5--15 long" (p. 214; no unit) and N. malaccensis "4--1.5 cm long" (p. 223). Corolla of N. malaccensis "2-A mm long" (p. 223). Fruit of F. spicata "8--12 cm long, 8--10 mm wide" (p. 214; probably mm). Can someone read these seven in the printed book?
+- **Yao_2015 q6** (Aristolochiaceae): Sizes that look misprinted. Not scored, because they contradict the same description: Thottea piperiformis perianth lobes 'broadly ovate, 2--5 x 0.5 mm' (p. 31; 5 mm wide?) and T. tricornis perianth lobes 'faintly deltoid, c. 20 x 2 mm' in a perianth 1.4--1.5 cm long (p. 45; 2 x 20 mm?). Scored as printed, first number as length: seeds of T. praetermissa 'ovoid, 2.3--2.6 x 4--4.3 mm' (p. 34) and of Aristolochia acuminata 'obovate in outline, 7--8 x 9--10 mm' (p. 9), wider than long. Give the intended values if known.
+
+</details>
+
+### `leaf_term_mapping`
+
+**Are these readings of leaf terms right: 'pointed' as acute, 'tapering' base as attenuate, 'inrolled' as involute, 'rotund' as orbicular, 'flabellate' as obtriangular, 'recurved' as revolute, partly toothed margins as toothed?**
+
+Floras: Jutta_2012, Kiew_2015, Kochummen_1995, Lindsay_2020, Nooteboom_2013, Parris_2010, Soepadmo_2000 (Adiantaceae, Burseraceae, Cycadaceae, Davalliaceae, Fagaceae, Grammitidaceae, Nymphaeaceae). Rows affected: 53.
+
+<details>
+<summary>The 12 questions this item covers</summary>
+
+- **Jutta_2012 q14** (Cycadaceae): Margin posture. "margins slightly recurved" (C. cantafolia) and "flat to slightly recurved" (C. clivicola subsp. clivicola) are scored revolute (AusTraits ABRS_2023 precedent); "margins distinctly, but shallowly inrolled" (C. edentata) is scored involute. Confirm inrolled = involute (rolled towards the upper surface).
+- **Jutta_2012 q17** (Cycadaceae): Tapering pinna base. "base tapering" (C. edentata), "base abruptly tapering" (C. clivicola subsp. clivicola) and "base tapering and twisted" (C. macrocarpa) are unmapped. Decide whether tapering maps to leaf_base_shape = attenuate (or cuneate for "abruptly").
+- **Kiew_2015 q11** (Nymphaeaceae): Leaf shape and apex mappings: "broadly oval" and "broadly elliptic" to widely_elliptical; "ovate-rotund" to widely_ovate; "rotund" and "circular" to orbicular; family "rarely ribbon-like" to strap-shaped; B. motleyi apex "sometimes obtusely acute" to acute. Not scored: Nymphaea "orbicular to sagittate" (sagittate is a base shape, not a leaf_shape level), N. pubescens "to slightly peltate" and family "peltate or attached at lamina base". Confirm, and should petiole attachment (peltate vs basal) become its own trait?
+- **Kochummen_1995 q2** (Burseraceae): Leaflet apex "pointed" (about 54 taxa), "long-pointed" and "cuspidate" have no level in leaf_apex_shape and stay unmapped. Should "pointed" map to acute, or stay unmapped?
+- **Lindsay_2020 q2** (Adiantaceae): Fan-shaped leaflets: "flabellate" is scored leaf_shape = obtriangular, whose definition in traits.yml includes "flabelliform" and "fan-shaped" (all leaflets, most leaflets or the basal pair, 11 taxa). Confirm.
+- **Lindsay_2020 q4** (Adiantaceae): Leaflet base from the angle at the stalk: "base mostly acute" and "occasionally obtuse" (A. capillus-veneris), "acute angle at stalk" (A. tenerum) and "90 degrees or less" (A. siamense) are scored acute, and "usually more than 90 degrees" (A. soboliferum) obtuse (5 rows). The angle of one margin only (A. flabellulatum) is unmapped. Confirm.
+- **Lindsay_2020 q6** (Adiantaceae): Recurved margins: "recurved" is scored leaf_margin_posture = revolute, as traits.yml gives it as a synonym (11 taxa). The authors keep the two apart: H. angustifolia margins are "slightly to strongly recurved ... but never revolute" (p. 139), so its posture is unmapped. Confirm for the other taxa.
+- **Lindsay_2020 q13** (Adiantaceae): Leaflet shapes without a level: "trapeziform" (A. trapeziforme) and the "palmate" outline of the lamina of A. flabellulatum are unmapped; "deltoid-rhomboid" leaflets (4 species) are scored deltate and rhomboidal. Confirm, or say which level fits trapeziform.
+- **Nooteboom_2013 q12** (Davalliaceae): Deltoid: "deltoid" laminae, pinnae and pinnules are scored leaf_shape = deltate. The shared dictionary does not map deltoid, because of a use in Adema_1996. Confirm for ferns.
+- **Parris_2010 q1** (Grammitidaceae): Narrow outline terms: "linear-lanceolate" and "narrowly lanceolate" are scored narrowly_lanceolate, "linear-oblanceolate" and "narrowly oblanceolate" narrowly_oblanceolate, "linear-elliptic" linear_elliptical, "(very) narrowly triangular-oblong" narrowly_triangular and narrowly_oblong, and "broadly triangular" triangular. The two linear- forms lose the difference the author makes between them and the narrowly forms. Confirm.
+- **Parris_2010 q10** (Grammitidaceae): Entire laminae: "Laminae ... entire" (Oreogrammitis, Radiogrammitis, Scleroglossum) is scored as leaf_margin entire. It also implies an undivided lamina, but leaf_compoundness simple is not scored, because the word describes the margin. Decide whether to add simple.
+- **Soepadmo_2000 q11** (Fagaceae): Partly toothed margins ("toothed above the middle", "remotely serrulate in the apical half") are scored leaf_margin toothed or toothed_serrate. Confirm.
+
+</details>
+
 ### `implied_character`
 
 **Should a character clearly implied but not printed be recorded, e.g. holoparasitic for a root parasite without chlorophyll, or unisexual flowers where separate male and female flowers are described?**
 
-Floras: DeKok_2023, Kiew_2010, Prance_2012_2, Pungga_1996, Wong_1995 (Anisophylleaceae, Balanophoraceae, Casuarinaceae, Ebenaceae, Lecythidaceae). Rows affected: 52.
+Floras: DeKok_2023, Kiew_2010, Latiff_1996, Prance_2012_2, Pungga_1996, Wong_1995 (Anisophylleaceae, Balanophoraceae, Casuarinaceae, Ebenaceae, Lecythidaceae, Nyctaginaceae). Rows affected: 53.
 
 <details>
-<summary>The 5 questions this item covers</summary>
+<summary>The 6 questions this item covers</summary>
 
 - **DeKok_2023 q3** (Ebenaceae): "without spines". Almost every species says "Twigs ..., without spines"; the genus says "Twigs rarely with spines". The species statement is scored plant_physical_defence_structures absent with entity_measured twigs (44 rows); the genus statement is not scored. Confirm that spineless twigs mean no physical defence structures, or ask for the rows to be kept unmapped.
 - **Kiew_2010 q1** (Balanophoraceae): Holoparasitism is not stated. The family description says "Herbaceous, fleshy root parasites without roots, stems or chlorophyll" (p. 67). This is scored parasitic = root_parasitic and plant_photosynthetic_organ = non-photosynthetic_plant, on the family row and copied to all 7 taxa; holoparasitic is not scored because the word is not printed (skill: score parasitism only as stated). Should a root parasite stated to lack chlorophyll also score parasitic = holoparasitic (8 rows)?
+- **Latiff_1996 q2** (Nyctaginaceae): Fruit type of Pisonia. The family has "Fruits indehiscent, enclosed by basal persistent part of the perianth lobes" (p. 251). The text never names a fruit type, so fruit_type is not scored. This matches the level anthocarp (a fruit enclosed in the persistent perianth). Score fruit_type = anthocarp for the family and the 3 species?
 - **Prance_2012_2 q9** (Lecythidaceae): Nectar. The top of the ovary forms "a nectar reservoir" (Careya p. 211, Planchonia p. 213). This is scored as flower_nectar_production = nectar_produced and copied to the three species. Confirm.
 - **Pungga_1996 q5** (Casuarinaceae): Sex: the family "Dioecious or less commonly monoecious" is scored dioecious (usually) and monoecious (less often). Casuarina and Gymnostoma genera give "dioecious or monoecious" (two levels, not copied), so G. nobile and G. sumatranum have no sex_type; C. equisetifolia is monoecious and C. terminale gets dioecious from the Ceuthostoma genus. Neither the AusTraits flora datasets nor this treatment gives the sex of G. nobile or G. sumatranum; a source for Borneo material is needed. flower_structural_sex_type (unisexual) is implied by the separate male and female flowers but never stated, so it is not scored. Confirm the "less often" label, and decide whether unisexual should be scored at family rank.
 - **Wong_1995 q3** (Anisophylleaceae): Fruit of Combretocarpus (p. 25) is "a dry, 3(--4)-winged structure" with one seed; no fruit type is printed. Scored as dry with wings (fruit_fleshiness, dispersal_appendage), and fruit_type is left blank. Score it as a samara?
@@ -488,14 +597,17 @@ Floras: DeKok_2023, Kiew_2010, Prance_2012_2, Pungga_1996, Wong_1995 (Anisophyll
 
 **Are these habitat readings right: strangler as hemiepiphyte, submerged aquatic herb as rooted aquatic, marsh plant as semiaquatic, rock crevices as lithophyte, limestone as calcicole?**
 
-Floras: Jutta_2012, Kiew_2015, Kochummen_2000 (Cycadaceae, Moraceae, Nymphaeaceae). Rows affected: 41.
+Floras: Beentje_2020, Hovenkamp_2013, Jutta_2012, Kiew_2015, Kochummen_2000, Lindsay_2020 (Adiantaceae, Aspleniaceae, Cycadaceae, Moraceae, Nymphaeaceae, Polypodiaceae). Rows affected: 44.
 
 <details>
-<summary>The 3 questions this item covers</summary>
+<summary>The 6 questions this item covers</summary>
 
+- **Beentje_2020 q10** (Aspleniaceae): Limestone: A. merapohense is known only from two limestone hills (p. 181) and A. oxyphyllum grows "on limestone rocks" (p. 191). Neither is printed as restricted to limestone, so plant_tolerance_calcicole is not scored and the text is kept unmapped. Confirm, or score both calcicole.
+- **Hovenkamp_2013 q8** (Polypodiaceae): Microsorum pteropus "Rheophytic along or in forest streams, often submerged under water in times of flood" (Ecology, p. 154) is scored as plant_growth_substrate = semiaquatic (1 row). There is no level for a rheophyte. Confirm, or score it as lithophyte or terrestrial.
 - **Jutta_2012 q18** (Cycadaceae): Habitat traits. Ecology text is scored plant_growth_substrate = lithophyte for C. cantafolia ("usually roots directly in crevices and cracks in the bare granite rock"; usually) and C. clivicola subsp. clivicola ("growing directly on rock or wedged into crevices"), and plant_tolerance_calcicole = calcicole for the latter ("Restricted to ... limestone outcrops"). Unmapped: C. edentata "Restricted to coastal areas ... sandy beaches or on bare granite rock" (candidate plant_tolerance_salt or lithophyte) and C. macrocarpa soils and rock. Confirm the scored mappings and decide the others.
 - **Kiew_2015 q4** (Nymphaeaceae): Growth habit of aquatics. "Submerged aquatic herb" (B. longifolia, B. motleyi) is scored as stem_growth_habit "submerged rhizomatous" and plant_growth_substrate aquatic_rooted; "marsh plant" (B. rotundifolia and family "rarely marsh plants") is scored semiaquatic. Rhizome statements are scored stem_growth_habit rhizomatous rather than clonal_spread_mechanism rhizome or storage_organ rhizome_fleshy (Barclaya "rhizome fleshy, creeping"). Confirm these mappings.
 - **Kochummen_2000 q4** (Moraceae): Stranglers and epiphytes. "strangler" (Ficus, e.g. "Dioecious tree, up to 15 m tall, or strangler") is scored as plant_growth_substrate = hemiepiphyte and "epiphyte" as epiphyte (41 rows), next to the growth form. "with ... free hanging aerial roots" is scored as root_system_type = aerial_roots and "without free hanging aerial roots" as aerial_roots_absent (22 rows). Confirm these mappings (new seed rows, provisional).
+- **Lindsay_2020 q8** (Adiantaceae): Limestone plants: "restricted to limestone hills" (A. tenerum) and "restricted to limestone karsts" (A. zollingeri) are scored plant_tolerance_calcicole = calcicole, as in Jutta_2012 question 18. Species that only grow on limestone in the records given (A. alleniae, A. malesianum, A. siamense, A. soboliferum) are unmapped. Confirm.
 
 </details>
 
@@ -503,10 +615,10 @@ Floras: Jutta_2012, Kiew_2015, Kochummen_2000 (Cycadaceae, Moraceae, Nymphaeacea
 
 **Can the number of ovary locules (or cells) be taken as the number of carpels, and what if stigma lobes or fruit segments suggest more carpels than locules?**
 
-Floras: Adema_1996, Berhaman_1995_2, Bojo_1995, Bramley_2011, CampbellGasis_1996, Chung_1995, Coode_2018, Kiew_2015, Kochummen_1995, Pereira_1996, Phoon_2012, Tipot_1995, Wong_1995_2 (Alangiaceae, Burseraceae, Cornaceae, Crypteroniaceae, Elaeocarpaceae, Hypericaceae, Lamiaceae, Nymphaeaceae, Olacaceae, Sapindaceae, Scyphostegiaceae, Sonneratiaceae). Rows affected: 37.
+Floras: Adema_1996, Berhaman_1995_2, Bojo_1995, Bramley_2011, CampbellGasis_1996, Chung_1995, Coode_2018, Haron_1996, Kiew_2015, Kochummen_1995, Pereira_1996, Phoon_2012, Tipot_1995, Wong_1995_2, Wong_1996, Yii_1996 (Alangiaceae, Burseraceae, Caprifoliaceae, Cornaceae, Crypteroniaceae, Elaeocarpaceae, Hypericaceae, Lamiaceae, Loganiaceae, Lythraceae, Nymphaeaceae, Olacaceae, Sapindaceae, Scyphostegiaceae, Sonneratiaceae). Rows affected: 41.
 
 <details>
-<summary>The 13 questions this item covers</summary>
+<summary>The 16 questions this item covers</summary>
 
 - **Adema_1996 q5** (Sapindaceae): Ovary locule number ('2(-3)-locular') is scored as flower_structural_carpels_count, assuming one locule per carpel; sepal number is scored as flower_perianth_merism (entity_measured calyx). Petal number, petal width, sepal width, petiolule length, rachis length, lateral vein spacing and leaflet pair number are unmapped (no trait). Confirm these mappings and whether any of the unmapped characters should become traits.
 - **Berhaman_1995_2 q2** (Alangiaceae): Carpel number (flower_structural_carpels_count, 12 rows). The text gives only the number of ovary cells ("ovary 1-celled", "ovary (1--)2-celled"), and cells are counted as carpels. A one-celled ovary may still be built from two or more carpels. Keep 1, or leave carpel number unscored?
@@ -515,12 +627,44 @@ Floras: Adema_1996, Berhaman_1995_2, Bojo_1995, Bramley_2011, CampbellGasis_1996
 - **CampbellGasis_1996 q2** (Scyphostegiaceae): Carpel number: the ovary is "1-locular" with "stigmatic lobes 9--12" and parietal placentation, and the fruit is "9--12-ribbed ... breaking up ... into 9--12 segments" (pp. 375--376). The usual rule (one locule per carpel) would give 1 carpel, which these features contradict, so flower_structural_carpels_count is not scored. Leave unscored, or score 9--12 carpels from the stigma lobes and fruit segments?
 - **Chung_1995 q1** (Cornaceae): Carpel number (flower_structural_carpels_count, 3 rows). The Mastixia description (p. 200) says "ovary ... one-locular" and "stigma ... sometimes bifid or 4--5-lobed"; the family (p. 199) has "ovary inferior, 1--4-locular". Locules are counted as carpels (1 in Mastixia), because the placentation is not stated. A one-locular ovary may still be built from two or more carpels. Keep 1, or leave carpel number unscored?
 - **Coode_2018 q2** (Elaeocarpaceae): Ovary locule number ("2-locular", "ovary with 2--5 loculi") is recorded as flower_structural_carpels_count, assuming one locule per carpel in the syncarpous ovary. Confirm.
+- **Haron_1996 q1** (Caprifoliaceae): Carpel number of Viburnum (p. 108). The genus has "ovary 1-locular, ... stigmas 3, ovules anatropous, pendulous, solitary". The usual rule (one locule per carpel) would give 1 carpel, which the 3 stigmas contradict, so flower_structural_carpels_count and flower_ovules_per_functional_carpel_count are not scored for Viburnum. Leave unscored, or score 3 carpels from the stigmas?
 - **Kiew_2015 q16** (Nymphaeaceae): Carpel number: ovary locules are scored as carpels (B. motleyi "locules c. 9", N. nouchali "10--20 locules", N. pubescens "13--16 locules"), assuming one locule per carpel. Stigma number (B. longifolia "stigmas c. 9", B. rotundifolia "about 9") is not used. Confirm, and should stigma number count as carpel number in Barclaya?
 - **Kochummen_1995 q6** (Burseraceae): Ovary cell number ("ovary 3-celled", family "3--5 cells") is recorded as flower_structural_carpels_count, assuming one locule per carpel. Confirm.
 - **Pereira_1996 q1** (Crypteroniaceae): Carpel number (flower_structural_carpels_count) of Crypteronia (p. 140) and Dactylocladus (p. 147) is not printed; only locules are ("ovary superior, 2--4-locular", "(3--)4--5-locular"). Locules are counted as carpels, since the family is "2--4(--5)-carpellate" and the capsules open by the same number of valves. Axinandra has "(2--)3-carpellate, (4--)6-locular" printed, two locules per carpel, so there the printed carpel number is used. Confirm for Crypteronia (7 taxa) and Dactylocladus (1 taxon).
 - **Phoon_2012 q1** (Olacaceae): Carpel number (flower_structural_carpels_count, 14 rows). Phoon describes the ovary as "partially 3--4-locular at base" with free-central or basal placentation. The locules are not counted; the number of stigma lobes is scored instead ("stigma shortly 3-lobed", as in Tipot_1995). Confirm, or leave carpel number unscored in this family.
 - **Tipot_1995 q1** (Olacaceae): Carpel number (flower_structural_carpels_count, 8 rows) in genera whose placentation is free-central, basal or "free". The locules of an incompletely divided ovary ("incompletely 3--4-chambered", Ochanostachys, p. 277) are not counted; the number of stigmas or stigma lobes is scored instead ("stigma 3-lobed"). Confirm, or leave carpel number unscored in this family.
 - **Wong_1995_2 q1** (Hypericaceae): Carpel number (flower_structural_carpels_count) is not printed. The family (p. 219) has "placentas 2--5, parietal", scored as 2 to 5 carpels, and Cratoxylum (p. 220) has "ovary incompletely 3-celled; styles 3" with 3-valved fruits, scored as 3 (genus row only). Confirm.
+- **Wong_1996 q3** (Loganiaceae): Carpels of Fagraea. The ovary is "one-locular, ovules many, in 2 parietal placentas" (p. 191). Scored 2 carpels from the 2 placentas, not 1 from the locule (1 genus row). Keep?
+- **Yii_1996 q1** (Lythraceae): Carpel number of Pemphis (p. 230). The genus is described as having an "ovary sessile, globose, 1-locular"; the family has "2--6-locular". One locule may hold several joined carpels, so flower_structural_carpels_count is not scored for Pemphis (as in CampbellGasis_1996). Leave unscored, or is the carpel number known?
+
+</details>
+
+### `fern_plantlets`
+
+**Ferns can form new plants on their fronds: buds or plantlets ('proliferous near apex') and bulbils at the tip. Are these one way of spreading or two, and which are viviparous (the young plant grows while still attached)?**
+
+Floras: Beentje_2020, Lindsay_2020 (Adiantaceae, Aspleniaceae). Rows affected: 36.
+
+<details>
+<summary>The 2 questions this item covers</summary>
+
+- **Beentje_2020 q5** (Aspleniaceae): Plantlets on the frond: "proliferous near apex" or "with a bud on the midrib" (9 species and the family) is scored vegetative_reproduction_ability = vegetative and clonal_spread_mechanism = viviparous. The "proliferous bulbil" of A. longissimum (p. 178) is scored aboveground_clonal, whose definition names bulbils. "Not proliferous" (A. obscurum, A. oxyphyllum, A. truncatum, A. unilaterale) is unmapped, because these ferns still have creeping rhizomes. Confirm both.
+- **Lindsay_2020 q1** (Adiantaceae): Bulbils at frond tips: "often apex prolonged and with a bulbil at the tip" (A. caudatum, A. malesianum, A. zollingeri; "sometimes" in A. philippense, A. siamense, A. soboliferum) is scored vegetative_reproduction_ability = vegetative and clonal_spread_mechanism = aboveground_clonal, whose definition names bulbils (12 rows), with the printed commonness word. Confirm, or use viviparous for plantlets that root while attached.
+
+</details>
+
+### `uneven_leaf_sides`
+
+**When the parts of one leaf or leaflet differ (upper margin toothed and lower entire, teeth only near the tip, unequal sides of the base), should we record each part with its name, all together, or only one?**
+
+Floras: Beentje_2020, Lindsay_2020, Nooteboom_2013 (Adiantaceae, Aspleniaceae, Davalliaceae). Rows affected: 33.
+
+<details>
+<summary>The 3 questions this item covers</summary>
+
+- **Beentje_2020 q6** (Aspleniaceae): Pinnae with two unequal sides: the base or margin of the side towards the frond base (basiscopic) and of the side towards the frond apex (acroscopic) are scored apart, named in entity_measured ("pinnae acroscopic side"). "Unequal" bases are scored oblique, and "dimidiate" is unmapped. Confirm, or merge the two sides into one value.
+- **Lindsay_2020 q3** (Adiantaceae): Leaflet margins described side by side: "lower and inner margin entire, upper margin lobed, each lobe toothed" (A. alleniae, A. caudatum, A. malesianum, A. zollingeri; similar in A. flabellulatum, A. latifolium, A. soboliferum) is scored with every printed margin type together (leaf_margin = entire toothed) and leaf_lobation for the lobed side (11 rows). Confirm, or score only the outer margin.
+- **Nooteboom_2013 q4** (Davalliaceae): Margin of part of the lamina: "margins distinctly crenulate to dentate at least towards apex" (D. angustata p. 76, D. triphylla p. 95) is unmapped, as in Jaman_2020. Confirm, or score toothed_crenate and toothed_dentate.
 
 </details>
 
@@ -528,11 +672,12 @@ Floras: Adema_1996, Berhaman_1995_2, Bojo_1995, Bramley_2011, CampbellGasis_1996
 
 **When a size does not say which dimension it is ('buds 8-15 mm', 'bracteoles 0.5-1 mm'), may it be read as the length?**
 
-Floras: Kochummen_2000, Pinard_2002, Prance_2012_2 (Lecythidaceae, Moraceae). Rows affected: 20.
+Floras: Kochummen_2000, Middleton_2011, Pinard_2002, Prance_2012_2 (Lecythidaceae, Moraceae). Rows affected: 26.
 
 <details>
-<summary>The 2 questions this item covers</summary>
+<summary>The 3 questions this item covers</summary>
 
+- **Middleton_2011 q5**: Sizes with no dimension. The petioles of Holarrhena curtisii ('petiole 1--4 mm', p. 147) and H. pubescens ('2--4 mm', p. 149) and the ovaries of Strophanthus wallichii ('ovaries 1--2.3 mm', p. 184) are read as lengths, as in the other species. Confirm.
 - **Pinard_2002 q10** (Lecythidaceae): Sizes with no dimension named. "buds 8--15 mm" (B. gigantostachya var. megistophylla p. 110) and "calyx lobes ..., suborbicular, 12--18 mm" (B. pendula p. 116) do not say length or diameter and stay unmapped. Decide whether a single size should be read as the length.
 - **Prance_2012_2 q4** (Lecythidaceae): Sizes with no dimension named. "petioles 5--10 mm" (B. augusta p. 185), "pedicels 4--8 cm" (B. asiatica p. 184) and "style 3--7 cm" are read as lengths, as these organs are stalks. "bracteoles 0.5--1 mm" (B. acutangula p. 179) and "Bracts ..., 5 mm" (B. augusta) stay unmapped. Confirm.
 
@@ -542,16 +687,47 @@ Floras: Kochummen_2000, Pinard_2002, Prance_2012_2 (Lecythidaceae, Moraceae). Ro
 
 **Is a leaf 'hairy' when hairs are only on one surface, on veins or axes, in stomatal crypts, or only on young leaves, and how should 'glabrescent' be treated?**
 
-Floras: Ashton_2004, Jaman_2020, NorEzzawanis_2010, Prance_1995, Yao_2010 (Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Dipterocarpaceae). Rows affected: 16.
+Floras: Ashton_2004, Hovenkamp_2013, Jaman_2020, Lindsay_2020, NorEzzawanis_2010, Parris_2010, Prance_1995, Yao_2010, Yao_2015 (Adiantaceae, Aristolochiaceae, Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Dipterocarpaceae, Grammitidaceae, Polypodiaceae). Rows affected: 24.
 
 <details>
-<summary>The 5 questions this item covers</summary>
+<summary>The 9 questions this item covers</summary>
 
 - **Ashton_2004 q10** (Dipterocarpaceae): Indumentum of several organs. Most species have a sentence such as "Twig, inflorescence, petiole, leaf bud, parts of flower exposed in bud, stipules and venation below more or less persistently rusty-brown scabrid-pubescent" (700 unmapped 'indumentum' rows). These are not scored, so stem_hairs and leaf_hairs_adult_leaves are scored for few species (6 and 26 taxa). Leaves "cream-lepidote below" (scales, not hairs) are not scored either. Decide whether stem_hairs (twig listed, hairs persistent) and leaf_hairs_adult_leaves (leaf surface listed) should be scored from these sentences.
+- **Hovenkamp_2013 q10** (Polypodiaceae): Selliguea: the genus is "sparsely set with very inconspicuous short glandular hairs on both surfaces" (p. 180). This is scored as glandular_pubescent and copied to all 12 species (rank_scored_from genus). Confirm that hairs this small count.
 - **Jaman_2020 q2** (Cyatheaceae): Leaf hairs on pinna axes: hairs (not scales) on the costa, costules, costulets or veins are scored leaf_hairs_adult_leaves = hairy with entity_measured "pinna axes and veins" (10 species, e.g. C. sumatrana "lower surface of costa covered throughout with short flexuous brown hairs", p. 104), following the per-surface rule and NorEzzawanis_2010 (vein hairs). Not scored: rachis hairs ("appressed hairy above"), hairs on scale margins, glabrescent axes, and C. moluccana "Scales and hairs lacking on lower surface" (upper surface not stated). Confirm.
+- **Lindsay_2020 q15** (Adiantaceae): Minute hairs: laminae of H. elongata and H. ensiformis are "glabrous or with sparse, minute, inconspicuous, ... 2-celled ... hairs (only visible on fresh fronds)", scored glabrous and hairy (2 rows). The hairs are "possibly glandular", which is not scored. Confirm.
 - **NorEzzawanis_2010 q4** (Cibotiaceae): Lamina hairs not scored: species "young plants covered all over by soft, pale brown hairs" (could be leaf_hairs_juvenile_leaves hairy, but the dataset life stage is adult) and genus "with all axes more or less hairy, glabrous when mature" (hedged, and the species reports hairy veins on mature plants). Both are unmapped. Decide whether either should be scored.
+- **Parris_2010 q3** (Grammitidaceae): Hairs on the rachis or margin only: eight species have hairs only on the rachis or margin, or are "glabrous or with" such hairs (Calymmodon curtus, Ctenopterella khaoluangensis, Prosaptia davalliacea, Radiogrammitis subpinnatifida, Tomophyllum inconspicuum and Xiphopterella except X. gracilis), and Scleroglossum debile and Xiphopterella gracilis can be glabrous. None is scored for leaf hairs. Decide whether rachis hairs make a fern leaf hairy.
 - **Prance_1995 q2** (Chrysobalanaceae): Stomatal crypts (provisional, Prance_1995 question 2). Parinari leaves "with stomatal crypts filled with grey lanate pubescence beneath" are scored as leaf_stomatal_position = encrypted (5 rows: genus "usually" plus P. costata, P. metallica, P. oblongifolia, P. rigida). "without stomatal crypts" (7 taxa) has no level and stays unmapped. Confirm that crypts map to "encrypted". Hairs in crypts do not count as a hairy lower surface (user decision, 2026-11-02), so P. costata, P. metallica, P. oblongifolia and P. rigida have no leaf_hairs_adult_leaves row.
 - **Yao_2010 q6**: The sentence 'glossy above, sparsely minutely pubescent, subglabrous beneath' is ambiguous; adaxial leaf hairs are scored hairy and abaxial glabrous (usually) / hairy (rarely, 'so near the base').
+- **Yao_2015 q4** (Aristolochiaceae): Leaves. (a) The hairs are described under the leaf ('indumentum beneath puberulent') and the genus Thottea is 'glabrous above' (p. 17): scored as hairy, and T. piscodora ('beneath glabrous') as glabrous. (b) Aristolochia jackii 'surface above smooth, below pustulate, glabrous' (p. 14) does not say whether both sides are glabrous, and A. vallisicola is 'glabrescent' above and puberulent below (p. 16): not scored. (c) The first foliage leaf of Thottea is smaller: its size and shape have entity_measured 'first foliage leaf'. (d) 'Foliage leaves 6--10 on one stem' is scored as leaf_count, per stem. Confirm.
+
+</details>
+
+### `frond_arrangement`
+
+**How should the placing of fern fronds on the rhizome be recorded: 'stipes in whorls' as whorled or as a close spiral, 'in two rows' as distichous, and a 'dense tuft' as fasciculate or crowded?**
+
+Floras: Lindsay_2020, Parris_2010 (Adiantaceae, Grammitidaceae). Rows affected: 20.
+
+<details>
+<summary>The 2 questions this item covers</summary>
+
+- **Lindsay_2020 q5** (Adiantaceae): Tufted fronds: "short, erect rhizome bearing a dense tuft of fronds" is scored leaf_arrangement = fasciculate (8 Adiantum species) and stem_growth_habit = erect. "Fronds closely spaced" and spacing in mm are unmapped. Confirm, or score them as crowded.
+- **Parris_2010 q5** (Grammitidaceae): Frond arrangement on the rhizome: "stipes in whorls" on a radial rhizome is scored leaf_phyllotaxis whorled (7 genera, copied to their species) and "stipes in two rows" on a dorsiventral rhizome leaf_arrangement distichous (5 genera). The traits are defined for leaves on a stem, and fern stipes in whorls may be close spirals. Confirm, or leave unmapped.
+
+</details>
+
+### `frond_count`
+
+**When a fern has '8-20 fronds in a tuft', may we take one tuft as one plant and record the number as leaves per plant?**
+
+Floras: Beentje_2020 (Aspleniaceae). Rows affected: 20.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Beentje_2020 q4** (Aspleniaceae): Number of fronds (13 species): "7--12 per plant" and "tufted in groups of 8--20", "up to 20 in a close group" or "in a tuft of 6--15" are all scored as leaf_count, one tuft taken as one plant. "More than 20" (A. nidus) is a minimum of 20. Confirm, or keep only the counts printed "per plant".
 
 </details>
 
@@ -614,32 +790,33 @@ Floras: Prance_1995, Prance_2012 (Chrysobalanaceae). Rows affected: 11.
 
 **May a dispersal mode be recorded when it is only inferred from fruit or seed form (wings, spines, spongy coat) or from 'eaten by birds', rather than stated?**
 
-Floras: Jutta_2012, Kiew_2015, Kochummen_1995_2, Kochummen_1996, Nooteboom_2010, Schirarend_1995, Yao_2010 (Anacardiaceae, Celastraceae, Cycadaceae, Nymphaeaceae, Rhamnaceae, Symplocaceae). Rows affected: 8.
+Floras: Jutta_2012, Kiew_2015, Kochummen_1995_2, Kochummen_1996, Madani_1995, Nooteboom_2010, Schirarend_1995, Yao_2010 (Anacardiaceae, Celastraceae, Cycadaceae, Nymphaeaceae, Rhamnaceae, Rhizophoraceae, Symplocaceae). Rows affected: 8.
 
 <details>
-<summary>The 7 questions this item covers</summary>
+<summary>The 8 questions this item covers</summary>
 
 - **Jutta_2012 q12** (Cycadaceae): Water dispersal. Genus Ecology "Seeds are dispersed by animals or, in species having seeds with a spongy endotesta, also by water" (p. 150): animals, zoochory and seed are scored and copied to 4 taxa; the water clause is unmapped. C. edentata has "endotesta spongy" (p. 157) and is the coastal species. Decide whether to score dispersal_syndrome = hydrochory and dispersers = water for C. edentata by linking the two passages.
 - **Kiew_2015 q23** (Nymphaeaceae): Barclaya seeds are spiny and "without an aril". seed_surface_texture spiny is scored; dispersal_appendage is not (no "spines" or "none" row), because the treatment only suggests epizoochory. Should dispersal_appendage spines be scored from the morphology, as winged seeds were scored wings in Berhaman_1995?
 - **Kochummen_1995_2 q2** (Celastraceae): Pollination and dispersal of the family. The family Ecology (p. 108) says 'Most members of the family have nectariferous disc in the flowers which are visited by various kinds of insect-pollinators' and 'Seeds of species having brightly coloured arils are dispersed by birds; the winged seeds of Kokoona, Lophopetalum and other taxa are dispersed by wind'. Scored at the rank named only (family: insect, nectar_produced, birds and wind; genera Kokoona and Lophopetalum: wind), 5 rows. Answered (maintainer, 2026-12-27): a disperser stated for a genus is copied to its species, so wind goes to the species of Kokoona and Lophopetalum. Still open: should birds go to species with an aril?
 - **Kochummen_1996 q3** (Anacardiaceae): Fruits eaten by birds. Campnosperma genus Ecology (p. 14): "The fruits are eaten by birds". Not scored, pending the skill's open question on "Fruits eaten by" an animal (#177; Nooteboom_2010 question 5 scored "eaten by birds" as dispersers birds). Decide whether a named eater is a disperser; if so, score Campnosperma dispersers birds at genus rank.
+- **Madani_1995 q4** (Rhizophoraceae): 'Germination viviparous' as a dispersal unit. In Bruguiera, Ceriops, Kandelia and Rhizophora the seed germinates in the fruit on the tree (p. 321). It is scored as dispersal by seedling and copied to the species. Confirm.
 - **Nooteboom_2010 q5** (Symplocaceae): Dispersers. 'The fruits were observed to be eaten by birds (Kochummen FRI 23118)' (S. celastrifolia Ecology, p. 230) is scored dispersers = birds with no population region (1 row, raw/manual_rows.csv). Eating is not stated as dispersal. Confirm, or keep the sentence unmapped.
 - **Schirarend_1995 q1** (Rhamnaceae): Fruits that burst open (fruit_dehiscence, 2 rows). Colubrina asiatica (p. 311) has fruits "with explosive dehiscence" and C. beccariana (p. 312) "explosively dehiscing endocarpids". Scored fruit_dehiscence = dehiscent; the explosive part stays unmapped. Score dispersal_syndrome = ballistic as well?
 - **Yao_2010 q3**: Dispersal syndrome is scored anemochory from 'The dehiscent fruits with winged seeds suggest wind dispersal.' The author hedges (suggest), and the sentence is an inference from fruit and seed morphology. Kept on the curator's decision; confirm.
 
 </details>
 
-### `leaf_index`
+### `fern_growth_habit`
 
-**Where a flora gives a leaf 'index' after the leaf size, does it mean leaf length divided by width?**
+**May we record the way a fern's rhizome grows ('spirally climbing') or hangs ('arching and pendulous') as the habit of its stem?**
 
-Floras: Prance_2012, Wilkie_2011 (Chrysobalanaceae, Sterculiaceae). Rows affected: 4.
+Floras: Hovenkamp_2013, Lindsay_2020 (Adiantaceae, Polypodiaceae). Rows affected: 7.
 
 <details>
 <summary>The 2 questions this item covers</summary>
 
-- **Prance_2012 q7** (Chrysobalanaceae): Leaf index. The Parinari costata subspecies give '(index 1.7--2.7)' and '(index 2.3--3.65)' after the lamina size; read as length divided by width and scored as leaf_length_to_width_ratio (4 rows). Confirm.
-- **Wilkie_2011 q7** (Sterculiaceae): Leaf length to width ratio. Scaphium blades are "1.7--2 times as long as wide"; this is scored as leaf_length_to_width_ratio (unit {dimensionless}), as the printed leaf index of Prance_2012 question 7. Confirm.
+- **Hovenkamp_2013 q9** (Polypodiaceae): Climbing rhizomes: "spirally climbing" or "low climbing" epiphytic rhizomes (Aglaomorpha acuminata, Drynaria bonii, D. quercifolia, D. sparsisora, Leptochilus decurrens) are scored as stem_growth_habit = climbing, while plant_growth_form stays fern (5 rows). Confirm.
+- **Lindsay_2020 q14** (Adiantaceae): Hanging plants: H. elongata and H. sessilifrons, "epiphytic ..., arching and pendulous", are scored stem_growth_habit = pendulous; where the text says that the fronds hang (Antrophyum, H. flexuosa) leaf_pendulousness = pendulous. "Probably arching and pendulous" (H. hirta) is not scored. Confirm.
 
 </details>
 
@@ -647,13 +824,14 @@ Floras: Prance_2012, Wilkie_2011 (Chrysobalanaceae, Sterculiaceae). Rows affecte
 
 **When a taxon is described only by comparison ('as in var. brandiana', 'differs from the typical variety in ...', 'intermediate between its parents'), should it take the values of the taxon it is compared with?**
 
-Floras: Cheek_2012, Nooteboom_2010, Wong_2010 (Symplocaceae). Rows affected: 2.
+Floras: Cheek_2012, Nooteboom_2010, Nooteboom_2013, Wong_2010 (Davalliaceae, Symplocaceae). Rows affected: 2.
 
 <details>
-<summary>The 3 questions this item covers</summary>
+<summary>The 4 questions this item covers</summary>
 
 - **Cheek_2012 q1**: Named hybrids. N. x ghazallyiana, N. x hookeriana and N. x trichocarpa (pp. 272--274) are described only by comparison with their parents ("Intermediate between ..., like N. gracilis it has sessile leaves ..."), with a few measurements (pitcher and peristome sizes, which have no trait). Their 8 comparative sentences are kept as unmapped rows and receive no genus copy-down. Decide whether named hybrids should be scored, and whether genus values (carnivorous, dioecious, capsule, etc.) should be copied to them.
 - **Nooteboom_2010 q9** (Symplocaceae): S. crassipes var. crassipes is known only from the type and its description ends 'Inflorescences and flowers as in var. brandiana'. The brandiana inflorescence and flower values (bract length, pedicel length, calyx lobe length, stamen count) are not copied to var. crassipes, which instead inherits the species values where it is silent. Decide whether to copy the var. brandiana values.
+- **Nooteboom_2013 q9** (Davalliaceae): D. trichomanoides var. lorrainii "grows in similar habitats to var. trichomanoides" (epiphyte or lithophytic). The substrate is not scored for var. lorrainii. Decide whether such a comparison carries the value over.
 - **Wong_2010 q7**: Differential varieties: S. roxburghii var. strigosa ("Differs from the typical variety in having the upper surface of lateral leaves short-hairy") and S. selangorensis var. ciliata ("Its stoloniferous habit with basally ciliate lateral leaves") are scored only for the stated difference. Decide whether they should inherit the other values of the typical variety (no rank_scored_from level exists for a sibling variety).
 
 </details>
@@ -742,15 +920,16 @@ Floras: Kiew_2010 (Balanophoraceae). Rows affected: not counted.
 
 **Which sexual system or flower sex fits 'flowers male and bisexual', 'paroecious', a few bisexual plants in a dioecious genus, and 'functionally female' bisexual flowers?**
 
-Floras: DeKok_2023, DeWilde_2000, Kochummen_1996, Soepadmo_1996 (Anacardiaceae, Ebenaceae, Myristicaceae, Ulmaceae). Rows affected: 319.
+Floras: DeKok_2023, DeWilde_2000, Kochummen_1996, Soepadmo_1996, Wong_1996 (Anacardiaceae, Ebenaceae, Loganiaceae, Myristicaceae, Ulmaceae). Rows affected: 321.
 
 <details>
-<summary>The 4 questions this item covers</summary>
+<summary>The 5 questions this item covers</summary>
 
 - **DeKok_2023 q5** (Ebenaceae): Sex type of the family and genus. The family is "dioecious, or polygamous" and the genus "dioecious (rarely bisexual, very rarely monoecious)". They are scored at family and genus rank only (not copied: alternatives and qualified values); the genus "rarely bisexual" plants as sex_type hermaphrodite with commonness_qualifier rarely (1 row). Confirm hermaphrodite for "bisexual" plants.
 - **DeWilde_2000 q3** (Myristicaceae): Myristica crassa Notes (printed 459): "Trees are occasionally paroecious, with male and female flowers in the same inflorescence". Scored sex_type = monoecious with commonness occasionally (1 row; raw/manual_rows.csv); the genus says "Dioecious, rarely monoecious or paroecious". sex_type has no paroecious level. Confirm the mapping.
 - **Kochummen_1996 q7** (Anacardiaceae): Male and bisexual flowers. Bouea "Flowers male and bisexual" (p. 5), Mangifera "Flowers bisexual or male" (p. 32) and Swintonia (p. 87) "flowers male and bisexual or bisexual only" are scored flower_structural_sex_type unisexual bisexual at genus rank. sex_type is not scored, because the text does not say whether both flower kinds occur on one plant (andromonoecious) or on different plants (androdioecious). Confirm, or give the sex_type to score.
 - **Soepadmo_1996 q3** (Ulmaceae): Female and bisexual flowers of Celtis are described together ("functionally female and bisexual flowers", p. 388; "bisexual flowers (functionally female)", p. 390), so their sizes are recorded as female flowers (entity_measured = female flower). Confirm.
+- **Wong_1996 q5** (Loganiaceae): Geniostoma is "gynodioecious (with female and bisexual flowers together)" (p. 218). "Together" may mean on one plant, which is gynomonoecious. Scored gynodioecious as printed (2 rows: genus and G. rupestre). Which is right for the plants on Mt. Kinabalu?
 
 </details>
 
@@ -773,26 +952,79 @@ Floras: Jaman_2020, NorEzzawanis_2010_2, Wong_1995, Wong_2010 (Anisophylleaceae,
 
 </details>
 
+### `scales_as_hairs`
+
+**Do peltate or stellate scales count as hairs on leaves and twigs, or should scales be recorded apart?**
+
+Floras: Beentje_2020, Hovenkamp_2013, Mabberley_2007 (Aspleniaceae, Meliaceae, Polypodiaceae). Rows affected: 246.
+
+<details>
+<summary>The 2 questions this item covers</summary>
+
+- **Hovenkamp_2013 q6** (Polypodiaceae): Scales and hairs: laminae "glabrous or with sparse scales" (Belvisia validinervis, Lemmaphyllum, Lepisorus) are scored as leaf_hairs_adult_leaves = glabrous, since scales are not hairs (4 rows). Confirm.
+- **Mabberley_2007 q2** (Meliaceae): Scales are not hairs. Most Aglaia indumentum is of peltate or stellate scales ("densely covered with brown peltate scales"); leaf_hairs and stem_hairs have no level for scales, so these clauses are unmapped (open question \#171). Statements of "scales or hairs" are not scored either. Confirm, or ask for a scale level upstream.
+
+</details>
+
+### `size_qualifier_wording`
+
+**How should size phrases such as 'to 15-21 mm', 'largest 70 cm', 'to 5.5 m or more' and 'hardly 10 cm' be read: as a range, a maximum, or a minimum?**
+
+Floras: Jaman_2020, Jones_1995, Jutta_2012, Kochummen_1995_2, Lindsay_2020, Parris_2010, Wong_2010 (Adiantaceae, Celastraceae, Cyatheaceae, Cycadaceae, Grammitidaceae, Rutaceae). Rows affected: 181.
+
+<details>
+<summary>The 8 questions this item covers</summary>
+
+- **Jaman_2020 q5** (Cyatheaceae): Largest organs: single sizes of the largest or longest organ ("largest 70 cm", "longest 50 cm long", "longest pinnae 60 cm long", "largest seen 125 x 25 mm") are scored as maxima (5 rows). Confirm.
+- **Jones_1995 q9** (Rutaceae): Two petal lengths are printed with "to" before a range: Murraya paniculata "to 15--21 mm long or more" and Micromelum minutum "to 5--8 mm long". Both are scored as the range (minimum and maximum), not as a maximum of the first number. Confirm.
+- **Jutta_2012 q16** (Cycadaceae): Open upper bounds. C. cantafolia "to 5.5 m or more tall" (plant_height) and "Leaves to 50 or more" (C. cantafolia, C. clivicola subsp. clivicola; candidate leaf_count) are unmapped because "or more" makes the value a lower bound on the maximum. Decide whether to score them as maximum or minimum values.
+- **Kochummen_1995_2 q7** (Celastraceae): Single inflorescence lengths. Glyptopetalum quadrangulare 'in 12 cm long cymes' (p. 122), Kokoona ochracea 'in 12 cm long panicles' (p. 128) and Lophopetalum rigidum 'in 10 cm long panicles' (p. 136) give one length where the other species give 'to X cm' or a range. They are scored as a mean, as printed. Is a maximum or a lost range ('1--2 cm') more likely?
+- **Lindsay_2020 q12** (Adiantaceae): Broken frond tips: "60--118 cm or more" (H. flexuosa, p. 146) and "3--11 cm (possibly more as the apex is usually missing)" (Vaginularia trichoidea, p. 154) are scored as minimum and maximum, with a note that the maximum is a lower bound. Confirm, or drop the maximum.
+- **Parris_2010 q7** (Grammitidaceae): Longest pinnae: "longest pinnae 1--5 x 1--3 mm" gives the range of the longest pinna among plants, scored as minimum and maximum leaflet_length and leaflet_width with entity_measured longest pinnae, not as typical pinna size. Confirm.
+- **Parris_2010 q9** (Grammitidaceae): Open maxima: sizes and pinna pairs printed with "+", such as "Laminae 110--510+ x 10--42 mm" (12 species), come from incomplete fronds. The largest value is scored as a maximum with a note that it is a lower bound. Confirm, or drop these maxima.
+- **Wong_2010 q10**: Height wording: "to 20--35 cm high" (9 taxa) is scored as minimum 20 and maximum 35; "hardly 10 cm tall" and "often below 25 cm tall" as maxima; "to about 40 cm" as a maximum noted approximate. The shared parser previously turned "to a--b" into a maximum of a only (Hughes_2013 has 5 such rows). Confirm the range reading.
+
+</details>
+
+### `pinnule_lobes`
+
+**In ferns, when a blade, pinna or pinnule is cut almost to its midrib, should its lobes be recorded as leaflets (number, size, shape), and lobes cut half-way or less be left out?**
+
+Floras: Hovenkamp_2013, Jaman_2020, Nooteboom_2013, NorEzzawanis_2010, Parris_2010 (Cibotiaceae, Cyatheaceae, Davalliaceae, Grammitidaceae, Polypodiaceae). Rows affected: 163.
+
+<details>
+<summary>The 4 questions this item covers</summary>
+
+- **Hovenkamp_2013 q1** (Polypodiaceae): Lobes as leaflets: the lobes, segments and "pinnae" of laminae that are pinnatifid or trilobed, not fully pinnate (Microsorum insigne "lobes 1--12(--14) at each side ... 2--27 x 0.3--5.5 cm", p. 147; Drynaria; Christiopteris tricuspis "middle lobe to 75 x 6.6 cm", p. 112), are scored as leaflet_count (unit pairs), leaflet_length and leaflet_width (99 rows, 17 taxa), named by entity_measured. leaf_lamina_division stays pinnatifid and leaf_compoundness is not scored for them. Confirm, or keep lobe sizes unmapped.
+- **Jaman_2020 q3** (Cyatheaceae): Pinnule lobes as segments: where pinnules are "lobed almost to the costule" (or to 1--2 mm from it), lobe width, apex, margin and shape are scored as leaflet traits with entity_measured "pinnule lobes" (20 rows, 5 species). Lobes of pinnules cut half-way or less (C. gigantea, C. glabra, C. obscura, C. recommutata, C. squamulata) are unmapped. Confirm the threshold.
+- **Nooteboom_2013 q6** (Davalliaceae): Lobes and single fronds as leaflets: D. pectinata has a simple, pinnatifid lamina, but its lobes are called "longest pinnae" and are scored as leaflet length and width. In D. triphylla "terminal pinna or simple frond" gives one size for a leaflet or a whole lamina, scored as leaflet. Confirm.
+- **Parris_2010 q4** (Grammitidaceae): Lamina lobes as leaflets: Oreogrammitis setulifera and Radiogrammitis subpinnatifida have laminae cut nearly to the rachis into "lobes" instead of "pinnae". Lobe pairs, sizes, shapes and margins are scored as leaflet traits with entity_measured lobes, like the primary and secondary lobes of Themelium tenuisectum pinnae (same threshold as Jaman_2020 question 3). Lobes of Xiphopterella sparsipilosa and lobes of pinnae elsewhere are unmapped. Confirm.
+
+</details>
+
 ### `fruit_colour_ripeness`
 
 **When a flora prints a fruit colour without saying whether the fruit was ripe, fresh or dried, may we record it as the ripe colour, and should green be left out as unripe?**
 
-Floras: Bojo_1995, Bramley_2011, Chung_1995, DeWilde_2007, Kiew_2002, Kochummen_1995_2, Kulip_1995, Middleton_2004, Schirarend_1995, SyahidaEmiza_2013_2, Tawan_2004, Tipot_1995, Wilkie_2011 (Apocynaceae, Celastraceae, Cornaceae, Lamiaceae, Olacaceae, Oleaceae, Opiliaceae, Polygalaceae, Rhamnaceae, Simaroubaceae, Sonneratiaceae, Sterculiaceae, Thymelaeaceae). Rows affected: 151.
+Floras: Bojo_1995, Bramley_2011, Chung_1995, DeWilde_2007, Haron_1996, Kiew_2002, Kochummen_1995_2, Kulip_1995, Latiff_1996, Middleton_2004, Schirarend_1995, SyahidaEmiza_2013_2, Tawan_2004, Tipot_1995, Wilkie_2011, Wong_1996 (Apocynaceae, Caprifoliaceae, Celastraceae, Cornaceae, Lamiaceae, Loganiaceae, Nyctaginaceae, Olacaceae, Oleaceae, Opiliaceae, Polygalaceae, Rhamnaceae, Simaroubaceae, Sonneratiaceae, Sterculiaceae, Thymelaeaceae). Rows affected: 151.
 
 <details>
-<summary>The 11 questions this item covers</summary>
+<summary>The 14 questions this item covers</summary>
 
 - **Bojo_1995 q2** (Sonneratiaceae): Fruits of Sonneratia alba (p. 449) and S. caseolaris (p. 450) are printed "dark green" with no stage; S. ovata (p. 451) is "dark green when young, turning to yellowish green when ripe". Green is scored as the fruit colour of the first two, yellow green for S. ovata. Are the ripe fruits of S. alba and S. caseolaris still green?
 - **Chung_1995 q3** (Cornaceae): Fruits of Mastixia macrocarpa (p. 203) are printed only as "pale green", with no ripe colour. Scored fruit_colour = green with a note, as in Tipot_1995 question 5. Keep, or leave unscored?
 - **DeWilde_2007 q1** (Polygalaceae): Colours of dried material. Leaf and fruit colours in this treatment look like herbarium colours: fruits of Xanthophyllum bicolor are 'light brown (blue when fresh)' (p. 239) and those of X. stipitatum 'black (yellow or orange when ripe)' (p. 286), and the genus has leaves 'drying yellowish ..., green or (dark) brown' (p. 222). Only the colours stated as fresh or ripe are scored (fruits of 5 species); 34 other fruit colours and 55 leaf colours are unmapped, although most are not labelled as dried. Confirm.
+- **Haron_1996 q2** (Caprifoliaceae): Fruit colour of Viburnum amplificatum ("Fruits greenish", p. 110) and V. sambucinum ("Fruits dark purple", p. 115) is printed with no word on ripeness. Scored green and purple with a note, as in Chung_1995 question 3. Greenish may be the unripe colour: other species here are green when young and ripen black. Keep both, or exclude the green row?
 - **Kiew_2002 q5** (Oleaceae): Fruit colour. The colour is often printed without saying whether the fruit was ripe ('pericarp greyish green', Chionanthus cordulatus); it is scored as printed (13 rows, marked in the notes), except for fruits said to be immature or dried. Two species are said to stay green when ripe (C. curvicarpus and C. pluriflorus). Are the other green and blue-green fruits (C. cordulatus, C. globosus, C. havilandii, C. macrocarpus, C. plurifloroides) also ripe?
 - **Kochummen_1995_2 q3** (Celastraceae): Colour of fresh fruit. Where the text does not say the fruit is ripe, red, reddish brown and yellow are scored as the ripe colour: Bhesa paniculata 'red when fresh' (p. 112), Lophopetalum glabrum 'reddish brown when fresh' (p. 132), Microtropis borneensis 'yellow' (p. 141), Perrottetia alpestris subsp. philippinensis 'red' (p. 150). 'Green when fresh' (Microtropis fascicularis p. 142, M. keningauensis p. 144) is not scored, as the fruit may be unripe. Confirm.
 - **Kulip_1995 q5** (Simaroubaceae): Fruit colour of Picrasma javanica (p. 435): "Fruits green to red or blue". Green is read as the unripe colour, so fruit_colour is red and blue. Keep, or add green?
+- **Latiff_1996 q3** (Nyctaginaceae): Fruit colour of Pisonia umbellifera (p. 255) is printed only as "black", with no word on ripeness. Scored fruit_colour = black with a note, as in Chung_1995 question 3. Keep, or leave unscored?
 - **Schirarend_1995 q3** (Rhamnaceae): Fruit colour of Rhamnus borneensis (p. 313) is printed only as "red", with no word on ripeness. Scored fruit_colour = red with a note, as in Chung_1995 question 3. Keep, or leave unscored?
 - **SyahidaEmiza_2013_2 q5** (Opiliaceae): Fruit colour of Melientha suavis (p. 337): "green to yellowish brown". Green is read as the unripe colour, so fruit_colour is brown. Keep, or add green?
 - **Tawan_2004 q5** (Thymelaeaceae): Fruit colour. The colour of the fruit is printed without saying whether the fruit was ripe, fresh or dried ('brown', 'reddish brown', 'dark brown' in Gonystylus). It is scored as printed (13 rows), except for species with only immature fruits. In Wikstroemia tenuiramis 'yellow, green or orange' the green is left out as probably unripe. Confirm that the browns are the colour of ripe fruits and not of dried specimens.
 - **Tipot_1995 q5** (Olacaceae): Fruits of Scorodocarpus borneensis (p. 281) and Strombosia javanica (p. 284) are printed only as "green", with no ripe colour. Scored fruit_colour = green with a note. Keep, or leave unscored because the ripe colour is not stated?
 - **Wilkie_2011 q9** (Sterculiaceae): Fruit colour without a ripening word. Most fruit colours are printed plainly ("Fruit a cluster of 1--5 orange-red leathery follicles", "Fruit carpels samaroid, green-red"). They are scored as the fruit colour (every word of a compound); a colour after "turning" or "becoming" is scored alone ("pale green turning slightly red-brown" -\> red brown). Confirm that a plain colour is the ripe colour, and whether "green-red" (Heritiera aurea) should be scored.
+- **Wong_1996 q4** (Loganiaceae): Fruit colour with no word on ripeness: F. elliptica "orange to brick-red" (p. 206), F. fragrans "orange then scarlet" (p. 208; red scored) and F. gigantea "yellowish" (p. 208). Scored as printed with a note, as in Haron_1996 question 2. Is the yellowish fruit of F. gigantea ripe?
 
 </details>
 
@@ -817,7 +1049,7 @@ Floras: Kochummen_1995_2, Phoon_2012, Pinard_2002, SyahidaEmiza_2013, Tipot_1995
 
 **Do sepals or petals count as joined when they are joined only at the very base, only at the tips, in pairs, or only in bud?**
 
-Floras: Chung_1995, Kiew_2002, Middleton_2004, Pinard_2002, Prance_2012_2 (Apocynaceae, Cornaceae, Lecythidaceae, Oleaceae). Rows affected: 81.
+Floras: Chung_1995, Kiew_2002, Middleton_2004, Middleton_2011, Pinard_2002, Prance_2012_2 (Apocynaceae, Cornaceae, Lecythidaceae, Oleaceae). Rows affected: 81.
 
 <details>
 <summary>The 5 questions this item covers</summary>
@@ -827,6 +1059,25 @@ Floras: Chung_1995, Kiew_2002, Middleton_2004, Pinard_2002, Prance_2012_2 (Apocy
 - **Middleton_2004 q5** (Apocynaceae): Sepals joined only at the base. 'Sepals free except at the very base' (Kibatalia, p. 31) and 'connate only at base' (Rauvolfia, p. 47) are scored flower_sepal_fusion = connate, at genus rank and copied to species (27 rows), like petals joined only at the base (#290). Confirm, or say that such sepals should count as free.
 - **Pinard_2002 q2** (Lecythidaceae): Calyx lobes in bud. Barringtonia calyx lobes are "connate in bud, rupturing into 2--3 equal ... lobes" or "free in bud" (20 taxa; the character that separates the two sections of the genus, p. 103). They are scored as flower_sepal_fusion = connate or free with entity_measured = calyx lobe. In the open flower the joined lobes have split. Confirm, or keep the bud state unmapped.
 - **Prance_2012_2 q2** (Lecythidaceae): Calyx in bud. The calyx of Barringtonia is "closed in bud, rupturing into 2 equal segments" (B. conoidea p. 187) or "open in bud, with free sepals" (B. acutangula p. 179). It is scored as flower_sepal_fusion = connate or free with entity_measured = calyx in bud, like "connate" or "free in bud" in Pinard_2002 question 2. Confirm, or keep the bud state unmapped.
+
+</details>
+
+### `trunk_diameter_position`
+
+**When a flora gives a trunk diameter without saying where it was measured ('tree to 30 m, 50 cm diameter'), may we treat it as diameter at breast height for trees, or at the base for tree ferns and cycads?**
+
+Floras: CampbellGasis_1996, Jaman_2020, Jutta_2012, Kochummen_1995, NorEzzawanis_2010_2, Soepadmo_2000, Yao_2015 (Aristolochiaceae, Burseraceae, Casuarinaceae, Cyatheaceae, Cycadaceae, Fagaceae, Scyphostegiaceae). Rows affected: 56.
+
+<details>
+<summary>The 7 questions this item covers</summary>
+
+- **CampbellGasis_1996 q7** (Scyphostegiaceae): "Shrub or tree to 20 m tall, 40 cm diameter" (p. 376): "to" is read as governing the diameter as well, so plant_diameter_breast_height is scored as a 40 cm maximum (1 row). The height at which diameter was measured is not stated. Keep as maximum, or record as mean?
+- **Jaman_2020 q1** (Cyatheaceae): Trunk diameter and frond count: "15 cm in diameter" (C. alleniae), "8--10 cm diameter" (C. borneensis), "12--20 cm diameter" (C. glabra) and "12 cm diameter including leaf bases" (C. incisoserrata) are scored as stem_diameter with entity_measured trunk (6 rows); "c. 8 fronds in crown" (C. alternans) as leaf_count (1 row). stem_diameter is defined at the plant base and the position is not printed. Confirm both mappings.
+- **Jutta_2012 q15** (Cycadaceae): Stem diameter. stem_diameter (traits.yml: at the base) is scored only where the position is stated: C. clivicola subsp. clivicola "to 60 cm diameter at base" and C. cantafolia bulbous base "to 64 cm diameter at the widest point". Unmapped: C. edentata "to 40 cm diameter" and C. macrocarpa "to 34 cm diameter" (position not stated; bases not swollen), and C. cantafolia "diameter at narrowest point to 25 cm". Decide whether the unstated diameters should be scored as stem_diameter.
+- **Kochummen_1995 q9** (Burseraceae): Stem diameter ("40 cm diameter") is recorded as plant_diameter_breast_height maximum, though the height of measurement is not stated. S. apiculata "rarely more than 30 m tall" is not scored; S. oblongifolia "30 m tall, very rarely to 50 m tall" is recorded as 30 (usually) and 50 maximum (very rarely). Confirm.
+- **NorEzzawanis_2010_2 q7** (Casuarinaceae): Bole "27--100(--200) cm diameter" (p. 88) is scored as plant_diameter_breast_height; the height of measurement is not stated (same treatment as Yao_2010). Confirm.
+- **Soepadmo_2000 q9** (Fagaceae): "Tree up to 30 m tall, 50 cm diameter" gives plant_height maximum and plant_diameter_breast_height maximum (100 species each); the height of the diameter measurement is not stated. Confirm.
+- **Yao_2015 q3** (Aristolochiaceae): Thottea stems. 'Scarcely branched' (15 species) is scored as sparsely-branched; the genus text says 'not branched or in some sparsely branched' (p. 17). The stem diameter ('4--8 mm') is scored as stem_diameter, which is defined at the base of the plant, but the text does not say where it was measured. The stem thickness of the climbing Aristolochia is unmapped. Confirm both.
 
 </details>
 
@@ -844,18 +1095,59 @@ Floras: DeWilde_2007, Tipot_1995 (Olacaceae, Polygalaceae). Rows affected: 51.
 
 </details>
 
+### `internal_conflicts`
+
+**Where a treatment contradicts itself (key versus description, family versus genus, Ecology versus Taxonomy), which statement is correct?**
+
+Floras: Haron_1996, Hovenkamp_2013, Kiew_2002, Kiew_2015, NorEzzawanis_2010_2, Prance_1995, SyahidaEmiza_2013, Yao_2015 (Aristolochiaceae, Caprifoliaceae, Casuarinaceae, Chrysobalanaceae, Nymphaeaceae, Oleaceae, Pandaceae, Polypodiaceae). Rows affected: 43.
+
+<details>
+<summary>The 10 questions this item covers</summary>
+
+- **Haron_1996 q3** (Caprifoliaceae): Peduncle length of Viburnum amplificatum. The description has "peduncles to 12 cm" (p. 110), the key "Peduncles more than 12 cm long" (p. 109). Scored from the description (inflorescence_peduncle_length, maximum 12 cm, 1 row). Keep, or leave unscored?
+- **Hovenkamp_2013 q5** (Polypodiaceae): Hairs stated differently at genus and species rank: Microsorum is "without hairs" (p. 141) but M. pteropus is "often densely covered with clavate hairs" (p. 152); Goniophlebium is glabrous (p. 118) but G. subauriculatum has "acicular glandular" hairs (p. 124). The species are scored as printed and the genus value is copied to no species. Hairs of Pyrrosia penangiana, "sometimes fugacious" (p. 176), are scored as hairy. Confirm, or name the species of the two genera that are glabrous.
+- **Kiew_2002 q9** (Oleaceae): Sex of the flowers of Chionanthus porcatus. The description gives bisexual flowers (p. 153) and the genus lists only C. macrobotrys and C. polygamus as polygamous, but the caption of Fig. 5 (p. 154) has both a 'bisexual flower bud' and an 'open male flower'. Scored as bisexual, from the description. Is the species polygamous?
+- **Kiew_2015 q1** (Nymphaeaceae): Barclaya ovary position conflicts within the treatment. The family description (p. 207) says "gynoecium inferior (Barclaya)" and the family Taxonomy (p. 208) says "the gynoecium is completely inferior", and the corolla tube is "adnate to the syncarpous ovary" (p. 209); but the genus description (p. 209) and the key to genera (p. 208) say "Flowers hypogynous". flower_ovary_position is not scored for Barclaya. Which is correct: inferior, or hypogynous (superior)?
+- **Kiew_2015 q14** (Nymphaeaceae): Seed size conflict: the Barclaya genus description gives seeds "c. 1 mm diameter" (p. 209) but B. rotundifolia seeds are "c. 2 mm long" (p. 214). Both are scored. Is one a source error?
+- **Kiew_2015 q15** (Nymphaeaceae): Water depth conflict for B. motleyi: leaves "submerged in water to c. 65 cm deep" (Ecology, p. 212) vs "thriving underwater to a depth of c. 30 cm" (Taxonomy, p. 213). Both unmapped (no water-depth trait). Which is correct, and is a water-depth trait wanted?
+- **NorEzzawanis_2010_2 q9** (Casuarinaceae): Female inflorescence position conflicts between ranks: the family says "terminal or subterminal on both brown and green twigs" (p. 87), the genus says "lateral on persistent woody twigs" (p. 88). Neither is scored as a position; only the family "head" is copied to the species as inflorescence_type (female). Decide whether either position should be scored, and whether "head" fits an ellipsoid female inflorescence to 6 mm long.
+- **Prance_1995 q1** (Chrysobalanaceae): Parinari argenteo-sericea (p. 173). The flower sentence reads "Flowers with receptacle campanulate, markedly gibbous, densely grey-tomentellous on exterior, 2--3 mm long, narrowly ovate, densely grey-tomentose on exterior, tomentellous within; petals ...". A "calyx-lobes" label seems to be missing before "narrowly ovate", so it is unclear whether "2--3 mm long" is the receptacle or the calyx-lobes. All these clauses are kept verbatim as unmapped rows (no flower_sepal_length for this species). The same description gives the leaves as "9.5--10.5 x 4.5--8.5 cm", while the key (p. 157) gives "9.5--20.5 x 4.5--8.5 cm"; leaf_length is scored as printed in the description (9.5--10.5 cm, 2 rows). Decide whether either is a source typo to repair in raw/source_fixes.csv.
+- **SyahidaEmiza_2013 q6** (Pandaceae): Galearia aristifera (p. 342) has "base symmetric" although the genus description says "base asymmetric". The genus value is kept at genus rank only and is not copied to the species, because its species disagree (acute, rounded, oblique). Confirm.
+- **Yao_2015 q5** (Aristolochiaceae): Stamens. Aristolochia vallisicola has 'anthers 9, congregated in 3 per group' (p. 16), but the genus has 'stamens 6 (rarely more elsewhere)' (p. 7). Scored as 9 stamens for the species. Is 9 correct? In Thottea the number of stamens in the upper and the lower whorl is scored as flower_androecium_structural_merism, with the whorl in entity_measured. Confirm.
+
+</details>
+
 ### `growth_form_from_group_name`
 
 **May a growth form be inferred from a group name when the habit word is not printed, e.g. 'pandan' as palm-like, cycad 'palm-like trees', or Selaginella as a lycophyte from its placement in Lycopsida?**
 
-Floras: Beentje_2023, Jutta_2012, Wong_2010 (Cycadaceae, Pandanaceae). Rows affected: 36.
+Floras: Beentje_2023, Jutta_2012, Nooteboom_2013, Parris_2010, Wong_2010 (Cycadaceae, Davalliaceae, Grammitidaceae, Pandanaceae). Rows affected: 40.
 
 <details>
-<summary>The 3 questions this item covers</summary>
+<summary>The 5 questions this item covers</summary>
 
 - **Beentje_2023 q4** (Pandanaceae): Growth form. Arborescent pandans score plant_growth_form = tree palmoid and pandan shrubs shrub palmoid (standing rule, user 2026-10-30), including the Freycinetia kamiana shrub ("Shrubs to 2 m tall or climber"). Ten species are described only as "pandan" (e.g. "Clustering pandan, trunk 2--7 m tall", "Massive acaulescent pandan") and get no growth form. Decide whether "pandan" alone should score palmoid (and with which noun).
 - **Jutta_2012 q8** (Cycadaceae): Growth form. Genus "shrubby or aborescent, palm-like trees" is scored plant_growth_form = palmoid (traits.yml lists trunked cycads under palmoid) and copied to 4 taxa; "shrubby or aborescent" is unmapped. Confirm.
+- **Nooteboom_2013 q1** (Davalliaceae): Growth form and rhizome: the description never says "fern"; growth form is scored fern because the family is in the ferns volume. The genus rhizome "creeping, long" (p. 73) is scored as stem_growth_habit = creeping and rhizome_form = long_creeping. All three are copied from the genus to the 15 described taxa. Confirm.
+- **Parris_2010 q6** (Grammitidaceae): Growth form: no sentence calls the family ferns outright. The family Ecology "growing with Hymenophyllaceae and other small epiphytic ferns" is the evidence for plant_growth_form fern, copied to all 52 species. Confirm.
 - **Wong_2010 q1**: Growth form: the description never says lycophyte, but the genus Taxonomy paragraph places the family in the Lycopsida ("Among the extant Lycopsida, the Selaginellaceae are ...", p. 51). plant_growth_form = lycophyte is scored at genus rank and copied down to all 35 taxa (36 rows). Confirm that a taxonomic placement may supply plant_growth_form.
+
+</details>
+
+### `diameter_as_width`
+
+**When a flora gives a diameter, 'across' or thickness (globose fruit, petiole, seed, head, near-round leaf), may it be recorded as the organ's width?**
+
+Floras: CampbellGasis_1996, Kiew_2015, Kochummen_2000, Parris_2010, Wong_2010 (Grammitidaceae, Moraceae, Nymphaeaceae, Scyphostegiaceae). Rows affected: 31.
+
+<details>
+<summary>The 5 questions this item covers</summary>
+
+- **CampbellGasis_1996 q9** (Scyphostegiaceae): Petiole "1(--3) mm thick" (p. 376) is scored as petiole_width (usually 1 mm, extreme maximum 3 mm). Confirm that thickness can be recorded as width, or leave it unmapped.
+- **Kiew_2015 q13** (Nymphaeaceae): Diameters are scored as widths: Barclaya petiole "diameter when dry" (petiole_width, measured on dry material) and Nymphaea petiole diameter (state not given); berry diameter (fruit_width); Barclaya genus seeds "c. 1 mm diameter" (seed_width). Keep the dry petiole measurements, and is width the right home for a diameter?
+- **Kochummen_2000 q9** (Moraceae): Capitate heads. Artocarpus, Parartocarpus and Prainea male and female inflorescences are heads printed 'L x W' ("Male heads ellipsoid-oblong, 3--7.5 x 1.5--2 cm"). The first dimension is scored as inflorescence_length and the second as inflorescence_diameter (19 rows, noted "Head width scored as inflorescence_diameter"). Confirm the width as diameter.
+- **Parris_2010 q11** (Grammitidaceae): Stipe width and wing: the second dimension of "Stipes 4--40 x 0.3--0.6 mm" is scored petiole_width. It may be a diameter or include the wing. Other "a x b" pairs are read as length by width. "Stipes winged to base" (8 species and Scleroglossum) is scored petiole_shape decurrent, since traits.yml lists winged as its synonym; "+/- winged to base" is not scored. Confirm.
+- **Wong_2010 q6**: Axillary leaves "3--4 mm across" (S. padangensis) and "to about 2 mm across" (S. delicatula), both near-orbicular leaves on the main stem, are scored as leaf_width with entity_measured axillary leaves (main stem). Confirm "across" as width.
 
 </details>
 
@@ -876,80 +1168,17 @@ Floras: Chai_2002, Kochummen_1996, Ng_2002, Pinard_2002, Prance_2012_2 (Anacardi
 
 </details>
 
-### `suspect_values`
+### `seeds_from_stones`
 
-**These printed values look like misprints (unit slips, lost decimals, width larger than length, reversed ranges); should each be kept as printed, corrected, or dropped?**
+**When a drupe holds several one-seeded stones, may the number of stones be recorded as the number of seeds per fruit?**
 
-Floras: Adema_1996, Ashton_2004, Ashton_2011, Beentje_2023, Berhaman_1995, DeWilde_2000, DeWilde_2007, Hou_2000, Jones_1995, Jutta_2012, Kiew_2002, Kiew_2010, Kochummen_1995_2, Kochummen_1996, Kochummen_2000, Kulip_1995, NorEzzawanis_2010, Pereira_1996, Phoon_2012, Pinard_2002, Prance_1995, Prance_2012_2, Schirarend_1995, SyahidaEmiza_2013, Tawan_2004, Wong_1995 (Anacardiaceae, Anisophylleaceae, Balanophoraceae, Bignoniaceae, Celastraceae, Chrysobalanaceae, Cibotiaceae, Crypteroniaceae, Cycadaceae, Dipterocarpaceae, Lecythidaceae, Moraceae, Myristicaceae, Myrtaceae, Olacaceae, Oleaceae, Pandaceae, Pandanaceae, Polygalaceae, Rhamnaceae, Rutaceae, Sapindaceae, Simaroubaceae, Thymelaeaceae). Rows affected: 26.
-
-<details>
-<summary>The 36 questions this item covers</summary>
-
-- **Adema_1996 q7** (Sapindaceae): Zollingeria borneensis (p.374): bracts and bracteoles printed '0.6-12 x 0.1-0.4 mm'. 12 mm is implausible for acicular bracts 0.1-0.4 mm wide; it may be a lost decimal point (0.6-1.2). Rows are scored as printed (maximum 12 mm). Keep, correct via source_fixes.csv, or drop?
-- **Adema_1996 q8** (Sapindaceae): Lepisanthes ramiflora (p.322): 'Small tree or shrub to 22 m tall' is scored plant_height maximum 22 m as printed, although a small tree to 22 m is odd. Keep or flag as a probable slip?
-- **Ashton_2004 q9** (Dipterocarpaceae): Width larger than length. Dipterocarpus costulatus flower "buds to 3 x 5 cm" (p. 101) is scored as printed (bud_length 3 cm, bud_width 5 cm); other Dipterocarpus buds are 0.5--2 cm wide, so "3 x 0.5 cm" may be intended. Decide whether to repair it or drop the width. Likewise Vatica globosa "petiole 0.7--1.5 mm long" (p. 367; other Vatica petioles are 0.5--2 cm) is scored as printed; 0.7--1.5 cm may be intended.
-- **Ashton_2011 q6** (Myrtaceae): Possible misprints. Two printed values may be misprints whose intended value is not certain; they are not scored and stay unmapped. (a) The Osbornia genus description (p. 110, PDF 31; page image checked) prints "Seeds 12, obovoid", while its ovary is "imperfectly 1--2-locular" (seeds_per_fruit; 1--2?). (b) Syzygium fossiramulosum (p. 209) is a "Subcanopy tree to 8 m tall, c. 12 mm diameter" (plant_diameter_breast_height; 12 cm?). Decide the value to score for each, or leave them unscored. (c) Six leaf blade sizes print an average outside its own range and are scored as printed: Syzygium houttuynii width c. 3 (3.5--9) cm, S. jaherii width c. 3 (1.5--2.5) cm, S. peregrinum width c. 16 (2--7) cm, S. valdecoriaceum length c. 18 (8--15) and width c. 9 (3--6) cm, and Tristaniopsis anomala width c. 1.1 (3--6.7) cm. Keep the averages, or drop them and keep the ranges?
-- **Beentje_2023 q10** (Pandanaceae): Source inconsistency. F. imbricata "berry to 10--26 x 24 mm" (p. 161) is wider than its syncarp ("2.5--4.5 x 1.5--1.7 cm") and is not scored. Supply the intended berry size if known.
-- **Berhaman_1995 q2** (Bignoniaceae): R. ramiflora flowers are "erect on curved pedicels of c. 20 cm long" (p. 44) in racemes 11--14 cm long. A 20 cm pedicel is longer than the inflorescence, so the unit may be mm. The clause is kept unmapped and pedicel_length is not scored. Should it be scored as 20 mm, or stay unmapped?
-- **DeWilde_2000 q8** (Myristicaceae): Source typo. Horsfieldia sterilis (printed 392) reads "Fruits 4--10 per spike-like infructescence, ellipsoid, 2.2--1.8 cm long", a range printed high to low; perhaps a size "2.2 x 1.8 cm". The clause is kept unmapped and no fruit size is scored for this species. Decide: leave unmapped, or repair (and to what).
-- **DeWilde_2007 q5** (Polygalaceae): Pistil of X. rectum 'c. 3 m long' (p. 278) must be a misprint, probably for 3 mm. The petals are c. 8 mm long. It is left unscored. Confirm the unit.
-- **Hou_2000 q9**: Peltophorum dasyrhachis seeds "4--8, flat, 0.1--1.2 x 0.5 cm" (p. 159). A 1 mm seed length is unlikely next to P. pterocarpum "1--1.2 x 0.5 cm"; 0.1 may be a typo for 1. It is scored as printed (seed_length minimum 0.1 cm). Fix to 1, drop the minimum, or keep?
-- **Jones_1995 q2** (Rutaceae): Burkillanthus malaccensis fruits are printed "10--8 x 8--11 cm" (p. 362), a reversed range. Fruit length is not scored; fruit width (8--11 cm) is. Confirm, or drop the width as well.
-- **Jones_1995 q3** (Rutaceae): Maclurodendron pubescens sepals are printed "c. 7 mm long" (p. 382), against petals c. 2 mm long and flowers 1.5--2 mm wide in bud; the genus has minute sepals and the two other species have sepals 0.5--1 mm. The value (7 mm) is scored as printed. Keep, drop, or read as 0.7 mm?
-- **Jutta_2012 q4** (Cycadaceae): Probable source typo. C. clivicola subsp. clivicola pinnae are printed "to 27 x 12 mm" (p. 156), but its leaves are to 200 cm, the genus gives pinnae to 50 x 2.5 cm, and the other species have pinnae 220--500 mm long. 27 cm (270 mm) is likely intended. The size is not scored. Confirm a source fix (27 mm -\> 27 cm) or leave unscored.
-- **Kiew_2002 q1** (Oleaceae): Sizes that look misprinted. Schrebera kusnotoi (p. 168): bracts '5--5 x 1.5--2 mm' and fruits 'expanding to 3.3--2.7 cm long and c. 1.5 cm wide'. The bract length and the fruit widths are not scored; the bract width is. Scored as printed: Chionanthus sabahensis bracts 'c. 0.75 cm long' (p. 157), where the scarious bracts of the other Chionanthus species are 1--4 mm long, and Ligustrum glomeratum bracts 'c. 3 cm long' (p. 161; mm?). Give the intended values if known.
-- **Kiew_2010 q4** (Balanophoraceae): Probable source typo, B. hansenii (p. 74): "median tepals broad, truncate, 2.5--4 x 2--3.5 cm" and "synandrium white, 0.5--2.5 cm long", beside "lateral tepals ... 2--4 x 1--3 mm" and "pedicels 2--10 mm". The flowers are under 1 cm elsewhere in the genus, so mm is likely, but it is not certain, so no repair was made: the median tepal size and the synandrium length stay unmapped, and only the lateral tepals are scored. Should cm be repaired to mm (2 values) and the median tepals scored?
-- **Kochummen_1995_2 q6** (Celastraceae): Reversed seed-width range. Lophopetalum beccarianum seeds are printed '4.5 x 1.5--1.2 cm' (p. 132), with the minimum above the maximum. The width is unmapped; the length (4.5 cm) is scored. Was 1.2--1.5 cm meant?
-- **Kochummen_1996 q6** (Anacardiaceae): Reversed leaf-length range. Gluta macrocarpa leaves "oblanceolate or elliptic, 7.5--2 x 2.5--5 cm, rarely larger to 25 cm x 9.5 cm" (p. 27): the length range is printed with the minimum above the maximum (perhaps 7.5--20 cm). The leaf length is unmapped; the width (2.5--5 cm) is scored. Check the printed edition and give the intended range, or confirm leaving it unmapped.
-- **Kochummen_2000 q6** (Moraceae): Ficus cumingii height. The habit is printed "Dioecious shrub, up to 4 cm tall" (p. 268), probably a misprint for 4 m. The height is not scored and the clause is kept unmapped. Score it as 4 m, or leave it?
-- **Kulip_1995 q1** (Simaroubaceae): Height of Allantospermum borneense (plant_height, 1 row; p. 427): "Tree, to 90 m tall and 60 cm diameter". This would be among the tallest trees in Borneo, on a thin trunk. Scored 90 m as printed. Is it a slip (50 or 60 m), and should it be excluded?
-- **Kulip_1995 q2** (Simaroubaceae): Two sizes of Allantospermum borneense (p. 429) that look misprinted. "Flowers with a stalk 7--9 cm long" is longer than the whole inflorescence (3.3--5.9 cm), so mm may be meant. "Seeds cylindrical ... 2--2.5 x 4--6 mm" is wider than long, so "2--2.5 cm x 4--6 mm" may be meant (fruits are 2.8--4.2 cm long). Neither is scored (pedicel_length, seed_length, seed_width). Confirm the units?
-- **Kulip_1995 q3** (Simaroubaceae): Leaves of Quassia indica (p. 439): "12--13 x 4--12 cm". The length range is very narrow next to the width; "12--23" or "12--30" may be meant. Scored as printed (leaf_length and leaf_width, 4 rows). Keep, or exclude the length?
-- **Kulip_1995 q4** (Simaroubaceae): Trunk diameter of Quassia indica (plant_diameter_breast_height, 1 row; p. 439): "to 20 m and 8 cm diameter". This is thin for a 20 m tree, and "80 cm" may be meant. Scored as printed. Keep, or exclude?
-- **NorEzzawanis_2010 q3** (Cibotiaceae): Pinnule size: "the largest pinnules 5--20 x 3--4 mm" (C. barometz, p. 120) is scored as printed (leaflet_length 5--20 mm, leaflet_width 3--4 mm, entity_measured largest pinnules). It is small beside pinnae to 94 x 33 cm and lobes 2--5 mm apart, so it may describe the lobes or carry a unit slip (cm). Confirm the printed reading or decide a repair.
-- **Pereira_1996 q2** (Crypteroniaceae): Trunk of Crypteronia paniculata var. paniculata (p. 146) is printed "36 m tall, 105 m diameter", also on the page image. Probably 105 cm. The diameter is left unscored. Score it as 105 cm?
-- **Pereira_1996 q3** (Crypteroniaceae): Styles of Crypteronia macrophylla (p. 145) are printed "0.2--3 mm long", against 1--4.5 mm in the other bisexual species. Scored as printed (flower_style_length, 2 rows). A misprint for 2--3 mm?
-- **Pereira_1996 q4** (Crypteroniaceae): Petioles of Dactylocladus stenostachys (p. 149) are printed "0.1--0.7 cm long, 0.1--0.3 mm thick", thinner than a sheet of card, against 1--7 mm in the other species. The length is scored; the thickness is left unscored. Score it as 0.1--0.3 cm?
-- **Phoon_2012 q3** (Olacaceae): Olax imbricata (p. 314): the seed is printed larger ("15--24 mm long, 13--20 mm diameter") than the drupe that holds it ("18--20 mm long, 11--15 mm diameter"). Scored as printed with a note. The key (p. 313) also gives seeds "at least 15 mm long". Which figures are wrong?
-- **Phoon_2012 q4** (Olacaceae): Strombosia ceylanica var. ceylanica (p. 322): the drupe is printed "1--19 mm diameter" for a length of 7--22 mm, and the seed of S. javanica (p. 325) "1--13 mm diameter" for a length of 3--18 mm. The minimum of 1 mm looks like a misprint (11 mm?). Scored as printed.
-- **Pinard_2002 q8** (Lecythidaceae): Numbers that look wrong in print, kept as printed. B. sarcostachys leaves "2--100 x 4.5--15 cm" (p. 122; perhaps 20--100 cm); B. pendula rachis "(2--)3.2--4.1(--11) cm long" for a pendulous spike (p. 116; perhaps dm or a lost digit); B. sarawakensis petals "c. 6 x 8 mm", shorter than the calyx lobes and wider than long (p. 121); B. scortechinii petals "12--18 x 7--10 mm", the same as its calyx lobes (p. 124). Decide for each: keep, correct or exclude.
-- **Prance_1995 q3** (Chrysobalanaceae): Parinari costata fruit (p. 175): "Fruits ellipsoid, to 3.5 x 4.5 cm" gives a width larger than the length, which does not fit an ellipsoid fruit; the key (p. 157) gives "Fruits ellipsoid, 3.5--4.5 cm long". Scored as printed (fruit_length maximum 3.5 cm, fruit_width maximum 4.5 cm). Decide whether to repair it as a source typo (for example "3.5--4.5 cm long") or keep it.
-- **Prance_2012_2 q6** (Lecythidaceae): Numbers that look wrong in print, kept as printed. B. zainudiniana petioles "10--12 cm" against leaf blades "10--14 x 2--3 cm", and petals the same size as its sepals ("5--6 x 4--5 mm", p. 210; the author did not find the type). B. latiffiana fruits "ovoid ..., 2--3 cm long, 3--5 cm wide" (p. 194). B. asiatica bracteoles "1.5--5 x 4--15 mm long" (p. 184). B. macrocarpa seed "0.75 cm wide and 1.5 cm thick" (p. 196). B. maxwelliana "Seeds 2--4" (p. 199), but "Fruits 3--5-seeded" in the key. Decide for each: keep, correct or exclude.
-- **Schirarend_1995 q4** (Rhamnaceae): Bark of Ziziphus angustifolius (p. 318) is "about 0.2 mm thick" on a tree to 30 m high and 40 cm in diameter. Scored bark_thickness = 0.2 mm as printed. This may be a slip for 2 mm. Keep, or exclude?
-- **SyahidaEmiza_2013 q1** (Pandaceae): Microdesmis caseariifolia (p. 349): the longer stamens are printed "12--13 mm long" in a male flower only 2--5 mm across with petals 1--1.5 mm long. Probably 1.2--1.3 mm. Not scored (1 clause, kept unmapped). Can the figure be confirmed from a specimen?
-- **SyahidaEmiza_2013 q2** (Pandaceae): Galearia maingayi (p. 345): the trunk is printed "1.6--2 m diameter" for a medium-sized tree 20--27 m tall. Scored as printed with a note (plant_diameter_breast_height, 2 rows). Is it a misprint, for example of girth or of 16--20 cm?
-- **SyahidaEmiza_2013 q3** (Pandaceae): Galearia fulva (p. 344): the seed is printed "c. 1 mm long" in a drupe 1--1.2 cm long; the seed of G. maingayi is c. 7.5 mm long. Probably 1 cm. Not scored (kept unmapped). Confirm the seed length?
-- **Tawan_2004 q3** (Thymelaeaceae): Sizes that look misprinted. Not scored, because they contradict the same description: Gonystylus augescens seeds 'c. 2.5 x 0.8 mm' in a fruit 3--5 cm long (p. 454; cm?); G. macrophyllus anthers 'c. 10 x 0.5 mm' with stamens 2--2.5 mm long (p. 464; 1.0?); G. nervosus filaments 'c. 5 mm long' with stamens 1--1.5 mm long (p. 467; 0.5?); Wikstroemia indica ovary 'c. 1.5 cm long' with fruits c. 6 mm long (p. 480; mm?). Scored as printed: Aquilaria malaccensis leaves '6--7 x 3--4 cm' (p. 445), where the key to species gives 4--12 x 1.5--5 cm. Of no effect on the data: G. affinis anthers '0.5--1 x 5 mm' (only the length is scored) and G. bancanus inner bark '3--5 cm thick'. Give the intended values if known.
-- **Wong_1995 q2** (Anisophylleaceae): Petals of Anisophyllea corneri (p. 19) and A. ferruginea (p. 21) are printed as "0.1--0.2 mm long" (flower_petal_length, 2 rows), against 0.6--2 mm in the other four species, and shorter than their own stamens (0.3--0.5 mm). Scored as printed. Misprints for 1--2 mm, or right?
-
-</details>
-
-### `diameter_as_width`
-
-**When a flora gives a diameter, 'across' or thickness (globose fruit, petiole, seed, head, near-round leaf), may it be recorded as the organ's width?**
-
-Floras: CampbellGasis_1996, Kiew_2015, Kochummen_2000, Wong_2010 (Moraceae, Nymphaeaceae, Scyphostegiaceae). Rows affected: 22.
+Floras: Andrews_2002, Bramley_2011 (Aquifoliaceae, Lamiaceae). Rows affected: 18.
 
 <details>
-<summary>The 4 questions this item covers</summary>
+<summary>The 2 questions this item covers</summary>
 
-- **CampbellGasis_1996 q9** (Scyphostegiaceae): Petiole "1(--3) mm thick" (p. 376) is scored as petiole_width (usually 1 mm, extreme maximum 3 mm). Confirm that thickness can be recorded as width, or leave it unmapped.
-- **Kiew_2015 q13** (Nymphaeaceae): Diameters are scored as widths: Barclaya petiole "diameter when dry" (petiole_width, measured on dry material) and Nymphaea petiole diameter (state not given); berry diameter (fruit_width); Barclaya genus seeds "c. 1 mm diameter" (seed_width). Keep the dry petiole measurements, and is width the right home for a diameter?
-- **Kochummen_2000 q9** (Moraceae): Capitate heads. Artocarpus, Parartocarpus and Prainea male and female inflorescences are heads printed 'L x W' ("Male heads ellipsoid-oblong, 3--7.5 x 1.5--2 cm"). The first dimension is scored as inflorescence_length and the second as inflorescence_diameter (19 rows, noted "Head width scored as inflorescence_diameter"). Confirm the width as diameter.
-- **Wong_2010 q6**: Axillary leaves "3--4 mm across" (S. padangensis) and "to about 2 mm across" (S. delicatula), both near-orbicular leaves on the main stem, are scored as leaf_width with entity_measured axillary leaves (main stem). Confirm "across" as width.
-
-</details>
-
-### `pinnule_lobes`
-
-**In tree ferns, should the lobes of pinnules cut almost to the pinnule's midrib be recorded as leaflets, and lobes cut half-way or less be left out?**
-
-Floras: Jaman_2020, NorEzzawanis_2010 (Cibotiaceae, Cyatheaceae). Rows affected: 21.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **Jaman_2020 q3** (Cyatheaceae): Pinnule lobes as segments: where pinnules are "lobed almost to the costule" (or to 1--2 mm from it), lobe width, apex, margin and shape are scored as leaflet traits with entity_measured "pinnule lobes" (20 rows, 5 species). Lobes of pinnules cut half-way or less (C. gigantea, C. glabra, C. obscura, C. recommutata, C. squamulata) are unmapped. Confirm the threshold.
+- **Andrews_2002 q1** (Aquifoliaceae): Stones counted as seeds. The number of stones (pyrenes) is given for 31 species ('pyrenes 4--5', Ilex clemensiae, p. 7), but the treatment does not say that each holds one seed. The counts are left unmapped, not scored as seeds_per_fruit. Is each pyrene of Ilex one-seeded, so that the counts can be scored?
+- **Bramley_2011 q3** (Lamiaceae): Seeds per fruit from stones. The fruits hold small stones (pyrenes) with one seed each. 'Drupes with 4 two-seeded locules maturing into 8 one-seeded pyrenes' (Callicarpa anomala, p. 17) is scored as 8 seeds per fruit (16 species of Callicarpa). Confirm.
 
 </details>
 
@@ -970,32 +1199,16 @@ Floras: Berhaman_1995_2, Chung_1995, Kiew_2015, Tipot_1995, Wong_2010 (Alangiace
 
 </details>
 
-### `size_qualifier_wording`
-
-**How should size phrases such as 'to 15-21 mm', 'largest 70 cm', 'to 5.5 m or more' and 'hardly 10 cm' be read: as a range, a maximum, or a minimum?**
-
-Floras: Jaman_2020, Jones_1995, Jutta_2012, Kochummen_1995_2, Wong_2010 (Celastraceae, Cyatheaceae, Cycadaceae, Rutaceae). Rows affected: 13.
-
-<details>
-<summary>The 5 questions this item covers</summary>
-
-- **Jaman_2020 q5** (Cyatheaceae): Largest organs: single sizes of the largest or longest organ ("largest 70 cm", "longest 50 cm long", "longest pinnae 60 cm long", "largest seen 125 x 25 mm") are scored as maxima (5 rows). Confirm.
-- **Jones_1995 q9** (Rutaceae): Two petal lengths are printed with "to" before a range: Murraya paniculata "to 15--21 mm long or more" and Micromelum minutum "to 5--8 mm long". Both are scored as the range (minimum and maximum), not as a maximum of the first number. Confirm.
-- **Jutta_2012 q16** (Cycadaceae): Open upper bounds. C. cantafolia "to 5.5 m or more tall" (plant_height) and "Leaves to 50 or more" (C. cantafolia, C. clivicola subsp. clivicola; candidate leaf_count) are unmapped because "or more" makes the value a lower bound on the maximum. Decide whether to score them as maximum or minimum values.
-- **Kochummen_1995_2 q7** (Celastraceae): Single inflorescence lengths. Glyptopetalum quadrangulare 'in 12 cm long cymes' (p. 122), Kokoona ochracea 'in 12 cm long panicles' (p. 128) and Lophopetalum rigidum 'in 10 cm long panicles' (p. 136) give one length where the other species give 'to X cm' or a range. They are scored as a mean, as printed. Is a maximum or a lost range ('1--2 cm') more likely?
-- **Wong_2010 q10**: Height wording: "to 20--35 cm high" (9 taxa) is scored as minimum 20 and maximum 35; "hardly 10 cm tall" and "often below 25 cm tall" as maxima; "to about 40 cm" as a maximum noted approximate. The shared parser previously turned "to a--b" into a maximum of a only (Hughes_2013 has 5 such rows). Confirm the range reading.
-
-</details>
-
 ### `connective_terms`
 
 **Do 'connective prolonged', 'protruding' and 'apiculate' (a small point on top of the anther) all mean that the connective extends beyond the anther?**
 
-Floras: Kiew_2002, Kochummen_1995_2 (Celastraceae, Oleaceae). Rows affected: 13.
+Floras: Chung_2002, Kiew_2002, Kochummen_1995_2 (Celastraceae, Oleaceae, Proteaceae). Rows affected: 13.
 
 <details>
-<summary>The 2 questions this item covers</summary>
+<summary>The 3 questions this item covers</summary>
 
+- **Chung_2002 q3** (Proteaceae): 'Connective apiculate' as a connective extension. Both genera have 'connective apiculate' (pp. 171, 190). It is scored as an extension of the connective above the anther, as in Kiew_2002, and copied to the species. Confirm.
 - **Kiew_2002 q4** (Oleaceae): Anther tip. 'connective apiculate' (a small point on top of the anther) is scored as flower_anther_connective_extension present_general, 'not apiculate' and 'without apiculum' as absent (5 rows). Confirm.
 - **Kochummen_1995_2 q5** (Celastraceae): Prolonged anther connective. In Kokoona and Microtropis the connective is described as 'prolonged' or 'protruding' (5 species) or 'not prolonged', 'without protruding connective' (3 species). Scored flower_anther_connective_extension present_general and absent. Confirm that this is the character the trait means.
 
@@ -1005,51 +1218,97 @@ Floras: Kiew_2002, Kochummen_1995_2 (Celastraceae, Oleaceae). Rows affected: 13.
 
 **When an ovary is sunk in a fleshy disc ('semi-inferior', 'half immersed in the disc'), should it be recorded as half inferior, inferior or superior, or left out?**
 
-Floras: Kochummen_1995_2, Schirarend_1995, SyahidaEmiza_2013_2 (Celastraceae, Opiliaceae, Rhamnaceae). Rows affected: 10.
+Floras: Kochummen_1995_2, Madani_1995, Middleton_2011, Schirarend_1995, SyahidaEmiza_2013_2 (Celastraceae, Opiliaceae, Rhamnaceae, Rhizophoraceae). Rows affected: 12.
 
 <details>
-<summary>The 3 questions this item covers</summary>
+<summary>The 5 questions this item covers</summary>
 
 - **Kochummen_1995_2 q1** (Celastraceae): Semi-inferior ovary. Eight genera are described with an ovary 'semi-inferior' (Cassine, Euonymus, Glyptopetalum, Perrottetia, Sarawakodendron, Siphonodon; Kokoona 'superior or semi-inferior'; Lophopetalum 'usually semi-inferior'), and the family 'rarely semi-inferior'. In many of them the ovary sits in a fleshy disc ('partly or fully immersed in the disc', p. 107). It is scored flower_ovary_position half_inferior and copied to silent species where the genus states only that. Other datasets (Ashton_2004, Ashton_2011) leave 'semi-inferior' unmapped. Confirm half_inferior, or say that an ovary sunk in a disc should stay unscored.
+- **Madani_1995 q3** (Rhizophoraceae): 'Ovary semi-inferior' as half inferior. It is stated for Ceriops and Rhizophora (pp. 334, 347) and for some genera of the family (p. 321), scored as half inferior and copied to the species, as in Ashton_2011 and Kochummen_1995_2 (its question 1). Confirm.
+- **Middleton_2011 q6**: Ovaries partly sunk in the flower. 'Semi-inferior' (Epigynum, E. griffithianum, E. ridleyi) is scored flower_ovary_position = half_inferior, as in Ashton_2011 and Tipot_1995. 'Very slightly semi-inferior' (E. auritum, p. 140) and 'often somewhat semi-inferior' (Chonemorpha, p. 132) are not scored, because half inferior says more than the text. Confirm, or give the level to use for a slight degree (the list also has one quarter inferior).
 - **Schirarend_1995 q2** (Rhamnaceae): Ovary position of Alphitonia excelsa (1 copied row). The genus (p. 307) has "ovary inferior, immersed in the stout disc", while the family (p. 305) has "superior to semi-inferior". The genus value inferior is copied to the species. An ovary sunk in the disc may not be a true inferior ovary. Keep inferior, or score half_inferior?
 - **SyahidaEmiza_2013_2 q2** (Opiliaceae): Ovary of Champereia manillana (p. 330): "half immersed in the disc". The family description says "ovary superior". Superior is scored (flower_ovary_position, copied from the family) and the immersion is left unmapped, unlike Celastraceae, where an ovary sunk in a disc is scored as half inferior. Confirm?
 
 </details>
 
-### `trunk_diameter_position`
+### `decurrent_leaf_base`
 
-**When a flora gives a trunk diameter without saying where it was measured ('tree to 30 m, 50 cm diameter'), may we treat it as diameter at breast height for trees, or at the base for tree ferns and cycads?**
+**Should a leaf base 'often decurrent down the petiole' be recorded as a decurrent petiole, keeping the word 'often', and a stalkless fern frond with a narrow, stalk-like winged base as having no petiole?**
 
-Floras: CampbellGasis_1996, Jaman_2020, Jutta_2012, Kochummen_1995, NorEzzawanis_2010_2, Soepadmo_2000 (Burseraceae, Casuarinaceae, Cyatheaceae, Cycadaceae, Fagaceae, Scyphostegiaceae). Rows affected: 7.
+Floras: CampbellGasis_1996, Lindsay_2020 (Adiantaceae, Scyphostegiaceae). Rows affected: 7.
 
 <details>
-<summary>The 6 questions this item covers</summary>
+<summary>The 2 questions this item covers</summary>
 
-- **CampbellGasis_1996 q7** (Scyphostegiaceae): "Shrub or tree to 20 m tall, 40 cm diameter" (p. 376): "to" is read as governing the diameter as well, so plant_diameter_breast_height is scored as a 40 cm maximum (1 row). The height at which diameter was measured is not stated. Keep as maximum, or record as mean?
-- **Jaman_2020 q1** (Cyatheaceae): Trunk diameter and frond count: "15 cm in diameter" (C. alleniae), "8--10 cm diameter" (C. borneensis), "12--20 cm diameter" (C. glabra) and "12 cm diameter including leaf bases" (C. incisoserrata) are scored as stem_diameter with entity_measured trunk (6 rows); "c. 8 fronds in crown" (C. alternans) as leaf_count (1 row). stem_diameter is defined at the plant base and the position is not printed. Confirm both mappings.
-- **Jutta_2012 q15** (Cycadaceae): Stem diameter. stem_diameter (traits.yml: at the base) is scored only where the position is stated: C. clivicola subsp. clivicola "to 60 cm diameter at base" and C. cantafolia bulbous base "to 64 cm diameter at the widest point". Unmapped: C. edentata "to 40 cm diameter" and C. macrocarpa "to 34 cm diameter" (position not stated; bases not swollen), and C. cantafolia "diameter at narrowest point to 25 cm". Decide whether the unstated diameters should be scored as stem_diameter.
-- **Kochummen_1995 q9** (Burseraceae): Stem diameter ("40 cm diameter") is recorded as plant_diameter_breast_height maximum, though the height of measurement is not stated. S. apiculata "rarely more than 30 m tall" is not scored; S. oblongifolia "30 m tall, very rarely to 50 m tall" is recorded as 30 (usually) and 50 maximum (very rarely). Confirm.
-- **NorEzzawanis_2010_2 q7** (Casuarinaceae): Bole "27--100(--200) cm diameter" (p. 88) is scored as plant_diameter_breast_height; the height of measurement is not stated (same treatment as Yao_2010). Confirm.
-- **Soepadmo_2000 q9** (Fagaceae): "Tree up to 30 m tall, 50 cm diameter" gives plant_height maximum and plant_diameter_breast_height maximum (100 species each); the height of the diameter measurement is not stated. Confirm.
+- **CampbellGasis_1996 q12** (Scyphostegiaceae): "base rounded, often decurrent down the petiole" (p. 376): the decurrent leaf base is scored as petiole_shape decurrent with commonness qualifier "often" (1 row). Confirm the trait, and that "often" is accepted in a species description.
+- **Lindsay_2020 q11** (Adiantaceae): Stipe-like base: fronds printed "sessile" whose narrow winged base looks like a stipe (Antrophyum callifolium, A. semicostatum, H. flexuosa, H. scolopendrina) are scored petiole_absent; where the base is called decurrent petiole_shape = decurrent is scored too (3 taxa). Confirm.
 
 </details>
 
-### `internal_conflicts`
+### `family_ecology_statements`
 
-**Where a treatment contradicts itself (key versus description, family versus genus, Ecology versus Taxonomy), which statement is correct?**
+**Should pollination, dispersal or habitat statements in a family or genus Ecology paragraph be applied to each species, especially when they describe the group worldwide?**
 
-Floras: Kiew_2002, Kiew_2015, NorEzzawanis_2010_2, Prance_1995, SyahidaEmiza_2013 (Casuarinaceae, Chrysobalanaceae, Nymphaeaceae, Oleaceae, Pandaceae). Rows affected: 2.
+Floras: Ashton_2004, Hovenkamp_2013, Jones_1995, Kiew_2015, Kochummen_2000, Prance_1995, Soepadmo_2000, Yao_2015 (Aristolochiaceae, Chrysobalanaceae, Dipterocarpaceae, Fagaceae, Moraceae, Nymphaeaceae, Polypodiaceae, Rutaceae). Rows affected: 5.
 
 <details>
-<summary>The 7 questions this item covers</summary>
+<summary>The 9 questions this item covers</summary>
 
-- **Kiew_2002 q9** (Oleaceae): Sex of the flowers of Chionanthus porcatus. The description gives bisexual flowers (p. 153) and the genus lists only C. macrobotrys and C. polygamus as polygamous, but the caption of Fig. 5 (p. 154) has both a 'bisexual flower bud' and an 'open male flower'. Scored as bisexual, from the description. Is the species polygamous?
-- **Kiew_2015 q1** (Nymphaeaceae): Barclaya ovary position conflicts within the treatment. The family description (p. 207) says "gynoecium inferior (Barclaya)" and the family Taxonomy (p. 208) says "the gynoecium is completely inferior", and the corolla tube is "adnate to the syncarpous ovary" (p. 209); but the genus description (p. 209) and the key to genera (p. 208) say "Flowers hypogynous". flower_ovary_position is not scored for Barclaya. Which is correct: inferior, or hypogynous (superior)?
-- **Kiew_2015 q14** (Nymphaeaceae): Seed size conflict: the Barclaya genus description gives seeds "c. 1 mm diameter" (p. 209) but B. rotundifolia seeds are "c. 2 mm long" (p. 214). Both are scored. Is one a source error?
-- **Kiew_2015 q15** (Nymphaeaceae): Water depth conflict for B. motleyi: leaves "submerged in water to c. 65 cm deep" (Ecology, p. 212) vs "thriving underwater to a depth of c. 30 cm" (Taxonomy, p. 213). Both unmapped (no water-depth trait). Which is correct, and is a water-depth trait wanted?
-- **NorEzzawanis_2010_2 q9** (Casuarinaceae): Female inflorescence position conflicts between ranks: the family says "terminal or subterminal on both brown and green twigs" (p. 87), the genus says "lateral on persistent woody twigs" (p. 88). Neither is scored as a position; only the family "head" is copied to the species as inflorescence_type (female). Decide whether either position should be scored, and whether "head" fits an ellipsoid female inflorescence to 6 mm long.
-- **Prance_1995 q1** (Chrysobalanaceae): Parinari argenteo-sericea (p. 173). The flower sentence reads "Flowers with receptacle campanulate, markedly gibbous, densely grey-tomentellous on exterior, 2--3 mm long, narrowly ovate, densely grey-tomentose on exterior, tomentellous within; petals ...". A "calyx-lobes" label seems to be missing before "narrowly ovate", so it is unclear whether "2--3 mm long" is the receptacle or the calyx-lobes. All these clauses are kept verbatim as unmapped rows (no flower_sepal_length for this species). The same description gives the leaves as "9.5--10.5 x 4.5--8.5 cm", while the key (p. 157) gives "9.5--20.5 x 4.5--8.5 cm"; leaf_length is scored as printed in the description (9.5--10.5 cm, 2 rows). Decide whether either is a source typo to repair in raw/source_fixes.csv.
-- **SyahidaEmiza_2013 q6** (Pandaceae): Galearia aristifera (p. 342) has "base symmetric" although the genus description says "base asymmetric". The genus value is kept at genus rank only and is not copied to the species, because its species disagree (acute, rounded, oblique). Confirm.
+- **Ashton_2004 q7** (Dipterocarpaceae): Family dispersal statements (Ecology, p. 66). "Fruits are primarily dispersed by gyration occasioned by the twisted wing-like fruit sepals, though many appear to have no means of dispersal. ... A few species are water-dispersed." Scored at family rank only, not copied: dispersal_syndrome anemochory (commonness 'primarily'; gyration taken as wind dispersal), dispersal_syndrome hydrochory ('a few species'), dispersal_appendage wings. The hedged "many appear to have no means of dispersal" is not scored. Confirm the mappings, and whether the family rows should be copied to species.
+- **Hovenkamp_2013 q11** (Polypodiaceae): Ant dispersal: Ecology of Lecanopteris (p. 125) cites Holttum (1968) for ants that take the spores with the fatty sporangium walls. It is scored as dispersers = ants and dispersal_syndrome = myrmecochory for the genus and copied to the three species, with source_id Holttum_1968. Confirm the copy to every species.
+- **Jones_1995 q7** (Rutaceae): The family Ecology paragraph (p. 352) names dispersal agents by genus ("birds (Melicope, Zanthoxylum), wind (Tetractomia), water (Merope), and fruit- and seed-eating animals (Citrus, Clausena, Glycosmis, Micromelum, Severinia, and most other Aurantioideae)"). These are scored as genus rows and copied to every described species of the named genera (Merope and Zanthoxylum from their own Ecology paragraphs). The "most other Aurantioideae" part is not scored. Confirm.
+- **Kiew_2015 q5** (Nymphaeaceae): plant_growth_substrate is not scored for the two Nymphaea species: their descriptions are silent, and the family Ecology "Confined to freshwater ... rooted in mud" (p. 207) cannot be copied down because B. rotundifolia is semiaquatic. Should Nymphaea nouchali and N. pubescens receive aquatic_rooted from the family Ecology statement?
+- **Kiew_2015 q26** (Nymphaeaceae): Family-rank values from general statements: "Waterlilies are insect pollinated either by bees ... or beetles" (family Ecology) is scored as family pollination_syndrome "bee beetle", and the family numeric ranges (stamens 14 to many, carpels 3--40) include genera not in the region. Keep these family-rank rows?
+- **Kochummen_2000 q5** (Moraceae): Fig-wasp pollination. The Ficus genus Ecology statement "Flowers are pollinated by fig-wasps which are species-specific" (p. 214) is scored as pollination_vector_known = wasp at genus rank and copied to the 142 described Ficus species (inferred_from_genus). Confirm the copy-down of an Ecology statement on pollination (seasons and dispersers of a genus are copied: user, 2026-12-27).
+- **Prance_1995 q4** (Chrysobalanaceae): Pollination and dispersal. The family Ecology paragraph (p. 155) says "The flowers are pollinated mainly by insects and in a few cases by bats, and the fruits are dispersed by birds, mammals and water"; it names no genus or species and describes the family worldwide, so it is not scored or copied down. Maranthes corymbosa Ecology (p. 169): "The fruit is eaten by many birds which probably disperse the seed" is hedged and not scored (dispersers). Should either be scored (for example pollination_vector_known and dispersers at family rank, or the hedge as an exception)?
+- **Soepadmo_2000 q5** (Fagaceae): Family Ecology statements (p. 2) are scored only at the rank they name and are not copied to species: pollination_vector_known insect (Castanopsis, Lithocarpus, Trigonobalanus) and wind (Quercus), at genus rank; dispersers vertebrates ("arboreal vertebrates such as squirrels"), flowering_time April--June ("Floral anthesis occurs during the following dry season (April--June)"), at family rank. Confirm, or copy the genus pollination vectors down to species?
+- **Yao_2015 q9** (Aristolochiaceae): Pollination and dispersal. 'The seeds are dispersed by wind' (genus Aristolochia, p. 7) is copied to the five species with known fruits, but A. curtisii and A. minutiflora have seeds 'not winged' (pp. 11, 15). Are those two also dispersed by wind? 'Generally adapted to fly pollination' is scored for the family and Aristolochia only. The pollination of Thottea ('possibly pollinated by flies or beetles', p. 17) and birds eating its seeds ('might attract', pp. 17, 23) are guesses in the text and not scored.
+
+</details>
+
+### `frond_dimorphism`
+
+**When does a fern count as having two kinds of frond: only when 'strongly dimorphic', also when 'slightly dimorphic', or when simple and divided fronds grow on one rhizome?**
+
+Floras: Beentje_2020, Lindsay_2020, Nooteboom_2013 (Adiantaceae, Aspleniaceae, Davalliaceae). Rows affected: 4.
+
+<details>
+<summary>The 3 questions this item covers</summary>
+
+- **Beentje_2020 q8** (Aspleniaceae): Monomorphic fronds: the family description (p. 171) says "monomorphic", scored leaf_heterophylly = isophyllous and copied to the species. It is not copied to A. salignum, whose simple and pinnate fronds "often co-exist on a single rhizome" (p. 197); that sentence is unmapped. Confirm, or score A. salignum anisophyllous.
+- **Lindsay_2020 q7** (Adiantaceae): Two kinds of frond in H. dareicarpa: sterile fronds are narrowly lanceolate and slightly curved, fertile ones spathulate and strongly curved (p. 142), scored leaf_heterophylly = anisophyllous. The family says "monomorphic", which is copied to the other 27 species as isophyllous. Confirm.
+- **Nooteboom_2013 q2** (Davalliaceae): Dimorphic fronds: "strongly dimorphic" sterile and fertile fronds (D. dimorpha, D. heterophylla) and the "dimorphous" fronds of the form of D. repens formerly named D. vestita are scored leaf_heterophylly = anisophyllous (3 rows). "Not or slightly dimorphic" and "slightly to strongly dimorphic" fronds are unmapped. Jaman_2020 question 9 left dimorphic pinnules unmapped. Confirm, or leave all unmapped.
+
+</details>
+
+### `leaf_fall_terms`
+
+**Which leaf-fall category fits wording such as 'not deciduous in the dry season', 'deciduous or semi-deciduous' and 'often bare of leaves for a short time'?**
+
+Floras: DeWilde_2021, Hovenkamp_2013, Nooteboom_2013, Wong_1995_2 (Cornaceae, Davalliaceae, Hypericaceae, Polypodiaceae). Rows affected: 2.
+
+<details>
+<summary>The 4 questions this item covers</summary>
+
+- **DeWilde_2021 q3** (Cornaceae): Alangium longiflorum var. hirsutum (p. 154) is "not deciduous in the dry season". Scored as leaf_phenology = evergreen (1 row). Confirm.
+- **Hovenkamp_2013 q7** (Polypodiaceae): Drynaria quercifolia "In times of drought, the lamina of the fertile frond splits and falls off" (p. 116) is scored as leaf_phenology = semi_deciduous (1 row). The nest fronds and midribs stay. Confirm, or use facultative_drought_deciduous.
+- **Nooteboom_2013 q7** (Davalliaceae): Brief leaf shedding: D. solida "at intervals it drops all its leaves which are replaced almost at once by new growth" (cited from Holttum 1968) is scored leaf_phenology = brevi_deciduous (1 row). Confirm.
+- **Wong_1995_2 q3** (Hypericaceae): Leaf fall of Cratoxylum (leaf_phenology, 7 taxa). The genus Ecology paragraph (p. 221) has "deciduous or semi-deciduous except for the evergreen C. arborescens and C. glaucum". Both terms are scored on C. cochinchinense and C. sumatranum. C. maingayi (p. 226), "often bare of leaves for a short time", is scored as briefly deciduous (often), and C. formosum (p. 224), "can be fully deciduous", as deciduous (sometimes). Which term fits C. cochinchinense and C. sumatranum in Borneo?
+
+</details>
+
+### `climber_terms`
+
+**Do hooked flower stalks (Artabotrys) count as a climbing mechanism, and is a 'climbing shrub' both a shrub and a climber?**
+
+Floras: Phoon_2012, Turner_2014, Yao_2015 (Annonaceae, Aristolochiaceae, Olacaceae). Rows affected: 2.
+
+<details>
+<summary>The 3 questions this item covers</summary>
+
+- **Phoon_2012 q6** (Olacaceae): "Climbing shrub" (Olax imbricata, O. scandens, Ximenia americana var. americana) is scored as shrub climber, and "climbing shrubs or lianas" (Erythropalum scandens) as shrub climber_woody. Height "to 3 m" of Ximenia is scored as plant_height because the plant is also a small tree. Confirm.
+- **Turner_2014 q3** (Annonaceae): Climbing genera in the key. The eight climbing genera (Uvaria, Artabotrys, Desmos, Sphaerocoryne, Friesodielsia, Fissistigma, Pyramidanthe, Mitrella; about 68 species in Sabah and Sarawak) have a full genus description printed only as an annotation in the key to genera (pp. 7--10), with no species treatment. Under the standing rule (user, 2026-11-04) their habit is now scored at genus rank (plant_growth_form climber_woody; Desmos and Sphaerocoryne "or scandent shrubs" -\> climber_woody shrub); other clauses stay unmapped. Artabotrys "thick woody peduncles that form reflexed ... hooks that assist with climbing" (p. 8) is scored plant_climbing_mechanism hooks, although the traits.yml level describes hooks as stem outgrowths and these are inflorescence axes. Confirm the hooks mapping. Pseuduvaria bruneiensis (key annotation, p. 171) has nomenclature only and is known only from Brunei; it is listed but not scored.
+- **Yao_2015 q2** (Aristolochiaceae): Creepers. Aristolochia curtisii ('Small creeper, 3--4.5 m long', p. 11) and A. minutiflora ('Slender creeper or climber to 10 m high', p. 14) are scored as climber, because the genus is described as climbing shrubs (p. 7) and both have twisted petioles. Is A. curtisii a climber or a plant that creeps on the ground?
 
 </details>
 
@@ -1071,16 +1330,17 @@ Floras: NorEzzawanis_2010_2, Pungga_1996 (Casuarinaceae). Rows affected: 2.
 
 **In run-on description sentences, which organ does a measurement or term belong to when it could refer to more than one (e.g. pinnule or lobe, twig or inflorescence, flower or plant)?**
 
-Floras: Jaman_2020, Jutta_2012, Kiew_2015, Lim_2010, NorEzzawanis_2010, Prance_2012, Pungga_1996 (Araucariaceae, Casuarinaceae, Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Cycadaceae, Nymphaeaceae). Rows affected: 1.
+Floras: Jaman_2020, Jutta_2012, Kiew_2015, Lim_2010, Middleton_2011, NorEzzawanis_2010, Prance_2012, Pungga_1996 (Araucariaceae, Casuarinaceae, Chrysobalanaceae, Cibotiaceae, Cyatheaceae, Cycadaceae, Nymphaeaceae). Rows affected: 1.
 
 <details>
-<summary>The 8 questions this item covers</summary>
+<summary>The 9 questions this item covers</summary>
 
 - **Jaman_2020 q11** (Cyatheaceae): Unclear clause ownership: C. alleniae "median to lowest pinnae free, with pinnules deeply lobed to costulets, pinnules to c. 6.5 x 1.2 cm, segments slightly falcate, costulets 12--18 mm apart" (p. 81) follows the largest pinnules of 14--15 x 3 cm; it may describe a smaller frond. Kept unmapped. Decide whether it is a second pinnule size.
 - **Jutta_2012 q20** (Cycadaceae): Leaf length clause. In C. cantafolia and C. clivicola subsp. clivicola the clause "to 200 cm long" is printed after the petiole clause, without a subject (p. 153, p. 156). It is read as total leaf length (as in C. edentata "Leaves ... to 250 cm long" and C. macrocarpa "total length to 250 cm long") and scored leaf_length maximum 200 cm. Confirm.
 - **Kiew_2015 q20** (Nymphaeaceae): Flower lifespan: Nymphaea genus "last for 2--3 days" and N. pubescens "last for 3 days" are scored as flower_lifespan; B. rotundifolia "blooms for three days" (Williamson & Schneider 1994) is unmapped because it is unclear whether one flower or the plant blooms for three days. Score it?
 - **Kiew_2015 q27** (Nymphaeaceae): N. pubescens "filaments narrowly triangular, outer stamens 35--40 mm long, inner ones 6--17 x 1--9 mm": only the outer stamens are scored (flower_stamen_length, entity_measured outer stamens); "inner ones" may mean inner stamens or filaments and is unmapped. "a short appendage less 1 mm long" is read as "less than 1 mm" (unmapped). Which organ is meant?
 - **Lim_2010 q5** (Araucariaceae): The family description "peduncle stout, disintegrating when seeds mature" is not scored as fruit_dehiscence (the earlier Lim_2010 version did); grammatically it may refer to the peduncle. Confirm.
+- **Middleton_2011 q9**: Whether 'glabrous' describes the veins or the leaf. 'Lateral veins 8--19 pairs, glabrous; intercostal veins indistinct' (Vallariopsis lancifolia, p. 198) and 'intercostal veins of strong intercalated veins and then laxly reticulate, glabrous' (Eucorymbia alba, p. 144) end a list of vein characters. The two species have no leaf hair value. Recommended: score both leaves as glabrous, as other descriptions of this treatment say 'glabrous above and beneath' in the same place.
 - **NorEzzawanis_2010 q2** (Cibotiaceae): Margin ownership: "all pinnules lobed almost to the vein, lobes slightly oblique, 2--5 mm apart, margin shallowly toothed and more deeply so towards apex, apex broadly pointed" (C. barometz, p. 120). The margin is scored leaf_margin toothed for the pinnule lobes (the last organ named); the first build gave it to the pinnules. Confirm the owner.
 - **Prance_2012 q8** (Chrysobalanaceae): Petal colour of Kostermanthus heteropetalus: 'petals white tinged pink or deep red'. It is unclear whether 'deep red' is an alternative petal colour or part of the tinge, so the clause is unmapped. Decide: score white only, white and red, or keep unmapped.
 - **Pungga_1996 q2** (Casuarinaceae): C. equisetifolia: "Female inflorescences on lateral woody persistent twigs, c. 0.5 cm long" (p. 121) is read as the inflorescence length (inflorescence_length 0.5 cm mean, entity_measured female inflorescence; 1 row). It could instead give the length of the twigs. Confirm the reading.
@@ -1104,22 +1364,19 @@ Floras: Beentje_2023, DeWilde_2000, DeWilde_2018, Kochummen_1995, Nooteboom_2010
 
 </details>
 
-### `family_ecology_statements`
+### `ambiguous_range_notation`
 
-**Should pollination, dispersal or habitat statements in a family or genus Ecology paragraph be applied to each species, especially when they describe the group worldwide?**
+**Printed ranges such as '25-(34-40) x 4-(7-9) cm' or '(1.2-)4.5-(6.5-)20 cm' can be read two ways; which reading did the author intend?**
 
-Floras: Ashton_2004, Jones_1995, Kiew_2015, Kochummen_2000, Prance_1995, Soepadmo_2000 (Chrysobalanaceae, Dipterocarpaceae, Fagaceae, Moraceae, Nymphaeaceae, Rutaceae). Rows affected: not counted.
+Floras: Ashton_2011, Beentje_2020, Hou_2000, Jaman_2020 (Aspleniaceae, Cyatheaceae, Myrtaceae). Rows affected: not counted.
 
 <details>
-<summary>The 7 questions this item covers</summary>
+<summary>The 4 questions this item covers</summary>
 
-- **Ashton_2004 q7** (Dipterocarpaceae): Family dispersal statements (Ecology, p. 66). "Fruits are primarily dispersed by gyration occasioned by the twisted wing-like fruit sepals, though many appear to have no means of dispersal. ... A few species are water-dispersed." Scored at family rank only, not copied: dispersal_syndrome anemochory (commonness 'primarily'; gyration taken as wind dispersal), dispersal_syndrome hydrochory ('a few species'), dispersal_appendage wings. The hedged "many appear to have no means of dispersal" is not scored. Confirm the mappings, and whether the family rows should be copied to species.
-- **Jones_1995 q7** (Rutaceae): The family Ecology paragraph (p. 352) names dispersal agents by genus ("birds (Melicope, Zanthoxylum), wind (Tetractomia), water (Merope), and fruit- and seed-eating animals (Citrus, Clausena, Glycosmis, Micromelum, Severinia, and most other Aurantioideae)"). These are scored as genus rows and copied to every described species of the named genera (Merope and Zanthoxylum from their own Ecology paragraphs). The "most other Aurantioideae" part is not scored. Confirm.
-- **Kiew_2015 q5** (Nymphaeaceae): plant_growth_substrate is not scored for the two Nymphaea species: their descriptions are silent, and the family Ecology "Confined to freshwater ... rooted in mud" (p. 207) cannot be copied down because B. rotundifolia is semiaquatic. Should Nymphaea nouchali and N. pubescens receive aquatic_rooted from the family Ecology statement?
-- **Kiew_2015 q26** (Nymphaeaceae): Family-rank values from general statements: "Waterlilies are insect pollinated either by bees ... or beetles" (family Ecology) is scored as family pollination_syndrome "bee beetle", and the family numeric ranges (stamens 14 to many, carpels 3--40) include genera not in the region. Keep these family-rank rows?
-- **Kochummen_2000 q5** (Moraceae): Fig-wasp pollination. The Ficus genus Ecology statement "Flowers are pollinated by fig-wasps which are species-specific" (p. 214) is scored as pollination_vector_known = wasp at genus rank and copied to the 142 described Ficus species (inferred_from_genus). Confirm the copy-down of an Ecology statement on pollination (seasons and dispersers of a genus are copied: user, 2026-12-27).
-- **Prance_1995 q4** (Chrysobalanaceae): Pollination and dispersal. The family Ecology paragraph (p. 155) says "The flowers are pollinated mainly by insects and in a few cases by bats, and the fruits are dispersed by birds, mammals and water"; it names no genus or species and describes the family worldwide, so it is not scored or copied down. Maranthes corymbosa Ecology (p. 169): "The fruit is eaten by many birds which probably disperse the seed" is hedged and not scored (dispersers). Should either be scored (for example pollination_vector_known and dispersers at family rank, or the hedge as an exception)?
-- **Soepadmo_2000 q5** (Fagaceae): Family Ecology statements (p. 2) are scored only at the rank they name and are not copied to species: pollination_vector_known insect (Castanopsis, Lithocarpus, Trigonobalanus) and wind (Quercus), at genus rank; dispersers vertebrates ("arboreal vertebrates such as squirrels"), flowering_time April--June ("Floral anthesis occurs during the following dry season (April--June)"), at family rank. Confirm, or copy the genus pollination vectors down to species?
+- **Ashton_2011 q1** (Myrtaceae): Average then range. Ashton prints many sizes as the average followed by the range in brackets ("blades narrowly elliptic, c. 40 x 11(18--45 x 6--16) cm"; "petioles (5--)8(--12) mm long"), as the Syzygium genus notes explain (p. 130: "the average leaf blade size is quoted, then size range in parentheses"). The average is scored as a mean on a 'usually' row and the bracketed range as a minimum and maximum on 'extreme_range' rows (the flora_hand() tri() convention). About 110 leaf blade sizes and a few petiole, bud and fruit sizes are affected. Confirm, or decide whether the bracketed full range should be a plain minimum and maximum without a commonness qualifier.
+- **Beentje_2020 q9** (Aspleniaceae): Unclear numbers: pinnae of A. unilaterale "(5--7--)12--25(--32) pairs" (p. 206) is read as (5--)12--25(--32). A. batuense is a low epiphyte "up to 1 m high?" (p. 177); the height is printed with a question mark and is not scored. Confirm both.
+- **Hou_2000 q10**: Cynometra ramiflora var. ramiflora leaflets "(1.2--)4.5--(6.5--)20 x (0.5--)2.5--(3.5--)7 cm" (p. 142) cannot be read as one range and stay unmapped. Is the typical range 6.5--20 x 3.5--7 cm with extremes 1.2 and 0.5 cm, or 4.5--20 x 2.5--7 cm?
+- **Jaman_2020 q8** (Cyatheaceae): Unresolved notation: C. alternans "middle pinnae 25--(34--40) x 4--(7--9) cm" (p. 82) could mean a typical 34--40 x 7--9 cm with lower extremes 25 and 4, or a range 25--40 x 4--9 cm. It is kept unmapped. Decide the reading.
 
 </details>
 
@@ -1136,38 +1393,6 @@ Floras: Berhaman_1995, CampbellGasis_1996, Kochummen_1995, SyahidaEmiza_2013_2 (
 - **CampbellGasis_1996 q3** (Scyphostegiaceae): Inflorescence: "basic units of short-peduncled racemes ... the tubular-bracteate raceme units solitary in the distal leaf axils or arranged on a slender flowering main stalk terminal to a leafy branch" (p. 375). The author notes that this interpretation differs from van Steenis (1957). inflorescence_type is scored raceme for the basic unit (genus row and its copy to the species), and the arrangement of units is unmapped. Should axillary and terminal also be scored, or should the compound structure be scored as panicle?
 - **Kochummen_1995 q4** (Burseraceae): "Thyrse" and "thyrsoid" inflorescences are scored as panicle in inflorescence_type. Confirm, or leave them unmapped.
 - **SyahidaEmiza_2013_2 q3** (Opiliaceae): Inflorescences of Lepionurus ("raceme-like") and Melientha ("panicle-like"). The family description calls them racemose and paniculate, but a note (p. 326) says that they are not true racemes. Only the position (axillary) is scored for these two species. Should they also be scored as raceme and panicle?
-
-</details>
-
-### `leaf_term_mapping`
-
-**Are these readings of leaf terms right: 'pointed' as acute, 'tapering' base as attenuate, 'inrolled' as involute, 'rotund' as orbicular, partly toothed margins as toothed?**
-
-Floras: Jutta_2012, Kiew_2015, Kochummen_1995, Soepadmo_2000 (Burseraceae, Cycadaceae, Fagaceae, Nymphaeaceae). Rows affected: not counted.
-
-<details>
-<summary>The 5 questions this item covers</summary>
-
-- **Jutta_2012 q14** (Cycadaceae): Margin posture. "margins slightly recurved" (C. cantafolia) and "flat to slightly recurved" (C. clivicola subsp. clivicola) are scored revolute (AusTraits ABRS_2023 precedent); "margins distinctly, but shallowly inrolled" (C. edentata) is scored involute. Confirm inrolled = involute (rolled towards the upper surface).
-- **Jutta_2012 q17** (Cycadaceae): Tapering pinna base. "base tapering" (C. edentata), "base abruptly tapering" (C. clivicola subsp. clivicola) and "base tapering and twisted" (C. macrocarpa) are unmapped. Decide whether tapering maps to leaf_base_shape = attenuate (or cuneate for "abruptly").
-- **Kiew_2015 q11** (Nymphaeaceae): Leaf shape and apex mappings: "broadly oval" and "broadly elliptic" to widely_elliptical; "ovate-rotund" to widely_ovate; "rotund" and "circular" to orbicular; family "rarely ribbon-like" to strap-shaped; B. motleyi apex "sometimes obtusely acute" to acute. Not scored: Nymphaea "orbicular to sagittate" (sagittate is a base shape, not a leaf_shape level), N. pubescens "to slightly peltate" and family "peltate or attached at lamina base". Confirm, and should petiole attachment (peltate vs basal) become its own trait?
-- **Kochummen_1995 q2** (Burseraceae): Leaflet apex "pointed" (about 54 taxa), "long-pointed" and "cuspidate" have no level in leaf_apex_shape and stay unmapped. Should "pointed" map to acute, or stay unmapped?
-- **Soepadmo_2000 q11** (Fagaceae): Partly toothed margins ("toothed above the middle", "remotely serrulate in the apical half") are scored leaf_margin toothed or toothed_serrate. Confirm.
-
-</details>
-
-### `ambiguous_range_notation`
-
-**Printed ranges such as '25-(34-40) x 4-(7-9) cm' or '(1.2-)4.5-(6.5-)20 cm' can be read two ways; which reading did the author intend?**
-
-Floras: Ashton_2011, Hou_2000, Jaman_2020 (Cyatheaceae, Myrtaceae). Rows affected: not counted.
-
-<details>
-<summary>The 3 questions this item covers</summary>
-
-- **Ashton_2011 q1** (Myrtaceae): Average then range. Ashton prints many sizes as the average followed by the range in brackets ("blades narrowly elliptic, c. 40 x 11(18--45 x 6--16) cm"; "petioles (5--)8(--12) mm long"), as the Syzygium genus notes explain (p. 130: "the average leaf blade size is quoted, then size range in parentheses"). The average is scored as a mean on a 'usually' row and the bracketed range as a minimum and maximum on 'extreme_range' rows (the flora_hand() tri() convention). About 110 leaf blade sizes and a few petiole, bud and fruit sizes are affected. Confirm, or decide whether the bracketed full range should be a plain minimum and maximum without a commonness qualifier.
-- **Hou_2000 q10**: Cynometra ramiflora var. ramiflora leaflets "(1.2--)4.5--(6.5--)20 x (0.5--)2.5--(3.5--)7 cm" (p. 142) cannot be read as one range and stay unmapped. Is the typical range 6.5--20 x 3.5--7 cm with extremes 1.2 and 0.5 cm, or 4.5--20 x 2.5--7 cm?
-- **Jaman_2020 q8** (Cyatheaceae): Unresolved notation: C. alternans "middle pinnae 25--(34--40) x 4--(7--9) cm" (p. 82) could mean a typical 34--40 x 7--9 cm with lower extremes 25 and 4, or a range 25--40 x 4--9 cm. It is kept unmapped. Decide the reading.
 
 </details>
 
@@ -1213,34 +1438,6 @@ Floras: Bojo_1995, Wong_1995 (Anisophylleaceae, Sonneratiaceae). Rows affected: 
 
 </details>
 
-### `climber_terms`
-
-**Do hooked flower stalks (Artabotrys) count as a climbing mechanism, and is a 'climbing shrub' both a shrub and a climber?**
-
-Floras: Phoon_2012, Turner_2014 (Annonaceae, Olacaceae). Rows affected: not counted.
-
-<details>
-<summary>The 2 questions this item covers</summary>
-
-- **Phoon_2012 q6** (Olacaceae): "Climbing shrub" (Olax imbricata, O. scandens, Ximenia americana var. americana) is scored as shrub climber, and "climbing shrubs or lianas" (Erythropalum scandens) as shrub climber_woody. Height "to 3 m" of Ximenia is scored as plant_height because the plant is also a small tree. Confirm.
-- **Turner_2014 q3** (Annonaceae): Climbing genera in the key. The eight climbing genera (Uvaria, Artabotrys, Desmos, Sphaerocoryne, Friesodielsia, Fissistigma, Pyramidanthe, Mitrella; about 68 species in Sabah and Sarawak) have a full genus description printed only as an annotation in the key to genera (pp. 7--10), with no species treatment. Under the standing rule (user, 2026-11-04) their habit is now scored at genus rank (plant_growth_form climber_woody; Desmos and Sphaerocoryne "or scandent shrubs" -\> climber_woody shrub); other clauses stay unmapped. Artabotrys "thick woody peduncles that form reflexed ... hooks that assist with climbing" (p. 8) is scored plant_climbing_mechanism hooks, although the traits.yml level describes hooks as stem outgrowths and these are inflorescence axes. Confirm the hooks mapping. Pseuduvaria bruneiensis (key annotation, p. 171) has nomenclature only and is known only from Brunei; it is listed but not scored.
-
-</details>
-
-### `leaf_fall_terms`
-
-**Which leaf-fall category fits wording such as 'not deciduous in the dry season', 'deciduous or semi-deciduous' and 'often bare of leaves for a short time'?**
-
-Floras: DeWilde_2021, Wong_1995_2 (Cornaceae, Hypericaceae). Rows affected: not counted.
-
-<details>
-<summary>The 2 questions this item covers</summary>
-
-- **DeWilde_2021 q3** (Cornaceae): Alangium longiflorum var. hirsutum (p. 154) is "not deciduous in the dry season". Scored as leaf_phenology = evergreen (1 row). Confirm.
-- **Wong_1995_2 q3** (Hypericaceae): Leaf fall of Cratoxylum (leaf_phenology, 7 taxa). The genus Ecology paragraph (p. 221) has "deciduous or semi-deciduous except for the evergreen C. arborescens and C. glaucum". Both terms are scored on C. cochinchinense and C. sumatranum. C. maingayi (p. 226), "often bare of leaves for a short time", is scored as briefly deciduous (often), and C. formosum (p. 224), "can be fully deciduous", as deciduous (sometimes). Which term fits C. cochinchinense and C. sumatranum in Borneo?
-
-</details>
-
 ### `transcription_method`
 
 **Is transcribing from page images, with numbers checked against the OCR layer, an acceptable record of the source?**
@@ -1269,29 +1466,29 @@ Floras: Adema_1996, Jones_1995 (Rutaceae, Sapindaceae). Rows affected: not count
 
 </details>
 
-### `scales_as_hairs`
+### `epiphyte_height`
 
-**Do peltate or stellate scales count as hairs on leaves and twigs, or should scales be recorded apart?**
+**Floras give the height at which an epiphyte was seen or collected ('1-2 m up on tree trunks'). May we record it as the greatest height at which the plant grows, or is it only where collectors could reach?**
 
-Floras: Mabberley_2007 (Meliaceae). Rows affected: 239.
+Floras: Parris_2010 (Grammitidaceae). Rows affected: 33.
 
 <details>
 <summary>The question this item covers</summary>
 
-- **Mabberley_2007 q2** (Meliaceae): Scales are not hairs. Most Aglaia indumentum is of peltate or stellate scales ("densely covered with brown peltate scales"); leaf_hairs and stem_hairs have no level for scales, so these clauses are unmapped (open question \#171). Statements of "scales or hairs" are not scored either. Confirm, or ask for a scale level upstream.
+- **Parris_2010 q8** (Grammitidaceae): Height on the host: "epiphyte 1--2 m up on tree trunks" (22 species) is scored plant_height_epiphyte, defined as the maximum height above ground at which an epiphyte grows in a location. The flora gives the heights at which plants were seen or collected, probably biased to what a collector can reach. Both ends are kept, and a zero minimum ("0--2 m up") is dropped. Confirm, or keep the upper value only.
 
 </details>
 
-### `seeds_from_stones`
+### `lamina_division_depth`
 
-**When a drupe holds several one-seeded stones, may the number of stones be recorded as the number of seeds per fruit?**
+**How deep must a fern blade be cut to count as pinnatisect (cut to the midrib) and not pinnatipartite (cut most of the way)? Many blades here are cut to a wing only 0.1-0.5 mm wide.**
 
-Floras: Bramley_2011 (Lamiaceae). Rows affected: 18.
+Floras: Parris_2010 (Grammitidaceae). Rows affected: 27.
 
 <details>
 <summary>The question this item covers</summary>
 
-- **Bramley_2011 q3** (Lamiaceae): Seeds per fruit from stones. The fruits hold small stones (pyrenes) with one seed each. 'Drupes with 4 two-seeded locules maturing into 8 one-seeded pyrenes' (Callicarpa anomala, p. 17) is scored as 8 seeds per fruit (16 species of Callicarpa). Confirm.
+- **Parris_2010 q2** (Grammitidaceae): "Deeply pinnately divided" or "deeply pinnately lobed" to a wing 0.1--3.6 mm wide is scored leaf_lamina_division pinnatipartite (14 species and 6 genera). The key separates these laminae as cut half-way or more to the midvein; most are cut nearly to the rachis (wing 0.1--0.5 mm), which could be pinnatisect. Xiphopterella sparsipilosa, cut about 60% of the way, is pinnately_lobed. Confirm, or give a threshold for pinnatisect.
 
 </details>
 
@@ -1305,6 +1502,19 @@ Floras: Pinard_2002 (Lecythidaceae). Rows affected: 12.
 <summary>The question this item covers</summary>
 
 - **Pinard_2002 q7** (Lecythidaceae): Cataphylls. The bracts at the base of the inflorescence are measured apart from the flower bracts ("Cataphylls triangular, 5--7 x 3--4 mm", 12 taxa) and stay unmapped. Decide whether they should be scored as flower_bract_length and flower_bract_width with entity_measured = cataphyll.
+
+</details>
+
+### `inflorescence_from_fruits`
+
+**When only the fruiting stage is known ('Infructescences spicate'), may we record the inflorescence type from it?**
+
+Floras: Andrews_2002 (Aquifoliaceae). Rows affected: 6.
+
+<details>
+<summary>The question this item covers</summary>
+
+- **Andrews_2002 q3** (Aquifoliaceae): Inflorescence type read from the fruiting stage. For species with 'Inflorescences unknown. Infructescences spicate' (Ilex apiensis, I. ijuensis, I. fruticosa, I. poiensis, I. sarawaccensis; 'in lax compound cymes' in I. keranjiensis) the type is scored from the infructescence, with a note. Confirm.
 
 </details>
 
@@ -1345,19 +1555,6 @@ Floras: Jutta_2012 (Cycadaceae). Rows affected: not counted.
 <summary>The question this item covers</summary>
 
 - **Jutta_2012 q9** (Cycadaceae): Leaf arrangement. Genus "Leaves ... arranged in close whorls, forming a tufted terminal crown" is scored leaf_phyllotaxis = whorled at genus rank but not copied down, because cycad leaves are usually described as spirally arranged in flushes. Decide whether to keep whorled, copy it down, or leave it unmapped; the tufted crown is unmapped (candidate leaf_arrangement clustered).
-
-</details>
-
-### `decurrent_leaf_base`
-
-**Should a leaf base 'often decurrent down the petiole' be recorded as a decurrent petiole, keeping the word 'often'?**
-
-Floras: CampbellGasis_1996 (Scyphostegiaceae). Rows affected: not counted.
-
-<details>
-<summary>The question this item covers</summary>
-
-- **CampbellGasis_1996 q12** (Scyphostegiaceae): "base rounded, often decurrent down the petiole" (p. 376): the decurrent leaf base is scored as petiole_shape decurrent with commonness qualifier "often" (1 row). Confirm the trait, and that "often" is accepted in a species description.
 
 </details>
 
@@ -1405,11 +1602,12 @@ Floras: DeWilde_2007 (Polygalaceae). Rows affected: not counted.
 These need a new trait or level in the AusTraits Plant Dictionary. They go to its maintainers with the [upstream trait requests](https://github.com/hrlai/MYtraits.build/blob/main/inst/notes/upstream_traits/requests.md); listed here for completeness, no reply needed.
 
 <details>
-<summary>Questions waiting on the trait vocabulary (47)</summary>
+<summary>Questions waiting on the trait vocabulary (56)</summary>
 
 - **Adema_1996 q2** \[`leaflet_on_leaf_traits`\]: Leaflet shape, base, apex, margin, hairs and reflectivity are scored to leaf_shape, leaf_base_shape, leaf_apex_shape, leaf_margin, leaf_hairs_adult_leaves and leaf_surface_reflectivity with entity_measured 'leaflet' (or 'lowermost leaflets', 'upper leaflets', 'lateral leaflets', 'terminal leaflets'). Leaflet sizes go to leaflet_length/leaflet_width. Confirm using the leaf traits for leaflets.
 - **Adema_1996 q6** \[`trait_minimum_too_high`\]: 26 flower_bract_length and flower_petal_length values are below the traits.yml minimum of 1 mm (e.g. Guioa bracteoles 0.2 mm, Pometia petals 0.4 mm). They are as printed and will be excluded at build. Decide centrally whether to lower allowed_values_min for these traits.
 - **Ashton_2004 q12** \[`new_trait_requests`\]: Canopy position. Nearly every habit names a canopy position ("emergent", "main canopy", "subcanopy", "understorey"; 247 taxa), and many name buttress height, bole form and dammar colour. None has a trait in traits.yml; they are unmapped. Consider a canopy-position trait centrally.
+- **Beentje_2020 q3** \[`lamina_division_levels`\]: Division terms with no level in leaf_lamina_division: "2-pinnate to 3-pinnatisect" (A. affine, A. nitidum, A. thunbergii) is scored bipinnate, and "3-pinnate to 4-pinnatisect" (A. robustum) tripinnate, as in NorEzzawanis_2010 question 1. "Sub-3-pinnate at base" is not scored. Confirm, or add levels centrally.
 - **Beentje_2023 q6** \[`new_trait_requests`\]: Leaf armature (help wanted). Prickles on leaf margins, the midrib beneath and the upper-surface pleats (length, colour, direction, spacing, position along the leaf) are the main diagnostic characters of Benstonea and Pandanus and are unmapped (about 190 rows, 49 taxa). config/traits.yml has no leaf prickle trait; plant_spinescence is a whole-plant density scale. Decide whether to propose a leaf armature trait centrally (e.g. presence and length of marginal prickles).
 - **Beentje_2023 q7** \[`amplexicaul_base`\]: Leaf base. (a) Freycinetia leaf-base auricles ("leaf base auricles 15--20 x 3.5--5 mm") are scored as leaf_base_shape = auriculate (9 species). (b) "Base amplexicaul" (18 Benstonea and Pandanus species) and Pandanus genus "leaf-base half-amplexicaul" stay unmapped, as in Cheek_2012 question 8. The family "base sheathing" is not copied down because Freycinetia species score auriculate only. Confirm (a), and decide (b) together with Cheek_2012 question 8.
 - **Berhaman_1995 q5** \[`lamina_division_levels`\]: Degree of leaf division: "2--4-times pinnate" (Oroxylum genus) is scored bipinnate tripinnate and "3--4-times pinnate" (O. indicum) tripinnate, because leaf_lamina_division has no 4-times level. Confirm, or leave these unmapped.
@@ -1419,6 +1617,7 @@ These need a new trait or level in the AusTraits Plant Dictionary. They go to it
 - **Coode_2018 q9** \[`trait_minimum_too_high`\]: Two source values fall outside traits.yml ranges and are excluded at build -- E. petiolatus bract length minimum 0.5 mm (flower_bract_length minimum 1 mm) and Sloanea malayana filament length minimum 0 mm ("filaments 0--2 mm long"). Consider lowering flower_bract_length allowed_values_min.
 - **DeWilde_2018 q8** \[`trait_minimum_too_high`\]: Bracteole length. M. elliptica and K. glauca var. glauca bracteoles '0.5--1 mm long' give 0.5 mm, below the flower_bract_length minimum of 1 mm in traits.yml; these 2 rows are excluded at build. Decide: widen the traits.yml range centrally, or drop bracteole lengths below 1 mm.
 - **Hou_2000 q2** \[`leaflet_on_leaf_traits`\]: Leaflet characters on leaf traits. Shape, base, apex and hairs of the leaflets are scored as leaf_shape, leaf_base_shape, leaf_apex_shape and leaf_hairs_adult_leaves with entity_measured leaflet (as Kochummen_1995); leaflet size uses leaflet_length and leaflet_width; "Leaves 10--14 cm long" is leaf_length with entity_measured compound leaf (7 rows). Unifoliolate leaves (Dialium procerum, Uittienia) are leaf_compoundness compound with leaflet sizes. Confirm, or score leaflet shape only when a leaflet trait exists.
+- **Hovenkamp_2013 q13** \[`new_trait_requests`\]: Candidate traits (no fitting trait in config/traits.yml): rhizome thickness and internode length (nearly every species), hydathodes, size of the fertile spike (Belvisia), herbaceous frond texture, litter-collecting nest fronds, ants living in hollow rhizomes and sporing season. All are unmapped. Decide whether any should become traits centrally.
 - **Jaman_2020 q9** \[`new_trait_requests`\]: Candidate traits (no fitting trait in config/traits.yml): frond or pinnule dimorphism, fertile pinnules contracted (genus "sometimes dimorphic", C. lurida "pinnules strongly dimorphic", C. recommutata); stipe spines and warts (plant_spinescence is whole-plant and density based, so not used); pneumathodes; lamina texture; trunk branching. All unmapped. Decide whether any should become traits centrally.
 - **Jaman_2020 q10** \[`lamina_division_levels`\]: NorEzzawanis_2010 (Cibotiaceae) was rebuilt to the current fern rules (issue 144): pinna pairs now use unit pairs, entity labels match this dataset, and growth form stays fern (no trunk). One difference is still open there: "deeply tripinnatifid" is scored leaf_lamina_division bipinnate plus leaf_compoundness compound, since tripinnatifid has no level (NorEzzawanis_2010 question 1; no Jaman_2020 lamina is tripinnatifid). Confirm that rule, or add a tripinnatifid level to config/traits.yml centrally.
 - **Jutta_2012 q2** \[`leaflet_on_leaf_traits`\]: Pinnae as leaflets. Cycas pinnae are recorded under leaflet_length and leaflet_width, and their shape, margin, margin posture and apex under leaf_shape, leaf_margin, leaf_margin_posture and leaf_apex_shape with entity_measured = pinnae (Adema_1996 and Kochummen_1995 precedent for angiosperm leaflets; about 50 rows). Confirm this suits a gymnosperm pinnately compound leaf.
@@ -1435,12 +1634,18 @@ These need a new trait or level in the AusTraits Plant Dictionary. They go to it
 - **Kiew_2015 q7** \[`new_trait_requests`\]: Sepal and petal characters without a trait: sepal width (second dimension of "L x W"), sepal number, sepal colour, petal or corolla-lobe number, corolla length (B. longifolia "corolla 20--25 mm long") and staminode number (Barclaya "staminodia 10--20") are unmapped. Candidate traits: flower_sepal_width, flower_sepal_count, flower_petal_count, flower_corolla_length. Which should be added?
 - **Kiew_2015 q12** \[`missing_descriptive_levels`\]: Leaf margin "sinuate" (Nymphaea genus) and "entire or slightly sinuate" (N. nouchali) have no leaf_margin level; only "entire" and "dentate" are scored. Barclaya "margin undulate" is scored as leaf_margin_posture undulate. Should a sinuate level be added?
 - **Lim_2010 q4** \[`missing_descriptive_levels`\]: Some source terms have no allowed value and are left unmapped (they reach excluded_data) -- petiole shape flattened, seed shape oblique obovate (subopposite is opposite since issue 270). Leaf base decurrent and leaf apex attenuate are dropped from compound values (attenuate decurrent -\> attenuate; attenuate acute -\> acute). Consider adding decurrent (leaf_base_shape) and attenuate (leaf_apex_shape).
+- **Lindsay_2020 q16** \[`new_trait_requests`\]: Characters with no trait, all unmapped: length of leaflet stalks (8 taxa), rhizome thickness (12 taxa), spacing of fronds, jointed falling leaflets, colour of young fronds, and the number of cross-veins. Decide whether any should become traits centrally.
+- **Middleton_2011 q7** \[`missing_descriptive_levels`\]: Strap-shaped corolla lobes. Four species of Anodendron (A. coriaceum, A. nervosum, A. paniculatum, A. pauciflorum) have 'lobes strap-shaped', for which flower_petal_shape has no level; leaf_shape has one. They are not scored. Recommended: ask AusTraits for a level strap-shaped, or score them as linear.
+- **Middleton_2011 q10** \[`trait_minimum_too_high`\]: Corolla tubes under 1 mm. The shortest tubes of Urceola lucida (0.8 mm), U. malayana (0.9 mm) and U. micrantha (0.7 mm) are below the minimum of flower_tube_length in traits.yml (0.1 cm), so the build drops these three values and keeps the maxima (1--1.5 mm). They are printed as such (pp. 192--194). Recommended: ask AusTraits for a lower minimum.
 - **Nooteboom_2010 q10** \[`trait_minimum_too_high`\]: Bract length below the traits.yml range. flower_bract_length allows 1--100 mm, but bracts and bracteoles of S. ophirensis and its varieties, S. sumuntia and S. cochinchinensis subsp. laurina var. laurina are printed as 0.5 or 0.8 mm (9 rows, minima of ranges such as 'bracts 0.5--2 mm long'). They will be excluded at build. Decide whether to lower the trait minimum in traits.yml (upstream, AusTraits Plant Dictionary).
+- **Nooteboom_2013 q5** \[`lamina_division_levels`\]: Division terms with no level in leaf_lamina_division: "quadripinnate" (D. denticulata, D. trichomanoides) and "pectinate" (D. pectinata, D. repens) are dropped and the other printed levels are scored. "Pinnatilobed" (D. angustata, D. heterophylla, D. triphylla) is scored pinnately_lobed. Confirm, or add levels centrally.
+- **Nooteboom_2013 q11** \[`new_trait_requests`\]: Candidate traits (no fitting trait in config/traits.yml): rhizome diameter without scales (12 taxa), petiolule length (8 taxa), rhizome scales, false veins, and desiccation tolerance ("fronds curl up", D. repens p. 88). All unmapped. Decide whether any should become traits centrally.
 - **NorEzzawanis_2010 q1** \[`lamina_division_levels`\]: Tripinnatifid lamina: "deeply tripinnatifid" (genus p. 119 and species p. 120) has no level in leaf_lamina_division. It is scored bipinnate, the nearest level, since the description gives pinnae and stalked or sessile pinnules with lobes cut almost to the vein (2 rows, genus and species), and leaf_compoundness compound. Confirm, or keep the division unmapped and add a tripinnatifid level to config/traits.yml centrally.
 - **NorEzzawanis_2010_2 q4** \[`new_trait_requests`\]: Leaves per node: family "whorls of 4--20", genus "5--18 per node", species "(6--)7(--8) per node". No trait holds a whorl or node count (leaf_count is per plant), so all three are unmapped. Is a trait such as leaves_per_node wanted in config/traits.yml?
 - **NorEzzawanis_2010_2 q5** \[`trait_minimum_too_high`\]: flower_bract_length: male and female flower bracts are 0.8--1 mm long (p. 90). The trait's allowed range starts at 1 mm, so the 0.8 mm minimum rows will be excluded by the build. Decide: widen the range in config/traits.yml, or accept the exclusion.
 - **NorEzzawanis_2010_2 q10** \[`absent_levels`\]: "perianth absent" (male and female flowers, family description) is not scored because the perianth traits have no absent level. Should it be scored as flower_perianth_parts_count = 0?
 - **NorEzzawanis_2010_2 q16** \[`new_trait_requests`\]: Inner bark "fibrous, soft" and sapwood "yellowish to yellow, hard" (p. 88) have no traits and are unmapped. Are inner-bark texture or sapwood colour traits wanted?
+- **Parris_2010 q12** \[`new_trait_requests`\]: Candidate traits, all unmapped: presence of hydathodes at vein endings (all genera, used in the genus key); hair density and hair length per surface (nearly all species, with density defined per mm2); phyllopodia and rhizome symmetry; rheophyte as a habit (Calymmodon asiaticus, Oreogrammitis universa, Xiphopterella gracilis). Decide whether any should be proposed to AusTraits.
 - **Pinard_2002 q9** \[`trait_maximum_too_low`\]: Style of B. asiatica. "style 9--13.5 cm long" (p. 108) is above the 100 mm limit of flower_style_length, so the maximum (135 mm) is excluded at build and the minimum (90 mm) is kept. Decide whether to raise the limit upstream.
 - **Prance_1995 q5** \[`new_trait_requests`\]: Germination type. Atuna (genus, p. 157) "germination cryptocotylar (with hidden cotyledon)" and Maranthes (genus, p. 167) "germination phanero-cotylar (with exposed cotyledons)". seedling_germination_location has epigeal and hypogeal, which describe cotyledon position, not exposure (cryptocotylar seedlings can be epigeal). Both are unmapped. Map them to hypogeal / epigeal, or add a cotyledon-exposure trait?
 - **Prance_2012_2 q3** \[`new_trait_requests`\]: Sizes with no trait. Cataphylls ("5--11 x 2--8 mm", B. racemosa p. 203), staminal tube ("1.5--3 mm high"), staminodia ("c. 7 mm") and disc ("0.5 mm high") are measured for most Barringtonia species and stay unmapped, as in Pinard_2002 (its question 7 is on cataphylls). Decide whether any should be proposed as a new trait.
@@ -1451,6 +1656,7 @@ These need a new trait or level in the AusTraits Plant Dictionary. They go to it
 - **Soepadmo_2000 q4** \[`new_trait_requests`\]: Coppicing. "non-coppicing" (20 species), "often coppicing" (Castanopsis acuminatissima), "Trees with coppicing habit" (Trigonobalanus) and "producing many sucker-shoots at the base" (Trigonobalanus verticillata) are unmapped. resprouting_capacity_non_fire_disturbance needs a stated disturbance. Map coppicing to a trait (for example vegetative_reproduction_ability or clonal_spread_mechanism stem_suckers), or keep unmapped?
 - **Tawan_2004 q2** \[`new_trait_requests`\]: Characters with no trait. The length of the calyx tube (6 species, e.g. Wikstroemia ovata '15--20 mm long', p. 481) is unmapped, as in Nooteboom_2010 and DeKok_2023. So are the number, size, shape and hairs of the petaloid appendages (scales between the calyx and the stamens) and of the parastyles (sterile appendages beside the ovary), which separate the species of Gonystylus. Should the petaloid appendages be scored as petals, or should new traits be requested?
 - **Wilkie_2011 q4** \[`leaflet_on_leaf_traits`\]: Compound leaves. Heritiera albiflora (trifoliate), H. javanica, H. magnifica, H. sumatrana and Sterculia foetida (palmately compound) print the leaflet as "blades": blade size goes to leaflet_length and leaflet_width, blade shape, base and apex to the leaf traits with entity_measured = leaflet (Hou_2000 question 1). Heritiera borneensis has "simple or trifoliate (occasionally 2-foliate)" leaves; its blade shape, size, base and apex stay unmapped because they describe both leaves and leaflets. Confirm, or say how H. borneensis should be scored.
+- **Wong_1996 q6** \[`trait_maximum_too_low`\]: Style of Fagraea borneensis "11--11.5 cm long" (p. 203) is above the flower_style_length limit of 100 mm in traits.yml, so its 2 rows are excluded at build. The corolla tube is 9--11 cm long, so the length is plausible. Raise the limit upstream (AusTraits Plant Dictionary)?
 - **Wong_2010 q2** \[`missing_descriptive_levels`\]: Suberect: 16 taxa are "suberect", which the key defines as "arched ascending" (couplet 2; S. stipulata and S. wallichii "shoots arched-ascending"). stem_growth_habit has no suberect level; it is mapped to decumbent (synonym ascending). Confirm decumbent, or propose a suberect level in traits.yml.
 - **Wong_2010 q9** \[`missing_descriptive_levels`\]: Ciliate margins: "ciliate", "ciliolate" and "long-ciliate" leaf margins (15 taxa, often the key character) have no leaf_margin level and are unmapped. Decide whether to add a ciliate level (central traits.yml change).
 - **Yao_2010 q8** \[`absent_levels`\]: 'without buttresses' and 'without stipules' are not scored (stem_base_form has no 'absent' level). 'beginning to flower at 60 cm' is unmapped (size at first flowering, not plant height). Leaf arrangement spiral is scored; leaf_phyllotaxis has no spiral level.
@@ -1462,10 +1668,12 @@ These need a new trait or level in the AusTraits Plant Dictionary. They go to it
 Scope and data-format choices we make ourselves; no reply needed.
 
 <details>
-<summary>Questions for the MYtraits team (38)</summary>
+<summary>Questions for the MYtraits team (49)</summary>
 
 - **Adema_1996 q10** \[`conditional_values`\]: Two description chunks give a second value for a trait already scored in the same context (Xerospermum laevigatum inflorescences 'to 20 cm long if solitary' vs 'to 5 cm long if tufted'; Lepisanthes amoena 'Tree to 10 m tall, or shrub to 6 m'). The first is scored; the other is an unmapped row noting 'second statement'. Decide whether to add a context (e.g. growth form) and score them.
 - **Adema_1996 q13** \[`type_status_vocabulary`\]: Vouchers: 21 type rows are printed with a repository but no status word ('Type: ... (L)'); they use specimen_status 'type', which is not in the shared voucher vocabulary. Decide whether to add 'type' or map these to 'holotype'/'possible holotype'.
+- **Beentje_2020 q1** \[`infraspecific_rank`\]: Rank of the description of A. phyllitidis (p. 194): only subsp. malesicum occurs in Peninsular Malaysia, but the species has its own full description and the subspecies a short one (rhizome scales, sori). The description is scored for the species and inherited by the subspecies. The guide of the flora would give it to the subspecies only. Confirm.
+- **Beentje_2020 q2** \[`infraspecific_rank`\]: Varieties of A. nidus (pp. 183--184): the species description covers both varieties. Var. musifolium has its own frond width ("25--30(--40) cm") and apex ("broadly rounded"); its base ("abruptly narrowed") has no level. The key separates var. nidus by the same three characters. So var. nidus does not inherit leaf width, apex and base shape from the species, var. musifolium does not inherit the base, and both inherit all other values. Confirm.
 - **Beentje_2023 q9** \[`unlocalised_observations`\]: Corner (1978) observations. Scored with source_id Corner_1978 and no population region (place not stated): F. angustifolia flowering_time March--April, fruiting_time June and ripe syncarp colour pink orange red; P. dubius flower_visitor beetle ("flowering heads ... full of beetles"). Not scored: Corner's "fragrant at night, pollinated by bats" for F. angustifolia, because the treatment's own family and genus Ecology hedge it ("is likely to be pollinated by bats", "are thought to be pollinated by bats"). Confirm, and decide whether bat pollination should go to pollination_vector_possible.
 - **Berhaman_1995 q7** \[`unlocalised_observations`\]: Dolichandrone spathacea wood "density of about 480 kg/m3" comes from the Uses paragraph (p. 38), with no region or moisture content stated; it is scored as wood_density (mean, no population region). Keep, or exclude because its scope is not stated?
 - **Bramley_2011 q5** \[`species_only_in_keys`\]: Species described only in keys. Vitex trifolia (pp. 78--80) and V. negundo (pp. 80--81) have full descriptions inside the key to species and are scored in full, following the ruling for native species (maintainer, 2026-12-27). V. negundo is said to be introduced and naturalised in at least parts of its range: does it count as native here? Callicarpa candicans, C. clemensorum, C. coriacea and Premna clavata, all native, have only two or three lines in the key and no leaf, flower or fruit sizes. Should the few other characters ('leaves leathery', C. coriacea, p. 16) be scored too? Answered (maintainer, 2026-12-28): yes, everything the note states is scored, and family and genus values are copied to them. The cultivated Gmelina asiatica, G. arborea and G. philippinensis have their habit only.
@@ -1477,6 +1685,8 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **DeWilde_2018 q9** \[`unlocalised_observations`\]: Cited descriptions. Two descriptions cite Sinclair for organs the authors did not see: 'Female flowers (Sinclair, 1958)' in Horsfieldia fulva (printed 158) and 'Fruits (Sinclair, 1961)' in Knema curtisii var. paludosa (printed 198). These rows are scored with source_id Sinclair_1958 or Sinclair_1961 and no population region. Confirm.
 - **Hou_2000 q7** \[`higher_rank_records`\]: Subfamily rank. The treatment is a subfamily of Leguminosae; its description is recorded under taxon_name Caesalpinioideae with taxon_rank subfamily and trait_scoring_method inferred_from_family (flora_scoring_method() now treats subfamily as family rank). Its copy-down members are all genera of the treatment. Confirm the name and rank for the taxonomic alignment step, and whether copied values should say inferred_from_subfamily (not a level now).
 - **Hou_2000 q8** \[`key_only_genera`\]: Key-only genera. Bauhinia (about 28 species in Sabah and Sarawak), Caesalpinia (6) and Pterolobium (1) have short genus descriptions inside the key to genera (pp. 120--121) and no species treatments. Keys are not trait evidence, so they are not scored (raw/taxon_flags.csv). Should the genus statements be scored at genus rank, or left for a future climber treatment?
+- **Hovenkamp_2013 q3** \[`cultivated_or_outside_region`\]: Species ranges that include varieties of other regions: Belvisia validinervis "stipes to 40 cm", "lamina 5--220 x 3--4 cm" (p. 109, its var. validinervis 5--60 cm) and B. mucronata "lamina 7--50" (p. 107, its var. mucronata 10--50). Only the numbers shared with the variety in Peninsular Malaysia are scored for the species (3 rows); the others are left out. Confirm, or score the full range without a population region.
+- **Hovenkamp_2013 q12** \[`infraspecific_rank`\]: Forms: Pyrrosia lanceolata (Note, p. 172) has a narrower form, formerly P. adnascens, and a wider form, formerly P. varia. Their sterile fronds are scored under the context form = adnascens and varia (5 rows), next to the values of the whole species. The forms of Microsorum punctatum, Selliguea subsparsa and S. taeniata have no names and stay unmapped. Confirm.
 - **Hughes_2013 q2**: Parenthetical measurement extremes remain in verbatim raw text but are not scored as separate extreme-range rows. Confirm whether a different representation is required.
 - **Kiew_2002 q6** \[`conditional_values`\]: Thickness of dried fruit walls. 'pericarp drying c. 2 mm thick' and 'c. 1.5 mm thick ... when dry' are scored as fruit_wall_thickness (7 rows, marked in the notes), although other characters of dried fruits are not scored. Keep them?
 - **Kiew_2015 q6** \[`conditional_values`\]: Pedicel length is given for every species (for example B. longifolia "(4--)15--30 cm", B. motleyi "(5--)10.5--19 cm long, lengthening to (9.5--)22--26.5 cm in fruit") but there is no pedicel trait; all are unmapped. Add a candidate trait pedicel_length (with a fruiting context)?
@@ -1486,9 +1696,14 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **Kiew_2015 q25** \[`cultivated_or_outside_region`\]: Scent: B. motleyi "produces a strong stink at night" (pers. comm.) and B. rotundifolia "pungent fermenting odour" (Williamson & Schneider 1994) and "smelling of rotten meat" (specimen Poore 6415) are scored as flower_scent_production scent_produced. B. longifolia smelling of "decomposing prawns" in Thailand is outside the flora region and not scored. Confirm.
 - **Kochummen_1995 q8** \[`higher_rank_records`\]: Family and genus descriptions are kept as family- and genus-rank records in data.csv (taxon names Burseraceae, Canarium, ...), in addition to the copies on member taxa. Coode_2018 kept only the copies. Keep both?
 - **Kochummen_1996 q1** \[`species_only_in_keys`\]: Taxa described only inside keys. Mangifera pentandra and M. odorata are introduced and known in Sabah and Sarawak only in cultivation ("In Sabah, introduced and cultivated for its fruits"); each has a full description inside the key to Mangifera species (pp. 34--35). They are scored like native species (cultivated-plant standing rule) with a blank population_region and a note on every row. Rhus borneensis (key to Rhus species, p. 70) has a short note, scored in full like the numbered species (user, 2026-12-28); its young fruits are not scored. Of the genus Pegia (key to genera, p. 4) only the habit is scored, by hand (raw/manual_rows.csv), and the rest of the annotation is unmapped. Confirm scoring the two cultivated Mangifera species, and the habit-only treatment of Pegia.
+- **Lindsay_2020 q9** \[`cultivated_or_outside_region`\]: A. capillus-veneris: native or naturalised status in Peninsular Malaysia is uncertain (p. 118). Its fronds here are "small", so the larger bracketed sizes ("4--10(--25) cm") may come from plants elsewhere, but the text does not say so; they are kept as extreme_range rows for Peninsular Malaysia. A. trapeziforme is a garden escape known from one place (p. 129). Both are scored like native species. Confirm.
+- **Lindsay_2020 q10** \[`cultivated_or_outside_region`\]: Sizes from outside Peninsular Malaysia: the A. siamense description is "for the species throughout its range" (p. 124), so its rows have no population region. The bracketed sizes of A. tenerum (2 rows) are of wild plants cited from "Proctor, Ferns Jamaica (1985) 247"; they have no region and cite Proctor_1985. The title, author and year of that book were checked against reviews listed in Crossref; the publisher was not confirmed and is left out. Confirm that these rows stay.
 - **Mabberley_2007 q5** \[`species_only_in_keys`\]: Planted taxa described only in keys. The key to genera prints full genus descriptions of the planted Melia, Swietenia, Khaya and Cedrela (pp. 20--23), and the key to Azadirachta a short description of the planted A. indica, the neem ("Tree to 16 m tall ... Planted (neem)", p. 112). Following Turner_2014 and Kochummen_2000, only the habit is scored (plant_growth_form tree, 5 rows); the rest stays as an unmapped key annotation. Confirm, or ask for these descriptions to be scored in full.
+- **Middleton_2011 q2** \[`cultivated_or_outside_region`\]: Two species are treated in full but not yet recorded in Peninsular Malaysia: Anodendron nervosum (p. 126, presumed to occur) and Holarrhena pubescens (p. 149, known there only from a plant probably cultivated in Melaka). Their descriptions rest on specimens from elsewhere, so they are scored with a blank population region. Confirm.
 - **Ng_2002 q7**: Inflorescences and flowers described for both sexes at once. D. simaloerensis and D. squamaefolia say "Male and female inflorescences ..." and "Male and female flowers with calyx divided into 4 lobes". These rows have entity_measured "male and female inflorescence" or "male and female flower" (8 rows), not one row per sex. Confirm, or ask for the rows to be split by sex.
 - **Nooteboom_2010 q1** \[`cultivated_or_outside_region`\]: Symplocos theifolia is described in full but 'Not yet collected from Peninsular Malaysia'; it is known in the flora region only from Singapore (Kranji), and the family Distribution says it 'is also included in this account'. Its rows (31 mapped) are scored with a blank population_region and a note. Decide: keep them so, give them population_region Singapore, or drop them as outside the region.
+- **Nooteboom_2013 q8** \[`cultivated_or_outside_region`\]: D. parvula is known in the region only from Singapore. Its values are scored with a blank population_region, and its substrate comes from "Elsewhere epiphytic or lithophytic" (p. 86), stated for plants outside Peninsular Malaysia. Confirm, or drop the substrate row.
+- **Nooteboom_2013 q10** \[`infraspecific_rank`\]: Informal forms of D. repens: the Note describes a "common form" (fronds lobed almost to the midrib) and a form formerly named D. vestita (pinnate, dimorphous fronds). Four rows are scored with these names in the form context, "almost to the midrib" as pinnatisect. Confirm.
 - **NorEzzawanis_2010_2 q11** \[`unlocalised_observations`\]: nitrogen_fixing = nitrogen_fixer is scored at genus rank from the family Ecology sentence "Root nodules, containing symbiotic nitrogen-fixing bacteria, enable Casuarina species to grow ..." (citing Corner 1988), with source_id Corner_1988, and copied to C. equisetifolia. Confirm the source attribution (FPM text vs Corner).
 - **NorEzzawanis_2010_2 q14** \[`copy_down_numbers`\]: Stamen number: the family says "stamen 1" (male flowers), scored at family rank only (numbers are not copied down); the species says "stamens with filaments 1.2--3 mm long". Should flower_fertile_stamens_count = 1 also be applied to C. equisetifolia?
 - **NorEzzawanis_2010_2 q15** \[`type_status_vocabulary`\]: Vouchers: the type is an illustration (Rumphius, Herb. Amboin. 3 (1743) t. 57) with no status printed, so specimen_status is blank. Figure 1 is reproduced from Tree Flora of Sabah and Sarawak vol. 2 (1996) without its specimens (that flora cites S. 13733, S. 42032 and SAN 87058); these are not added here because they belong to that flora's dataset. Confirm both decisions, and whether the voucher vocabulary needs a level for an illustration type.
@@ -1502,5 +1717,7 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **Turner_2014 q2** \[`conditional_values`\]: Colours of dried specimens. Most descriptions give the herbarium colour ("Leaves ... drying grey-brown above", "Monocarps ... drying black", "petals ... drying dark brown"). These are not scored as leaf, fruit or flower colour; only living colours are ("outer petals yellow", "Monocarps green ripening red" -\> red). Confirm, or ask for a dried-colour trait or context.
 - **Turner_2014 q6** \[`conditional_values`\]: Fruiting pedicels. Most species give "Fruiting pedicels 8--18 mm long, 3--3.5 mm thick" after the flowers (131 taxa); the flowering pedicel is scored as pedicel_length, the fruiting pedicel is unmapped. Decide whether fruiting pedicels should go to pedicel_length with entity_measured = fruiting pedicel.
 - **Wilkie_2011 q6** \[`infraspecific_rank`\]: Species described through their one variety. Sterculia coccinea and S. cordata have no species description; each prints one variety (var. coccinea, "only var. coccinea occurs in Sabah and Sarawak"; var. montana, "most specimens collected from Sabah and Sarawak belong to var. montana") with the description. Following the TFSS guide (one infraspecific taxon in the region), the descriptions are scored at variety rank and no species-rank rows are made. For S. cordata the Notes say var. cordata cannot be told apart for lack of flowers and seeds, so var. cordata may also occur. Confirm variety rank for both, or move S. cordata's rows to the species.
+- **Yao_2015 q7** \[`conditional_values`\]: Flowers not described from fresh or complete material. Scored with a note: Aristolochia curtisii (from a drawing, p. 12), A. jackii (partly from Ridley 1924, p. 14), Thottea anthonysamyi (the largest flower 'might not be fully developed', p. 21) and T. kamarudiniana (only photographs, p. 26). Should the flower sizes of T. anthonysamyi (perianth c. 0.4 cm long, c. 0.7 cm wide) be left out?
+- **Yii_1996 q2** \[`conditional_values`\]: Lower leaf surface of Lagerstroemia speciosa (p. 230) is printed as "brown beneath". Scored leaf_surface_colour = brown (1 row). The text does not say whether this is the colour of living or dried leaves. Keep, or exclude?
 
 </details>
