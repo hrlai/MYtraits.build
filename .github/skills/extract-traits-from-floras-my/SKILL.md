@@ -699,7 +699,11 @@ skill").
   crowded", Soepadmo_2000 family). A list with only one scored chunk
   ("syconia ... solitary, in pairs or clustered" scored solitary, copied to 70
   Ficus species before the fix in Kochummen_2000) is not caught: check those in
-  the parser. A commonness word earlier in the piece also qualifies the
+  the parser. Nor is a list whose terms go to two traits ("Rhizomes erect,
+  short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the
+  others a `rhizome_form`), which copied an erect rhizome to creeping species
+  before the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
+  higher-rank rows. A commonness word earlier in the piece also qualifies the
   unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
   universal); set the row's `piece_qualified` column to TRUE and
   `flora_copy_down()` bars it. A qualified row that adds no level is not an

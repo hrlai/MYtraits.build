@@ -1,0 +1,101 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,25,Aristolochiaceae,Worldwide in tropical and northern temperate regions,5
+bracts,description,24,Aristolochiaceae,bracts present,5
+venation,venation,24,Aristolochiaceae,venation often palmate or pinnate,5
+stem,description,23,Aristolochiaceae,Stem often slightly swollen at nodes,5
+stigmatic lobes,count,23,Aristolochiaceae,stigmatic lobes usually 6 (in Aristolochia) or 3 to many (in Thottea),5
+midrib,description,22,Aristolochia acuminata,midrib above flat,9
+peduncle,indumentum,22,Aristolochia acuminata,glabrous,9
+peduncle,size,22,Aristolochia acuminata,1--1.5 mm thick,9
+venation,count,22,Aristolochia acuminata,palmate pairs 3,9
+venation,description,22,Aristolochia acuminata,below distinct,9
+anthers,description,21,Aristolochia acuminata,anthers oblong,9
+bracts,indumentum,21,Aristolochia acuminata,puberulent or densely ciliate,9
+bracts,venation,21,Aristolochia acuminata,venation distinct,9
+peduncle,description,21,Aristolochia acuminata,peduncle once-branched,9
+perianth,indumentum,21,Aristolochia acuminata,outer surface pubescent,9
+petiole,indumentum,21,Aristolochia acuminata,glabrous,9
+inflorescences,count,20,Aristolochia acuminata,solitary,9
+ovary,indumentum,20,Aristolochia acuminata,puberulent or pubescent,9
+seeds,description,20,Aristolochiaceae,Seeds many in each valve,5
+stigmatic lobes,description,20,Aristolochia acuminata,long conical,9
+pedicel,size,19,Aristolochia acuminata,pedicel and ovary 15--17 mm long,9
+petiole,description,18,Thottea,petiole grooved above,17
+anthers,size,17,Aristolochia acuminata,c. 0.7 mm wide,9
+nodes,description,16,Thottea anthonysamyi,nodes swollen,20
+stem,colour,16,Thottea anthonysamyi,dark dirty green,20
+perianth lobes,description,15,Thottea dependens,perianth lobes broadly ovate,22
+stigmatic lobes,indumentum,15,Thottea anthonysamyi,glabrous,21
+style column,description,15,Thottea anthonysamyi,style column cylindric,21
+style column,indumentum,15,Thottea anthonysamyi,glabrous,21
+filaments,indumentum,14,Thottea anthonysamyi,glabrous,21
+fruits,count,14,Aristolochiaceae,4- or 6-valved,5
+inflorescences,description,14,Aristolochiaceae,or various parts of stem,5
+leaves,colour,14,Thottea anthonysamyi,drying brown,20
+perianth,venation,14,Thottea anthonysamyi,venation faint,21
+first leaf,description,13,Thottea dependens,first foliage lamina distinctly smaller,22
+perianth,description,12,Aristolochiaceae,perianth petaloid,5
+seeds,count,12,Aristolochia,3-angular in outline,7
+bracts,colour,10,Thottea dependens,bracts green,22
+reduced leaves,count,10,Thottea dependens,bract-like reduced leaves c. 4,22
+cup,description,9,Thottea,the base contracted into a cup or flat,17
+leaves,description,9,Aristolochiaceae,marcescent,5
+fruits,description,8,Thottea,slender,17
+cup,indumentum,7,Thottea dependens,inner surface sparsely puberulent,22
+cup,size,7,Thottea dependens,(0.4--)0.7--1 cm deep,22
+utricle,description,7,Aristolochia,utricle globose or oblong or urn-shaped,7
+leaves,indumentum,6,Aristolochia,lower surface pubescent or glabrous,7
+limb,description,6,Aristolochia acuminata,limb an oblique funnel,9
+limb,venation,6,Aristolochia acuminata,venation distinct,9
+perianth base,description,6,Thottea grandiflora,base not contracted,23
+stem,size,6,Aristolochia acuminata,Stem 2--4(--6) mm thick,9
+utricle,size,6,Aristolochia acuminata,3--7 mm diameter,9
+fruit stalk,size,5,Aristolochia acuminata,stalk 2--4 cm long,9
+gynostemium,description,5,Aristolochia acuminata,gynostemium top view circular,9
+leaves,glands,5,Aristolochia acuminata,often with a scattering of black gland dots,9
+limb,count,5,Aristolochia acuminata,2-lobed,9
+limb,size,5,Aristolochia acuminata,22--30 mm long,9
+sinus,size,5,Aristolochia acuminata,sinus 10--25(--35) mm deep,9
+stipe,description,5,Aristolochia acuminata,with a stipe between ovary and utricle,9
+ovary,count,3,Aristolochiaceae,4--(in Thottea) or 6--(in Aristolochia) locular,5
+ovary,description,3,Aristolochia acuminata,trichomes hooked,9
+peduncle,count,3,Thottea dependens,peduncle branched 1--2 time(s),22
+perianth,colour,3,Thottea kamarudiniana,dark purple-red,26
+stamens,description,3,Aristolochiaceae,with filaments or sessile,5
+utricle,indumentum,3,Aristolochia,inside utricle with patches of glandular hairs,7
+anthers,count,2,Aristolochiaceae,each with 2 thecae with 4 pollen sacs,5
+flowers,description,2,Aristolochiaceae,demarcation of pedicel and ovary not distinct,5
+fruits,indumentum,2,Thottea parviflora,puberulent,30
+leaf lobe,description,2,Aristolochia curtisii,lobes widely spreading,11
+leaf lobe,size,2,Aristolochia curtisii,mid-lobe 11--15 cm long,11
+limb,indumentum,2,Aristolochia foveolata,lower surface densely pubescent,13
+ovules,description,2,Aristolochiaceae,ovules numerous,5
+perianth base,arrangement,2,Aristolochiaceae,lobes valvate,5
+perianth lobes,indumentum,2,Thottea ruthiae,sparsely puberulent but thinning out towards centre,40
+perianth lobes,size,2,Thottea piperiformis,2--5 x 0.5 mm,31
+plants,description,2,Aristolochiaceae,short ones often hooked,5
+plants,indumentum,2,Aristolochiaceae,Hairs simple,5
+sinus,description,2,Aristolochia foveolata,auricles rounded,13
+stipe,size,2,Aristolochia acuminata,2--3 mm long,9
+young stem,colour,2,Thottea piperiformis,young stem tinged purplish,31
+anthers,fusion,1,Aristolochiaceae,anthers free (in Thottea) or dorsally united with style column (in Aristolochia),5
+bracts,persistence,1,Aristolochiaceae,often persistent,5
+fruits,colour,1,Thottea parviflora,ripening brown,30
+fruits,size,1,Thottea parviflora,c. 5 cm long,30
+leaf apex,description,1,Thottea dependens,shortly mucronate or mucronate,22
+leaf count,description,1,Thottea,foliage leaves petiolate,17
+leaf margin,description,1,Thottea terengganuensis,near base of dried specimens often in-folded,41
+mouth,colour,1,Aristolochia foveolata,mouth and lip beneath dark purple-red,13
+mouth,description,1,Aristolochia vallisicola,mouth annulate,16
+ovules,fusion,1,Aristolochiaceae,carpels free joined by styles,5
+perianth,count,1,Aristolochiaceae,3--(or elsewhere 6--) lobed and 1(--2)-lipped,5
+perianth tube,colour,1,Aristolochia foveolata,tube inner surface cream,13
+perianth tube,description,1,Aristolochia vallisicola,tube geniculately curved,16
+perianth tube,indumentum,1,Aristolochia foveolata,inner surface sparsely pubescent,13
+reduced leaves,description,1,Thottea,Leaves on lower part of stem reduced to bract-like structures,17
+rhizome,description,1,Aristolochiaceae,Rhizome sometimes tuberous,5
+seeds,size,1,Thottea parviflora,c. 2.5 x 1.5 mm,30
+sinus,arrangement,1,Aristolochia acuminata,auricles rounded or sometimes overlapping,9
+stamens,arrangement,1,Thottea,sometimes with a few inserted between the whorls,17
+stamens,count,1,Aristolochiaceae,"stamens 6 (in Aristolochia, fewer or greater elsewhere) in one whorl or 6--30(--42) (in Thottea) in 1--2 whorls",5
+utricle,glands,1,Aristolochia vallisicola,inner surface with a glistening white patch (stellate trichomes or glands?),16

@@ -37,6 +37,10 @@ Bartholomew_2022_config <- dataset_configure("data/Bartholomew_2022/metadata.yml
 Bartholomew_2022_raw <- dataset_process("data/Bartholomew_2022/data.csv", Bartholomew_2022_config, schema, resource_metadata, unit_conversions)
 Bartholomew_2022 <- dataset_update_taxonomy(Bartholomew_2022_raw, taxon_list)
 
+Beentje_2020_config <- dataset_configure("data/Beentje_2020/metadata.yml", definitions)
+Beentje_2020_raw <- dataset_process("data/Beentje_2020/data.csv", Beentje_2020_config, schema, resource_metadata, unit_conversions)
+Beentje_2020 <- dataset_update_taxonomy(Beentje_2020_raw, taxon_list)
+
 Beentje_2023_config <- dataset_configure("data/Beentje_2023/metadata.yml", definitions)
 Beentje_2023_raw <- dataset_process("data/Beentje_2023/data.csv", Beentje_2023_config, schema, resource_metadata, unit_conversions)
 Beentje_2023 <- dataset_update_taxonomy(Beentje_2023_raw, taxon_list)
@@ -205,6 +209,10 @@ Lim_2010_config <- dataset_configure("data/Lim_2010/metadata.yml", definitions)
 Lim_2010_raw <- dataset_process("data/Lim_2010/data.csv", Lim_2010_config, schema, resource_metadata, unit_conversions)
 Lim_2010 <- dataset_update_taxonomy(Lim_2010_raw, taxon_list)
 
+Lindsay_2020_config <- dataset_configure("data/Lindsay_2020/metadata.yml", definitions)
+Lindsay_2020_raw <- dataset_process("data/Lindsay_2020/data.csv", Lindsay_2020_config, schema, resource_metadata, unit_conversions)
+Lindsay_2020 <- dataset_update_taxonomy(Lindsay_2020_raw, taxon_list)
+
 Mabberley_2007_config <- dataset_configure("data/Mabberley_2007/metadata.yml", definitions)
 Mabberley_2007_raw <- dataset_process("data/Mabberley_2007/data.csv", Mabberley_2007_config, schema, resource_metadata, unit_conversions)
 Mabberley_2007 <- dataset_update_taxonomy(Mabberley_2007_raw, taxon_list)
@@ -357,6 +365,10 @@ Yao_2010_config <- dataset_configure("data/Yao_2010/metadata.yml", definitions)
 Yao_2010_raw <- dataset_process("data/Yao_2010/data.csv", Yao_2010_config, schema, resource_metadata, unit_conversions)
 Yao_2010 <- dataset_update_taxonomy(Yao_2010_raw, taxon_list)
 
+Yao_2015_config <- dataset_configure("data/Yao_2015/metadata.yml", definitions)
+Yao_2015_raw <- dataset_process("data/Yao_2015/data.csv", Yao_2015_config, schema, resource_metadata, unit_conversions)
+Yao_2015 <- dataset_update_taxonomy(Yao_2015_raw, taxon_list)
+
 Yii_1996_config <- dataset_configure("data/Yii_1996/metadata.yml", definitions)
 Yii_1996_raw <- dataset_process("data/Yii_1996/data.csv", Yii_1996_config, schema, resource_metadata, unit_conversions)
 Yii_1996 <- dataset_update_taxonomy(Yii_1996_raw, taxon_list)
@@ -369,6 +381,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Ashton_2011,
   Baltzer_2009,
   Bartholomew_2022,
+  Beentje_2020,
   Beentje_2023,
   Berhaman_1995,
   Berhaman_1995_2,
@@ -411,6 +424,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kulip_1995,
   Latiff_1996,
   Lim_2010,
+  Lindsay_2020,
   Mabberley_2007,
   Madani_1995,
   Middleton_2004,
@@ -449,6 +463,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Wright_2024,
   Wright_2024_2,
   Yao_2010,
+  Yao_2015,
   Yii_1996,
   NULL)
 
