@@ -984,7 +984,13 @@ from the other source, then check:
 5. Check completeness independently of schema tests: compare all accepted
    species and infraspecific headings, description and later sections, unmapped
    clauses, and type/figure vouchers against the source. Passing QA does not
-   establish completeness.
+   establish completeness. For the descriptions, take every number and every
+   word of four or more letters, and list those that are in no row of that taxon
+   (raw value and note). Organ labels ("Leaves:") are the only words that should
+   remain. In DeWilde_2012 this found a lost clause ("seed including wing
+   4--6(--7) cm long", *Zanonia*, p. 147): `distinct()` on the scored rows drops
+   the text of a second clause that repeats a level. Leave repeated levels to
+   `flora_merge_duplicate_keys()`, which keeps both texts.
 6. Report: taxa, rows by mapped and unmapped, rows by `rank_scored_from`,
    exclusions, name alignments, numbered questions.
 
