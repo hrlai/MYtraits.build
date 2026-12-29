@@ -205,6 +205,10 @@ Lim_2010_config <- dataset_configure("data/Lim_2010/metadata.yml", definitions)
 Lim_2010_raw <- dataset_process("data/Lim_2010/data.csv", Lim_2010_config, schema, resource_metadata, unit_conversions)
 Lim_2010 <- dataset_update_taxonomy(Lim_2010_raw, taxon_list)
 
+Lindsay_2020_config <- dataset_configure("data/Lindsay_2020/metadata.yml", definitions)
+Lindsay_2020_raw <- dataset_process("data/Lindsay_2020/data.csv", Lindsay_2020_config, schema, resource_metadata, unit_conversions)
+Lindsay_2020 <- dataset_update_taxonomy(Lindsay_2020_raw, taxon_list)
+
 Mabberley_2007_config <- dataset_configure("data/Mabberley_2007/metadata.yml", definitions)
 Mabberley_2007_raw <- dataset_process("data/Mabberley_2007/data.csv", Mabberley_2007_config, schema, resource_metadata, unit_conversions)
 Mabberley_2007 <- dataset_update_taxonomy(Mabberley_2007_raw, taxon_list)
@@ -407,6 +411,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kulip_1995,
   Latiff_1996,
   Lim_2010,
+  Lindsay_2020,
   Mabberley_2007,
   Madani_1995,
   Middleton_2004,

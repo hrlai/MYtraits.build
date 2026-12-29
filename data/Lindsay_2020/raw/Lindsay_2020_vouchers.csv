@@ -1,0 +1,61 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Adiantum alleniae,holotype,K,K001262546,Molesworth-Allen,4392,1959-08-13,"Gunong Tempurong [Gunung Tempurung], 1500 ft. [457 m]",Perak,Malaysia,"Type, p.117",
+Adiantum capillus-veneris,lectotype,LINN,Herb. Linn. No. 1252.9,Magnol,,,"""Habitat in Europa australi""",,,"Type, p.118",Magnol specimen in the Linnaean herbarium; no collector number printed.
+Adiantum caudatum,lectotype,,,,,,,,,"Type, p.119","Lectotype is an illustration, not a specimen: ""Adiantum caule reflexo, pinnulis alternis, striatis, in summo crenatis & frugiferis"" in Burman, Thes. Zeyl. (1738) 8, t. 5, fig. 1."
+Adiantum flabellulatum,lectotype,LINN,Herb. Linn. No. 1252.7,Osbeck,,,,,China,"Type, p.119",Lectotype designated here (in this treatment).
+Adiantum latifolium,neotype,A,00020372,Proctor,20110,,Basse Terre,,Guadeloupe,"Type, p.120",
+Adiantum latifolium,isoneotype,US,00142162,Proctor,20110,,Basse Terre,,Guadeloupe,"Type, p.120",
+Adiantum malesianum,holotype,CAL,,J. Ghatak,J350,,Batu Caves,Selangor,Malaysia,"Type, p.121",n.v.
+Adiantum philippense,lectotype,,,,,,,,,"Type, p.122","Lectotype is an illustration, not a specimen: ""Adiantum Philippense, folio rotundo laciniato"" in Petiver, Gazophyl. Nat. (1702-1709) 8, t. 4, fig. 4."
+Adiantum siamense,holotype,K,,"T.J. Sørensen, K. Larsen & B. Hansen",2279,,"Loei, Phu Kradung, 1300 m",,Thailand,"Type, p.123",
+Adiantum siamense,isotype,C,,"T.J. Sørensen, K. Larsen & B. Hansen",2279,,"Loei, Phu Kradung, 1300 m",,Thailand,"Type, p.123",
+Adiantum soboliferum,lectotype,K,K001090051,Wallich,74,,Ava Mts,,Myanmar,"Type, p.125",Lectotype designated here (in this treatment). Printed Myanmar [Burma].
+Adiantum soboliferum,isolectotype,K,K001090052,Wallich,74,,Ava Mts,,Myanmar,"Type, p.125",Printed Myanmar [Burma].
+Adiantum soboliferum,isolectotype,K,K001109177,Wallich,74,,Ava Mts,,Myanmar,"Type, p.125",Printed Myanmar [Burma].
+Adiantum soboliferum,possible isolectotype,BM,BM001044120,Wallich,74,,Ava Mts,,Myanmar,"Type, p.125",Printed Myanmar [Burma].
+Adiantum stenochlamys,lectotype,K,K000507304,Low,,,"Borneo, Pulo Guya [Pulau Gaya]",,,"Type, p.126",Lectotype designated here (in this treatment). No collector number printed.
+Adiantum stenochlamys,figure specimen,,,FRI,54172,,,,,"Figure 1, p.127",Collector is a series code; no collector printed.
+Adiantum tenerum,holotype,S,,Swartz,s.n.,,,,Jamaica,"Type, p.128",
+Adiantum trapeziforme,type,,,,,,,,,"Type, p.129","Type is an illustration, not a specimen, printed with no status word: ""Adiantum nigrum ramosum maximum, foliis majoribus trapezii in modum figuratis"" in Sloane, Voy. Jamaica, 1 (1707) 98, t. 59. The year of Sp. Pl. 2 is printed 1973 (for 1753)."
+Adiantum zollingeri,holotype,L,L0050907,Zollinger,2806,,Java,,Indonesia,"Type, p.130",
+Antrophyum callifolium,lectotype,L,"908,295-69",Blume,95,,Java,,Indonesia,"Type, p.132",Lectotype designated here (in this treatment).
+Antrophyum latifolium,lectotype,,,,,,,,,"Type, p.133","Lectotype is an illustration, not a specimen: Plate 31, labelled Antrophyum boryanum, in Blume, Fl. Javae, Filices (1829); designated here (in this treatment)."
+Antrophyum parvulum,lectotype,L,"908,296-493",Buse,s.n.,,Java,,Indonesia,"Type, p.134",Lectotype designated here (in this treatment).
+Antrophyum parvulum,figure specimen,,,FRI,81369,,,,,"Figure 2A, p.135",Collector is a series code; no collector printed.
+Antrophyum parvulum,figure specimen,,,FRI,98465,,,,,"Figure 2B, p.135",Collector is a series code; no collector printed.
+Antrophyum parvulum,figure specimen,,,FRI,78216,,,,,"Figure 2C--E, p.135",Collector is a series code; no collector printed.
+Antrophyum semicostatum,lectotype,L,"908,296-520",Blume,s.n.,,Java,,Indonesia,"Type, p.136",Lectotype designated here (in this treatment).
+Haplopteris angustifolia,lectotype,L,L0544614,Blume,s.n.,,Java,,Indonesia,"Type, p.139",Type of the basionym Vittaria angustifolia Blume; lectotype designated here (in this treatment).
+Haplopteris angustifolia,isolectotype,L,L0544613,Blume,s.n.,,Java,,Indonesia,"Type, p.139",Type of the basionym Vittaria angustifolia Blume.
+Haplopteris angustifolia,isolectotype,L,L0544615,Blume,s.n.,,Java,,Indonesia,"Type, p.139",Type of the basionym Vittaria angustifolia Blume.
+Haplopteris angustissima,holotype,SING,,C. E. Carr,s.n.,1929-03,"Fraser's Hill, alt. 4000 ft",Pahang,Malaysia,"Type, p.141",Type of the basionym Vittaria angustissima Holttum.
+Haplopteris dareicarpa,holotype,K,,Barber,141,,"Borneo, Labuan",,Malaysia,"Type, p.142",Type of the basionym Monogramma dareicarpa Hook. Country not printed.
+Haplopteris dareicarpa,possible isotype,B,,Barber,141,,"Borneo, Labuan",,Malaysia,"Type, p.142","Type of the basionym Monogramma dareicarpa Hook. Printed ""probable isotypes"". Country not printed."
+Haplopteris dareicarpa,possible isotype,NY,,Barber,141,,"Borneo, Labuan",,Malaysia,"Type, p.142","Type of the basionym Monogramma dareicarpa Hook. Printed ""probable isotypes"". Country not printed."
+Haplopteris elongata,holotype,S,,Rottler,402,,"""India orientalis""",,,"Type, p.143",Type of the basionym Vittaria elongata Sw.
+Haplopteris ensiformis,holotype,SBT,sheet no. 1.1.8.53,Sonnerat & Thouin,s.n.,,,,Mauritius,"Type, p.144",Type of the basionym Vittaria ensiformis Sw.
+Haplopteris flexuosa,holotype,B,,Wallich,144,,Kamaon,,India,"Type, p.146",Type of the basionym Vittaria flexuosa Fée.
+Haplopteris flexuosa,isotype,K,,Wallich,144,,Kamaon,,India,"Type, p.146",Type of the basionym Vittaria flexuosa Fée.
+Haplopteris hirta,lectotype,BM,,Wallace,s.n.,,Borneo,,,"Type, p.147",Type of the basionym Vittaria hirta Fée; lectotype designated here (in this treatment).
+Haplopteris hirta,possible isolectotype,B,,Wallace,s.n.,,Borneo,,,"Type, p.147",Type of the basionym Vittaria hirta Fée.
+Haplopteris malayensis,lectotype,SING,SING0093496,Burkill & Holttum,SFN 8705,1922-09-18,"Fraser's ['Fraser'] Hill, c. 4000 ft",Pahang,Malaysia,"Type, p.148",Type of the basionym Vittaria malayensis Holttum; lectotype designated here (in this treatment).
+Haplopteris malayensis,isolectotype,K,,Burkill & Holttum,SFN 8705,1922-09-18,"Fraser's ['Fraser'] Hill, c. 4000 ft",Pahang,Malaysia,"Type, p.148",Type of the basionym Vittaria malayensis Holttum.
+Haplopteris malayensis,isolectotype,NY,,Burkill & Holttum,SFN 8705,1922-09-18,"Fraser's ['Fraser'] Hill, c. 4000 ft",Pahang,Malaysia,"Type, p.148",Type of the basionym Vittaria malayensis Holttum.
+Haplopteris malayensis,isolectotype,US,,Burkill & Holttum,SFN 8705,1922-09-18,"Fraser's ['Fraser'] Hill, c. 4000 ft",Pahang,Malaysia,"Type, p.148",Type of the basionym Vittaria malayensis Holttum.
+Haplopteris malayensis,figure specimen,,,FRI,87115,,,,,"Figure 3, p.149",Collector is a series code; no collector printed.
+Haplopteris scolopendrina,lectotype,P,P00483411,Bory de St-Vincent,s.n.,,,,Réunion,"Type, p.150",Type of the basionym Pteris scolopendrina Bory; lectotype designated here (in this treatment).
+Haplopteris sessilifrons,holotype,TI,,Ohba & Miyamoto,900536,1990-03-19,"Gunung Tahan, Sungai Luis, alt. 700 m",Pahang,Malaysia,"Type, p.152",Type of the basionym Vittaria sessilifrons Miyamoto & H.Ohba.
+Haplopteris sessilifrons,isotype,SING,,Ohba & Miyamoto,900536,1990-03-19,"Gunung Tahan, Sungai Luis, alt. 700 m",Pahang,Malaysia,"Type, p.152",Type of the basionym Vittaria sessilifrons Miyamoto & H.Ohba.
+Vaginularia trichoidea,lectotype,K,K00959974,Cuming,160,,Luzon,,Philippines,"Type, p.153",Lectotype designated here (in this treatment).
+Vaginularia trichoidea,isolectotype,B,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,BM,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,E,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,GH,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,K,,Cuming,160,,Luzon,,Philippines,"Type, p.153",K is cited for both the lectotype and an isolectotype.
+Vaginularia trichoidea,isolectotype,L,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,MICH,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,NY,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,OXF,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,P,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,isolectotype,US,,Cuming,160,,Luzon,,Philippines,"Type, p.153",
+Vaginularia trichoidea,figure specimen,,,Low & Chin,KLU 30386,,,,,"Figure 4, p.155",
