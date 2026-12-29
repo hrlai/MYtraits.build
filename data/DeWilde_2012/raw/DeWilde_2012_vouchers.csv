@@ -1,0 +1,87 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Alsomitra macrocarpa,holotype,L,L0001604,Blume,1353,,Java,,Indonesia,"Type, p.65",Basionym Zanonia macrocarpa Blume; the number is printed in quotation marks.
+Alsomitra macrocarpa,isotype,L,L0001603,Blume,1353,,Java,,Indonesia,"Type, p.65",Basionym Zanonia macrocarpa Blume; the number is printed in quotation marks.
+Alsomitra macrocarpa,isotype,L,L0001605,Blume,1353,,Java,,Indonesia,"Type, p.65",Basionym Zanonia macrocarpa Blume; the number is printed in quotation marks.
+Bayabusua clarkei,holotype,CAL,,King’s Coll.,7230,,,Perak,Peninsular Malaysia,"Type, p.71",Basionym Zanonia clarkei King. n.v.
+Bayabusua clarkei,isotype,K,,King’s Coll.,7230,,,Perak,Peninsular Malaysia,"Type, p.71",Basionym Zanonia clarkei King.
+Coccinia grandis,lectotype,LINN,1153/2,,,,India,,India,"Type, p.73",Basionym Bryonia grandis L.
+Gymnopetalum chinense,neotype,A,,Levine,1705,,S China,,China,"Type, p.76",Basionym Evonymus chinensis Lour.
+Gymnopetalum chinense,type,BM,,Loureiro,s.n.,,,,Vietnam,"Type, p.76",No status word printed. Type of the synonym Bryonia cochinchinensis Lour..
+Gymnopetalum chinense,type,K,,Ridley,8350,,Langkawi,,Peninsular Malaysia,"Type, p.76",No status word printed. Type of the synonym Trichosanthes laciniata Ridl.. n.v.
+Gymnopetalum scabrum,neotype,P,,Poilane,11322,,Annam,,Vietnam,"Type, p.79",Basionym Trichosanthes scabra Lour.
+Gymnopetalum scabrum,isoneotype,L,L058977,Poilane,11322,,Annam,,Vietnam,"Type, p.79",Basionym Trichosanthes scabra Lour.
+Gymnopetalum scabrum,type,K-W,,Wallich,6730,,Ponlong,,Myanmar,"Type, p.79",No status word printed; seen as IDC microfiche. Type of the synonym Gymnopetalum integrifolium (Roxb.) Kurz (Cucumis integrifolius Roxb.).
+Gynostemma pentaphyllum,holotype,UPS,,Thunberg,5858,,,,Japan,"Type, p.82",Basionym Vitis pentaphylla Thunb.; seen as IDC microfiche.
+Gynostemma pentaphyllum,holotype,L,L0588327,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588321,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588322,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588323,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588324,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588325,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,isotype,L,L0588326,Blume,1429,,"Java, Tjanjor & Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma pedatum Blume. The isotype barcodes are printed as the range L0588321--L0588326.
+Gynostemma pentaphyllum,holotype,L,L0588361,Blume,1493,,"Java, Mt. Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma simplicifolium Blume. This name is the basis of forma simplicifolium.
+Gynostemma pentaphyllum,isotype,L,L0588360,Blume,1493,,"Java, Mt. Krawang",,Indonesia,"Type, p.82",Type of the synonym Gynostemma simplicifolium Blume. This name is the basis of forma simplicifolium.
+Hodgsonia macrocarpa,holotype,L,L0589332,Blume,s.n.,,"Java, G. Salak",,Indonesia,"Type, p.86",Basionym Trichosanthes macrocarpa Blume.
+Hodgsonia macrocarpa,lectotype,K,,Ridley,s.n.,,,Pahang,Peninsular Malaysia,"Type, p.86",Type of the synonym Hodgsonia capniocarpa Ridl..
+Kedrostis monosperma,holotype,KEP,,Rahim Ismail,KEP 100114,,G. Benom Game Reserve,Pahang,Peninsular Malaysia,"Type, p.90",
+Kedrostis monosperma,isotype,K,,Rahim Ismail,KEP 100114,,G. Benom Game Reserve,Pahang,Peninsular Malaysia,"Type, p.90",
+Kedrostis monosperma,isotype,L,,Rahim Ismail,KEP 100114,,G. Benom Game Reserve,Pahang,Peninsular Malaysia,"Type, p.90",
+Kedrostis monosperma,isotype,SING,,Rahim Ismail,KEP 100114,,G. Benom Game Reserve,Pahang,Peninsular Malaysia,"Type, p.90",
+Luffa aegyptiaca,lectotype,LINN,1150.9,,,,,,,"Type, p.92","Type of the synonym Momordica cylindrica L. (Luffa cylindrica (L.) M.Roemer). The type of Luffa aegyptiaca is a cultivated plant, 'no specimen located'."
+Melothria pendula,lectotype,LINN,51.1,,,,"Canada, Virginia, Jamaica",,,"Type, p.94","Printed 'taken from Linnean Plant Names Database, with type image'."
+Momordica charantia,lectotype,BM,000647445,,,,,,India,"Type, p.98","Herb. Clifford 451, Momordica 2."
+Momordica charantia forma abbreviata,type,G,,,,,,,,"Type, p.98","Printed 'Type: not indicated, presumely in G'. Basionym Momordica charantia L. var. abbreviata Ser. n.v."
+Momordica clarkeana,lectotype,K,,King’s Coll.,8340,,,Perak,Peninsular Malaysia,"Type, p.99",
+Momordica cochinchinensis,holotype,BM,,Loureiro,s.n.,,Cochinchina,,Vietnam,"Type, p.101",Basionym Muricia cochinchinensis Lour.
+Momordica denticulata,lectotype,U,,Diepenhorst,s.n.,,"Sumatra, Priaman",,Indonesia,"Type, p.103",
+Momordica denticulata,isolectotype,BO,,Diepenhorst,s.n.,,"Sumatra, Priaman",,Indonesia,"Type, p.103",
+Momordica subangulata,lectotype,L,L0001618,Blume,769,,Java,,Indonesia,"Type, p.104",The number is printed in quotation marks.
+Momordica subangulata,isolectotype,L,L0001619,Blume,769,,Java,,Indonesia,"Type, p.104",The number is printed in quotation marks.
+Momordica subangulata,isolectotype,L,L0001620,Blume,769,,Java,,Indonesia,"Type, p.104",The number is printed in quotation marks.
+Mukia maderaspatana,lectotype,,,,,,,,India,"Type, p.107","The lectotype is an illustration: 'Cucumis maderaspatensis fructu minimo' in Plukenet, Phytographia (1692) t. 170, fig. 2. Basionym Cucumis maderaspatanus L."
+Mukia maderaspatana,holotype,LINN,1153/11,,,,"ex India, cult. in Hort. Bot. Upsaliensi",,India,"Type, p.107",Type of the synonym Mukia scabrella (L.) Arn. (Bryonia scabrella L.).
+Mukia maderaspatana,figure specimen,,,SAN,141920,,,,,"Figure caption, p.108","Fig. 18 A--F, H; series code."
+Mukia maderaspatana,figure specimen,,,SAN,141930,,,,,"Figure caption, p.108",Fig. 18 G; series code.
+Neoachmandra indica,neotype,BM,,Squires,14,,Hue,,Vietnam,"Type, p.110",Basionym Melothria indica Lour.; printed after the synonym Zehneria indica.
+Neoachmandra indica,isoneotype,K,,Squires,14,,Hue,,Vietnam,"Type, p.110",Basionym Melothria indica Lour.; printed after the synonym Zehneria indica.
+Neoachmandra indica,isoneotype,UC,,Squires,14,,Hue,,Vietnam,"Type, p.110",Basionym Melothria indica Lour.; printed after the synonym Zehneria indica.
+Neoachmandra indica,isoneotype,W,,Squires,14,,Hue,,Vietnam,"Type, p.110",Basionym Melothria indica Lour.; printed after the synonym Zehneria indica.
+Neoalsomitra clavigera,lectotype,K-W,,Wallich,3725A,,Sylhet,,Bangladesh,"Type, p.112",Basionym Zanonia clavigera Wall.; excluding the male inflorescence and seeds.
+Pilogyne bodinieri,holotype,E,,Bodinier,1957,,Kouy-Yang,,China,"Type, p.114",Basionym Melothria bodinieri H. Lév.; 1957 is the collecting number as printed.
+Pilogyne bodinieri,isotype,P,,Bodinier,1957,,Kouy-Yang,,China,"Type, p.114",Basionym Melothria bodinieri H. Lév.; 1957 is the collecting number as printed.
+Scopellaria marginata,holotype,L,,Blume,920,,Java,,Indonesia,"Type, p.117",Basionym Bryonia marginata Blume.
+Scopellaria marginata,lectotype,K,,Scortechini,495,,,Perak,Peninsular Malaysia,"Type, p.117",Type of the synonym Melothria affinis King.
+Scopellaria marginata,isolectotype,SING,,Scortechini,495,,,Perak,Peninsular Malaysia,"Type, p.117",Type of the synonym Melothria affinis King.
+Scopellaria marginata,holotype,K,,Maingay,1268,,,Melaka,Peninsular Malaysia,"Type, p.117",Type of the doubtful synonym ?Cerasiocarpum maingayi C.B.Clarke.
+Scopellaria marginata var. penangense,holotype,K-W,,Wallich,6704,,,Penang,Peninsular Malaysia,"Type, p.118",Basionym ?Cerasiocarpum penangense C.B.Clarke; printed 'Wall. Cat. 6704'.
+Siraitia siamensis,holotype,K,,Kerr,1171,,Doi Suthep,,Thailand,"Type, p.121",Basionym Thladiantha siamensis Craib.
+Siraitia siamensis,isotype,E,,Kerr,1171,,Doi Suthep,,Thailand,"Type, p.121",Basionym Thladiantha siamensis Craib.
+Solena heterophylla,holotype,BM,,Loureiro,s.n.,,Vietnam and China,,,"Type, p.124",Printed after the synonym Melothria heterophylla (Lour.) Cogn.
+Trichosanthes borneensis,holotype,L,,Korthals,54,,"Borneo, Kalimantan, Mt Sakoembang",,Indonesia,"Type, p.131",
+Trichosanthes borneensis,holotype,FI,FI 4427,Beccari,s.n.,,"Sumatra, Prov. Padang, Ajer Mantjoer",,Indonesia,"Type, p.131",Type of the synonym Trichosanthes sumatrana Cogn.. The catalogue number is the acquisition number.
+Trichosanthes elmeri,holotype,PNH,,Elmer,20298,,"Borneo, Sandakan",Sabah,Malaysia,"Type, p.132",n.v.
+Trichosanthes elmeri,isotype,BR,,Elmer,20298,,"Borneo, Sandakan",Sabah,Malaysia,"Type, p.132",
+Trichosanthes elmeri,isotype,L,,Elmer,20298,,"Borneo, Sandakan",Sabah,Malaysia,"Type, p.132",
+Trichosanthes elmeri,isotype,NSW,,Elmer,20298,,"Borneo, Sandakan",Sabah,Malaysia,"Type, p.132",
+Trichosanthes elmeri,isotype,U,,Elmer,20298,,"Borneo, Sandakan",Sabah,Malaysia,"Type, p.132",
+Trichosanthes emarginata,holotype,L,,De Wilde & Duyfjes,14862,,"Sumatra, Aceh, Ketambe",,Indonesia,"Type, p.134",
+Trichosanthes emarginata,isotype,BO,,De Wilde & Duyfjes,14862,,"Sumatra, Aceh, Ketambe",,Indonesia,"Type, p.134",
+Trichosanthes emarginata,isotype,K,,De Wilde & Duyfjes,14862,,"Sumatra, Aceh, Ketambe",,Indonesia,"Type, p.134",
+Trichosanthes emarginata,figure specimen,,,De Wilde & Duyfjes,14862,,,,,"Figure caption, p.135","Fig. 27 A, B; the type collection."
+Trichosanthes pilosa,neotype,P,,Bon,4019,,,,Vietnam,"Type, p.136",
+Trichosanthes pilosa,holotype,L,L0130442,Blume,s.n.,,"Java, G. Salak",,Indonesia,"Type, p.136",Type of the synonym Trichosanthes ovigera Blume.
+Trichosanthes pilosa,isotype,L,L0130439,Blume,s.n.,,"Java, G. Salak",,Indonesia,"Type, p.136",Type of the synonym Trichosanthes ovigera Blume.
+Trichosanthes quinquangulata,holotype,GH-A,,Wilkes,s.n.,,"Mangsi Island, Sulu Sea",,,"Type, p.137",
+Trichosanthes tricuspidata,neotype,P,,J. Clemens & M.S. Clemens,3267,,"Quang Nam, Da Nang",,Vietnam,"Type, p.140",
+Trichosanthes tricuspidata,isoneotype,BM,,J. Clemens & M.S. Clemens,3267,,"Quang Nam, Da Nang",,Vietnam,"Type, p.140",
+Trichosanthes tricuspidata subsp. javanica,holotype,L,,de Wilde & Duyfjes,21777,,Java,,Indonesia,"Type, p.140",
+Trichosanthes tricuspidata subsp. javanica,isotype,BO,,de Wilde & Duyfjes,21777,,Java,,Indonesia,"Type, p.140",
+Trichosanthes tricuspidata subsp. javanica,isotype,K,,de Wilde & Duyfjes,21777,,Java,,Indonesia,"Type, p.140",
+Trichosanthes tricuspidata subsp. javanica,isotype,L,,de Wilde & Duyfjes,21777,,Java,,Indonesia,"Type, p.140",
+Trichosanthes wawrae,holotype,W,,Wawra,241,,,,Singapore,"Type, p.142",
+Trichosanthes wawrae,holotype,UKMB,,Lim,L8602,,Tekam FR,Pahang,Peninsular Malaysia,"Type, p.142",Type of the synonym Trichosanthes azurea C.K.Lim & Theseira.
+Trichosanthes wawrae,isotype,SING,,Lim,L8602,,Tekam FR,Pahang,Peninsular Malaysia,"Type, p.142",Type of the synonym Trichosanthes azurea C.K.Lim & Theseira. n.v.
+Trichosanthes wawrae,holotype,KEP,,Lim,L10061/FRI 56671,,Tekam FR,Pahang,Peninsular Malaysia,"Type, p.142",Type of the synonym Trichosanthes azurea var. merahputih C.K.Lim & Theseira.
+Trichosanthes wawrae,isotype,UKMB,,Lim,L10061/FRI 56671,,Tekam FR,Pahang,Peninsular Malaysia,"Type, p.142",Type of the synonym Trichosanthes azurea var. merahputih C.K.Lim & Theseira.
+Zanonia indica,lectotype,,,,,,,,India,"Type, p.144","The lectotype is an illustration: 'Penar-valli mas' in Rheede, Hort. Malab. (1688) 8: 93 ('39'), t. 49."
+Zanonia indica,holotype,K,,Curtis,3464,,Batu Feringhi,Penang,Peninsular Malaysia,"Type, p.144",Type of the synonym Tinospora curtisii Ridl..
