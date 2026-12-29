@@ -1,0 +1,39 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Aspleniaceae,family,accepted,11,
+Asplenium,genus,accepted,11,'Description as for the family' (p. 172); values from the family.
+Asplenium affine,species,accepted,38,
+Asplenium batuense,species,accepted,23,
+Asplenium borneense,species,accepted,28,
+Asplenium longissimum,species,accepted,24,
+Asplenium macrophyllum,species,accepted,47,
+Asplenium merapohense,species,accepted,19,
+Asplenium nidus,species,accepted,25,Two varieties in the region; the description is scored at species rank.
+Asplenium nidus var. musifolium,variety,accepted,23,"Own frond width and apex; other values inherited from the species, except the base."
+Asplenium nidus var. nidus,variety,accepted,24,"No description of its own; inherits from the species, except frond width, apex and base."
+Asplenium nitidum,species,accepted,38,
+Asplenium normale,species,accepted,35,
+Asplenium obscurum,species,accepted,26,
+Asplenium oxyphyllum,species,accepted,31,
+Asplenium pellucidum,species,accepted,38,
+Asplenium perakense,species,accepted,33,
+Asplenium phyllitidis,species,accepted,23,"One subspecies in the region, but the species has its own description, scored at species rank."
+Asplenium phyllitidis subsp. malesicum,subspecies,accepted,26,Own description covers rhizome scales and sori only; other values inherited from the species.
+Asplenium robustum,species,accepted,31,
+Asplenium salignum,species,accepted,46,
+Asplenium scalare,species,accepted,23,
+Asplenium scolopendrioides,species,accepted,17,
+Asplenium scortechinii,species,accepted,29,
+Asplenium tenerum,species,accepted,39,
+Asplenium thunbergii,species,accepted,37,
+Asplenium truncatum,species,accepted,32,
+Asplenium unilaterale,species,accepted,37,
+Asplenium vittaeforme,species,accepted,20,
+Asplenium tenerum forma retusum,forma,key annotation,0,Described only in a 'key' in the Notes (p. 202); not scored.
+Asplenium tenerum forma tenerum,forma,key annotation,0,Described only in a 'key' in the Notes (p. 202); not scored.
+Asplenium aethiopicum,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium crinicaule,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium excisum,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium finlaysonianum,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium prolongatum,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium pseudolaserpitiifolium,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.
+Asplenium tenuifolium,species,excluded,0,Not in Peninsular Malaysia according to the author; not scored.

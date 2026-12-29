@@ -466,27 +466,46 @@ row (step 6), and the undecided cases ("Open questions for the user").
   cut almost to the costule are segments, shallower lobes stay unmapped; reduced
   basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
   apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
-  NorEzzawanis_2010 also applies questions 2 and 3.
-  Confirmed on two or three of the wave 6 families (Davalliaceae,
-  Nooteboom_2013; Grammitidaceae, Parris_2010; Polypodiaceae,
-  Hovenkamp_2013): fronds in two rows -> `leaf_arrangement = distichous`;
-  "creeping, long" or "long-creeping" rhizomes ->
-  `rhizome_form = long_creeping`; "strongly dimorphic" fronds ->
+  NorEzzawanis_2010 also applies questions 2 and 3. Confirmed on two or three of
+  the wave 6 families (Davalliaceae, Nooteboom_2013; Grammitidaceae,
+  Parris_2010; Polypodiaceae, Hovenkamp_2013): fronds in two rows ->
+  `leaf_arrangement = distichous`; "creeping, long" or "long-creeping" rhizomes
+  -> `rhizome_form = long_creeping`; "strongly dimorphic" fronds ->
   `leaf_heterophylly = anisophyllous`, "monomorphic" -> `isophyllous`
   ("slightly", "weakly" or "not or slightly" dimorphic unmapped); a stipe
   "winged to base" or a lamina "decurrent to a long wing" ->
-  `petiole_shape = decurrent`. Keep the two kinds of frond of one species
-  apart in `entity_measured`: sterile and fertile, nest and foliage, simple
-  and dissected (*Microsorum insigne*, Hovenkamp_2013 p. 147). Take
+  `petiole_shape = decurrent`. Keep the two kinds of frond of one species apart
+  in `entity_measured`: sterile and fertile, nest and foliage, simple and
+  dissected (*Microsorum insigne*, Hovenkamp_2013 p. 147). Take
   `plant_growth_substrate`, and the height above ground of an epiphyte
-  (`plant_height_epiphyte`), from the Ecology paragraph, one row per
-  commonness word.
-  Provisional (Nooteboom_2013 questions 3 and 5; Hovenkamp_2013 question 9):
-  "quadripinnate" and "pectinate" have no level (score the other printed
-  levels). A "climbing" rhizome -> `stem_growth_habit = climbing`, and the
-  growth form stays `fern`. A length smaller than the width of a narrow organ
-  ("narrowly ovate 6--9 x 6--25 mm") is a unit slip: score the width, keep the
-  length unmapped and ask.
+  (`plant_height_epiphyte`), from the Ecology paragraph, one row per commonness
+  word. "Quadripinnate" has no level: score the other printed levels (confirmed
+  by Lindsay_2020). Provisional (Nooteboom_2013 questions 3 and 5;
+  Hovenkamp_2013 question 9): "pectinate" has no level either. A "climbing"
+  rhizome -> `stem_growth_habit = climbing`, and the growth form stays `fern`. A
+  length smaller than the width of a narrow organ ("narrowly ovate 6--9 x 6--25
+  mm") is a unit slip: score the width, keep the length unmapped and ask.
+  Provisional (Adiantaceae, Lindsay_2020 questions 1--6): a bulbil at the frond
+  tip -> `vegetative_reproduction_ability = vegetative` and
+  `clonal_spread_mechanism = aboveground_clonal`, with the commonness word; a
+  "dense tuft of fronds" -> `leaf_arrangement = fasciculate` ("closely spaced"
+  or a spacing in mm unmapped); "flabellate" leaflets ->
+  `leaf_shape = obtriangular`; "recurved" margins ->
+  `leaf_margin_posture = revolute`, unless the text sets the two apart
+  ("recurved ... but never revolute", p. 139); margins of a one-sided leaflet
+  described side by side ("lower and inner margin entire, upper margin lobed")
+  -> every printed level, on `entity_measured = leaflets`. A leaflet base given
+  only as an angle ("90° or less") -> `acute`, more than 90° -> `obtuse`.
+  Provisional (Aspleniaceae, Beentje_2020 questions 3--7): "3-pinnatisect" ->
+  `bipinnate` and "4-pinnatisect" -> `tripinnate`; fronds "tufted in groups of
+  8--20" -> `leaf_count`, as "7--12 per plant"; "proliferous" fronds (plantlets
+  or buds near the apex) -> `vegetative_reproduction_ability = vegetative` and
+  `clonal_spread_mechanism = viviparous` (a "bulbil" -> `aboveground_clonal`),
+  "not proliferous" unmapped; a pinna base or margin described side by side
+  ("basiscopic base cuneate, acroscopic base truncate") -> one row per side,
+  with `entity_measured = pinnae basiscopic side` or `pinnae acroscopic side`;
+  "marginal vein" -> `leaf_intramarginal_vein`. "Dimidiate" pinnae have no
+  level.
 - **Rheophytes** (stream-side plants). The word alone is no level: score the
   substrate the text prints ("lithophytic rheophyte on rock faces ... by
   streams" -> `lithophyte`, *Oreogrammitis universa*, Parris_2010). Add

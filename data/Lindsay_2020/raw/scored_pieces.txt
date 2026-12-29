@@ -1,0 +1,507 @@
+# Hand-scored pieces of the Adiantaceae treatment, read by build_trait_data.R.
+# "## Taxon" starts a taxon. Each line is "<start of a piece> | <scores>", in text
+# order. A piece is the text between two commas or semicolons of a description
+# sentence; "&2" takes the two pieces after it as well. "[Ecology] <words>" is
+# instead any wording of that section.
+# Score: code=source_terms>levels@entity~commonness#note (">levels" is left out
+# when the terms are the levels), or code{text}@entity for a number that is not
+# read from the piece itself. Codes, notes and the short forms PIN, BIP, TRI,
+# TUFT and BULBIL are listed in the script.
+## Adiantaceae
+Terrestrial&1 | sub=terrestrial epiphytic lithophytic>terrestrial epiphyte lithophyte ; gf=ferns>fern
+Rhizomes erect | hab=erect@rhizome
+short-creeping or long-creeping | cr=short long
+sessile or stipitate | pet=sessile stipitate>petiole_absent petiole_present
+monomorphic | het=monomorphic>isophyllous
+laminae simple to tripinnate | cmp=simple tripinnate>simple compound ; div=tripinnate#more
+simple laminae linear to spathulate | sh=linear spathulate@simple lamina
+pinnate laminae usually with flabellate | sh=flabellate>obtriangular@leaflets~usually#fan
+## Adiantum
+Terrestrial or lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte
+Rhizomes erect | hab=erect@rhizome
+short-creeping or long-creeping | cr=short long
+Fronds stipitate | pet=stipitate>petiole_present
+laminae simply pinnate to bipinnate | div=simply_pinnate bipinnate>pinnately_compound bipinnate#more ; cmp=pinnate>compound
+variable in shape but often oblong or flabellate | sh=oblong flabellate>oblong obtriangular@leaflets~often#fan
+margins entire to deeply lobed | lob=entire deeply_lobed>unlobed lobed_deep@leaflets
+## Adiantum alleniae
+Lithophytic | sub=lithophytic>lithophyte
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to c. 36 cm long | LL@frond
+stipes 11–19 cm long | PL@stipe
+c. 1 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae linear-oblong in outline | sh=linear-oblong>linear oblong@lamina
+glaucous beneath | gla=glaucous@lamina
+12–24 × 2.8–3.3 cm | LLW@lamina
+simply pinnate | PIN
+10–24 leaflets on each side | FN@leaflets
+most leaflets deltoid-rhomboid | sh=deltoid-rhomboid>deltate rhomboidal@leaflets~most#delt
+cuneate at base and broadly rounded at the apex | ba=cuneate@leaflets~most ; ap=broadly_rounded>rounded@leaflets~most
+the basal pair of leaflets flabellate | sh=flabellate>obtriangular@basal leaflets#fan
+and the apical pinna deltoid-obovate | sh=deltoid-obovate>deltate obovate@apical leaflet
+lower and inner margin of each leaflet entire | ma=entire@leaflets#sides
+upper margin 4–6 lobed | lob=lobed@leaflets#sides
+15–17 × 9–10 mm | FLW@leaflets
+below densely hairy | hr=densely_hairy>hairy@leaflets
+## Adiantum capillus-veneris
+Lithophytic | sub=lithophytic>lithophyte
+Rhizomes short-creeping | cr=short
+Fronds to 19(–45) cm long | LL@frond
+stipes 0.7–9(–20) cm long | PL@stipe
+0.3–0.5 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae more-or-less ovate in outline | sh=ovate@lamina#more_shape
+4–10(–25) × 1.5–8(–16) cm | LLW@lamina
+bipinnate at base | BIP
+up to 3(–5) pinnate pinnae | FC@pinnate pinnae
+flabellate | sh=flabellate>obtriangular@leaflets#fan
+base mostly acute | ba=acute@leaflets~mostly#angle
+occasionally with some leaflets obtuse | ba=obtuse@leaflets~occasionally#angle
+joined by rounded (in outline) apex | ap=rounded@leaflets
+apex usually deeply lobed | lob=deeply_lobed>lobed_deep@leaflets~usually
+5–17 × 3–20 mm | FLW@leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum caudatum
+Terrestrial or lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 45 cm long | LL@frond
+stipes 2.5–20 cm long | PL@stipe
+0.6–1 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae linear-oblong in outline | sh=linear-oblong>linear oblong@lamina
+10–30 × 1.8–3.1 cm | LLW@lamina#prolonged
+simply pinnate | PIN
+19–45 leaflets on each side | FN@leaflets
+often apex prolonged and with a bulbil | BULBIL~often
+most leaflets deltoid-rhomboid | sh=deltoid-rhomboid>deltate rhomboidal@leaflets~most#delt
+cuneate at base and broadly rounded at the apex | ba=cuneate@leaflets~most ; ap=broadly_rounded>rounded@leaflets~most
+the basal pair of leaflets flabellate | sh=flabellate>obtriangular@basal leaflets#fan
+lower and inner margin of each pinna entire | ma=entire@leaflets#sides
+upper margin shallowly to deeply lobed | lob=shallowly_to_deeply_lobed>lobed_shallow lobed_deep@leaflets#sides
+toothed | ma=toothed@leaflets#sides
+8–16 × 3–7 mm | FLW@leaflets
+below densely hairy | hr=densely_hairy>hairy@leaflets
+## Adiantum flabellulatum
+Terrestrial | sub=terrestrial
+Rhizomes short-creeping | cr=short
+Fronds to 41 cm long | LL@frond
+stipes 3–36 cm long | PL@stipe
+0.6–1.6 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+5–15 × 3–19 cm | LLW@lamina
+tripinnate at base | TRI
+up to 3 pinnate pinnae on each side | FN@pinnate pinnae
+flabellate to rhomboid | sh=flabellate rhomboid>obtriangular rhomboidal@leaflets#fan
+both entire | ma=entire@leaflets#sides
+the outer and upper margins dentate | ma=dentate>toothed_dentate@leaflets#sides
+6–16 × 6–13 mm | FLW@leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum latifolium
+Terrestrial | sub=terrestrial
+Rhizomes long-creeping | cr=long
+Fronds to 55(–93) cm long | LL@frond
+stipes 13–33(–53) cm long | PL@stipe
+0.9–1.5 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae more-or-less triangular in outline | sh=triangular@lamina#more_shape
+14–22(–40) × 10–24(–30) cm | LLW@lamina
+bipinnate at base | BIP
+1–2(–4) pinnate pinnae on each side | FN@pinnate pinnae
+each pinnate branch of frond with up to 11 | FC{up to 11}@leaflets per pinnate branch
+more-or-less oblong to narrowly triangular | sh=oblong narrowly_triangular@leaflets#more_shape
+usually somewhat falcate | sh=somewhat_falcate>falcate@leaflets~usually
+base and apex acute | ba=acute@leaflets ; ap=acute@leaflets
+entire on lower and inner margins | ma=entire@leaflets#sides
+dentate on upper and outer margins | ma=dentate>toothed_dentate@leaflets#sides
+13–41(–60) × (5–)7–16 mm | FLW@leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum malesianum
+Lithophytic | sub=lithophytic>lithophyte~usually
+rarely terrestrial | sub=terrestrial~rarely
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 42 cm long | LL@frond
+stipes 3–16 cm long | PL@stipe
+0.7–1.1 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae linear-oblong in outline | sh=linear-oblong>linear oblong@lamina
+7–35 × 1.8–4 cm | LLW@lamina#prolonged
+simply pinnate | PIN
+12–30 pinnae on each side | FN@leaflets
+often apex prolonged and with a bulbil | BULBIL~often
+most leaflets deltoid-rhomboid | sh=deltoid-rhomboid>deltate rhomboidal@leaflets~most#delt
+cuneate at base and broadly rounded at the apex | ba=cuneate@leaflets~most ; ap=broadly_rounded>rounded@leaflets~most
+the basal pair of leaflets flabellate | sh=flabellate>obtriangular@basal leaflets#fan
+lower and inner margin of each pinna entire | ma=entire@leaflets#sides
+upper margin shallowly to deeply lobed | lob=shallowly_to_deeply_lobed>lobed_shallow lobed_deep@leaflets#sides
+toothed | ma=toothed@leaflets#sides
+8–22 × 3–12 mm | FLW@leaflets
+below densely hairy | hr=densely_hairy>hairy@leaflets
+## Adiantum philippense
+Terrestrial or lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 42 cm long | LL{to 42 cm}@frond
+stipes 1–24 cm long | PL@stipe
+0.8–1 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae oblong to narrowly ovate in outline | sh=oblong narrowly_ovate@lamina
+simply pinnate | PIN
+3–21(–30) × 1–7(–10) cm | LLW@lamina
+4–13 leaflets on each side | FN@leaflets
+sometimes apex prolonged and with a bulbil | BULBIL~sometimes
+sub-oblong to crescent-shaped | sh=sub-oblong crescent-shaped>oblong falcate@leaflets
+subentire or lobed to less than half | ma=subentire>entire@leaflets ; lob=lobed_to_less_than_half>lobed_shallow@leaflets
+7–33 × 3–15 mm | FLW@largest leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum siamense
+Lithophytic | sub=lithophytic>lithophyte
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 33 cm long | LL@frond
+stipes 0.7–6.5 cm long | PL@stipe
+0.4–0.6 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae narrowly oblong to narrowly triangular in outline | sh=narrowly_oblong narrowly_triangular@lamina
+simply pinnate | PIN
+7–30 × 1.7–3.5 cm | LLW@lamina
+9–33 leaflets on each side | FN@leaflets
+sometimes apex prolonged and with a bulbil | BULBIL~sometimes
+flabellate to oblong | sh=flabellate oblong>obtriangular oblong@leaflets#fan
+lower and inner margins meeting at the stalk at 90° | ba=90_degrees_or_less>acute@leaflets#angle
+lobed up to half width of leaflet | lob=lobed_up_to_half>lobed_shallow@leaflets
+7–17 × 5–11 mm | FLW@largest leaflets
+glaucous beneath | gla=glaucous@leaflets
+sparsely hairy with brown or white | hr=sparsely_hairy>hairy@leaflets
+## Adiantum soboliferum
+Terrestrial or lithophytic | sub=terrestrial lithophytic>terrestrial lithophyte
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 41 cm long | LL@frond
+stipes 9–18.5 cm long | PL@stipe
+0.8–1.2 mm diameter | PW@stipe
+with a wing on either side | psh=winged>decurrent@stipe
+laminae more-or-less oblong to narrowly triangular in outline | sh=oblong narrowly_triangular@lamina#more_shape
+simply pinnate | PIN
+16–23(–28) × 4–6(–6.4) cm | LLW@lamina
+8–16 leaflets on each side | FN@leaflets
+sometimes apex prolonged and with a bulbil | BULBIL~sometimes
+more-or-less oblong | sh=oblong@leaflets#more_shape
+usually more than 90° at base | ba=more_than_90_degrees>obtuse@leaflets~usually#angle
+upper margin shallowly to more deeply 4–10-lobed | lob=shallowly_to_more_deeply_lobed>lobed_shallow lobed_deep@leaflets#sides
+22–39 × 12–23 mm | FLW@largest leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum stenochlamys
+Terrestrial and in rock crevices | sub=terrestrial in_rock_crevices>terrestrial lithophyte
+Rhizomes short-creeping to erect | cr=short ; hab=erect@rhizome
+bearing a dense tuft | TUFT
+to 50 cm long | LL@frond
+stipes 5–20 cm long | PL@stipe
+0.7–1.1 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae more-or-less ovate in outline | sh=ovate@lamina#more_shape
+tripinnate at base | div=tripinnate~usually ; cmp=tripinnate>compound
+sometimes bipinnate | div=bipinnate~sometimes
+5.5–30 × 6–25 cm | LLW@lamina
+1–4 pinnate pinnae on each side | FN@pinnate pinnae
+each pinnate branch of frond with up to 8 | FC{up to 8}@leaflets per pinnate branch
+flabellate to suborbicular | sh=flabellate suborbicular>obtriangular orbicular@leaflets#fan
+margins meeting at stalk to form truncate&1 | ba=truncate rounded obtuse@leaflets~usually
+rarely with some acute leaflets | ba=acute@leaflets~rarely
+apex rounded | ap=rounded@leaflets
+irregularly crenate in sterile leaflets | ma=irregularly_crenate>toothed_crenate@sterile leaflets
+5–17 × 5.5–23 mm | FLW@leaflets
+glabrous | hr=glabrous@leaflets
+sometimes slightly glaucous below | gla=slightly_glaucous>subglaucous@leaflets~sometimes
+## Adiantum tenerum
+Lithophytic or on rocky banks | sub=lithophytic on_rocky_banks>lithophyte lithophyte
+Rhizomes short-creeping | cr=short
+Fronds to 62(–110) cm long | LL@frond
+stipes 11–29(–40) cm long | PL@stipe
+0.7–1.7 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae ovate or triangular in outline | sh=ovate triangular@lamina
+3- to 5-pinnate at base | div=3-pinnate>tripinnate~usually#more ; cmp=pinnate>compound
+rarely also with small bipinnate fronds | div=bipinnate~rarely
+15–30 × 12–26 cm | LLW@lamina
+2–5 pinnate pinnae on each side | FN@pinnate pinnae
+flabellate | sh=flabellate>obtriangular@leaflets#fan
+forming acute angle at stalk | ba=acute@leaflets#angle
+sterile leaflets deeply lobed and with apices of lobes dentate | lob=deeply_lobed>lobed_deep@sterile leaflets ; ma=dentate>toothed_dentate@sterile leaflets
+10–25 × 6–22 mm | FLW@leaflets
+sterile leaflets to 31 × 28 mm | FLW@sterile leaflets
+glabrous | hr=glabrous@leaflets
+[Ecology] It grows on limestone derived soil | sub=on_soil>terrestrial
+[Ecology] it is restricted to limestone hills | calc=restricted_to_limestone>calcicole#calc
+## Adiantum trapeziforme
+Terrestrial | sub=terrestrial
+Rhizomes short-creeping | cr=short
+stout | rf=stout
+Fronds to 84(–95) cm long | LL@frond
+stipes (30–)44–58 cm long | PL@stipe
+2.5–4.5 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae more-or-less triangular in outline | sh=triangular@lamina#more_shape
+tripinnate at base | TRI
+23–38 × 30–46 cm | LLW@lamina
+2–3 pinnate pinnae on each side | FN@pinnate pinnae
+each pinnate branch of frond with 2–6 | FC{2–6}@leaflets per pinnate branch
+meeting in a short acuminate apex | ap=acuminate@leaflets
+terminal leaflets diamond-shaped | sh=diamond-shaped>rhomboidal@terminal leaflets
+(19–)36–58 × (9–)21–33 mm | FLW@leaflets
+glabrous | hr=glabrous@leaflets
+## Adiantum zollingeri
+Lithophytic or terrestrial | sub=lithophytic terrestrial>lithophyte terrestrial
+erect | hab=erect@rhizome
+bearing a dense tuft | TUFT
+Fronds to 46 cm long | LL@frond
+stipes 7–10 cm long | PL@stipe
+1–1.2 mm diameter | PW@stipe
+not winged | psh=not_winged>not_decurrent@stipe
+laminae linear-oblong in outline | sh=linear-oblong>linear oblong@lamina
+24–27 × 2.7–3.1 cm | LLW@lamina#prolonged
+simply pinnate | PIN
+23–34 leaflets on each side | FN@leaflets
+often apex prolonged and with a bulbil | BULBIL~often
+most leaflets deltoid-rhomboid | sh=deltoid-rhomboid>deltate rhomboidal@leaflets~most#delt
+cuneate at base and broadly rounded at the apex | ba=cuneate@leaflets~most ; ap=broadly_rounded>rounded@leaflets~most
+the basal pair of leaflets flabellate | sh=flabellate>obtriangular@basal leaflets#fan
+lower and inner margin of each pinna entire | ma=entire@leaflets#sides
+upper margin shallowly to deeply lobed | lob=shallowly_to_deeply_lobed>lobed_shallow lobed_deep@leaflets#sides
+toothed | ma=toothed@leaflets#sides
+14–25 × 4–10 mm | FLW@leaflets
+glabrous above and beneath or with a few acicular hairs | hr=glabrous few_hairs>glabrous hairy@leaflets
+[Ecology] Restricted to limestone karsts | calc=restricted_to_limestone>calcicole#calc
+## Antrophyum
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+fronds arching or pendulous | pend=pendulous@frond#arch
+Rhizome short-creeping | cr=short
+Fronds simple | cmp=simple
+mostly elliptic to spathulate or obovate | sh=elliptic spathulate obovate>elliptical spathulate obovate@lamina~mostly
+sessile or stipitate | pet=sessile stipitate>petiole_absent petiole_present
+## Antrophyum callifolium
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+Rhizome short-creeping | cr=short
+Fronds pendulous or arching | pend=pendulous@frond#arch
+sessile or appearing stipitate | pet=sessile>petiole_absent~usually#base ; psh=decurrent@stipe#base
+or more rarely actually stipitate | pet=stipitate>petiole_present~more rarely ; PL{to 12 cm}@stipe
+fronds to 60 cm long | LL@frond
+laminae coriaceous | con=coriaceous
+slightly to very fleshy | con=slightly_to_very_fleshy>fleshy
+narrowly elliptic&2 | sh=narrowly_elliptic elliptic spathulate obovate>narrowly_elliptical elliptical spathulate obovate@lamina
+5.8–48 × 1.1–8.2 cm | LLW@lamina
+apex acute to acuminate | ap=acute acuminate@lamina
+flat or slightly to strongly recurved | mp=flat recurved>flat revolute@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina
+## Antrophyum latifolium
+Lithophytic | sub=lithophytic>lithophyte
+Rhizome short-creeping | cr=short
+Fronds pendulous | pend=pendulous@frond
+distinctly stipitate | pet=stipitate>petiole_present
+to 37 cm long | LL@frond
+stipes (3.5–)9–16(–19) cm long | PL@stipe
+1.5–2 mm diameter | PW@stipe
+laminae coriaceous | con=coriaceous
+fleshy | con=fleshy
+broadly elliptic to broadly obovate | sh=broadly_elliptic broadly_obovate>widely_elliptical widely_obovate@lamina
+9.5–21 × 5–14 cm | LLW@lamina
+base narrowly cuneate and decurrent | ba=narrowly_cuneate>cuneate@lamina ; psh=decurrent@stipe
+apex acuminate | ap=acuminate@lamina
+flat or slightly recurved | mp=flat recurved>flat revolute@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina
+[Ecology] on earth banks | sub=on_earth_banks>terrestrial
+## Antrophyum parvulum
+Lithophytic | sub=lithophytic>lithophyte~usually
+occasionally epiphytic | sub=epiphytic>epiphyte~occasionally
+Rhizome short-creeping | cr=short
+Fronds pendulous | pend=pendulous@frond
+subsessile to shortly stipitate | pet=subsessile stipitate>petiole_absent petiole_present
+to 21 cm long | LL@frond
+stipes to 7 cm long | PL@stipe
+laminae coriaceous | con=coriaceous
+very fleshy | con=very_fleshy>fleshy
+elliptic&1 | sh=elliptic obovate spathulate>elliptical obovate spathulate@lamina
+1–14 × 0.4–2.6 cm | LLW@lamina
+base narrowed into more-or-less sessile base | psh=decurrent@stipe
+apex rounded to shortly acuminate | ap=rounded shortly_acuminate>rounded acuminate@lamina
+flat or slightly recurved | mp=flat recurved>flat revolute@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina#scales
+## Antrophyum semicostatum
+Epiphytic | sub=epiphytic>epiphyte
+Rhizome short-creeping | cr=short
+Fronds pendulous | pend=pendulous@frond
+sessile | pet=sessile>petiole_absent#base
+but the longer ones appearing stipitate | psh=decurrent@stipe#base
+to 47 cm long | LL@frond
+laminae coriaceous | con=coriaceous
+more-or-less fleshy | con=fleshy
+obovate | sh=obovate@lamina~usually
+rarely elliptic | sh=elliptic>elliptical@lamina~rarely
+8.7–46 × 1.4–9 cm | LLW@lamina#stipe_part
+apex acuminate | ap=acuminate@lamina
+slightly to strongly recurved | mp=recurved>revolute@lamina#recurved
+glabrous | hr=glabrous@lamina
+## Haplopteris
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+a few species sometimes terrestrial | sub=terrestrial~sometimes#fewsp
+Rhizome short-creeping | cr=short~usually
+sometimes long-creeping and mat-forming | cr=long~sometimes#dareicarpa ; hab=mat-forming~sometimes#dareicarpa
+Fronds simple | cmp=simple
+linear to linear-lanceolate | sh=linear linear-lanceolate>linear lanceolate@lamina
+rarely falcate | sh=falcate@lamina~rarely
+## Haplopteris angustifolia
+Epiphytic | sub=epiphytic>epiphyte~usually
+occasionally lithophytic | sub=lithophytic>lithophyte~occasionally
+Rhizome short-creeping | cr=short
+Fronds sessile | pet=sessile>petiole_absent
+laminae coriaceous | con=coriaceous
+stiff | con=stiff>rigid
+linear | sh=linear@lamina
+4.1–26.5(–30.0) cm long | LL@lamina
+(1–)1.4–1.9 mm wide | LW{(1–)1.4–1.9 mm}@lamina#java
+apex acute | ap=acute@lamina
+glabrous above and beneath | hr=glabrous@lamina
+## Haplopteris angustissima
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+Rhizome short-creeping | cr=short
+Fronds simple | cmp=simple
+sessile | pet=sessile>petiole_absent
+laminae coriaceous | con=coriaceous
+more-or-less linear | sh=linear@lamina#more_shape
+2–13.2 cm long | LL@lamina
+0.5–0.8(–1.1) mm wide | LW@lamina
+apex acute | ap=acute@lamina~usually
+flat above and beneath | lp=flat@lamina
+margin with sorus flat or slightly recurved | mp=flat recurved>flat revolute@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina#scales
+## Haplopteris dareicarpa
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+Rhizome very slender | rf=very_slender>slender
+long-creeping | cr=long
+much branched and mat-forming | rf=much_branched>branched ; hab=mat-forming
+Fronds sessile or indistinctly stipitate | pet=sessile indistinctly_stipitate>petiole_absent petiole_present
+laminae of sterile fronds narrowly lanceolate | sh=narrowly_lanceolate narrowly_oblanceolate@sterile lamina ; het=sterile_and_fertile_fronds_differ_in_shape>anisophyllous#dimorph
+slightly falcate | sh=slightly_falcate>falcate@sterile lamina~usually
+apex acute | ap=acute@sterile lamina
+laminae of fertile fronds narrowly spathulate | sh=narrowly_spathulate>spathulate@fertile lamina
+strongly falcate | sh=strongly_falcate>falcate@fertile lamina
+0.9–2.6 cm long | LL@fertile lamina
+1–1.4 mm wide not far from the acute apex | LW{1–1.4 mm}@fertile lamina ; ap=acute@fertile lamina
+laminae of both sterile and fertile fronds more-or-less flat | lp=flat@lamina ; mp=flat@lamina
+glabrous above and beneath | hr=glabrous@lamina
+## Haplopteris elongata
+Epiphytic | sub=epiphytic>epiphyte~usually
+occasionally lithophytic | sub=lithophytic>lithophyte~occasionally
+arching and pendulous | hab=pendulous#plant_pend
+Rhizome short-creeping | cr=short
+Fronds stipitate | pet=stipitate>petiole_present
+(0.5–)2–10(–17) cm long | PL@stipe
+laminae coriaceous | con=coriaceous
+linear-lanceolate | sh=linear-lanceolate>linear lanceolate@lamina
+(14–)20–60(–108) cm long | LL@lamina
+(3.3–)9–19(–24) mm wide | LW@lamina
+and distally to an acute apex | ap=acute@lamina
+margins slightly recurved | mp=recurved>revolute@lamina#recurved
+both surfaces of the laminae glabrous or with sparse | hr=glabrous sparse_hairs>glabrous hairy@lamina#minute
+consisting of two intramarginal veins | inm=intramarginal_veins>intramarginal_vein_present@lamina
+[Ecology] on mossy boulders and steep banks | sub=on_steep_banks>terrestrial~occasionally
+## Haplopteris ensiformis
+Epiphytic | sub=epiphytic>epiphyte~usually
+rarely lithophytic | sub=lithophytic>lithophyte~rarely
+Rhizome short-creeping | cr=short
+Fronds sessile | pet=sessile>petiole_absent
+laminae coriaceous | con=coriaceous
+in life thick and slightly fleshy | con=slightly_fleshy>fleshy
+linear-lanceolate | sh=linear-lanceolate>linear lanceolate@lamina
+5–50(–55) cm long | LL@lamina
+normally (2.5–)4.4–6.8(–8) mm wide | LW{(2.5–)4.4–6.8(–8) mm}@lamina
+and to an acute apex | ap=acute@lamina
+upper surface of the laminae flat or slightly to strongly convex | lp=flat convex@lamina
+margins more-or-less flat at the base&1 | mp=flat recurved>flat revolute@lamina#recurved
+both surfaces of the laminae glabrous or with sparse | hr=glabrous sparse_hairs>glabrous hairy@lamina#minute
+consisting of two intramarginal veins | inm=intramarginal_veins>intramarginal_vein_present@lamina
+## Haplopteris flexuosa
+Epiphytic | sub=epiphytic>epiphyte
+fronds pendulous | pend=pendulous@frond
+Rhizome short-creeping | cr=short
+Fronds sessile | pet=sessile>petiole_absent#base
+laminae coriaceous | con=coriaceous
+more-or-less linear | sh=linear@lamina#more_shape
+60–118 cm or more long | LL{60–118 cm}@lamina#open
+4–5(–7.5) mm wide | LW@lamina
+gradually tapering to a long-decurrent base | psh=decurrent@stipe#base
+and a narrow blunt apex | ap=blunt>obtuse@lamina
+margins slightly to strongly recurved | mp=recurved>revolute@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina
+consisting of two intramarginal veins | inm=intramarginal_veins>intramarginal_vein_present@lamina
+## Haplopteris hirta
+Epiphytic | sub=epiphytic>epiphyte
+Rhizome short-creeping | cr=short
+branched | rf=branched
+Fronds sessile | pet=sessile>petiole_absent
+laminae coriaceous | con=coriaceous
+stiff | con=stiff>rigid
+linear | sh=linear@lamina
+2.5–12.7(–16) cm long | LL@lamina
+0.8–1.4 mm wide | LW@lamina
+apex acute&1 | ap=acute blunt>acute obtuse@lamina
+strongly recurved | mp=recurved>revolute@lamina#recurved
+a few to many persistent and patent | hr=persistent_hairs>hairy@lamina
+## Haplopteris malayensis
+Epiphytic | sub=epiphytic>epiphyte
+Rhizome short-creeping | cr=short
+Fronds indistinctly stipitate | pet=indistinctly_stipitate>petiole_present
+very narrowly winged usually to the base | psh=winged>decurrent@stipe~usually
+laminae coriaceous | con=coriaceous
+linear | sh=linear@lamina
+7–22(–31.5) cm long | LL@lamina
+(1.5–)2–3.5(–4.6) mm wide | LW@lamina
+rarely revolute | mp=revolute@lamina~rarely
+glabrous above and beneath | hr=glabrous@lamina
+## Haplopteris scolopendrina
+Epiphytic | sub=epiphytic>epiphyte~usually
+rarely lithophytic | sub=lithophytic>lithophyte~rarely
+Rhizome short-creeping | cr=short
+Fronds sessile | pet=sessile>petiole_absent#base
+laminae coriaceous | con=coriaceous
+linear-lanceolate | sh=linear-lanceolate>linear lanceolate@lamina
+40–90(–115) cm long | LL@lamina
+14–35(–50) mm wide | LW@lamina
+tapering less gradually to an attenuate (or acute) apex | ap=acute@lamina#attenuate
+recurved&1 | mp=recurved_revolute flat>revolute flat@lamina#recurved
+glabrous above and beneath | hr=glabrous@lamina
+consisting of two intramarginal veins | inm=intramarginal_veins>intramarginal_vein_present@lamina
+## Haplopteris sessilifrons
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+arching and pendulous | hab=pendulous#plant_pend
+Rhizome short-creeping | cr=short
+Fronds sessile | pet=sessile>petiole_absent
+laminae coriaceous | con=coriaceous
+stiff | con=stiff>rigid
+linear-lanceolate | sh=linear-lanceolate>linear lanceolate@lamina
+9–43 cm long | LL@lamina
+4.5–13 mm wide | LW@lamina
+the apex acute | ap=acute@lamina
+margins flat or slightly recurved at the base&1 | mp=flat recurved>flat revolute@lamina#recurved
+both surfaces of the lamina glabrous | hr=glabrous@lamina
+consisting of two intramarginal veins | inm=intramarginal_veins>intramarginal_vein_present@lamina
+## Vaginularia
+Epiphytic or lithophytic | sub=epiphytic lithophytic>epiphyte lithophyte
+Rhizome short-creeping | cr=short
+Fronds simple | cmp=simple
+thread-like in Peninsular Malaysia | sh=thread-like>filiform@lamina
+## Vaginularia trichoidea
+Lithophytic | sub=lithophytic>lithophyte~usually
+occasionally epiphytic | sub=epiphytic>epiphyte~occasionally
+Fronds indistinctly stipitate | pet=indistinctly_stipitate>petiole_present
+filiform | sh=filiform@lamina
+3–11 cm long | LL{3–11 cm}@lamina#open
+0.2–0.35 mm wide in sterile portions | LW{0.2–0.35 mm}@sterile portion of lamina
+0.35–0.5 mm wide in soriferous portions | LW{0.35–0.5 mm}@soriferous portion of lamina
+base decurrent into stipe | psh=decurrent@stipe
+apex acute | ap=acute@lamina
+flat | mp=flat@lamina
+glabrous above and beneath | hr=glabrous@lamina
