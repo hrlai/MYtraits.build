@@ -881,6 +881,9 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'unequal'
     replace: 'oblique'
+  - trait_name: leaf_base_shape
+    find: 'attenuate auricled'
+    replace: 'attenuate auriculate'
   - trait_name: leaf_constitution
     find: 'subcoriaceous coriaceous'
     replace: 'coriaceous'
