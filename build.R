@@ -41,6 +41,10 @@ Beentje_2020_config <- dataset_configure("data/Beentje_2020/metadata.yml", defin
 Beentje_2020_raw <- dataset_process("data/Beentje_2020/data.csv", Beentje_2020_config, schema, resource_metadata, unit_conversions)
 Beentje_2020 <- dataset_update_taxonomy(Beentje_2020_raw, taxon_list)
 
+Beentje_2021_config <- dataset_configure("data/Beentje_2021/metadata.yml", definitions)
+Beentje_2021_raw <- dataset_process("data/Beentje_2021/data.csv", Beentje_2021_config, schema, resource_metadata, unit_conversions)
+Beentje_2021 <- dataset_update_taxonomy(Beentje_2021_raw, taxon_list)
+
 Beentje_2023_config <- dataset_configure("data/Beentje_2023/metadata.yml", definitions)
 Beentje_2023_raw <- dataset_process("data/Beentje_2023/data.csv", Beentje_2023_config, schema, resource_metadata, unit_conversions)
 Beentje_2023 <- dataset_update_taxonomy(Beentje_2023_raw, taxon_list)
@@ -382,6 +386,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Baltzer_2009,
   Bartholomew_2022,
   Beentje_2020,
+  Beentje_2021,
   Beentje_2023,
   Berhaman_1995,
   Berhaman_1995_2,
