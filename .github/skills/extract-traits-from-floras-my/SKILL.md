@@ -175,7 +175,15 @@ and silently returns about 190 of the 684 traits.
   the step 4 habit rules (qualified alternatives, stranglers as
   hemiepiphytes, root-climbers as `adventitious_roots`). "Creeper" is `climber`,
   with a note quoting the word and no climbing mechanism unless stated (user,
-  2026-12-28; Kochummen_2000 question 2). Put the rows in
+  2026-12-28; Kochummen_2000 question 2). Exception: a creeper is `herb`, with
+  a note giving the reason, when the text says that its stems run along the
+  ground (prostrate, or rooting at the nodes) and gives climbing as absent or
+  occasional (user, 2026-12-31; *Ipomoea pes-caprae* "prostrate, sometimes
+  twining, rooting at nodes", Staples_2015 question 8). Keep the climbing rows
+  that the text states, and score the stem length as `stem_length`. "Creeper or
+  climber" and "twiner or creeper" stay `climber` unless the stems are said to
+  be prostrate (*I. littoralis* "prostrate, rooting at nodes, or tips
+  twining"), and so does "creeper" with no other evidence. Put the rows in
   `raw/manual_rows.csv` at the taxon's printed rank, with
   `rank_scored_from` blank (`flora_make_data()` labels it by
   `taxon_rank`), `source_section` naming the key or remark, its page, and a

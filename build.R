@@ -305,6 +305,10 @@ Soepadmo_2000_config <- dataset_configure("data/Soepadmo_2000/metadata.yml", def
 Soepadmo_2000_raw <- dataset_process("data/Soepadmo_2000/data.csv", Soepadmo_2000_config, schema, resource_metadata, unit_conversions)
 Soepadmo_2000 <- dataset_update_taxonomy(Soepadmo_2000_raw, taxon_list)
 
+Staples_2015_config <- dataset_configure("data/Staples_2015/metadata.yml", definitions)
+Staples_2015_raw <- dataset_process("data/Staples_2015/data.csv", Staples_2015_config, schema, resource_metadata, unit_conversions)
+Staples_2015 <- dataset_update_taxonomy(Staples_2015_raw, taxon_list)
+
 Sterck_2001_config <- dataset_configure("data/Sterck_2001/metadata.yml", definitions)
 Sterck_2001_raw <- dataset_process("data/Sterck_2001/data.csv", Sterck_2001_config, schema, resource_metadata, unit_conversions)
 Sterck_2001 <- dataset_update_taxonomy(Sterck_2001_raw, taxon_list)
@@ -452,6 +456,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Smith_2016,
   Soepadmo_1996,
   Soepadmo_2000,
+  Staples_2015,
   Sterck_2001,
   SyahidaEmiza_2013,
   SyahidaEmiza_2013_2,
