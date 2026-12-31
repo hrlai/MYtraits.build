@@ -1,6 +1,6 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Acrymia ajugiflora,species,accepted,56,
-Anisomeles indica,species,naturalised,70,"Naturalised, not native (p. 14)."
+Anisomeles indica,species,naturalised,73,"Naturalised, not native (p. 14)."
 Basilicum polystachyon,species,accepted,43,
 Callicarpa angustifolia,species,accepted,50,
 Callicarpa arborea,species,accepted,57,
@@ -10,21 +10,21 @@ Callicarpa longifolia,species,accepted,49,
 Callicarpa maingayi,species,accepted,50,
 Callicarpa pentandra,species,accepted,63,
 Callicarpa rubella,species,accepted,63,
-Clerodendrum deflexum,species,accepted,49,
-Clerodendrum disparifolium,species,accepted,45,
-Clerodendrum haematolasium,species,accepted,32,
+Clerodendrum deflexum,species,accepted,51,
+Clerodendrum disparifolium,species,accepted,49,
+Clerodendrum haematolasium,species,accepted,34,
 Clerodendrum hendersonii,species,accepted,54,
-Clerodendrum indicum,species,accepted,42,
-Clerodendrum johorense,species,accepted,38,
-Clerodendrum lankawiense,species,accepted,33,
-Clerodendrum myrmecophilum,species,accepted,45,
-Clerodendrum nutans,species,accepted,54,
+Clerodendrum indicum,species,accepted,44,
+Clerodendrum johorense,species,accepted,41,
+Clerodendrum lankawiense,species,accepted,35,
+Clerodendrum myrmecophilum,species,accepted,48,
+Clerodendrum nutans,species,accepted,56,
 Clerodendrum paniculatum,species,accepted,46,
-Clerodendrum ridleyi,species,accepted,43,
-Clerodendrum speciosissimum,species,accepted,50,
-Clerodendrum umbratile,species,accepted,40,
-Clerodendrum villosum,species,accepted,40,
-Clinopodium gracile,species,naturalised,50,"Naturalised, not native (p. 56)."
+Clerodendrum ridleyi,species,accepted,45,
+Clerodendrum speciosissimum,species,accepted,52,
+Clerodendrum umbratile,species,accepted,42,
+Clerodendrum villosum,species,accepted,42,
+Clinopodium gracile,species,naturalised,51,"Naturalised, not native (p. 56)."
 Coleus hairulii,species,accepted,62,
 Coleus kunstleri,species,accepted,45,
 Coleus monostachyus subsp. monostachyus,subspecies,naturalised,51,"Naturalised, not native (p. 63)."
@@ -35,73 +35,73 @@ Congea griffithiana,species,accepted,45,
 Cymaria dichotoma,species,accepted,48,
 Glossocarya mollis,species,accepted,60,
 Glossocarya premnoides,species,accepted,59,
-Gmelina asiatica,species,naturalised,70,"Naturalised, not native (p. 82)."
-Gmelina elliptica,species,accepted,75,
-Gmelina philippensis,species,naturalised,72,"Naturalised, not native (p. 85)."
+Gmelina asiatica,species,naturalised,71,"Naturalised, not native (p. 82)."
+Gmelina elliptica,species,accepted,77,
+Gmelina philippensis,species,naturalised,75,"Naturalised, not native (p. 85)."
 Gomphostemma crinitum,species,accepted,64,
 Gomphostemma curtisii,species,accepted,76,
 Gomphostemma javanicum,species,accepted,66,
 Gomphostemma javanicum var. javanicum,variety,accepted,63,
-Gomphostemma javanicum var. lacteum,variety,accepted,59,
-Gomphostemma javanicum var. scortechinii,variety,accepted,64,
+Gomphostemma javanicum var. lacteum,variety,accepted,60,
+Gomphostemma javanicum var. scortechinii,variety,accepted,65,
 Gomphostemma javanicum var. serratifolium,variety,accepted,68,
-Gomphostemma microcalyx,species,accepted,56,
+Gomphostemma microcalyx,species,accepted,57,
 Hyptis brevipes,species,naturalised,50,"Naturalised, not native (p. 99)."
 Hyptis capitata,species,naturalised,52,"Naturalised, not native (p. 101)."
 Isodon lophanthoides var. lophanthoides,variety,accepted,38,The only infraspecific taxon in the region.
-Leonurus japonicus,species,naturalised,49,"Naturalised, not native (p. 105)."
+Leonurus japonicus,species,naturalised,50,"Naturalised, not native (p. 105)."
 Leucas decemdentata,species,accepted,53,
 Leucas lavandulifolia,species,naturalised,46,Printed as probably not native (p. 110).
-Leucas zeylanica,species,accepted,46,
+Leucas zeylanica,species,accepted,51,
 Mesosphaerum suaveolens,species,naturalised,56,"Naturalised, not native (p. 115)."
 Mosla dianthera,species,accepted,35,
 Ocimum tenuiflorum,species,naturalised,43,"Naturalised, not native (p. 120)."
 Orthosiphon aristatus var. aristatus,variety,accepted,49,The only infraspecific taxon in the region.
-Paraphlomis javanica,species,accepted,61,
+Paraphlomis javanica,species,accepted,62,
 Peronema canescens,species,accepted,54,
 Petraeovitex bambusetorum,species,accepted,55,
 Petraeovitex membranacea,species,accepted,49,
 Petraeovitex membranacea var. malesiana,variety,accepted,46,The only infraspecific taxon in the region.
-Petraeovitex scortechinii,species,accepted,61,
-Petraeovitex wolfei,species,accepted,62,
+Petraeovitex scortechinii,species,accepted,63,
+Petraeovitex wolfei,species,accepted,64,
 Platostoma hispidum,species,accepted,43,
 Pogostemon auricularius,species,accepted,44,
 Pogostemon heyneanus,species,accepted,45,
 Pogostemon verticillatus,species,accepted,30,
-Premna interrupta,species,accepted,64,
+Premna interrupta,species,accepted,65,
 Premna odorata,species,accepted,70,
-Premna serratifolia,species,accepted,74,
+Premna serratifolia,species,accepted,72,
 Premna sterculiifolia,species,accepted,54,
 Premna tomentosa,species,accepted,75,
-Premna trichostoma,species,accepted,65,
+Premna trichostoma,species,accepted,67,
 Rotheca serrata,species,accepted,59,
-Salvia misella,species,naturalised,68,"Naturalised, not native (p. 168)."
+Salvia misella,species,naturalised,67,"Naturalised, not native (p. 168)."
 Scutellaria discolor var. discolor,variety,accepted,62,The only infraspecific taxon in the region.
 Sphenodesme pentandra,species,accepted,48,
 Sphenodesme pentandra var. pentandra,variety,accepted,48,Heading without a description; values of the species.
 Sphenodesme pentandra var. wallichiana,variety,accepted,48,Heading without a description; values of the species.
 Sphenodesme racemosa var. racemosa,variety,accepted,42,The only infraspecific taxon in the region.
 Sphenodesme triflora var. triflora,variety,accepted,40,The only infraspecific taxon in the region.
-Teijsmanniodendron coriaceum,species,accepted,72,
+Teijsmanniodendron coriaceum,species,accepted,73,
 Teijsmanniodendron hollrungii,species,accepted,74,
-Teijsmanniodendron holophyllum,species,accepted,63,
-Teijsmanniodendron pteropodum,species,accepted,78,
-Teijsmanniodendron simplicifolium,species,accepted,67,
+Teijsmanniodendron holophyllum,species,accepted,65,
+Teijsmanniodendron pteropodum,species,accepted,79,
+Teijsmanniodendron simplicifolium,species,accepted,69,
 Teijsmanniodendron simplicioides,species,accepted,65,
 Teijsmanniodendron sinclairii,species,accepted,68,
-Vitex bicolor,species,accepted,76,
+Vitex bicolor,species,accepted,82,
 Vitex gamosepala,species,accepted,69,
 Vitex glabrata,species,accepted,71,
 Vitex longisepala,species,accepted,72,
 Vitex millsii,species,accepted,53,
-Vitex negundo,species,naturalised,67,Introduced and cultivated (p. 203).
+Vitex negundo,species,naturalised,71,Introduced and cultivated (p. 203).
 Vitex pinnata,species,accepted,81,
 Vitex quinata,species,accepted,70,
-Vitex rotundifolia,species,accepted,68,
+Vitex rotundifolia,species,accepted,70,
 Vitex siamica,species,accepted,71,
-Vitex trifolia,species,accepted,77,
+Vitex trifolia,species,accepted,81,
 Vitex vestita,species,accepted,64,
-Volkameria inermis,species,accepted,59,
+Volkameria inermis,species,accepted,63,
 Clerodendrum chinense,species,key annotation,0,"Cultivated, in the key only (pp. 33, 35). No habit stated."
 Clerodendrum japonicum,species,key annotation,0,"Cultivated, in the key only (pp. 33, 35). No habit stated."
 Clerodendrum laevifolium,species,key annotation,1,"Cultivated, named in the genus Uses (p. 34)."

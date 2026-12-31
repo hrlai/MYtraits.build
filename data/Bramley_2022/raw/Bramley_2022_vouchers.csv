@@ -1,0 +1,371 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Acrymia ajugiflora,holotype,CAL,,Kunstler,10709,1886-08,"Ulu Bubong, in chalky hills",Selangor,Malaysia,"Type, p.10","state printed ""Selangor [Perak]"""
+Acrymia ajugiflora,isotype,K,K000501087,Kunstler,10709,1886-08,"Ulu Bubong, in chalky hills",Selangor,Malaysia,"Type, p.10","state printed ""Selangor [Perak]"""
+Anisomeles indica,lectotype,LINN,726.28,Herb. Linn.,,,,,India,"Type, p.14",type of basionym Nepeta indica
+Basilicum polystachyon,lectotype,LINN,749.15,Herb. Linn.,,,,,India,"Type, p.16",right hand specimen; type of basionym Ocimum polystachyon
+Callicarpa angustifolia,lectotype,K,K000194769,King’s Coll. (Buita),7036,1885-01,"open jungle, top of limestone hills",Perak,Malaysia,"Type, p.20",
+Callicarpa arborea,possible holotype,K,,,,,[icon] Roxburgh illustration in Icon. Roxb. t. 2033,,,"Type, p.21",status not printed; an illustration
+Callicarpa arborea,holotype,K,,Scortechini,s.n.,,,Perak,Malaysia,"Type, p.21",type of synonym Callicarpa arborea var. villosa
+Callicarpa candicans,holotype,G,G00087129,,,,,Java,Indonesia,"Type, p.23","type of basionym Urtica candicans; printed ""without collector"""
+Callicarpa candicans,neotype,LINN,136.3,,,,East Indies,,,"Type, p.23",type of synonym Callicarpa cana
+Callicarpa furfuracea,holotype,K,K000194766,Evans,SFN 13172,1917-06-19,G. Senyum,Pahang,Malaysia,"Type, p.24","printed ""Evans s.n. (SFN 13172)"""
+Callicarpa furfuracea,isotype,SING,SING 0068015,Evans,SFN 13172,1917-06-19,G. Senyum,Pahang,Malaysia,"Type, p.24","printed ""Evans s.n. (SFN 13172)"""
+Callicarpa longifolia,holotype,P-LA,,Sonnerat,s.n.,,,Melaka,Malaysia,"Type, p.25",microfiche
+Callicarpa longifolia,syntype,G-DC,,Gaudichaud,s.n.,,Penang [Prince of Wales peninsula],Penang,Malaysia,"Type, p.25",type of synonym Callicarpa longifolia var. floccosa
+Callicarpa longifolia,syntype,G-DC,,Roxburgh,s.n.,,Singapore & Manila,,,"Type, p.25","type of synonym Callicarpa longifolia var. floccosa; locality printed ""Singapore & Manila"""
+Callicarpa maingayi,lectotype,K,K000194764,Maingay,KD 1192,1865-11-21,,Melaka,Malaysia,"Type, p.27","year printed ""1865/6"""
+Callicarpa maingayi,isolectotype,K,K000194765,Maingay,KD 1192,1865-11-21,,Melaka,Malaysia,"Type, p.27","year printed ""1865/6"""
+Callicarpa maingayi,isolectotype,L,,Maingay,KD 1192,1865-11-21,,Melaka,Malaysia,"Type, p.27","year printed ""1865/6"""
+Callicarpa pentandra,lectotype,G-DC,G00312486,,,,Maluku,,Indonesia,"Type, p.28","printed ""Collector uncertain"""
+Callicarpa pentandra,possible holotype,L,,Blume,s.n.,,,Borneo,,"Type, p.28",type of synonym Geunsia farinosa; status not printed
+Callicarpa rubella,lectotype,CGE,,Potts,s.n.,1822,,,China,"Type, p.31",
+Clerodendrum deflexum,lectotype,K-W,K001114244,Wallich Cat.,1808/1,1822-08,Pulo Brissar,Penang,Malaysia,"Type, p.36",collected by Porter s.n.
+Clerodendrum deflexum,isolectotype,K,,Wallich Cat.,1808/1,1822-08,Pulo Brissar,Penang,Malaysia,"Type, p.36",collected by Porter s.n.
+Clerodendrum deflexum,isolectotype,L,,Wallich Cat.,1808/1,1822-08,Pulo Brissar,Penang,Malaysia,"Type, p.36",collected by Porter s.n.
+Clerodendrum deflexum,isolectotype,P,,Wallich Cat.,1808/1,1822-08,Pulo Brissar,Penang,Malaysia,"Type, p.36",collected by Porter s.n.
+Clerodendrum deflexum,lectotype,SING,SING0041563,Ridley,s.n.,1906,Reservoir Woods,,Singapore,"Type, p.36",type of synonym Clerodendrum deflexum var. bracteatum
+Clerodendrum deflexum,holotype,KLU,KLU00057,Poore,57,1959-09-27,Fraser’s Hill,Pahang,Malaysia,"Type, p.36",type of synonym Clerodendrum deflexum var. villosulum; also photo at K
+Clerodendrum disparifolium,lectotype,L,L0614253,Blume,795,,G. Seribu,Java,Indonesia,"Type, p.37",
+Clerodendrum disparifolium,isolectotype,L,,Blume,795,,G. Seribu,Java,Indonesia,"Type, p.37",
+Clerodendrum disparifolium,isolectotype,NY,,Blume,795,,G. Seribu,Java,Indonesia,"Type, p.37",
+Clerodendrum disparifolium,holotype,G-DC,,Wallich,s.n.,1822,,,Singapore,"Type, p.37",microfiche; type of synonym Clerodendrum acuminatum; in Herb. EIC 1792
+Clerodendrum disparifolium,isotype,A,,Wallich,s.n.,1822,,,Singapore,"Type, p.37",fragment; type of synonym Clerodendrum acuminatum; in Herb. EIC 1792
+Clerodendrum disparifolium,isotype,G,,Wallich,s.n.,1822,,,Singapore,"Type, p.37",type of synonym Clerodendrum acuminatum; in Herb. EIC 1792
+Clerodendrum disparifolium,isotype,K-W,K001114197,Wallich,s.n.,1822,,,Singapore,"Type, p.37",type of synonym Clerodendrum acuminatum; in Herb. EIC 1792
+Clerodendrum haematolasium,lectotype,L,L0631911,Hallier,B2934,,G. Liang Gagang,Kalimantan,Indonesia,"Type, p.39",
+Clerodendrum haematolasium,isolectotype,L,L0631912,Hallier,B2934,,G. Liang Gagang,Kalimantan,Indonesia,"Type, p.39",
+Clerodendrum haematolasium,holotype,SING,SING0068010,Henderson,SFN 25805,1931-10-13,"Kuantan, near Bt. Sagu",Pahang,Malaysia,"Type, p.39",type of synonym Clerodendrum hispidum
+Clerodendrum haematolasium,isotype,K,,Henderson,SFN 25805,1931-10-13,"Kuantan, near Bt. Sagu",Pahang,Malaysia,"Type, p.39",type of synonym Clerodendrum hispidum
+Clerodendrum haematolasium,isotype,KEP,,Henderson,SFN 25805,1931-10-13,"Kuantan, near Bt. Sagu",Pahang,Malaysia,"Type, p.39",type of synonym Clerodendrum hispidum
+Clerodendrum hendersonii,holotype,NY,NY00137417,Henderson,SFN 23299,1930-04-01,Cameron Highlands,Pahang,Malaysia,"Type, p.40",
+Clerodendrum hendersonii,isotype,K,,Henderson,SFN 23299,1930-04-01,Cameron Highlands,Pahang,Malaysia,"Type, p.40",
+Clerodendrum hendersonii,isotype,SING,,Henderson,SFN 23299,1930-04-01,Cameron Highlands,Pahang,Malaysia,"Type, p.40",
+Clerodendrum indicum,lectotype,,,,,,[icon] Amman in Comm. Acad. Sci. Imp. Petrop. 8 (1741) t. 15,,,"Type, p.42",type of synonym Clerodendrum siphonanthus (homotypic with basionym Siphonanthus indicus); an illustration
+Clerodendrum johorense,holotype,KLU,KLU16829,Phillips,1640,1972-04-20,Mt Ophir [= G. Ledang],Johor,Malaysia,"Type, p.43",
+Clerodendrum johorense,holotype,KEP,KEP106388,Ng,FRI 5263,1967-04-29,"24th mile, Kota Tinggi-Jemaluang Road",Johor,Malaysia,"Type, p.43",type of synonym Clerodendrum oblongifolium
+Clerodendrum lankawiense,holotype,K,K000249593,Curtis,3789,1901-11,"Tarutao Island [Terutau Is.], Satun Prov.",,Thailand,"Type, p.44",
+Clerodendrum lankawiense,isotype,SING,,Curtis,3789,1901-11,"Tarutao Island [Terutau Is.], Satun Prov.",,Thailand,"Type, p.44",
+Clerodendrum myrmecophilum,lectotype,SING,SING0026735,Ridley,6700a,1894,‘Choa Chu Kang’ [Chua Chu Kang],,Singapore,"Type, p.46",
+Clerodendrum myrmecophilum,isolectotype,K,K 000249599,Ridley,6700a,1894,‘Choa Chu Kang’ [Chua Chu Kang],,Singapore,"Type, p.46",
+Clerodendrum myrmecophilum,holotype,SING,SING0068005,Lake & Kelsall,s.n.,1892-11-06,"Ulu Batu Pahat, Kampung Chin Chin",Johor,Malaysia,"Type, p.46",type of synonym Clerodendrum breviflorum
+Clerodendrum myrmecophilum,holotype,K,K000249598,Curtis,3441,1900-02,"Dindings, Bruas road to Sg. Rotan",Perak,Malaysia,"Type, p.46",type of synonym Clerodendrum curtisii
+Clerodendrum myrmecophilum,isotype,SING,,Curtis,3441,1900-02,"Dindings, Bruas road to Sg. Rotan",Perak,Malaysia,"Type, p.46",type of synonym Clerodendrum curtisii
+Clerodendrum nutans,holotype,,,Jack,s.n.,,,Penang,Malaysia,"Type, p.48","printed ""holotype, unknown"""
+Clerodendrum nutans,holotype,G-DC,,Wallich Cat.,1795,1827-12-07,"Tenasserim, Tavoy",,Myanmar,"Type, p.48",type of synonym Clerodendrum penduliflorum; collected by Gomez s.n.
+Clerodendrum nutans,isotype,K-W,K001119203,Wallich Cat.,1795,1827-12-07,"Tenasserim, Tavoy",,Myanmar,"Type, p.48",sheet 1795/1; type of synonym Clerodendrum penduliflorum; collected by Gomez s.n.
+Clerodendrum paniculatum,lectotype,LINN,810.5,,s.n.,,,,,"Type, p.49","printed ""Anon."""
+Clerodendrum paniculatum,lectotype,,,,,,"[icon] Andrews, Bot. Repos. 10 (1811) t. 628",,,"Type, p.49","type of synonym Clerodendrum pyramidale; an illustration; plant cultivated in Stepney, London, from material collected by Evans’s Collector, Penang"
+Clerodendrum ridleyi,lectotype,K,K00091094,Ridley,11862,1904-02,Batu Tiga,Selangor,Malaysia,"Type, p.51",barcode has one digit fewer than other K barcodes
+Clerodendrum ridleyi,isolectotype,SING,SING0094593,Ridley,11862,1904-02,Batu Tiga,Selangor,Malaysia,"Type, p.51",
+Clerodendrum speciosissimum,neotype,,,,,,"[icon] Van Geert ex Drapiez, Hort. Belge 3 (1836) t. 68",,,"Type, p.52",an illustration
+Clerodendrum umbratile,lectotype,K,K000784890,King’s Collector,722,1880,Gopeng,Perak,Malaysia,"Type, p.53",
+Clerodendrum umbratile,isolectotype,CAL,CAL0000025644,King’s Collector,722,1880,Gopeng,Perak,Malaysia,"Type, p.53",
+Clerodendrum villosum,lectotype,L,L0003875,Blume,1069,,Sadjra,Java,Indonesia,"Type, p.54",
+Clerodendrum villosum,isolectotype,L,,Blume,1069,,Sadjra,Java,Indonesia,"Type, p.54",
+Clinopodium gracile,syntype,G-DC,,Zippelius,332,,,Java,Indonesia,"Type, p.56",type of basionym Calamintha gracilis
+Clinopodium gracile,syntype,G-DC,,Zippelius,1841,,,Java,Indonesia,"Type, p.56",type of basionym Calamintha gracilis
+Coleus hairulii,holotype,KEP,,Wan Syafiq & R. Kiew,FRI 94402,2019-11-19,"Baling District, G. Pulai, Kepala Gajah",Kedah,Malaysia,"Type, p.59",
+Coleus hairulii,isotype,K,,Wan Syafiq & R. Kiew,FRI 94402,2019-11-19,"Baling District, G. Pulai, Kepala Gajah",Kedah,Malaysia,"Type, p.59",
+Coleus hairulii,isotype,SAN,,Wan Syafiq & R. Kiew,FRI 94402,2019-11-19,"Baling District, G. Pulai, Kepala Gajah",Kedah,Malaysia,"Type, p.59",
+Coleus hairulii,isotype,SAR,,Wan Syafiq & R. Kiew,FRI 94402,2019-11-19,"Baling District, G. Pulai, Kepala Gajah",Kedah,Malaysia,"Type, p.59",
+Coleus hairulii,isotype,SING,,Wan Syafiq & R. Kiew,FRI 94402,2019-11-19,"Baling District, G. Pulai, Kepala Gajah",Kedah,Malaysia,"Type, p.59",
+Coleus kunstleri,holotype,CAL,,King’s Coll. (Kunstler),8240,1885-09,Kuala Dipang,Perak,Malaysia,"Type, p.61",type of basionym Plectranthus kunstleri
+Coleus kunstleri,isotype,BM,,King’s Coll. (Kunstler),8240,1885-09,Kuala Dipang,Perak,Malaysia,"Type, p.61",type of basionym Plectranthus kunstleri
+Coleus kunstleri,isotype,K,K000247668,King’s Coll. (Kunstler),8240,1885-09,Kuala Dipang,Perak,Malaysia,"Type, p.61",type of basionym Plectranthus kunstleri
+Coleus monostachyus,holotype,G,,Palisot de Beauvois,s.n.,,,,Benin,"Type, p.62",n.v.; type of basionym Ocimum monostachyum; Africa
+Coleus rafidahiae,holotype,KEP,,"Imin, Ong & Wan Syafiq",FRI 87271,2017-07-19,"Kuala Betis, G. Biol",Kelantan,Malaysia,"Type, p.63",
+Coleus rafidahiae,isotype,K,,"Imin, Ong & Wan Syafiq",FRI 87271,2017-07-19,"Kuala Betis, G. Biol",Kelantan,Malaysia,"Type, p.63",
+Coleus scutellarioides,lectotype,,,,,,"[icon] Majana (alba et rubra) in Rumphius, Herb. Amboin. 5 (1747) 291, t. 101",,,"Type, p.65",type of basionym Ocimum scutellarioides; an illustration
+Coleus scutellarioides,syntype,K,,Wallich Cat.,2733A,,,,Singapore,"Type, p.65",type of synonym Coleus atropurpureus
+Coleus scutellarioides,syntype,K-W,K001116976,Wallich Cat.,2733A,,,,Singapore,"Type, p.65",type of synonym Coleus atropurpureus
+Coleus scutellarioides,lectotype,L,,Blume,s.n.,,,Java,Indonesia,"Type, p.65",type of synonym Coleus blumei
+Congea forbesii,holotype,CAL,CAL0000020409,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii,isotype,A,,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii,isotype,K,,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii,isotype,L,,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii,isotype,SING,,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii,isotype,US,,Forbes,1567,1880-08-14,"G. Trang, Lampong",Sumatra,Indonesia,"Type, p.69",
+Congea forbesii var. ridleyana,holotype,SING,SING0065688,Ridley,6993,1895-12,"Seberang Prai [Province Wellesley], Arakuda Woods",Penang,Malaysia,"Type, p.70",
+Congea forbesii var. ridleyana,isotype,CAL,CAL0000020406,Ridley,6993,1895-12,"Seberang Prai [Province Wellesley], Arakuda Woods",Penang,Malaysia,"Type, p.70",
+Congea griffithiana,holotype,SING,SING0065685,Curtis,2962,1893-07,Pungah [Poongah],,Thailand,"Type, p.72",
+Congea griffithiana,isotype,CAL,CAL0000020407,Curtis,2962,1893-07,Pungah [Poongah],,Thailand,"Type, p.72",
+Congea griffithiana,isotype,K,,Curtis,2962,1893-07,Pungah [Poongah],,Thailand,"Type, p.72",2 sheets
+Cymaria dichotoma,holotype,K-W,K001115074,Wallich Cat.,2080,,Taong Dong,,Myanmar,"Type, p.74",
+Cymaria dichotoma,isotype,K,,Wallich Cat.,2080,,Taong Dong,,Myanmar,"Type, p.74",
+Glossocarya mollis,lectotype,K,K001114035,Wallich Cat.,1741,1826-03-23,Segarin Hills [Sagaing],,Myanmar,"Type, p.77",
+Glossocarya mollis,holotype,AC,,Maxwell,75-889,1975-08,Kao Chong,Trang,Thailand,"Type, p.77","type of synonym Glossocarya mollis var. maxwellii; date printed ""5, 15 Aug 1975"""
+Glossocarya mollis,isotype,C,,Maxwell,75-889,1975-08,Kao Chong,Trang,Thailand,"Type, p.77","type of synonym Glossocarya mollis var. maxwellii; date printed ""5, 15 Aug 1975"""
+Glossocarya premnoides,lectotype,SING,SING0068013,Ridley,15149,1910-03,Besih Hangat,Perlis,Malaysia,"Type, p.80","here designated, printed as lectotype with isotypes"
+Glossocarya premnoides,isotype,BM,,Ridley,15149,1910-03,Besih Hangat,Perlis,Malaysia,"Type, p.80",
+Glossocarya premnoides,isotype,K,K000509686,Ridley,15149,1910-03,Besih Hangat,Perlis,Malaysia,"Type, p.80",
+Gmelina asiatica,holotype,LINN,780-2,Herb. Linn.,,,,,,"Type, p.81",
+Gmelina elliptica,holotype,LINN,780-1,,,,East Indies,,,"Type, p.82","printed ""Anon."""
+Gmelina elliptica,lectotype,,,,,,"[icon] Rumphius, Herb. Amboin. 3 (1743) t. 39",,,"Type, p.82",type of synonym Gmelina villosa; an illustration; designated by Rajendran & Daniel (2002)
+Gmelina elliptica,holotype,,,Hunter,s.n.,,,Penang,Malaysia,"Type, p.82",type of synonym Gmelina integrifolia; not located
+Gmelina philippensis,holotype,LE,,Roman-Zoffiana,s.n.,,"Luçonia, Manila",,Philippines,"Type, p.84",
+Gmelina philippensis,holotype,L,U1760625,Teysmann,5946,,"Bangkok, in hortis",,Thailand,"Type, p.84",type of synonym Gmelina hystrix
+Gomphostemma crinitum,lectotype,K,,Wallich Cat.,2159.2,,Tavoy,,Myanmar,"Type, p.87",in Herb. Benthamianum; collected by Gomez s.n.
+Gomphostemma crinitum,isolectotype,K-W,K001115348,Wallich Cat.,2159.2,,Tavoy,,Myanmar,"Type, p.87",collected by Gomez s.n.
+Gomphostemma crinitum,lectotype,CAL,CAL0000007147,Griffith,4042,,G. Ledang [Chabau and Mt. Ophir],Johor,Malaysia,"Type, p.87","type of synonym Gomphostemma crinitum var. griffithii; state printed ""Johor [Melaka]"""
+Gomphostemma crinitum,isolectotype,K,K000249839,Griffith,4042,,G. Ledang [Chabau and Mt. Ophir],Johor,Malaysia,"Type, p.87","type of synonym Gomphostemma crinitum var. griffithii; state printed ""Johor [Melaka]"""
+Gomphostemma crinitum,isolectotype,K,K000249840,Griffith,4042,,G. Ledang [Chabau and Mt. Ophir],Johor,Malaysia,"Type, p.87","type of synonym Gomphostemma crinitum var. griffithii; state printed ""Johor [Melaka]"""
+Gomphostemma crinitum,isolectotype,P,,Griffith,4042,,G. Ledang [Chabau and Mt. Ophir],Johor,Malaysia,"Type, p.87","type of synonym Gomphostemma crinitum var. griffithii; state printed ""Johor [Melaka]"""
+Gomphostemma curtisii,holotype,K,K000501083,Curtis,KD 1310,1887-12,Waterloo Estate,Perak,Malaysia,"Type, p.88",
+Gomphostemma curtisii,holotype,K,K000501084,Ridley,14446,1909-07,Temengor [Temengo],Perak,Malaysia,"Type, p.88",type of synonym Cyrtandromoea repens
+Gomphostemma curtisii,isotype,BM,,Ridley,14446,1909-07,Temengor [Temengo],Perak,Malaysia,"Type, p.88",type of synonym Cyrtandromoea repens
+Gomphostemma curtisii,isotype,SING,SING0091067,Ridley,14446,1909-07,Temengor [Temengo],Perak,Malaysia,"Type, p.88",type of synonym Cyrtandromoea repens
+Gomphostemma javanicum,lectotype,L,L0003700,Blume,s.n.,,G. Gede,Java,Indonesia,"Type, p.90",type of basionym Prasium javanicum
+Gomphostemma javanicum,isolectotype,L,,Blume,s.n.,,G. Gede,Java,Indonesia,"Type, p.90",4 sheets; type of basionym Prasium javanicum
+Gomphostemma javanicum,lectotype,K,,Wallich Cat.,2154,,Tavoy,,Myanmar,"Type, p.90",type of synonym Gomphostemma oblongum; collected by Gomez s.n.
+Gomphostemma javanicum,isolectotype,K-W,K001115337,Wallich Cat.,2154,,Tavoy,,Myanmar,"Type, p.90",type of synonym Gomphostemma oblongum; collected by Gomez s.n.
+Gomphostemma javanicum,holotype,K,K000501134,Ridley,s.n.,1921-01-22,Semangkok Pass,Selangor,Malaysia,"Type, p.90",type of synonym Gomphostemma oblongum var. setosa
+Gomphostemma javanicum var. lacteum,lectotype,K,K000501135,Mohd Nur,SFN 11075,1923-08-27,"Fraser’s Hill, Pine Tree Hill",Pahang,Malaysia,"Type, p.92",type of basionym Gomphostemma lacteum; here selected
+Gomphostemma javanicum var. scortechinii,lectotype,CAL,CAL0000007151,Scortechini,1225,1884-09,G. Hijau [G. Tujok],Perak,Malaysia,"Type, p.93",selected by Bongcheewin et al.; type of basionym Gomphostemma scortechinii
+Gomphostemma javanicum var. scortechinii,isolectotype,CAL,CAL0000007150,Scortechini,1225,1884-09,G. Hijau [G. Tujok],Perak,Malaysia,"Type, p.93",type of basionym Gomphostemma scortechinii
+Gomphostemma javanicum var. scortechinii,isolectotype,CAL,CAL0000007152,Scortechini,1225,1884-09,G. Hijau [G. Tujok],Perak,Malaysia,"Type, p.93",type of basionym Gomphostemma scortechinii
+Gomphostemma javanicum var. scortechinii,isolectotype,CAL,CAL0000007153,Scortechini,1225,1884-09,G. Hijau [G. Tujok],Perak,Malaysia,"Type, p.93",type of basionym Gomphostemma scortechinii
+Gomphostemma javanicum var. serratifolium,holotype,KEP,128092,Corner,SFN 31627,1936-07-26,Grik,Perak,Malaysia,"Type, p.94",new variety; type given in the diagnosis
+Gomphostemma javanicum var. serratifolium,isotype,K,,Corner,SFN 31627,1936-07-26,Grik,Perak,Malaysia,"Type, p.94",new variety; type given in the diagnosis
+Gomphostemma javanicum var. serratifolium,isotype,SING,,Corner,SFN 31627,1936-07-26,Grik,Perak,Malaysia,"Type, p.94",new variety; type given in the diagnosis
+Gomphostemma microcalyx,lectotype,K,K000249838,Kunstler,10445,,Ulu Bubong,Selangor,Malaysia,"Type, p.96","King’s Coll.; state printed ""Selangor [Perak]"""
+Gomphostemma microcalyx,isolectotype,CAL,,Kunstler,10445,,Ulu Bubong,Selangor,Malaysia,"Type, p.96","King’s Coll.; state printed ""Selangor [Perak]"""
+Hyptis brevipes,holotype,P,P00136212,Bonpland,1583,1801-05,Rio Magdalena,,Colombia,"Type, p.98","country printed ""Columbia"""
+Hyptis brevipes,isotype,P,,Bonpland,1583,1801-05,Rio Magdalena,,Colombia,"Type, p.98","country printed ""Columbia"""
+Hyptis brevipes,syntype,G-DEL,G00437857,Delessert,,1835,Penang [Pulo-Pinang],Penang,Malaysia,"Type, p.98","type of synonym Hyptis brevipes var. serrata; printed ""Delessert ann. 1835""; other syntypes not listed (see Suddee et al., 2004)"
+Hyptis capitata,possible holotype,,,,,,"[icon] Plumier, Plantarum Americanum Fasciculus Primus 7 (1758) t. 163, f. 2",,,"Type, p.99",status not printed; an illustration
+Hyptis capitata,holotype,BR,BR0000005111350,Galeotti,679,1840,Vera-Cruz,,Mexico,"Type, p.99",type of synonym Hyptis rhomboidea
+Isodon lophanthoides,neotype,K-W,K000639595,Wallich Cat.,2742B,,Kumaon,,India,"Type, p.102",type of basionym Hyssopus lophanthoides; collected by Robert Blinkworth
+Isodon lophanthoides,isoneotype,BM,,Wallich Cat.,2742B,,Kumaon,,India,"Type, p.102",type of basionym Hyssopus lophanthoides; collected by Robert Blinkworth
+Isodon lophanthoides,isoneotype,K,,Wallich Cat.,2742B,,Kumaon,,India,"Type, p.102",type of basionym Hyssopus lophanthoides; collected by Robert Blinkworth
+Leonurus japonicus,possible holotype,,,,,,"[icon] Houttuyn, Nat. Hist. 9 (1778) t. 57, Fig. 1",,,"Type, p.105",status not printed; an illustration
+Leucas decemdentata,possible holotype,B-W,10949,,,,Societatis insulis,,,"Type, p.108","type of basionym Phlomis decemdentata; printed ""sine coll. B""; status not printed"
+Leucas decemdentata,holotype,BM,BM000796343,Banks & Solander,s.n.,1770,,,Australia,"Type, p.108",type of synonym Leucas flaccida
+Leucas decemdentata,holotype,K-W,K001115009,Wallich Cat.,2054.1,1821,,,Nepal,"Type, p.108",type of synonym Leucas mollissima
+Leucas decemdentata,isotype,E,E00301305,Wallich Cat.,2054.1,1821,,,Nepal,"Type, p.108",type of synonym Leucas mollissima
+Leucas lavandulifolia,possible holotype,LINN,,Burman,s.n.,,,,India,"Type, p.110",status not printed
+Leucas zeylanica,possible holotype,BM,BM000621228,Herb. Hermann,"1: 1, No. 227",,,,,"Type, p.111",type of basionym Phlomis zeylanica; status not printed
+Leucas zeylanica,possible holotype,,,Hance,s.n.,,,,Singapore,"Type, p.111",type of synonym Leucas malayana; not located; status not printed
+Mesosphaerum suaveolens,lectotype,LINN,737.6,Browne,s.n.,,,,Jamaica,"Type, p.113",type of basionym Ballota suaveolens
+Mosla dianthera,lectotype,,,,,,[icon] Roxburgh Icon. Roxb. t. 1517,,,"Type, p.115",type of basionym Lycopus diantherus; an illustration
+Ocimum africanum,neotype,K,K000911679,Talmy,76,1868,Cochinchine,,Vietnam,"Type, p.120","printed ""neo"" and ""isoneo"", after the entry for Ocimum americanum auct. non L."
+Ocimum africanum,isoneotype,P,,Talmy,76,1868,Cochinchine,,Vietnam,"Type, p.120","printed ""neo"" and ""isoneo"", after the entry for Ocimum americanum auct. non L."
+Ocimum americanum,lectotype,LINN,749.9,Herb. Linn.,,,America,,,"Type, p.122",
+Ocimum americanum,possible holotype,K,,Pushpangadan & Sobti,1,,,Kerala,India,"Type, p.122","epitype, not the original type; printed ""?holotype"""
+Ocimum americanum,possible holotype,,,,,,[icon] Bot. Mag. (1823) t. 2452,,,"Type, p.122","type of synonym Ocimum canum; an illustration; cultivated, seed from China; status not printed"
+Ocimum basilicum,lectotype,LINN,749.5,Linnean Herbarium,,,Western Asia,,,"Type, p.122",
+Ocimum gratissimum,neotype,LINN,749.2,Linnean Herbarium,,,"Cultivated in Uppsala, originally from India",,,"Type, p.122",
+Ocimum tenuiflorum,lectotype,LINN,749.13,Linnean Herbarium,,,‘Habitat in Malabaria’ Cultivated in Uppsala,,,"Type, p.120",
+Ocimum tenuiflorum,lectotype,LINN,749.7,Linnean Herbarium,,,‘Habitat in India’ Cultivated in Uppsala,,,"Type, p.120",type of synonym Ocimum sanctum
+Orthosiphon aristatus,lectotype,L,L0003732,Blume,1091,,[Batavia],Java,Indonesia,"Type, p.123",type of basionym Ocimum aristatum
+Orthosiphon aristatus,isolectotype,L,,Blume,1091,,[Batavia],Java,Indonesia,"Type, p.123",type of basionym Ocimum aristatum
+Orthosiphon aristatus,isolectotype,NY,,Blume,1091,,[Batavia],Java,Indonesia,"Type, p.123",type of basionym Ocimum aristatum
+Orthosiphon aristatus,syntype,G-DC,,Wallich Cat.,2727A,1826-11-26,Taong Dong Avae,,Myanmar,"Type, p.124",microfiche; type of synonym Orthosiphon stamineus
+Orthosiphon aristatus,syntype,K,,Wallich Cat.,2727A,1826-11-26,Taong Dong Avae,,Myanmar,"Type, p.124",Herb. Benth.; type of synonym Orthosiphon stamineus
+Orthosiphon aristatus,syntype,K-W,K001116956,Wallich Cat.,2727A,1826-11-26,Taong Dong Avae,,Myanmar,"Type, p.124",type of synonym Orthosiphon stamineus
+Orthosiphon aristatus,syntype,K,,Wallich Cat.,2727B,1827-05-16,"Martaban [Attran, Martabania]",,Myanmar,"Type, p.124",Herb. Benth.; type of synonym Orthosiphon stamineus
+Orthosiphon aristatus,syntype,K-W,K001116957,Wallich Cat.,2727B,1827-05-16,"Martaban [Attran, Martabania]",,Myanmar,"Type, p.124",type of synonym Orthosiphon stamineus
+Paraphlomis javanica,lectotype,L,L0003739,Blume,1462,,G. Salak,Java,Indonesia,"Type, p.127",type of basionym Leonurus javanicus
+Paraphlomis javanica,holotype,K-W,K001115040,Wallich Cat.,2067,,"Pundua [India, Khasia]",,Bangladesh,"Type, p.127",type of synonym Phlomis rugosa; collected by De Silva
+Paraphlomis javanica,isotype,E,E00301980,Wallich Cat.,2067,,"Pundua [India, Khasia]",,Bangladesh,"Type, p.127",type of synonym Phlomis rugosa; collected by De Silva
+Paraphlomis javanica,isotype,E,,Wallich Cat.,2067,,"Pundua [India, Khasia]",,Bangladesh,"Type, p.127","printed ""E00301980 & 1981""; type of synonym Phlomis rugosa; collected by De Silva"
+Paraphlomis javanica,isotype,HBG,HBG518379,Wallich Cat.,2067,,"Pundua [India, Khasia]",,Bangladesh,"Type, p.127",type of synonym Phlomis rugosa; collected by De Silva
+Paraphlomis javanica,isotype,P,,Wallich Cat.,2067,,"Pundua [India, Khasia]",,Bangladesh,"Type, p.127",type of synonym Phlomis rugosa; collected by De Silva
+Peronema canescens,lectotype,K-W,K001132182,Wallich Cat.,9075,,origin unknown,,,"Type, p.129",
+Peronema canescens,isolectotype,K,,Wallich Cat.,9075,,origin unknown,,,"Type, p.129",2 sheets
+Petraeovitex bambusetorum,lectotype,K,K000735724,Kunstler,8765,1886-04,Ulu Kerling,Selangor,Malaysia,"Type, p.133","state printed ""Selangor [Perak]"""
+Petraeovitex bambusetorum,isolectotype,CAL,CAL0000020413,Kunstler,8765,1886-04,Ulu Kerling,Selangor,Malaysia,"Type, p.133","state printed ""Selangor [Perak]"""
+Petraeovitex bambusetorum,holotype,K,K000735745,Haviland,1913,1892-11-03,Gn. Pueh [Mount Po],Sarawak,Malaysia,"Type, p.133",type of synonym Petraeovitex bambusetorum f. simplicifolia
+Petraeovitex bambusetorum,isotype,CAL,,Haviland,1913,1892-11-03,Gn. Pueh [Mount Po],Sarawak,Malaysia,"Type, p.133",type of synonym Petraeovitex bambusetorum f. simplicifolia
+Petraeovitex membranacea,possible holotype,PNH,,Ramos,1372,1920,Sandakan,Sabah,Malaysia,"Type, p.135","printed ""PNH?†"""
+Petraeovitex membranacea,isotype,A,A00095334,Ramos,1372,1920,Sandakan,Sabah,Malaysia,"Type, p.135",
+Petraeovitex membranacea,isotype,K,,Ramos,1372,1920,Sandakan,Sabah,Malaysia,"Type, p.135",
+Petraeovitex membranacea var. malesiana,holotype,BM,BM000906493,Haviland & Hose,1913,1893,"Bau, Mt Singai [Singhi]",Sarawak,Malaysia,"Type, p.136",sheet 1913B
+Petraeovitex membranacea var. malesiana,isotype,K,K000735739,Haviland & Hose,1913,1893,"Bau, Mt Singai [Singhi]",Sarawak,Malaysia,"Type, p.136",sheet 1913A
+Petraeovitex membranacea var. malesiana,isotype,L,,Haviland & Hose,1913,1893,"Bau, Mt Singai [Singhi]",Sarawak,Malaysia,"Type, p.136",sheet 1913E
+Petraeovitex scortechinii,lectotype,K,K000735717,Scortechini,753,,,Perak,Malaysia,"Type, p.137",
+Petraeovitex scortechinii,isolectotype,CAL,,Scortechini,753,,,Perak,Malaysia,"Type, p.137",
+Petraeovitex wolfei,holotype,SING,SING0065701,Wolfe & Kadir,SFN 21452,1938-09-02,"Selamban, Jeniang Road, 103/4 milestone, Sg. Patani",Kedah,Malaysia,"Type, p.139",
+Petraeovitex wolfei,isotype,SING,,Wolfe & Kadir,SFN 21452,1938-09-02,"Selamban, Jeniang Road, 103/4 milestone, Sg. Patani",Kedah,Malaysia,"Type, p.139",2 sheets
+Platostoma hispidum,lectotype,,,,,,"[icon] Rheede, Hort. Malab. 9 (1689) 141, t. 72",,,"Type, p.142",type of basionym Gomphrena hispida; an illustration
+Platostoma hispidum,holotype,G,,Kleynhoff,s.n.,,,,India,"Type, p.142",type of synonym Prunella indica
+Platostoma hispidum,holotype,B,,Heyne,s.n.,,India Orientalis,,India,"Type, p.142","printed ""B destr.""; type of synonym Ocimum capitatum"
+Platostoma hispidum,isotype,L,L0003681,Heyne,s.n.,,India Orientalis,,India,"Type, p.142",type of synonym Ocimum capitatum
+Pogostemon auricularius,lectotype,BM,BM000628194,Herb. Hermann,"4:42, no.411",,,,,"Type, p.145",type of basionym Mentha auricularia
+Pogostemon heyneanus,possible holotype,K-W,K001113380,Heyne,s.n.,,,,India,"Type, p.147",status not printed
+Pogostemon verticillatus,holotype,K-W,K001113402,Wallich Cat.,1544,,Sylhet [Sillet],,Bangladesh,"Type, p.148",type of basionym Dysophylla verticillata; collected by Bruce
+Premna interrupta,holotype,G-DC,,Wallich Cat.,1778,1821,,,Nepal,"Type, p.151",
+Premna interrupta,isotype,BM,,Wallich Cat.,1778,1821,,,Nepal,"Type, p.151",
+Premna interrupta,isotype,K,,Wallich Cat.,1778,1821,,,Nepal,"Type, p.151",
+Premna interrupta,isotype,K-W,,Wallich Cat.,1778,1821,,,Nepal,"Type, p.151",
+Premna interrupta,isotype,SING,,Wallich Cat.,1778,1821,,,Nepal,"Type, p.151",
+Premna interrupta,holotype,CAL,,Derry (Curtis),3701,,Bt. Larut,Perak,Malaysia,"Type, p.151",type of synonym Premna derryana
+Premna interrupta,isotype,K,,Derry (Curtis),3701,,Bt. Larut,Perak,Malaysia,"Type, p.151",type of synonym Premna derryana
+Premna interrupta,isotype,SING,,Derry (Curtis),3701,,Bt. Larut,Perak,Malaysia,"Type, p.151",type of synonym Premna derryana
+Premna odorata,neotype,BRI,,PNH (Tadena),9602,1949-02-28,"Laguna Prov., Mt. Makiling",,Philippines,"Type, p.153","printed ""without collector. PNH (Tadena) 9602"""
+Premna odorata,isoneotype,BM,,PNH (Tadena),9602,1949-02-28,"Laguna Prov., Mt. Makiling",,Philippines,"Type, p.153","printed ""without collector. PNH (Tadena) 9602"""
+Premna odorata,lectotype,K,K000645905,Griffith,KD 6020,,,Melaka,Malaysia,"Type, p.153",Herb. Hook.f.; type of synonym Premna flavescens var. rubens; here designated
+Premna serratifolia,lectotype,LINN,782.4,Koenig,s.n.,,,,India,"Type, p.154",in Herb. Linn.
+Premna serratifolia,lectotype,BM-HERM,BM000621490,Hermann,2:1,,,,Sri Lanka,"Type, p.154",type of synonym Cornutia corymbosa
+Premna serratifolia,holotype,BM,,Brown,s.n.,1802-11,Prince of Wales Island,,Australia,"Type, p.154",type of synonym Premna obtusifolia; = Bennett 2324
+Premna serratifolia,syntype,L,,Reinwardt,s.n.,,,Java,Indonesia,"Type, p.154",type of synonym Premna foetida
+Premna serratifolia,holotype,G,,Wallich Cat.,1781,,Cape Rochado [Caput Rochado freti Malayani],Negeri Sembilan,Malaysia,"Type, p.154",type of synonym Premna divaricata
+Premna serratifolia,isotype,K-W,K001114155,Wallich Cat.,1781,,Cape Rochado [Caput Rochado freti Malayani],Negeri Sembilan,Malaysia,"Type, p.154",type of synonym Premna divaricata
+Premna serratifolia,lectotype,K,K000645926,Griffith,6030,,Pulau Jawa,Melaka,Malaysia,"Type, p.154",type of synonym Premna integrifolia var. angustior; here designated
+Premna serratifolia,isolectotype,K,K000645927,Griffith,6030,,Pulau Jawa,Melaka,Malaysia,"Type, p.154",type of synonym Premna integrifolia var. angustior; here designated
+Premna serratifolia,holotype,K,K000645986,Maingay,1766,,,Melaka,Malaysia,"Type, p.154",type of synonym Premna punctulata; = Maingay KD 1200
+Premna serratifolia,isotype,NY,,Maingay,1766,,,Melaka,Malaysia,"Type, p.154",type of synonym Premna punctulata; = Maingay KD 1200
+Premna serratifolia,holotype,K,K000645941,Wray,200,,Tapah [Tapa],Perak,Malaysia,"Type, p.154",type of synonym Premna wrayi
+Premna serratifolia,lectotype,K,K000645945,King’s Collector,5949,1884-04,Gopeng,Perak,Malaysia,"Type, p.154",type of synonym Premna kunstleri; here designated
+Premna serratifolia,isolectotype,TEX,,King’s Collector,5949,1884-04,Gopeng,Perak,Malaysia,"Type, p.154",type of synonym Premna kunstleri; here designated
+Premna serratifolia,holotype,,,Ridley,s.n.,,"Pekan, on sands-hills",Pahang,Malaysia,"Type, p.154",type of synonym Premna integrifolia var. minor; not located
+Premna sterculiifolia,lectotype,K,K000645908,Wray,1828,1888-04,Taiping Waterfall,Perak,Malaysia,"Type, p.157",
+Premna sterculiifolia,holotype,CAL,,Wray,2719,1888-08,sea-coast at Matang,Perak,Malaysia,"Type, p.157",type of synonym Premna littoralis
+Premna sterculiifolia,isotype,K,K000645911,Wray,2719,1888-08,sea-coast at Matang,Perak,Malaysia,"Type, p.157",type of synonym Premna littoralis
+Premna sterculiifolia,holotype,CAL,,Scortechini,273,,,Perak,Malaysia,"Type, p.157",type of synonym Premna sterculifolia var. cordata
+Premna sterculiifolia,isotype,K,K000645910,Scortechini,273,,,Perak,Malaysia,"Type, p.157",type of synonym Premna sterculifolia var. cordata
+Premna tomentosa,holotype,B-Willd,,Klein,,1795,Madras,,India,"Type, p.159",
+Premna tomentosa,lectotype,G-DC,,Wallich Cat.,1779.1,1827,"Kyaikkami, Amherst",,Myanmar,"Type, p.159",type of synonym Premna pyramidata; here designated
+Premna tomentosa,isolectotype,BM,,Wallich Cat.,1779.1,1827,"Kyaikkami, Amherst",,Myanmar,"Type, p.159",type of synonym Premna pyramidata; here designated
+Premna tomentosa,isolectotype,K-W,K001114152,Wallich Cat.,1779.1,1827,"Kyaikkami, Amherst",,Myanmar,"Type, p.159",type of synonym Premna pyramidata; here designated
+Premna trichostoma,holotype,L,,Horsfield,s.n.,1802/1818,Banjarmasin [Banjarmas],Kalimantan,Indonesia,"Type, p.160","date printed ""1802–1818"""
+Premna trichostoma,isotype,BM,BM000950197,Horsfield,s.n.,1802/1818,Banjarmasin [Banjarmas],Kalimantan,Indonesia,"Type, p.160","date printed ""1802–1818"""
+Premna trichostoma,isotype,K,,Horsfield,s.n.,1802/1818,Banjarmasin [Banjarmas],Kalimantan,Indonesia,"Type, p.160","date printed ""1802–1818"""
+Premna trichostoma,lectotype,CAL,,King’s Collector,7247,1885-02,Larut,Perak,Malaysia,"Type, p.160",type of synonym Premna perakensis; here designated
+Premna trichostoma,isolectotype,K,K000646688,King’s Collector,7247,1885-02,Larut,Perak,Malaysia,"Type, p.160",type of synonym Premna perakensis; here designated
+Premna trichostoma,lectotype,CAL,,Ridley,6826,1895-07,Gardens Jungle,,Singapore,"Type, p.160",type of synonym Premna ridleyi; here designated
+Premna trichostoma,isolectotype,K,K000646690,Ridley,6826,1895-07,Gardens Jungle,,Singapore,"Type, p.160",type of synonym Premna ridleyi; here designated
+Rotheca serrata,lectotype,LINN,809/5,,,,,,India,"Type, p.163","type of synonym Clerodendrum serratum (homotypic with basionym Volkameria serrata); printed ""Anon."""
+Rotheca serrata,lectotype,K-W,K001114257,De Silva,EIC 1810/1,,Sylhet,,Bangladesh,"Type, p.163",type of synonym Clerodendrum serratum var. wallichii
+Salvia misella,holotype,P-Bonpl.,,Humboldt & Bonpland,s.n.,,,Guerrero,Mexico,"Type, p.166",
+Scutellaria discolor,lectotype,K,K000820797,Wallich Cat.,2134,,Silhet,,Bangladesh,"Type, p.169",designated here by A.J. Paton
+Scutellaria discolor,isolectotype,K,K000820798,Wallich Cat.,2134,,Silhet,,Bangladesh,"Type, p.169",
+Scutellaria discolor,isolectotype,K-W,K000639588,Wallich Cat.,2134,,Silhet,,Bangladesh,"Type, p.169",
+Sphenodesme pentandra,holotype,,,Jack,s.n.,,,Penang,Malaysia,"Type, p.172","printed ""holotype herbarium†"""
+Sphenodesme pentandra,isotype,E,E00301139,Jack,s.n.,,,Penang,Malaysia,"Type, p.172",
+Sphenodesme pentandra,lectotype,K,K000646292,Wallich Cat.,1735.1,,,Penang,Malaysia,"Type, p.172",type of synonym Congea jackiana
+Sphenodesme pentandra,isolectotype,BM,,Wallich Cat.,1735.1,,,Penang,Malaysia,"Type, p.172",type of synonym Congea jackiana
+Sphenodesme pentandra,isolectotype,K-W,K001114023,Wallich Cat.,1735.1,,,Penang,Malaysia,"Type, p.172",type of synonym Congea jackiana
+Sphenodesme pentandra var. wallichiana,possible holotype,G-DC,,Wallich Cat.,1734,,Sylhet,,Bangladesh,"Type, p.175",type of basionym Sphenodesme wallichiana; status not printed
+Sphenodesme racemosa var. racemosa,possible syntype,BM,BM000950245,Griffith,s.n.,1845,,Melaka,Malaysia,"Type, p.175",type of basionym Viticastrum racemosum; status not printed
+Sphenodesme racemosa var. racemosa,possible syntype,K,K000646266–68,Griffith,s.n.,1845,,Melaka,Malaysia,"Type, p.175",barcode range; type of basionym Viticastrum racemosum; status not printed
+Sphenodesme racemosa var. racemosa,lectotype,K-W,K001114030,Wallich Cat.,1738,,Telok [Tulloh] Bahang,Penang,Malaysia,"Type, p.175",type of synonym Sphenodesme barbata; collected by Porter
+Sphenodesme racemosa var. racemosa,isolectotype,BM,BM000950246,Wallich Cat.,1738,,Telok [Tulloh] Bahang,Penang,Malaysia,"Type, p.175",type of synonym Sphenodesme barbata; collected by Porter
+Sphenodesme triflora var. triflora,holotype,K,K000646315,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.178",
+Sphenodesme triflora var. triflora,isotype,K,,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.178",
+Sphenodesme triflora var. triflora,isotype,NY,,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.178",
+Stachys sylvatica,lectotype,BM,BM000646043,Herb Clifford,309 Stachys I,,,,,"Type, p.217",taxon of uncertain status in this treatment
+Teijsmanniodendron coriaceum,lectotype,K,K000722357,Griffith,KD 6065,,,Melaka,Malaysia,"Type, p.182",type of basionym Vitex coriacea
+Teijsmanniodendron coriaceum,isolectotype,SING,,Griffith,KD 6065,,,Melaka,Malaysia,"Type, p.182",type of basionym Vitex coriacea
+Teijsmanniodendron hollrungii,holotype,B,,Hollrung,377,1886,Hatzfeldhafen,,Papua New Guinea,"Type, p.184",type of basionym Vitex hollrungii
+Teijsmanniodendron hollrungii,isotype,BO,,Hollrung,377,1886,Hatzfeldhafen,,Papua New Guinea,"Type, p.184",type of basionym Vitex hollrungii
+Teijsmanniodendron hollrungii,isotype,K,K000755699,Hollrung,377,1886,Hatzfeldhafen,,Papua New Guinea,"Type, p.184",type of basionym Vitex hollrungii
+Teijsmanniodendron hollrungii,holotype,,,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.184",not found; type of synonym Vitex simplicifolia
+Teijsmanniodendron hollrungii,isotype,K,K000223313,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.184",type of synonym Vitex simplicifolia
+Teijsmanniodendron hollrungii,lectotype,K,K000498100,Ridley,7990,1896-03,"Manjung, Teluk Sera",Perak,Malaysia,"Type, p.184",type of synonym Vitex clarkeana; here designated
+Teijsmanniodendron holophyllum,lectotype,K,K000498353,Governor Creagh [= Hugh Low],s.n.,1895-04,Sandakan,Sabah,Malaysia,"Type, p.185",type of basionym Vitex holophylla; designated here
+Teijsmanniodendron pteropodum,holotype,L,,Teijsmann,s.n.,,"Palembang, Dangku Lematang",Sumatra,Indonesia,"Type, p.186",type of basionym Vitex pteropoda
+Teijsmanniodendron pteropodum,isotype,BO,,Teijsmann,s.n.,,"Palembang, Dangku Lematang",Sumatra,Indonesia,"Type, p.186",type of basionym Vitex pteropoda
+Teijsmanniodendron pteropodum,isotype,K,,Teijsmann,s.n.,,"Palembang, Dangku Lematang",Sumatra,Indonesia,"Type, p.186",type of basionym Vitex pteropoda
+Teijsmanniodendron pteropodum,syntype,K,,Wray,2029,1888-06,Simpang,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,A,A00096021,Wray,2029,1888-06,Simpang,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498088,Wray,2254,,,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498089,Wray,2305,1888-07,Simpang,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498086,King’s Collector,2064,1881-07,near Larut,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498090,Kunstler,6187,1884-05,Gopeng,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498087,King’s Collector,6874,1884-11,near Larut,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron pteropodum,syntype,K,K000498085,King’s Collector,8299,1885-11,near Larut,Perak,Malaysia,"Type, p.186",type of synonym Vitex peralata
+Teijsmanniodendron simplicifolium,holotype,PNH,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,A,A00096022,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,BISH,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,BM,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,BO,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,K,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,L,L0003965,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,NY,,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicifolium,isotype,SING,SING0067997,Elmer,21837,1922-10/1923-03,"Tawau [Tawao], Elphinstone Province",Sabah,Malaysia,"Type, p.189","date printed ""Oct 1922–March 1923"""
+Teijsmanniodendron simplicioides,holotype,BO,,van der Zwaan,1074 (bb 19034),1934-05-28,Berau Betemuan [Berouw Betemoean],Kalimantan,Indonesia,"Type, p.190",
+Teijsmanniodendron simplicioides,isotype,A,,van der Zwaan,1074 (bb 19034),1934-05-28,Berau Betemuan [Berouw Betemoean],Kalimantan,Indonesia,"Type, p.190",
+Teijsmanniodendron simplicioides,isotype,BO,,van der Zwaan,1074 (bb 19034),1934-05-28,Berau Betemuan [Berouw Betemoean],Kalimantan,Indonesia,"Type, p.190",
+Teijsmanniodendron simplicioides,isotype,L,L0003966,van der Zwaan,1074 (bb 19034),1934-05-28,Berau Betemuan [Berouw Betemoean],Kalimantan,Indonesia,"Type, p.190",
+Teijsmanniodendron simplicioides,isotype,NY,,van der Zwaan,1074 (bb 19034),1934-05-28,Berau Betemuan [Berouw Betemoean],Kalimantan,Indonesia,"Type, p.190",
+Teijsmanniodendron sinclairii,holotype,SING,SING0067998,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Teijsmanniodendron sinclairii,isotype,BO,,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Teijsmanniodendron sinclairii,isotype,E,,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Teijsmanniodendron sinclairii,isotype,K,K000722400,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Teijsmanniodendron sinclairii,isotype,K,K000722401,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Teijsmanniodendron sinclairii,isotype,L,L0003967,Sinclair & Kiah,SFN 40877,1955-09-18,"Kuala Terengganu, Besut Road, Sg. Nerus riverbank",Terengganu,Malaysia,"Type, p.192",
+Vitex bicolor,holotype,B-W,11709,Herb. Willd.,,,"‘Habitat in India Orientale’, cult. Hort. Berlin from seeds sent by Klein (‘Ind. 1797’)",,,"Type, p.195",
+Vitex gamosepala,holotype,K,K000223173,Griffith,6065,,"Cheng [Malacca, Chang Rgingull]",Melaka,Malaysia,"Type, p.196",same number as the type of Vitex coriacea (Griffith KD 6065)
+Vitex gamosepala,isotype,NY,,Griffith,6065,,"Cheng [Malacca, Chang Rgingull]",Melaka,Malaysia,"Type, p.196",same number as the type of Vitex coriacea (Griffith KD 6065)
+Vitex gamosepala,lectotype,K,K000270638,Ridley,10096,1898-12,Seremban,Negeri Sembilan,Malaysia,"Type, p.197",type of synonym Vitex gamosepala var. scortechinii
+Vitex gamosepala,lectotype,K,K000270639,King’s Collector,10605,1886-07,Ulu Bubong,Selangor,Malaysia,"Type, p.197","type of synonym Vitex gamosepala var. kunstleri; here selected; state printed ""Selangor [Perak]"""
+Vitex glabrata,lectotype,MEL,MEL97917,Brown,s.n.,1803-01-15,‘Groote Eylandt’,,Australia,"Type, p.199","printed ""Bennets 2319"""
+Vitex glabrata,isolectotype,BM,BM001122145,Brown,s.n.,1803-01-15,‘Groote Eylandt’,,Australia,"Type, p.199","printed ""Bennets 2319"""
+Vitex glabrata,isolectotype,MEL,MEL97916,Brown,s.n.,1803-01-15,‘Groote Eylandt’,,Australia,"Type, p.199","printed ""Bennets 2319"""
+Vitex longisepala,lectotype,K,K000223364,Wray,1319,,Tapah [Tapa],Perak,Malaysia,"Type, p.200",
+Vitex longisepala,holotype,KLU,KLU13197,Mahmud bin Sider,s.n.,1969-12,"Klang area, Telok FR",Selangor,Malaysia,"Type, p.200",type of synonym Vitex longisepala var. longipes; also photo at NY
+Vitex longisepala,holotype,NY,,Sinclair,9887,1958-10-28,G. Bubu FR,Perak,Malaysia,"Type, p.200",type of synonym Vitex vestita var. bracteata
+Vitex longisepala,isotype,E,E00301355,Sinclair,9887,1958-10-28,G. Bubu FR,Perak,Malaysia,"Type, p.200",type of synonym Vitex vestita var. bracteata
+Vitex longisepala,isotype,K,,Sinclair,9887,1958-10-28,G. Bubu FR,Perak,Malaysia,"Type, p.200",type of synonym Vitex vestita var. bracteata
+Vitex longisepala,isotype,L,,Sinclair,9887,1958-10-28,G. Bubu FR,Perak,Malaysia,"Type, p.200",type of synonym Vitex vestita var. bracteata
+Vitex millsii,holotype,SING,SING 0070598,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex millsii,isotype,BM,,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex millsii,isotype,BO,,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex millsii,isotype,K,K000223188,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex millsii,isotype,NY,NY00138487,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex millsii,isotype,SING,SING 0070599,Henderson,SFN 17958,1925-11-24,"Cameron Highlands, Robinson Falls",Pahang,Malaysia,"Type, p.202",
+Vitex negundo,holotype,LINN,811/8,Linnaeus,,,,,India,"Type, p.202",
+Vitex pinnata,holotype,BM,BM000621283,Hermann,s.n.,,"‘the Pistacio-vitex’ [vol 1: 16, no: 415]",,Sri Lanka,"Type, p.204",type of synonym Vitex pubescens
+Vitex pinnata,holotype,KLU,KLU001091,Mahmud Kasim bin Rajab,91,1960-06-03,along roadside at Damansara,Selangor,Malaysia,"Type, p.204",type of synonym Vitex pinnata f. glabrescens
+Vitex quinata,holotype,P,P00150903,Loureiro,s.n.,,Canton [Canto Sinar],,China,"Type, p.206",type of basionym Cornutia quinata; also photo at K
+Vitex quinata,possible holotype,K-W,K001114061,Wallich Cat.,1745,,,,,"Type, p.206","type of synonym Vitex heterophylla; printed ""HBC""; status not printed"
+Vitex quinata,lectotype,K,K000270139,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,K,K000270137,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,M,M0111723,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,LL,LL00375287,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,NY,NY00138494,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,S,S-G-6396,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex quinata,isolectotype,U,U0041036,Griffith,6064,,,Melaka,Malaysia,"Type, p.206",type of synonym Vitex urceolata; here selected
+Vitex rotundifolia,holotype,LINN-SM,,Thunberg,s.n.,,,,Japan,"Type, p.208",Hb. Thunb. 14619
+Vitex rotundifolia,isotype,UPS-THUNB,,Thunberg,s.n.,,,,Japan,"Type, p.208",Hb. Thunb. 14619
+Vitex rotundifolia,holotype,UPS-THUNB,,Bladh,s.n.,,Macao,,China,"Type, p.208",type of synonym Vitex ovata; Hb. Thunb. 14618
+Vitex rotundifolia,lectotype,K,K000270929,Ridley,s.n.,,,Kelantan,Malaysia,"Type, p.208",type of synonym Vitex trifolia var. repens
+Vitex rotundifolia,isolectotype,SING,,Ridley,s.n.,,,Kelantan,Malaysia,"Type, p.208",type of synonym Vitex trifolia var. repens
+Vitex rotundifolia,holotype,L,L0003970,Bloembergen,3894,1939-04-22,"Kisar, E of Wonreli",Lesser Sunda Island,Indonesia,"Type, p.208",type of synonym Vitex trifolia subsp. litoralis
+Vitex siamica,lectotype,K,K000223194,Anonymous,1683,1888-08,"Tarutao [Teruto, Langkawi Archipelago]",,Thailand,"Type, p.209",
+Vitex trifolia,holotype,LINN,LINN 811.7,Herb. Linn.,,,,,India,"Type, p.210",
+Vitex vestita,lectotype,K,K000182557,Wallich Cat.,1750,,Toong-Dong Avae,,Myanmar,"Type, p.212","country printed ""Myanmar [East India]"""
+Vitex vestita,isolectotype,K-W,K001114088,Wallich Cat.,1750,,Toong-Dong Avae,,Myanmar,"Type, p.212","country printed ""Myanmar [East India]"""
+Volkameria inermis,lectotype,LINN,809/3,,s.n.,,,,India,"Type, p.214","type of synonym Clerodendrum inerme; printed ""Anon."""
+Volkameria inermis,lectotype,BM,,Roxburgh,s.n.,,,,India,"Type, p.214",type of synonym Volkameria neriifolia
+Clerodendrum hendersonii,figure specimen,,,Kiew,RK 4736,,,,,"Figure 5, p.41",part A
+Clerodendrum hendersonii,figure specimen,,,,FRI 83986,,,,,"Figure 5, p.41",parts B–F
+Clerodendrum lankawiense,figure specimen,,,,FRI 68358,,,,,"Figure 6, p.45",
+Clerodendrum myrmecophilum,figure specimen,,,,FRI 29028,,,,,"Figure 7, p.47",
+Coleus hairulii,figure specimen,,,,FRI 94402,,,,,"Figure 9, p.60",number of the type
+Coleus rafidahiae,figure specimen,,,,FRI 87271,,,,,"Figure 10, p.64",number of the type
+Congea forbesii var. ridleyana,figure specimen,,,Ridley,6993,,,,,"Figure 11, p.71",number of the type
+Congea griffithiana,figure specimen,,,Curtis,2962,,,,,"Figure 12, p.73",number of the type
+Glossocarya mollis,figure specimen,,,,FRI 66773,,,,,"Figure 14, p.78",
+Gmelina elliptica,figure specimen,,,,FRI 66772,,,,,"Figure 15, p.83",parts A–C
+Gmelina elliptica,figure specimen,,,,FRI 27167,,,,,"Figure 15, p.83",parts D–I
+Gomphostemma javanicum var. serratifolium,figure specimen,,,Corner,SFN 31627,,,,,"Figure 16, p.95",number of the type
+Isodon lophanthoides,figure specimen,,,,FRI 60863,,,,,"Figure 18, p.103",caption names var. lophanthoides
+Leucas decemdentata,figure specimen,,,,FRI 70639,,,,,"Figure 20, p.109",
+Mesosphaerum suaveolens,figure specimen,,,,FRI 64363,,,,,"Figure 21, p.114",
+Paraphlomis javanica,figure specimen,,,,FRI 83173,,,,,"Figure 25, p.128",parts A–D
+Paraphlomis javanica,figure specimen,,,,RK 4450,,,,,"Figure 25, p.128",parts E–I
+Petraeovitex scortechinii,figure specimen,,,,SFN 34212,,,,,"Figure 28, p.138",part A
+Petraeovitex scortechinii,figure specimen,,,,KEP 44082,,,,,"Figure 28, p.138",parts B–E
+Pogostemon auricularius,figure specimen,,,,FRI 54059,,,,,"Figure 31, p.146",
+Premna interrupta,figure specimen,,,,FRI 54901,,,,,"Figure 32, p.152",
+Premna trichostoma,figure specimen,,,,FRI 5579,,,,,"Figure 34, p.162",
+Salvia misella,figure specimen,,,,FRI 81825,,,,,"Figure 36, p.167",
+Sphenodesme pentandra,figure specimen,,,Wallich Cat.,1735,,,,,"Figure 38, p.173","caption names var. pentandra (parts A–D); printed ""Wall. Cat. No. 1735""; the synonym type is cited as 1735.1"
+Sphenodesme racemosa var. racemosa,figure specimen,,,Rostado,s.n.,,,,,"Figure 39, p.177",
+Sphenodesme triflora var. triflora,figure specimen,,,Griffith,Kew No. 6009/1,,,,,"Figure 40, p.179",
+Teijsmanniodendron pteropodum,figure specimen,,,,FRI 21875,,,,,"Figure 41, p.187","parts A, G, H"
+Teijsmanniodendron pteropodum,figure specimen,,,,KEP 98370,,,,,"Figure 41, p.187",parts B–F
+Vitex gamosepala,figure specimen,,,,FRI 48568,,,,,"Figure 42, p.198",parts A–F
+Volkameria inermis,figure specimen,,,,FRI 58602,,,,,"Figure 44, p.215",parts A–E
+Volkameria inermis,figure specimen,,,Hashim,1165,,,,,"Figure 44, p.215",part F

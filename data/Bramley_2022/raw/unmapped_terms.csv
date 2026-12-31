@@ -40,7 +40,6 @@ corolla lower lip,count,27,Anisomeles,3-lobed,13
 inflorescences,indumentum,27,Clerodendrum indicum,glabrous,42
 seeds,description,27,Labiatae,Seeds with or without endosperm,4
 filaments,description,25,Labiatae,filaments short or often elongate,3
-habit,size,25,Anisomeles indica,beginning to flower at c. 25 cm tall,14
 nutlets,description,25,Labiatae,nutlets often with sculptured,4
 bracteoles,persistence,24,Isodon,persistent,101
 twigs,description,24,Premna,Twigs often with a ridge between the petioles,150
@@ -56,6 +55,7 @@ lamina,description,22,Labiatae,"petiolate or sessile, rarely forming a basal ros
 nectary,description,22,Labiatae,nectary at base of ovary often present,4
 stems,texture,22,Gomphostemma,woody at the base,86
 wood,colour,21,Callicarpa maingayi,inner bark yellow,27
+habit,size,20,Anisomeles indica,beginning to flower at c. 25 cm tall,14
 corolla,description,19,Congea,longer or shorter than calyx,68
 corolla upper lip,count,18,Coleus,upper lip 4-lobed,58
 filaments,indumentum,18,Ocimum,filaments usually hairy near base,118
@@ -68,20 +68,18 @@ bracteoles,indumentum,16,Congea,purple or white-tomentose on adaxial surface,68
 inflorescence axis,indumentum,16,Coleus rafidahiae,glabrescent with a few minute hairs persisting near the apex,63
 inflorescence axis,size,16,Clerodendrum johorense,subtended by leafy bracts intermediate between leaves and linear bracteoles c. 4.5 mm long,43
 venation,description,16,Vitex,usually prominent below and sunken above,193
-bracts,indumentum,15,Pogostemon,densely hairy,144
-lamina,count,15,Clerodendrum deflexum,2.5--4.5 times as long as wide,36
 stamens,size,15,Callicarpa candicans,exserted for 1--2 mm,23
 stigma,count,15,Labiatae,stigma usually with 2 equal or unequal lobes or stigma capitate,4
+bracts,indumentum,14,Pogostemon,densely hairy,144
 stems,indumentum,14,Basilicum polystachyon,otherwise glabrous,16
 corolla side lobes,description,13,Acrymia ajugiflora,lateral lobes reflexed,11
 fruiting calyx,colour,12,Clerodendrum deflexum,red,36
 indumentum,indumentum,12,Labiatae,Indumentum usually present,3
+lamina,indumentum,12,Clinopodium gracile,glabrous on both surfaces,56
 stigma lobes,size,12,Clerodendrum hendersonii,stigma lobes c. 0.5 mm long,40
 bracts,persistence,11,Isodon,persistent,101
 calyx lobes,indumentum,11,Clerodendrum deflexum,puberulent to pubescent,36
-cymes,description,11,Coleus,cymes sessile or pedunculate,58
 flower part,size,11,Anisomeles indica,15(--18) mm long,14
-lamina,indumentum,11,Gmelina philippensis,white stellate hairs present,85
 leaf glands,description,11,Vitex,on both surfaces,193
 pedicels,description,11,Acrymia ajugiflora,pedicels slender,11
 pedicels,indumentum,11,Clerodendrum deflexum,pedicels subglabrous to puberulent,36
@@ -89,6 +87,7 @@ peduncle,description,11,Acrymia ajugiflora,peduncles slender,11
 twigs,colour,11,Callicarpa rubella,Twigs greenish violet or pale violet,31
 corolla,colour,10,Gmelina,"(elsewhere blue or purple-violet, white, brownish, mauve or purple pink)",81
 corolla,size,10,Clinopodium gracile,c. 1 mm wide across the mouth,56
+cymes,description,10,Coleus,cymes sessile or pedunculate,58
 fruits,colour,10,Callicarpa maingayi,Fruits green,27
 indumentum,description,10,Labiatae,trichomes glandular and non-glandular,3
 lateral veins,venation,10,Clerodendrum speciosissimum,lateral veins 6--8 on each sides,52
@@ -109,12 +108,12 @@ calyx tube,size,8,Gomphostemma crinitum,tube 4--7 mm long,87
 calyx upper lip,description,8,Orthosiphon,upper lip broad,123
 corolla,count,8,Labiatae,"usually slightly to strongly zygomorphic, sometimes actinomorphic, usually 2-lipped, rarely 1-lipped",3
 endocarp,description,8,Clerodendrum,endocarp tough,32
+inflorescences,size,8,Clerodendrum disparifolium,comprising paired cymes with subtending leaf-like or reduced bracts c. 6 mm long (basal ones usually leaf–like),38
 stamens,indumentum,8,Gomphostemma,pubescent,86
 verticils,description,8,Anisomeles indica,verticils subtended by a pair of floral leaves,14
 calyx lobes,fusion,7,Clerodendrum johorense,lobes joined for half of the calyx length,43
 calyx side lobes,description,7,Ocimum,lateral lobes deltoid to truncate,118
 fruiting calyx,indumentum,7,Paraphlomis javanica,almost glabrous,127
-inflorescences,size,7,Clerodendrum disparifolium,comprising paired cymes with subtending leaf-like or reduced bracts c. 6 mm long (basal ones usually leaf–like),38
 lamina,colour,7,Callicarpa longifolia,drying greenish,26
 leaf glands,colour,7,Callicarpa candicans,drying dark brown contrasting with ashy grey,23
 nectary,count,7,Labiatae,entire or irregularly or often 4-lobed,4
@@ -126,10 +125,8 @@ calyx upper lobes,description,6,Coleus,"upper lobe broader than the four lower l
 corolla lobes,indumentum,6,Callicarpa rubella,the lobes ciliate or with glandular hairs at margins,31
 corolla upper lip,indumentum,6,Coleus scutellarioides,upper lip with lobes pubescent,65
 exocarp,description,6,Paraphlomis,pericarp thick,126
-exocarp,texture,6,Gmelina,mesocarp very fleshy,81
 filaments,arrangement,6,Vitex,inserted in middle to lower half of tube,193
 fruit part,indumentum,6,Cymaria,apex hairy,74
-inflorescences,count,6,Platostoma,usually more than 3-flowered,141
 lamina,size,6,Leonurus japonicus,c. 4--5 cm long,105
 peduncle,indumentum,6,Callicarpa rubella,peduncles densely hairy,31
 stigma,size,6,Callicarpa angustifolia,c. 1 mm wide,20
@@ -156,11 +153,9 @@ stems,colour,5,Clerodendrum paniculatum,green,49
 calyx lobes,size,4,Leucas zeylanica,the uppermost lobe c. 1.5 mm long slightly longer than the rest,111
 calyx lower lobes,description,4,Coleus,lower lobes equal or unequal,58
 calyx upper lip,size,4,Coleus hairulii,2--3 mm long at anthesis,59
-central leaflet,count,4,Vitex bicolor,ratio 1.7--3.4,195
 corolla tube,count,4,Platostoma,corolla tube 2-lipped,141
-cymes,size,4,Clerodendrum disparifolium,individual cymes 5--8 cm diameter,38
 fruits,indumentum,4,Premna odorata,glabrous,154
-fruits,texture,4,Congea,cotyledons fleshy,68
+inflorescences,count,4,Platostoma,usually more than 3-flowered,141
 leaf apex,description,4,Clerodendrum hendersonii,apex cuspidate,40
 leaf base,description,4,Gomphostemma crinitum,base narrowed and decurrent onto petiole,87
 leaflets,description,4,Peronema canescens,increasing in size towards apex,130
@@ -168,7 +163,6 @@ nutlets,venation,4,Mosla,reticulate,115
 peduncle,colour,4,Callicarpa rubella,pale violet,31
 petiole,size,4,Clerodendrum disparifolium,petioles (0.8--)3(8--7.2) cm long,38
 pyrenes,description,4,Labiatae,sometimes fewer by abortion,4
-stamens,texture,4,Gomphostemma crinitum,stamens with filaments slightly fleshy,87
 staminodes,description,4,Labiatae,vestigial staminode present,3
 stigma lobes,count,4,Congea,stigma lobes 2,68
 upper surface,description,4,Callicarpa furfuracea,drying pale fawn,24
@@ -178,6 +172,7 @@ bark,colour,3,Premna serratifolia,(to dark or reddish),155
 bracteoles,count,3,Congea,involucral outer bracteoles 3--4,68
 bracteoles,size,3,Teijsmanniodendron,usually less than 1 mm,181
 bracts,colour,3,Clerodendrum deflexum,red,36
+bracts,size,3,Gomphostemma javanicum,6--10 x c. 4 mm long or linear,90
 calyx,venation,3,Clinopodium,usually 13 or (11 or 15) veins,55
 calyx lower lip lobes,description,3,Clinopodium,subulate,55
 calyx tube,venation,3,Congea,10-veined,68
@@ -189,9 +184,10 @@ filaments,fusion,3,Hyptis,filaments free,98
 filaments,size,3,Callicarpa arborea,exserted 2--3 mm,22
 flower part,arrangement,3,Vitex quinata,inserted halfway down the corolla tube,207
 fruits,count,3,Clerodendrum speciosissimum,distinctly 4-lobed,52
+fruits,texture,3,Congea,cotyledons fleshy,68
 indumentum,glands,3,Labiatae,sometimes gland-tipped,3
 indumentum,venation,3,Callicarpa angustifolia,lower surface of veins,20
-lateral leaflets,count,3,Vitex bicolor,ratio 2--3.5,195
+lamina,count,3,Clerodendrum haematolasium,"1.9--2.5 times as long as wide, often purple below",39
 leaf margin,size,3,Gomphostemma javanicum var. lacteum,teeth c. 1.5 mm long,92
 nectary,size,3,Anisomeles indica,to 0.5 mm high,14
 pedicels,colour,3,Clerodendrum speciosissimum,pedicels dull red,52
@@ -200,8 +196,8 @@ petiole,colour,3,Gmelina philippensis,pink,85
 petiolules,description,3,Teijsmanniodendron pteropodum,broadly grooved above,188
 pollen,colour,3,Salvia misella,pollen white,168
 pulvinus,colour,3,Teijsmanniodendron holophyllum,distal pulvinus sometimes with distinct black ring,185
+stamens,texture,3,Gomphostemma crinitum,stamens with filaments slightly fleshy,87
 stigma,colour,3,Teijsmanniodendron coriaceum,stigmas pale purple,183
-verticils,size,3,Leucas zeylanica,1.5--2 cm diameter,111
 anthers,size,2,Callicarpa angustifolia,arising c. 0.5 mm from the base of the corolla tube,20
 bracteoles,fusion,2,Congea griffithiana,free to the base,72
 bracts,glands,2,Platostoma hispidum,also with yellow sessile glands,142
@@ -213,6 +209,7 @@ corolla lower lip lobes,description,2,Mesosphaerum,lobes spreading,113
 corolla upper lip,colour,2,Acrymia ajugiflora,yellow-green,11
 corolla upper lip lobes,description,2,Hyptis,lobes erect or spreading or reflexed,98
 corolla upper lobes,description,2,Coleus rafidahiae,upper lobes minute rounded at apex,63
+cymes,size,2,Congea forbesii var. ridleyana,stalk c. 1.5 mm long,70
 exocarp,size,2,Teijsmanniodendron coriaceum,pericarp thin (less than 0.1 mm thick),183
 fruit part,glands,2,Petraeovitex wolfei,with sessile glands,141
 fruiting calyx,count,2,Ocimum,upper lip 1-lobed,118
@@ -242,6 +239,7 @@ stigma lobes,colour,2,Vitex pinnata,pale green to white,204
 style,size,2,Petraeovitex wolfei,style 2--2.3 mm long,141
 verticils,count,2,Gomphostemma javanicum,(more than 20),90
 verticils,indumentum,2,Pogostemon heyneanus,appressed hairs,147
+verticils,size,2,Pogostemon heyneanus,0.5--1.5 cm apart at the base,147
 young leaves,indumentum,2,Gomphostemma curtisii,when young densely grey pubescent,88
 young stems,description,2,Sphenodesme pentandra,lenticellate,174
 young stems,indumentum,2,Sphenodesme pentandra,with appressed simple white hairs,174
@@ -250,10 +248,8 @@ anthers,fusion,1,Labiatae,or apically confluent or joined,4
 anthers,glands,1,Callicarpa,anthers with numerous yellow sessile glands at connective attachment,19
 bark,indumentum,1,Clerodendrum hendersonii,Shoots and inflorescences minutely brown puberulent,40
 basal leaflets,colour,1,Vitex bicolor,dark dull green above,195
-basal leaflets,count,1,Vitex bicolor,ratio 2.7--4,195
 bracteoles,glands,1,Gmelina philippensis,sometimes with discoid glands,85
 bracts,count,1,Vitex trifolia,bracts usually 1-foliolate,211
-bracts,size,1,Sphenodesme racemosa var. racemosa,20--35 x 10--13 mm,176
 bracts,texture,1,Sphenodesme racemosa var. racemosa,bracts in fruiting specimens membranous to coriaceous,176
 bracts,venation,1,Sphenodesme,prominently veined,171
 calyx,fusion,1,Clerodendrum villosum,joined c. half way,54
@@ -288,6 +284,7 @@ cymes,colour,1,Sphenodesme pentandra,pale yellow bracts,174
 cymes,indumentum,1,Sphenodesme pentandra,glabrous,174
 domatia,description,1,Vitex glabrata,on the lower surface and also in the domatia,199
 exocarp,count,1,Gmelina,4- or rarely 2-locular,81
+exocarp,texture,1,Teijsmanniodendron,the exocarp either thick with scattered sclerenchymatic cells or thin and very brittle,181
 flower part,texture,1,Labiatae,rarely inflated or fleshy,3
 flowers,size,1,Clinopodium,(elsewhere to 10--15 mm long),55
 fruit part,count,1,Petraeovitex wolfei,faintly 4-lobed,141
@@ -306,14 +303,12 @@ leaflets,size,1,Teijsmanniodendron coriaceum,less than 0.1 mm long hairs beneath
 leaves,colour,1,Petraeovitex scortechinii,pale greenish yellow when young,137
 lower leaves,description,1,Leonurus japonicus,upper leaves smaller and often long and narrow with fewer and narrower divisions,105
 lower leaves,indumentum,1,Anisomeles indica,tomentose,14
-lower leaves,size,1,Anisomeles indica,in lower leaves to 6.5 cm long,14
 midrib,indumentum,1,Callicarpa rubella,the midrib flattened or shallowly sunken with dense brown branched hairs,31
 nectary,colour,1,Gomphostemma javanicum,nectary annular white,90
 nectary,texture,1,Labiatae,usually fleshy,4
 nutlets,colour,1,Paraphlomis javanica,drying black,127
 nutlets,indumentum,1,Acrymia ajugiflora,upper half minutely hirsute,11
 nutlets,size,1,Mesosphaerum suaveolens,c. 1 mm thick,113
-nutlets,texture,1,Gomphostemma microcalyx,fleshy,96
 ovary,size,1,Clerodendrum hendersonii,ovary c. 2 mm in height,40
 ovules,fusion,1,Labiatae,or rarely imperfectly 2-locular and free towards apex with usually 4 ovules,4
 pedicels,glands,1,Coleus rafidahiae,pedicels pubescent with gland-tipped hairs,63
