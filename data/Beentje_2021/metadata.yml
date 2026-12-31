@@ -70,9 +70,12 @@ dataset:
     values, those of the 35 taxa that are not native, and those of Launaea
     sarmentosa (p. 87, not yet collected in the region) have none. Values the
     flora states only for plants elsewhere are scored for taxa that are not
-    native. Source repairs are in raw/source_fixes.csv. Of 6,117 rows in
-    raw/trait_data.csv, 3,838 are mapped (3,377 from the taxa's own text; 461
-    copied from the family or genus) and 2,279 are unmapped: 1,641
+    native. Conyza bonariensis is used in a wide sense that includes C.
+    floribunda and probably C. sumatrensis (p. 51). Blumea lanceolaria is kept
+    by the author with doubt, as close to B. balsamifera (p. 36).
+    Source repairs are in raw/source_fixes.csv. Of 6,116 rows in
+    raw/trait_data.csv, 3,839 are mapped (3,378 from the taxa's own text; 461
+    copied from the family or genus) and 2,277 are unmapped: 1,639
     description clauses and 638 sentences of the later paragraphs. The most
     frequent unmapped characters are the number, series, hairs, colour and
     texture of the phyllaries, the receptacle, the size and colour of the
@@ -977,6 +980,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'white yellow'
     replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'white greenish_yellow lemon_yellow'
+    replace: 'white_cream green yellow_orange'
   - trait_name: flower_colour
     find: 'whitish'
     replace: 'white_cream'
@@ -2014,10 +2020,10 @@ questions:
     elliptica is treated as native although its Uses paragraph (p. 134) says
     it was introduced from Myanmar. Which are native?
   question11: |
-    Taraxacum sp. agg. (p. 124) stands for several look-alike forms of
+    Taraxacum sp. agg. (p. 123) stands for several look-alike forms of
     dandelion. It is scored under the printed name. Keep it, or place it at
     genus rank?
   question12: |
-    Blumea lanceolaria (p. 37). Florets and fruits were too young in the
+    Blumea lanceolaria (p. 36). Florets and fruits were too young in the
     region, and the sizes printed are of plants elsewhere. The species is
     native, so these sizes are not scored. Confirm.

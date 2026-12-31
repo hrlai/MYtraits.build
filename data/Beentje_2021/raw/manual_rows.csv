@@ -1,5 +1,10 @@
 taxon_name,taxon_rank,rank_scored_from,commonness_qualifier,population_region,form,entity_measured,trait,trait_value_raw,trait_value,trait_value_clean,value_type,unit,source_section,pdf_page,printed_page,notes,source_id
 Blumea clarkei,species,,,Peninsular Malaysia,,,stem_branching_form,not much branched except for the inflorescence,not much branched,sparsely-branched,mode,,Description,43,34,,
+Enydra fluctuans,species,,,,,ray florets,flower_colour,"Ray florets white, elsewhere greenish yellow to lemon yellow",white greenish_yellow lemon_yellow,white_cream green yellow_orange,mode,,Description,78,69,Yellow shades are stated for plants elsewhere.,
+Enydra fluctuans,species,,,,,disc florets,flower_colour,disc florets yellow,yellow,yellow_orange,mode,,Description,78,69,,
+Galinsoga quadriradiata,species,,,,,,petiole_length,"petiole 4--13 mm, elsewhere to 35 mm long",4,4,minimum,mm,Description,86,77,Dimension not printed; read as the length.,
+Galinsoga quadriradiata,species,,,,,,petiole_length,"petiole 4--13 mm, elsewhere to 35 mm long",13,13,maximum,mm,Description,86,77,Dimension not printed; read as the length.,
+Galinsoga quadriradiata,species,,extreme_range,,,,petiole_length,"petiole 4--13 mm, elsewhere to 35 mm long",35,35,maximum,mm,Description,86,77,Stated for plants elsewhere.,
 Compositae,family,,,,,,flowers_per_inflorescence,1--500 or more per head,1,1,minimum,{count}/{count},Description,12,3,,
 Compositae,family,,,,,,flowers_per_inflorescence,1--500 or more per head,500,500,maximum,{count}/{count},Description,12,3,Lower bound of the maximum: 'or more'.,
 Compositae,family,,,,,,flower_structural_carpels_count,of 2 joined carpels,2,2,mean,{count},Description,12,3,,

@@ -65,7 +65,6 @@ branches,indumentum,4,Ageratina riparia,pubescent,19
 callus,description,4,Adenostemma,basal callus distinct,16
 corolla,count,4,Compositae,more-or-less actinomorphic and equally or unequally (3--)5-lobed or variously zygomorphic,3
 corolla,description,4,Compositae,corolla gamopetalous,3
-florets,colour,4,Enydra fluctuans,elsewhere greenish yellow to lemon yellow,69
 inflorescence bracts,indumentum,4,Elephantopus scaber,pale green with white hairs,62
 inner phyllaries,colour,4,Ageratum conyzoides,often purple,21
 inner phyllaries,count,4,Bidens pilosa,inner phyllaries 5--8,29
@@ -83,6 +82,7 @@ bracteoles,description,3,Gynura malaccensis,bracteoles linear,84
 corolla,indumentum,3,Mikania,glabrous,91
 corolla lobes,count,3,Pluchea,with 3--5 minute lobes distally,97
 corolla tube,colour,3,Ageratum conyzoides,tube white,21
+florets,colour,3,Gnaphalium polycaulon,(in bud sometimes with purple parts),79
 lamina,venation,3,Crassocephalum crepidioides,sometimes with purplish margins or purplish-tinged beneath especially on main veins,53
 lower surface,description,3,Microglossa pyrifolia,lower surface paler,89
 pappus,fusion,3,Adenostemma,connate about the nectary,16
@@ -161,7 +161,6 @@ paleae,colour,1,Bidens pilosa,paleae light brown,29
 paleae,indumentum,1,Tridax procumbens,pilose near apex,126
 paleae,texture,1,Bidens,paleae membranous,28
 petiole,indumentum,1,Microglossa pyrifolia,pubescent,89
-petiole,size,1,Galinsoga quadriradiata,elsewhere to 35 mm long,77
 phyllaries,persistence,1,Praxelis,deciduous,103
 phyllaries,size,1,Pseudognaphalium luteo-album,the translucent window divided around a green hairy centre and 1--2 mm long,105
 phyllaries,venation,1,Chromolaena odorata,phyllaries pale with green veins,48
