@@ -2663,3 +2663,10 @@ questions:
     Coleus hairulii and C. kunstleri, which root in cracks of limestone
     rock, also plant_growth_substrate = lithophyte. For botanists: are
     these two true rock plants?
+  question15: |
+    Pogostemon verticillatus. The flora keeps it apart from P. stellatus
+    (p. 149, following Bongcheewin & Bramley 2019), but the World
+    Checklist of Vascular Plants, which MYtraits uses for current names,
+    treats it as a synonym. For taxonomists: are they one species? Until
+    this is answered the printed name is kept in original_name and the
+    current name is P. stellatus.
