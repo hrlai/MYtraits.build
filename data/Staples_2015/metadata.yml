@@ -972,7 +972,8 @@ traits:
     methods: |
       Habit; treelet as tree, liana and woody climber as climber_woody,
       vine and herbaceous twiner as climber_herbaceous, creeper as
-      climber with a note (questions 5 and 8).
+      climber with a note, but as herb when it runs along the ground
+      and seldom climbs (questions 5 and 8).
   - var_in: plant_growth_substrate
     unit_in: .na
     trait_name: plant_growth_substrate
@@ -1945,7 +1946,7 @@ substitutions:
     replace: 'climber tree'
   - trait_name: plant_growth_form
     find: 'creeper'
-    replace: 'climber'
+    replace: 'herb'
   - trait_name: plant_growth_form
     find: 'creeper climber'
     replace: 'climber'
@@ -1966,13 +1967,13 @@ substitutions:
     replace: 'climber_herbaceous'
   - trait_name: plant_growth_form
     find: 'herbaceous creeper'
-    replace: 'climber_herbaceous'
+    replace: 'herb'
   - trait_name: plant_growth_form
     find: 'herbaceous creeper twiner'
-    replace: 'climber_herbaceous'
+    replace: 'herb'
   - trait_name: plant_growth_form
     find: 'herbaceous creepers twining'
-    replace: 'climber_herbaceous'
+    replace: 'herb'
   - trait_name: plant_growth_form
     find: 'herbaceous twiner'
     replace: 'climber_herbaceous'
@@ -2301,12 +2302,15 @@ questions:
     whether it is native or naturalised; both are treated as native, with
     population region Peninsular Malaysia. Is either introduced?
   question8: |
-    Creepers of beaches and open ground. Ipomoea aquatica, I. imperati, I.
-    littoralis, I. pes-caprae and five Merremia species are called
-    'creepers', alone or beside 'twiners', and scored as climbers with a note
-    (ruling of 2026-12-28 on creepers). The four Ipomoea and Merremia hirta
-    mostly run along the ground. Should creepers that rarely climb be herbs
-    instead?
+    Creepers that run along the ground. Ipomoea aquatica (p. 142), I.
+    imperati (p. 149), I. littoralis (p. 152), I. pes-caprae (p. 156) and
+    Merremia hirta (p. 176) are called 'creepers', with stems prostrate or
+    rooting and climbing absent or occasional ('sometimes twining', 'tips
+    twining'). The maintainer ruled on 2026-12-31 that they are herbs; each
+    row has a note. Merremia gemella, M. hederacea, M. umbellata and M.
+    vitifolia are 'twiners or creepers' and stay climbers. For botanists: do
+    the first five climb often enough in Malaysia to count as climbers? Do any
+    of the other four mostly run along the ground?
   question9: |
     Cuscuta. The 'sucker-like haustoria' (p. 95) grow from the stem, not the
     root, but root_structure = haustorium is the only level for them and is

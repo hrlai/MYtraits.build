@@ -644,6 +644,9 @@ growth_form <- function(lx, block, raw) {
     if (!length(hit)) {
       return(NULL)
     }
+    if (block %in% names(ground_creepers)) {
+      hit <- "herb"
+    }
     tibble(
       level = paste(hit, collapse = " "),
       cq = str_match(a, "^(rarely|less often)")[, 2],
@@ -676,6 +679,12 @@ growth_form <- function(lx, block, raw) {
     cq = d$cq,
     raw = raw,
     notes = case_when(
+      block %in% names(ground_creepers) ~
+        paste0(
+          "Source says 'creeper', scored as herb, not climber: ",
+          ground_creepers[block],
+          " (user, 2026-12-31; Staples_2015 question 8)."
+        ),
       str_detect(lx, "creeper") ~
         "Source says 'creeper', scored as climber (user, 2026-12-28).",
       block %in% twining_herbs ~
@@ -693,6 +702,27 @@ twining_herbs <- c(
   "Ipomoea sagittifolia",
   "Xenostegia",
   "Xenostegia tridentata"
+)
+# creepers that run along the ground and seldom climb: herbs, with the reason
+ground_creepers <- c(
+  "Ipomoea aquatica" = paste(
+    "the stems are 'floating or prostrate and rooting at nodes',",
+    "and no climbing is stated"
+  ),
+  "Ipomoea imperati" = paste(
+    "the stems are 'rooting at nodes', and no climbing is stated"
+  ),
+  "Ipomoea littoralis" = paste(
+    "the stems are 'prostrate, rooting at nodes, or tips twining',",
+    "so at most the tips climb"
+  ),
+  "Ipomoea pes-caprae" = paste(
+    "the stems are 'prostrate, sometimes twining, rooting at nodes',",
+    "so it seldom climbs"
+  ),
+  "Merremia hirta" = paste(
+    "the stems are 'rooting' with 'tips twining', so at most the tips climb"
+  )
 )
 # plants that trail on the ground: stem lengths are no climbing height
 trailing <- c(
