@@ -437,6 +437,10 @@ flowers (florets) inside a ring of bracts.
   organ, and "outer" or "inner" can mean florets, phyllaries or pappus: carry
   the organ, not the word (*Vernonia cinerea* p. 131, *Synedrella nodiflora*
   p. 121).
+- Read every number of every species after the first run. In Beentje_2021 the
+  parser took teeth ("2- to 3-dentate" rays) and rows ("in 1--several rows") for
+  numbers of florets, a stalk "extending in fruit to 37 mm" for the head, and
+  "achenes with pappus to 6 mm" for the achene.
 
 ## Habit and life form
 
