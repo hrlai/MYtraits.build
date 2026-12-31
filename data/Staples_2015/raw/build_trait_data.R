@@ -518,11 +518,12 @@ add_hairs <- function(cl, block) {
   lx <- str_to_lower(cl$text)
   is_hair <- str_detect(lx, hair_re) &
     !str_detect(lx, "\\bdr(y|ying|ied)\\b|scurf")
-  put <- \(i, rows) {
+  put <- \(cl, i, rows) {
     if (!is.null(rows) && length(i)) {
-      cl$rows[[i[1]]] <<- bind_rows(cl$rows[[i[1]]], rows)
-      cl$used[i] <<- TRUE
+      cl$rows[[i[1]]] <- bind_rows(cl$rows[[i[1]]], rows)
+      cl$used[i] <- TRUE
     }
+    cl
   }
   whole <- which(
     cl$sent_organ == "habit" &
@@ -544,10 +545,15 @@ add_hairs <- function(cl, block) {
     if (st %in% c("glabrous", "hairy", "glabrous hairy")) {
       w <- cl$text[whole[1]]
       if (!length(stem)) {
-        put(whole, hair_rows("stem_hairs", w, st, notes = all_parts_note))
+        cl <- put(
+          cl,
+          whole,
+          hair_rows("stem_hairs", w, st, notes = all_parts_note)
+        )
       }
       if (!length(leaf)) {
-        put(
+        cl <- put(
+          cl,
           whole,
           hair_rows("leaf_hairs_adult_leaves", w, st, notes = all_parts_note)
         )
@@ -555,10 +561,14 @@ add_hairs <- function(cl, block) {
     }
   }
   if (length(stem)) {
-    put(stem, hair_rows("stem_hairs", cl$text[stem]))
+    cl <- put(cl, stem, hair_rows("stem_hairs", cl$text[stem]))
   }
   if (length(leaf) && !is.na(leaf_state)) {
-    put(leaf, hair_rows("leaf_hairs_adult_leaves", cl$text[leaf], leaf_state))
+    cl <- put(
+      cl,
+      leaf,
+      hair_rows("leaf_hairs_adult_leaves", cl$text[leaf], leaf_state)
+    )
   }
   fruit <- which(
     cl$organ %in%
@@ -567,13 +577,17 @@ add_hairs <- function(cl, block) {
       !str_detect(lx, "\\bapically\\b|near apex")
   )
   if (length(fruit)) {
-    put(fruit, hair_rows("fruit_surface_hairs", cl$text[fruit]))
+    cl <- put(cl, fruit, hair_rows("fruit_surface_hairs", cl$text[fruit]))
   }
   seed <- which(
     cl$organ == "seeds" & is_hair & !str_detect(lx, "margin|along|edges")
   )
   if (length(seed)) {
-    put(seed, hair_rows("seed_surface_hairs", cl$text[seed], levels = "hairs"))
+    cl <- put(
+      cl,
+      seed,
+      hair_rows("seed_surface_hairs", cl$text[seed], levels = "hairs")
+    )
   }
   cl
 }
@@ -639,7 +653,7 @@ growth_form <- function(lx, block, raw) {
   if (!nrow(d)) {
     return(NULL)
   }
-  if (any(!is.na(d$cq))) {
+  if (!all(is.na(d$cq))) {
     d$cq <- coalesce(d$cq, "usually")
   }
   words <- str_extract_all(
