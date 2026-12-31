@@ -358,7 +358,8 @@ split_clauses <- function(text) {
     home <- org
     kind <- NA_character_
     pieces <- flora_split_pieces(s, ";")
-    map_dfr(seq_along(pieces), \(pi) {
+    rows <- vector("list", length(pieces))
+    for (pi in seq_along(pieces)) {
       chunks <- flora_split_pieces(pieces[pi], ",")
       out <- tibble(text = chunks, organ = "", grp = "", kind = NA_character_)
       for (ci in seq_along(chunks)) {
@@ -369,14 +370,14 @@ split_clauses <- function(text) {
           match_organ(chunks[ci], grp)
         }
         if (!is.na(k)) {
-          org <<- organs$organ[k]
+          org <- organs$organ[k]
           if (organs$to[k] != grp) {
-            kind <<- NA_character_
-            home <<- org
+            kind <- NA_character_
+            home <- org
           }
-          grp <<- organs$to[k]
+          grp <- organs$to[k]
           if (org %notin% no_carry) {
-            home <<- org
+            home <- org
           }
         } else if (org %in% no_carry && ci > 1) {
           sticky <- org %in%
@@ -386,21 +387,21 @@ split_clauses <- function(text) {
               paste0(hair_re, "|chartaceous|gland|\\d\\)? ?(cm|mm)\\b")
             )
           if (!sticky && org != "inflorescence bracts") {
-            org <<- if (grp == "leaf") "lamina" else home
+            org <- if (grp == "leaf") "lamina" else home
           }
         } else if (org %in% no_carry) {
-          org <<- if (grp == "leaf") "lamina" else home
+          org <- if (grp == "leaf") "lamina" else home
         }
         if (grp == "floret") {
-          kind <<- coalesce(floret_kind(lx), kind)
+          kind <- coalesce(floret_kind(lx), kind)
           if (str_detect(lx, "^florets?\\b(?! with outer)")) {
-            kind <<- NA_character_
+            kind <- NA_character_
           }
           if (org %in% c("outer florets", "inner florets")) {
-            org <<- "florets"
+            org <- "florets"
           }
         } else if (grp == "leaf" && org != "odd leaves") {
-          kind <<- coalesce(leaf_kind(lx), kind)
+          kind <- coalesce(leaf_kind(lx), kind)
         }
         out$organ[ci] <- org
         out$grp[ci] <- grp
@@ -410,14 +411,15 @@ split_clauses <- function(text) {
           kind
         }
       }
-      mutate(
+      rows[[pi]] <- mutate(
         out,
         sentence = si,
         piece = pi,
         chunk = seq_along(chunks),
         piece_text = pieces[pi]
       )
-    })
+    }
+    bind_rows(rows)
   })
 }
 
