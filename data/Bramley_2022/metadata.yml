@@ -130,10 +130,10 @@ dataset:
     of the leaflet (entity_measured leaflet). The size of the whole
     calyx, the calyx in fruit, the number of side veins, how far the
     stamens stick out and dried colours have no trait or are not scored.
-    Source repairs are in raw/source_fixes.csv. Of 12,195 rows in
-    raw/trait_data.csv, 6,356 are mapped (5,273 from the taxa's own text
+    Source repairs are in raw/source_fixes.csv. Of 12,197 rows in
+    raw/trait_data.csv, 6,357 are mapped (5,274 from the taxa's own text
     and the hand-scored rows; 1,083 copied from family, genus or
-    species) and 5,839 are unmapped: 4,797 description clauses and 1,042
+    species) and 5,840 are unmapped: 4,798 description clauses and 1,042
     sentences of the later paragraphs (summary in
     raw/unmapped_terms.csv). Type and figure specimens are in
     raw/Bramley_2022_vouchers.csv.
@@ -2530,8 +2530,17 @@ substitutions:
 taxonomic_updates:
   - find: Labiatae
     replace: Lamiaceae
-    reason: Labiatae is the older name of the family; both names are allowed
+    reason: 'Manual alignment: Labiatae is the older name still allowed for the family Lamiaceae, the name used by WCVP (MYtraits curation, 2027-01-01)'
     taxonomic_resolution: family
+  - find: Ocimum africanum
+    replace: Ocimum × africanum
+    reason: 'Manual alignment: WCVP writes this name as a hybrid (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: species
+  - find: Sphenodesme triflora var. triflora
+    replace: Sphenodesme triflora
+    reason: Exact match of the first two words of the taxon name to an accepted canonical
+      name in WCVP (WCVP version 16)
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |

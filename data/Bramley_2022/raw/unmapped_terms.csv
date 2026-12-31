@@ -52,7 +52,7 @@ leaves,description,21,Labiatae,elsewhere rarely pinnate,3
 seeds,description,20,Labiatae,Seeds with or without endosperm,4
 corolla,description,19,Congea,longer or shorter than calyx,68
 lamina,description,19,Labiatae,"petiolate or sessile, rarely forming a basal rosette",3
-stems,size,18,Acrymia ajugiflora,4--5 mm diameter,11
+stems,size,19,Acrymia ajugiflora,4--5 mm diameter,11
 corolla tube,size,17,Acrymia ajugiflora,1.5--2 mm wide,11
 corolla upper lip,count,17,Coleus,upper lip 4-lobed,58
 flower part,colour,17,Acrymia ajugiflora,inner surface of throat with large crimson patch,11
@@ -104,7 +104,6 @@ calyx lobes,indumentum,8,Clerodendrum deflexum,puberulent to pubescent,36
 calyx lower lip,description,8,Mosla,generally slightly longer,115
 calyx tube,size,8,Gomphostemma crinitum,tube 4--7 mm long,87
 calyx upper lip,description,8,Orthosiphon,upper lip broad,123
-corolla,count,8,Labiatae,"usually slightly to strongly zygomorphic, sometimes actinomorphic, usually 2-lipped, rarely 1-lipped",3
 endocarp,description,8,Clerodendrum,endocarp tough,32
 inflorescences,size,8,Clerodendrum disparifolium,comprising paired cymes with subtending leaf-like or reduced bracts c. 6 mm long (basal ones usually leaf–like),38
 stamens,indumentum,8,Gomphostemma,pubescent,86
@@ -112,6 +111,7 @@ verticils,description,8,Anisomeles indica,verticils subtended by a pair of flora
 ,,8,Vitex bicolor,round in cross-section,195
 calyx lobes,fusion,7,Clerodendrum johorense,lobes joined for half of the calyx length,43
 calyx side lobes,description,7,Ocimum,lateral lobes deltoid to truncate,118
+corolla,count,7,Labiatae,"usually slightly to strongly zygomorphic, sometimes actinomorphic, usually 2-lipped, rarely 1-lipped",3
 fruiting calyx,indumentum,7,Paraphlomis javanica,almost glabrous,127
 lamina,colour,7,Callicarpa longifolia,drying greenish,26
 leaf glands,colour,7,Callicarpa candicans,drying dark brown contrasting with ashy grey,23
@@ -167,6 +167,7 @@ bracts,size,3,Gomphostemma javanicum,6--10 x c. 4 mm long or linear,90
 calyx,venation,3,Clinopodium,usually 13 or (11 or 15) veins,55
 calyx lower lip lobes,description,3,Clinopodium,subulate,55
 calyx tube,venation,3,Congea,10-veined,68
+corolla lobes,count,3,Petraeovitex,lobes 4 or 5,132
 corolla lower lip,indumentum,3,Coleus rafidahiae,shortly pubescent inside,63
 cymes,count,3,Coleus,1–many-flowered,58
 filaments,fusion,3,Hyptis,filaments free,98
@@ -197,7 +198,7 @@ calyx,persistence,2,Teijsmanniodendron,calyx persistent,181
 calyx,texture,2,Petraeovitex,membranous and distinctly reticulate,132
 calyx lower lip,size,2,Coleus hairulii,2--2.5 x c. 3 mm,59
 corolla central lobe,colour,2,Acrymia ajugiflora,with two fine golden yellow nectar guides,11
-corolla lobes,count,2,Petraeovitex,lobes 4 or 5,132
+corolla lobes,size,2,Petraeovitex membranacea,c. 3.5 mm long,136
 corolla upper lip,colour,2,Acrymia ajugiflora,yellow-green,11
 corolla upper lip lobes,description,2,Hyptis,lobes erect or spreading or reflexed,98
 corolla upper lobes,description,2,Coleus rafidahiae,upper lobes minute rounded at apex,63
@@ -265,7 +266,6 @@ connective,description,1,Salvia,connective linear,166
 corolla,fusion,1,Labiatae,corolla tubular with (4--)5(--16) connate petals,3
 corolla central lobe,indumentum,1,Teijsmanniodendron pteropodum,deeper violet with a hairy yellow spot near the throat,188
 corolla lobes,arrangement,1,Sphenodesme,imbricate in bud,171
-corolla lobes,size,1,Petraeovitex membranacea,c. 3.5 mm long,136
 corolla lobes,texture,1,Sphenodesme pentandra,leathery,174
 corolla lower lip lobes,description,1,Mesosphaerum,lobes spreading,113
 corolla lower lobes,count,1,Peronema canescens,twice as long as other 4 equal lobes,130
