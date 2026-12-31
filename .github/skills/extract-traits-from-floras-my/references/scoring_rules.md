@@ -377,6 +377,16 @@ row (step 6), and the undecided cases ("Open questions for the user").
   ripe colour: "green ripening red" ->
   red (provisional, Turner_2014 question 2; DeWilde_2018 and
   Kochummen_1995 already drop the dried part).
+- **Sizes of dried fruits** (provisional, Bramley_2022 question 7). A size or
+  shape that the text labels as dried ("2--3 mm wide (on dry specimens)",
+  *Callicarpa*, p. 20) is scored with a note when no fresh one is given.
+  When both are printed (*Vitex gamosepala*, p. 197), score only the fresh one.
+- **Nutlets and stones** (provisional, Bramley_2022 question 3). The four
+  nutlets of a Labiatae fruit are parts of one fruit: `fruit_type =
+  schizocarp`, sizes, colour and surface in the `fruit_*` traits with
+  `entity_measured = nutlet`, and the number of one-seeded nutlets or pyrenes
+  in `seeds_per_fruit`, with a note. The size of the calyx in fruit is not a
+  fruit size.
 - **Unarmed twigs** (provisional, DeKok_2023 question 3). "Twigs ...,
   without spines" -> `plant_physical_defence_structures = absent` with
   `entity_measured = twigs`; "unarmed" plants -> `absent` as in Hou_2000. A
