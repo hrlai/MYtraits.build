@@ -334,7 +334,7 @@ column is the reference for the other.
 | Habit | Shrubs, herbs, geophytes, mallee | Mostly trees; also climbers, ferns, aquatics ([scoring rules](references/scoring_rules.md#habit-and-life-form)) |
 | Fire | Many fire traits | None; other cues kept (standing rules) |
 | Ecology text | Habitat read for substrate and water plants; kept as `habitat_description` | Altitude and habitat have no trait: unmapped (step 6) |
-| Regions | Every region's values kept, on `population_region` rows | The treatment's scope; values for elsewhere dropped (standing rules, "Regions") |
+| Regions | Every region's values kept, on `population_region` rows | Treated species only; values for plants elsewhere get a blank `population_region` and a note (standing rules, "Regions") |
 | Typical values | Some scored as `inferred` when the text is silent | Never: only what the text states (standing rules) |
 | Candidate traits | Scored in `data.csv` under descriptive names not yet in `traits.yml` | No placeholder traits here: unmapped rows, proposed to the AusTraits Plant Dictionary maintainers as upstream trait requests (standing rules; [upstream trait requests](SKILL.md#upstream-trait-requests)) |
 | Infrageneric groups, excluded species | No rules | Common; group copy-down, excluded species flagged (steps 3 to 5) |
