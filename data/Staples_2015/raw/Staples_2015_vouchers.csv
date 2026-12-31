@@ -1,0 +1,271 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Aniseia martinicensis,holotype,W,,N.J. Jacquin,s.n.,,circa vicum Roberti [=nearby village of Robert],,Martinique,"Type, p.64","presumably W, not traced; type of basionym Convolvulus martinicensis"
+Argyreia adpressa,holotype,G-DC,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia adpressa,isotype,E,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia adpressa,isotype,G,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia adpressa,isotype,K,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia adpressa,isotype,K-W,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia adpressa,isotype,SING,,Wallich Cat.,1424,,,Penang,Malaysia,"Type, p.70",type of basionym Moorcroftia adpressa
+Argyreia capitiformis,holotype,C,,Koenig,s.n.,,"""Indies Orientale"" without locality",,,"Type, p.71",type of basionym Convolvulus capitiformis
+Argyreia corneri,holotype,SING,,Corner,SFN 30140,,Ulu Bendong,Terengganu,Malaysia,"Type, p.73",not located
+Argyreia corneri,isotype,BO,,Corner,SFN 30140,,Ulu Bendong,Terengganu,Malaysia,"Type, p.73",
+Argyreia corneri,isotype,K,,Corner,SFN 30140,,Ulu Bendong,Terengganu,Malaysia,"Type, p.73",
+Argyreia corneri,isotype,L,,Corner,SFN 30140,,Ulu Bendong,Terengganu,Malaysia,"Type, p.73",
+Argyreia corneri,isotype,SING,SING0076158,Corner,SFN 30140,,Ulu Bendong,Terengganu,Malaysia,"Type, p.73",
+Argyreia kunstleri,syntype,CAL,,Kunstler,732,,Gopeng [Goping],Perak,Malaysia,"Type, p.74",type of basionym
+Argyreia kunstleri,syntype,CAL,,Kunstler,5672,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.74",type of basionym
+Argyreia kunstleri,syntype,G,,Kunstler,5672,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.74",isosyntype; type of basionym
+Argyreia kunstleri,syntype,K,,Kunstler,5672,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.74",isosyntype; type of basionym
+Argyreia kunstleri,syntype,SING,,Kunstler,5672,,Chenderiang [Chanderiang],Perak,Malaysia,"Type, p.74",isosyntype; type of basionym
+Argyreia kunstleri,syntype,CAL,,Wray,2856,,Kota Plains,Perak,Malaysia,"Type, p.74",type of basionym
+Argyreia kunstleri,syntype,SING,,Wray,2856,,Kota Plains,Perak,Malaysia,"Type, p.74",isosyntype; type of basionym
+Argyreia kunstleri,isotype,K,,Curtis,2358,,,Kuala Lumpur,Malaysia,"Type, p.74","type of synonym Lettsomia curtisii; sphalm ""2158"" in protologue"
+Argyreia kunstleri,isotype,SING,,Curtis,2358,,,Kuala Lumpur,Malaysia,"Type, p.74","type of synonym Lettsomia curtisii; sphalm ""2158"" in protologue"
+Argyreia lamii,holotype,L,,Sinclair & Kiah,SFN 40860,,"along Kuala Terengganu-Besut road, at 23rd mile stone",Terengganu,Malaysia,"Type, p.76",
+Argyreia lamii,isotype,E,,Sinclair & Kiah,SFN 40860,,"along Kuala Terengganu-Besut road, at 23rd mile stone",Terengganu,Malaysia,"Type, p.76",
+Argyreia lamii,isotype,K,,Sinclair & Kiah,SFN 40860,,"along Kuala Terengganu-Besut road, at 23rd mile stone",Terengganu,Malaysia,"Type, p.76",
+Argyreia lamii,isotype,SING,,Sinclair & Kiah,SFN 40860,,"along Kuala Terengganu-Besut road, at 23rd mile stone",Terengganu,Malaysia,"Type, p.76",
+Argyreia linggaensis,holotype,BO,,H.A.B. Bünnemeijer,7331,,"Riau Province, Pulau Singkep",Sumatra,Indonesia,"Type, p.76",
+Argyreia maingayi,syntype,K,,Griffith,s.n.,,,Melaka,Malaysia,"Type, p.77",type of basionym
+Argyreia maingayi,syntype,K,,Maingay,s.n.,,,Melaka,Malaysia,"Type, p.77",type of basionym
+Argyreia mollis,lectotype,G-Burman,,Kleinhof,s.n.,,,Java,Indonesia,"Type, p.79",type of basionym Convolvulus mollis
+Argyreia mollis,syntype,G-DC,,Wallich Cat.,1416/2,,Tavoy,,Myanmar,"Type, p.79",type of synonym Rivea obtecta
+Argyreia mollis,syntype,G-DC,,Wallich Cat.,1416/1,,Amherst,,Myanmar,"Type, p.79",type of synonym Rivea obtecta
+Argyreia mollis,holotype,K,,Robinson & Kloss,6138,,G. Jerai [Kedah Peak],Kedah,Malaysia,"Type, p.79",type of synonym Lettsomia argentea
+Argyreia mollis,isotype,SING,,Robinson & Kloss,6138,,G. Jerai [Kedah Peak],Kedah,Malaysia,"Type, p.79",type of synonym Lettsomia argentea
+Argyreia ooststroomii,holotype,K,,Ridley,s.n.,,Channing [Chaning],Kelantan,Malaysia,"Type, p.81",
+Argyreia ooststroomii,isotype,SING,,Ridley,s.n.,,Channing [Chaning],Kelantan,Malaysia,"Type, p.81",
+Argyreia penangiana,holotype,G-DC,,Wallich Cat.,1425,,,Penang,Malaysia,"Type, p.82",type of basionym Moorcroftia penangiana
+Argyreia penangiana,isotype,K-W,,Wallich Cat.,1425,,,Penang,Malaysia,"Type, p.82",type of basionym Moorcroftia penangiana
+Argyreia reticulata,possible holotype,CAL,,Kunstler,8544,,Larut,Perak,Malaysia,"Type, p.83","printed ""CAL?""; type of basionym"
+Argyreia reticulata,isotype,G,,Kunstler,8544,,Larut,Perak,Malaysia,"Type, p.83",type of basionym
+Argyreia reticulata,isotype,K,,Kunstler,8544,,Larut,Perak,Malaysia,"Type, p.83",type of basionym
+Argyreia reticulata var. microcalyx,holotype,FI,,Kehding,s.n.,,Klang,Selangor,Malaysia,"Type, p.84",
+Argyreia ridleyi,syntype,CAL,,Ridley,4214,,Kota Tinggi,Johor,Malaysia,"Type, p.85",type of basionym
+Argyreia ridleyi,syntype,SING,,Ridley,4214,,Kota Tinggi,Johor,Malaysia,"Type, p.85",isosyntype; type of basionym
+Argyreia ridleyi,syntype,CAL,,Lake & Kelsal,s.n.,,"Hulu Langat, Chanchang [Chan Chin]",Selangor,Malaysia,"Type, p.85",type of basionym
+Argyreia ridleyi,syntype,SING,,Lake & Kelsal,s.n.,,"Hulu Langat, Chanchang [Chan Chin]",Selangor,Malaysia,"Type, p.85",isosyntype; type of basionym
+Argyreia ridleyi,isotype,SING,,Ridley,1635,,Bukit Mandai,,Singapore,"Type, p.85",type of synonym Lettsomia ridleyi var. velutina
+Argyreia roseopurpurea,isotype,BK,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,BM,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,E,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,K,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,L,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,P,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia roseopurpurea,isotype,TCD,,A.F.G. Kerr,11531,,Kao Tong,Chumphon,Thailand,"Type, p.87",type of basionym Lettsomia roseopurpurea
+Argyreia rubicunda,holotype,G-DC,,Wallich Cat.,1409,,Toang Dong,,Myanmar,"Type, p.88",
+Argyreia rubicunda,isotype,K-W,,Wallich Cat.,1409,,Toang Dong,,Myanmar,"Type, p.88",
+Argyreia scortechinii,holotype,CAL,,Scortechini,s.n.,,,Perak,Malaysia,"Type, p.89",type of basionym
+Argyreia scortechinii,isotype,K,,Scortechini,s.n.,,,Perak,Malaysia,"Type, p.89",type of basionym
+Argyreia sphaerocephala,syntype,CAL,,Scortechini,s.n.,,Ulu Selama [Abu Salaum],Perak,Malaysia,"Type, p.90",type of basionym
+Argyreia sphaerocephala,syntype,K,,Scortechini,s.n.,,Ulu Selama [Abu Salaum],Perak,Malaysia,"Type, p.90",isosyntype; type of basionym
+Argyreia sphaerocephala,syntype,CAL,,Scortechini,s.n.,,Krian,Perak,Malaysia,"Type, p.90",type of basionym
+Argyreia sphaerocephala,syntype,K,,Scortechini,s.n.,,Krian,Perak,Malaysia,"Type, p.90",isosyntype; type of basionym
+Argyreia sphaerocephala,syntype,CAL,,Scortechini,s.n.,,"Gunung Bubu [Gunong Harang Ryah = G. ""Haram Para""]",Perak,Malaysia,"Type, p.90",type of basionym
+Bonamia semidigyna,isotype,BM,,Roxburgh,s.n.,,Calcutta Botanical Garden,,India,"Type, p.93",type of basionym Convolvulus semidigynus; no date
+Cuscuta australis,holotype,BM,,R. Brown,s.n.,,,,Australia,"Type, p.96",
+Cuscuta australis,isotype,K,,Ridley,9161,,Johor Bahru,Johor,Malaysia,"Type, p.96",type of synonym Cuscuta hygrophilae
+Cuscuta australis,isotype,SING,,Ridley,9161,,Johor Bahru,Johor,Malaysia,"Type, p.96",type of synonym Cuscuta hygrophilae
+Cuscuta campestris,holotype,MO,,Lindheimer,126,,,Texas,United States,"Type, p.99",
+Erycibe aenea,lectotype,CAL,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",n.v.
+Erycibe aenea,isolectotype,B,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",image seen
+Erycibe aenea,isolectotype,BM,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",image seen
+Erycibe aenea,isolectotype,K,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",
+Erycibe aenea,isolectotype,L,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",
+Erycibe aenea,isolectotype,SING,,Kunstler,7337,,Larut,Perak,Malaysia,"Type, p.102",
+Erycibe albida,lectotype,CAL,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",n.v.
+Erycibe albida,isolectotype,B,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",image seen
+Erycibe albida,isolectotype,BM,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",image seen
+Erycibe albida,isolectotype,G,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",image seen
+Erycibe albida,isolectotype,K,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",
+Erycibe albida,isolectotype,L,,Kunstler,7373,,G. Bubu [Boobo],Perak,Malaysia,"Type, p.104",
+Erycibe citriniflora,lectotype,K,,Griffith,390,,Myanmar [Burma] and Peninsular Malaysia,,,"Type, p.106",Kew Distr. No. 5881; two countries cited for one number
+Erycibe citriniflora,isolectotype,P,,Griffith,390,,Myanmar [Burma] and Peninsular Malaysia,,,"Type, p.106",image seen; two countries cited for one number
+Erycibe expansa,lectotype,K,000830561,Wallich,1331/2,,Tavoy,,Myanmar,"Type, p.108",
+Erycibe festiva,lectotype,CAL,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",n.v.
+Erycibe festiva,isolectotype,B,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",image seen
+Erycibe festiva,isolectotype,BM,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe festiva,isolectotype,G,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe festiva,isolectotype,K,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe festiva,isolectotype,L,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe festiva,isolectotype,P,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe festiva,isolectotype,SING,,Kunstler,6445,,Larut,Perak,Malaysia,"Type, p.109",
+Erycibe griffithii,lectotype,K,000830554,Griffith,s.n.,,Mergui,,Myanmar,"Type, p.110",Kew Distr. No. 5880
+Erycibe leucoxyloides,lectotype,CAL,,Ridley,6897,,Bukit Timah,,Singapore,"Type, p.112",n.v.
+Erycibe leucoxyloides,isolectotype,BM,,Ridley,6897,,Bukit Timah,,Singapore,"Type, p.112",image seen
+Erycibe leucoxyloides,isolectotype,K,,Ridley,6897,,Bukit Timah,,Singapore,"Type, p.112",
+Erycibe leucoxyloides,isolectotype,SING,,Ridley,6897,,Bukit Timah,,Singapore,"Type, p.112",
+Erycibe magnifica,lectotype,CAL,,Kunstler,3454,,Larut,Perak,Malaysia,"Type, p.114",n.v.
+Erycibe magnifica,isolectotype,BM,,Kunstler,3454,,Larut,Perak,Malaysia,"Type, p.114",image seen
+Erycibe magnifica,isolectotype,E,,Kunstler,3454,,Larut,Perak,Malaysia,"Type, p.114",image seen
+Erycibe magnifica,isolectotype,K,,Kunstler,3454,,Larut,Perak,Malaysia,"Type, p.114",
+Erycibe maingayi,holotype,K,,Maingay,1718,,,Melaka,Malaysia,"Type, p.116",Kew Distr. No. 1156
+Erycibe maingayi,isotype,K,,Maingay,1718,,,Melaka,Malaysia,"Type, p.116",
+Erycibe malaccensis,lectotype,K,000545447,Maingay,2209,,Government Hill,Penang,Malaysia,"Type, p.118",Kew Distr. No. 1154
+Erycibe praecipua,lectotype,CAL,,Curtis,911,1886-07,,Penang,Malaysia,"Type, p.120",n.v.
+Erycibe praecipua,isolectotype,K,,Curtis,911,1886-07,,Penang,Malaysia,"Type, p.120",
+Erycibe praecipua,isolectotype,SING,,Curtis,911,1886-07,,Penang,Malaysia,"Type, p.120",
+Erycibe rheedii,lectotype,L,"004155, 0004156, 0004157, 0004158",Blume,648,,Mt Salak,Java,Indonesia,"Type, p.121",barcodes as printed
+Erycibe rheedii,isolectotype,U,0043310,Blume,648,,Mt Salak,Java,Indonesia,"Type, p.121",barcodes as printed
+Erycibe rheedii,lectotype,CAL,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",n.v.; type of synonym Erycibe angulata
+Erycibe rheedii,isolectotype,G,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",image seen; type of synonym Erycibe angulata
+Erycibe rheedii,isolectotype,K,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",type of synonym Erycibe angulata
+Erycibe rheedii,isolectotype,L,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",type of synonym Erycibe angulata
+Erycibe rheedii,isolectotype,P,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",type of synonym Erycibe angulata
+Erycibe rheedii,isolectotype,SING,,Kunstler,7379,,near G. Bubu,Perak,Malaysia,"Type, p.121",type of synonym Erycibe angulata
+Erycibe sapotacea,lectotype,CAL,,Curtis,772,,Penang Hill,Penang,Malaysia,"Type, p.123",n.v.
+Erycibe sapotacea,isolectotype,K,,Curtis,772,,Penang Hill,Penang,Malaysia,"Type, p.123",image seen
+Erycibe sapotacea,isolectotype,SING,,Curtis,772,,Penang Hill,Penang,Malaysia,"Type, p.123",
+Erycibe stapfiana,lectotype,CAL,,Kunstler,4015,,Larut,Perak,Malaysia,"Type, p.125",n.v.
+Erycibe stapfiana,isolectotype,E,,Kunstler,4015,,Larut,Perak,Malaysia,"Type, p.125",image seen
+Erycibe stapfiana,isolectotype,K,,Kunstler,4015,,Larut,Perak,Malaysia,"Type, p.125",
+Erycibe stapfiana,isolectotype,SING,,Kunstler,4015,,Larut,Perak,Malaysia,"Type, p.125",
+Erycibe strigosa,lectotype,CAL,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",n.v.
+Erycibe strigosa,isolectotype,B,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",image seen
+Erycibe strigosa,isolectotype,BM,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",image seen
+Erycibe strigosa,isolectotype,G,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",image seen
+Erycibe strigosa,isolectotype,K,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",
+Erycibe strigosa,isolectotype,L,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",
+Erycibe strigosa,isolectotype,SING,,Kunstler,8461,,Taiping,Perak,Malaysia,"Type, p.125",
+Erycibe tomentosa,lectotype,L,,Blume,1355,,Mt Parang,Java,Indonesia,"Type, p.126",
+Erycibe tomentosa,isolectotype,L,,Blume,1355,,Mt Parang,Java,Indonesia,"Type, p.126",
+Erycibe tomentosa,holotype,G-DC,,Wallich,1335,,,,Singapore,"Type, p.126",image seen; type of synonym Erycibe princii
+Erycibe tomentosa,isotype,B,,Wallich,1335,,,,Singapore,"Type, p.126",image seen; type of synonym Erycibe princii
+Erycibe tomentosa var. hirsuta,holotype,HBG,,Winkler,3337,,"SE Borneo, between Lampung and Patung",,Indonesia,"Type, p.127",n.v.; type of basionym Erycibe hirsuta; country not printed
+Erycibe tomentosa var. hirsuta,isotype,B,,Winkler,3337,,"SE Borneo, between Lampung and Patung",,Indonesia,"Type, p.127",type of basionym Erycibe hirsuta; country not printed
+Erycibe tomentosa var. hirsuta,isotype,K,,Winkler,3337,,"SE Borneo, between Lampung and Patung",,Indonesia,"Type, p.127",type of basionym Erycibe hirsuta; country not printed
+Evolvulus alsinoides,lectotype,BM,BM000628009,Herb. Hermann,"3: 55, no. 76",,,,Sri Lanka,"Type, p.133",type of basionym Convolvulus alsinoides
+Evolvulus nummularius,lectotype,,,,,,"[icon] Sloane, Voy. Madera t. 99, fig. 2 (1707)",,,"Type, p.133",type of basionym Convolvulus nummularius; an illustration
+Hewittia malabarica,lectotype,,,,,,"[icon] ""Kattu-kelengu"" in Rheede, Hort. Malab. 11: 105, t. 51 (1692)",,,"Type, p.136",type of basionym Convolvulus malabaricus; an illustration
+Hewittia malabarica,isotype,E,,R. Wight,s.n.,,without locality,,India,"Type, p.137",type of synonym Hewittia bicolor
+Ipomoea aquatica,holotype,C,,Forsskal,s.n.,,Zebid,,Yemen,"Type, p.142",
+Ipomoea aquatica,isotype,BM,,Forsskal,s.n.,,Zebid,,Yemen,"Type, p.142",
+Ipomoea cairica,lectotype,,,,,,"[icon] ""Convolvulus Aegyptius"" in Vesling in Alpino, De Plantis Aegypti 73, 74 (1640)",,,"Type, p.143",type of basionym Convolvulus cairicus; an illustration
+Ipomoea cairica,possible holotype,,,B. Heyne,s.n.,,"""Indes Orientale"" without locality",,,"Type, p.143","printed as ""Type""; not traced; type of synonym Ipomoea pulchella"
+Ipomoea campanulata,lectotype,,,,,,"[icon] ""Adamboe"" in Rheede, Hort. Malab. 11: 115, t. 56 (1692)",,,"Type, p.145",an illustration
+Ipomoea campanulata,isotype,K,,Parish,s.n.,,"""Malay Peninsula from Moulmein southwards""",,,"Type, p.145",type of synonym Ipomoea campanulata var. illustris
+Ipomoea carnea subsp. fistulosa,lectotype,M,,Martius,2398,,,,Brazil,"Type, p.147",type of basionym Ipomoea fistulosa
+Ipomoea carnea subsp. fistulosa,holotype,K,,Sinclair,s.n.,,Guayaquil,,Ecuador,"Type, p.147",type of synonym Batatas crassicaulis
+Ipomoea eriocarpa,holotype,BM,,Banks,s.n.,,,,Australia,"Type, p.147",
+Ipomoea hederifolia,lectotype,,,,,,"[icon] ""Ipomoea foliis cordatis"" in Plumier in Burman, Pl. Amer. 82, t. 93, f. 2 (1756)",,,"Type, p.148",an illustration
+Ipomoea hederifolia,holotype,P-Lam,,Sonnerat,s.n.,,"""ile de France""",,Mauritius,"Type, p.148",type of synonym Ipomoea angulata
+Ipomoea hederifolia,lectotype,K,,Roxburgh,s.n.,,cult. Hort. Bot. Calcutta,,India,"Type, p.148",type of synonym Ipomoea phoenicea; sub Wallich Cat. 1372
+Ipomoea imperati,lectotype,,,,,,"[icon] ""Convolvulo marino"" in Imperato, Hist. Nat. unnumbered plate (1672)",,,"Type, p.149","type of basionym Convolvulus imperati; an illustration cited by Vahl as ""671"""
+Ipomoea imperati,lectotype,"Herb. Petagna, Portici",,Petagne,s.n.,,,,Italy,"Type, p.149",type of synonym Convolvulus stolonifer
+Ipomoea imperati,holotype,BM,,R. Brown,2749,,Carpentaria Island,,Australia,"Type, p.149",type of synonym Ipomoea carnosa
+Ipomoea indica,lectotype,,,,,,"[icon] ""Convolvulus indicus flore violaceo"" in Besler, Hort. Eyst. Aest. Or. 13, fol. 8, f. 2 (1613)",,,"Type, p.151",type of basionym Convolvulus indicus; an illustration
+Ipomoea indica,holotype,CGE,,Lear,s.n.,,cult. Chelsea,,England,"Type, p.151",type of synonym Ipomoea learii
+Ipomoea indica,holotype,BM,,Banks & Solander,s.n.,,Endeavour River,,Australia,"Type, p.151",type of synonym Ipomoea congesta
+Ipomoea littoralis,holotype,L,,Blume,1710,,,Java,Indonesia,"Type, p.152",
+Ipomoea littoralis,syntype,P-LA,,Commerson,s.n.,,Mahé,,Seychelles,"Type, p.152",type of synonym Convolvulus denticulatus
+Ipomoea littoralis,syntype,P-LA,,Commerson,s.n.,,ile trois Frères,,Seychelles,"Type, p.152",type of synonym Convolvulus denticulatus
+Ipomoea mauritiana,lectotype,,,,,,[icon] Hort. Schoenbr. 2: tab. 200 (1797),,,"Type, p.153",an illustration
+Ipomoea mauritiana,lectotype,,,,,,"[icon] ""Pal-modecca"" in Rheede, Hort. Malab. 11: 101, tab. 49 (1692)",,,"Type, p.153",type of synonym Convolvulus paniculatus; an illustration
+Ipomoea nil,lectotype,,,,,,"[icon] ""Convolvulus caeruleus, hederaceo folio, magis anguloso"" in Dillenius, Hort. Eltham. 1: t. 80, f. 91 (1732)",,,"Type, p.154",type of basionym Convolvulus nil; an illustration
+Ipomoea obscura,lectotype,,,,,,"[icon] ""Convolvulus flore minore lacteo, fundo atro-rubente"" in Dillenius, Hort. Eltham. 1: 98, t. 83, f. 95 (1732)",,,"Type, p.155",type of basionym Convolvulus obscurus; an illustration
+Ipomoea pes-caprae,lectotype,LINN,218.59,Linnean Herbarium,No. 218.59,,,,India,"Type, p.156",type of basionym Convolvulus pes-caprae; country in quotation marks
+Ipomoea pes-caprae,lectotype,,,,,,"[icon] ""Convolvulus marinus catharticus folio rotundo, flore purpureo"" in Plumier, Descr. Pl. Amér. 89, t. 104 (1693)",,,"Type, p.156",type of synonym Convolvulus brasiliensis; an illustration
+Ipomoea pes-tigridis,lectotype,LINN,219.11,Linnean Herbarium,No. 219.11,,,,India,"Type, p.158",country in quotation marks
+Ipomoea pileata,possible holotype,,,Roxburgh,s.n.,,Calcutta Botanic Garden,,India,"Type, p.159","printed as ""Type""; not traced"
+Ipomoea quamoclit,lectotype,BM,,Herbarium Clifford,"66 ""Ipomoea 1""",,,,,"Type, p.159",
+Ipomoea quamoclit,holotype,P-LA,,Lamarck,s.n.,,"Paris, ""Jardin du Roi""",,France,"Type, p.159",type of synonym Convolvulus pennatus
+Ipomoea sagittifolia,holotype,G-Burman,,Garcin,s.n.,,,Java,Indonesia,"Type, p.160",
+Ipomoea sagittifolia,lectotype,K,,,,,[icon] unpublished Roxburgh plate no. 570,,,"Type, p.160",type of synonym Ipomoea sepiaria; an illustration
+Ipomoea sumatrana,holotype,U,,Teysmann herbarium,1150,,Soengi Pagoe,Sumatra,Indonesia,"Type, p.162",type of basionym Lettsomia sumatrana
+Ipomoea sumatrana,isotype,L,,Teysmann herbarium,1150,,Soengi Pagoe,Sumatra,Indonesia,"Type, p.162",type of basionym Lettsomia sumatrana
+Ipomoea sumatrana,syntype,K,,King's collector,2538,,Larut district,Perak,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,SING,,King's collector,2538,,Larut district,Perak,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,Z,,King's collector,2538,,Larut district,Perak,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,K,,King's collector,5091,,Larut district,Perak,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,SING,,King's collector,5091,,Larut district,Perak,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,K,,Wallich Cat.,1378,,,Penang,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,K-W,,Wallich Cat.,1378,,,Penang,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea sumatrana,syntype,SING,,Wallich Cat.,1378,,,Penang,Malaysia,"Type, p.162",type of synonym Ipomoea staphylina var. malayana
+Ipomoea triloba,lectotype,,,,,,"[icon] ""Convolvulus pentaphyllus minor, flore purpureo"" in Sloane, Voy. Jamaica 1: 153, t. 97, f. 1 (1707)",,,"Type, p.163",an illustration
+Ipomoea violacea,lectotype,"University Library, Groningen",,,,,"[icon] in Plumier, Codex Boerhaavianus, plate 851",,,"Type, p.164",an illustration
+Ipomoea violacea,holotype,HAL,,C.A. Ehrenberg,s.n.,,St. Thomas,,U.S. Virgin Islands,"Type, p.164",type of synonym Convolvulus tuba
+Ipomoea violacea,lectotype,BM,,R. Brown,s.n.,,Sweer's Island,Queensland,Australia,"Type, p.164",type of synonym Ipomoea macrantha; Iter Australiensis 2741
+Jacquemontia paniculata,lectotype,G-Burman,,Kleinhof,s.n.,1760,without locality,Java,Indonesia,"Type, p.166",type of basionym Ipomoea paniculata
+Lepistemon binectariferum,lectotype,"BM, Botany Library",,,,,[icon] Wallich Collection drawing no. 45,,,"Type, p.168",type of basionym Convolvulus binectariferus; an illustration
+Lepistemon binectariferum,holotype,L,,Blume,1234,,G. Parang,Java,Indonesia,"Type, p.169",type of synonym Lepistemon flavescens
+Merremia borneensis,isotype,A,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,BO,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,F,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,G,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,GH,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,K,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,L,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,M,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,MO,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,NY,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,P,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,SING,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia borneensis,isotype,U,,Elmer,20990,,Tawau district,Sabah,Malaysia,"Type, p.172",
+Merremia dissecta,lectotype,,,,,,[icon] Jacquin's plate 28,,,"Type, p.173",type of basionym Convolvulus dissectus; an illustration
+Merremia gemella,lectotype,G-Burman,,unknown,s.n.,,,Java,Indonesia,"Type, p.174",type of basionym Convolvulus gemellus
+Merremia hederacea,lectotype,G-Burman,,unknown,,,,Java,Indonesia,"Type, p.175",type of basionym Evolvulus hederaceus
+Merremia hirta,lectotype,LINN,218.56,Osbeck,11,,,,India,"Type, p.176",type of basionym Convolvulus hirtus
+Merremia peltata,lectotype,,,,,,"[icon] ""Convolvulus laevis Indicus major"" in Rumphius, Herb. Amboin. 5: 428, t. 157 (1747)",,,"Type, p.177",type of basionym Convolvulus peltatus; an illustration
+Merremia peltata,syntype,L,,Blume,1505,,Salak,Java,Indonesia,"Type, p.177",type of synonym Ipomoea nymphaeifolia
+Merremia peltata,syntype,L,,Blume,s.n.,,Salak,Java,Indonesia,"Type, p.177",type of synonym Ipomoea nymphaeifolia
+Merremia umbellata,lectotype,,,,,,"[icon] ""Convolvulus Americanus vulgaris folio [...]"" in Plukenet, Phytographia t. 167, f. 1 (1692)",,,"Type, p.178",type of basionym Convolvulus umbellatus; an illustration
+Merremia umbellata,holotype,P-LA,,Sonnerat,s.n.,,"""Indes orientales"" without locality",,,"Type, p.178",type of synonym Convolvulus cymosus
+Merremia vitifolia,lectotype,G-Burman,,Garzin,s.n.,,without locality,Java,Indonesia,"Type, p.180",type of basionym Convolvulus vitifolius
+Neuropeltis maingayi,holotype,B,,Maingay,1152,,,Melaka,Malaysia,"Type, p.182","destroyed (printed ""B†"")"
+Neuropeltis maingayi,isotype,GH,,Maingay,1152,,,Melaka,Malaysia,"Type, p.182",
+Neuropeltis maingayi,isotype,K,,Maingay,1152,,,Melaka,Malaysia,"Type, p.182",
+Neuropeltis maingayi,isotype,L,,Maingay,1152,,,Melaka,Malaysia,"Type, p.182",
+Neuropeltis maingayi var. tomentosa,holotype,L,,Maingay,1153,,,Melaka,Malaysia,"Type, p.185",
+Neuropeltis maingayi var. tomentosa,isotype,GH,,Maingay,1153,,,Melaka,Malaysia,"Type, p.185",
+Neuropeltis maingayi var. tomentosa,isotype,K,,Maingay,1153,,,Melaka,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,E,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,G,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,G-DC,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,K,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,K-W,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Neuropeltis racemosa,isotype,SING,,Wallich Cat.,1322/1,,,Penang,Malaysia,"Type, p.185",
+Operculina riedeliana,holotype,K,,Riedel,s.n.,,Buru,,Indonesia,"Type, p.187",type of basionym Ipomoea riedeliana; country not printed
+Operculina riedeliana,syntype,K,,Kurz,s.n.,,Andamans,,India,"Type, p.187",type of synonym Ipomoea petaloidea var. andamanica; country not printed
+Operculina riedeliana,syntype,K,,King's collector,,,Andamans,,India,"Type, p.187",type of synonym Ipomoea petaloidea var. andamanica; country not printed
+Operculina turpethum,lectotype,BM,,Herb. Hermann,"2: 68, no. 74",,,,Sri Lanka,"Type, p.188",type of basionym Convolvulus turpethum
+Operculina turpethum,isolectotype,L,,Herb. Hermann,"2: 68, no. 74",,,,Sri Lanka,"Type, p.188",type of basionym Convolvulus turpethum
+Stictocardia tiliifolia,lectotype,P-JU,6775,Commerson,s.n.,,"""Ile de France"", without locality",,Mauritius,"Type, p.191",type of basionym Convolvulus tiliaefolius
+Stictocardia tiliifolia,isolectotype,P-LA,,Commerson,s.n.,,"""Ile de France"", without locality",,Mauritius,"Type, p.191",type of basionym Convolvulus tiliaefolius
+Stictocardia tiliifolia,isolectotype,P,,Commerson,s.n.,,"""Ile de France"", without locality",,Mauritius,"Type, p.191",type of basionym Convolvulus tiliaefolius
+Tridynamia megalantha,holotype,NY,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,A,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,B,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,BM,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,E,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,G,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,K,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,MICH,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,MO,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,P,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,PE,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,UC,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,US,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Tridynamia megalantha,isotype,W,,S.K. Lau,373,,"Hainan Island, Ch'iu Sam Ts'uen",,China,"Type, p.194",type of basionym Porana megalantha
+Xenostegia tridentata,lectotype,,,,,,"[icon] ""Sendera-Clandi"" in Rheede, Hort. Malab. 11: 133, plate 65 (1692)",,,"Type, p.196",type of basionym Convolvulus tridentatus; an illustration
+Xenostegia tridentata,holotype,P-LA,,Sonnerat,s.n.,,"""Indes Orientale"" without locality",,,"Type, p.196",type of synonym Convolvulus hastatus
+Argyreia scortechinii,figure specimen,,,,FRI 77816,,,,,"Figure caption, p.68",Fig. 3 A--B; collector not printed
+Argyreia kunstleri,figure specimen,,,,FMS 12636,,,,,"Figure caption, p.68","Fig. 3 C, E; collector not printed"
+Argyreia kunstleri,figure specimen,,,,FRI 18476,,,,,"Figure caption, p.68",Fig. 3 D; collector not printed
+Argyreia penangiana,figure specimen,,,,FRI 13635,,,,,"Figure caption, p.68",Fig. 3 F--G; collector not printed
+Argyreia maingayi,figure specimen,,,,FRI 11558,,,,,"Figure caption, p.78",Fig. 5 A; collector not printed
+Argyreia maingayi,figure specimen,,,Alvins,2108,,,,,"Figure caption, p.78",Fig. 5 B--K
+Argyreia ridleyi,figure specimen,,,Staples,1542,,,,,"Figure caption, p.86","Fig. 7 A--C, E--F, K--L; K--L drawn from a photo"
+Argyreia ridleyi,figure specimen,,,,FRI 4711,,,,,"Figure caption, p.86",Fig. 7 D; collector not printed
+Argyreia ridleyi,figure specimen,,,Gardette,EG 1663,,,,,"Figure caption, p.86",Fig. 7 G--H
+Argyreia ridleyi,figure specimen,,,Kiew,RK 3777,,,,,"Figure caption, p.86",Fig. 7 I--J
+Erycibe albida,figure specimen,,,,FRI 57214,,,,,"Figure caption, p.105","Fig. 11 A--C, E--I; collector not printed"
+Erycibe albida,figure specimen,,,,FRI 58006,,,,,"Figure caption, p.105",Fig. 11 D; collector not printed
+Erycibe albida,figure specimen,,,,FMS 47230,,,,,"Figure caption, p.105",Fig. 11 J--K; collector not printed
+Erycibe citriniflora,figure specimen,,,,FRI 7538,,,,,"Figure caption, p.107",Fig. 12 A--G; collector not printed
+Erycibe griffithii,figure specimen,,,Zainudin,AZ 3820,,,,,"Figure caption, p.111",Fig. 13 A--D
+Erycibe leucoxyloides,figure specimen,,,Teruya,1172,,,,,"Figure caption, p.113",Fig. 14 A--I
+Erycibe magnifica,figure specimen,,,King's Coll.,3879,,,,,"Figure caption, p.115",Fig. 15 A--G
+Erycibe maingayi,figure specimen,,,Corner,SFN 29334,,,,,"Figure caption, p.117",Fig. 16 A--B
+Erycibe malaccensis,figure specimen,,,Latiff,ALM 1081,,,,,"Figure caption, p.119",Fig. 17 A--D
+Erycibe praecipua subsp. praecipua,figure specimen,,,Curtis,1273,,,,,"Figure caption, p.122",Fig. 18 A--C
+Erycibe tomentosa var. hirsuta,figure specimen,,,Kiah,SFN 32367,,,,,"Figure caption, p.128",Fig. 19 A--G

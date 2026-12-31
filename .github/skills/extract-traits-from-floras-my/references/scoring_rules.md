@@ -101,8 +101,12 @@ row (step 6), and the undecided cases ("Open questions for the user").
   Guinea) bright red" (Endocomia, DeWilde_2018) dropping the aside alone leaves
   "yellowish or bright red", so drop the alternative it governs with it. An
   aside that is a rarer state ("Fruit a fleshy drupe (rarely dry)") is a
-  commonness alternative: rewrite it as ", rarely dry" first. Count "(" and ")"
-  in every Description paragraph first: a missing ")" makes the rest of the
+  commonness alternative: rewrite it as ", rarely dry" first. After the first
+  run, read all unmapped asides: "pale yellow (rarely white)" (*Operculina
+  riedeliana*, Staples_2015 p. 187) had lost its white. Check the notes too:
+  "bright red (or white)" (*Ipomoea quamoclit*, p. 160) is red only, because
+  the white cultivar "has not been seen in Peninsular Malaysia". Count "(" and
+  ")" in every Description paragraph first: a missing ")" makes the rest of the
   paragraph one aside, and nothing after it is split or scored. Repair it in
   `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
 - **Hedges.** Do not score hedged claims by default. `flora_hedge_re` catches
@@ -467,7 +471,11 @@ of small flowers (florets) inside a ring of bracts.
   hanging aerial roots" -> `root_system_type = aerial_roots`, "without ..."
   -> `aerial_roots_absent`, "without or with" not scored.
 - **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
-  goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
+  goes to `plant_height_climbing_plant`, not `plant_height`. So does the stem
+  length of a climber ("Herbaceous twiner. Stems 2--5 m long", *Ipomoea
+  hederifolia*), with a note. For a plant that trails on the ground ("Stems
+  prostrate, rooting at nodes, 20--40 cm", *Evolvulus nummularius*) it is
+  `stem_length` (user, 2026-12-31; Staples_2015 question 3). Stem diameter
   of climbing stems is not `stem_diameter` (measured at the plant base):
   keep it unmapped. Tendrils that support the stems are
   `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
@@ -627,8 +635,17 @@ of small flowers (florets) inside a ring of bracts.
   from July to April" (also "in May", "between December and August"). Score
   the months as printed in `flowering_time` and `fruiting_time`, a range
   across the year end wrapping round, with a note that they are months of
-  collections (Kiew_2015 did the same). "Fruiting all year round" is every
+  collections (Kiew_2015 did the same). Volume 5 prints lists with spans:
+  "Flowering in March, June through December" (*Argyreia penangiana*,
+  Staples_2015 p. 83). `flora_calendar()` does not read "through", "until" or
+  "every month except": change them to "to", or to the list of months, before
+  calling it, and read every season row. "Fruiting all year round" is every
   month (standing rule "Tropical, aseasonal").
+- **Opening time of flowers** (user, 2026-12-31). `flower_opening_time` is the
+  time at which the flowers open, as in AusTraits, not how long they stay
+  open: "nocturnal, opening between 5--7 p.m." (*Dyera costulata*,
+  Middleton_2011_2 p. 52) and "expand at sunset" (Bojo_1995) are `evening`.
+  Score `night` when only "nocturnal" is stated.
 - **Season or seed dispersers of a whole genus** (user, 2026-12-27). A
   flowering or fruiting season or a disperser stated without a qualifier for
   the genus ("Seeds are dispersed by frugivorous birds", Sterculia,

@@ -233,6 +233,10 @@ Middleton_2011_config <- dataset_configure("data/Middleton_2011/metadata.yml", d
 Middleton_2011_raw <- dataset_process("data/Middleton_2011/data.csv", Middleton_2011_config, schema, resource_metadata, unit_conversions)
 Middleton_2011 <- dataset_update_taxonomy(Middleton_2011_raw, taxon_list)
 
+Middleton_2011_2_config <- dataset_configure("data/Middleton_2011_2/metadata.yml", definitions)
+Middleton_2011_2_raw <- dataset_process("data/Middleton_2011_2/data.csv", Middleton_2011_2_config, schema, resource_metadata, unit_conversions)
+Middleton_2011_2 <- dataset_update_taxonomy(Middleton_2011_2_raw, taxon_list)
+
 Ng_2002_config <- dataset_configure("data/Ng_2002/metadata.yml", definitions)
 Ng_2002_raw <- dataset_process("data/Ng_2002/data.csv", Ng_2002_config, schema, resource_metadata, unit_conversions)
 Ng_2002 <- dataset_update_taxonomy(Ng_2002_raw, taxon_list)
@@ -304,6 +308,10 @@ Soepadmo_1996 <- dataset_update_taxonomy(Soepadmo_1996_raw, taxon_list)
 Soepadmo_2000_config <- dataset_configure("data/Soepadmo_2000/metadata.yml", definitions)
 Soepadmo_2000_raw <- dataset_process("data/Soepadmo_2000/data.csv", Soepadmo_2000_config, schema, resource_metadata, unit_conversions)
 Soepadmo_2000 <- dataset_update_taxonomy(Soepadmo_2000_raw, taxon_list)
+
+Staples_2015_config <- dataset_configure("data/Staples_2015/metadata.yml", definitions)
+Staples_2015_raw <- dataset_process("data/Staples_2015/data.csv", Staples_2015_config, schema, resource_metadata, unit_conversions)
+Staples_2015 <- dataset_update_taxonomy(Staples_2015_raw, taxon_list)
 
 Sterck_2001_config <- dataset_configure("data/Sterck_2001/metadata.yml", definitions)
 Sterck_2001_raw <- dataset_process("data/Sterck_2001/data.csv", Sterck_2001_config, schema, resource_metadata, unit_conversions)
@@ -434,6 +442,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Madani_1995,
   Middleton_2004,
   Middleton_2011,
+  Middleton_2011_2,
   Ng_2002,
   Nooteboom_2010,
   Nooteboom_2013,
@@ -452,6 +461,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Smith_2016,
   Soepadmo_1996,
   Soepadmo_2000,
+  Staples_2015,
   Sterck_2001,
   SyahidaEmiza_2013,
   SyahidaEmiza_2013_2,
