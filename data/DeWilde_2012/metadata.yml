@@ -54,10 +54,12 @@ dataset:
     single-level family and genus values are copied to member taxa silent on
     the trait when every member that states the trait agrees
     (trait_scoring_method inferred_from_family or inferred_from_genus);
-    numbers are not copied. States marked '(elsewhere ...)' are outside the
-    region and not scored. Keys and figure captions are not trait evidence.
-    Statements of the Ecology, Uses and Taxonomy paragraphs and notes are
-    scored by hand in raw/manual_rows.csv.
+    numbers are not copied. States marked '(elsewhere ...)' in genus
+    descriptions belong to species outside the region and are not scored. The
+    pepo of subfam. Cucurbitoideae is scored for its genera and species that
+    name no fruit type (question 3). Keys and figure captions are not trait
+    evidence. Statements of the Ecology, Uses and Taxonomy paragraphs and
+    notes are scored by hand in raw/manual_rows.csv.
   original_file: |
     Cucurbitaceae.pdf (de Wilde & Duyfjes 2012, Flora of Peninsular Malaysia
     Series II vol. 3, pp. 57--148)
@@ -76,14 +78,16 @@ dataset:
     they are silent (inferred_from_species). Species description values have
     population region Peninsular Malaysia; copied values and those of Luffa
     aegyptiaca (cultivated and naturalised) and Melothria pendula (introduced)
-    have none. Six more taxa are named only in the family Uses, the Luffa Note
-    or a Taxonomy paragraph and have one to three rows each; all named taxa
-    are listed in raw/taxon_flags.csv. Organs that the text calls unknown
-    (female flowers of Bayabusua clarkei, Momordica clarkeana, Trichosanthes
+    have none, nor have the male flowers of Trichosanthes emarginata (question
+    2) and the style length of Siraitia siamensis, stated for plants from
+    China. Six more taxa are named only in the family Uses, the Luffa Note or
+    a Taxonomy paragraph and have one to three rows each; all named taxa are
+    listed in raw/taxon_flags.csv. Organs that the text calls unknown (female
+    flowers of Bayabusua clarkei, Momordica clarkeana, Trichosanthes
     borneensis and T. emarginata, mature male flowers of Kedrostis monosperma)
-    take no copied value. Source repairs are in raw/source_fixes.csv. Of 4,938
-    rows in raw/trait_data.csv, 2,536 are mapped (2,164 from the taxa's own
-    text and the hand-scored rows; 372 copied from family, genus or species)
+    take no copied value. Source repairs are in raw/source_fixes.csv. Of 4,977
+    rows in raw/trait_data.csv, 2,575 are mapped (2,166 from the taxa's own
+    text and the hand-scored rows; 409 copied from family, genus or species)
     and 2,402 are unmapped: 2,048 description clauses and 354 sentences of the
     later paragraphs. The most frequent unmapped characters are the probract,
     the disc, the synandrium and anther locules, staminodes, the shape and
@@ -600,7 +604,8 @@ traits:
     replicates: .na
     methods: |
       Berry, drupe, capsule or pepo as printed for the family, genus or
-      species (question 3).
+      species. The pepo is stated for subfam. Cucurbitoideae and scored for
+      its genera and species (question 3).
   - var_in: fruit_wall_thickness
     unit_in: unit
     trait_name: fruit_wall_thickness
@@ -1662,41 +1667,52 @@ taxonomic_updates:
 exclude_observations: .na
 questions:
   question1: |
-    Sizes that look misprinted, left unscored. Seeds of Siraitia siamensis
-    var. siamensis 'c. 15 mm diameter, narrowly ellipsoid, c. 8 mm long,
-    without a margin' (p. 123), against 'subcircular in outline' with a broad
-    3-ridged margin for the genus (p. 120). Fruits of Pilogyne bodinieri
-    '0.8--1.2 mm diameter' (p. 116), against 'c. 1 cm long' for the genus (p.
-    114); probably cm. Give the right sizes if known.
+    Sizes that look misprinted, not scored meanwhile. The seeds of Siraitia
+    siamensis var. siamensis are 'c. 15 mm diameter, narrowly ellipsoid, c. 8
+    mm long, without a margin' (p. 123), but the genus has seeds 'subcircular
+    in outline' with a broad 3-ridged margin (p. 120). The fruits of Pilogyne
+    bodinieri are '0.8--1.2 mm diameter' (p. 116), but 'c. 1 cm long' in the
+    genus (p. 114). For botanists: how large are the seeds of Siraitia
+    siamensis, and do they have a margin? Are the fruits of Pilogyne bodinieri
+    0.8--1.2 cm across?
   question2: |
     Trichosanthes emarginata is known from one collection in Peninsular
     Malaysia and two in Sumatra. The text marks its male raceme '(Sumatra)'
-    (p. 134), so the raceme is not scored. Its male flowers are not marked and
-    are scored for Peninsular Malaysia (7 rows), but they may come from the
-    same Sumatran plants. Confirm, or drop the male flowers.
+    (p. 134), so the raceme is not scored. Its male flowers are not marked,
+    but may come from the same Sumatran plants (7 rows). Answered (maintainer,
+    2026-12-31): keep the male flowers with a blank population_region and a
+    note; the raceme stays unscored.
   question3: |
-    Statements on the two subfamilies are not scored. The family text says
-    that the 14 genera of subfam. Cucurbitoideae have 'a juicy or dry pepo'
-    and the 5 genera of subfam. Fevilleoideae 'mostly' capsules (p. 57--58).
-    MYtraits has no rows for these subfamilies, so the fruits of most species
-    have no fruit_type. Decide whether the pepo should be given to the 14
-    genera and their species.
+    Fruit type stated for a subfamily. The text gives the 14 genera of subfam.
+    Cucurbitoideae, listed by name, 'a juicy or dry pepo' (p. 58), and the 5
+    genera of subfam. Fevilleoideae 'mostly' capsules (p. 57--58). Answered
+    (maintainer, 2026-12-31): score fruit_type = pepo for the genera of
+    Cucurbitoideae and their 23 species that have no fruit type of their own,
+    with a note. Coccinia (berry) and Hodgsonia (drupe) keep their own. The
+    'mostly' of Fevilleoideae is not copied.
   question4: |
-    'Laminas entire' is read as a blade without lobes (leaf_lobation =
-    unlobed, 8 rows), not as an entire margin, because the text sets it
-    against 'or 3--5-lobed' and describes the margin on its own ('margin
-    dentate'). Confirm.
+    'Laminas entire or 3--5-lobed' is read as a blade that is unlobed or lobed
+    (leaf_lobation, 8 rows), not as an entire margin, because the text
+    describes the margin on its own ('margin dentate'). Answered (maintainer,
+    2026-12-31): the leaf blade can be unlobed or 3--5-lobed, so both levels
+    are scored.
   question5: |
-    Blades given only by a diameter ('5--15 cm diameter', often as wide as
-    long) are scored as leaf_width (22 rows). 'The lobes short to oblong,
-    3--10 cm across' (Coccinia grandis, p. 73) is not scored, because it may
-    be the lobes or the whole blade. Confirm the diameter, and say which part
-    of Coccinia is meant.
+    Leaf blades given only by a diameter ('5--15 cm diameter') are often as
+    wide as long. The diameter is scored as the width of the blade meanwhile
+    (22 rows). The leaf of Coccinia grandis has 'the lobes short to oblong,
+    3--10 cm across' (p. 73), which may be the lobes or the whole blade and is
+    not scored. For botanists: is the diameter of such a blade a fair measure
+    of its width? In Coccinia grandis, is it one lobe or the whole blade that
+    is 3--10 cm across?
   question6: |
     The number of main veins of a palmately veined leaf ('3(--5) palmately
-    veined') is scored as leaf_primary_vein_count (13 rows). Confirm.
+    veined') is scored as leaf_primary_vein_count (13 rows). Answered
+    (maintainer, 2026-12-31): confirmed.
   question7: |
-    The number of carpels is taken from the locules of the ovary
-    ('3-locular'), or, where these are not given, from the number of styles or
-    stigmas (28 rows). A 'pseudo 3-locular' or 'imperfectly 3-locular' ovary
-    counts as three. Confirm.
+    The text rarely gives the number of carpels. Meanwhile it is taken from
+    the chambers of the ovary ('3-locular'), one carpel per chamber, or, where
+    these are not given, from the number of styles or stigma lobes (28 rows).
+    A 'pseudo 3-locular' or 'imperfectly 3-locular' ovary counts as three. For
+    botanists: do the ovary chambers, styles and stigma lobes of the
+    Cucurbitaceae of Malaysia each equal the number of carpels? Are there
+    genera where they do not?

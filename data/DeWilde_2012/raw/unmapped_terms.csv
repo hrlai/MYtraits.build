@@ -38,13 +38,13 @@ bracts,glands,12,Trichosanthes,with or without glands,127
 inflorescences,indumentum,12,Hodgsonia,hairy,85
 lamina,description,12,Coccinia,shape variable,72
 stamens,arrangement,12,Kedrostis,inserted in or close to the mouth of the receptacle tube,89
+style,description,12,Gymnopetalum,style long,75
 bracts,persistence,11,Hodgsonia,subcaducous,85
 fruits,count,11,Gynostemma,"(elsewhere capsular, opening with 3 valves)",81
 glands,description,11,Coccinia grandis,several,73
 inflorescences,count,11,Gymnopetalum,(or 2),75
 probract,size,11,Coccinia grandis,2--3 mm long,73
 seed faces,description,11,Neoachmandra,faces little convex,110
-style,description,11,Gymnopetalum,style long,75
 locules,count,10,Coccinia,locules 3-plicate,72
 ovules,description,10,Cucurbitaceae,ovules few or numerous,57
 receptacle tube,indumentum,10,Coccinia grandis,the receptacle tube below the insertion of the stamens densely white-hairy,73
@@ -170,7 +170,6 @@ sepals,fusion,2,Cucurbitaceae,sepals mostly free,57
 stems,colour,2,Melothria,stems green on drying,94
 stigma,indumentum,2,Neoachmandra,papillose-hairy,110
 stigma,texture,2,Mukia,lobes fleshy,107
-style,size,2,Gynostemma pentaphyllum,each 0.5--1 mm long,82
 testa,description,2,Momordica subangulata subsp. subangulata,not sculptured,106
 both surfaces,venation,1,Mukia maderaspatana,more densely so on the veins,109
 bract,description,1,Momordica clarkeana,bract not seen (absent?),99
@@ -283,6 +282,7 @@ stems,texture,1,Gynostemma,main branches subherbaceous or softly woody,81
 stigma,arrangement,1,Zanonia indica subsp. orientalis,inserted on slightly raised truncate apex of ovary,147
 stigma,fusion,1,Siraitia,style-arms largely free,120
 style,armature,1,Siraitia siamensis var. siamensis,3-armed,121
+style,size,1,Gynostemma pentaphyllum,each 0.5--1 mm long,82
 synandrium,colour,1,Gymnopetalum scabrum,bright yellow when fresh,79
 synandrium,indumentum,1,Gymnopetalum scabrum,hairy,79
 tendrils,indumentum,1,Scopellaria,hairy,116

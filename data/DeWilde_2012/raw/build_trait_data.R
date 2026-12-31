@@ -20,8 +20,9 @@
 # Specifics of this treatment (question numbers are those of metadata.yml):
 # - All taxa are climbers: lengths go to plant_height_climbing_plant.
 # - Male and female flowers and inflorescences are named in entity_measured.
-# - "(elsewhere ...)", "(in Africa)", "(... in subsp. indica)" are states from
-#   outside the region: asides, never scored.
+# - "(elsewhere ...)", "(in Africa)" in genus descriptions and "(... in subsp.
+#   indica)" describe other taxa: asides, not scored. A value of a scored taxon
+#   from outside the region has a blank population_region.
 # - "laminas entire" is said beside "lobed": it is an unlobed blade, not an
 #   entire margin (question 4).
 # - The free receptacle tube is a flower tube (Prance_2012 question 2).
@@ -605,11 +606,9 @@ why_doubtful <- function(block, organ, text) {
   ]
   if (length(w)) w[1] else NA_character_
 }
-# observations stated for plants outside the region
-is_outside <- function(block, sent_organ, raw) {
-  block == "Trichosanthes emarginata" &
-    sent_organ == "male inflorescences" |
-    str_detect(raw, "\\(China\\)")
+# the male raceme marked "(Sumatra)" (DeWilde_2012 question 2)
+is_outside <- function(block, sent_organ) {
+  block == "Trichosanthes emarginata" & sent_organ == "male inflorescences"
 }
 
 score_chunk <- function(cl, block, rank) {
@@ -620,7 +619,7 @@ score_chunk <- function(cl, block, rank) {
     str_detect(lx, flora_hedge_re) ||
       str_detect(lx, "\\b(unknown|not seen)\\b") ||
       str_detect(lx, compare_re) ||
-      is_outside(block, cl$sent_organ, cl$raw) ||
+      is_outside(block, cl$sent_organ) ||
       !is.na(why_doubtful(block, organ, cl$raw))
   ) {
     return(NULL)
@@ -1551,6 +1550,67 @@ copied <- flora_copy_down(
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 80)
 
+# "Subfam. Cucurbitoideae -- ... Fruit a juicy or dry pepo. Fourteen genera
+# occur in Peninsular Malaysia: ..." (p. 58). The genera without a fruit type
+# of their own, and their species, take it from there (DeWilde_2012 question
+# 3).
+pepo_genera <- c(
+  "Coccinia",
+  "Gymnopetalum",
+  "Hodgsonia",
+  "Kedrostis",
+  "Luffa",
+  "Melothria",
+  "Momordica",
+  "Mukia",
+  "Neoachmandra",
+  "Pilogyne",
+  "Scopellaria",
+  "Siraitia",
+  "Solena",
+  "Trichosanthes"
+)
+typed <- bind_rows(own, inherited, copied) |>
+  filter(trait == "fruit_type") |>
+  pull(block)
+pepo <- desc_paras |>
+  filter(word(block, 1) %in% pepo_genera, block %notin% typed) |>
+  transmute(
+    block,
+    rank,
+    rank_scored_from = "family",
+    trait = "fruit_type",
+    trait_value_raw = "Fruit a juicy or dry pepo",
+    trait_value = "pepo",
+    trait_value_clean = "pepo",
+    value_type = "mode",
+    source_section = "Family Taxonomy",
+    pdf_page = 8L,
+    printed_page = 58L,
+    notes = "Stated for subfam. Cucurbitoideae and its 14 listed genera (p. 58)."
+  )
+stopifnot(
+  length(pepo_genera) == 14,
+  str_detect(
+    str_flatten(filter(paras, block == "Cucurbitaceae")$text, " "),
+    pepo_genera
+  )
+)
+
+# Values that may come from, or are stated for, plants outside the region
+abroad <- function(block, entity, raw) {
+  case_when(
+    block == "Trichosanthes emarginata" & str_detect(entity, "^male flower") ~
+      paste(
+        "The text does not say whether these flowers come from Peninsular",
+        "Malaysia or Sumatra (DeWilde_2012 question 2)."
+      ),
+    block == "Siraitia siamensis var. siamensis" &
+      str_detect(raw, "\\(China\\)") ~
+      "Stated for plants from China."
+  )
+}
+
 # Not native in Peninsular Malaysia
 no_region <- c(
   "Luffa aegyptiaca" = "Cultivated and naturalised, not native.",
@@ -1561,8 +1621,16 @@ out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   inherited,
   copied,
+  pepo,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
+  mutate(
+    .abroad = if_else(
+      is.na(rank_scored_from) & !is.na(trait),
+      abroad(block, entity_measured, coalesce(piece_text, "")),
+      NA_character_
+    )
+  ) |>
   select(-rank) |>
   left_join(paras |> distinct(block, taxon_rank = rank), by = "block") |>
   transmute(
@@ -1577,7 +1645,8 @@ out <- bind_rows(
         infra &
         (is.na(rank_scored_from) | rank_scored_from == "species") &
         !is.na(trait) &
-        taxon_name %notin% names(no_region),
+        taxon_name %notin% names(no_region) &
+        is.na(.abroad),
       "Peninsular Malaysia",
       NA_character_
     ),
@@ -1595,7 +1664,7 @@ out <- bind_rows(
     notes = if_else(
       taxon_name %in% names(no_region) & !is.na(trait),
       str_squish(paste(coalesce(notes, ""), no_region[taxon_name])),
-      notes
+      coalesce(str_c(notes, " ", .abroad), .abroad, notes)
     ),
     source_id = NA_character_
   ) |>
