@@ -101,8 +101,13 @@ row (step 6), and the undecided cases ("Open questions for the user").
   Guinea) bright red" (Endocomia, DeWilde_2018) dropping the aside alone leaves
   "yellowish or bright red", so drop the alternative it governs with it. An
   aside that is a rarer state ("Fruit a fleshy drupe (rarely dry)") is a
-  commonness alternative: rewrite it as ", rarely dry" first. Count "(" and ")"
-  in every Description paragraph first: a missing ")" makes the rest of the
+  commonness alternative: rewrite it as ", rarely dry" first. After the first
+  run, read all unmapped asides: "pale yellow (rarely white)" (*Operculina
+  riedeliana*, Staples_2015 p. 187) had lost its white. Check the notes too:
+  in "bright red (or white)" (*Ipomoea quamoclit*, p. 160) the white cultivar
+  "has not been seen in Peninsular Malaysia", so white follows the standing rule
+  "Regions" (Staples_2015, scored before that rule, has red only). Count "(" and
+  ")" in every Description paragraph first: a missing ")" makes the rest of the
   paragraph one aside, and nothing after it is split or scored. Repair it in
   `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
 - **Hedges.** Do not score hedged claims by default. `flora_hedge_re` catches
@@ -392,6 +397,70 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `leaf_arrangement = rosette` wherever either is described (user,
   2026-10-30).
 
+## Flower heads (Compositae)
+
+These rules follow the AusTraits dataset `ABRS_Asteraceae_2026`
+(`traitecoevo/austraits.build`; maintainer, 2026-12-31, Beentje_2021 questions
+1--4 and 8). A flower head (capitulum) looks like one flower but is a cluster
+of small flowers (florets) inside a ring of bracts.
+
+- **The head is the inflorescence, the floret is the flower.** Every species
+  gets `inflorescence_type = head`. "Heads solitary, terminal" is
+  `head terminal`, not `solitary`. How several heads are grouped ("in terminal
+  corymbs") is a second row, with its position and
+  `entity_measured = head cluster`.
+- **Size of the head** -> `inflorescence_diameter` or `inflorescence_length`
+  with `flower head`; size of the whole cluster -> the same traits with
+  `head cluster` or `glomerule`. The stalk of a head ->
+  `inflorescence_peduncle_length`, as measured in flower.
+- **Bracts.** `flower_bract_length` and `flower_bract_width`, with
+  `entity_measured` `phyllaries`, `outer phyllaries` or `inner phyllaries` for
+  the bracts of the ring, `paleae` for the scales between the florets, and
+  `inflorescence bracts` for the bracts of the cluster. Length or height of the
+  involucre (the ring of phyllaries) -> `flower_involucre_height`; its diameter
+  has no trait.
+- **Florets.** Name the kind in `entity_measured` (`ray florets`,
+  `disc florets`, `outer florets`, `inner florets`; blank when all are alike).
+  Number per head -> `flowers_per_inflorescence`; the number of heads has no
+  trait. Whole floret or corolla -> `flower_length`; tube ->
+  `flower_tube_length`, unmapped below 1 mm, the smallest value the trait
+  allows (question 6); lobes of tubular florets ->
+  `flower_corolla_lobe_length`.
+- **Rays and ligules.** The length and width of the strap are unmapped, as
+  candidate traits `corolla_ligule_length` and `corolla_ligule_width`. They are
+  not a corolla lobe or a petal. Its teeth are not `flower_perianth_merism`;
+  count the lobes of radially symmetrical florets only.
+- **Shape.** "Ligulate" -> `ligulate`, "tubular" -> `tubulate`, "narrowly
+  infundibuliform" -> `funnelform`. "Filiform" outer florets have no level.
+- **Sex.** Per kind of floret -> `flower_structural_sex_type`; neuter or
+  sterile florets are unmapped. Score `sex_type` only when the flora states it
+  for the plant ("dioecious"); do not work it out from the florets.
+- **Length of the pappus** -> `flower_sepal_length` with
+  `entity_measured = pappus`: the pappus is the calyx of a floret. Two rows of
+  different length are `outer pappus` and `inner pappus`. When the size is that
+  of the scales, awns or a cup, say so in the note.
+- **Dispersal.** A pappus that stays on the achene ->
+  `dispersal_appendage = pappus`. A pappus that is absent, "caducous",
+  "deciduous" or only a rim -> `none`, unless the text gives another appendage
+  (*Parthenium hysterophorus* p. 95, winged achenes). "Absent or of 2 awns" has
+  both values. A pappus that is a crown, ring or cup is unmapped here. Its
+  colour has no trait.
+- **Achene** -> `fruit_type = achene` and the `fruit_*` traits; name
+  `ray achenes` and `disc achenes` when they are measured apart.
+- **No trait:** receptacle, style arms, anther tails and appendages, callus,
+  number and series of phyllaries.
+- **"Sp. agg."** (*Taraxacum* sp. agg. p. 123) is filed under its genus, with
+  the printed name and page in the note. When the genus has its own
+  description, keep the more exact value for each trait.
+- An unlabelled size after a pappus, style or lobe clause belongs to that
+  organ, and "outer" or "inner" can mean florets, phyllaries or pappus: carry
+  the organ, not the word (*Vernonia cinerea* p. 131, *Synedrella nodiflora*
+  p. 121).
+- Read every number of every species after the first run. In Beentje_2021 the
+  parser took teeth ("2- to 3-dentate" rays) and rows ("in 1--several rows") for
+  numbers of florets, a stalk "extending in fruit to 37 mm" for the head, and
+  "achenes with pappus to 6 mm" for the achene.
+
 ## Habit and life form
 
 - **Growth form wording** (user, 2026-10-30). A commonness word qualifies a
@@ -409,7 +478,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   hanging aerial roots" -> `root_system_type = aerial_roots`, "without ..."
   -> `aerial_roots_absent`, "without or with" not scored.
 - **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
-  goes to `plant_height_climbing_plant`, not `plant_height`. Stem diameter
+  goes to `plant_height_climbing_plant`, not `plant_height`. So does the stem
+  length of a climber ("Herbaceous twiner. Stems 2--5 m long", *Ipomoea
+  hederifolia*), with a note. For a plant that trails on the ground ("Stems
+  prostrate, rooting at nodes, 20--40 cm", *Evolvulus nummularius*) it is
+  `stem_length` (user, 2026-12-31; Staples_2015 question 3). Stem diameter
   of climbing stems is not `stem_diameter` (measured at the plant base):
   keep it unmapped. Tendrils that support the stems are
   `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
@@ -569,8 +642,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   from July to April" (also "in May", "between December and August"). Score
   the months as printed in `flowering_time` and `fruiting_time`, a range
   across the year end wrapping round, with a note that they are months of
-  collections (Kiew_2015 did the same). "Fruiting all year round" is every
+  collections (Kiew_2015 did the same). Volume 5 prints lists with spans:
+  "Flowering in March, June through December" (*Argyreia penangiana*,
+  Staples_2015 p. 83). `flora_calendar()` does not read "through", "until" or
+  "every month except": change them to "to", or to the list of months, before
+  calling it, and read every season row. "Fruiting all year round" is every
   month (standing rule "Tropical, aseasonal").
+- **Opening time of flowers** (user, 2026-12-31). `flower_opening_time` is the
+  time at which the flowers open, as in AusTraits, not how long they stay
+  open: "nocturnal, opening between 5--7 p.m." (*Dyera costulata*,
+  Middleton_2011_2 p. 52) and "expand at sunset" (Bojo_1995) are `evening`.
+  Score `night` when only "nocturnal" is stated.
 - **Season or seed dispersers of a whole genus** (user, 2026-12-27). A
   flowering or fruiting season or a disperser stated without a qualifier for
   the genus ("Seeds are dispersed by frugivorous birds", Sterculia,
@@ -598,7 +680,8 @@ row (step 6), and the undecided cases ("Open questions for the user").
   region, and say "cultivated" in `notes` and the
   trait's `methods` (Kiew_2015 Trigona bees on cultivated *Nymphaea
   nouchali*). Keep cultivation outside the region, in aquaria or at an
-  unstated place unmapped (for example "In cultivation, it flowers in July").
+  unstated place unmapped (for example "In cultivation, it flowers in July"):
+  an exception to the standing rule "Regions" until question 19 is answered.
   Do not score uses or the origin of cultivated populations.
 
 ## Taxa not scored

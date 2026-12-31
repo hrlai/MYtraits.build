@@ -142,18 +142,18 @@ and silently returns about 190 of the 684 traits.
   "rather than", "unlike"): "insect-pollinated rather than self-pollinating"
   scores insect, not self.
 - **Regions.** The FPM guide makes a species description Peninsular Malaysian;
-  the TFSS guide makes it Sabah--Sarawak, or Bornean when stated as such.
-  Retain a source's stated regional scope in `population_region` and `notes`.
-  Accept a TFSS `Borneo` record when it cannot be resolved to Sabah or Sarawak,
-  but flag its unresolved locality. Do not treat an unspecified Borneo locality
-  as Malaysian. A value that the flora gives for a treated species from plants
+  the TFSS guide makes it Sabah--Sarawak, or Bornean when stated as such. Retain
+  a source's stated regional scope in `population_region` and `notes`. Accept a
+  TFSS `Borneo` record when it cannot be resolved to Sabah or Sarawak, but flag
+  its unresolved locality. Do not treat an unspecified Borneo locality as
+  Malaysian. A value that the flora gives for a treated species from plants
   outside the region, or that may come from there, is scored with a blank
   `population_region` and a note (user, 2026-12-31; before, only for cultivated
   and not-native taxa): "style (China) 4--5 mm long" (*Siraitia siamensis*,
   DeWilde_2012 p. 121). Still not scored: "(elsewhere ...)" in a genus
-  description, which describes other species, and taxa that do not grow in the
-  region. One case stays unscored by decision: the male raceme marked
-  "(Sumatra)" (DeWilde_2012 question 2).
+  description, which describes other species, and taxa from elsewhere that the
+  flora names but does not treat. One case stays unscored by decision: the male
+  raceme marked "(Sumatra)" (DeWilde_2012 question 2).
 - **Cultivated and not-native taxa are scored** (user, 2026-11-02: useful for
   applied ecology and horticulture). Taxa in a treatment's "Cultivated Plants",
   "Not accepted as native" or similar section are scored like native species and
@@ -161,8 +161,12 @@ and silently returns about 190 of the 684 traits.
   not-native taxon has no local record, so its rows get a blank
   `population_region`, also for values stated for plants elsewhere ("elsewhere
   in wild state 150--220 x 7--9 cm", male flowers "not seen in Peninsular
-  Malaysia"), which get a note. Sizes of harvested or pruned plants are scored
-  with a note saying so (Beentje_2023 question 8).
+  Malaysia"), which get a note. The same holds for a taxon treated among the
+  native ones but only cultivated in the region (*Allamanda cathartica*) or not
+  yet recorded there (*Carissa spinarum*): blank `population_region`, a note,
+  and a question for botanists in `metadata.yml` (user, 2026-12-31,
+  Middleton_2011_2 question 2; expect more taxa like this). Sizes of harvested
+  or pruned plants are scored with a note saying so (Beentje_2023 question 8).
 - **Habit is scored for every taxon the treatment names, described or not**
   (user, 2026-11-04: growth form is in `traits.yml` and must not be lost).
   A taxon with no description of its own still gets the habit the
@@ -174,7 +178,15 @@ and silently returns about 190 of the 684 traits.
   the step 4 habit rules (qualified alternatives, stranglers as
   hemiepiphytes, root-climbers as `adventitious_roots`). "Creeper" is `climber`,
   with a note quoting the word and no climbing mechanism unless stated (user,
-  2026-12-28; Kochummen_2000 question 2). Put the rows in
+  2026-12-28; Kochummen_2000 question 2). Exception: a creeper is `herb`, with
+  a note giving the reason, when the text says that its stems run along the
+  ground (prostrate, or rooting at the nodes) and gives climbing as absent or
+  occasional (user, 2026-12-31; *Ipomoea pes-caprae* "prostrate, sometimes
+  twining, rooting at nodes", Staples_2015 question 8). Keep the climbing rows
+  that the text states, and score the stem length as `stem_length`. "Creeper or
+  climber" and "twiner or creeper" stay `climber` unless the stems are said to
+  be prostrate (*I. littoralis* "prostrate, rooting at nodes, or tips
+  twining"), and so does "creeper" with no other evidence. Put the rows in
   `raw/manual_rows.csv` at the taxon's printed rank, with
   `rank_scored_from` blank (`flora_make_data()` labels it by
   `taxon_rank`), `source_section` naming the key or remark, its page, and a
@@ -663,7 +675,9 @@ of each clause), `flora_usually()` (a plain state beside a rarer one),
 `flora_leaf_hairs()` (hairy or glabrous from the two leaf surfaces;
 `flora_finalise()` adds hairs on the midrib or veins). Do not assign with `<<-`
 (Jarl flags it): collect a scorer's rows with `flora_collector()`, walk chunks
-whose organ carries over in a `for` loop, and keep other shared state in an
+whose organ carries over in a `for` loop (take the organ of a `;` piece from
+its first chunk: matched on the whole piece, "petiole 8--30 mm long, glands
+small" goes to the glands, Middleton_2011_2), and keep other shared state in an
 environment made with `new.env()`.
 
 **Survey the phrasing before writing rules.** Split the segmented text into
@@ -704,25 +718,27 @@ skill").
   ("syconia ... solitary, in pairs or clustered" scored solitary, copied to 70
   Ficus species before the fix in Kochummen_2000) is not caught: check those in
   the parser. Nor is a list whose terms go to two traits ("Rhizomes erect,
-  short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the
-  others a `rhizome_form`), which copied an erect rhizome to creeping species
-  before the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
-  higher-rank rows. Two words for one level ("climbers or scramblers",
-  *Anodendron*, Middleton_2011 p. 120) are one value, but the function
-  rejects them: drop the second word from the text while copying (see
-  `Middleton_2011`). A commonness word earlier in the piece also qualifies the
-  unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
-  universal); set the row's `piece_qualified` column to TRUE and
-  `flora_copy_down()` bars it. A qualified row that adds no level is not an
-  alternative: Syzygium "leaves opposite, rarely subopposite or partially in
-  3s" scores `opposite` twice, so its `usually` row is copied (user,
-  2026-12-08, #273; the unscored "in 3s" does not stop it). Chunks before
-  the word stay unqualified: "Leaves
-  simple, entire, alternate, usually distichous" copies simple, entire and
-  alternate (provisional, DeWilde_2018 question 11). Most specific rank wins
-  (group, genus, family), counting every row that states the trait: when that
-  rank's row is rejected, nothing is copied (genus Castanopsis "spirally
-  arranged or distichous" stops the family "spirally arranged", Soepadmo_2000).
+  short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the others
+  a `rhizome_form`), which copied an erect rhizome to creeping species before
+  the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
+  higher-rank rows. Check the leaf arrangement of every family for this: "leaves
+  opposite or in whorls or spirally arranged" (Middleton_2011_2, p. 14) gives
+  `spiral` alone in `leaf_arrangement`, because the other two words are
+  `leaf_phyllotaxis`. Two words for one level ("climbers or scramblers",
+  *Anodendron*, Middleton_2011 p. 120) are one value, but the function rejects
+  them: drop the second word from the text while copying (see `Middleton_2011`).
+  A commonness word earlier in the piece also qualifies the unqualified chunks
+  after it ("Bark generally greyish, smooth": smooth is not universal); set the
+  row's `piece_qualified` column to TRUE and `flora_copy_down()` bars it. A
+  qualified row that adds no level is not an alternative: Syzygium "leaves
+  opposite, rarely subopposite or partially in 3s" scores `opposite` twice, so
+  its `usually` row is copied (user, 2026-12-08, #273; the unscored "in 3s" does
+  not stop it). Chunks before the word stay unqualified: "Leaves simple, entire,
+  alternate, usually distichous" copies simple, entire and alternate
+  (provisional, DeWilde_2018 question 11). Most specific rank wins (group,
+  genus, family), counting every row that states the trait: when that rank's row
+  is rejected, nothing is copied (genus Castanopsis "spirally arranged or
+  distichous" stops the family "spirally arranged", Soepadmo_2000).
   `entity_measured` is part of the trait: male and female (or other entity)
   values are tested and copied separately, so give higher-rank rows the same
   `entity_measured` labels as the species rows. `attr(, "rejected")` lists
