@@ -1,75 +1,75 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Acmella ciliata,species,not native,52,Not native (p. 12).
-Acmella paniculata,species,accepted,49,
-Acmella radicans,species,not native,39,Not native (p. 14).
-Acmella uliginosa,species,not native,55,Not native (p. 14).
+Acmella paniculata,species,accepted,51,
+Acmella radicans,species,not native,41,Not native (p. 14).
+Acmella uliginosa,species,not native,53,Not native (p. 14).
 Adenostemma viscosum,species,accepted,52,
-Ageratina riparia,species,not native,35,Not native (p. 19).
-Ageratum conyzoides,species,not native,48,Not native (p. 21).
-Ageratum houstonianum,species,not native,46,Not native (p. 23).
-Ainsliaea latifolia var. latifolia,variety,accepted,43,
-Artemisia indica,species,not native,40,Not native (p. 28).
-Bidens pilosa,species,not native,50,Not native (p. 29).
-Blumea balsamifera,species,accepted,60,
-Blumea clarkei,species,accepted,48,
-Blumea lacera,species,accepted,52,
-Blumea lanceolaria,species,accepted,39,Fruits too young in the region.
-Blumea membranacea,species,accepted,47,
-Blumea napifolia,species,accepted,44,
-Blumea riparia,species,accepted,54,
+Ageratina riparia,species,not native,37,Not native (p. 19).
+Ageratum conyzoides,species,not native,50,Not native (p. 21).
+Ageratum houstonianum,species,not native,47,Not native (p. 23).
+Ainsliaea latifolia var. latifolia,variety,accepted,45,
+Artemisia indica,species,not native,41,Not native (p. 28).
+Bidens pilosa,species,not native,48,Not native (p. 29).
+Blumea balsamifera,species,accepted,61,
+Blumea clarkei,species,accepted,49,
+Blumea lacera,species,accepted,53,
+Blumea lanceolaria,species,accepted,52,Florets and fruits too young in the region (question 12).
+Blumea membranacea,species,accepted,48,
+Blumea napifolia,species,accepted,45,
+Blumea riparia,species,accepted,55,
 Blumea sinuata,species,accepted,52,
 Centipeda minima,species,accepted,40,
-Centratherum punctatum subsp. fruticosum,subspecies,not native,34,Not native (p. 46).
-Chromolaena odorata,species,not native,56,Not native (p. 48).
+Centratherum punctatum subsp. fruticosum,subspecies,not native,37,Not native (p. 46).
+Chromolaena odorata,species,not native,58,Not native (p. 48).
 Conyza bonariensis,species,not native,57,Not native (p. 51).
-Crassocephalum crepidioides,species,not native,47,Not native (p. 55).
-Dichrocephala integrifolia,species,accepted,60,
-Eclipta prostrata,species,accepted,43,
-Elephantopus mollis,species,not native,41,Not native (p. 62).
-Elephantopus scaber,species,not native,53,Not native (p. 62).
+Crassocephalum crepidioides,species,not native,49,Not native (p. 55).
+Dichrocephala integrifolia,species,accepted,61,
+Eclipta prostrata,species,accepted,42,
+Elephantopus mollis,species,not native,43,Not native (p. 62).
+Elephantopus scaber,species,not native,55,Not native (p. 62).
 Eleutheranthera ruderalis,species,not native,46,Not native (p. 63).
-Emilia sonchifolia,species,accepted,48,
-Enydra fluctuans,species,not native,44,Not native (p. 69).
-Epaltes australis,species,accepted,32,
-Erechtites hieraciifolius var. cacaloides,variety,not native,47,Not native (p. 72).
-Erechtites valerianifolius,species,not native,45,Not native (p. 74).
-Erigeron karvinskianus,species,not native,55,Not native (p. 76).
-Galinsoga parviflora,species,not native,48,Not native (p. 77).
-Galinsoga quadriradiata,species,not native,43,Not native (p. 77).
-Gnaphalium polycaulon,species,not native,50,Not native (p. 79).
+Emilia sonchifolia,species,accepted,50,
+Enydra fluctuans,species,not native,42,Not native (p. 69).
+Epaltes australis,species,accepted,33,
+Erechtites hieraciifolius var. cacaloides,variety,not native,48,Not native (p. 72).
+Erechtites valerianifolius,species,not native,46,Not native (p. 74).
+Erigeron karvinskianus,species,not native,52,Not native (p. 76).
+Galinsoga parviflora,species,not native,47,Not native (p. 77).
+Galinsoga quadriradiata,species,not native,41,Not native (p. 77).
+Gnaphalium polycaulon,species,not native,52,Not native (p. 79).
 Grangea maderaspatana,species,accepted,53,
-Gynura malaccensis,species,accepted,47,
-Gynura procumbens,species,accepted,43,
+Gynura malaccensis,species,accepted,49,
+Gynura procumbens,species,accepted,45,
 Launaea sarmentosa,species,not recorded in the region,45,Not yet collected in the region (p. 87).
-Microglossa pyrifolia,species,accepted,61,
-Mikania cordata,species,accepted,42,
-Mikania micrantha,species,not native,42,Not native (p. 93).
-Parthenium hysterophorus,species,not native,45,Not native (p. 95).
-Pectis prostrata,species,not native,45,Not native (p. 97).
-Pluchea indica,species,accepted,52,
-Porophyllum ruderale,species,not native,34,Not native (p. 101).
-Praxelis clematidea,species,not native,36,Not native (p. 103).
-Pseudognaphalium luteo-album,species,accepted,53,
-Silybum marianum,species,not native,43,Not native (p. 107).
+Microglossa pyrifolia,species,accepted,59,
+Mikania cordata,species,accepted,44,
+Mikania micrantha,species,not native,44,Not native (p. 93).
+Parthenium hysterophorus,species,not native,43,Not native (p. 95).
+Pectis prostrata,species,not native,47,Not native (p. 97).
+Pluchea indica,species,accepted,54,
+Porophyllum ruderale,species,not native,36,Not native (p. 101).
+Praxelis clematidea,species,not native,37,Not native (p. 103).
+Pseudognaphalium luteo-album,species,accepted,55,
+Silybum marianum,species,not native,46,Not native (p. 107).
 Sonchus oleraceus,species,not native,37,Not native (p. 109).
 Sphaeranthus africanus,species,accepted,44,
-Sphagneticola calendulacea,species,accepted,40,
-Sphagneticola trilobata,species,not native,42,Not native (p. 115).
-Spilanthes anactina,species,accepted,44,
-Struchium sparganophorum,species,not native,40,Not native (p. 119).
+Sphagneticola calendulacea,species,accepted,37,
+Sphagneticola trilobata,species,not native,39,Not native (p. 115).
+Spilanthes anactina,species,accepted,45,
+Struchium sparganophorum,species,not native,42,Not native (p. 119).
 Synedrella nodiflora,species,not native,45,Not native (p. 121).
-Taraxacum sp. agg.,species,not native,38,Not native (p. 124).
-Tithonia diversifolia,species,not native,42,Not native (p. 124).
-Tridax procumbens,species,not native,52,Not native (p. 126).
-Vernonia arborea,species,accepted,48,
-Vernonia cinerea,species,accepted,40,
-Vernonia curtisii,species,accepted,39,
-Vernonia elliptica,species,accepted,31,
-Vernonia patula,species,accepted,38,
-Vernonia rupicola,species,accepted,41,
-Wollastonia biflora,species,accepted,49,
-Youngia japonica,species,accepted,46,
-Erigeron oreophilus,species,accepted,35,Known from the type only; genus in doubt (question 7).
+Taraxacum sp. agg.,species,not native,0,Not native (p. 124). Rows are under the genus Taraxacum (question 11).
+Tithonia diversifolia,species,not native,41,Not native (p. 124).
+Tridax procumbens,species,not native,53,Not native (p. 126).
+Vernonia arborea,species,accepted,51,
+Vernonia cinerea,species,accepted,44,
+Vernonia curtisii,species,accepted,41,
+Vernonia elliptica,species,accepted,33,
+Vernonia patula,species,accepted,40,
+Vernonia rupicola,species,accepted,44,
+Wollastonia biflora,species,accepted,48,
+Youngia japonica,species,accepted,48,
+Erigeron oreophilus,species,accepted,36,Known from the type only; genus in doubt (question 7).
 Blumea aromatica,species,excluded,0,Listed under Excluded Species (p. 42).
 Blumea densiflora,species,excluded,0,Listed under Excluded Species (p. 42).
 Blumeopsis flava,species,excluded,0,Listed under Excluded Species (p. 43).

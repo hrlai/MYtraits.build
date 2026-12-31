@@ -61,26 +61,31 @@ dataset:
     data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
     the columns added by flora_make_data(). Taxon names are as printed, without
     the quotation marks of 'Erigeron' oreophilus. Scored are the family, 47
-    genera, 68 species, 1 subspecies and 2 varieties; Struchium has no genus
-    description. Ainsliaea latifolia, Centratherum punctatum and Erechtites
-    hieraciifolius are described under their one infraspecific taxon of the
-    region. The eight species under Excluded Species (pp. 42, 43, 142) are
-    listed in raw/taxon_flags.csv and not scored. Values of the 35 native and
-    possibly native taxa have population region Peninsular Malaysia; copied
-    values, those of the 35 taxa that are not native, and those of Launaea
-    sarmentosa (p. 87, not yet collected in the region) have none. Values the
-    flora states only for plants elsewhere are scored for taxa that are not
-    native. Conyza bonariensis is used in a wide sense that includes C.
+    genera, 67 species, 1 subspecies and 2 varieties; Struchium has no genus
+    description. Taraxacum sp. agg. (p. 123) is filed under the genus
+    Taraxacum (question 11). Ainsliaea latifolia, Centratherum punctatum and
+    Erechtites hieraciifolius are described under their one infraspecific
+    taxon of the region. The eight species under Excluded Species (pp. 42, 43,
+    142) are listed in raw/taxon_flags.csv and not scored. Values of the 35
+    native and possibly native taxa have population region Peninsular
+    Malaysia; copied values, those of the 34 taxa that are not native, and
+    those of Launaea sarmentosa (p. 87, not yet collected in the region) have
+    none. Values the flora states only for plants elsewhere are scored without
+    a population region and with a note (question 12). Flower heads are scored
+    as in the AusTraits dataset ABRS_Asteraceae_2026 (questions 1--4, 8).
+    Conyza bonariensis is used in a wide sense that includes C.
     floribunda and probably C. sumatrensis (p. 51). Blumea lanceolaria is kept
     by the author with doubt, as close to B. balsamifera (p. 36).
-    Source repairs are in raw/source_fixes.csv. Of 6,137 rows in
-    raw/trait_data.csv, 3,845 are mapped (3,384 from the taxa's own text; 461
-    copied from the family or genus) and 2,292 are unmapped: 1,654
+    Source repairs are in raw/source_fixes.csv. Of 6,126 rows in
+    raw/trait_data.csv, 3,894 are mapped (3,465 from the taxa's own text; 429
+    copied from the family or genus) and 2,232 are unmapped: 1,594
     description clauses and 638 sentences of the later paragraphs. The most
     frequent unmapped characters are the number, series, hairs, colour and
-    texture of the phyllaries, the receptacle, the size and colour of the
-    pappus, the number of heads, anther tails, style arms, leaf glands, the
-    veins at the leaf base and white latex (summary in raw/unmapped_terms.csv).
+    texture of the phyllaries, the receptacle, the colour of the pappus, the
+    number of heads, anther tails, style arms, the size of rays and ligules
+    (candidate traits corolla_ligule_length and corolla_ligule_width), leaf
+    glands, the veins at the leaf base and white latex (summary in
+    raw/unmapped_terms.csv).
     Type and figure specimens are in raw/Beentje_2021_vouchers.csv.
 identifiers: .na
 locations: .na
@@ -144,8 +149,8 @@ traits:
     replicates: .na
     methods: |
       Pappus of bristles, scales or awns staying on the achene = pappus;
-      winged achenes of Synedrella = wings. A pappus that falls early is
-      not scored, nor is 'pappus absent' (question 4).
+      pappus absent, falling early or only a rim = none; winged achenes of
+      Synedrella = wings (question 4).
   - var_in: dispersal_syndrome
     unit_in: .na
     trait_name: dispersal_syndrome
@@ -191,9 +196,9 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Length of the phyllaries (outer or inner where stated) or of the
-      bracts of the inflorescence, named in entity_measured (question
-      2).
+      Length of the phyllaries (outer or inner where stated), of the
+      scales between the florets (paleae) or of the bracts of the
+      inflorescence, named in entity_measured (question 2).
   - var_in: flower_bract_width
     unit_in: unit
     trait_name: flower_bract_width
@@ -211,8 +216,7 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Length of the scales between the florets (paleae) or of the
-      bracteoles, named in entity_measured (question 2).
+      Length of the bracteoles of a head.
   - var_in: flower_colour
     unit_in: .na
     trait_name: flower_colour
@@ -240,9 +244,8 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Length of the corolla lobes of a floret, or of the strap-shaped
-      limb of a ray floret or ligule, named in entity_measured (question
-      3).
+      Length of the corolla lobes of a tubular floret. The strap of a ray
+      floret or ligule is not scored (question 3).
   - var_in: flower_dichogamy
     unit_in: .na
     trait_name: flower_dichogamy
@@ -300,16 +303,6 @@ traits:
     methods: |
       Number of corolla lobes of radially symmetrical florets; teeth of
       rays, ligules and thread-like outer florets are not counted.
-  - var_in: flower_petal_width
-    unit_in: unit
-    trait_name: flower_petal_width
-    entity_type: species
-    value_type: value_type
-    basis_of_value: measurement
-    replicates: .na
-    methods: |
-      Width of the strap-shaped limb of a ray floret or ligule (question
-      3).
   - var_in: flower_pollinator_reward
     unit_in: .na
     trait_name: flower_pollinator_reward
@@ -329,6 +322,17 @@ traits:
     methods: |
       'The fragrance of the flowers is very strong' (Vernonia arborea,
       Ecology).
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the pappus, the changed calyx of a floret, named in
+      entity_measured. The notes say when it is the length of the scales,
+      awns, pegs, ring or cup of the pappus (question 4).
   - var_in: flower_shape
     unit_in: .na
     trait_name: flower_shape
@@ -357,7 +361,8 @@ traits:
     replicates: .na
     methods: |
       Sex of a floret, by kind of floret; 'female' and 'functionally
-      male' = unisexual. Sterile florets are not scored.
+      male' = unisexual. Sterile florets are not scored, and the sex of
+      the plant is not worked out from the florets (question 8).
   - var_in: flower_style_colour
     unit_in: .na
     trait_name: flower_style_colour
@@ -794,15 +799,6 @@ traits:
     replicates: .na
     methods: |
       '1-seeded' of the family.
-  - var_in: sex_type
-    unit_in: .na
-    trait_name: sex_type
-    entity_type: species
-    value_type: value_type
-    basis_of_value: expert_score
-    replicates: .na
-    methods: |
-      Read from the sexes stated for the florets of a head (question 8).
   - var_in: stem_base_form
     unit_in: .na
     trait_name: stem_base_form
@@ -894,11 +890,35 @@ substitutions:
     find: 'stolons'
     replace: 'stolon'
   - trait_name: dispersal_appendage
-    find: 'bristles'
-    replace: 'pappus'
+    find: 'absent'
+    replace: 'none'
+  - trait_name: dispersal_appendage
+    find: 'absent pappus'
+    replace: 'none pappus'
+  - trait_name: dispersal_appendage
+    find: 'caducous'
+    replace: 'none'
+  - trait_name: dispersal_appendage
+    find: 'deciduous'
+    replace: 'none'
+  - trait_name: dispersal_appendage
+    find: 'deciduous absent'
+    replace: 'none'
+  - trait_name: dispersal_appendage
+    find: 'falling as a unit'
+    replace: 'none'
+  - trait_name: dispersal_appendage
+    find: 'pappus absent'
+    replace: 'pappus none'
+  - trait_name: dispersal_appendage
+    find: 'rim'
+    replace: 'none'
   - trait_name: dispersal_appendage
     find: 'winged'
     replace: 'wings'
+  - trait_name: dispersal_appendage
+    find: 'without pappus'
+    replace: 'none'
   - trait_name: dispersal_syndrome
     find: 'adhere'
     replace: 'epizoochory'
@@ -1346,9 +1366,6 @@ substitutions:
   - trait_name: leaf_apex_shape
     find: 'rounded subacute'
     replace: 'rounded acute'
-  - trait_name: leaf_arrangement
-    find: 'in_rosette'
-    replace: 'rosette'
   - trait_name: leaf_base_shape
     find: 'attenuate subauriculate'
     replace: 'attenuate auriculate'
@@ -1955,11 +1972,6 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
     taxonomic_resolution: species
-  - find: Taraxacum sp. agg.
-    replace: Taraxacum sp. [Taraxacum sp. agg.; Beentje_2021]
-    reason: Exact match of the first word of the taxon name to a genus in WCVP (WCVP
-      version 16)
-    taxonomic_resolution: genus
 exclude_observations: .na
 questions:
   question1: |
@@ -1969,71 +1981,94 @@ questions:
     entity_measured flower head) and the floret as the flower (flower_length,
     flower_colour, flowers_per_inflorescence). How the heads are grouped
     (corymb, panicle) is a second inflorescence_type value with
-    entity_measured head cluster. Confirm.
+    entity_measured head cluster. Is this right? Answered (maintainer,
+    2026-12-31): yes, follow AusTraits, which scores its Asteraceae this way
+    (dataset ABRS_Asteraceae_2026).
   question2: |
     The bracts around a head (phyllaries) are scored as flower_bract_length and
     flower_bract_width, the height of the ring they form (involucre) as
-    flower_involucre_height, and the scales between the florets (paleae) as
-    flower_bracteole_length, each named in entity_measured. The width of the
-    involucre stays unmapped. Confirm, or say which should wait for traits of
-    their own.
+    flower_involucre_height. Are the scales between the florets (paleae)
+    bracts or bracteoles? Answered (maintainer, 2026-12-31): follow AusTraits,
+    so paleae are flower_bract_length too, with entity_measured paleae. The
+    width of the involucre stays unmapped.
   question3: |
     The strap-shaped part of a ray floret ('ray 1--5 x 1--3 mm') is made of
-    joined corolla lobes. Its length is scored as flower_corolla_lobe_length
-    and its width as flower_petal_width, with entity_measured ray floret limb.
-    Confirm.
+    joined corolla lobes. Is it scored as a corolla lobe? Answered
+    (maintainer, 2026-12-31): no, follow AusTraits, which keeps rays and
+    ligules for the new traits corolla_ligule_length and corolla_ligule_width.
+    Their sizes stay unmapped until those traits exist. Lobes of tubular
+    florets are flower_corolla_lobe_length.
   question4: |
     The pappus is the calyx turned into bristles, scales or awns on the fruit.
-    When present it is scored dispersal_appendage = pappus, but not when it is
-    said to fall early. 'Pappus absent' (Artemisia indica, Enydra fluctuans,
-    Sphaeranthus africanus) stays unmapped because the trait has no level for
-    absence, and so does a pappus reduced to a rim. Should these be scored?
+    When present it is scored dispersal_appendage = pappus. How are its length
+    and its absence scored? Answered (maintainer, 2026-12-31): follow
+    AusTraits. The length is flower_sepal_length with entity_measured pappus.
+    A pappus that is absent, falls early or is only a rim is
+    dispersal_appendage = none; 'absent or of 2 short awns' has both values.
+    Not scored as none: Parthenium hysterophorus, which has no pappus but 2
+    small appendages (p. 95), and a pappus that is a crown, ring or cup
+    (Eleutheranthera, Grangea maderaspatana, Sphagneticola, Struchium).
   question5: |
-    'Short-lived herb' is printed for 24 species (Bidens pilosa,
-    Ageratum conyzoides). It may mean annual, biennial or a short-lived
-    perennial, so life_history is not scored; only 'short-lived perennial' is.
-    Which level does the author mean?
+    For botanists: the flora calls 24 species a 'short-lived herb', for
+    example Bidens pilosa and Ageratum conyzoides. Does this mean that the
+    plant lives for one year (annual), two years (biennial), or a few years (a
+    short-lived perennial)? Until this is answered, no life span is recorded
+    for these species; it is recorded only where the flora says 'annual' or
+    'perennial'.
   question6: |
     Corolla tubes shorter than 1 mm (Bidens pilosa '0.5--0.8 mm', Galinsoga
     parviflora '0.8--1 mm') are below the smallest value flower_tube_length
-    allows (0.1 cm) and stay unmapped. Ask upstream to lower the limit?
+    allows (0.1 cm) and stay unmapped. A lower limit is requested from
+    AusTraits (#363).
   question7: |
-    'Erigeron' oreophilus (p. 52) is known from the type only and the author
-    doubts its genus. It is scored from its own description and takes no
-    genus value. Its phyllaries are printed 'as small as 15 x 2 mm' and 'up to
-    45 x 4 mm' on heads 6--8 mm wide (1.5 x 0.2 and 4.5 x 0.4 mm?); these sizes
-    are not scored. Give the right values. WCVP treats Ridley's name as a
-    synonym of Erigeron bonariensis (Conyza bonariensis in this flora), so the
-    built database files it there. The author thinks it is a stunted Conyza
-    bonariensis or a small Conyza albida (p. 53). Which is right?
+    For botanists: 'Erigeron' oreophilus (p. 52) is known only from its type
+    specimen. (a) The bracts around its flower head are printed as 'as small
+    as 15 x 2 mm' and 'up to 45 x 4 mm', but the head is only 6--8 mm wide.
+    Should these be 1.5 x 0.2 mm and 4.5 x 0.4 mm? (b) Which species is it?
+    The World Checklist of Vascular Plants says Erigeron bonariensis. The
+    author of the flora suggests a stunted Conyza bonariensis (the same
+    species under another name) or a small Conyza albida (p. 53). Until this is
+    answered, these bract sizes are left out, the other values are recorded
+    as printed, and the plant is filed under Erigeron bonariensis.
   question8: |
-    sex_type is scored only when the sexes of all florets are stated: outer
-    florets female and inner bisexual = gynomonoecious; all bisexual =
-    hermaphrodite. In Parthenium the ray florets are female and the disc
-    florets function as male, scored as monoecious for the genus. Confirm.
+    The florets of a head can be female, bisexual, male or sterile. Is the sex
+    of the plant (sex_type) worked out from them, for example outer florets
+    female and inner bisexual = gynomonoecious? Answered (maintainer,
+    2026-12-31): no, follow AusTraits. The sex of each kind of floret is
+    flower_structural_sex_type; sex_type is scored only when the flora states
+    it for the plant, which it does for no taxon of the region.
   question9: |
-    Printed values that look wrong or incomplete. Scored as printed: Epaltes
-    australis 'erect to 3 cm tall' with branches to 15 cm (p. 70); Erechtites
-    hieraciifolius var. cacaloides '4--200 cm tall' (p. 72); Vernonia curtisii
-    corolla c. 5 mm, 8 mm in the protologue. Not scored: Microglossa pyrifolia
-    ray florets '3--4-seriate, c. 2' (p. 89). Blumea lacera inner phyllaries
-    'narrowly infundibuliform' may be meant for the florets. Unit added:
-    Artemisia indica '0.6--1.5 tall' (m, p. 26) and Sphaeranthus africanus
-    glomerules '7--13 in diameter' (mm, p. 112). Correct any that are wrong.
+    For botanists: some printed values look wrong or incomplete. Which are
+    right? Recorded as printed: Epaltes australis 'erect to 3 cm tall', with
+    branches to 15 cm (p. 70); Erechtites hieraciifolius var. cacaloides
+    '4--200 cm tall' (p. 72); Vernonia curtisii corolla about 5 mm long, but 8
+    mm in the first description of the species (p. 133). Left out: Microglossa
+    pyrifolia ray florets '3--4-seriate, c. 2' (in 3--4 rows, but about 2 of
+    them; p. 89), and Blumea lacera inner bracts 'narrowly infundibuliform'
+    (funnel-shaped), which may describe the florets (p. 35).
+    Recorded with a unit that we added: Artemisia indica '0.6--1.5 tall' as
+    metres (p. 26), and Sphaeranthus africanus clusters of heads '7--13 in
+    diameter' as millimetres (p. 112).
   question10: |
-    Native or not. The flora is unsure about Adenostemma viscosum (p. 18),
+    For botanists: which of these species are native to Peninsular Malaysia?
+    The flora is unsure about seven: Adenostemma viscosum (p. 18),
     Dichrocephala integrifolia (p. 57), Eclipta prostrata (p. 58), Emilia
     sonchifolia (p. 65), Grangea maderaspatana (p. 81), Microglossa pyrifolia
-    (p. 89) and Pseudognaphalium luteo-album (p. 105); they are treated as
-    native. 'Apparently introduced' Enydra fluctuans (p. 69) and 'probably not
-    native' Gnaphalium polycaulon (p. 79) are treated as not native. Vernonia
-    elliptica is treated as native although its Uses paragraph (p. 134) says
-    it was introduced from Myanmar. Which are native?
+    (p. 89) and Pseudognaphalium luteo-album (p. 105). It calls Enydra
+    fluctuans 'apparently introduced' (p. 69) and Gnaphalium polycaulon
+    'probably not native' (p. 79). Vernonia elliptica is listed like a native
+    plant, but its Uses paragraph says it was introduced from Myanmar (p.
+    134). Until this is answered, the first seven and Vernonia elliptica are
+    treated as native, the other two as not native.
   question11: |
     Taraxacum sp. agg. (p. 123) stands for several look-alike forms of
-    dandelion. It is scored under the printed name. Keep it, or place it at
-    genus rank?
+    dandelion. Is it kept under the printed name? Answered (maintainer,
+    2026-12-31): no, its values are filed under the genus Taraxacum, with the
+    printed name and page in the notes. Where the genus has its own
+    description, the more exact value is kept.
   question12: |
     Blumea lanceolaria (p. 36). Florets and fruits were too young in the
-    region, and the sizes printed are of plants elsewhere. The species is
-    native, so these sizes are not scored. Confirm.
+    region, and the values printed are of plants elsewhere. Are they scored
+    for this native species? Answered (maintainer, 2026-12-31): yes, with a
+    blank population region and the note 'Stated for plants elsewhere'. No
+    other native species has such values.

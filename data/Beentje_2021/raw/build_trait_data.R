@@ -21,10 +21,12 @@
 #   or corymb of heads ("head cluster", "glomerule").
 # - Kinds of floret stay apart: ray, disc, outer (also "marginal") and inner
 #   (also "central") florets.
-# - Phyllaries are bracts, the involucre is measured as a whole, a palea is the
-#   bracteole of its floret (question 2).
-# - A ray or ligule is measured as a corolla lobe (question 3).
-# - The pappus is a dispersal appendage, never a calyx (question 4).
+# - Phyllaries and paleae are bracts, the involucre is measured as a whole
+#   (question 2).
+# - The size of a ray or ligule waits for traits of its own (question 3).
+# - The pappus is the calyx: its length is a sepal length. It is also a
+#   dispersal appendage, unless absent, early falling or only a rim (question 4).
+# - The sex of the plant is not worked out from the florets (question 8).
 # - Teeth of rays and ligules are not counted as petals.
 suppressPackageStartupMessages(library(tidyverse))
 source("data/Beentje_2021/raw/segment_source.R")
@@ -1186,8 +1188,8 @@ score_chunk <- function(cl, block, rank) {
     paleae = {
       add(measure(
         x,
-        long = "flower_bracteole_length",
-        wide = "flower_bracteole_width",
+        long = "flower_bract_length",
+        wide = "flower_bract_width",
         em = "paleae"
       ))
     },
@@ -1290,6 +1292,9 @@ score_chunk <- function(cl, block, rank) {
       if (!str_detect(lx, "\\b(immature|aborted|vestigial)\\b")) {
         add(colour_rows("fruit_colour", x))
         add(cat_rows("fruit_shape", lx, raw = x))
+        if (str_detect(lx, "without pappus")) {
+          add(row("dispersal_appendage", "without pappus", "none", raw = x))
+        }
         if (!str_detect(lx, "between (the )?ribs|on the ribs|margin")) {
           add(cat_rows("fruit_surface_texture", lx, raw = x))
         }
@@ -1307,16 +1312,49 @@ score_chunk <- function(cl, block, rank) {
       }
     },
     pappus = {
-      # a pappus that falls early or is only a rim does not aid dispersal
+      # absent, falling early or only a rim: no aid to dispersal
+      lost_re <- "\\b(absent|deciduous|caducous|rim)\\b|falling as a unit"
+      if (str_detect(lx, lost_re) && !str_detect(lx, "small appendages")) {
+        lost <- str_extract(lx, lost_re)
+        add(
+          row(
+            "dispersal_appendage",
+            lost,
+            "none",
+            em = if (str_detect(lx, "in ray florets")) {
+              "ray florets"
+            } else {
+              NA_character_
+            },
+            raw = x,
+            cq = str_extract(
+              lx,
+              "\\b(usually|sometimes|occasionally|rarely)(?= (absent|deciduous|caducous))"
+            )
+          ) |>
+            mut(
+              notes = case_when(
+                str_detect(
+                  lx,
+                  "\\brim\\b"
+                ) ~ "A pappus reduced to a rim is none.",
+                lost == "absent" ~ NA_character_,
+                TRUE ~ "The pappus falls early."
+              )
+            )
+        )
+      }
+      # "absent or of 2 short awns" has both
+      rest <- str_remove(lx, "^pappus (usually )?absent or ")
       if (
         block %notin%
           early_pappus &&
           str_detect(
-            lx,
+            rest,
             "bristle|setae|scale|awn|hairs|pegs|arista|^pappus (white|cream|whitish|pink|[\\d.–]+)"
           ) &&
           !str_detect(
-            lx,
+            rest,
             "\\b(absent|crown|ring|rim|deciduous|caducous|small appendages)\\b"
           )
       ) {
@@ -1324,13 +1362,33 @@ score_chunk <- function(cl, block, rank) {
           "dispersal_appendage",
           "pappus",
           raw = x,
-          cq = str_extract(lx, "^(sometimes|usually|often)")
+          cq = str_extract(rest, "^(sometimes|usually|often)")
         ))
       }
+      size <- measure(x, long = "flower_sepal_length", em = "pappus")
+      if (NROW(size) && block %in% names(pappus_part)) {
+        size <- mut(
+          size,
+          notes = paste0("Length of the ", pappus_part[[block]], ".")
+        )
+      }
+      add(size)
     }
   )
   bind_rows(acc$rows())
 }
+# What the printed length of the pappus is of, when not of bristles
+pappus_part <- c(
+  "Adenostemma viscosum" = "pegs of the pappus",
+  "Ageratum conyzoides" = "scales of the pappus",
+  "Bidens pilosa" = "awns (aristae) of the pappus",
+  "Elephantopus scaber" = "scales of the pappus",
+  "Galinsoga parviflora" = "scales of the pappus",
+  "Spilanthes anactina" = "longer awn of the pappus",
+  "Struchium sparganophorum" = "cup that forms the pappus",
+  "Synedrella nodiflora" = "awns of the pappus of the disc achenes",
+  "Wollastonia biflora" = "awn of the pappus"
+)
 early_pappus <- c(
   "Ageratina",
   "Ageratina riparia",
@@ -1412,40 +1470,6 @@ split_position <- function(d) {
   bind_rows(d, kinds)
 }
 
-# Plant sex from the sexes printed for the kinds of floret of a head
-sex_rows <- function(d) {
-  s <- d |> filter(trait == "flower_structural_sex_type")
-  if (!nrow(s)) {
-    return(NULL)
-  }
-  by <- split(s$trait_value_clean, coalesce(s$entity_measured, "all"))
-  words <- paste(s$trait_value, collapse = " ")
-  outer <- c(by[["ray florets"]], by[["outer florets"]])
-  inner <- c(by[["disc florets"]], by[["inner florets"]])
-  level <- case_when(
-    str_detect(words, "functionally") ~ NA_character_,
-    identical(unique(outer), "unisexual") &
-      identical(unique(inner), "bisexual") ~
-      "gynomonoecious",
-    identical(unique(by[["all"]]), "bisexual") &
-      is.null(outer) &
-      is.null(inner) ~
-      "hermaphrodite"
-  )
-  if (is.na(level)) {
-    return(NULL)
-  }
-  s[1, ] |>
-    mutate(
-      trait = "sex_type",
-      trait_value = level,
-      trait_value_clean = level,
-      entity_measured = NA_character_,
-      trait_value_raw = paste(unique(s$trait_value_raw), collapse = " | "),
-      notes = "Read from the sexes printed for the florets of a head."
-    )
-}
-
 # Rows read by hand. Those of a Description replace the parser's rows for the
 # same taxon and trait.
 manual_file <- file.path(raw_dir, "manual_rows.csv")
@@ -1458,13 +1482,8 @@ not_scored <- tribble(
   # one of several forms of the corolla, and a cup-shaped pappus
   "Compositae"                 , "flower_shape"              ,
   "Compositae"                 , "flower_perianth_merism"    ,
-  # florets and fruits "too young in ours": sizes are of plants elsewhere
-  "Blumea lanceolaria"         , "flower_length"             ,
-  "Blumea lanceolaria"         , "flower_perianth_merism"    ,
-  "Blumea lanceolaria"         , "fruit_length"              ,
-  "Blumea lanceolaria"         , "fruit_width"               ,
-  "Blumea lanceolaria"         , "fruit_surface_texture"     ,
-  "Blumea lanceolaria"         , "fruit_surface_hairs"       ,
+  # the size is of two small appendages, not of a pappus
+  "Parthenium hysterophorus"   , "flower_sepal_length"       ,
   # "with ascending branches"
   "Porophyllum ruderale"       , "stem_growth_habit"         ,
   # "scabridulous to glabrous": scabrid has no hair level
@@ -1536,9 +1555,6 @@ parse_description <- function(p) {
         .by = c(sentence, trait, entity_measured, position)
       ) |>
       select(-sentence, -piece, -position)
-    if ("sex_type" %notin% by_hand$trait[by_hand$block == p$block]) {
-      mapped <- bind_rows(mapped, sex_rows(mapped))
-    }
   }
   unmapped <- cl |>
     filter(!scored, !used, !flora_label_only(text, piece_text)) |>
@@ -1553,6 +1569,10 @@ parse_description <- function(p) {
     mutate(block = p$block, rank = p$rank, source_section = "Description")
 }
 
+ligule_note <- paste(
+  "size of a ray or ligule; candidate traits corolla_ligule_length and",
+  "corolla_ligule_width"
+)
 unmapped_rows <- function(cl, detail = NULL) {
   cl |>
     transmute(
@@ -1560,7 +1580,11 @@ unmapped_rows <- function(cl, detail = NULL) {
       trait_value_raw = text,
       piece_text,
       notes = flora_unmapped_note(
-        if_else(organ == "habit", "plant", organ),
+        case_when(
+          organ == "habit" ~ "plant",
+          organ == "ray" & str_detect(text, "\\d.*mm") ~ "corolla ligule",
+          TRUE ~ organ
+        ),
         flora_character_of(text),
         detail %||%
           case_when(
@@ -1570,9 +1594,7 @@ unmapped_rows <- function(cl, detail = NULL) {
             str_detect(text, "Short-lived|short-lived") ~
               "short-lived (Beentje_2021 question 5)",
             organ == "pappus" & str_detect(text, "absent|0$") ~
-              "no pappus (Beentje_2021 question 4)",
-            organ == "pappus" & str_detect(text, "\\d.*mm") ~
-              "pappus length; candidate trait",
+              "no pappus, but other appendages",
             organ == "pappus" ~ "pappus; candidate trait",
             organ == "involucre" & str_detect(text, "diameter|across|wide") ~
               "involucre diameter; candidate trait",
@@ -1583,6 +1605,7 @@ unmapped_rows <- function(cl, detail = NULL) {
               "tube below 1 mm, the least the trait allows",
             organ == "heads" & str_detect(text, "\\d") ~
               "number of heads; candidate trait",
+            organ == "ray" & str_detect(text, "\\d.*mm") ~ ligule_note,
             organ == "ray" & str_detect(text, "lobed|toothed|dentate") ~
               "teeth of a ray",
             organ == "anthers" ~ "anther base and appendage",
@@ -1652,7 +1675,61 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
         ),
       "minimum",
       value_type
+    ),
+    # florets and achenes "too young in ours but elsewhere ..." (question 12)
+    notes = if_else(
+      block == "Blumea lanceolaria" &
+        str_detect(
+          coalesce(trait, ""),
+          "^(flower_(length|sepal|perianth)|fruit|dispersal)"
+        ),
+      str_squish(paste(coalesce(notes, ""), "Stated for plants elsewhere.")),
+      notes
     )
+  )
+
+# The size of a ray or ligule has no trait yet (question 3)
+is_ligule <- coalesce(
+  str_detect(own$entity_measured, "\\blimb$") &
+    own$trait %in% c("flower_corolla_lobe_length", "flower_petal_width"),
+  FALSE
+)
+own <- bind_rows(
+  own[!is_ligule, ],
+  own[is_ligule, ] |>
+    distinct(
+      block,
+      rank,
+      trait_value_raw,
+      source_section,
+      pdf_page,
+      printed_page
+    ) |>
+    mutate(notes = flora_unmapped_note("corolla ligule", "size", ligule_note))
+)
+
+# Taraxacum sp. agg. is filed under its genus (question 11). For a trait that
+# both descriptions state, the more exact value stays: the genus gives all
+# flower colours, the other all leaf divisions.
+agg <- "Taraxacum sp. agg."
+agg_better <- c("leaf_lamina_division", "leaf_lobation")
+genus_traits <- na.omit(own$trait[own$block == "Taraxacum"])
+own <- own |>
+  filter(
+    !(block == "Taraxacum" & trait %in% agg_better),
+    !(block == agg & trait %in% setdiff(genus_traits, agg_better))
+  ) |>
+  mutate(
+    notes = if_else(
+      block == agg & !is.na(trait),
+      str_squish(paste(
+        coalesce(notes, ""),
+        "Printed as 'Taraxacum sp. agg.' (p. 123), not native (p. 124)."
+      )),
+      notes
+    ),
+    rank = if_else(block == agg, "genus", rank),
+    block = if_else(block == agg, "Taraxacum", block)
   )
 
 later <- paras |>
@@ -1698,6 +1775,10 @@ later_unmapped <- later |>
     source_section,
     pdf_page,
     printed_page
+  ) |>
+  mutate(
+    rank = if_else(block == agg, "genus", rank),
+    block = if_else(block == agg, "Taraxacum", block)
   )
 
 # ---- higher ranks, assembly ----------------------------------------------------------
@@ -1707,6 +1788,7 @@ taxa <- desc_paras |>
   filter(rank %in% infra) |>
   distinct(block, rank)
 members <- taxa |>
+  filter(block != agg) |>
   transmute(
     block,
     genus = word(block, 1),
@@ -1714,15 +1796,11 @@ members <- taxa |>
     species = word(block, 1, 2),
     rank
   )
-# Fruits too young in Peninsular Malaysia take no copied values.
-no_fruit <- "Blumea lanceolaria"
 blocked <- \(d) {
   filter(
     d,
-    !(block %in%
-      no_fruit &
-      str_detect(trait, "^(fruit|dispers)") &
-      trait != "fruit_type"),
+    # no pappus, but two small appendages (question 4)
+    !(block == "Parthenium hysterophorus" & trait == "dispersal_appendage"),
     # its genus is in doubt (question 7)
     !(block == "Erigeron oreophilus" & rank_scored_from == "genus")
   )
@@ -1808,7 +1886,8 @@ out <- bind_rows(
         infra &
         (is.na(rank_scored_from) | rank_scored_from == "species") &
         !is.na(trait) &
-        taxon_name %notin% names(no_region),
+        taxon_name %notin% names(no_region) &
+        !str_detect(coalesce(notes, ""), "Stated for plants elsewhere"),
       "Peninsular Malaysia",
       NA_character_
     ),
@@ -1833,7 +1912,7 @@ out <- bind_rows(
   bind_rows(by_hand_later) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
-  flora_copy_genus_facts(setdiff(members$block, no_fruit)) |>
+  flora_copy_genus_facts(members$block) |>
   arrange(
     match(taxon_rank, c("family", "genus", "species", "subspecies", "variety")),
     taxon_name,
@@ -1890,11 +1969,17 @@ flags <- bind_rows(
         TRUE ~ "accepted"
       ),
       flag = coalesce(
+        if_else(
+          block == agg,
+          "Not native (p. 124). Rows are under the genus Taraxacum (question 11).",
+          NA
+        ),
         unname(no_region[block]),
         case_when(
           block == "Erigeron oreophilus" ~
             "Known from the type only; genus in doubt (question 7).",
-          block == "Blumea lanceolaria" ~ "Fruits too young in the region.",
+          block ==
+            "Blumea lanceolaria" ~ "Florets and fruits too young in the region (question 12).",
           TRUE ~ ""
         )
       )
