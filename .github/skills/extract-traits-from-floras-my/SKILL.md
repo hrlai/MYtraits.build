@@ -146,19 +146,23 @@ and silently returns about 190 of the 684 traits.
   Retain a source's stated regional scope in `population_region` and `notes`.
   Accept a TFSS `Borneo` record when it cannot be resolved to Sabah or Sarawak,
   but flag its unresolved locality. Do not treat an unspecified Borneo locality
-  as Malaysian. Exclude observations explicitly outside the source treatment's
-  stated scope, such as India or Thailand, except for cultivated and
-  not-native taxa (next rule).
+  as Malaysian. A value that the flora gives for a treated species from plants
+  outside the region, or that may come from there, is scored with a blank
+  `population_region` and a note (user, 2026-12-31; before, only for cultivated
+  and not-native taxa): "style (China) 4--5 mm long" (*Siraitia siamensis*,
+  DeWilde_2012 p. 121). Still not scored: "(elsewhere ...)" in a genus
+  description, which describes other species, and taxa that do not grow in the
+  region. One case stays unscored by decision: the male raceme marked
+  "(Sumatra)" (DeWilde_2012 question 2).
 - **Cultivated and not-native taxa are scored** (user, 2026-11-02: useful for
-  applied ecology and horticulture). Taxa in a treatment's "Cultivated
-  Plants", "Not accepted as native" or similar section are scored like
-  native species and are copy-down members. Each mapped row gets a note
-  naming the section. A not-native taxon has no local record, so its rows
-  get a blank `population_region`. For these taxa only, values stated for
-  plants elsewhere ("elsewhere in wild state 150--220 x 7--9 cm", male
-  flowers "not seen in Peninsular Malaysia") are scored with a blank
-  `population_region` and a note. Sizes of harvested or pruned plants are
-  scored with a note saying so (Beentje_2023 question 8).
+  applied ecology and horticulture). Taxa in a treatment's "Cultivated Plants",
+  "Not accepted as native" or similar section are scored like native species and
+  are copy-down members. Each mapped row gets a note naming the section. A
+  not-native taxon has no local record, so its rows get a blank
+  `population_region`, also for values stated for plants elsewhere ("elsewhere
+  in wild state 150--220 x 7--9 cm", male flowers "not seen in Peninsular
+  Malaysia"), which get a note. Sizes of harvested or pruned plants are scored
+  with a note saying so (Beentje_2023 question 8).
 - **Habit is scored for every taxon the treatment names, described or not**
   (user, 2026-11-04: growth form is in `traits.yml` and must not be lost).
   A taxon with no description of its own still gets the habit the
@@ -280,8 +284,8 @@ invent an unprinted character.
 - FPM descriptions describe the species as known in Peninsular Malaysia. TFSS
   descriptions describe it as known in Sabah and Sarawak, or Borneo generally.
   A guide explicitly requires a wider-than-local range to be labelled (for
-  example, `outside Borneo`). Retain that qualifier and do not score it as a
-  local value without a separately stated local value.
+  example, `outside Borneo`). Do not score it as a local value: standing rule
+  "Regions".
 - FPM prints diagnostic characters in italics, so italic and roman text mix
   inside one clause (e.g. "*Trees* (elsewhere shrubs ...)"). Italics mark
   diagnostic value, not scope, rank or region; they do not change scoring.
@@ -746,6 +750,14 @@ skill").
   When the statement names no alternative, set `single_term = TRUE` on that
   higher-rank row: it is then copied when every member that scores the trait
   includes all its levels (provisional, Jaman_2020 question 7).
+- A fruit type, or another character, that the flora states without a qualifier
+  for a subfamily whose genera it lists by name is copied to those genera and
+  their species, unless their own text says otherwise. Add a note with the
+  subfamily and page, and set `rank_scored_from = family` (user, 2026-12-31).
+  "Subfam. Cucurbitoideae ... Fruit a juicy or dry pepo. Fourteen genera occur
+  in Peninsular Malaysia: ..." gives `pepo` to 12 genera, but not to *Coccinia*
+  (berry) or *Hodgsonia* (drupe). "Fruits mostly capsular" (subfam.
+  Fevilleoideae) is qualified and not copied (DeWilde_2012 question 3).
 - Use `flora_inherit_infraspecific()` for `subsp.`/`var.` silent on a trait,
   except taxa described only inside a key ("Infraspecific taxa").
 - Monogeneric family: both family and genus are copied down

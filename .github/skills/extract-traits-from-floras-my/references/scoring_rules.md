@@ -548,22 +548,22 @@ row (step 6), and the undecided cases ("Open questions for the user").
   pass. Use `raw/manual_rows.csv` when manual rows help; it has the same columns
   as `trait_data.csv`. Each row needs the source clause and page; set
   `population_region` when stated and `source_id` when citing another work.
-  Exclude observations outside the treatment's scope and values borrowed from
-  another FPM or TFSS treatment. In Lim_2010, the Borneo measurements cited from
-  Yii_1995 (TFSS) are not scored; the source text remains in the transcription.
-  For TFSS observations stated only as Borneo, apply the unresolved-locality
-  rule (standing rule "Regions"). Any paragraph (species, genus or family
-  Reproductive biology, Ecology) that reports an observation on a named species,
-  or cites another work for it, is scored on that species' own rows, not copied
-  down, with the cited work as `source_id` and a blank `population_region`
-  unless a place is stated (user, 2026-11-02, after Cheek_2012 question 9 and
-  Prance_2012). A cited observation printed in both the FPM and the TFSS
-  treatment is scored in both datasets, each with the cited `source_id`. When
-  the cited work is the counterpart treatment itself, the passage is borrowed
-  (standing rule "Regional counterparts") even if it names other species:
-  DeKok_2023's Reproductive biology cites "Ng, 2002: 32" and restates Ng's D.
-  ismailii and D. kaki as D. insidiosa and D. discolor; it stays unmapped
-  (provisional, DeKok_2023 question 7).
+  Values for plants outside the region follow the standing rule "Regions".
+  Exclude values borrowed from another FPM or TFSS treatment. In Lim_2010, the
+  Borneo measurements cited from Yii_1995 (TFSS) are not scored; the source text
+  remains in the transcription. For TFSS observations stated only as Borneo,
+  apply the unresolved-locality rule (standing rule "Regions"). Any paragraph
+  (species, genus or family Reproductive biology, Ecology) that reports an
+  observation on a named species, or cites another work for it, is scored on
+  that species' own rows, not copied down, with the cited work as `source_id`
+  and a blank `population_region` unless a place is stated (user, 2026-11-02,
+  after Cheek_2012 question 9 and Prance_2012). A cited observation printed in
+  both the FPM and the TFSS treatment is scored in both datasets, each with the
+  cited `source_id`. When the cited work is the counterpart treatment itself,
+  the passage is borrowed (standing rule "Regional counterparts") even if it
+  names other species: DeKok_2023's Reproductive biology cites "Ng, 2002: 32"
+  and restates Ng's D. ismailii and D. kaki as D. insidiosa and D. discolor; it
+  stays unmapped (provisional, DeKok_2023 question 7).
 - **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
   species Ecology ends "Collected in flower from March to July and fruit
   from July to April" (also "in May", "between December and August"). Score
