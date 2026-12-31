@@ -73,9 +73,9 @@ dataset:
     native. Conyza bonariensis is used in a wide sense that includes C.
     floribunda and probably C. sumatrensis (p. 51). Blumea lanceolaria is kept
     by the author with doubt, as close to B. balsamifera (p. 36).
-    Source repairs are in raw/source_fixes.csv. Of 6,116 rows in
-    raw/trait_data.csv, 3,839 are mapped (3,378 from the taxa's own text; 461
-    copied from the family or genus) and 2,277 are unmapped: 1,639
+    Source repairs are in raw/source_fixes.csv. Of 6,137 rows in
+    raw/trait_data.csv, 3,845 are mapped (3,384 from the taxa's own text; 461
+    copied from the family or genus) and 2,292 are unmapped: 1,654
     description clauses and 638 sentences of the later paragraphs. The most
     frequent unmapped characters are the number, series, hairs, colour and
     texture of the phyllaries, the receptacle, the size and colour of the
@@ -107,6 +107,15 @@ traits:
     replicates: .na
     methods: |
       Colour of the bark of the woody species.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Texture of the bark of the woody species.
   - var_in: breeding_system
     unit_in: .na
     trait_name: breeding_system
@@ -1994,8 +2003,9 @@ questions:
     genus value. Its phyllaries are printed 'as small as 15 x 2 mm' and 'up to
     45 x 4 mm' on heads 6--8 mm wide (1.5 x 0.2 and 4.5 x 0.4 mm?); these sizes
     are not scored. Give the right values. WCVP treats Ridley's name as a
-    synonym of Erigeron bonariensis, so the built database files it there
-    (Conyza bonariensis in this flora). Is that right?
+    synonym of Erigeron bonariensis (Conyza bonariensis in this flora), so the
+    built database files it there. The author thinks it is a stunted Conyza
+    bonariensis or a small Conyza albida (p. 53). Which is right?
   question8: |
     sex_type is scored only when the sexes of all florets are stated: outer
     florets female and inner bisexual = gynomonoecious; all bisexual =

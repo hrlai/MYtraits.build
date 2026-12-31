@@ -1454,26 +1454,39 @@ manual <- read_csv(manual_file, col_types = cols(.default = "c"), na = "") |>
 
 # Clauses the parser reads wrongly and that get no value by hand either.
 not_scored <- tribble(
-  ~block                    , ~trait                    ,
+  ~block                       , ~trait                      ,
   # one of several forms of the corolla, and a cup-shaped pappus
-  "Compositae"              , "flower_shape"            ,
-  "Compositae"              , "flower_perianth_merism"  ,
+  "Compositae"                 , "flower_shape"              ,
+  "Compositae"                 , "flower_perianth_merism"    ,
   # florets and fruits "too young in ours": sizes are of plants elsewhere
-  "Blumea lanceolaria"      , "flower_length"           ,
-  "Blumea lanceolaria"      , "flower_perianth_merism"  ,
-  "Blumea lanceolaria"      , "fruit_length"            ,
-  "Blumea lanceolaria"      , "fruit_width"             ,
-  "Blumea lanceolaria"      , "fruit_surface_texture"   ,
-  "Blumea lanceolaria"      , "fruit_surface_hairs"     ,
+  "Blumea lanceolaria"         , "flower_length"             ,
+  "Blumea lanceolaria"         , "flower_perianth_merism"    ,
+  "Blumea lanceolaria"         , "fruit_length"              ,
+  "Blumea lanceolaria"         , "fruit_width"               ,
+  "Blumea lanceolaria"         , "fruit_surface_texture"     ,
+  "Blumea lanceolaria"         , "fruit_surface_hairs"       ,
   # "with ascending branches"
-  "Porophyllum ruderale"    , "stem_growth_habit"       ,
+  "Porophyllum ruderale"       , "stem_growth_habit"         ,
   # "scabridulous to glabrous": scabrid has no hair level
-  "Galinsoga quadriradiata" , "leaf_hairs_adult_leaves" ,
+  "Galinsoga quadriradiata"    , "leaf_hairs_adult_leaves"   ,
   # the scape
-  "Taraxacum sp. agg."      , "plant_height"            ,
-  "Taraxacum sp. agg."      , "stem_branching_form"     ,
+  "Taraxacum sp. agg."         , "plant_height"              ,
+  "Taraxacum sp. agg."         , "stem_branching_form"       ,
   # "short-lived, biennial or perennial" (question 5)
-  "Youngia"                 , "life_history"
+  "Youngia"                    , "life_history"              ,
+  # "15 × 2 mm" and "45 × 4 mm" on heads 6–8 mm wide (question 7)
+  "Erigeron oreophilus"        , "flower_bract_length"       ,
+  "Erigeron oreophilus"        , "flower_bract_width"        ,
+  # teeth, rows of rays or a second corolla length, not a number of florets
+  "Sphagneticola calendulacea" , "flowers_per_inflorescence" ,
+  "Enydra"                     , "flowers_per_inflorescence" ,
+  "Vernonia curtisii"          , "flowers_per_inflorescence" ,
+  # the size is of the phyllaries
+  "Erechtites valerianifolius" , "flower_involucre_height"   ,
+  "Praxelis clematidea"        , "flower_involucre_height"   ,
+  # stalks, "shortly (0.5–1 mm) stalked" and "extending in fruit to 37 mm"
+  "Grangea maderaspatana"      , "flower_length"             ,
+  "Ageratum conyzoides"        , "inflorescence_length"
 )
 by_hand <- bind_rows(
   not_scored,
@@ -1598,7 +1611,15 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   filter(
     !map2_lgl(block, trait_value_raw, \(b, x) {
       x <- fixed(str_replace_all(x, "–", "--"))
-      any(hand$taxon_name == b & str_detect(hand$trait_value_raw, x))
+      # one word ("glabrous") can also be about another organ
+      any(
+        hand$taxon_name == b &
+          if (str_detect(x, " ")) {
+            str_detect(hand$trait_value_raw, x)
+          } else {
+            hand$trait_value_raw == x
+          }
+      )
     }) |
       !is.na(trait)
   ) |>
@@ -1620,6 +1641,18 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
         pdf_page,
         printed_page
       )
+  ) |>
+  # "as small as 1.5 mm", "10+ florets", "60 to several hundred"
+  mutate(
+    value_type = if_else(
+      coalesce(value_type, "") == "mean" &
+        str_detect(
+          trait_value_raw,
+          "\\bas (small|short|few) as \\d|\\d\\+(?!\\w)|\\d( to |–)(many|several)"
+        ),
+      "minimum",
+      value_type
+    )
   )
 
 later <- paras |>
