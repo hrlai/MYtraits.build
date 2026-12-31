@@ -249,7 +249,8 @@ traits:
     basis_of_value: expert_score
     replicates: .na
     methods: |
-      Dyera costulata, Ecology paragraph (question 5).
+      Time at which the flowers open: 5--7 p.m. as evening (Dyera
+      costulata, Ecology paragraph; question 5).
   - var_in: flower_ovary_length
     unit_in: unit
     trait_name: flower_ovary_length
@@ -1058,8 +1059,8 @@ substitutions:
     find: 'whitish white'
     replace: 'white'
   - trait_name: flower_opening_time
-    find: 'nocturnal'
-    replace: 'night'
+    find: 'opening between 5--7 p.m.'
+    replace: 'evening'
   - trait_name: flower_ovary_position
     find: 'superior semi-inferior'
     replace: 'superior half_inferior'
@@ -1506,49 +1507,59 @@ taxonomic_updates:
 exclude_observations: .na
 questions:
   question1: |
-    Sizes whose printed unit or number looks wrong. Two are corrected: the
-    fruits of Hunteria zeylanica '1.3--3.4 x 10--15 x 7--9 cm' (p. 55) are
-    read as 13--34 x 10--15 x 7--9 mm, because the seeds are 10.8--15.2 mm
-    long; the inflorescences of Alstonia angustiloba '3--9(--14) long' (p. 19)
-    are read as cm. Six are not scored: fruits of Tabernaemontana polyneura
-    'to 37 cm long, 14 cm diameter' (p. 100; 0.7--16 cm in the others),
-    pedicels of Willughbeia coriacea '0--5.3 cm long' (p. 105; at most 5 mm in
-    the others), seeds of W. flavescens '2.2 mm long, 1.7 mm wide, 0.9 mm
-    thick' (p. 110; 6--25 mm long in the others), the style of Kopsia
-    grandifolia '1.5--15 mm long' (p. 61; its tube is 15.5--18 mm) and the
-    corolla tube of Dyera 'less than 1.5 cm long' (p. 51; 1.1--3 mm in D.
-    costulata), and the fruits of Leuconotis eugeniifolia, 'to 3.8 cm long,
-    2.3 cm wide (possibly immature)' (p. 76). Confirm the two corrections, and give the right units of the
-    others if known.
+    Sizes that look misprinted. For botanists: what are the true sizes or
+    units of these parts? (a) Hunteria zeylanica fruits, '1.3--3.4 x 10--15 x
+    7--9 cm' (p. 55), but the seeds are 10.8--15.2 mm long. (b) Alstonia
+    angustiloba inflorescences, '3--9(--14) long' with no unit (p. 19). (c)
+    Tabernaemontana polyneura fruits, 'to 37 cm long, 14 cm diameter' (p.
+    100), against 0.7--16 cm in related species. (d) Willughbeia coriacea
+    pedicels, '0--5.3 cm long' (p. 105), against at most 5 mm in related
+    species. (e) W. flavescens seeds, '2.2 mm long, 1.7 mm wide, 0.9 mm
+    thick' (p. 110), against 6--25 mm long in related species. (f) Kopsia
+    grandifolia style, '1.5--15 mm long' (p. 61), in a corolla tube of
+    15.5--18 mm. (g) Dyera corolla tube, 'less than 1.5 cm long' (p. 51),
+    against 1.1--3 mm in D. costulata. (h) Leuconotis eugeniifolia fruits,
+    'to 3.8 cm long, 2.3 cm wide (possibly immature)' (p. 76): how large are
+    ripe fruits? Scoring used meanwhile: (a) is read as 13--34 x 10--15 x
+    7--9 mm and (b) as cm; (c) to (h) are not scored.
   question2: |
-    Carissa spinarum is treated in full (p. 37) but not yet collected in
-    Peninsular Malaysia; it occurs in the far south of Thailand. Its
-    description rests on specimens from elsewhere, so it is scored with a
-    blank population region, as in Middleton_2011 question 2. Allamanda
-    cathartica (p. 15) and Catharanthus roseus (p. 38), cultivated and not
-    native, are treated the same way. Confirm.
+    Species treated in full but not wild in the region. Carissa spinarum (p.
+    37) is not yet collected in Peninsular Malaysia; it occurs in the far
+    south of Thailand. Allamanda cathartica (p. 15) and Catharanthus roseus
+    (p. 38) are cultivated there and not native. For botanists: has Carissa
+    spinarum since been found wild in Peninsular Malaysia, and do the
+    descriptions of all three fit the plants that grow there? Scoring used
+    meanwhile: all three are scored, with a blank population region. The
+    maintainer keeps them scored this way (2026-12-31).
   question3: |
-    What a fruit is, and the order of its three sizes. The two carpels often
-    ripen into separate parts, and the text measures one of them. The rows
-    name it in entity_measured: follicle (Alstonia, Catharanthus, Dyera,
-    Tabernaemontana), connate follicles (Alstonia rostrata), mericarp
-    (Hunteria, Ochrosia, Rauvolfia verticillata), fruit article (one of the
-    1--2 one-seeded joints of an Alyxia fruit). The fruits of Kopsia and
-    Hunteria and most seeds have three sizes ('13.5--17 x 4.5--6 x 6--9 mm',
-    Kopsia pauciflora), read as length x width x height as in Middleton_2004
-    question 3. Confirm, or give the order and the names to use.
+    Which part of a fruit is measured, and the order of three sizes. The two
+    carpels of a flower often ripen into separate parts, and the text seems
+    to measure one of them. For botanists: (a) Is the measured part one
+    follicle of a pair in Alstonia, Catharanthus, Dyera and Tabernaemontana,
+    the two joined follicles in Alstonia rostrata, one of the two halves
+    (mericarps) in Hunteria, Ochrosia and Rauvolfia verticillata, and one of
+    the 1--2 one-seeded joints (articles) in Alyxia? (b) When a fruit or a
+    seed has three sizes, such as '13.5--17 x 4.5--6 x 6--9 mm' (fruits of
+    Kopsia pauciflora), are they length x width x height (thickness), or
+    another order? Scoring used meanwhile: yes to (a), with the part named in
+    entity_measured, and length x width x height for (b), as in
+    Middleton_2004 question 3.
   question4: |
-    Sizes with no dimension. 'Peduncle 0.3--6 cm' and 'pedicels 2.2--4 mm'
-    (Chilocarpus obtusifolius, p. 48) and 'axis ... to 2 cm' (Willughbeia
-    oblonga, p. 111) are read as lengths, as in the other species and in
-    Middleton_2011 question 5. Confirm.
+    Sizes with no word for the dimension. For botanists: is each of these a
+    length? 'Peduncle 0.3--6 cm' and 'pedicels 2.2--4 mm' (Chilocarpus
+    obtusifolius, p. 48), and the inflorescence axis 'to 2 cm' (Willughbeia
+    oblonga, p. 111). Scoring used meanwhile: lengths, as in the other
+    species and in Middleton_2011 question 5.
   question5: |
     Flowers that open at dusk. The flowers of Dyera costulata 'are nocturnal,
-    opening between 5--7 p.m. and falling early next morning' (p. 52). They
-    are scored flower_opening_time = night, the level nearest to 'nocturnal';
-    the list also has evening. Confirm, or choose evening.
+    opening between 5--7 p.m. and falling early next morning' (p. 52). Should
+    flower_opening_time be evening or night? Answered (maintainer,
+    2026-12-31): evening, following AusTraits, where the trait is the time at
+    which flowers open; Bojo_1995 scores 'expand at sunset' the same way.
   question6: |
     The 'berry-like capsule' of Chilocarpus (p. 43), fleshy when young and
-    splitting in two when mature, is scored fruit_type = capsule and
-    fruit_dehiscence = dehiscent, for the genus and its six species. Its
-    fleshiness is not scored. Confirm.
+    splitting in two when mature. For botanists: is this fruit best called a
+    capsule, a berry or something else, and is the ripe fruit still fleshy?
+    Scoring used meanwhile: a capsule that opens (fruit_type = capsule,
+    fruit_dehiscence = dehiscent), for the genus and its six species;
+    fleshiness is not scored.
