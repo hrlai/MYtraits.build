@@ -386,6 +386,58 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `leaf_arrangement = rosette` wherever either is described (user,
   2026-10-30).
 
+## Flower heads (Compositae)
+
+All provisional (Beentje_2021 questions 1--4, 6 and 8), settled on 71 species.
+A flower head (capitulum) looks like one flower but is a cluster of small
+flowers (florets) inside a ring of bracts.
+
+- **The head is the inflorescence, the floret is the flower** (question 1).
+  Every species gets `inflorescence_type = head`. "Heads solitary, terminal"
+  is `head terminal`, not `solitary`. How several heads are grouped ("in
+  terminal corymbs") is a second row, with its position and
+  `entity_measured = head cluster`.
+- **Size of the head** -> `inflorescence_diameter` or `inflorescence_length`
+  with `flower head`; size of the whole cluster -> the same traits with
+  `head cluster` or `glomerule`. The stalk of a head ->
+  `inflorescence_peduncle_length`, as measured in flower.
+- **Bracts** (question 2). Phyllaries -> `flower_bract_length` and
+  `flower_bract_width` with `phyllaries`, `outer phyllaries` or
+  `inner phyllaries`; bracts of the cluster -> the same traits with
+  `inflorescence bracts`; scales between the florets (paleae) ->
+  `flower_bracteole_length` with `paleae`. Length or height of the involucre
+  (the ring of phyllaries) -> `flower_involucre_height`; its diameter has no
+  trait.
+- **Florets.** Name the kind in `entity_measured` (`ray florets`,
+  `disc florets`, `outer florets`, `inner florets`; blank when all are alike).
+  Number per head -> `flowers_per_inflorescence`; the number of heads has no
+  trait. Whole floret or corolla -> `flower_length`; tube ->
+  `flower_tube_length`, unmapped below 1 mm, the smallest value the trait
+  allows (question 6); lobes -> `flower_corolla_lobe_length`.
+- **Rays and ligules** (question 3). The strap-shaped limb is made of joined
+  corolla lobes: length -> `flower_corolla_lobe_length`, width ->
+  `flower_petal_width`, with `ray floret limb` or `limb`. Its teeth are not
+  `flower_perianth_merism`; count the lobes of radially symmetrical florets
+  only.
+- **Shape.** "Ligulate" -> `ligulate`, "tubular" -> `tubulate`, "narrowly
+  infundibuliform" -> `funnelform`. "Filiform" outer florets have no level.
+- **Sex** (question 8). Per kind of floret -> `flower_structural_sex_type`;
+  neuter or sterile florets are unmapped. Score `sex_type` only when the sexes
+  of all florets are stated: outer female and inner bisexual ->
+  `gynomonoecious`; all bisexual -> `hermaphrodite`; female rays and
+  functionally male disc florets -> `monoecious`.
+- **Pappus** (question 4). A pappus that stays on the achene ->
+  `dispersal_appendage = pappus`. "Caducous" or "deciduous" pappus and "pappus
+  absent" are unmapped. Its size and colour have no trait.
+- **Achene** -> `fruit_type = achene` and the `fruit_*` traits; name
+  `ray achenes` and `disc achenes` when they are measured apart.
+- **No trait:** receptacle, style arms, anther tails and appendages, callus,
+  number and series of phyllaries.
+- An unlabelled size after a pappus, style or lobe clause belongs to that
+  organ, and "outer" or "inner" can mean florets, phyllaries or pappus: carry
+  the organ, not the word (*Vernonia cinerea* p. 131, *Synedrella nodiflora*
+  p. 121).
+
 ## Habit and life form
 
 - **Growth form wording** (user, 2026-10-30). A commonness word qualifies a
