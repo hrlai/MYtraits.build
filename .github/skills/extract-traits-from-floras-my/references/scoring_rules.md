@@ -303,9 +303,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `stipule_present` (alternatives such as "present or absent" not scored); sepal
   whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014; "sepals narrowly
-  triangular, 10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width` (or
-  `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
+  `inner sepals`, as the petal whorls of Turner_2014; "sepals
+  long-triangular, 10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width`
+  (or `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
   DeWilde_2012). Provisional (Ashton_2011
   question 7): twig cross-section ("round in cross-section", "4-angled",
   "narrowly 4-winged") -> `stem_shape` (terete, angular, winged, flattened) with
