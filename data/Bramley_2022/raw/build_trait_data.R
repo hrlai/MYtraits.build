@@ -1779,13 +1779,20 @@ members <- taxa |>
     rank
   )
 inherited <- flora_inherit_infraspecific(own, members) |> select(-rank)
-copied <- flora_copy_down(
+down <- flora_copy_down(
   higher_rows = filter(own, rank %in% c("family", "genus")),
   own_rows = bind_rows(own, left_join(inherited, taxa, by = "block")),
   members = members
 )
+rejected <- attr(down, "rejected")
+copied <- down |>
+  # "simple or palmately compound": the genus does not say which species
+  filter(
+    !(str_starts(block, "Teijsmanniodendron") &
+      trait == "leaf_lamina_division")
+  )
 message("Not copied down:")
-print(attr(copied, "rejected"), n = 80)
+print(rejected, n = 80)
 
 # Not native: no Peninsular Malaysian population_region
 no_region <- c(
@@ -1804,6 +1811,27 @@ no_region <- c(
   "Vitex negundo" = "Introduced and cultivated (p. 203)."
 )
 stopifnot(names(no_region) %in% taxa$block)
+
+# Only dried fruits are described or measured
+dried_fruits <- c(
+  "Callicarpa angustifolia",
+  "Callicarpa arborea",
+  "Callicarpa candicans",
+  "Callicarpa furfuracea",
+  "Callicarpa longifolia",
+  "Callicarpa maingayi",
+  "Callicarpa pentandra",
+  "Gmelina philippensis",
+  "Vitex bicolor",
+  "Vitex glabrata",
+  "Vitex millsii",
+  "Vitex negundo",
+  "Vitex quinata",
+  "Vitex rotundifolia",
+  "Vitex siamica",
+  "Vitex trifolia"
+)
+stopifnot(dried_fruits %in% taxa$block)
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
@@ -1845,6 +1873,16 @@ out <- bind_rows(
   ) |>
   bind_rows(by_hand_later) |>
   mutate(
+    notes = if_else(
+      taxon_name %in%
+        dried_fruits &
+        (trait %in%
+          c("fruit_length", "fruit_width") |
+          (trait == "fruit_shape" & str_starts(taxon_name, "Vitex"))) &
+        is.na(rank_scored_from),
+      str_squish(paste(coalesce(notes, ""), "Of dried fruits (question 7).")),
+      notes
+    ),
     away = taxon_name %in% names(no_region) & !is.na(trait),
     population_region = if_else(away, NA_character_, population_region),
     notes = if_else(
@@ -1906,7 +1944,11 @@ not_treated <- paras |>
   mutate(flag = "Not scored.") |>
   bind_rows(tribble(
     ~taxon_name                     , ~taxon_rank , ~status                      , ~flag                                                         ,
-    "Teijsmanniodendron bogoriense" , "species"   , "not recorded in the region" , "In the key only; not recorded but likely to occur (p. 181)."
+    "Teijsmanniodendron bogoriense" , "species"   , "not recorded in the region" , "In the key only; not recorded but likely to occur (p. 181)." ,
+    "Anisomeles malabarica"         , "species"   , "excluded species"           , "Not scored (p. 14)."                                         ,
+    "Gomphostemma parviflorum"      , "species"   , "excluded species"           , "Not scored (p. 97)."                                         ,
+    "Leonotis nepetifolia"          , "species"   , "excluded species"           , "Not scored (p. 217)."                                        ,
+    "Leucas aspera"                 , "species"   , "excluded species"           , "Not scored (p. 112)."
   ))
 infra_of <- taxa |>
   filter(rank != "species") |>
