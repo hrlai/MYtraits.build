@@ -153,7 +153,7 @@ prep <- function(x) {
     # rarer states in brackets are alternatives; "bright red (or white)" is a
     # cultivar not seen in the region (Ipomoea quamoclit)
     str_replace_all(
-      " \\(((?:rarely|or) (?!white\\)|indehiscent)[^()]*)\\)",
+      " \\(((?:rarely [^()]*|or (?!white\\)|indehiscent)[^()]*))\\)",
       ", \\1"
     ) |>
     str_replace_all(", (or (?:less|fewer))\\b", " \\1") |>

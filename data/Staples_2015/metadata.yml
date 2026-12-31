@@ -100,9 +100,9 @@ dataset:
     fruits unknown (Argyreia corneri, Erycibe expansa, E. festiva, E.
     strigosa) no fruit or seed value is copied. Values stated for plants of
     other countries are not scored. Source repairs are in
-    raw/source_fixes.csv. Of 8,761 rows in raw/trait_data.csv, 5,014 are
-    mapped (3,686 from the taxa's own text and the hand-scored rows; 1,328
-    copied from family, genus or species) and 3,747 are unmapped: 2,955
+    raw/source_fixes.csv. Of 8,763 rows in raw/trait_data.csv, 5,018 are
+    mapped (3,690 from the taxa's own text and the hand-scored rows; 1,328
+    copied from family, genus or species) and 3,745 are unmapped: 2,953
     description clauses and 792 sentences of the later paragraphs. The most
     frequent unmapped characters are the hairs, size and texture of the
     midpetaline bands (the five hairy stripes outside the corolla), the
