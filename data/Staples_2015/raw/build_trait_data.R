@@ -652,7 +652,12 @@ growth_form <- function(lx, block, raw) {
   )
   row(
     "plant_growth_form",
-    map_chr(words, \(w) paste(unique(w), collapse = " ")),
+    str_replace(
+      map_chr(words, \(w) paste(unique(w), collapse = " ")),
+      "^herbs?$",
+      # the same word is climber_herbaceous + herb in genera that twine
+      if (block %in% twining_herbs) "herb, twining or trailing" else "herb"
+    ),
     d$level,
     cq = d$cq,
     raw = raw,
@@ -660,7 +665,7 @@ growth_form <- function(lx, block, raw) {
       str_detect(lx, "creeper") ~
         "Source says 'creeper', scored as climber (user, 2026-12-28).",
       block %in% twining_herbs ~
-        "The stems twine or trail (question 5)."
+        "The stems twine or trail (Staples_2015 question 5)."
     )
   )
 }
@@ -1401,7 +1406,6 @@ parse_description <- function(p) {
     add_hairs(cl, p$block)
   }
   # traits read by hand for this taxon, or not scored
-  before <- map_int(cl$rows, NROW) > 0
   cl$rows <- map(cl$rows, \(x) {
     if (NROW(x)) {
       x <- filter(x, trait %notin% by_hand$trait[by_hand$block == p$block])
@@ -1409,7 +1413,9 @@ parse_description <- function(p) {
     x
   })
   scored <- map_int(cl$rows, NROW) > 0
-  cl$used <- cl$used & !(before & !scored)
+  # a clause read together with another one stays unmapped unless kept there
+  kept <- unlist(map(cl$rows, \(x) if (NROW(x)) x$trait_value_raw))
+  cl$used <- cl$used & map_lgl(cl$text, \(t) any(str_detect(kept, fixed(t))))
   mapped <- cl |>
     filter(scored) |>
     select(sentence, piece, pdf_page, printed_page, rows, piece_text) |>
@@ -1466,10 +1472,10 @@ unmapped_rows <- function(cl, block, detail = NULL) {
           case_when(
             block %in% unnamed ~ "unnamed species (Staples_2015 question 2)",
             map2_lgl(organ, text, \(o, t) is_doubtful(block, o, t)) ~
-              if_else(
-                str_detect(text, "\\?"),
-                "hedged",
-                "size in doubt (Staples_2015 question 1)"
+              case_when(
+                str_detect(text, "\\?") ~ "hedged",
+                block == "Erycibe strigosa" ~ "length of the acumen",
+                TRUE ~ "size in doubt (Staples_2015 question 1)"
               ),
             organ == "comparison" ~ "compared with the other variety",
             str_detect(text, "\\bdr(y|ying|ied)\\b") ~
@@ -1778,7 +1784,7 @@ message(
 key_only <- tribble(
   ~taxon_name                                                              , ~taxon_rank  , ~flag ,
   "Argyreia nervosa"                                                       , "species"    ,
-  "Cultivated ornamental, in the key only (pp. 57, 67)."               ,
+  "Cultivated ornamental, in the key only (pp. 57, 67)."                   ,
   "Evolvulus glomeratus subsp. grandiflorus"                               , "subspecies" ,
   "Cultivated ornamental, in the key only (pp. 56, 132)."                  ,
   "Ipomoea alba"                                                           , "species"    ,
