@@ -411,7 +411,7 @@ row (step 6), and the undecided cases ("Open questions for the user").
   length of a climber ("Herbaceous twiner. Stems 2--5 m long", *Ipomoea
   hederifolia*), with a note. For a plant that trails on the ground ("Stems
   prostrate, rooting at nodes, 20--40 cm", *Evolvulus nummularius*) it is
-  `stem_length` (provisional, Staples_2015 question 3). Stem diameter
+  `stem_length` (user, 2026-12-31; Staples_2015 question 3). Stem diameter
   of climbing stems is not `stem_diameter` (measured at the plant base):
   keep it unmapped. Tendrils that support the stems are
   `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
