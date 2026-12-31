@@ -25,11 +25,12 @@ source:
   - key: Sarma_2007
     bibtype: Article
     year: 2007
-    author: Sarma et al.
-    title: '[title not printed in the citation]'
+    author: K. Sarma and R. Tandon and K. R. Shivanna and H. Y. Mohan Ram
+    title: Snail-pollination in Volvulopsis nummularium
     journal: Current Science
     volume: 93
-    pages: 836
+    number: 6
+    pages: 826--831
 contributors:
   data_collectors:
     - last_name: Staples
@@ -1291,9 +1292,6 @@ substitutions:
     find: 'white purplish'
     replace: 'white_cream blue_purple'
   - trait_name: flower_colour
-    find: 'white red'
-    replace: 'white_cream red_brown'
-  - trait_name: flower_colour
     find: 'white reddish'
     replace: 'white_cream red_brown'
   - trait_name: flower_colour
@@ -2264,65 +2262,90 @@ taxonomic_updates:
 exclude_observations: .na
 questions:
   question1: |
-    Sizes and counts whose printed number or unit looks wrong; none is
-    scored. Seeds of Erycibe leucoxyloides '5--7 x 2--3 cm' (p. 114), in a
-    berry 0.7--0.9 cm long (mm?). Petioles of E. sapotacea '8--12(--16) mm
-    thick' (p. 123); 1--3 mm in the other species. Inflorescences of E.
-    stapfiana 'to 6.5 mm long' (p. 125; cm?). Flowers of E. magnifica
-    '(2--4)--13-flowered' (p. 114). Middle leaf lobe of Ipomoea cairica '3--55
-    x 1.5--2.5 cm' (p. 143; 3--5.5?). Give the right values if known.
+    Sizes and counts that look misprinted. For botanists: what are the true
+    values of these five? (a) Seeds of Erycibe leucoxyloides, printed '5--7 x
+    2--3 cm' (p. 114), although the berry is only 0.7--0.9 cm long; are they
+    millimetres? (b) Petioles of E. sapotacea, printed '8--12(--16) mm thick'
+    (p. 123), against 1--3 mm in the other species. (c) Inflorescences of E.
+    stapfiana, printed 'to 6.5 mm long' (p. 125); are they centimetres? (d)
+    Inflorescences of E. magnifica, printed '(2--4)--13-flowered' (p. 114);
+    how many flowers are usual, and how many are exceptional? (e) The middle
+    leaf lobe of Ipomoea cairica, printed '3--55 x 1.5--2.5 cm' (p. 143); is
+    it 3--5.5 cm long? Until then none of these values is scored.
   question2: |
-    Three species are described without a published name: Argyreia sp. A (p.
-    92), Erycibe sp. A (p. 130) and Erycibe sp. B (p. 131). Their descriptions
-    are kept as unmapped rows and not scored. Have they been named since 2015?
-    If so, give the names and they can be scored.
+    Species without a name. The flora describes three species that had no
+    published name in 2015: Argyreia sp. A (p. 92), Erycibe sp. A (p. 130) and
+    Erycibe sp. B (p. 131). For botanists: has any of them been named since,
+    or been placed in a known species? If so, what is the name? Until then
+    their descriptions are kept, but no value is scored from them.
   question3: |
     'Stems 3--5 m long'. For plants that climb this length is scored as
     plant_height_climbing_plant, with a note, as in earlier datasets. For four
     species that trail on the ground (Evolvulus nummularius, Ipomoea imperati,
-    I. pes-caprae, Merremia hirta) it is scored as stem_length. Confirm.
+    I. pes-caprae, Merremia hirta) it is scored as stem_length. Is this split
+    right? Answered (maintainer, 2026-12-31): yes, keep the split, climbing
+    height for climbers and stem length for plants that trail.
   question4: |
-    Sizes with no dimension. 'Petiole 2--5 cm', 'corolla 5--6 cm', 'outer
-    sepals 6 mm' and similar sizes are read as lengths, with a note on each
-    row. Confirm.
+    Sizes with no dimension. The flora often prints a size without saying what
+    was measured: 'petiole 2--5 cm', 'corolla 5--6 cm', 'outer sepals 6 mm'.
+    For botanists: is such a single size always the length in descriptions of
+    this family, for the petiole, the corolla and the sepals alike? Or can it
+    be the width, for example of an open corolla? Until then all are scored as
+    lengths, with a note on each value.
   question5: |
     Herbs whose stems twine or trail. Aniseia, Cuscuta, Hewittia, Xenostegia,
     Ipomoea indica and I. sagittifolia are called 'herbs', with stems 'twining
     or prostrate'. They are scored plant_growth_form = climber_herbaceous and
-    herb. Confirm, or choose climber_herbaceous alone.
+    herb. Is this right, or is climber_herbaceous enough? Answered
+    (maintainer, 2026-12-31): both levels.
   question6: |
-    'Ovary 2-locular' or '4-locular'. A false wall can split each of the two
-    carpels of this family, so locules are not read as carpels and stay
-    unmapped; only the family statement 'mostly 2-carpellate' is scored.
-    Confirm, or say which species have more than two carpels.
+    Chambers and carpels of the ovary. The flora calls the ovary '2-locular'
+    or '4-locular', and says only for the family that it is 'mostly
+    2-carpellate'. A false wall can divide each carpel of this family, so four
+    chambers need not mean four carpels. For botanists: do all species of
+    Convolvulaceae in Peninsular Malaysia have two carpels, whatever the
+    number of chambers? If not, which species or genera have more? Until then
+    the number of chambers is not scored, and only the family statement is
+    scored, as two carpels.
   question7: |
-    Which species are native. The 14 taxa the flora calls naturalised or
-    introduced are scored with a blank population region. For Ipomoea aquatica
-    (p. 143) no status is given, and for I. cairica (p. 144) the flora asks
-    whether it is native or naturalised; both are treated as native, with
-    population region Peninsular Malaysia. Is either introduced?
+    Which species are native. The 14 taxa that the flora calls naturalised or
+    introduced are marked as not native. The flora gives no status for Ipomoea
+    aquatica (p. 143), and asks for I. cairica (p. 144) whether it is native
+    or naturalised. For botanists: is Ipomoea aquatica native to Peninsular
+    Malaysia? Is I. cairica? Until then both are treated as native.
   question8: |
     Creepers that run along the ground. Ipomoea aquatica (p. 142), I.
     imperati (p. 149), I. littoralis (p. 152), I. pes-caprae (p. 156) and
     Merremia hirta (p. 176) are called 'creepers', with stems prostrate or
     rooting and climbing absent or occasional ('sometimes twining', 'tips
-    twining'). The maintainer ruled on 2026-12-31 that they are herbs; each
-    row has a note. Merremia gemella, M. hederacea, M. umbellata and M.
-    vitifolia are 'twiners or creepers' and stay climbers. For botanists: do
-    the first five climb often enough in Malaysia to count as climbers? Do any
-    of the other four mostly run along the ground?
+    twining'). Merremia gemella, M. hederacea, M. umbellata and M. vitifolia
+    are called 'twiners or creepers'. For botanists: do any of the first five
+    climb often enough in Malaysia to count as climbers? Do any of the other
+    four mostly run along the ground? Until then the first five are scored as
+    herbs (maintainer, 2026-12-31), with a note on each, and the other four as
+    climbers.
   question9: |
     Cuscuta. The 'sucker-like haustoria' (p. 95) grow from the stem, not the
     root, but root_structure = haustorium is the only level for them and is
     defined for stems too. 'Leaves reduced to minute scales or absent' is
-    scored leaf_type = scale and leafless. Confirm both.
+    scored leaf_type = scale and leafless. Are both right? Answered
+    (maintainer, 2026-12-31): yes, haustorium under root_structure, and both
+    scale and leafless.
   question10: |
-    Neuropeltis maingayi var. maingayi 'Corolla red or white with a reddish
-    tinge' (p. 183). The authors doubt the red corollas, which may only have
-    red hairs outside, so only white is scored. Confirm.
+    Red corollas of Neuropeltis maingayi. The species is described with a
+    corolla 'pure white or white with reddish tinge, or red' (p. 182) and var.
+    maingayi with 'Corolla red or white with a reddish tinge' (p. 183). The
+    authors write that the report of red corollas 'seems dubious' (p. 183): in
+    other species it was the reddish hairs outside the lobes. Is white alone
+    right, for the variety and for the species? Answered (maintainer,
+    2026-12-31): white only, for both. The genus row keeps 'white or reddish'
+    (p. 181).
   question11: |
     Evolvulus nummularius 'effectively pollinated by snails' (p. 136, citing
     Sarma et al., Curr. Sci. 93 (2007) 836). The trait has no level for
-    snails; animal is used. The title of the cited paper is not printed and
-    was not found in Crossref (searched 2026-12-31). Give the full reference
-    if known.
+    snails. Is animal right? Answered (maintainer, 2026-12-31): yes, keep
+    animal, and ask AusTraits for a level (issue #363). The paper is Sarma,
+    Tandon, Shivanna and Mohan Ram, 'Snail-pollination in Volvulopsis
+    nummularium', Current Science 93(6): 826--831. The flora prints page 836,
+    which is outside these pages. The abstract says that honey bees pollinate
+    the flowers too; the flora does not say so, so bees are not scored.
