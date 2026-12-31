@@ -104,8 +104,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   commonness alternative: rewrite it as ", rarely dry" first. After the first
   run, read all unmapped asides: "pale yellow (rarely white)" (*Operculina
   riedeliana*, Staples_2015 p. 187) had lost its white. Check the notes too:
-  "bright red (or white)" (*Ipomoea quamoclit*, p. 160) is red only, because
-  the white cultivar "has not been seen in Peninsular Malaysia". Count "(" and
+  in "bright red (or white)" (*Ipomoea quamoclit*, p. 160) the white cultivar
+  "has not been seen in Peninsular Malaysia", so white follows the standing rule
+  "Regions" (Staples_2015, scored before that rule, has red only). Count "(" and
   ")" in every Description paragraph first: a missing ")" makes the rest of the
   paragraph one aside, and nothing after it is split or scored. Repair it in
   `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
@@ -136,6 +137,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   the range on `extreme_range` rows, as `tri()`: rewrite it to "(18--)c.
   40(--45) x (6--)c. 11(--16) cm" before parsing (provisional, Ashton_2011
   question 1).
+  Check which noun a flower count belongs to: "male inflorescences with 1(--3)
+  short raceme(s) with the flowers crowded" (*Scopellaria*, DeWilde_2012 p. 116)
+  counts racemes, so it is not `flowers_per_inflorescence`.
 - **Dimension pairs `L x W`.** First dimension is length (state the assumption
   in a metadata question). Score the length trait; if no width trait exists,
   write the width as an unmapped row ("candidate flower_sepal_width").
@@ -304,7 +308,10 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `stipule_present` (alternatives such as "present or absent" not scored); sepal
   whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014. Provisional (Ashton_2011
+  `inner sepals`, as the petal whorls of Turner_2014; "sepals
+  long-triangular, 10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width`
+  (or `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
+  DeWilde_2012). Provisional (Ashton_2011
   question 7): twig cross-section ("round in cross-section", "4-angled",
   "narrowly 4-winged") -> `stem_shape` (terete, angular, winged, flattened) with
   `entity_measured = twigs`; the dictionary rows block "hardly winged";
@@ -624,22 +631,22 @@ of small flowers (florets) inside a ring of bracts.
   pass. Use `raw/manual_rows.csv` when manual rows help; it has the same columns
   as `trait_data.csv`. Each row needs the source clause and page; set
   `population_region` when stated and `source_id` when citing another work.
-  Exclude observations outside the treatment's scope and values borrowed from
-  another FPM or TFSS treatment. In Lim_2010, the Borneo measurements cited from
-  Yii_1995 (TFSS) are not scored; the source text remains in the transcription.
-  For TFSS observations stated only as Borneo, apply the unresolved-locality
-  rule (standing rule "Regions"). Any paragraph (species, genus or family
-  Reproductive biology, Ecology) that reports an observation on a named species,
-  or cites another work for it, is scored on that species' own rows, not copied
-  down, with the cited work as `source_id` and a blank `population_region`
-  unless a place is stated (user, 2026-11-02, after Cheek_2012 question 9 and
-  Prance_2012). A cited observation printed in both the FPM and the TFSS
-  treatment is scored in both datasets, each with the cited `source_id`. When
-  the cited work is the counterpart treatment itself, the passage is borrowed
-  (standing rule "Regional counterparts") even if it names other species:
-  DeKok_2023's Reproductive biology cites "Ng, 2002: 32" and restates Ng's D.
-  ismailii and D. kaki as D. insidiosa and D. discolor; it stays unmapped
-  (provisional, DeKok_2023 question 7).
+  Values for plants outside the region follow the standing rule "Regions".
+  Exclude values borrowed from another FPM or TFSS treatment. In Lim_2010, the
+  Borneo measurements cited from Yii_1995 (TFSS) are not scored; the source text
+  remains in the transcription. For TFSS observations stated only as Borneo,
+  apply the unresolved-locality rule (standing rule "Regions"). Any paragraph
+  (species, genus or family Reproductive biology, Ecology) that reports an
+  observation on a named species, or cites another work for it, is scored on
+  that species' own rows, not copied down, with the cited work as `source_id`
+  and a blank `population_region` unless a place is stated (user, 2026-11-02,
+  after Cheek_2012 question 9 and Prance_2012). A cited observation printed in
+  both the FPM and the TFSS treatment is scored in both datasets, each with the
+  cited `source_id`. When the cited work is the counterpart treatment itself,
+  the passage is borrowed (standing rule "Regional counterparts") even if it
+  names other species: DeKok_2023's Reproductive biology cites "Ng, 2002: 32"
+  and restates Ng's D. ismailii and D. kaki as D. insidiosa and D. discolor; it
+  stays unmapped (provisional, DeKok_2023 question 7).
 - **Collection months** (provisional, DeKok_2023 question 2). Recent FPM
   species Ecology ends "Collected in flower from March to July and fruit
   from July to April" (also "in May", "between December and August"). Score
@@ -683,7 +690,8 @@ of small flowers (florets) inside a ring of bracts.
   region, and say "cultivated" in `notes` and the
   trait's `methods` (Kiew_2015 Trigona bees on cultivated *Nymphaea
   nouchali*). Keep cultivation outside the region, in aquaria or at an
-  unstated place unmapped (for example "In cultivation, it flowers in July").
+  unstated place unmapped (for example "In cultivation, it flowers in July"):
+  an exception to the standing rule "Regions" until question 19 is answered.
   Do not score uses or the origin of cultivated populations.
 
 ## Taxa not scored
