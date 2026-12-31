@@ -565,6 +565,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   across the year end wrapping round, with a note that they are months of
   collections (Kiew_2015 did the same). "Fruiting all year round" is every
   month (standing rule "Tropical, aseasonal").
+- **Opening time of flowers** (user, 2026-12-31). `flower_opening_time` is the
+  time at which the flowers open, as in AusTraits, not how long they stay
+  open: "nocturnal, opening between 5--7 p.m." (*Dyera costulata*,
+  Middleton_2011_2 p. 52) and "expand at sunset" (Bojo_1995) are `evening`.
+  Score `night` when only "nocturnal" is stated.
 - **Season or seed dispersers of a whole genus** (user, 2026-12-27). A
   flowering or fruiting season or a disperser stated without a qualifier for
   the genus ("Seeds are dispersed by frugivorous birds", Sterculia,

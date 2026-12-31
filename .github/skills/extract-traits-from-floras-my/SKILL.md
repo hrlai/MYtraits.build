@@ -154,7 +154,12 @@ and silently returns about 190 of the 684 traits.
   Plants", "Not accepted as native" or similar section are scored like
   native species and are copy-down members. Each mapped row gets a note
   naming the section. A not-native taxon has no local record, so its rows
-  get a blank `population_region`. For these taxa only, values stated for
+  get a blank `population_region`. The same holds for a taxon treated among the
+  native ones but only cultivated in the region (*Allamanda cathartica*) or
+  not yet recorded there (*Carissa spinarum*): blank `population_region`, a
+  note, and a question for botanists in `metadata.yml` (user, 2026-12-31,
+  Middleton_2011_2 question 2; expect more taxa like this). For these taxa
+  only, values stated for
   plants elsewhere ("elsewhere in wild state 150--220 x 7--9 cm", male
   flowers "not seen in Peninsular Malaysia") are scored with a blank
   `population_region` and a note. Sizes of harvested or pruned plants are
