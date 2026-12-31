@@ -1,0 +1,97 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Aniseia martinicensis,species,naturalised,56,"Naturalised, not native (p. 64)."
+Argyreia adpressa,species,accepted,64,
+Argyreia capitiformis,species,accepted,59,
+Argyreia corneri,species,accepted,47,Fruits unknown in the region.
+Argyreia kunstleri,species,accepted,57,
+Argyreia lamii,species,accepted,51,
+Argyreia linggaensis,species,accepted,49,
+Argyreia maingayi,species,accepted,47,
+Argyreia mollis,species,accepted,59,
+Argyreia ooststroomii,species,accepted,52,
+Argyreia penangiana,species,accepted,45,
+Argyreia reticulata,species,accepted,58,
+Argyreia reticulata var. microcalyx,variety,accepted,59,
+Argyreia reticulata var. reticulata,variety,accepted,60,
+Argyreia ridleyi,species,accepted,53,
+Argyreia roseopurpurea,species,accepted,60,
+Argyreia rubicunda,species,accepted,54,
+Argyreia scortechinii,species,accepted,50,
+Argyreia sp. A,species,"unnamed, not scored",0,No published name; description kept as unmapped rows (question 2).
+Argyreia sphaerocephala,species,accepted,62,
+Bonamia semidigyna,species,accepted,49,
+Cuscuta australis,species,accepted,25,
+Cuscuta campestris,species,naturalised,20,"Naturalised, not native (p. 99)."
+Erycibe aenea,species,accepted,78,
+Erycibe albida,species,accepted,86,
+Erycibe citriniflora,species,accepted,77,
+Erycibe expansa,species,accepted,64,Fruits unknown in the region.
+Erycibe festiva,species,accepted,60,Fruits unknown in the region.
+Erycibe griffithii,species,accepted,78,
+Erycibe leucoxyloides,species,accepted,65,
+Erycibe magnifica,species,accepted,55,
+Erycibe maingayi,species,accepted,80,
+Erycibe malaccensis,species,accepted,87,
+Erycibe praecipua,species,accepted,68,
+Erycibe praecipua subsp. praecipua,subspecies,accepted,70,The only subspecies in the region.
+Erycibe rheedii,species,accepted,78,
+Erycibe sapotacea,species,accepted,51,Flowers known only from buds.
+Erycibe sp. A,species,"unnamed, not scored",0,No published name; description kept as unmapped rows (question 2).
+Erycibe sp. B,species,"unnamed, not scored",0,No published name; description kept as unmapped rows (question 2).
+Erycibe stapfiana,species,accepted,80,
+Erycibe strigosa,species,accepted,36,Flowers known only from buds.
+Erycibe tomentosa,species,accepted,78,
+Erycibe tomentosa var. hirsuta,variety,accepted,74,
+Erycibe tomentosa var. tomentosa,variety,accepted,75,
+Evolvulus alsinoides,species,naturalised,43,"Naturalised, not native (p. 134)."
+Evolvulus nummularius,species,naturalised,57,"Naturalised, not native (p. 135)."
+Hewittia malabarica,species,accepted,59,
+Ipomoea aquatica,species,accepted,53,
+Ipomoea cairica,species,accepted,47,
+Ipomoea campanulata,species,accepted,47,
+Ipomoea carnea,species,naturalised,47,"Naturalised, not native (p. 147)."
+Ipomoea carnea subsp. fistulosa,subspecies,naturalised,48,"Naturalised, not native (p. 147)."
+Ipomoea eriocarpa,species,accepted,46,
+Ipomoea hederifolia,species,naturalised,58,"Naturalised, not native (p. 149)."
+Ipomoea imperati,species,accepted,53,
+Ipomoea indica,species,naturalised,58,"Naturalised, not native (p. 151)."
+Ipomoea littoralis,species,accepted,54,
+Ipomoea mauritiana,species,naturalised,50,"Naturalised, not native (p. 154)."
+Ipomoea nil,species,naturalised,59,"Naturalised, not native (p. 154)."
+Ipomoea obscura,species,accepted,54,
+Ipomoea pes-caprae,species,accepted,59,
+Ipomoea pes-tigridis,species,accepted,48,
+Ipomoea pileata,species,accepted,49,
+Ipomoea quamoclit,species,naturalised,55,"Naturalised, not native (p. 161)."
+Ipomoea sagittifolia,species,accepted,50,
+Ipomoea sumatrana,species,accepted,54,
+Ipomoea triloba,species,naturalised,52,"Naturalised, not native (p. 164)."
+Ipomoea violacea,species,accepted,53,
+Jacquemontia paniculata,species,accepted,49,
+Lepistemon binectariferum,species,accepted,47,
+Merremia borneensis,species,accepted,48,
+Merremia dissecta,species,naturalised,38,"Naturalised, not native (p. 170)."
+Merremia gemella,species,accepted,48,
+Merremia hederacea,species,accepted,50,
+Merremia hirta,species,accepted,55,
+Merremia peltata,species,accepted,45,
+Merremia umbellata,species,accepted,62,
+Merremia vitifolia,species,accepted,54,
+Neuropeltis maingayi,species,accepted,49,
+Neuropeltis maingayi var. maingayi,variety,accepted,51,
+Neuropeltis maingayi var. tomentosa,variety,accepted,51,
+Neuropeltis racemosa,species,accepted,47,
+Operculina riedeliana,species,accepted,54,
+Operculina turpethum,species,naturalised,53,"Naturalised, not native (p. 188)."
+Stictocardia tiliifolia,species,accepted,54,
+Tridynamia megalantha,species,accepted,52,
+Xenostegia tridentata,species,accepted,51,
+Argyreia nervosa,species,key annotation,1,"Cultivated ornamental, in the key only (pp. 57, 67)."
+Evolvulus glomeratus subsp. grandiflorus,subspecies,key annotation,1,"Cultivated ornamental, in the key only (pp. 56, 132)."
+Ipomoea alba,species,key annotation,0,"Cultivated ornamental, in the key only (pp. 56, 139). No habit stated."
+Ipomoea batatas,species,key annotation,0,"Sweet potato, a crop, in the key only (pp. 56, 140). No habit stated."
+Jacquemontia pentanthos,species,key annotation,0,"Cultivated ornamental, in the key only (pp. 56, 166). No habit stated."
+Porana volubilis,species,key annotation,1,"Cultivated ornamental, in the keys only (p. 57)."
+Stictocardia beraviensis,species,key annotation,1,"Cultivated ornamental, named in the genus Uses (p. 191)."
+Calystegia hederacea,species,not recorded in the region,0,Not documented in Peninsular Malaysia; collected once as a casual weed (p. 58).
+Dichondra micrantha,species,not recorded in the region,0,Not documented in Peninsular Malaysia (p. 58).
