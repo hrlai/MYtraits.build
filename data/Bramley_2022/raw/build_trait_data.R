@@ -1878,7 +1878,7 @@ out <- bind_rows(
         dried_fruits &
         (trait %in%
           c("fruit_length", "fruit_width") |
-          (trait == "fruit_shape" & str_starts(taxon_name, "Vitex"))) &
+          (trait %in% "fruit_shape" & str_starts(taxon_name, "Vitex"))) &
         is.na(rank_scored_from),
       str_squish(paste(coalesce(notes, ""), "Of dried fruits (question 7).")),
       notes

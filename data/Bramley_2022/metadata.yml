@@ -131,9 +131,9 @@ dataset:
     calyx, the calyx in fruit, the number of side veins, how far the
     stamens stick out and dried colours have no trait or are not scored.
     Source repairs are in raw/source_fixes.csv. Of 12,197 rows in
-    raw/trait_data.csv, 6,357 are mapped (5,274 from the taxa's own text
+    raw/trait_data.csv, 6,358 are mapped (5,275 from the taxa's own text
     and the hand-scored rows; 1,083 copied from family, genus or
-    species) and 5,840 are unmapped: 4,798 description clauses and 1,042
+    species) and 5,839 are unmapped: 4,797 description clauses and 1,042
     sentences of the later paragraphs (summary in
     raw/unmapped_terms.csv). Type and figure specimens are in
     raw/Bramley_2022_vouchers.csv.
