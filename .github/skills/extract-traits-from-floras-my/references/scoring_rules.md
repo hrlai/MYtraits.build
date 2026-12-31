@@ -390,6 +390,70 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `leaf_arrangement = rosette` wherever either is described (user,
   2026-10-30).
 
+## Flower heads (Compositae)
+
+These rules follow the AusTraits dataset `ABRS_Asteraceae_2026`
+(`traitecoevo/austraits.build`; maintainer, 2026-12-31, Beentje_2021 questions
+1--4 and 8). A flower head (capitulum) looks like one flower but is a cluster
+of small flowers (florets) inside a ring of bracts.
+
+- **The head is the inflorescence, the floret is the flower.** Every species
+  gets `inflorescence_type = head`. "Heads solitary, terminal" is
+  `head terminal`, not `solitary`. How several heads are grouped ("in terminal
+  corymbs") is a second row, with its position and
+  `entity_measured = head cluster`.
+- **Size of the head** -> `inflorescence_diameter` or `inflorescence_length`
+  with `flower head`; size of the whole cluster -> the same traits with
+  `head cluster` or `glomerule`. The stalk of a head ->
+  `inflorescence_peduncle_length`, as measured in flower.
+- **Bracts.** `flower_bract_length` and `flower_bract_width`, with
+  `entity_measured` `phyllaries`, `outer phyllaries` or `inner phyllaries` for
+  the bracts of the ring, `paleae` for the scales between the florets, and
+  `inflorescence bracts` for the bracts of the cluster. Length or height of the
+  involucre (the ring of phyllaries) -> `flower_involucre_height`; its diameter
+  has no trait.
+- **Florets.** Name the kind in `entity_measured` (`ray florets`,
+  `disc florets`, `outer florets`, `inner florets`; blank when all are alike).
+  Number per head -> `flowers_per_inflorescence`; the number of heads has no
+  trait. Whole floret or corolla -> `flower_length`; tube ->
+  `flower_tube_length`, unmapped below 1 mm, the smallest value the trait
+  allows (question 6); lobes of tubular florets ->
+  `flower_corolla_lobe_length`.
+- **Rays and ligules.** The length and width of the strap are unmapped, as
+  candidate traits `corolla_ligule_length` and `corolla_ligule_width`. They are
+  not a corolla lobe or a petal. Its teeth are not `flower_perianth_merism`;
+  count the lobes of radially symmetrical florets only.
+- **Shape.** "Ligulate" -> `ligulate`, "tubular" -> `tubulate`, "narrowly
+  infundibuliform" -> `funnelform`. "Filiform" outer florets have no level.
+- **Sex.** Per kind of floret -> `flower_structural_sex_type`; neuter or
+  sterile florets are unmapped. Score `sex_type` only when the flora states it
+  for the plant ("dioecious"); do not work it out from the florets.
+- **Length of the pappus** -> `flower_sepal_length` with
+  `entity_measured = pappus`: the pappus is the calyx of a floret. Two rows of
+  different length are `outer pappus` and `inner pappus`. When the size is that
+  of the scales, awns or a cup, say so in the note.
+- **Dispersal.** A pappus that stays on the achene ->
+  `dispersal_appendage = pappus`. A pappus that is absent, "caducous",
+  "deciduous" or only a rim -> `none`, unless the text gives another appendage
+  (*Parthenium hysterophorus* p. 95, winged achenes). "Absent or of 2 awns" has
+  both values. A pappus that is a crown, ring or cup is unmapped here. Its
+  colour has no trait.
+- **Achene** -> `fruit_type = achene` and the `fruit_*` traits; name
+  `ray achenes` and `disc achenes` when they are measured apart.
+- **No trait:** receptacle, style arms, anther tails and appendages, callus,
+  number and series of phyllaries.
+- **"Sp. agg."** (*Taraxacum* sp. agg. p. 123) is filed under its genus, with
+  the printed name and page in the note. When the genus has its own
+  description, keep the more exact value for each trait.
+- An unlabelled size after a pappus, style or lobe clause belongs to that
+  organ, and "outer" or "inner" can mean florets, phyllaries or pappus: carry
+  the organ, not the word (*Vernonia cinerea* p. 131, *Synedrella nodiflora*
+  p. 121).
+- Read every number of every species after the first run. In Beentje_2021 the
+  parser took teeth ("2- to 3-dentate" rays) and rows ("in 1--several rows") for
+  numbers of florets, a stalk "extending in fruit to 37 mm" for the head, and
+  "achenes with pappus to 6 mm" for the achene.
+
 ## Habit and life form
 
 - **Growth form wording** (user, 2026-10-30). A commonness word qualifies a
