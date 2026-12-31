@@ -5,7 +5,7 @@ florets,description,68,Compositae,Flowers (florets) small,3
 heads,description,56,Acmella,ovoid,11
 receptacle,description,53,Compositae,common receptacle naked or with scales (paleae) or bristles subtending the flowers,3
 pappus,description,49,Adenostemma,viscid,16
-pappus,size,41,Acmella ciliata,pappus usually absent or sometimes of 2 short bristles 0.2--1 mm long,12
+pappus,size,40,Acmella ciliata,pappus usually absent or sometimes of 2 short bristles 0.2--1 mm long,12
 involucre,description,38,Adenostemma,spreading and then reflexed with age,16
 phyllaries,count,38,Ageratina,phyllaries in 1--3 series,18
 achenes,description,34,Adenostemma,slightly curved,16
@@ -14,8 +14,8 @@ style,description,32,Compositae,style elongating within the anther tube and push
 stems,description,29,Elephantopus,branching in their distal part,60
 phyllaries,indumentum,25,Adenostemma viscosum,basally pubescent,16
 outer phyllaries,description,23,Blumea,the outermost shortest,29
-florets,count,22,Compositae,1--500 or more per head,3
 corolla lobes,description,21,Adenostemma,lobes short,16
+florets,count,21,Artemisia,"2--3-toothed or truncate, usually oblique at the mouth, sometimes filiform",26
 inner phyllaries,description,21,Pluchea,the inner linear,97
 phyllaries,colour,21,Gnaphalium,brownish,79
 leaf veins,venation,20,Acmella,3-veined from base,11
@@ -56,7 +56,6 @@ pappus,colour,6,Adenostemma,tipped with dark brown,16
 corolla lobes,glands,5,Blumea balsamifera,with sessile glands and sometimes with sparse multicellular hairs,33
 corolla tube,indumentum,5,Adenostemma,tube sparsely glandular-hairy,16
 corolla tube,size,5,Bidens pilosa,tube 0.5--0.8 mm long,29
-involucre,size,5,Crassocephalum crepidioides,3--5 mm in diameter,55
 leaf lobes,size,5,Artemisia indica,lobes 1--2 x 0.3--0.5 cm,28
 phyllaries,arrangement,5,Chromolaena,Phyllaries imbricate,46
 phyllaries,glands,5,Gnaphalium,distal part of lamina (at least in inner series) opaque or pellucid,79
@@ -70,6 +69,7 @@ florets,colour,4,Enydra fluctuans,elsewhere greenish yellow to lemon yellow,69
 inflorescence bracts,indumentum,4,Elephantopus scaber,pale green with white hairs,62
 inner phyllaries,colour,4,Ageratum conyzoides,often purple,21
 inner phyllaries,count,4,Bidens pilosa,inner phyllaries 5--8,29
+involucre,size,4,Crassocephalum crepidioides,3--5 mm in diameter,55
 phyllaries,texture,4,Pseudognaphalium,papery and glossy,103
 plant,indumentum,4,Compositae,hairs or a cup-shaped structure or completely absent,3
 rootstock,description,4,Elephantopus,roots many,60
@@ -83,21 +83,20 @@ bracteoles,description,3,Gynura malaccensis,bracteoles linear,84
 corolla,indumentum,3,Mikania,glabrous,91
 corolla lobes,count,3,Pluchea,with 3--5 minute lobes distally,97
 corolla tube,colour,3,Ageratum conyzoides,tube white,21
-florets,size,3,Blumea lanceolaria,too young in ours but elsewhere the outer 5--7 mm long,36
-heads,size,3,Gynura malaccensis,(to 20 cm),84
 lamina,venation,3,Crassocephalum crepidioides,sometimes with purplish margins or purplish-tinged beneath especially on main veins,53
 lower surface,description,3,Microglossa pyrifolia,lower surface paler,89
 pappus,fusion,3,Adenostemma,connate about the nectary,16
 phyllaries,fusion,3,Adenostemma,phyllaries basally connate,16
 achenes,colour,2,Adenostemma viscosum,becoming brown,16
 branches,size,2,Blumea riparia,to 6 m long,40
+florets,size,2,Blumea lanceolaria,too young in ours but elsewhere the outer 5--7 mm long,36
 head stalk,size,2,Dichrocephala integrifolia,on subglabrous stalks 2--5 mm long but seemingly to 5 cm,57
+heads,size,2,Gynura malaccensis,(to 20 cm),84
 inflorescence bracts,count,2,Elephantopus mollis,outer bracts of glomerules 2--5,62
 inner phyllaries,size,2,Erigeron oreophilus,inner narrowly ovate with attenuate apex and to 45 x 4 mm,52
 inner phyllaries,texture,2,Grangea,the inner with membranous margins,81
 involucre,colour,2,Bidens,involucre of usually green outer phyllaries and variously coloured inner phyllaries,28
 involucre,indumentum,2,Sonchus,often woolly at base,109
-lamina,size,2,Vernonia cinerea,1--12 cm long,131
 leaf lobes,count,2,Artemisia indica,main lobes in 3--4 pairs,28
 leaf lobes,indumentum,2,Dichrocephala integrifolia,sparsely arachnoid-pubescent,57
 leaf margin,size,2,Conyza bonariensis,(teeth to 3 mm),50
@@ -132,7 +131,6 @@ corolla,arrangement,1,Compositae,stamens with filaments inserted on the corolla 
 corolla,colour,1,Epaltes australis,Corolla ?reddish,70
 corolla,fusion,1,Compositae,of (3--)5 joined petals,3
 corolla lobes,colour,1,Eclipta prostrata,but especially distinctive when young when they are flat and mid- to dark green,58
-corolla lobes,size,1,Erechtites hieraciifolius var. cacaloides,8--12 mm long with lobes 0.5--0.7 mm long,72
 corolla tube,texture,1,Sphaeranthus africanus,tube ovoid to broadly cylindrical and corky,111
 flowering stems,size,1,Enydra fluctuans,flowering stems erect and to 20(--30) cm tall,69
 head stalk,indumentum,1,Crassocephalum crepidioides,stalk of the individual heads pubescent,53
@@ -141,6 +139,7 @@ indumentum,indumentum,1,Elephantopus,indumentum of stiff hairs,60
 inner phyllaries,venation,1,Ainsliaea latifolia var. latifolia,3--5-veined,24
 involucre,fusion,1,Erechtites,connate in flower,71
 lamina,colour,1,Eleutheranthera ruderalis,red-glandular,63
+lamina,size,1,Vernonia patula,(the uppermost as small as 1.5 x 0.5 cm),135
 leaf base,indumentum,1,Ainsliaea latifolia var. latifolia,the petiole base often densely hairy,24
 leaf base,size,1,Blumea lanceolaria,auricles 4--5 x 1 mm,36
 leaf lobes,glands,1,Parthenium hysterophorus,gland-dotted,95
@@ -164,9 +163,8 @@ paleae,texture,1,Bidens,paleae membranous,28
 petiole,indumentum,1,Microglossa pyrifolia,pubescent,89
 petiole,size,1,Galinsoga quadriradiata,elsewhere to 35 mm long,77
 phyllaries,persistence,1,Praxelis,deciduous,103
-phyllaries,size,1,Pseudognaphalium luteo-album,3--4 mm long,105
+phyllaries,size,1,Pseudognaphalium luteo-album,the translucent window divided around a green hairy centre and 1--2 mm long,105
 phyllaries,venation,1,Chromolaena odorata,phyllaries pale with green veins,48
-plant,count,1,Blumea napifolia,15--100+ cm tall,38
 plant,glands,1,Porophyllum,Plant often strong-scented from oil glands on leaves,101
 plant,persistence,1,Compositae,crowned by the persistent or caducous pappus of awns,3
 plant,texture,1,Vernonia,often with short-lived stems from woody rootstocks,128

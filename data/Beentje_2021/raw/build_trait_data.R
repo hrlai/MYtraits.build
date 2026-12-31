@@ -1595,7 +1595,8 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 }) |>
   filter(
     !map2_lgl(block, trait_value_raw, \(b, x) {
-      any(hand$taxon_name == b & str_detect(hand$trait_value_raw, fixed(x)))
+      x <- fixed(str_replace_all(x, "–", "--"))
+      any(hand$taxon_name == b & str_detect(hand$trait_value_raw, x))
     }) |
       !is.na(trait)
   ) |>
