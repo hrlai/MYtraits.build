@@ -936,7 +936,11 @@ substitutions:
   - trait_name: stem_hairs
     find: 'stellate_hairs'
     replace: 'hairy'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Hibiscus rosa-sinensis
+    replace: Hibiscus × rosa-sinensis
+    reason: 'Manual alignment: WCVP writes this name as a hybrid (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
