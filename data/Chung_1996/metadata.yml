@@ -626,7 +626,12 @@ substitutions:
   - trait_name: plant_growth_form
     find: 'shrubs trees'
     replace: 'shrub tree'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Erythroxylum iwahigense forma calcicola
+    replace: Erythroxylum iwahigense f. calcicola
+    reason: Exact match of taxon name to a synonymous canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: form
 exclude_observations: .na
 questions:
   question1: |
