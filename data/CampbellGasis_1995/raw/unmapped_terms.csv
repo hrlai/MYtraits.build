@@ -1,0 +1,57 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+leaf,description,3,Datiscaceae,"blade palmately veined, domatia/glands present",209
+stigma,shape,3,Datiscaceae,"styles 3--8 opposite calyx-lobes, thick, free, mostly adnate to the margin of the calyx, simple or bifid, stigma club-like or capitate",209
+filaments,size,2,Datiscaceae,filaments often long,209
+leaf,venation,2,Datiscaceae,"blade palmately veined, domatia/glands present",209
+petiole,shape,2,Octomeles,"stalk long, 5-angled",209
+section,text,2,Datiscaceae,"3 genera, with 4 species: Datisca (2 species, extra-Malesian), Octomeles (1 species, Indomalesian) and Tetrameles (1 species, Indomalesian). Only Octomeles is found in Sabah and Sarawak.",209
+seed,count,2,Datiscaceae,"Seeds very numerous, minute; endoperm none; embryo straight, cylindric",209
+seed,description,2,Datiscaceae,"Seeds very numerous, minute; endoperm none; embryo straight, cylindric",209
+seed,shape,2,Octomeles,"Seeds spindle-shaped, with narrower tail and thickened head",210
+stamens,arrangement,2,Datiscaceae,stamens 4--9 on the sepals,209
+style,description,2,Datiscaceae,"styles 3--8 opposite calyx-lobes, thick, free, mostly adnate to the margin of the calyx, simple or bifid, stigma club-like or capitate",209
+anthers,description,1,Datiscaceae,"anthers basifixed, 2-celled, longitudinally dehiscent",209
+anthers,shape,1,Octomeles,"stamens strongly incurved in bud, filaments thick, anthers large, kidney-shaped, curved",210
+bark,colour,1,Octomeles sumatrana,"Bark pale brownish cream or grey, thin, hooped (branch-scars), dot-like lenticels visible",210
+bark,description,1,Octomeles sumatrana,"Sapwood cream, exudate slight, clear",210
+bark,surface,1,Octomeles sumatrana,"Bark pale brownish cream or grey, thin, hooped (branch-scars), dot-like lenticels visible",210
+bark,texture,1,Octomeles sumatrana,"Bark pale brownish cream or grey, thin, hooped (branch-scars), dot-like lenticels visible",210
+bole,shape,1,Octomeles sumatrana,bole columnar,210
+branches,arrangement,1,Octomeles sumatrana,"Branches radial, ascending, pagoda-like",210
+buttresses,size,1,Octomeles sumatrana,"buttresses steep, to 10 m high, spreading to 5 m away from the tree",210
+calyx,description,1,Octomeles,male: calyx-tube short with free triangular lobes,209
+calyx,shape,1,Octomeles sumatrana,"lobes free, triangular, 1.5--2 mm",210
+calyx,size,1,Octomeles sumatrana,calyx-tube 2--4 mm high,210
+flower,arrangement,1,Datiscaceae,"Flowers in axillary and/or terminal elongated spikes or panicles, unisexual, regular, parts not overlapping",209
+flower,description,1,Octomeles sumatrana,Flowers probably wind-pollinated and the seeds probably wind-dispersed,212
+fruit,shape,1,Octomeles,Fruit a barrel-shaped capsule crowned with persistent styles,210
+inflorescence,arrangement,1,Octomeles,"Flowers sessile, green, 5--8-merous, dioecious, solitary",209
+inner bark,colour,1,Octomeles sumatrana,"inner bark pinkish cream, soft, fibrous, thick",210
+intercostal veins,description,1,Octomeles sumatrana,intercostal veins net-like and flat,210
+lateral veins,colour,1,Octomeles sumatrana,midrib and lateral veins dark red on both surfaces,210
+lateral veins,description,1,Octomeles sumatrana,"lateral veins 7--10 pairs, the basal 1--2 pairs originating from the stalk insertion, giving a somewhat 3-veined or palmately veined appearance, mostly parallel and looping near margin, raised abov...",210
+leaf,texture,1,Octomeles sumatrana,"Leaves broadly ovate to round, 12--33 x 16--29 cm, drying rather papery",210
+midrib,colour,1,Octomeles sumatrana,midrib and lateral veins dark red on both surfaces,210
+midrib,surface,1,Octomeles sumatrana,midrib raised above and below,210
+ovary,description,1,Datiscaceae,"ovary inferior, 1-celled with 3--8 parietal placentas and numerous ovules",209
+ovary,shape,1,Octomeles,ovary apex cup-shaped by the thick calyx-tube,210
+ovules,count,1,Datiscaceae,"ovary inferior, 1-celled with 3--8 parietal placentas and numerous ovules",209
+pedicel,presence,1,Octomeles,"Flowers sessile, green, 5--8-merous, dioecious, solitary",209
+pericarp,colour,1,Octomeles sumatrana,"Fruits 8--12 mm long, with pale brown endocarp",210
+pericarp,description,1,Octomeles,the styles and exocarp drop away irregularly leaving a pale membranous endocarp behind,210
+pericarp,texture,1,Datiscaceae,"Fruits capsular, wall papery",209
+petals,arrangement,1,Octomeles sumatrana,"petals triangular, alternate with calyx-lobes, c. 3 mm long",210
+petals,count,1,Datiscaceae,"petals 4--9 or 0, free",209
+petals,presence,1,Datiscaceae,petals 0; staminodes 0,209
+petals,shape,1,Octomeles,petals,209
+petiole,indumentum,1,Octomeles sumatrana,"stalk glabrous, 3--5 mm thick and 6--32 cm long",210
+petiole,size,1,Octomeles,"stalk long, 5-angled",209
+sapwood,colour,1,Octomeles sumatrana,"Sapwood cream, exudate slight, clear",210
+seed,size,1,Datiscaceae,"Seeds very numerous, minute; endoperm none; embryo straight, cylindric",209
+sepals,description,1,Datiscaceae,"male: sepals 4--9, free and unequal or connate in a lobed tube",209
+sepals,indumentum,1,Octomeles sumatrana,"sepals connate for most of the length, lepidote",210
+staminodes,presence,1,Datiscaceae,petals 0; staminodes 0,209
+style,persistence,1,Octomeles,Fruit a barrel-shaped capsule crowned with persistent styles,210
+style,shape,1,Octomeles sumatrana,"styles fleshy, triangular, 2--3 mm long",210
+twigs,size,1,Octomeles sumatrana,"Twigs stout, glabrous",210
+twigs,surface,1,Octomeles sumatrana,with prominent large round leaf-scars subtended by 5 almost papery sharp ridges,210

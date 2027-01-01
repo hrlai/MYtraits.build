@@ -1,0 +1,36 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+petals,description,3,Trigoniaceae,"petals 3--5, free, imbricate, unequal",467
+section,text,3,Trigoniaceae,"3 genera and 44 species, in tropical South America and Malesia. In Malesia, only the monotypic genus Trigoniastrum is found.",467
+fruit,shape,2,Trigoniaceae,"Fruit a 3-lobed structure splitting into 3 flat, winged fruit portions (samaras)",467
+ovary,indumentum,2,Trigoniaceae,"ovary superior, 3-locular, woolly",467
+anthers,description,1,Trigoniaceae,anthers 2-celled and dehiscing lengthwise,467
+bark,description,1,Trigoniastrum hypoleucum,"inner bark pale greenish yellow to yellowish brown, exuding a yellowish sticky sap which turns reddish on exposure",469
+bark,surface,1,Trigoniastrum hypoleucum,"Bark pale greenish grey to brown, smooth to lenticellate",469
+buttresses,size,1,Trigoniastrum hypoleucum,sometimes with buttresses up to 1 m high,469
+fruit,colour,1,Trigoniastrum hypoleucum,yellowish green ripening pale brown,469
+inflorescence,indumentum,1,Trigoniastrum hypoleucum,the axes scantily to densely yellow short-hairy all over,469
+inner bark,colour,1,Trigoniastrum hypoleucum,"inner bark pale greenish yellow to yellowish brown, exuding a yellowish sticky sap which turns reddish on exposure",469
+intercostal veins,description,1,Trigoniastrum hypoleucum,"intercostal veins reticulate, prominent on the lower leaf-surface and sometimes the upper surface",469
+lateral veins,description,1,Trigoniastrum hypoleucum,"lateral veins 5--8 pairs, distinct, looping coarsely towards the margin",469
+leaf,description,1,Trigoniastrum hypoleucum,apex acute to cuspidate,469
+leaf,indumentum,1,Trigoniastrum hypoleucum,glabrous or yellow-hairy on the veins below and midrib on upper surface,469
+midrib,colour,1,Trigoniastrum hypoleucum,"midrib sunken to flat on upper side, prominent on lower surface, drying pale brown to dark purplish",469
+midrib,surface,1,Trigoniastrum hypoleucum,"midrib sunken to flat on upper side, prominent on lower surface, drying pale brown to dark purplish",469
+ovules,count,1,Trigoniaceae,"ovules 1–several per locule, placentation axile",467
+petals,arrangement,1,Trigoniastrum,the lateral ones spathulate and spreading,467
+petals,count,1,Trigoniaceae,"petals 3--5, free, imbricate, unequal",467
+petals,shape,1,Trigoniastrum hypoleucum,"anterior petals oblong, oblique, 4--5 mm long, white",469
+petals,size,1,Trigoniastrum hypoleucum,posterior petal white with a yellowish basal sac-like part c. 2 mm across and a reflexed distal part c. 2.5 mm long and 2 mm wide,469
+sapwood,colour,1,Trigoniastrum hypoleucum,"Sapwood yellowish ochre, hard",469
+seed,description,1,Trigoniaceae,"Seeds compressed, hairy, endosperm none",467
+seed,shape,1,Trigoniaceae,"Seeds compressed, hairy, endosperm none",467
+sepals,colour,1,Trigoniastrum hypoleucum,"pale green, yellow short-hairy",469
+sepals,description,1,Trigoniaceae,"sepals 5, free or joined at the base, imbricate, unequal",467
+sepals,indumentum,1,Trigoniastrum hypoleucum,"pale green, yellow short-hairy",469
+sepals,shape,1,Trigoniastrum hypoleucum,"sepals ovate-acute, c. 2.5 x 1.5 mm",469
+stamens,arrangement,1,Trigoniaceae,grouped to one side opposite the anterior petals,467
+stamens,size,1,Trigoniastrum hypoleucum,staminal tube c. 1 mm long,469
+stipules,persistence,1,Trigoniaceae,"stipules small, caducous",467
+stipules,size,1,Trigoniaceae,"stipules small, caducous",467
+style,indumentum,1,Trigoniastrum hypoleucum,style c. 1.5 mm long and subglabrous,469
+style,shape,1,Trigoniaceae,style simple,467

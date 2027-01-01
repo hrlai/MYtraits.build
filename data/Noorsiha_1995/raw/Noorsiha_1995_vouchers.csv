@@ -1,0 +1,7 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Acer laurinum,holotype,L,,Junghuhn,s.n.,,"West Java, Megamendong",,Indonesia,"Type, p.3",Type of the accepted name.
+Acer laurinum,isotype,BO,,Junghuhn,s.n.,,"West Java, Megamendong",,Indonesia,"Type, p.3",Type of the accepted name.
+Acer laurinum,figure specimen,,,SAN,36157,,,,,"Figure caption, p.2",Fig. 1 A-C; caption read from the page image; series code.
+Acer laurinum,figure specimen,,,Haviland,2092,,,,,"Figure caption, p.2",Fig. 1 D; caption read from the page image.
+Acer laurinum,figure specimen,,,Forman,106,,,,,"Figure caption, p.2",Fig. 1 E-F; caption read from the page image.
+Acer laurinum,figure specimen,,,SAN,124720,,,,,"Figure caption, p.2",Fig. 1 G; caption read from the page image; series code.

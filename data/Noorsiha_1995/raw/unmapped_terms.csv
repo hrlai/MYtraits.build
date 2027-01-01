@@ -1,0 +1,44 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,3,Aceraceae,Two genera (Acer and Dipteronia) with about 200--250 species distributed mainly in mixed deciduous forests of the northern temperate zone. Only one genus (Acer) with one species in western Malesia.,1
+disc,description,2,Aceraceae,"disc annular or lobed, or reduced to teeth, rarely absent, intra- or extra-staminal",1
+flower,description,2,Acer,"Other floral, fruit and seed characters as in the family",1
+inflorescence,arrangement,2,Aceraceae,"Flowers in fascicles, panicles, racemes or corymbs, regular, often unisexual",1
+leaf,venation,2,Aceraceae,"Leaves opposite-decussate, simple, palmately or pinnately veined, without stipules",1
+leaf bud,description,2,Aceraceae,Buds with protective scales,1
+sepals,arrangement,2,Acer,sepals and petals imbricate in buds,1
+style,count,2,Aceraceae,"styles 2, free or connate at base",1
+bole,shape,1,Acer laurinum,"clear bole straight, cylindrical, up to 28 m tall and 70 cm diameter",3
+bole,size,1,Acer laurinum,"clear bole straight, cylindrical, up to 28 m tall and 70 cm diameter",3
+bracteoles,description,1,Acer laurinum,bracts and bracteoles fairly well-developed,3
+buttresses,size,1,Acer laurinum,"buttresses about 1.5 m high and 2 m out, thin, spreading, slightly concave",3
+crown,colour,1,Acer laurinum,"crown dense, pale fresh green from below, more or less conical to hemispherical",3
+crown,shape,1,Acer laurinum,"crown dense, pale fresh green from below, more or less conical to hemispherical",3
+fruit,count,1,Aceraceae,"Fruit composed of 2 one-seeded, one-winged samaras",1
+fruit,indumentum,1,Acer laurinum,"wings 4--7.5 x 1--2.5 cm, asymmetrical, narrowed towards the base, pubescent",3
+fruit,shape,1,Acer laurinum,"wings 4--7.5 x 1--2.5 cm, asymmetrical, narrowed towards the base, pubescent",3
+fruit,size,1,Acer laurinum,"wings 4--7.5 x 1--2.5 cm, asymmetrical, narrowed towards the base, pubescent",3
+heartwood,presence,1,Acer laurinum,Heartwood absent,3
+inner bark,colour,1,Acer laurinum,"inner bark c. 1.5 cm thick, firmly fibrous, yellow-brown to red-brown, somewhat mottled, sometimes laminated",3
+inner bark,size,1,Acer laurinum,"inner bark c. 1.5 cm thick, firmly fibrous, yellow-brown to red-brown, somewhat mottled, sometimes laminated",3
+intercostal veins,description,1,Acer laurinum,"intercostal veins fine, reticulate",3
+lateral veins,count,1,Acer laurinum,"lateral veins 4--9 pairs, very slender, with a pair at the base of the midrib",3
+leaf,arrangement,1,Acer laurinum,sapling leaves whorled,3
+leaf,colour,1,Acer laurinum,glaucous to grey beneath,3
+leaf,description,1,Acer laurinum,"base rounded to obtuse, margin entire, apex acute to acuminate-caudate",3
+midrib,surface,1,Acer laurinum,"midrib slender, slightly raised above, more or less prominent beneath",3
+ovary,indumentum,1,Acer laurinum,"ovary densely hairy, c. 2 mm across",3
+ovary,presence,1,Aceraceae,ovary often present in rudimentary form in male flower,1
+ovary,shape,1,Aceraceae,"in female flowers 2-locular, superior, compressed",1
+petals,presence,1,Aceraceae,"sepals and petals 4--5, rarely without petals",1
+petiole,size,1,Acer,"Leaves pinnately veined, more or less distinctly 3-veined at the base, long-stalked",1
+pistillode,size,1,Acer laurinum,pistillode strongly reduced,3
+sapwood,colour,1,Acer laurinum,"sapwood white to pale yellow, with rather distinct concentric growth rings",3
+seed,description,1,Aceraceae,Seeds without endosperm; embryo with folded cotyledons,1
+stamens,arrangement,1,Aceraceae,"stamens (or staminodes) (4--)8(--10), hypogynous or perigynous",1
+stamens,count,1,Aceraceae,"stamens (or staminodes) (4--)8(--10), hypogynous or perigynous",1
+staminodes,size,1,Acer laurinum,staminodes strongly reduced,3
+stigma,count,1,Acer laurinum,"styles 2, c. 1.5 mm long, stigmas 2, sessile",3
+style,fusion,1,Aceraceae,"styles 2, free or connate at base",1
+twigs,colour,1,Acer laurinum,"Twigs slender, terete or ribbed, drying nearly black, with numerous leaf-scars and minute lenticels",3
+twigs,shape,1,Acer laurinum,"Twigs slender, terete or ribbed, drying nearly black, with numerous leaf-scars and minute lenticels",3
+twigs,surface,1,Acer laurinum,"Twigs slender, terete or ribbed, drying nearly black, with numerous leaf-scars and minute lenticels",3
