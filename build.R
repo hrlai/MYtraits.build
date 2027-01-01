@@ -225,6 +225,10 @@ Kochummen_1995_2_config <- dataset_configure("data/Kochummen_1995_2/metadata.yml
 Kochummen_1995_2_raw <- dataset_process("data/Kochummen_1995_2/data.csv", Kochummen_1995_2_config, schema, resource_metadata, unit_conversions)
 Kochummen_1995_2 <- dataset_update_taxonomy(Kochummen_1995_2_raw, taxon_list)
 
+Kochummen_1995_3_config <- dataset_configure("data/Kochummen_1995_3/metadata.yml", definitions)
+Kochummen_1995_3_raw <- dataset_process("data/Kochummen_1995_3/data.csv", Kochummen_1995_3_config, schema, resource_metadata, unit_conversions)
+Kochummen_1995_3 <- dataset_update_taxonomy(Kochummen_1995_3_raw, taxon_list)
+
 Kochummen_1996_config <- dataset_configure("data/Kochummen_1996/metadata.yml", definitions)
 Kochummen_1996_raw <- dataset_process("data/Kochummen_1996/data.csv", Kochummen_1996_config, schema, resource_metadata, unit_conversions)
 Kochummen_1996 <- dataset_update_taxonomy(Kochummen_1996_raw, taxon_list)
@@ -309,6 +313,10 @@ Pereira_1996_config <- dataset_configure("data/Pereira_1996/metadata.yml", defin
 Pereira_1996_raw <- dataset_process("data/Pereira_1996/data.csv", Pereira_1996_config, schema, resource_metadata, unit_conversions)
 Pereira_1996 <- dataset_update_taxonomy(Pereira_1996_raw, taxon_list)
 
+Perumal_1996_config <- dataset_configure("data/Perumal_1996/metadata.yml", definitions)
+Perumal_1996_raw <- dataset_process("data/Perumal_1996/data.csv", Perumal_1996_config, schema, resource_metadata, unit_conversions)
+Perumal_1996 <- dataset_update_taxonomy(Perumal_1996_raw, taxon_list)
+
 Phoon_2012_config <- dataset_configure("data/Phoon_2012/metadata.yml", definitions)
 Phoon_2012_raw <- dataset_process("data/Phoon_2012/data.csv", Phoon_2012_config, schema, resource_metadata, unit_conversions)
 Phoon_2012 <- dataset_update_taxonomy(Phoon_2012_raw, taxon_list)
@@ -332,6 +340,10 @@ Prance_2012_2 <- dataset_update_taxonomy(Prance_2012_2_raw, taxon_list)
 Pungga_1996_config <- dataset_configure("data/Pungga_1996/metadata.yml", definitions)
 Pungga_1996_raw <- dataset_process("data/Pungga_1996/data.csv", Pungga_1996_config, schema, resource_metadata, unit_conversions)
 Pungga_1996 <- dataset_update_taxonomy(Pungga_1996_raw, taxon_list)
+
+Pungga_1996_2_config <- dataset_configure("data/Pungga_1996_2/metadata.yml", definitions)
+Pungga_1996_2_raw <- dataset_process("data/Pungga_1996_2/data.csv", Pungga_1996_2_config, schema, resource_metadata, unit_conversions)
+Pungga_1996_2 <- dataset_update_taxonomy(Pungga_1996_2_raw, taxon_list)
 
 Saunders_1995_config <- dataset_configure("data/Saunders_1995/metadata.yml", definitions)
 Saunders_1995_raw <- dataset_process("data/Saunders_1995/data.csv", Saunders_1995_config, schema, resource_metadata, unit_conversions)
@@ -364,6 +376,10 @@ Sterck_2001 <- dataset_update_taxonomy(Sterck_2001_raw, taxon_list)
 Sugau_1995_config <- dataset_configure("data/Sugau_1995/metadata.yml", definitions)
 Sugau_1995_raw <- dataset_process("data/Sugau_1995/data.csv", Sugau_1995_config, schema, resource_metadata, unit_conversions)
 Sugau_1995 <- dataset_update_taxonomy(Sugau_1995_raw, taxon_list)
+
+Sugau_1996_config <- dataset_configure("data/Sugau_1996/metadata.yml", definitions)
+Sugau_1996_raw <- dataset_process("data/Sugau_1996/data.csv", Sugau_1996_config, schema, resource_metadata, unit_conversions)
+Sugau_1996 <- dataset_update_taxonomy(Sugau_1996_raw, taxon_list)
 
 SyahidaEmiza_2013_config <- dataset_configure("data/SyahidaEmiza_2013/metadata.yml", definitions)
 SyahidaEmiza_2013_raw <- dataset_process("data/SyahidaEmiza_2013/data.csv", SyahidaEmiza_2013_config, schema, resource_metadata, unit_conversions)
@@ -512,6 +528,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Kiew_2015,
   Kochummen_1995,
   Kochummen_1995_2,
+  Kochummen_1995_3,
   Kochummen_1996,
   Kochummen_2000,
   Kulip_1995,
@@ -533,12 +550,14 @@ MYtraits_raw <- traits.use::bind_databases(
   Parris_2010,
   Pereira_1995,
   Pereira_1996,
+  Perumal_1996,
   Phoon_2012,
   Pinard_2002,
   Prance_1995,
   Prance_2012,
   Prance_2012_2,
   Pungga_1996,
+  Pungga_1996_2,
   Saunders_1995,
   Schirarend_1995,
   Smith_2016,
@@ -547,6 +566,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Staples_2015,
   Sterck_2001,
   Sugau_1995,
+  Sugau_1996,
   SyahidaEmiza_2013,
   SyahidaEmiza_2013_2,
   Tawan_2004,
