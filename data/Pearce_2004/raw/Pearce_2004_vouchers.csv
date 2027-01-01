@@ -1,0 +1,154 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Symplocos brachybotrys,holotype,BO,,Clemens,10961,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai spur",Sabah,Malaysia,"Type, p.391",
+Symplocos gambliana,type,BM,,Haviland,1954,,"Borneo, Sarawak, near Kuching",Sarawak,Malaysia,"Type, p.392",
+Symplocos gambliana,type,BO,,Haviland,1954,,"Borneo, Sarawak, near Kuching",Sarawak,Malaysia,"Type, p.392",
+Symplocos gambliana,type,K,,Haviland,1954,,"Borneo, Sarawak, near Kuching",Sarawak,Malaysia,"Type, p.392",
+Symplocos leochaii,holotype,SAR,,Chai,S 33926,,"Borneo, Sarawak, Lubok Antu district, Lanjak-Entimau Wildlife Sanctuary, Bt. Peninjau",Sarawak,Malaysia,"Type, p.393",
+Symplocos leochaii,isotype,K,,Chai,S 33926,,"Borneo, Sarawak, Lubok Antu district, Lanjak-Entimau Wildlife Sanctuary, Bt. Peninjau",Sarawak,Malaysia,"Type, p.393",
+Symplocos leochaii,isotype,L,,Chai,S 33926,,"Borneo, Sarawak, Lubok Antu district, Lanjak-Entimau Wildlife Sanctuary, Bt. Peninjau",Sarawak,Malaysia,"Type, p.393",
+Symplocos trichomarginalis,holotype,L,,Clemens,33116,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai",Sabah,Malaysia,"Type, p.395",
+Symplocos trichomarginalis,isotype,BM,,Clemens,33116,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai",Sabah,Malaysia,"Type, p.395",
+Symplocos trichomarginalis,isotype,BO,,Clemens,33116,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai",Sabah,Malaysia,"Type, p.395",
+Symplocos trichomarginalis,isotype,G,,Clemens,33116,,"Borneo, Sabah, Mt. Kinabalu, Marai Parai",Sabah,Malaysia,"Type, p.395",
+Symplocos johniana,holotype,K,,Haviland,1161,,"Borneo, Sabah, Ranau district, Mt. Kinabalu",Sabah,Malaysia,"Type, p.395",
+Symplocos johniana,isotype,BO,,Haviland,1161,,"Borneo, Sabah, Ranau district, Mt. Kinabalu",Sabah,Malaysia,"Type, p.395",
+Symplocos adenophylla,figure specimen,,,,SNP 4065,,,,,"Figure caption, p.396","Fig. 1A, C--E; SNP series number"
+Symplocos adenophylla,figure specimen,,,,S 26434,,,,,"Figure caption, p.396",Fig. 1B; S series number
+Symplocos adenophylla,figure specimen,,,Sugau,JBS 11,,,,,"Figure caption, p.396",Fig. 1F--G
+Symplocos adenophylla,holotype,K-W,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,BM,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,CGE,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,E,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,FI,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,K,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,MEL,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,NY,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos adenophylla,isotype,W,,Wallich,Cat. 4427A,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.397",
+Symplocos anomala,lectotype,E,,Henry,7094,,"E China, Szechuan",,China,"Type, p.398",Lectotype chosen by Nooteboom (1975)
+Symplocos anomala,isolectotype,K,,Henry,7094,,"E China, Szechuan",,China,"Type, p.398",Lectotype chosen by Nooteboom (1975)
+Symplocos borneensis,holotype,P,,Beccari,PB 3467,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.399",
+Symplocos borneensis,isotype,K,,Beccari,PB 3467,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.399",
+Symplocos borneensis,isotype,L,,Beccari,PB 3467,,"Borneo, Sarawak",Sarawak,Malaysia,"Type, p.399",
+Symplocos buxifolia,holotype,K,,Low,s.n.,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.400",
+Symplocos buxifolia,isotype,CGE,,Low,s.n.,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.400",
+Symplocos buxifolia,isotype,LE,,Low,s.n.,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.400",
+Symplocos buxifolioides,holotype,SING,,Chew & Corner,RSNB 5882,,"Borneo, Sabah, Mt. Kinabalu, Mesilau",Sabah,Malaysia,"Type, p.400",
+Symplocos celastrifolia,holotype,K,,Griffith,3651,,"Peninsular Malaysia, Malacca",Malacca,Malaysia,"Type, p.401",
+Symplocos celastrifolia,figure specimen,,,,SAN A 2120,,,,,"Figure caption, p.403",Fig. 2A--D; SAN series number
+Symplocos celastrifolia,figure specimen,,,,SAN 84353,,,,,"Figure caption, p.403",Fig. 2E--G; SAN series number
+Symplocos cerasifolia,holotype,G-DC,,Wallich,4434,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.402",
+Symplocos cerasifolia,isotype,BM,,Wallich,4434,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.402",
+Symplocos cerasifolia,isotype,CGE,,Wallich,4434,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.402",
+Symplocos cerasifolia,isotype,K-W,,Wallich,4434,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.402",
+Symplocos cerasifolia,isotype,LE,,Wallich,4434,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.402",
+Symplocos cochinchinensis,holotype,BM,,Loureiro,s.n.,,“Cochinchina”,,,"Type, p.404",
+Symplocos cochinchinensis subsp. laurina var. laurina,holotype,P,,Herb. Hermann,,,Sri Lanka,,Sri Lanka,"Type, p.406",n.v.
+Symplocos cochinchinensis subsp. laurina var. laurina,isotype,L,,Herb. Hermann,,,Sri Lanka,,Sri Lanka,"Type, p.406",
+Symplocos colombonensis,holotype,L,,Clemens,33706,,"Borneo, Sabah, Mt. Kinabalu, Kolombon R. basin",Sabah,Malaysia,"Type, p.406",
+Symplocos colombonensis,isotype,BM,,Clemens,33706,,"Borneo, Sabah, Mt. Kinabalu, Kolombon R. basin",Sabah,Malaysia,"Type, p.406",
+Symplocos colombonensis,isotype,BO,,Clemens,33706,,"Borneo, Sabah, Mt. Kinabalu, Kolombon R. basin",Sabah,Malaysia,"Type, p.406",
+Symplocos colombonensis,isotype,G,,Clemens,33706,,"Borneo, Sabah, Mt. Kinabalu, Kolombon R. basin",Sabah,Malaysia,"Type, p.406",
+Symplocos colombonensis,isotype,K,,Clemens,33706,,"Borneo, Sabah, Mt. Kinabalu, Kolombon R. basin",Sabah,Malaysia,"Type, p.406",
+Symplocos costatifructa,holotype,L,,Chai,S 34756,,"Borneo, Sarawak, Baram district, Ulu Tinjar",Sarawak,Malaysia,"Type, p.407",
+Symplocos costatifructa,isotype,K,,Chai,S 34756,,"Borneo, Sarawak, Baram district, Ulu Tinjar",Sarawak,Malaysia,"Type, p.407",
+Symplocos costatifructa,isotype,KEP,,Chai,S 34756,,"Borneo, Sarawak, Baram district, Ulu Tinjar",Sarawak,Malaysia,"Type, p.407",
+Symplocos costatifructa,isotype,SAR,,Chai,S 34756,,"Borneo, Sarawak, Baram district, Ulu Tinjar",Sarawak,Malaysia,"Type, p.407",
+Symplocos costatifructa,figure specimen,,,,S 39987,,,,,"Figure caption, p.409",Fig. 3A--D; S series number
+Symplocos costatifructa,figure specimen,,,Chai,S 34756,,,,,"Figure caption, p.409",Fig. 3E--F; collector from the type statement
+Symplocos crassipes,holotype,K,,Maingay,2597,,"Peninsular Malaysia, Malacca, Mt. Ophir",,Malaysia,"Type, p.407",= Kew Distr. 960
+Symplocos crassipes var. havilandii,holotype,K,,Haviland,s.n.,,"Borneo, Sarawak, Matang",Sarawak,Malaysia,"Type, p.408",
+Symplocos crassipes var. havilandii,isotype,BO,,Haviland,s.n.,,"Borneo, Sarawak, Matang",Sarawak,Malaysia,"Type, p.408",
+Symplocos crassipes var. ernae,lectotype,K,,Beccari,PB 3499,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",Lectotype chosen by Nooteboom (1975)
+Symplocos crassipes var. ernae,isolectotype,FI,,Beccari,PB 3499,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",Lectotype chosen by Nooteboom (1975)
+Symplocos crassipes var. ernae,isolectotype,G,,Beccari,PB 3499,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",Lectotype chosen by Nooteboom (1975)
+Symplocos crassipes var. ernae,isolectotype,P,,Beccari,PB 3499,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",Lectotype chosen by Nooteboom (1975)
+Symplocos crassipes var. penangiana,holotype,SING,,Curtis,325,,"Peninsular Malaysia, Penang, West Hill",Penang,Malaysia,"Type, p.410",
+Symplocos crassipes var. rufomarginata,holotype,K,,Haviland,2314,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",
+Symplocos crassipes var. rufomarginata,isotype,BO,,Haviland,2314,,"Borneo, Sarawak, Kuching",Sarawak,Malaysia,"Type, p.410",
+Symplocos deflexa,holotype,K,,Haviland,1105,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.411",
+Symplocos deflexa,isotype,SING,,Haviland,1105,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.411",
+Symplocos fasciculata,lectotype,L,,Blume,2154,,Java,,Indonesia,"Type, p.411",Lectotype chosen by Nooteboom (1975)
+Symplocos goodeniacea,holotype,L,,Dewol et al.,SAN 74567,,"Borneo, Sabah, Sandakan, Labuk Road",Sabah,Malaysia,"Type, p.413",
+Symplocos goodeniacea,isotype,K,,Dewol et al.,SAN 74567,,"Borneo, Sabah, Sandakan, Labuk Road",Sabah,Malaysia,"Type, p.413",
+Symplocos goodeniacea,isotype,SAR,,Dewol et al.,SAN 74567,,"Borneo, Sabah, Sandakan, Labuk Road",Sabah,Malaysia,"Type, p.413",
+Symplocos goodeniacea,isotype,SING,,Dewol et al.,SAN 74567,,"Borneo, Sabah, Sandakan, Labuk Road",Sabah,Malaysia,"Type, p.413",
+Symplocos henschelii,type,L,,Nagel,Herb. Zollinger 3195,,"Java, Bandung",,Indonesia,"Type, p.413",
+Symplocos henschelii,type,P,,Nagel,Herb. Zollinger 3195,,"Java, Bandung",,Indonesia,"Type, p.413",
+Symplocos henschelii var. henschelii,figure specimen,,,,S 47835,,,,,"Figure caption, p.415",Fig. 4A--B; S series number
+Symplocos henschelii var. henschelii,figure specimen,,,,SAN 132763,,,,,"Figure caption, p.415",Fig. 4C--F; SAN series number
+Symplocos henschelii var. henschelii,figure specimen,,,,SAN 91462,,,,,"Figure caption, p.415",Fig. 4G--H; SAN series number
+Symplocos henschelii var. maingayi,holotype,K,,Maingay,Kew Distr. 961,,"Peninsular Malaysia, Malacca",Malacca,Malaysia,"Type, p.416",
+Symplocos henschelii var. maingayi,figure specimen,,,,S 37009,,,,,"Figure caption, p.415",Fig. 4I--J; S series number
+Symplocos iliaspaiensis,holotype,L,,Ilias,S 42494,,"Borneo, Sarawak, Sri Aman district, Ulu Sg. Silantek Kiri, path to G. Silantek",Sarawak,Malaysia,"Type, p.416",
+Symplocos iliaspaiensis,isotype,A,,Ilias,S 42494,,"Borneo, Sarawak, Sri Aman district, Ulu Sg. Silantek Kiri, path to G. Silantek",Sarawak,Malaysia,"Type, p.416",
+Symplocos iliaspaiensis,isotype,K,,Ilias,S 42494,,"Borneo, Sarawak, Sri Aman district, Ulu Sg. Silantek Kiri, path to G. Silantek",Sarawak,Malaysia,"Type, p.416",
+Symplocos iliaspaiensis,isotype,SAR,,Ilias,S 42494,,"Borneo, Sarawak, Sri Aman district, Ulu Sg. Silantek Kiri, path to G. Silantek",Sarawak,Malaysia,"Type, p.416",
+Symplocos iliaspaiensis var. pedunculata,holotype,SAN,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos iliaspaiensis var. pedunculata,isotype,K,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos iliaspaiensis var. pedunculata,isotype,KEP,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos iliaspaiensis var. pedunculata,isotype,L,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos iliaspaiensis var. pedunculata,isotype,SAR,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos iliaspaiensis var. pedunculata,isotype,SING,,Fedilis,SAN 95642,,"Borneo, Sabah, Kalabakan district",Sabah,Malaysia,"Type, p.417",
+Symplocos laeteviridis,holotype,K,,Haviland,1320,,"Borneo, Sabah, Mt. Kinabalu, Penokok",Sabah,Malaysia,"Type, p.417",
+Symplocos laeteviridis,isotype,BO,,Haviland,1320,,"Borneo, Sabah, Mt. Kinabalu, Penokok",Sabah,Malaysia,"Type, p.417",
+Symplocos laeteviridis var. alabensis,holotype,SAN,,Madani & Majawat,SAN 119252,,"Borneo, Sabah, Penampang district, G. Alab",Sabah,Malaysia,"Type, p.418",
+Symplocos laeteviridis var. alternifolia,holotype,L,,Meijer,SAN 20964,,"Borneo, Sabah, Ranau district, Bt. Ampuan",Sabah,Malaysia,"Type, p.418",
+Symplocos laeteviridis var. alternifolia,isotype,K,,Meijer,SAN 20964,,"Borneo, Sabah, Ranau district, Bt. Ampuan",Sabah,Malaysia,"Type, p.418",
+Symplocos laeteviridis var. alternifolia,isotype,KEP,,Meijer,SAN 20964,,"Borneo, Sabah, Ranau district, Bt. Ampuan",Sabah,Malaysia,"Type, p.418",
+Symplocos laeteviridis var. alternifolia,isotype,S,,Meijer,SAN 20964,,"Borneo, Sabah, Ranau district, Bt. Ampuan",Sabah,Malaysia,"Type, p.418",
+Symplocos laeteviridis var. velutinosa,holotype,L,,Kanis & Kuripin,SAN 53955,,"Borneo, Sabah, Mt. Kinabalu, above Kiau II, Gurulau spur",Sabah,Malaysia,"Type, p.419",
+Symplocos laeteviridis var. velutinosa,isotype,KEP,,Kanis & Kuripin,SAN 53955,,"Borneo, Sabah, Mt. Kinabalu, above Kiau II, Gurulau spur",Sabah,Malaysia,"Type, p.419",
+Symplocos laeteviridis var. mjöbergii,holotype,UC,,Mjöberg,97,,"Borneo, Sarawak, G. Murud",Sarawak,Malaysia,"Type, p.419",
+Symplocos laeteviridis var. mjöbergii,isotype,BM,,Mjöberg,97,,"Borneo, Sarawak, G. Murud",Sarawak,Malaysia,"Type, p.419",
+Symplocos laeteviridis var. mjöbergii,isotype,K,,Mjöberg,97,,"Borneo, Sarawak, G. Murud",Sarawak,Malaysia,"Type, p.419",
+Symplocos laeteviridis var. basirotunda,holotype,L,,Nooteboom & Chai,1819,,"Borneo, Sarawak, Kelabit Highlands, trail from Bario to Pa Ukat",Sarawak,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. basirotunda,isotype,KEP,,Nooteboom & Chai,1819,,"Borneo, Sarawak, Kelabit Highlands, trail from Bario to Pa Ukat",Sarawak,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. pauciflora,holotype,L,,Fuchs,21064,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. pauciflora,isotype,A,,Fuchs,21064,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. pauciflora,isotype,K,,Fuchs,21064,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. pauciflora,isotype,SAR,,Fuchs,21064,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",
+Symplocos laeteviridis var. kinabaluensis,lectotype,K,,Clemens,29751,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",Lectotype chosen by Nooteboom (1975)
+Symplocos laeteviridis var. kinabaluensis,isolectotype,BM,,Clemens,29751,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",Lectotype chosen by Nooteboom (1975)
+Symplocos laeteviridis var. kinabaluensis,isolectotype,BO,,Clemens,29751,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",Lectotype chosen by Nooteboom (1975)
+Symplocos laeteviridis var. kinabaluensis,isolectotype,L,,Clemens,29751,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",Lectotype chosen by Nooteboom (1975)
+Symplocos laeteviridis var. kinabaluensis,isolectotype,SING,,Clemens,29751,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.420",Lectotype chosen by Nooteboom (1975)
+Symplocos odoratissima,holotype,L,,Blume,1947,,"Java, G. Padang",,Indonesia,"Type, p.420",= RHL Sheet No. 944235499
+Symplocos odoratissima,isotype,BO,,Blume,1947,,"Java, G. Padang",,Indonesia,"Type, p.420",= RHL Sheet No. 944235499
+Symplocos odoratissima,isotype,NY,,Blume,1947,,"Java, G. Padang",,Indonesia,"Type, p.420",= RHL Sheet No. 944235499
+Symplocos odoratissima,isotype,S,,Blume,1947,,"Java, G. Padang",,Indonesia,"Type, p.420",= RHL Sheet No. 944235499
+Symplocos odoratissima var. wenzelii,holotype,GH,,Wenzel,1022,,"the Philippines, Leyte",,Philippines,"Type, p.422",
+Symplocos odoratissima var. wenzelii,isotype,BM,,Wenzel,1022,,"the Philippines, Leyte",,Philippines,"Type, p.422",
+Symplocos odoratissima var. wenzelii,isotype,G,,Wenzel,1022,,"the Philippines, Leyte",,Philippines,"Type, p.422",
+Symplocos ophirensis,lectotype,K,,Griffith,3650,,"Peninsular Malaysia, Malacca, summit of Mt. Ophir",,Malaysia,"Type, p.422",Lectotype chosen by Nooteboom (1975)
+Symplocos ophirensis,isolectotype,P,,Griffith,3650,,"Peninsular Malaysia, Malacca, summit of Mt. Ophir",,Malaysia,"Type, p.422",Lectotype chosen by Nooteboom (1975)
+Symplocos ophirensis subsp. cumingiana var. cumingiana,type,L,,Cuming,1463,,"the Philippines, Luzon, Prov. Camarines Sud",,Philippines,"Type, p.423",
+Symplocos ophirensis subsp. perakensis var. perakensis,lectotype,L,,King’s Collector,10985,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.424",Lectotype chosen by Nooteboom (1975)
+Symplocos ophirensis subsp. perakensis var. perakensis,isolectotype,BM,,King’s Collector,10985,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.424",Lectotype chosen by Nooteboom (1975)
+Symplocos ophirensis subsp. perakensis var. perakensis,isolectotype,CGE,,King’s Collector,10985,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.424",Lectotype chosen by Nooteboom (1975)
+Symplocos ophirensis subsp. perakensis var. perakensis,isolectotype,W,,King’s Collector,10985,,"Peninsular Malaysia, Perak",Perak,Malaysia,"Type, p.424",Lectotype chosen by Nooteboom (1975)
+Symplocos pendula,syntype,K,,Herb. Wight,2136,,"India, Mt. Pulney",,India,"Type, p.424","Printed as syntype: 'holotype K; isotypes E, L'"
+Symplocos pendula,syntype,E,,Herb. Wight,2136,,"India, Mt. Pulney",,India,"Type, p.424","Printed as syntype: 'holotype K; isotypes E, L'"
+Symplocos pendula,syntype,L,,Herb. Wight,2136,,"India, Mt. Pulney",,India,"Type, p.424","Printed as syntype: 'holotype K; isotypes E, L'"
+Symplocos pendula,syntype,K,,Herb. Wight,s.n.,,Sri Lanka,,Sri Lanka,"Type, p.424",
+Symplocos pendula var. hirtistylis,holotype,K,,Maingay,2586,,"Peninsular Malaysia, Mt. Ophir",,Malaysia,"Type, p.424",
+Symplocos polyandra,neotype,A,,Ramos & Edano,BS 34206,,"the Philippines, Luzon, Bulacan Prov., Angat",,Philippines,"Type, p.425",Neotype chosen by Merrill (1951)
+Symplocos polyandra,figure specimen,,,,S 42163,,,,,"Figure caption, p.427","Fig. 5A, E--F; S series number"
+Symplocos polyandra,figure specimen,,,,SAN A 3070,,,,,"Figure caption, p.427",Fig. 5B--D; SAN series number
+Symplocos rubiginosa,holotype,G-DC,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,C,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,CGE,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,E,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,FI,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,K,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,L,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,LE,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,isotype,MEL,,Wallich,4432,,"Peninsular Malaysia, Penang",Penang,Malaysia,"Type, p.426",
+Symplocos rubiginosa,figure specimen,,,,S 39238,,,,,"Figure caption, p.428","Fig. 6A, F; S series number; caption read from the page image"
+Symplocos rubiginosa,figure specimen,,,,S 46063,,,,,"Figure caption, p.428",Fig. 6B; S series number; caption read from the page image
+Symplocos rubiginosa,figure specimen,,,,S 34829,,,,,"Figure caption, p.428",Fig. 6C--E; S series number; caption read from the page image
+Symplocos tricoccata,holotype,L,,Zain,SAN 61303,,"Borneo, Sabah, Tawau, Hot Spring FR",Sabah,Malaysia,"Type, p.429",
+Symplocos tricoccata,isotype,K,,Zain,SAN 61303,,"Borneo, Sabah, Tawau, Hot Spring FR",Sabah,Malaysia,"Type, p.429",
+Symplocos tricoccata,isotype,SAN,,Zain,SAN 61303,,"Borneo, Sabah, Tawau, Hot Spring FR",Sabah,Malaysia,"Type, p.429",
+Symplocos zizyphoides,holotype,K,,Haviland,1088,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.430",
+Symplocos zizyphoides,isotype,BM,,Haviland,1088,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.430",
+Symplocos zizyphoides,isotype,BO,,Haviland,1088,,"Borneo, Sabah, Mt. Kinabalu",Sabah,Malaysia,"Type, p.430",

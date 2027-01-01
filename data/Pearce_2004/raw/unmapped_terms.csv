@@ -1,0 +1,88 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,54,Symplocaceae,"A monogeneric family comprising about 260 species, widely distributed in tropical and subtropical S America, Asia, New South Wales (Australia), and Pacific Is. In Sabah and Sarawak, 29 species are ...",389
+calyx,description,30,Symplocos,"calyx tube very short, lobes 3--5, imbricate, persistent",389
+bracts,persistence,29,Symplocos adenophylla,"bracts and bracteoles with pellucid glands on margin, persistent in fruit, minute, to 1.2 mm and 0.5--0.8 mm long respectively",398
+lateral veins,count,29,Symplocos adenophylla,"lateral veins (5--)6--7(--11) pairs, obscure above, distinct below, distant",398
+twigs,shape,29,Symplocos adenophylla,"Twigs straight, terete, (2--)3--4(--4.5) mm diameter",397
+fruit,description,27,Symplocos,Fruit a monopyrenous drupe crowned by the persistent calyx lobes,390
+leaf,colour,27,Symplocos,often drying discolourous or yellow-tinged,389
+midrib,surface,27,Symplocos adenophylla,"midrib finely channelled above, sharp below",398
+inflorescence axis,indumentum,26,Symplocos adenophylla,"axis indument as twig, bracts, bracteoles and ovary",398
+twigs,surface,26,Symplocos adenophylla,"young parts finely striate, densely minutely rufous to dark brown tomentose, grey to red-brown",397
+petiole,shape,24,Symplocos adenophylla,"petiole (4--)6--9(--11) mm long, shallowly channelled almost to the base above",398
+lateral veins,description,23,Symplocos adenophylla,"lateral veins (5--)6--7(--11) pairs, obscure above, distinct below, distant",398
+intercostal venation,description,22,Symplocos adenophylla,"intercostal venation finely reticulate, distinct below",398
+disk,description,21,Symplocos adenophylla,disk glabrous,398
+inflorescence,description,21,Symplocos,"Inflorescences spicate, racemose or paniculate, rarely flowers solitary, mostly in the axils of upper leaves, sometimes condensed into clusters, sometimes terminal or in the axils of fallen leaves",389
+twigs,colour,21,Symplocos adenophylla,"young parts finely striate, densely minutely rufous to dark brown tomentose, grey to red-brown",397
+corolla,indumentum,20,Symplocos adenophylla,"corolla lobes oblong-ovate, white to yellow when fresh, fragrant, glabrous, to 3 mm long",398
+petiole,indumentum,20,Symplocos adenophylla,glabrous or if pubescent the indumentum as that of the twig,398
+inner bark,colour,18,Symplocos adenophylla,"inner bark pale yellow, brown, pink or green",397
+ovary,indumentum,18,Symplocos borneensis,"ovary glabrous, 1--1.25 mm high",400
+sapwood,colour,18,Symplocos adenophylla,"Sapwood yellow to brown, medium hard",397
+style,indumentum,18,Symplocos adenophylla,"style glabrous, to 2 mm long",398
+acumen,size,17,Symplocos adenophylla,"apex attenuate, acumen curved, to 3 cm long",398
+bracts,description,17,Symplocos adenophylla,"bracts and bracteoles with pellucid glands on margin, persistent in fruit, minute, to 1.2 mm and 0.5--0.8 mm long respectively",398
+bracts,indumentum,17,Symplocos borneensis,"bracts and bracteoles caducous, glabrous, ciliolate, c. 1 mm and 0.5 mm long respectively",399
+infructescence,description,15,Symplocos adenophylla,Infructescences often with rather few fruits,398
+leaf base,shape,15,Symplocos anomala,decurrent as flanges on petiole,399
+twigs,indumentum,15,Symplocos adenophylla,"older parts almost smooth, glabrescent, dark grey to black",397
+pedicel,presence,12,Symplocos adenophylla,"Flowers: upper ones sessile, lower ones sometimes shortly pedicellate (pedicels to 2.5 mm long), minute",398
+twigs,size,12,Symplocos adenophylla,"Twigs straight, terete, (2--)3--4(--4.5) mm diameter",397
+calyx,size,11,Symplocos cerasifolia,"calyx glabrous, green when fresh, to 3.5 mm long, lobes triangular, 1--1.2 mm long",404
+midrib,indumentum,11,Symplocos anomala,"midrib flat or raised above, glabrous or if with hairs, these often located in the channel",399
+petiole,description,11,Symplocos adenophylla,flanges glandular as the leaf margin at least near junction with the blade,398
+bracteoles,description,8,Symplocos cerasifolia,"bracteoles oblong, ciliate, tomentose, keeled, caducous or occasionally persistent at anthesis, c. 3.5 mm long",404
+calyx tube,size,7,Symplocos anomala,"calyx tube to 0.5 mm long, lobes shallow, rounded, ciliolate, to 0.5 mm long",399
+fruit,shape,6,Symplocos,"cylindrical to globose, flask-shaped or spindle-shaped",390
+fruit,surface,6,Symplocos anomala,"Fruits 1--3 per infructescence, ellipsoid-obovoid, to 1.5 x 1 cm, faintly ridged or not",399
+bark,surface,5,Symplocos celastrifolia,"Bark smooth to scaly and lenticellate, brown or grey",401
+fruit,indumentum,5,Symplocos anomala,"sparsely, shortly pilose to glabrescent",399
+leaf,indumentum,5,Symplocos brachybotrys,both surfaces sparsely appressed-hairy to glabrescent,391
+terminal bud,description,4,Symplocos anomala,Terminal buds densely appressedly pale-brown pilose,399
+fruit,colour,3,Symplocos,"in many species epicarp blue to deep violet, sometimes black",390
+leaf apex,shape,3,Symplocos adenophylla,"apex attenuate, acumen curved, to 3 cm long",398
+leaf margin,description,3,Symplocos adenophylla,"margin slightly recurved, usually appearing very shallowly toothed or crenulate from base to apex due to the presence of densely set but hardly raised pellucid glands",397
+leaf margin,indumentum,3,Symplocos deflexa,"margin finely, sharply brown-gland-tipped toothed, recurved to revolute, densely appressedly long-pilose",411
+stamens,count,3,Symplocos buxifolia,stamens numerous,400
+corolla tube,size,2,Symplocos costatifructa,"corolla white when fresh, glabrous, tube to 0.75 mm long, lobes 5--6 x 2.5 mm",407
+fruit,size,2,Symplocos brachybotrys,Fruits c. 1 x 0.5 cm,391
+inner bark,description,2,Symplocos celastrifolia,"inner bark red to yellow, exuding white sap",401
+leaf,shape,2,Symplocos henschelii,"blade narrowly to broadly elliptic, (5.5--)7--16(--18.5) x (1--)3--6(--7.5) cm, slightly asymmetric at widest point",414
+leaf,surface,2,Symplocos iliaspaiensis,appearing bullate due to the raised or sunken lateral veins,416
+leaf apex,description,2,Symplocos gambliana,"apex abruptly obliquely acuminate, folded when dry",392
+petiole,size,2,Symplocos brachybotrys,Petiole 3--4 mm long,391
+stamens,arrangement,2,Symplocos,either connate into a long monadelphous tube (in subgen. Symplocos) or only connate at the very base into monadelphous or into pentadelphous (with the bundles alternate with the petals) tube (in su...,390
+stamens,colour,2,Symplocos cerasifolia,"stamens 50 or more, yellow when fresh",404
+stigma,colour,2,Symplocos costatifructa,"ovary glabrous, c. 1.5 mm high, c. 1 mm diameter, stigma yellow when fresh",407
+style,shape,2,Symplocos colombonensis,"style glabrous, thickened towards the base, 4--5 mm long",406
+acumen,shape,1,Symplocos borneensis,"apex rounded to slightly acuminate, acumen with a broad, rounded tip",399
+anther,shape,1,Symplocos,"anthers globose, 2-loculed, lengthwise dehiscent, introrse",390
+bark,colour,1,Symplocos iliaspaiensis,"Bark smooth, pale",416
+bark,description,1,Symplocos henschelii,"Bark smooth, pale grey, sometimes grey-brown, grey-green or brown, thin, soft",413
+bracts,count,1,Symplocos,Flowers subtended by a bract and 2 bracteoles (rarely several bracts and bracteoles by abortion of flowers),389
+bracts,size,1,Symplocos anomala,"bracts and bracteoles persistent, minute",399
+calyx lobes,count,1,Symplocos,"calyx tube very short, lobes 3--5, imbricate, persistent",389
+corolla,colour,1,Symplocos brachybotrys,"corolla white in bud, c. 6 mm long",391
+corolla lobes,arrangement,1,Symplocos,"lobes quincuncially imbricate, white, bluish or purplish",389
+embryo,description,1,Symplocos,"embryo straight or curved, cotyledons short, linear; endosperm copious",390
+filaments,colour,1,Symplocos iliaspaiensis,"stamens c. 30--100, anthers and filaments yellow",416
+flower,arrangement,1,Symplocos leochaii,"Flowers closely set, sessile",393
+flower,phenology,1,Symplocos,those on a single flowering shoot opening almost simultaneously,389
+fruit apex,shape,1,Symplocos leochaii,"Fruits cylindrical with apex narrowed then expanded below persistent, erect calyx lobes",393
+fruiting pedicel,size,1,Symplocos buxifolioides,Fruits solitary on a pedicel to 9 mm long,401
+habit,size,1,Symplocos johniana,Shrub less than 5 m tall,395
+heartwood,description,1,Symplocos crassipes,Sapwood pale yellow to orange; heartwood medium hard,408
+inflorescence,count,1,Symplocos johniana,Inflorescence a 1-flowered receme,395
+inflorescence,size,1,Symplocos gambliana,Inflorescences to 6 cm long,392
+leaf,arrangement,1,Symplocos costatifructa,"Leaves spirally arranged, mostly located at or near apex of twig",407
+leaf,description,1,Symplocos buxifolia,"Leaves spirally arranged, densely set",400
+leaf,venation,1,Symplocos,"simple, pinnately veined",389
+mesocarp,description,1,Symplocos,"mesocarp usually thin, sometimes thick and then often quite hard",390
+ovule,description,1,Symplocos,"ovules 2--4 in each locule, pendulous, anatropous-epitropous or amphitropous, unitegmic, tenuicellular",390
+pedicel,indumentum,1,Symplocos colombonensis,"Flowers: pedicel finely appressedly pubescent, 1--5 mm long",406
+pericarp,description,1,Symplocos odoratissima,pericarp thin and fleshy or thick and woody,421
+seed,description,1,Symplocos,"Seeds straight or curved, one in each developed locule",390
+stigma,shape,1,Symplocos,"style 1, stigma punctiform or peltate",390
+stone,surface,1,Symplocos,"stone sculptured or longitudinally ridged, occasionally smooth",390
+style,count,1,Symplocos,"style 1, stigma punctiform or peltate",390
