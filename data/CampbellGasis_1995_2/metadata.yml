@@ -1,0 +1,737 @@
+source:
+  dataset:
+    key: CampbellGasis_1995_2
+    bibtype: InBook
+    year: 1995
+    author: E. J. F. Campbell-Gasis
+    title: Juglandaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 233--244
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1017
+contributors:
+  data_collectors:
+    - last_name: Campbell-Gasis
+      given_name: E. J. F.
+      ORCID: .na
+      affiliation: c/o Forest Research Centre, Sabah Forestry Department, Sandakan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Juglandaceae
+    (Engelhardia) of Sabah and Sarawak, as part of the Tree Flora of Sabah and
+    Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and two sentences
+    of the genus Ecology paragraph (leaf fall and dispersal). The electronic
+    version is retyped text (no scan). The pages with the species descriptions
+    (237--244) were compared with their page renders: the measurements agree
+    with the text layer. Two leaflet sizes are impossible as printed
+    (Engelhardia danumensis p. 238, E. spicata var. aceriflora p. 244), in the
+    text layer and in the render alike. The text is not changed: the
+    impossible values are left out and asked about. The render comes from the
+    same electronic file, so a slip made when the 1995 print was retyped would
+    not show. A script checked that every clause is a verbatim part of the
+    text layer (hyphens at line ends joined, repairs applied) and that no word
+    of a description is left out. The caption of each figure was read from the
+    page image, for vouchers only. Each value keeps the clause it came from
+    (trait_value_raw), the source term (trait_value) and the page. Several
+    values are listed in text order, and alternatives qualified by a
+    commonness word are recorded on separate rows. A measured range is
+    recorded as minimum and maximum values, a single or 'c.' value as a mean
+    and 'to X' as a maximum; extreme values in brackets are kept as printed
+    extremes. Categorical values stated singly and without qualification in
+    the family or genus description are applied to the species where its own
+    description is silent (trait_scoring_method = inferred_from_family /
+    inferred_from_genus).
+  original_file:
+    Juglandaceae.pdf (E. J. F. Campbell-Gasis 1995, Tree Flora of Sabah and
+    Sarawak vol. 1, pp. 233--244; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method (from
+    rank_scored_from) and source_id. Taxon names are as printed. Family and
+    genus descriptions are kept as family- and genus-rank records as well as
+    copied to the species. Species values have population region Sabah and
+    Sarawak; family, genus and copied values have none. The leaves are
+    paripinnate and the characters of the blades are recorded with
+    entity_measured = leaflet; leaflet numbers are pairs. The nut is the fruit
+    (entity_measured = nut); the sizes of the winged bract attached to it have
+    no trait and stay unmapped. Golden scales are not hairs: twigs and leaves
+    'without hairs' are scored as glabrous even where scaly. Sizes of male
+    catkins are inflorescence_length with entity_measured = male catkin;
+    fruiting catkins have no trait. The flowers of E. danumensis, E.
+    kinabaluensis, E. mendalomensis and E. mersingensis are not known, so no
+    flower trait is copied to them. 'Evergreen' stays at genus rank, because
+    the genus Ecology has the trees 'often shortly deciduous'. Wind and insect
+    pollination are only suggested (p. 234) and not scored. The description of
+    E. spicata is that of its only variety in the region, var. aceriflora, and
+    is recorded at that rank. Colours of dried leaflets are not scored. The
+    lengths of the leaf-rachis, petiolules and acumen have no trait. Every
+    clause with no trait in config/traits.yml stays in raw/trait_data.csv as
+    an unmapped record (summary in raw/unmapped_terms.csv), as do the
+    Distribution, Ecology, Uses, Taxonomy and Vernacular names paragraphs
+    (raw/section_text.csv). Type and figure specimens are listed in
+    raw/CampbellGasis_1995_2_vouchers.csv. Unlabelled remarks after the
+    Ecology paragraph are in the same file as 'Remarks'.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour named is scored, in text order.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface; fissured scored as furrowed. Scaly, dippled, warty
+      and lenticellate have no level and stay unmapped.
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Wings of the bract attached to the nut, scored as wing_or_plume.
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Genus Ecology paragraph: fruits at least partially dispersed by wind.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther opening as stated; longitudinal slits scored as
+      longitudinal_slit.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flower colour as stated, yellow as yellow_orange.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      The same colour terms as flower_colour, in finer levels.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens of the male flower (entity_measured).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Perianth 4-lobed or flowers 4-merous.
+  - var_in: flower_perianth_whorls_count
+    unit_in: unit
+    trait_name: flower_perianth_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Perianth lobes of the female flower in two whorls, family description.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Male flowers faintly sweet scented.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary 2-carpellate, family description.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers unisexual, family description.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the nut (entity_measured), without the bract.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the nut (entity_measured).
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the nut (entity_measured); scales are not hairs, 'without
+      hairs' scored as glabrous.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Nut (Engelhardia) or drupe, as stated.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width or diameter of the nut (entity_measured), without the bract.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the male catkins (entity_measured).
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and branching as stated; 'catkin' has no level.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Apex of the leaflet (entity_measured); caudate, cuspidate and emarginate
+      have no level and stay unmapped.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement as stated.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Base of the leaflet (entity_measured); unequal scored as oblique,
+      subcordate as cordate; 'subequal' is not scored.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Paripinnate leaves scored as compound.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Texture of the leaflet (entity_measured) as stated.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the leaflet (entity_measured); scales are not hairs, 'without
+      hairs' scored as glabrous.
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Paripinnate leaves scored as pinnately_compound.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Margin of the leaflet (entity_measured) entire or toothed.
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaflet margin wavy or undulate scored as undulate; 'slightly wavy' is
+      not scored.
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Genus description (evergreen) and genus Ecology paragraph (often shortly
+      deciduous).
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Insertion of the leaflets (entity_measured); subopposite scored as
+      opposite.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the leaflet (entity_measured); every term of a compound shape
+      is scored, in text order.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules present or absent, as stated.
+  - var_in: leaflet_count
+    unit_in: unit
+    trait_name: leaflet_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pairs of leaflets (unit pairs) of a paripinnate leaf.
+  - var_in: leaflet_length
+    unit_in: unit
+    trait_name: leaflet_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaflet length; first dimension of 'L x W'. Position of the leaflet in
+      entity_measured where stated.
+  - var_in: leaflet_width
+    unit_in: unit
+    trait_name: leaflet_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaflet width; second dimension of 'L x W'. Position of the leaflet in
+      entity_measured where stated.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the leaf rachis up to the first leaflet.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated; treelet and small tree scored as tree.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Maximum height as printed ('to X m').
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed 1, family description.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trunk base with buttresses scored as buttressed, with flutes as fluted.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the twigs (entity_measured); scales are not hairs, 'without
+      hairs' scored as glabrous.
+substitutions:
+  - trait_name: bark_colour
+    find: 'dark chocolate-brown'
+    replace: 'brown_dark'
+  - trait_name: bark_colour
+    find: 'dark chocolate-brown or black'
+    replace: 'brown_dark black'
+  - trait_name: bark_colour
+    find: 'grey blackish'
+    replace: 'grey black'
+  - trait_name: bark_colour
+    find: 'grey brown reddish'
+    replace: 'grey brown red'
+  - trait_name: bark_colour
+    find: 'grey reddish brown'
+    replace: 'grey red brown'
+  - trait_name: bark_colour
+    find: 'light brown-grey'
+    replace: 'brown grey'
+  - trait_name: bark_colour
+    find: 'pale brown-grey'
+    replace: 'brown grey'
+  - trait_name: bark_colour
+    find: 'pale brown-grey to reddish brown'
+    replace: 'brown grey red'
+  - trait_name: bark_colour
+    find: 'pale grey brown-grey red-brown'
+    replace: 'grey brown red'
+  - trait_name: bark_colour
+    find: 'pale orange-brown'
+    replace: 'orange brown'
+  - trait_name: bark_texture
+    find: 'smooth fissured flakes'
+    replace: 'smooth furrowed flaky'
+  - trait_name: dispersal_appendage
+    find: 'wings'
+    replace: 'wing_or_plume'
+  - trait_name: dispersal_syndrome
+    find: 'dispersed by wind'
+    replace: 'anemochory'
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinally'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'yellow or green'
+    replace: 'yellow_orange green'
+  - trait_name: flower_scent_production
+    find: 'sweet scented'
+    replace: 'scent_produced'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'globose to transversely ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'transversely ellipsoid'
+    replace: 'ellipsoid'
+  - trait_name: fruit_surface_hairs
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'without hairs'
+    replace: 'glabrous'
+  - trait_name: inflorescence_type
+    find: 'paniculate axillary'
+    replace: 'panicle axillary'
+  - trait_name: inflorescence_type
+    find: 'terminal paniculate'
+    replace: 'terminal panicle'
+  - trait_name: leaf_apex_shape
+    find: 'acute to acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'acute to long-acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'acute to shortly acuminate'
+    replace: 'acute acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'long-acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'short- to long-acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'shortly acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_arrangement
+    find: 'spirally arranged'
+    replace: 'spiral'
+  - trait_name: leaf_base_shape
+    find: 'acute to round'
+    replace: 'acute rounded'
+  - trait_name: leaf_base_shape
+    find: 'acute to round, very unequal'
+    replace: 'acute rounded oblique'
+  - trait_name: leaf_base_shape
+    find: 'acute to wedge-shaped, very unequal'
+    replace: 'acute cuneate oblique'
+  - trait_name: leaf_base_shape
+    find: 'acute wedge-shaped'
+    replace: 'acute cuneate'
+  - trait_name: leaf_base_shape
+    find: 'round'
+    replace: 'rounded'
+  - trait_name: leaf_base_shape
+    find: 'rounded to subcordate unequal'
+    replace: 'rounded cordate oblique'
+  - trait_name: leaf_base_shape
+    find: 'rounded to subcordate, very unequal'
+    replace: 'rounded cordate oblique'
+  - trait_name: leaf_base_shape
+    find: 'unequal'
+    replace: 'oblique'
+  - trait_name: leaf_base_shape
+    find: 'very unequal'
+    replace: 'oblique'
+  - trait_name: leaf_compoundness
+    find: 'paripinnate'
+    replace: 'compound'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'papery'
+    replace: 'chartaceous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'glabrous hirsute'
+    replace: 'glabrous hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'without hairs'
+    replace: 'glabrous'
+  - trait_name: leaf_lamina_division
+    find: 'paripinnate'
+    replace: 'pinnately_compound'
+  - trait_name: leaf_margin_posture
+    find: 'wavy'
+    replace: 'undulate'
+  - trait_name: leaf_phyllotaxis
+    find: 'alternate to opposite'
+    replace: 'alternate opposite'
+  - trait_name: leaf_phyllotaxis
+    find: 'alternate to subopposite'
+    replace: 'alternate opposite'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite'
+    replace: 'opposite'
+  - trait_name: leaf_phyllotaxis
+    find: 'subopposite to opposite'
+    replace: 'opposite'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate'
+    replace: 'elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate falcate'
+    replace: 'elliptical obovate falcate'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic'
+    replace: 'ovate elliptical'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules none'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: stem_base_form
+    find: 'buttresses'
+    replace: 'buttressed'
+  - trait_name: stem_base_form
+    find: 'flutes'
+    replace: 'fluted'
+  - trait_name: stem_hairs
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'without hairs'
+    replace: 'glabrous'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: two leaflet sizes are impossible as printed. Engelhardia
+    danumensis has leaflets "2.4--7 x 1.5--1.5 cm" (p. 238): only the length
+    is scored. E. spicata var. aceriflora has "(6--)4--16(--30) x
+    (3--)1.5--6(--8) cm" (p. 244): scored as 4--16(--30) x 1.5--6(--8) cm,
+    without the lower extremes. What are the right values?
+  question2: |
+    For botanists: the leaf stalk of Engelhardia is given as a part of the
+    rachis, "Leaf rachis (8--)13--23(--32) cm long, 3.5--11 cm to first
+    leaflet" (E. apoensis, p. 237). The length up to the first leaflet is
+    scored as petiole length in all nine species. Agree?
+  question3: |
+    For botanists: Engelhardia is described as "evergreen trees", but is
+    "often shortly deciduous and then flowering" (p. 234). Both are scored for
+    the genus (deciduous as 'often') and neither is copied to the species.
+    Agree?
+  question4: |
+    For botanists: the leaves of Engelhardia roxburghiana have "pale yellow to
+    orange hairs", but the midrib and veins of its leaflets are "without
+    hairs" (p. 242). The leaf hairs are not scored. Are the blades glabrous,
+    with hairs on the rachis only?

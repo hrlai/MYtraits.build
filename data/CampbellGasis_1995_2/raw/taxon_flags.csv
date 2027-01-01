@@ -1,0 +1,12 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Juglandaceae,family,accepted,17,
+Engelhardia,genus,accepted,23,
+Engelhardia apoensis,species,accepted,46,
+Engelhardia danumensis,species,accepted,31,
+Engelhardia kinabaluensis,species,accepted,36,
+Engelhardia mendalomensis,species,accepted,38,
+Engelhardia mersingensis,species,accepted,34,
+Engelhardia rigida,species,accepted,45,
+Engelhardia roxburghiana,species,accepted,48,
+Engelhardia serrata,species,accepted,50,
+Engelhardia spicata var. aceriflora,variety,accepted,45,The only variety of E. spicata in the region; the description (p. 244) is scored at its rank.

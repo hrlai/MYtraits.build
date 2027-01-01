@@ -1,0 +1,59 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+fruit bract,description,11,Juglandaceae,"Fruit a drupe or in Engelhardia a small nut, attached to an enlarged wing-like 3--4-lobed bract",233
+section,text,11,Juglandaceae,"7 genera and about 60 species, chiefly in north temperate regions in both the Old and New World, with a few species in the tropics. In Sabah and Sarawak, represented by one genus, Engelhardia, with...",233
+twigs,indumentum,11,Juglandaceae,"leaves, young twigs and reproductive parts mostly lepidote with golden yellow glandular scales",233
+lateral veins,description,10,Engelhardia,veins often faintly looping near margin,234
+leaflet,presence,10,Engelhardia,vein axils often with tufted domatia (visible with a X10 hand lens),234
+perianth,description,10,Juglandaceae,"male: perianth often reduced or irregular, stamens 4--13 (in Asiatic species) and sessile or on short filaments",233
+fruit bract,size,9,Engelhardia apoensis,"bracts with hairs and scales, abaxial wings 55--75 x 12--15 mm, lateral wings 28--35 x 8 mm, adaxial lobes entire to shallowly 4-lobed, hiding top of nut",237
+fruit stalk,size,9,Engelhardia apoensis,Fruits sessile to 3-mm-stalked,237
+infructescence,description,9,Engelhardia apoensis,"fruiting catkins (8--)12--19(--30) cm long, peduncle and rachis scaly and hairy",237
+infructescence,size,9,Engelhardia apoensis,"fruiting catkins (8--)12--19(--30) cm long, peduncle and rachis scaly and hairy",237
+intercostal veins,description,9,Engelhardia apoensis,"intercostal veins net- to ladder-like, above visible, below sometimes invisible",237
+leaflet,indumentum,9,Engelhardia,"Young twigs, leaves and inflorescences covered in golden or orange scurfy scales and pale yellow and orange hairs (visible with a X10 hand lens)",234
+leaflet,size,9,Engelhardia apoensis,"gradually decreasing a little in size towards base, drying orange-brown to dark chocolate-brown below",237
+petiolule,size,9,Engelhardia apoensis,"petiolule (1--)2--3(--4) mm long, with dense to occasional scales and hairs",237
+rachis,size,9,Engelhardia apoensis,"Leaf rachis (8--)13--23(--32) cm long, 3.5--11 cm to first leaflet, thickened at base, densely to occasionally covered in scales and occasional hairs",237
+buttress,size,8,Engelhardia,"buttresses thin, small, but sometimes large, steep, thick and branching",234
+inner bark,colour,8,Engelhardia,"inner bark from yellow to pinkish to brown, fibrous",234
+leaflet,colour,8,Engelhardia apoensis,"gradually decreasing a little in size towards base, drying orange-brown to dark chocolate-brown below",237
+leaflet,shape,8,Juglandaceae,leaflet blade often slightly asymmetric,233
+petiolule,indumentum,8,Engelhardia apoensis,"petiolule (1--)2--3(--4) mm long, with dense to occasional scales and hairs",237
+sapwood,colour,8,Engelhardia,"Sapwood white to yellow, soft to hard",234
+leaflet,venation,6,Engelhardia danumensis,"margin entire, undulate, marginal vein not thickened",238
+crown,shape,4,Engelhardia,"crown generally oblong to hemispherical, rather obtuse, with somewhat twisted branches",234
+flower,description,4,Engelhardia danumensis,"Inflorescences axillary, flowers not known",238
+anthers,indumentum,3,Engelhardia apoensis,"stamens 9, anthers scaly and hairy",237
+inflorescence,indumentum,3,Engelhardia apoensis,"Inflorescences axillary, scaly and hairy",237
+bark,colour,2,Engelhardia,"Bark from pale grey through brown-grey to red-brown, smooth to fissured, peeling off in small, rectangular, papery flakes, often purplish",234
+bark,texture,2,Engelhardia mersingensis,"Bark pale orange-brown, thin, powdery",240
+bole,shape,2,Engelhardia,bole columnar at first but later often of poor form with short flutes,234
+filaments,indumentum,2,Engelhardia roxburghiana,"filaments equal to unequal, 0.3--0.5 mm long, glabrous, faintly sweet scented",242
+inflorescence,count,2,Engelhardia roxburghiana,"male catkins 8--10 per inflorescence, 9--10 cm long, peduncle slender, scaly but without hairs",242
+inflorescence,sex,2,Juglandaceae,with flowers of one sex or both sexes in the same inflorescence,233
+peduncle,indumentum,2,Engelhardia apoensis,"male catkins 9--20 cm long, peduncle densely scaly and hairy",237
+perianth,fusion,2,Juglandaceae,"female: perianth lobes in 2 whorls, partly connate with the 2-carpellate ovary",233
+bracts,shape,1,Juglandaceae,"Flowers unisexual, in axils of 3-lobed bracts; perianth 4-lobed",233
+buttress,shape,1,Engelhardia mersingensis,"buttresses tall, sinuate and branching",240
+cotyledons,shape,1,Juglandaceae,"Seed 1, without endosperm; cotyledons often much contorted",233
+exudate,colour,1,Engelhardia roxburghiana,"exudate clear, white",242
+filaments,size,1,Juglandaceae,"male: perianth often reduced or irregular, stamens 4--13 (in Asiatic species) and sessile or on short filaments",233
+flower,size,1,Engelhardia,"Flowers 4- merous, tiny, often yellow or green, perianth inconspicuous",234
+inflorescence,arrangement,1,Juglandaceae,male catkins usually pendulous; female catkins erect at least initially,233
+inflorescence,description,1,Juglandaceae,"Inflorescence a panicle of catkins, axillary or occasionally terminal",233
+leaflet,surface,1,Engelhardia rigida,"thickly leathery, often somewhat bullate",241
+leaflet,texture,1,Engelhardia serrata,chartaceous in young trees to leathery in older trees,243
+nut,indumentum,1,Engelhardia,"pericarp set with scales or hairs, or both",234
+ovary,description,1,Juglandaceae,"carpels 1- locular with an incomplete transverse septum, ovule 1",233
+ovule,count,1,Juglandaceae,"carpels 1- locular with an incomplete transverse septum, ovule 1",233
+ovule,description,1,Engelhardia,"female: perianth partly connate with the ovary and fused to a small one-sided 3-lobed bract, ovule erect and conical with a broad base",234
+perianth,size,1,Engelhardia roxburghiana,perianth-lobes 1--1.5 mm across,242
+petiolule,presence,1,Engelhardia,"leaflets 2--7 pairs, alternate to subopposite, sessile or stalked",234
+plant,glands,1,Juglandaceae,Trees with aromatic tissues,233
+rachis,description,1,Engelhardia,Leaves often with a small protuberance at the apex of the rachis,234
+seed,description,1,Juglandaceae,"Seed 1, without endosperm; cotyledons often much contorted",233
+stamens,arrangement,1,Engelhardia roxburghiana,"stamens 8--12, inserted (2--)3 at the base of each perianth-lobe",242
+stamens,description,1,Engelhardia,"male: stamens 4--13, attached to the fused perianth-bract structure",234
+stigma,count,1,Juglandaceae,"stigmas 2(--4) in Engelhardia, persistent, papillose, or 4, sessile",233
+style,count,1,Juglandaceae,"style 1, short or absent",233
+twigs,description,1,Engelhardia,Twigs often with conspicuous leaf-scars and cream to orange lenticels,234

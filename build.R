@@ -97,6 +97,10 @@ CampbellGasis_1995_config <- dataset_configure("data/CampbellGasis_1995/metadata
 CampbellGasis_1995_raw <- dataset_process("data/CampbellGasis_1995/data.csv", CampbellGasis_1995_config, schema, resource_metadata, unit_conversions)
 CampbellGasis_1995 <- dataset_update_taxonomy(CampbellGasis_1995_raw, taxon_list)
 
+CampbellGasis_1995_2_config <- dataset_configure("data/CampbellGasis_1995_2/metadata.yml", definitions)
+CampbellGasis_1995_2_raw <- dataset_process("data/CampbellGasis_1995_2/data.csv", CampbellGasis_1995_2_config, schema, resource_metadata, unit_conversions)
+CampbellGasis_1995_2 <- dataset_update_taxonomy(CampbellGasis_1995_2_raw, taxon_list)
+
 CampbellGasis_1996_config <- dataset_configure("data/CampbellGasis_1996/metadata.yml", definitions)
 CampbellGasis_1996_raw <- dataset_process("data/CampbellGasis_1996/data.csv", CampbellGasis_1996_config, schema, resource_metadata, unit_conversions)
 CampbellGasis_1996 <- dataset_update_taxonomy(CampbellGasis_1996_raw, taxon_list)
@@ -116,6 +120,10 @@ Cheek_2012 <- dataset_update_taxonomy(Cheek_2012_raw, taxon_list)
 Chung_1995_config <- dataset_configure("data/Chung_1995/metadata.yml", definitions)
 Chung_1995_raw <- dataset_process("data/Chung_1995/data.csv", Chung_1995_config, schema, resource_metadata, unit_conversions)
 Chung_1995 <- dataset_update_taxonomy(Chung_1995_raw, taxon_list)
+
+Chung_1995_2_config <- dataset_configure("data/Chung_1995_2/metadata.yml", definitions)
+Chung_1995_2_raw <- dataset_process("data/Chung_1995_2/data.csv", Chung_1995_2_config, schema, resource_metadata, unit_conversions)
+Chung_1995_2 <- dataset_update_taxonomy(Chung_1995_2_raw, taxon_list)
 
 Chung_2002_config <- dataset_configure("data/Chung_2002/metadata.yml", definitions)
 Chung_2002_raw <- dataset_process("data/Chung_2002/data.csv", Chung_2002_config, schema, resource_metadata, unit_conversions)
@@ -293,6 +301,10 @@ Parris_2010_config <- dataset_configure("data/Parris_2010/metadata.yml", definit
 Parris_2010_raw <- dataset_process("data/Parris_2010/data.csv", Parris_2010_config, schema, resource_metadata, unit_conversions)
 Parris_2010 <- dataset_update_taxonomy(Parris_2010_raw, taxon_list)
 
+Pereira_1995_config <- dataset_configure("data/Pereira_1995/metadata.yml", definitions)
+Pereira_1995_raw <- dataset_process("data/Pereira_1995/data.csv", Pereira_1995_config, schema, resource_metadata, unit_conversions)
+Pereira_1995 <- dataset_update_taxonomy(Pereira_1995_raw, taxon_list)
+
 Pereira_1996_config <- dataset_configure("data/Pereira_1996/metadata.yml", definitions)
 Pereira_1996_raw <- dataset_process("data/Pereira_1996/data.csv", Pereira_1996_config, schema, resource_metadata, unit_conversions)
 Pereira_1996 <- dataset_update_taxonomy(Pereira_1996_raw, taxon_list)
@@ -376,6 +388,10 @@ Thomas_1995_2 <- dataset_update_taxonomy(Thomas_1995_2_raw, taxon_list)
 Tipot_1995_config <- dataset_configure("data/Tipot_1995/metadata.yml", definitions)
 Tipot_1995_raw <- dataset_process("data/Tipot_1995/data.csv", Tipot_1995_config, schema, resource_metadata, unit_conversions)
 Tipot_1995 <- dataset_update_taxonomy(Tipot_1995_raw, taxon_list)
+
+Tipot_1995_2_config <- dataset_configure("data/Tipot_1995_2/metadata.yml", definitions)
+Tipot_1995_2_raw <- dataset_process("data/Tipot_1995_2/data.csv", Tipot_1995_2_config, schema, resource_metadata, unit_conversions)
+Tipot_1995_2 <- dataset_update_taxonomy(Tipot_1995_2_raw, taxon_list)
 
 Turner_2014_config <- dataset_configure("data/Turner_2014/metadata.yml", definitions)
 Turner_2014_raw <- dataset_process("data/Turner_2014/data.csv", Turner_2014_config, schema, resource_metadata, unit_conversions)
@@ -464,11 +480,13 @@ MYtraits_raw <- traits.use::bind_databases(
   Burslem_2022,
   Burslem_2022_2,
   CampbellGasis_1995,
+  CampbellGasis_1995_2,
   CampbellGasis_1996,
   Carle_2025,
   Chai_2002,
   Cheek_2012,
   Chung_1995,
+  Chung_1995_2,
   Chung_2002,
   Coode_2018,
   DeKok_2023,
@@ -513,6 +531,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010_2,
   Numata_2000,
   Parris_2010,
+  Pereira_1995,
   Pereira_1996,
   Phoon_2012,
   Pinard_2002,
@@ -534,6 +553,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Thomas_1995,
   Thomas_1995_2,
   Tipot_1995,
+  Tipot_1995_2,
   Turner_2014,
   Wilkie_2011,
   Wong_1995,

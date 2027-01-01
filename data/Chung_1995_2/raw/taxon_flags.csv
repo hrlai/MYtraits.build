@@ -1,0 +1,12 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Oxalidaceae,family,accepted,25,
+Oxalis,genus,key annotation,1,"Annotated only in the key to genera (p. 288), no detailed treatment; only the habit is scored, at genus rank."
+Biophytum,genus,key annotation,2,"Annotated only in the key to genera (p. 288), no detailed treatment; only the habit is scored, at genus rank."
+Dapania,genus,key annotation,1,"Annotated only in the key to genera (p. 288), no detailed treatment; only the habit is scored, at genus rank."
+Averrhoa,genus,key annotation,1,"Annotated only in the key to genera (p. 289), no detailed treatment; only the habit is scored, at genus rank. Both species are cultivated fruit trees."
+Sarcotheca,genus,accepted,16,
+Sarcotheca diversifolia,species,accepted,78,
+Sarcotheca glauca,species,accepted,79,
+Sarcotheca macrophylla,species,accepted,75,
+Sarcotheca ochracea,species,accepted,74,
+Sarcotheca rubrinervis,species,accepted,71,

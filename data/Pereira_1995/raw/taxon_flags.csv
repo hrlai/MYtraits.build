@@ -1,0 +1,11 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Staphyleaceae,family,accepted,19,
+Turpinia,genus,accepted,24,
+Turpinia borneensis,species,accepted,90,
+Turpinia calciphila,species,accepted,56,'Flowers not known in mature state' (p. 457): no flower trait is copied from the genus or family.
+Turpinia grandis,species,accepted,87,
+Turpinia nitida,species,accepted,90,
+Turpinia sphaerocarpa,species,accepted,93,
+Turpinia stipulacea,species,accepted,81,
+Turpinia sphaerocarpa var. sphaerocarpa,variety,infraspecific annotation,0,"Annotated only in the key to varieties (p. 461); the full description is that of the species. Annotation kept unmapped, no trait scored."
+Turpinia sphaerocarpa var. microcerotis,variety,infraspecific annotation,0,"Annotated only in the key to varieties (p. 461); the full description is that of the species. Annotation kept unmapped, no trait scored."
