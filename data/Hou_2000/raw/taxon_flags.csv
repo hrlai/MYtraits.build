@@ -19,11 +19,11 @@ Cynometra ramiflora,species,accepted,0,No species description: the one infraspec
 Cynometra ramiflora var. ramiflora,variety,accepted,29,Only infraspecific taxon in Sabah and Sarawak; its description is the local description of the species.
 Dialium hydnocarpoides,species,accepted,47,
 Dialium indum,species,accepted,41,
-Dialium indum var. bursa,variety,accepted,41,Variety treated in a key annotation (distribution and ecology only); species rows inherited.
-Dialium indum var. indum,variety,accepted,41,Variety treated in a key annotation (distribution and ecology only); species rows inherited.
+Dialium indum var. bursa,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dialium indum var. indum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dialium kunstleri,species,accepted,42,
-Dialium kunstleri var. kunstleri,variety,accepted,42,Variety treated in a key annotation (distribution and ecology only); species rows inherited.
-Dialium kunstleri var. trifoliolatum,variety,accepted,42,Variety treated in a key annotation (distribution and ecology only); species rows inherited.
+Dialium kunstleri var. kunstleri,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dialium kunstleri var. trifoliolatum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dialium platysepalum,species,accepted,44,
 Dialium procerum,species,accepted,40,
 Intsia bijuga,species,accepted,54,

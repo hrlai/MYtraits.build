@@ -340,7 +340,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?diam(eter|\\.)?")
       if (!is.na(d)) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?diam.*"),
           cq_text = x
         ))
@@ -1149,8 +1149,7 @@ taxa <- paras |>
   )
 # copy-down members: taxa with their own description (the two single
 # infraspecific taxa stand for their species) and the varieties annotated in a
-# key, which inherit the species rows (Ashton_2004 treatment of key
-# annotations)
+# key, which are not scored (flora_unscore_key_taxa())
 members <- taxa |>
   filter(has_description | rank != "species") |>
   transmute(block, genus, group = NA_character_, species, rank)
@@ -1170,15 +1169,10 @@ copied <- flora_copy_down(
   members = members
 )
 
-inherited <- flora_inherit_infraspecific(
-  own,
-  members |> filter(block %notin% desc_paras$block)
-)
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   pheno_rows |> mutate(rank_scored_from = NA_character_),
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
@@ -1220,6 +1214,7 @@ out <- bind_rows(
     notes,
     source_id = NA_character_
   ) |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1264,7 +1259,7 @@ flags <- taxa |>
       rank != "species" & has_description ~
         "Only infraspecific taxon in Sabah and Sarawak; its description is the local description of the species.",
       rank != "species" ~
-        "Variety treated in a key annotation (distribution and ecology only); species rows inherited.",
+        "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         unnumbered ~ "Only species of its genus in the region; heading unnumbered.",
       TRUE ~ ""
