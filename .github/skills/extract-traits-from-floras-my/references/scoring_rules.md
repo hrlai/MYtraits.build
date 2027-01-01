@@ -188,6 +188,15 @@ row (step 6), and the undecided cases ("Open questions for the user").
   Trunk to 2--3 m tall", "Shrubs with stems 30--60 cm tall") is
   `plant_height` with `entity_measured = trunk` or `stem`, as for tree
   ferns.
+- **Trunk diameters** (user, 2027-01-01; Bramley_2022 question 8). A trunk,
+  bole or stem diameter with no height of measurement ("bole to 65 cm diam.",
+  "fluted bole to 1.2 m diam.") is `stem_diameter`, as in the AusTraits sister
+  skill, with a note that no height is stated. Use
+  `plant_diameter_breast_height` only when the text prints "dbh" or "breast
+  height" ("bole to 35 cm dbh", *Callicarpa pentandra*). Diameters of climbing
+  stems and herbs are not scored. The other 54 flora datasets that use
+  `plant_diameter_breast_height` still have it, with or without a printed
+  "dbh", until the follow-up PR (#363).
 - **Mapping misfits** (record every one as a metadata question):
   `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`; fruit,
   seed or bud "diameter" -> `fruit_width` / `seed_width` / `bud_width` (user,
@@ -487,21 +496,20 @@ of small flowers (florets) inside a ring of bracts.
   up to 15 m tall, or strangler" scores tree and hemiepiphyte); "with free
   hanging aerial roots" -> `root_system_type = aerial_roots`, "without ..."
   -> `aerial_roots_absent`, "without or with" not scored.
-- **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall"
-  goes to `plant_height_climbing_plant`, not `plant_height`. So does the stem
-  length of a climber ("Herbaceous twiner. Stems 2--5 m long", *Ipomoea
-  hederifolia*), with a note. For a plant that trails on the ground ("Stems
-  prostrate, rooting at nodes, 20--40 cm", *Evolvulus nummularius*) it is
-  `stem_length` (user, 2026-12-31; Staples_2015 question 3). Stem diameter
-  of climbing stems is not `stem_diameter` (measured at the plant base):
-  keep it unmapped. Tendrils that support the stems are
+- **Climbers** (provisional, Cheek_2012 question 2). "Climber to 15 m tall" goes
+  to `plant_height_climbing_plant`, not `plant_height`. So does the stem length
+  of a climber ("Herbaceous twiner. Stems 2--5 m long", *Ipomoea hederifolia*),
+  with a note. For a plant that trails on the ground ("Stems prostrate, rooting
+  at nodes, 20--40 cm", *Evolvulus nummularius*) it is `stem_length` (user,
+  2026-12-31; Staples_2015 question 3). Stem diameter of climbing stems is not
+  `stem_diameter`: keep it unmapped. Tendrils that support the stems are
   `plant_climbing_mechanism = tendrils`; "climbing by adventitious roots"
   (Freycinetia) is `adventitious_roots` (user, 2026-10-30). "Vine" ->
   `climber_herbaceous` unless stated woody; "liana" or "woody climber" ->
-  `climber_woody`; drop the generic `climber` when a specific one is
-  scored. A qualified climbing habit is a growth-form alternative: "shrub,
-  rarely climbing" -> shrub `usually` + climber `rarely` ("climbing",
-  "scandent" and "twining" count; "scrambling" alone does not).
+  `climber_woody`; drop the generic `climber` when a specific one is scored. A
+  qualified climbing habit is a growth-form alternative: "shrub, rarely
+  climbing" -> shrub `usually` + climber `rarely` ("climbing", "scandent" and
+  "twining" count; "scrambling" alone does not).
 - **Clumping is not clonality** (user, 2026-10-30). "Clustering",
   "clump-forming", "forming thickets" stay unmapped unless the text names a
   spreading organ (stolons, suckers, a spreading rhizome); then score
