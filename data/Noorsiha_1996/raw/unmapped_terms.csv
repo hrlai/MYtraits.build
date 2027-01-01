@@ -1,0 +1,53 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,4,Myricaceae,"A monogeneric family (or with 2--4 genera according to some botanists) with about 50 species, distributed in temperate, subtropical, and tropical regions worldwide, except in Australia.",245
+female flowers,arrangement,3,Myrica,"female flowers in clusters of 3--8, subtended by a bract, staminodes absent",246
+inflorescence,branching,3,Myrica,"Inflorescences axillary, simple or branched paniculate spikes, unisexual (or bisexual, where the male flowers are located on the lower part of the rachis; rare in Sabah and Sarawak)",246
+pistillode,presence,3,Myrica,pistillodes absent or rarely present,246
+stigma,shape,3,Myrica,"style short, 2-branched, stigmatose on inner side, stigmas 2, ovate-triangular, subulate or filiform",246
+bract,indumentum,2,Myrica esculenta,"bracts ovate-triangular, 1.5--2.5 x 1--1.5 mm, densely hairy",247
+bract,shape,2,Myrica esculenta,"bracts ovate-triangular, 1.5--2.5 x 1--1.5 mm, densely hairy",247
+fruit,description,2,Myrica esculenta,"pericarp warty, yellow, pulpy with a sweet-sourish taste when fresh",247
+fruit,shape,2,Myrica esculenta,"Fruits ellipsoid-globose, 1--2 x 1 cm, slightly flattened, dark bright red when mature",247
+intercostal veins,description,2,Myrica esculenta,"intercoastal veins reticulate, reddish brown, conspicuous on both surfaces",247
+lateral veins,description,2,Myrica esculenta,"lateral veins 5--12 pairs, reddish brown, slender, thinly hairy, arching and looping near the margin, prominent below",247
+leaf,glands,2,Myrica esculenta,"thin-coriaceous, dark green and shiny above, sparsely hairy or glabrous and sparsely glandular on both surfaces, sometimes pitted",247
+leaf,surface,2,Myrica esculenta,"thin-coriaceous, dark green and shiny above, sparsely hairy or glabrous and sparsely glandular on both surfaces, sometimes pitted",247
+midrib,surface,2,Myrica esculenta,"midrib flat or slightly depressed above, thick and prominent below, densely hairy on both sides",247
+ovary,indumentum,2,Myrica esculenta,"ovary densely hairy when young, styles reflexed",247
+pericarp,colour,2,Myrica esculenta,"pericarp warty, yellow, pulpy with a sweet-sourish taste when fresh",247
+petiole,indumentum,2,Myrica esculenta,"petioles stout, 0.2--1.2 cm long, densely tomentose, sometimes glabrous",247
+trunk,shape,2,Myrica esculenta,bole often twisted and crooked,246
+twigs,glands,2,Myrica esculenta,"terminal buds densely clothed with long, thin hairs and scattered yellow, peltate glands",247
+bracteole,count,1,Myrica,"perianth absent, or the female flower with 2–few sepaloid, whorled bracteoles",246
+bracteole,description,1,Myrica javanica,"bracteoles 2, adhered to the ovary, ovate, long-hairy along the margin, glandular",249
+bracteole,indumentum,1,Myrica esculenta,"bracteoles ovate-triangular, c. 1.5 x 1 mm, long-hairy outside",247
+bracteole,shape,1,Myrica esculenta,"bracteoles ovate-triangular, c. 1.5 x 1 mm, long-hairy outside",247
+crown,shape,1,Myrica esculenta,crown uneven or oblong,246
+filaments,indumentum,1,Myrica javanica,"Flowers: males yellow turning to red, stamens 3--4, filaments 1--1.5 mm long, most part united into a short, thick staminal column, densely tomentose and yellowish glandular, pistillodes absent",249
+flower,colour,1,Myrica esculenta,"Flowers: males yellowish red, turning to brown on drying, stamens 2--4, filaments 0.25--0.5 mm long, united at base, pistillodes absent",247
+flower,sex,1,Myrica,or rarely bisexual (New Caledonian taxa),246
+fruit,glands,1,Myrica javanica,"Fruits red-brown to black, ovoid-globose or broadly ellipsoid, c. 0.5 cm diameter, slightly flattened, minutely warty, glabrous, glandular",249
+fruit,surface,1,Myrica,"pericarp often warty, warts waxy",246
+inflorescence,sex,1,Myrica,"Inflorescences axillary, simple or branched paniculate spikes, unisexual (or bisexual, where the male flowers are located on the lower part of the rachis; rare in Sabah and Sarawak)",246
+inner bark,colour,1,Myrica javanica,inner bark red; sapwood white,249
+juvenile leaf,division,1,Myrica esculenta,"Leaves of saplings and seedlings are very different from those of mature trees: blades 19--23 x 3.5--5 cm, margins deeply, pinnately incised",247
+juvenile leaf,venation,1,Myrica esculenta,lateral veins to 15 pairs,247
+leaf,colour,1,Myrica javanica,"Leaves thick-coriaceous, glabrous, sometimes darker below, densely glandular on both surfaces, sometimes shallowly pitted",249
+leaf,venation,1,Myrica,"or sometimes deeply pinnately lobed, pinnately veined",246
+leaf apex,shape,1,Myrica javanica,"base acute, margin serrate or crenate, apex rounded or slightly emarginate",249
+midrib,indumentum,1,Myrica esculenta,"midrib flat or slightly depressed above, thick and prominent below, densely hairy on both sides",247
+ovary,description,1,Myrica,to rarely superior (non-Malesian taxa),246
+ovary,shape,1,Myrica javanica,"ovary ovoid-ellipsoid, 0.5--2 mm, hairy, style spreading",249
+ovules,description,1,Myrica,"ovules one in each locule, erect, basal, orthotropous, or pendulous-anatropous",246
+perianth,presence,1,Myrica,"perianth absent, or the female flower with 2–few sepaloid, whorled bracteoles",246
+plant,description,1,Myrica,"Monoecious or dioecious trees or shrubs, often strongly aromatic",245
+plant,glands,1,Myrica,"young parts often covered with yellow, peltate, scale-like glands",245
+sapwood,colour,1,Myrica javanica,inner bark red; sapwood white,249
+seed,description,1,Myrica,"testa membranous; endosperm scanty to absent; embryo straight, cotyledons flat-convex, radicle short",246
+staminode,presence,1,Myrica,"female flowers in clusters of 3--8, subtended by a bract, staminodes absent",246
+stipule,persistence,1,Myrica esculenta,"stipules ovate-lanceolate, 0.5--0.75 cm long, caducous",247
+stipule,shape,1,Myrica esculenta,"stipules ovate-lanceolate, 0.5--0.75 cm long, caducous",247
+style,branching,1,Myrica,"style short, 2-branched, stigmatose on inner side, stigmas 2, ovate-triangular, subulate or filiform",246
+style,description,1,Myrica esculenta,"ovary densely hairy when young, styles reflexed",247
+twigs,colour,1,Myrica javanica,"Twigs reddish brown, glabrous, sparsely glandular",249
+twigs,indumentum,1,Myrica esculenta,Twigs and,246

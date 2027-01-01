@@ -1,0 +1,10 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Ixonanthes petiolaris,type,L,908.126–1336,Praetorius,s.n.,,,,,"Type, p.177",No status word or locality printed
+Ixonanthes petiolaris,figure specimen,,,,SAN 50411,,,,,"Figure caption, p.178","Fig. 1A, B"
+Ixonanthes petiolaris,figure specimen,,,,SAN 44751,,,,,"Figure caption, p.178","Fig. 1C, D"
+Ixonanthes petiolaris,figure specimen,,,,SAN 40370,,,,,"Figure caption, p.178",Fig. 1E--I
+Ixonanthes reticulata,type,L,,Jack,s.n.,,"Sumatra, Tapanuli",,Indonesia,"Type, p.177",No status word printed
+Ixonanthes reticulata,figure specimen,,,,S. 34367,,,,,"Figure caption, p.179",Fig. 2A
+Ixonanthes reticulata,figure specimen,,,,SAN 73585,,,,,"Figure caption, p.179",Fig. 2B
+Ixonanthes reticulata,figure specimen,,,,SAN 39762,,,,,"Figure caption, p.179",Fig. 2C
+Ixonanthes reticulata,figure specimen,,,,S. 13482,,,,,"Figure caption, p.179",Fig. 2D--G

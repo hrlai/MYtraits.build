@@ -1,0 +1,48 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,4,Ixonanthaceae,"Three (or possibly five) genera, distributed in the tropical and subtropical regions of the Old World, Australia and the Pacific Islands. In Sabah and Sarawak, one genus (Ixonanthes).",175
+fruit,description,3,Ixonanthaceae,"Fruit a septicidal coriaceous capsule, 5-locular, valves often spuriously septate, either with or mostly without a central axis, occasionally apically bifid",175
+lateral and intercostal veins,description,3,Ixonanthes,lateral veins faint or distinctly raised on both surfaces,176
+bark,surface,2,Ixonanthes,"Bark grey-brown, smooth or finely fissured and lenticellate",176
+inflorescence,description,2,Ixonanthes petiolaris,Inflorescences dense,177
+leaf apex,shape,2,Ixonanthes,"base cuneate, margin entire or remotely serrate, apex obtuse or often emarginate, drying dark-brown",176
+ovary,shape,2,Ixonanthes petiolaris,"ovary depressed globose, style 1.5--2.5 mm long",177
+seed,description,2,Ixonanthaceae,endosperm fleshy or spongy,175
+sepals,shape,2,Ixonanthes petiolaris,"sepals elliptic to orbicular, 1--1.5 x 1--1.5 mm (in fruit fleshy and enlarging to 1.5--2 mm), thickened at base, margins with a c. 1.5-mm-wide transparent band, apex rounded",177
+wood,colour,2,Ixonanthes,Sapwood cream to pale yellow,176
+bark,colour,1,Ixonanthes reticulata,"Bark smooth, slightly fissured, scaly or cracked, pink, yellowish brown, fawn or grey to blackish",177
+bark,texture,1,Ixonanthes reticulata,"Bark smooth, slightly fissured, scaly or cracked, pink, yellowish brown, fawn or grey to blackish",177
+bract,persistence,1,Ixonanthaceae,"bracts small, caducous",175
+bract,size,1,Ixonanthaceae,"bracts small, caducous",175
+buttress,size,1,Ixonanthes reticulata,"buttresses narrow, small",177
+crown,branching,1,Ixonanthes,branches ascending,176
+disc,shape,1,Ixonanthes,"disc annular or cup-shaped, intrastaminal",176
+filaments,description,1,Ixonanthaceae,"stamens 10 or (15--)25, filaments inserted outside and against the disc, irregularly coiled in bud, anthers basifixed or dorsifixed, 2-locular",175
+flower,description,1,Ixonanthaceae,"Flower perigynous, bisexual, 5-merous, radially symmetrical",175
+flower bud,surface,1,Ixonanthes,young buds often sticky or resinous,176
+fruit apex,shape,1,Ixonanthes,"Fruits ellipsoid, apiculate, thinly woody, smooth",176
+inner bark,colour,1,Ixonanthes,"inner bark dark reddish brown, fibrous",176
+inner bark,texture,1,Ixonanthes,"inner bark dark reddish brown, fibrous",176
+leaf,colour,1,Ixonanthes,"base cuneate, margin entire or remotely serrate, apex obtuse or often emarginate, drying dark-brown",176
+leaf,venation,1,Ixonanthaceae,"Leaves simple, pinnately veined, alternate or spirally arranged",175
+midrib,surface,1,Ixonanthes,"midrib sunken on the upper surface, raised on the lower surface",176
+pedicel,description,1,Ixonanthaceae,pedicles articulate at the base or to the middle,175
+petals,arrangement,1,Ixonanthaceae,"petals 5, free, imbricate or contorted in bud, persistent in fruit",175
+petals,description,1,Ixonanthes petiolaris,"petals elliptic-orbicular, 2--2.5 x 1--1.5 mm (in fruit chartaceous and enlarging to 2.5--3 x 1.5--2 mm), thickened at base, margins with a narrow transparent band, apex rounded",177
+petals,persistence,1,Ixonanthaceae,"petals 5, free, imbricate or contorted in bud, persistent in fruit",175
+petals,size,1,Ixonanthes petiolaris,"petals elliptic-orbicular, 2--2.5 x 1--1.5 mm (in fruit chartaceous and enlarging to 2.5--3 x 1.5--2 mm), thickened at base, margins with a narrow transparent band, apex rounded",177
+petiole,shape,1,Ixonanthes,"petioles swollen at the base, grooved on the adaxial side, drying blackish",176
+petiole,surface,1,Ixonanthes,"petioles swollen at the base, grooved on the adaxial side, drying blackish",176
+plant,indumentum,1,Ixonanthaceae,Indumentum of simple hairs,175
+seed,count,1,Ixonanthaceae,"Seeds 1 or 2 per locule, with a wing or with a suprahilar arillode",175
+seed,texture,1,Ixonanthes,Seeds with a firm testa,176
+sepals,arrangement,1,Ixonanthaceae,"sepals 5, shortly connate at base, lobes imbricate in bud",175
+sepals,description,1,Ixonanthes petiolaris,"sepals elliptic to orbicular, 1--1.5 x 1--1.5 mm (in fruit fleshy and enlarging to 1.5--2 mm), thickened at base, margins with a c. 1.5-mm-wide transparent band, apex rounded",177
+sepals,size,1,Ixonanthes petiolaris,"sepals elliptic to orbicular, 1--1.5 x 1--1.5 mm (in fruit fleshy and enlarging to 1.5--2 mm), thickened at base, margins with a c. 1.5-mm-wide transparent band, apex rounded",177
+shoot,description,1,Ixonanthes,"Trees or treelets growing monopodially in flushes, often with steep and sharp buttresses",176
+stamens,arrangement,1,Ixonanthes,"stamens 10 or (15--)20 in one whorl, subpersistent in fruit",176
+stamens,persistence,1,Ixonanthes,"stamens 10 or (15--)20 in one whorl, subpersistent in fruit",176
+stigma,shape,1,Ixonanthes,stigmas discoid,176
+stipule,description,1,Ixonanthaceae,"Stipules lateral, minute, scale-like, caducous",175
+style,count,1,Ixonanthaceae,"style 1, simple",175
+trunk,shape,1,Ixonanthes reticulata,bole straight and fluted,177
+wood,description,1,Ixonanthes reticulata,"Wood white, hard",177
