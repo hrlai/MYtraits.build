@@ -1,0 +1,10 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Leeaceae,family,accepted,0,Monogeneric family: no family description.
+Leea,genus,accepted,19,
+Leea amabilis,species,described in key,18,Described only in the key to Leea species (p. 182); its key lead and the text after the name are scored.
+Leea rubra,species,described in key,17,Described only in the key to Leea species (p. 182); its key lead and the text after the name are scored.
+Leea aculeata,species,accepted,53,
+Leea aequata,species,accepted,51,
+Leea angulata,species,accepted,48,
+Leea guineensis,species,accepted,43,
+Leea indica,species,accepted,50,

@@ -1,0 +1,49 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,9,Leeaceae,"A monogeneric family closely allied to the Vitaceae in the order Rhamnales, separated because of the development of a complex staminodial tube joined to the corolla, the ovary locules that each hav...",181
+leaflet,glands,7,Leea,"leaflets glabrous or pubescent, lower surface often with pearl-glands, margin serrate or crenate",181
+inflorescence,indumentum,6,Leea rubra,Inflorescences rusty pubescent,182
+ovary,division,6,Leea,"ovary discoid, 4--10-locular, each locule with one ovule",181
+stipule,shape,6,Leea rubra,"Stipules resembling narrow wings, subpersistent, scars long and thin",182
+stipule scar,description,6,Leea rubra,"Stipules resembling narrow wings, subpersistent, scars long and thin",182
+anther,size,5,Leea aculeata,"free part of filaments c. 1 mm long, anthers c. 1 mm across",183
+calyx,indumentum,5,Leea aculeata,"calyx enclosing the corolla, c. 3 x 3 mm, glabrous, lobes c. 2 x 1 mm",183
+calyx,size,5,Leea aculeata,"calyx enclosing the corolla, c. 3 x 3 mm, glabrous, lobes c. 2 x 1 mm",183
+corolla tube,size,5,Leea aculeata,corolla tube and staminodial lobes c. 4 mm long,183
+inflorescence,branching,5,Leea aculeata,"Inflorescences 8--16 cm long, broad and many-branched, glabrous",183
+lateral veins,description,5,Leea aculeata,lateral veins 6--12 pairs,183
+leaf rachis,size,5,Leea aculeata,Leaves 1-pinnate; rachis 8--15 cm long; petioles 2--6 cm long,183
+staminodial tube,size,5,Leea aculeata,"staminodial tube c. 3.5 mm long, upper free part c. 1.5 mm long, lobes slightly cleft, sinuses shallow, lower free part 1.5--2 mm long, extending downwards to the ovary",183
+stipule,persistence,5,Leea,stipules narrowly sheathing and subpersistent or large and caducous,181
+bract,shape,4,Leea aculeata,"bracts triangular, to c. 3 x 2 mm",183
+petiolule,size,4,Leea aculeata,petiolules to 2 cm long,183
+inflorescence,glands,3,Leea aequata,"Inflorescences 6--15 cm long, rusty pubescent, covered with large, conspicuous, light brown pearl-glands",185
+stipule,indumentum,3,Leea aequata,"Stipules obovate, c. 4 x 3 cm, sparsely to densely pubescent, caducous, scars broad-triangular, 2--3 cm long",183
+inflorescence,description,2,Leea,"Inflorescence a cyme, lax or condensed, axillary or seemingly terminal, distinctly stalked",181
+leaflet,count,2,Leea angulata,"Leaflets numerous, glabrous, pearl-glands rounded, caducous",185
+leaflet,indumentum,2,Leea aequata,"Leaflets 5 to numerous, chartaceous, glabrous to",183
+petiolule,indumentum,2,Leea aequata,"petiolules 5--15 mm long, hairy",185
+branches,texture,1,Leea guineensis,"Shrub with soft branches, to 5 m tall",186
+calyx,glands,1,Leea aequata,"calyx c. 4 x 4 mm, glabrous to densely pubescent, usually with pearl-glands, lobes c. 1 x 2 mm",185
+calyx,shape,1,Leea,"calyx bell-shaped, lobes triangular",181
+calyx lobes,shape,1,Leea,"calyx bell-shaped, lobes triangular",181
+corolla lobes,arrangement,1,Leea,"corolla lobes valvate in bud, apical part of each lobe joined into a keel, reflexed at maturity, basal part joined to each other and to the androecium",181
+corolla lobes,description,1,Leea,"corolla lobes valvate in bud, apical part of each lobe joined into a keel, reflexed at maturity, basal part joined to each other and to the androecium",181
+domatia,presence,1,Leea angulata,"lateral veins 4--8 pairs, often with pubescent domatia, rarely sparsely pubescent along the whole length",185
+flower,colour,1,Leea rubra,Flowers red,182
+inner bark,colour,1,Leea angulata,"Bark smooth, inner bark pale",185
+leaf rachis,indumentum,1,Leea indica,"Leaves 3-pinnate; rachis 15--30 cm long, glabrous to pubescent, rarely soft or bristly pubescent, or papillose; petioles 8--20 cm long",186
+leaflet,surface,1,Leea guineensis,"Leaflets numerous, glabrous above, scabrous beneath, pearl-glands small, inconspicuous",186
+leaflet apex,shape,1,Leea guineensis,"base obtuse, margin wavy to finely serrate, apex caudate",186
+ovary,description,1,Leea,"ovary discoid, 4--10-locular, each locule with one ovule",181
+ovary,shape,1,Leea,"ovary discoid, 4--10-locular, each locule with one ovule",181
+petiole,description,1,Leea,petioles expanded to form a stipular structure surrounding the stem apex,181
+petiole,indumentum,1,Leea aequata,"Leaves 2--3-pinnate; rachis 7--20 cm long, petioles 8--14 cm long, usually pubescent",183
+seed,description,1,Leea,Seeds triangular-ovoid in cross-section; endosperm simply ruminate; embryo linear,181
+seed,shape,1,Leea,Seeds triangular-ovoid in cross-section; endosperm simply ruminate; embryo linear,181
+spines,shape,1,Leea angulata,"trunk, main and ultimate branches with whitish triangular spines",185
+staminodial tube,description,1,Leea,"staminodial tube consisting of thickened parts representing the filaments and thin parts or sinuses between the filaments, the tube joined to the corolla above the base, but free above and below th...",181
+stigma,shape,1,Leea,"style short, entire, stigma slightly thickened",181
+stipule,description,1,Leea,stipules narrowly sheathing and subpersistent or large and caducous,181
+style,count,1,Leea aequata,"ovary 4--7-locular, style 1, c. 0.5 mm long",185
+style,size,1,Leea,"style short, entire, stigma slightly thickened",181
+twigs,surface,1,Leea indica,"young twigs glabrous, rarely woolly or rough-hairy or pustulate or papillose",186
