@@ -89,6 +89,10 @@ Burslem_2022_2_config <- dataset_configure("data/Burslem_2022_2/metadata.yml", d
 Burslem_2022_2_raw <- dataset_process("data/Burslem_2022_2/data.csv", Burslem_2022_2_config, schema, resource_metadata, unit_conversions)
 Burslem_2022_2 <- dataset_update_taxonomy(Burslem_2022_2_raw, taxon_list)
 
+CampbellGasis_1995_config <- dataset_configure("data/CampbellGasis_1995/metadata.yml", definitions)
+CampbellGasis_1995_raw <- dataset_process("data/CampbellGasis_1995/data.csv", CampbellGasis_1995_config, schema, resource_metadata, unit_conversions)
+CampbellGasis_1995 <- dataset_update_taxonomy(CampbellGasis_1995_raw, taxon_list)
+
 CampbellGasis_1996_config <- dataset_configure("data/CampbellGasis_1996/metadata.yml", definitions)
 CampbellGasis_1996_raw <- dataset_process("data/CampbellGasis_1996/data.csv", CampbellGasis_1996_config, schema, resource_metadata, unit_conversions)
 CampbellGasis_1996 <- dataset_update_taxonomy(CampbellGasis_1996_raw, taxon_list)
@@ -181,6 +185,10 @@ Kaye_2013_config <- dataset_configure("data/Kaye_2013/metadata.yml", definitions
 Kaye_2013_raw <- dataset_process("data/Kaye_2013/data.csv", Kaye_2013_config, schema, resource_metadata, unit_conversions)
 Kaye_2013 <- dataset_update_taxonomy(Kaye_2013_raw, taxon_list)
 
+Kiew_1995_config <- dataset_configure("data/Kiew_1995/metadata.yml", definitions)
+Kiew_1995_raw <- dataset_process("data/Kiew_1995/data.csv", Kiew_1995_config, schema, resource_metadata, unit_conversions)
+Kiew_1995 <- dataset_update_taxonomy(Kiew_1995_raw, taxon_list)
+
 Kiew_2002_config <- dataset_configure("data/Kiew_2002/metadata.yml", definitions)
 Kiew_2002_raw <- dataset_process("data/Kiew_2002/data.csv", Kiew_2002_config, schema, resource_metadata, unit_conversions)
 Kiew_2002 <- dataset_update_taxonomy(Kiew_2002_raw, taxon_list)
@@ -248,6 +256,10 @@ Middleton_2011_2 <- dataset_update_taxonomy(Middleton_2011_2_raw, taxon_list)
 Ng_2002_config <- dataset_configure("data/Ng_2002/metadata.yml", definitions)
 Ng_2002_raw <- dataset_process("data/Ng_2002/data.csv", Ng_2002_config, schema, resource_metadata, unit_conversions)
 Ng_2002 <- dataset_update_taxonomy(Ng_2002_raw, taxon_list)
+
+Noorsiha_1995_config <- dataset_configure("data/Noorsiha_1995/metadata.yml", definitions)
+Noorsiha_1995_raw <- dataset_process("data/Noorsiha_1995/data.csv", Noorsiha_1995_config, schema, resource_metadata, unit_conversions)
+Noorsiha_1995 <- dataset_update_taxonomy(Noorsiha_1995_raw, taxon_list)
 
 Nooteboom_2010_config <- dataset_configure("data/Nooteboom_2010/metadata.yml", definitions)
 Nooteboom_2010_raw <- dataset_process("data/Nooteboom_2010/data.csv", Nooteboom_2010_config, schema, resource_metadata, unit_conversions)
@@ -365,6 +377,10 @@ Wong_1995_2_config <- dataset_configure("data/Wong_1995_2/metadata.yml", definit
 Wong_1995_2_raw <- dataset_process("data/Wong_1995_2/data.csv", Wong_1995_2_config, schema, resource_metadata, unit_conversions)
 Wong_1995_2 <- dataset_update_taxonomy(Wong_1995_2_raw, taxon_list)
 
+Wong_1995_3_config <- dataset_configure("data/Wong_1995_3/metadata.yml", definitions)
+Wong_1995_3_raw <- dataset_process("data/Wong_1995_3/data.csv", Wong_1995_3_config, schema, resource_metadata, unit_conversions)
+Wong_1995_3 <- dataset_update_taxonomy(Wong_1995_3_raw, taxon_list)
+
 Wong_1996_config <- dataset_configure("data/Wong_1996/metadata.yml", definitions)
 Wong_1996_raw <- dataset_process("data/Wong_1996/data.csv", Wong_1996_config, schema, resource_metadata, unit_conversions)
 Wong_1996 <- dataset_update_taxonomy(Wong_1996_raw, taxon_list)
@@ -414,6 +430,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Bramley_2022,
   Burslem_2022,
   Burslem_2022_2,
+  CampbellGasis_1995,
   CampbellGasis_1996,
   Carle_2025,
   Chai_2002,
@@ -437,6 +454,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Jones_1995,
   Jutta_2012,
   Kaye_2013,
+  Kiew_1995,
   Kiew_2002,
   Kiew_2010,
   Kiew_2015,
@@ -454,6 +472,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Middleton_2011,
   Middleton_2011_2,
   Ng_2002,
+  Noorsiha_1995,
   Nooteboom_2010,
   Nooteboom_2013,
   NorEzzawanis_2010,
@@ -483,6 +502,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Wilkie_2011,
   Wong_1995,
   Wong_1995_2,
+  Wong_1995_3,
   Wong_1996,
   Wong_2010,
   Wright_2024,
