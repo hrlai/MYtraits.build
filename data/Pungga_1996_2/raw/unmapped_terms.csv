@@ -1,0 +1,25 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,3,Ctenolophonaceae,"A monogeneric family closely allied to the Ixonanthaceae and Linaceae. Ctenolophonaceae differ from the Ixonanthaceae in having indumentum of stellately tufted hairs, opposite leaves, interpetiolar...",151
+arillode,shape,1,Ctenolophon parvifolius,surrounded by crest-like arillode,153
+bark,texture,1,Ctenolophon parvifolius,"finely cracked or scaly, hard and lenticellate",153
+disc,description,1,Ctenolophon,disc extrastaminal,151
+filaments,description,1,Ctenolophon,"stamens 10, filaments free, short and long, inserted halfway on the inner side of the disc",151
+fruit,description,1,Ctenolophon parvifolius,with persistent clavate swollen stalk and sepals,153
+fruit,shape,1,Ctenolophon parvifolius,"apex whitish hairy, sharply acute",153
+indumentum,description,1,Ctenolophon,Indumentum of stellately tufted and simple hairs,151
+inflorescence,arrangement,1,Ctenolophon,Inflorescences terminal panicles or lateral racemes,151
+intercostal veins,description,1,Ctenolophon parvifolius,intercostal veins reticulate and slightly raised on the lower leaf surface,153
+lateral veins,description,1,Ctenolophon parvifolius,lateral veins looping and joining at the margin without forming a distinct marginal vein,153
+leaf,colour,1,Ctenolophon parvifolius,drying grey-brown,153
+midrib,surface,1,Ctenolophon parvifolius,"midrib slightly sunken on the upper leaf surface, raised on the lower leaf surface",153
+ovary,indumentum,1,Ctenolophon parvifolius,"ovary ovoid, hairy",153
+ovary,shape,1,Ctenolophon parvifolius,"ovary ovoid, hairy",153
+petals,description,1,Ctenolophon,"petals 5, thick, linear, twisted in bud, caducous",151
+seed,arrangement,1,Ctenolophon,"Seeds solitary, pendulous, with soft-hairy arillode",151
+sepals,count,1,Ctenolophon,"sepals 5, thick, persistent",151
+sepals,indumentum,1,Ctenolophon parvifolius,"sepals ovate, whitish hairy",153
+sepals,persistence,1,Ctenolophon,"sepals 5, thick, persistent",151
+sepals,shape,1,Ctenolophon parvifolius,"sepals ovate, whitish hairy",153
+stigma,shape,1,Ctenolophon,"style apically 2-forked, each fork topped by a capitate stigma",151
+stipules,description,1,Ctenolophon,"Stipules interpetiolar, boat-shaped, cadacous",151
+style,branching,1,Ctenolophon,"style apically 2-forked, each fork topped by a capitate stigma",151

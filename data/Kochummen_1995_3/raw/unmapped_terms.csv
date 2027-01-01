@@ -1,0 +1,53 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,15,Ochnaceae,"About 30 genera and 250 species, pantropical, rarely subtropical. In Sabah and Sarawak, represented by 7 genera and 9 species.",257
+lateral veins,description,11,Brackenridgea,"lateral veins strongly curved to the apex, often some of the lower ones parallel to the margin",259
+stipules,description,8,Neckia serrata,Stipules comb-shaped,258
+sepals,count,7,Ochnaceae,"sepals 5, usually free, persistent",257
+sepals,persistence,7,Ochnaceae,"sepals 5, usually free, persistent",257
+fruit,count,6,Neckia serrata,"Fruit a capsule, splitting into 3",258
+midrib,surface,6,Brackenridgea hookeri,midrib raised above,260
+staminodes,count,6,Ochnaceae,staminodes 0–many,257
+carpels,fusion,5,Ochnaceae,free with one ovule or united with 2–many ovules per cell,257
+leaf apex,shape,5,Brackenridgea hookeri,"base cuneate, apex pointed",260
+ovary,count,5,Neckia serrata,"carpels 3, united, ovary 1-celled",258
+leaf base,shape,4,Euthemis leucocarpa,base tapered,263
+bark,texture,3,Brackenridgea hookeri,"Bark reddish brown, smooth to slightly fissured and scaly",260
+flowers,arrangement,3,Brackenridgea,Flowers arranged in 1--4 tiers,259
+inner bark,colour,3,Brackenridgea hookeri,inner bark reddish brown,260
+pedicel,description,3,Neckia serrata,pedicels jointed,258
+style,description,3,Neckia serrata,with distinct style and stigma,258
+inflorescence,branching,2,Euthemis leucocarpa,Inflorescences in branched racemes,263
+intercostal veins,description,2,Brackenridgea palustris,intercostal veins invisible to very faint,260
+ovules,description,2,Brackenridgea,ovules camptotropous or epitropous,259
+sapwood,colour,2,Brackenridgea palustris,Sapwood white to pale yellow,260
+seed,description,2,Neckia serrata,"Seed not winged, pitted",258
+stigma,shape,2,Schuurmansiella,"style short, stigma capitate",268
+stigma,size,2,Brackenridgea,stigma small,259
+style,fusion,2,Ochnaceae,styles united,257
+style,size,2,Schuurmansiella,"style short, stigma capitate",268
+anthers,shape,1,Gomphia serrata,"anthers opening with 2 apical pores, obovoid",267
+bracts,count,1,Neckia serrata,bracts many; only single flower developing,258
+bracts,description,1,Brackenridgea,"bracts many, at base of inflorescences, falling off early leaving distinct ring-like scars",259
+filaments,size,1,Gomphia serrata,"stamens 10, subsessile or with very short filaments",267
+fruit,shape,1,Schuurmansia elegans,with pointed tip and persistent sepals,268
+gynophore,description,1,Gomphia,"gynophore columnar, 5-ribbed",265
+inflorescence,count,1,Neckia serrata,"Inflorescences axillary, one-flowered",258
+inflorescence rachis,description,1,Brackenridgea,rachis often growing vegetatively after flowering,259
+inflorescence rachis,shape,1,Neckia serrata,"rachis thread-like, 1--5 cm long",258
+leaf,description,1,Gomphia serrata,"Leaves shiny above, very",265
+leaf,surface,1,Schuurmansia elegans,surface of dried leaves finely reticulate,268
+leaf margin,description,1,Euthemis,"margin thick-rimmed, distinctly or faintly toothed",260
+leaf margin,glands,1,Schuurmansia,"margin entire or toothed, glandular",267
+ovary,shape,1,Schuurmansiella angustifolia,ovary ovoid,268
+peduncle,persistence,1,Gomphia,"Inflorescences in terminal and axillary panicles, peduncle persistent",265
+petals,colour,1,Schuurmansiella angustifolia,petals white with pink base,268
+pyrenes,count,1,Euthemis,Fruit a berry with 5 pyrenes,263
+seed,count,1,Euthemis,Seeds 1--2 per cell,263
+sepals,colour,1,Gomphia serrata,"sepals 5, tinged pink, enlarged in fruit",267
+sepals,description,1,Brackenridgea,"sepals 5, accrescent, fleshy and red in fruit",259
+stamens,colour,1,Schuurmansiella angustifolia,stamens purplish,268
+stem,surface,1,Neckia serrata,Stem coarsely bristly with persistent stipules and bracts,258
+stipules,persistence,1,Ochnaceae,stipules persistent,257
+style,count,1,Gomphia serrata,"carpels 5, free, with a single style",267
+twigs,colour,1,Euthemis minor,Twigs black,265
+twigs,description,1,Schuurmansia,Twigs hollow,267

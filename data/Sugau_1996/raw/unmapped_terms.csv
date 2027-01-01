@@ -1,0 +1,39 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,3,Tetrameristaceae,"Two genera, one (Tetramerista) in W Malesia, the other (Pentamerista) in the Guayana Highlands of S America.",379
+bracteoles,count,2,Tetrameristaceae,"Flowers small, bisexual, 2-bracteolate",379
+inflorescence,arrangement,2,Tetrameristaceae,"Inflorescence axillary, a panicle with umbel-like clusters of flowers, pedunculate, with conspicuous bracts",379
+leaf,glands,2,Tetrameristaceae,punctate with black glands below,379
+ovary,shape,2,Tetramerista,"ovary 4-angled, 4-locular, septa thin",380
+peduncle,size,2,Tetramerista,"Inflorescence an axillary panicle with umbel-like clusters of flowers, peduncle long",380
+seed,shape,2,Tetrameristaceae,"Seeds 4 or 5, oblong",379
+sepals,count,2,Tetrameristaceae,"sepals 4 or 5, free, imbricate, persistent",379
+sepals,persistence,2,Tetrameristaceae,"sepals 4 or 5, free, imbricate, persistent",379
+stigma,shape,2,Tetrameristaceae,"style one, stigma apically lobed or toothed",379
+style,count,2,Tetrameristaceae,"style one, stigma apically lobed or toothed",379
+anthers,description,1,Tetrameristaceae,"anthers basifixed, oblong-sagittate, locules 2, separate, glandular at the base",379
+anthers,glands,1,Tetramerista glabra,"anthers 1--1.5 mm long, glandular at the base",380
+anthers,shape,1,Tetrameristaceae,"anthers basifixed, oblong-sagittate, locules 2, separate, glandular at the base",379
+bracts,description,1,Tetrameristaceae,"Inflorescence axillary, a panicle with umbel-like clusters of flowers, pedunculate, with conspicuous bracts",379
+filaments,shape,1,Tetrameristaceae,filaments flattened and slightly fused at the base,379
+fruit,description,1,Tetramerista,"Fruit at the base with persistent petals, sepals and bracteoles",380
+inflorescence,branching,1,Tetramerista glabra,Inflorescence a little- to much-branched panicle,380
+inner bark,colour,1,Tetramerista glabra,"inner bark thick, soft, fibrous, red to pinkish",380
+lateral veins,description,1,Tetramerista glabra,"lateral veins 11--15 pairs, flattened on upper side, slightly prominent on the lower side, reticulations faint or invisible",380
+leaf apex,shape,1,Tetramerista glabra,apex acute or rounded to notched,380
+leaf base,description,1,Tetramerista glabra,"base attenuate, running down to the leaf-stalk base and forming narrow wings",380
+leaf margin,description,1,Tetramerista glabra,"margin with small dark pit-glands, slightly recurved when dry",380
+leaf margin,glands,1,Tetramerista glabra,"margin with small dark pit-glands, slightly recurved when dry",380
+midrib,surface,1,Tetramerista glabra,"midrib prominent and drying purple-brown on the lower side, flattened and drying medium brown on the upper side",380
+ovules,description,1,Tetrameristaceae,"ovules one in each locule, basal, anatropous",379
+peduncle,description,1,Tetramerista glabra,"peduncle 3.5--10.5 cm long, 3--4 mm thick, rather stiffly erect, glabrous",380
+petals,arrangement,1,Tetrameristaceae,"petals 4 or 5, free, imbricate",379
+petals,count,1,Tetramerista,"petals 4, persistent",380
+petals,indumentum,1,Tetramerista glabra,"petals oblong to lanceolate, 5--6 x 2--2.5 mm, glabrous",380
+petals,persistence,1,Tetramerista,"petals 4, persistent",380
+roots,presence,1,Tetramerista glabra,pneumatophores and stilt roots sometimes present,380
+seed,description,1,Tetrameristaceae,endosperm copious; embryo straight,379
+sepals,description,1,Tetramerista,"sepals 4, imbricate, persistent, the 2 outer ones larger",380
+sepals,indumentum,1,Tetramerista glabra,"sepals oblong, 6--10 x 2--4 mm, glabrous",380
+sepals,shape,1,Tetramerista glabra,"sepals oblong, 6--10 x 2--4 mm, glabrous",380
+stamens,arrangement,1,Tetrameristaceae,"stamens 4 or 5, free, alternate with petals",379
+wood,colour,1,Tetramerista glabra,"Wood pale yellow, darkening on exposure",380
