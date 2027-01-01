@@ -25,9 +25,17 @@ most *Cyathea* species to *Alsophila*, *Sphaeropteris* and *Gymnosphaera*.
 
 The reference (`inst/taxonomy/taxonomic_reference.parquet`) is git-ignored.
 On a new machine, build it first with `build_mytraits_reference()` (about 5
-minutes the first time: a 90 MB WCVP download and GBIF queries, both cached).
-GBIF's records change over time, so a reference rebuilt later can differ
-slightly.
+minutes the first time, for a 90 MB WCVP download, which is cached).
+
+The GBIF names come from `inst/notes/taxonomy/gbif_names/`, fetched on
+2026-11-16 (32,340 names for Malaysia, 6,307 for Brunei, 7,852 for
+Singapore), so every machine builds the same reference. Do not fetch them
+again for now. GBIF has since limited a request to 1,000 names, and
+taxonAlign.dataprep stops after the first request. From 2026-12-28 to
+2027-01-01 the alignment workflow used such a cut-off list, and some names
+matched the wrong record (#378). `build_mytraits_reference()` now stops when
+a list is that short. Once taxonAlign.dataprep handles the limit, delete the
+three files, rebuild, and commit the new ones.
 
 ### How names are matched
 
@@ -66,6 +74,7 @@ updates in `metadata.yml`.
 | `R/build_align_taxon_names.R` | `build_align_taxon_names()` writes a dataset's `taxonomic_updates`. |
 | `R/build_update_taxon_list.R` | `build_update_taxon_list()` writes `config/taxon_list.csv`. |
 | `inst/taxonomy/taxonomic_reference.parquet` | The reference used for matching. |
+| `inst/notes/taxonomy/gbif_names/` | Names GBIF records in each country, as fetched by taxonAlign.dataprep. |
 | `config/taxon_list.csv` | One row per aligned name, with its accepted name and identifiers. |
 | `inst/notes/taxonomy/rebuild_taxon_list.R` | Runs the whole rebuild. |
 | `.github/scripts/align_taxonomy.R` | Aligns after merge, for `align-taxonomy.yml`. |
@@ -128,12 +137,13 @@ While a PR from either branch is open, the workflow leaves it alone.
 Building the reference needs network access to:
 
 - `sftp.kew.org`: the WCVP download
-- `api.gbif.org`: GBIF occurrence and name queries
+- `api.gbif.org`: GBIF occurrence and name queries, only when a list in
+  `gbif_names/` is missing
 
 These come from proxy refusals in a cloud session; the list may not be
-complete. taxonAlign.dataprep caches both in
+complete. taxonAlign.dataprep caches the WCVP (about 90 MB) in
 `tools::R_user_dir("taxonAlign", "cache")` (`~/.cache/R/taxonAlign` on
-Linux): about 90 MB for the WCVP plus the GBIF names. The first build takes
+Linux). The first build takes
 about 5 minutes; later builds reuse the cache.
 
 - **Cloud agents.** A Claude Code cloud environment must allow both hosts
@@ -180,8 +190,7 @@ entries: it skips names already aligned to a reference name or given a
 ## Rebuild everything
 
 Do this when the reference changes: a new WCVP version, other countries, or a
-new taxonAlign that changes matching. Never on a schedule: GBIF records
-drift, so a rebuild can change matches with no data change.
+new taxonAlign that changes matching, or new GBIF names. Never on a schedule.
 
 Run `align-taxonomy.yml` by hand with mode `full_rebuild` (tick
 `bump_taxonalign` to move taxonAlign first; after a WCVP version change,
