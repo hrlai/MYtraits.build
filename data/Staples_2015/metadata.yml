@@ -2248,6 +2248,12 @@ substitutions:
   - trait_name: vegetative_reproduction_ability
     find: 'through vegetative means'
     replace: 'vegetative'
+  - trait_name: flower_colour_detailed
+    find: whitish pink lavender
+    replace: white pink purple
+  - trait_name: flower_colour
+    find: red white
+    replace: red_brown white_cream
 taxonomic_updates:
   - find: Argyreia penangiana
     replace: Argyreia pinangiana

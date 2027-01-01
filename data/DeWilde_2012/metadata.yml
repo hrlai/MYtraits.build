@@ -1638,6 +1638,9 @@ substitutions:
   - trait_name: storage_organ
     find: 'tuberous root'
     replace: 'root_tuber'
+  - trait_name: fruit_colour
+    find: greyish green
+    replace: grey green
 taxonomic_updates:
   - find: Cucumis sativus forma sativus
     replace: Cucumis sativus

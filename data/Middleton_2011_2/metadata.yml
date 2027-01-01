@@ -786,9 +786,9 @@ traits:
     replicates: .na
     methods: |
       Tendrils of Willughbeia, copied to its species.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1499,6 +1499,9 @@ substitutions:
   - trait_name: stem_shape
     find: 'terete angled'
     replace: 'terete angular'
+  - trait_name: leaf_phyllotaxis
+    find: in whorls
+    replace: whorled
 taxonomic_updates:
   - find: Rauvolfioideae
     replace: Apocynaceae sp. [Rauvolfioideae; Middleton_2011_2]

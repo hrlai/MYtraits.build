@@ -40,77 +40,52 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  life_history = c("\\bannual\\b" = "annual", "\\bperennial\\b" = "perennial"),
   bark_colour = c("\\bgreyish\\b" = "grey"),
   stem_shape = c(
-    "\\bsquarish\\b|\\bangulate\\b" = "angular",
-    "\\bcylindrical\\b" = "terete"
+    "\\bsquarish\\b|\\bangulate\\b" = "angular"
   ),
   leaf_shape = c(
-    "\\bcircular\\b" = "orbicular",
-    "\\bcordiform\\b|\\bcordate\\b" = "cordate",
-    "\\breniform\\b|\\bkidney-shaped\\b" = "reniform",
-    "\\btransversely elliptic\\b" = "oblate",
-    "\\bpeltate\\b" = "peltate"
+    "\\bpeltate\\b" = "peltate",
+    "\\bcordate\\b" = "cordate"
   ),
   leaf_base_shape = c(
-    "\\bbasal lobes?\\b.*" = "",
-    "\\bhastate\\b" = "hastate",
-    "\\bsagittate\\b" = "sagittate"
+    "\\bbasal lobes?\\b.*" = ""
   ),
   leaf_apex_shape = c("\\babruptly acuminate\\b" = "acuminate"),
   leaf_surface_colour = c("\\byellowish green\\b" = "green_yellow"),
   leaf_margin_posture = c("\\bwhen dry\\b" = ""),
   leaf_constitution = c("\\bsemi-succulent\\b" = ""),
   leaf_lobation = c(
-    "\\bentire\\b" = "unlobed",
-    "\\blobed to or beyond middle\\b" = "lobed_deep",
-    "\\b(shallowly|vaguely|obscurely) [\\d–]*-?lobed\\b" = "lobed_shallow",
-    "\\bdeeply [\\d–]*-?(lobed|divided)\\b" = "lobed_deep",
-    "\\b(divided|parted) (nearly )?to (the )?(base|midrib)\\b" = "lobed_deep"
+    "\\bentire\\b" = "unlobed"
   ),
   leaf_lamina_division = c(
-    "\\bpinnately parted to the midrib\\b" = "pinnatisect",
     "\\bpedately lobed or compound\\b" = "",
     "\\bpalmately\\b.*\\b(lobed|divided)\\b" = "palmately_lobed"
   ),
   inflorescence_type = c(
     "\\bumbelliform or capitate cymes\\b|\\bumbellate cymes?\\b|\\bumbelliform[- ]cymose\\b" = "cyme",
     "\\bumbellately branched\\b|\\bcymose units\\b" = "",
-    "\\bcapitula\\b" = "head",
     "\\bsub-?paniculate\\b" = "panicle"
   ),
-  flower_opening_time = c("\\bdiurnal\\b" = "day", "\\bnocturnal\\b" = "night"),
   flower_shape = c("\\bsub-?tubular\\b" = "tubulate"),
-  flower_colour = c(
-    "\\blavender\\b" = "blue_purple",
-    "\\bmagenta\\b" = "blue_purple"
-  ),
   flower_anther_colour = c("\\bpinkish\\b" = "pink", "\\bwhite\\b" = "white"),
   flower_gynoecium_placentation = c("\\bovules basal\\b" = "basal"),
   flower_pollen_aperture_shape = c(
-    "\\b(3-|poly)?colpate\\b" = "colpus",
-    "\\bpantoporate\\b" = "pore",
+    "\\bpolycolpate\\b" = "colpus",
     "\\b(poly)?rugate\\b" = ""
   ),
-  flower_petal_fusion = c("\\bsympetalous\\b" = "connate"),
   flower_sepal_fusion = c("\\bfree\\b" = "free"),
-  fruit_type = c("\\butricle\\b" = "utricle"),
   fruit_dehiscence = c(
-    "\\bnot circumscissile\\b" = "",
-    "\\bcircumscissile\\b|\\bopening irregularly\\b" = "dehiscent",
+    "\\bopening irregularly\\b" = "dehiscent",
     "\\birregularly shattering\\b" = "dehiscent"
   ),
   fruit_colour = c(
     "\\bmagenta\\b" = "purple",
     "\\blilac-pink\\b|\\bviolet-pink\\b" = "purple pink",
-    "\\bstraw-coloured\\b" = "yellow",
-    "\\btan(-coloured)?\\b" = "brown",
     "\\bblackish\\b" = "black",
     "\\bbrownish\\b" = "brown"
   ),
   fruit_shape = c("\\bbroader than\\b.*" = ""),
-  fruit_surface_texture = c("\\bscurfy\\b" = "scaly"),
   fruit_fleshiness = c("\\bscarcely fleshy\\b|\\ba little fleshy\\b" = ""),
   fruit_constitution = c(
     "\\bscarcely fleshy\\b|\\ba little fleshy\\b" = "",
@@ -150,18 +125,14 @@ prep <- function(x) {
       ),
       "\\1; "
     ) |>
-    # rarer states in brackets are alternatives; "bright red (or white)" is a
-    # cultivar not seen in the region (Ipomoea quamoclit)
+    # alternatives in brackets
     str_replace_all(
-      " \\(((?:rarely [^()]*|or (?!white\\)|indehiscent)[^()]*))\\)",
+      " \\((rarely [^()]*|or (?!indehiscent)[^()]*)\\)",
       ", \\1"
     ) |>
     str_replace_all(", (or (?:less|fewer))\\b", " \\1") |>
     str_replace_all("\\bup to (?=\\d)", "to ") |>
     # "4–6 (or less)" keeps one chunk; "Seeds usually 4"
-    # "c. 9 mm diam. Seeds ovoid" keeps its full stop
-    str_replace_all("\\bdiam\\.(?= [A-Z])", "diameter.") |>
-    str_replace_all("\\bdiam\\.", "diameter") |>
     flora_norm()
 }
 
@@ -1374,32 +1345,6 @@ fruit_colour <- function(add, core, x, near) {
   }
 }
 
-# Position and kind of an inflorescence go to separate rows, so that a
-# commonness word of one does not reach the other ("cymes, typically axillary,
-# less often terminal"). flora_merge_duplicate_keys() joins them again when
-# both are unqualified.
-split_position <- function(d) {
-  pos_re <- "^(axillary|terminal)$"
-  take <- \(x, pos) {
-    w <- str_split_1(x, " ")
-    paste(w[str_detect(w, pos_re) == pos], collapse = " ")
-  }
-  d$position <- d$trait == "inflorescence_type" &
-    str_detect(d$trait_value_clean, "axillary|terminal")
-  both <- d$position &
-    str_detect(
-      d$trait_value_clean,
-      "cyme|corymb|head|panicle|raceme|solitary|spike|umbel"
-    )
-  kinds <- d[both, ]
-  kinds$position <- FALSE
-  for (v in c("trait_value", "trait_value_clean")) {
-    kinds[[v]] <- map_chr(kinds[[v]], take, pos = FALSE)
-    d[[v]][both] <- map_chr(d[[v]][both], take, pos = TRUE)
-  }
-  bind_rows(d, kinds)
-}
-
 # Rows read by hand. Those of a Description replace the parser's rows for the
 # same taxon and trait.
 manual_file <- file.path(raw_dir, "manual_rows.csv")
@@ -1479,7 +1424,7 @@ parse_description <- function(p) {
         trait != "flower_perianth_merism" |
           !duplicated(paste(trait, trait_value, value_type))
       ) |>
-      split_position() |>
+      flora_split_position() |>
       mutate(
         cq = flora_usually(cq, value_type == "mode"),
         .by = c(sentence, trait, entity_measured, position)
@@ -1591,7 +1536,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 # "Flowering September and November; fruiting February and December." Months
 # of herbarium specimens unless the text says otherwise (p. 58).
 season_rows <- function(sentence) {
-  x <- str_replace_all(sentence, "\\b(through|until)\\b", "to")
+  x <- sentence
   if (
     !str_detect(
       x,
@@ -1616,13 +1561,9 @@ season_rows <- function(sentence) {
     as.list(keep)
   }
   imap_dfr(parts, \(part, trait) {
-    except <- str_detect(part, "every month except")
     cal <- flora_calendar(part)
     if (is.na(cal)) {
       return(NULL)
-    }
-    if (except) {
-      cal <- chartr("yn", "ny", cal)
     }
     row(
       trait,
@@ -1642,10 +1583,10 @@ later <- paras |>
     section %notin% c("Description", "Nomenclature", "Unlabelled note")
   )
 later <- map_dfr(seq_len(nrow(later)), \(i) {
-  # "Curr. Sci." and "Malay. Nat. J." do not end a sentence
+  # "For.", "App." and "Mohd." do not end a sentence here
   text <- str_replace_all(
     later$text[i],
-    "\\b(Trop|Ecol|Malay|Nat|Curr|For|Sci|App|Econ|Pen|Mohd|Bot|Sg|Fl)\\. ",
+    "\\b(For|App|Econ|Pen|Mohd)\\. ",
     "\\1.\u00a0"
   )
   tibble(text = str_squish(flora_split_sentences(text))) |>

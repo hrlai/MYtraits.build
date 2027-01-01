@@ -734,16 +734,6 @@ traits:
     replicates: .na
     methods: |
       'Twining' Mikania.
-  - var_in: plant_diameter_breast_height
-    unit_in: unit
-    trait_name: plant_diameter_breast_height
-    entity_type: species
-    value_type: value_type
-    basis_of_value: measurement
-    replicates: .na
-    methods: |
-      Bole diameter of Vernonia arborea; the height of measurement is
-      not stated.
   - var_in: plant_growth_form
     unit_in: .na
     trait_name: plant_growth_form
@@ -825,7 +815,8 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Diameter of the stem.
+      Diameter of the stem; of the bole in Vernonia arborea. The height of
+      measurement is not stated.
   - var_in: stem_growth_habit
     unit_in: .na
     trait_name: stem_growth_habit
@@ -1951,6 +1942,12 @@ substitutions:
   - trait_name: vegetative_reproduction_ability
     find: 'vegetative propagation'
     replace: 'vegetative'
+  - trait_name: flower_colour_detailed
+    find: reddish purple mauve lavender pink
+    replace: red purple mauve pink
+  - trait_name: leaf_shape
+    find: spathulate broadly_ovate reniform ovate
+    replace: spathulate widely_ovate reniform ovate
 taxonomic_updates:
   - find: Compositae
     replace: Asteraceae
@@ -2072,3 +2069,9 @@ questions:
     for this native species? Answered (maintainer, 2026-12-31): yes, with a
     blank population region and the note 'Stated for plants elsewhere'. No
     other native species has such values.
+  question13: |
+    Launaea sarmentosa (p. 87) is treated in full but "not yet collected in
+    the region". For botanists: has it since been found in Peninsular
+    Malaysia, and does the description fit the plants that grow there?
+    Scoring used meanwhile: scored with a blank population region and a note,
+    like Carissa spinarum (Middleton_2011_2 question 2).

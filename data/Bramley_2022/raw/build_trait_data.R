@@ -52,30 +52,17 @@ plain_colours <- c(
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
   plant_growth_form = c(
-    "\\bshrublets?\\b" = "subshrub",
     "\\bsub-?herbaceous\\b" = "herb",
     "\\bherbaceous\\b" = "herb",
     "\\balmost shrubby\\b" = "",
     "\\bclimbing\\b" = "climber",
     "\\bshrubby\\b" = "shrub"
   ),
-  life_history = c(
-    "\\bshort-lived perennial\\b" = "short_lived_perennial",
-    "\\bannual\\b" = "annual",
-    "\\bperennial\\b" = "perennial"
-  ),
   bark_colour = c("\\bfawn\\b" = "brown"),
   bark_texture = c("\\bscaly\\b" = "flaky", "\\bcracked\\b" = "furrowed"),
   stem_shape = c(
-    "\\b(quadrangular|tetragonal|four-?angled|4-gonous)\\b" = "angular",
-    "\\bcylindric(al)?\\b" = "terete"
+    "\\b(quadrangular|four-?angled)\\b" = "angular"
   ),
-  leaf_shape = c(
-    "\\bdeltoid-ovate\\b" = "deltate ovate",
-    "\\brhombic\\b" = "rhomboidal"
-  ),
-  # "decussate, occasionally ternate": three leaves at a node
-  leaf_phyllotaxis = c("\\bternate\\b" = "whorled"),
   leaf_margin = c(
     "\\bteeth\\b|\\bmore-or-less entire\\b|\\bentire towards\\b.*" = ""
   ),
@@ -94,29 +81,23 @@ local_terms <- list(
     "\\bterminal (parts?|axis|paniculate inflorescence)\\b" = "",
     "\\balmost capitate\\b" = "",
     "\\bpanicles of [a-z -]*cymes\\b" = "panicle",
-    "\\bverticillasters?\\b" = "cyme",
-    "\\bheads?\\b|\\bcapitulum\\b" = "head",
+    "\\bheads?\\b" = "head",
     "\\b(appearing|almost|sub|seemingly) ?terminal\\b" = ""
   ),
   flower_shape = c(
-    "\\bnarrowly funnel-shaped\\b" = "funnelform",
-    "\\b(weakly|slightly|obscurely|indistinctly) (2-lipped|bilabiate)\\b" = "",
-    "\\b2-lipped\\b|\\bbilabiate\\b" = "bilabiate"
+    "\\bnarrowly funnel-shaped\\b" = "funnelform"
   ),
   flower_perianth_symmetry = c(
-    "\\b(slightly|weakly|more-or-less|almost)\\b[a-z -]*(zygomorphic|regular)" = "",
-    "\\birregular\\b" = "zygomorphic"
+    "\\birregular\\b" = "zygomorphic",
+    "\\b(slightly|weakly|more-or-less|almost)\\b[a-z -]*(zygomorphic|regular)" = ""
   ),
-  flower_colour = c("\\blavender\\b|\\bmagenta\\b" = "blue_purple"),
   flower_scent_production = c("\\baromatic\\b" = "scent_produced"),
   flower_anther_dehiscence = c(
-    "pore-like opening at the apex [a-z ]*\\bsplit[a-z]*" = "poricidal longitudinal_slit",
-    "longitudinal slits" = "longitudinal_slit"
+    "pore-like opening at the apex [a-z ]*\\bsplit[a-z]*" = "poricidal longitudinal_slit"
   ),
   flower_anther_colour = plain_colours,
   flower_style_colour = plain_colours,
   fruit_type = c(
-    "\\bschizocarp\\b" = "schizocarp",
     "\\bdrupaceous\\b" = "drupe"
   ),
   fruit_colour = c(
@@ -125,10 +106,6 @@ local_terms <- list(
     "\\b(violet|mauve|lilac)\\b" = "purple",
     "\\bgreyish\\b|\\bgrey\\b" = "",
     "\\bscarlet\\b|\\bcrimson\\b" = "red"
-  ),
-  fruit_shape = c(
-    "\\bspherical\\b" = "globoid",
-    "\\bclub-shaped\\b" = "clavate"
   ),
   # a schizocarp that parts into nutlets does not open
   fruit_dehiscence = c("\\bsplitting\\b" = ""),
@@ -183,14 +160,11 @@ prep <- function(x) {
     ) |>
     str_replace_all(" \\(or (\\d)\\)", " or \\1") |>
     str_replace_all("\\bup to (?=\\d)", "to ") |>
-    str_replace_all("\\bor more rarely\\b", "or rarely") |>
     # "3–5 mm long and 2 mm wide"
     str_replace_all(
       "(\\d\\)? (?:mm|cm) long) (?:and|by) (?=(?:c\\. )?\\d)",
       "\\1, "
     ) |>
-    str_replace_all("\\bdiam\\.(?= [A-Z])", "diameter.") |>
-    str_replace_all("\\bdiam\\.", "diameter") |>
     flora_norm()
 }
 
@@ -1052,12 +1026,7 @@ score_chunk <- function(cl, block, rank) {
               g,
               cq_text = lx
             ),
-            trait_value_raw = x,
-            notes = if (at_bh) {
-              NA_character_
-            } else {
-              "Trunk diameter; no height of measurement stated."
-            }
+            trait_value_raw = x
           ))
         }
       }
@@ -1531,32 +1500,6 @@ is_doubtful <- function(block, text) {
   any(doubtful$block == block & str_detect(text, fixed(doubtful$text)))
 }
 
-# Position and kind of an inflorescence go to separate rows, so that a
-# commonness word of one does not reach the other ("cymes, typically axillary,
-# less often terminal"). flora_merge_duplicate_keys() joins them again when
-# both are unqualified.
-split_position <- function(d) {
-  pos_re <- "^(axillary|terminal)$"
-  take <- \(x, pos) {
-    w <- str_split_1(x, " ")
-    paste(w[str_detect(w, pos_re) == pos], collapse = " ")
-  }
-  d$position <- d$trait == "inflorescence_type" &
-    str_detect(d$trait_value_clean, "axillary|terminal")
-  both <- d$position &
-    str_detect(
-      d$trait_value_clean,
-      "cyme|corymb|head|panicle|raceme|solitary|spike|umbel"
-    )
-  kinds <- d[both, ]
-  kinds$position <- FALSE
-  for (v in c("trait_value", "trait_value_clean")) {
-    kinds[[v]] <- map_chr(kinds[[v]], take, pos = FALSE)
-    d[[v]][both] <- map_chr(d[[v]][both], take, pos = TRUE)
-  }
-  bind_rows(d, kinds)
-}
-
 # Rows read by hand. Those of a Description replace the parser's rows for the
 # same taxon and trait, except rows for plants elsewhere (no region).
 manual_file <- file.path(raw_dir, "manual_rows.csv")
@@ -1610,7 +1553,7 @@ parse_description <- function(p) {
         trait != "flower_perianth_merism" |
           !duplicated(paste(trait, trait_value, value_type))
       ) |>
-      split_position() |>
+      flora_split_position() |>
       mutate(
         cq = flora_usually(cq, value_type == "mode"),
         .by = c(sentence, trait, entity_measured, position)

@@ -42,16 +42,8 @@ dict <- dict[names(dict) %in% names(traits)]
 local_terms <- list(
   bark_colour = c("\\bpale brown\\b" = "brown_light"),
   stem_growth_habit = c(
-    "\\bsemi-(erect|procumbent)\\b" = "decumbent",
-    "\\berect\\b" = "erect",
     "\\b(ascending|decumbent)\\b" = "decumbent",
-    "\\b(prostrate|procumbent)\\b" = "prostrate",
-    "\\b(sprawling|straggling|straggly)\\b" = "sprawling",
-    "\\b(climbing|twining)\\b" = "climbing",
-    "\\bcreeping\\b" = "creeping",
     "\\bspreading\\b" = "spreading",
-    "\\bstoloniferous\\b" = "stoloniferous",
-    "\\bmat-forming\\b" = "mat-forming",
     "\\brosette\\b" = "rosette",
     "\\bslender\\b" = "slender"
   ),
@@ -59,11 +51,8 @@ local_terms <- list(
     "\\bmuch[- ]branched\\b|\\bquite branched\\b" = "much-branched",
     "\\b(not much|hardly|sparsely) branched\\b" = "sparsely-branched",
     "\\b(simple|unbranched)\\b" = "unbranched",
-    "\\bmany-stemmed\\b" = "many-stemmed",
     "\\bbranched\\b" = "branched"
   ),
-  # "scrambling" alone is not climbing (scoring_rules.md, Climbers)
-  plant_climbing_mechanism = c("\\btwining\\b" = "twining"),
   leaf_arrangement = c("\\bscattered-\\w+" = ""),
   stem_shape = c(
     "\\bslightly angular\\b" = "",
@@ -73,12 +62,13 @@ local_terms <- list(
   leaf_shape = c(
     "\\belliptic with two small side lobes\\b" = "",
     "\\bobovate to oblanceolate\\b" = "obovate oblanceolate",
-    "\\brhomb(ic|oid)\\b" = "rhomboidal",
+    "\\brhomboid\\b" = "rhomboidal",
     "\\btriangular\\b" = "triangular",
     "\\bpanduriform\\b" = "",
     "\\blyrate-pinnatifid\\b" = ""
   ),
   leaf_base_shape = c(
+    "\\bsagittate auricles\\b" = "",
     "\\bsub-?hastate\\b" = "hastate",
     "\\bnarrow(ed|ing)\\b" = "",
     "\\bsub-?auriculate\\b" = "auriculate"
@@ -100,16 +90,13 @@ local_terms <- list(
   ),
   leaf_lamina_division = c(
     "\\b1–2-pinnatipartite\\b" = "pinnatipartite bipinnatipartite",
-    "\\bpinnatipartite\\b" = "pinnatipartite",
-    "\\bpinnatisect\\b" = "pinnatisect",
-    "\\b2-pinnately lobed\\b" = "bipinnatipartite",
     "\\b(lyrat[eo]|lyrato?)-pinnat(ifid|ely lobed)\\b" = "pinnatifid",
     "\\bpinnato-lyrately [\\d–]+-lobed\\b" = "pinnately_lobed",
     "\\bpinnately [\\d–]+-lobed\\b|\\bpinnatilobed\\b" = "pinnately_lobed"
   ),
   leaf_constitution = c("\\bsub-?succulent\\b" = "fleshy"),
   inflorescence_type = c(
-    "\\bsolitary\\b|\\bcompound secondary heads\\b" = "",
+    "\\bsolitary\\b|\\bcompound secondary heads\\b|\\bcapitul(um|a)\\b" = "",
     "\\bon axillary branches\\b" = "",
     "\\b(thyrsoid|corymbiform|corymbose|sub-corymbose|spiciform|paniculate-corymbose|paniculate) (?=(compound |cymose |leafy )*(cymes|panicles?|corymbs|clusters|inflorescences?))" = "",
     "\\bcymose (?=panicles?)" = "",
@@ -119,17 +106,11 @@ local_terms <- list(
     "\\bcorymb(s|ose)?\\b" = "corymb"
   ),
   flower_colour = c(
-    "\\blavender\\b" = "blue_purple",
-    "\\bbrick-red\\b" = "red_brown",
-    "\\bgold(en)?\\b" = "yellow_orange",
     "\\bpink-purple\\b" = "pink blue_purple"
   ),
   flower_shape = c(
-    "\\bpseudo-ligulate\\b" = "",
-    "\\bligulate\\b" = "ligulate",
     "\\b(cylindric|almost cylindrical|narrowly cylindric)\\b" = "tubulate",
-    "\\bsub-?urceolate\\b" = "urceolate",
-    "\\bfunnel-form\\b" = "funnelform"
+    "\\bsub-?urceolate\\b" = "urceolate"
   ),
   flower_anther_colour = c(
     "\\bbrown-black\\b" = "brown black",
@@ -145,11 +126,8 @@ local_terms <- list(
     "\\bpurple\\b" = "purple",
     "\\byellow\\b" = "yellow"
   ),
-  fruit_type = c("\\bachenes?\\b" = "achene"),
   fruit_colour = c(
-    "\\bblackish\\b" = "black",
-    "\\bgrey-brown\\b" = "grey brown",
-    "\\bstraw-coloured\\b" = "yellow"
+    "\\bblackish\\b" = "black"
   ),
   fruit_shape = c(
     "\\b(slightly|somewhat|more-or-less|sometimes) (compressed|flattened|curved)\\b" = "",
@@ -157,7 +135,6 @@ local_terms <- list(
     "\\b(laterally )?compressed\\b|\\bflattened\\b|\\bflat\\b" = "flattened",
     "\\blinear-oblong\\b" = "linear oblong",
     "\\blinear\\b" = "linear",
-    "\\bobconic\\b" = "obconical",
     "\\bconvex\\b" = ""
   ),
   fruit_surface_texture = c(
@@ -691,7 +668,13 @@ measure <- function(
     size <- paste(hits[i, 2], hits[i, 3])
     if (str_detect(size, "×")) {
       return(mut(
-        flora_dim_rows(c(long, wide), size, \(s) flora_grab_dims(s, rng), em),
+        flora_dim_rows(
+          c(long, wide),
+          size,
+          \(s) flora_grab_dims(s, rng),
+          em,
+          cq_text = str_remove_all(y, flora_qual_re)
+        ),
         trait_value_raw = x
       ))
     }
@@ -719,12 +702,6 @@ measure <- function(
       # the bounds of the whole chunk, without its commonness words
       cq_text = str_remove_all(y, flora_qual_re)
     )
-    if (str_detect(y, paste0("as (small|short) as ", fixed_num(hits[i, 2])))) {
-      r <- mut(
-        r,
-        value_type = if_else(value_type == "mean", "minimum", value_type)
-      )
-    }
     if (dia_note && dim %in% c("across", "in diameter", "diameter")) {
       r <- add_note(r, "Diameter scored as width (skill step 4).")
     }
@@ -734,7 +711,6 @@ measure <- function(
     mut(r, trait_value_raw = x)
   })
 }
-fixed_num <- \(x) str_replace_all(x, "([().])", "\\\\\\1")
 # The trait takes no tube below 1 mm
 tube_rows <- function(x, em) {
   r <- measure(x, long = "flower_tube_length", em = em)
@@ -1665,17 +1641,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
         printed_page
       )
   ) |>
-  # "as small as 1.5 mm", "10+ florets", "60 to several hundred"
   mutate(
-    value_type = if_else(
-      coalesce(value_type, "") == "mean" &
-        str_detect(
-          trait_value_raw,
-          "\\bas (small|short|few) as \\d|\\d\\+(?!\\w)|\\d( to |–)(many|several)"
-        ),
-      "minimum",
-      value_type
-    ),
     # florets and achenes "too young in ours but elsewhere ..." (question 12)
     notes = if_else(
       block == "Blumea lanceolaria" &
