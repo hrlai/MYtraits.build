@@ -1,0 +1,5 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Myrica esculenta,type,K,,Hamilton,s.n.,,,,Nepal,"Type, p.246",No status word printed
+Myrica javanica,holotype,L,,Reinwardt,s.n.,,"West Java, Mt. Gede",,Indonesia,"Type, p.247",
+Myrica javanica,figure specimen,,,K. M. Wong,s.n.,1993-06-04,,,,"Figure caption, p.248",Fig. 1A--C
+Myrica javanica,figure specimen,,,Kostermans c.s. (UNESCO),262,,,,,"Figure caption, p.248","Fig. 1D, E"

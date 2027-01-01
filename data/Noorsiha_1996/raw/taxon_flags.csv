@@ -1,0 +1,5 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Myricaceae,family,accepted,2,
+Myrica,genus,accepted,27,
+Myrica esculenta,species,accepted,74,
+Myrica javanica,species,accepted,58,
