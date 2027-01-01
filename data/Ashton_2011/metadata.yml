@@ -70,10 +70,10 @@ dataset:
     inferred_from_genus); statements naming a genus, species, 'some',
     'most' or 'many' are not copied, and flower or fruit values are not
     copied to species whose flowers or fruits are unknown. Subspecies and
-    varieties inherit the species values they are silent on
-    (inferred_from_species). Colours of dried specimens and young fruits
-    are not scored. Keys and figure captions are not trait evidence; type
-    and figure specimens are in raw/Ashton_2011_vouchers.csv.
+    varieties described only inside a key are not scored and inherit nothing
+    (question 8). Colours of dried specimens and young fruits are not
+    scored. Keys and figure captions are not trait evidence; type and figure
+    specimens are in raw/Ashton_2011_vouchers.csv.
   original_file: |
     Myrtaceae.pdf (Ashton 2011, Tree Flora of Sabah and Sarawak vol. 7, pp.
     87--330)
@@ -86,42 +86,40 @@ dataset:
     described through its one subspecies in Borneo (subsp. cumingiana,
     scored at subspecies rank; 'doubtfully native in aseasonal areas such
     as Borneo'). 17 species have a key to subspecies or varieties (37 taxa):
-    the couplets are dropped, 7 have a short description after their name
-    (scored at their rank) and all inherit the species values they are
-    silent on (question 8). Syzygium filiforme subsp. filiforme is not
-    recorded from Sabah or Sarawak and is not scored. Four Syzygium species
-    are only known in cultivation (S. aqueum, S. aromaticum, S. malaccense,
-    S. samarangense): scored with a note and no population region. The
-    eight unnamed Syzygium sp. A--H (pp. 302--305) are described but not
-    scored (Chai_2002 question 5); their text is kept as unmapped rows. The
-    12 names recorded from Borneo but not confirmed from Sabah and Sarawak
-    and the 4 names rejected for loss of types (pp. 306--308) are not
-    scored. The exotic genera Psidium (P. guajava planted and naturalised)
-    and Eucalyptus (planted on trial) are described only in the key to
-    tribes and genera (pp. 90--92); only their habit is scored, at genus
-    rank (raw/manual_rows.csv), and each annotation is kept as one unmapped
-    row. All are listed in raw/taxon_flags.csv. Species and infraspecific
-    description values have population region Sabah and Sarawak (TFSS
-    guide); copied and inherited values have none. Ecology statements
-    scored by hand: flower visitors of Syzygium malaccense (bats and birds,
-    'in Borneo') and S. pycnanthum (butterflies and other insects), and the
+    the couplets are dropped and the text after their names is kept as
+    unmapped rows, not scored (question 8). Syzygium filiforme subsp.
+    filiforme is not recorded from Sabah or Sarawak and is not scored. Four
+    Syzygium species are only known in cultivation (S. aqueum, S.
+    aromaticum, S. malaccense, S. samarangense): scored with a note and no
+    population region. The eight unnamed Syzygium sp. A--H (pp. 302--305)
+    are described but not scored (Chai_2002 question 5); their text is kept
+    as unmapped rows. The 12 names recorded from Borneo but not confirmed
+    from Sabah and Sarawak and the 4 names rejected for loss of types (pp.
+    306--308) are not scored. The exotic genera Psidium (P. guajava planted
+    and naturalised) and Eucalyptus (planted on trial) are described only in
+    the key to tribes and genera (pp. 90--92); only their habit is scored,
+    at genus rank (raw/manual_rows.csv), and each annotation is kept as one
+    unmapped row. All are listed in raw/taxon_flags.csv. Species and
+    infraspecific description values have population region Sabah and
+    Sarawak (TFSS guide); copied values have none. Ecology statements scored
+    by hand: flower visitors of Syzygium malaccense (bats and birds, 'in
+    Borneo') and S. pycnanthum (butterflies and other insects), and the
     Syzygium genus pollinators (insects) and dispersers (birds, squirrels),
     the last two at genus rank, the dispersers also copied to the species
-    (user, 2026-12-27). Kevan & Lack's observations
-    of Decaspermum parviflorum pollination are from Sulawesi and are not
-    scored. Two printed values that may be misprints are not scored
-    (question 6). Of 16,427 rows in raw/trait_data.csv, 7,544 are mapped
-    (5,269 from the taxa's own descriptions and the hand rows, 562 copied
-    from the family, 455 from genera, 1,258 inherited by subspecies and
-    varieties) and 8,883 are unmapped: 7,725 description clauses, 1,156
-    sentences of Distribution, Ecology, Uses, Notes, vernacular names and
-    the infraspecific notes, and the 2 key annotations. The most frequent
-    unmapped characters are lateral vein inequality and number, leaf pits
-    and gland dots, twig colour and diameter, stamen number ('many') and
-    exsertion, calyx lobe persistence, anther form, ovary position text,
-    intercostal venation, flower bud shape and pseudostalk, and the
-    intramarginal vein's looping and distance from the margin (summary in
-    raw/unmapped_terms.csv). Type and figure specimens are in
+    (user, 2026-12-27). Kevan & Lack's observations of Decaspermum
+    parviflorum pollination are from Sulawesi and are not scored. Two
+    printed values that may be misprints are not scored (question 6). Of
+    15,338 rows in raw/trait_data.csv, 6,457 are mapped (5,282 from the
+    taxa's own descriptions and the hand rows, 562 copied from the family,
+    613 from genera) and 8,881 are unmapped: 7,701 description clauses,
+    1,178 sentences of Distribution, Ecology, Uses, Notes, vernacular names
+    and the infraspecific notes, and the 2 key annotations. The most
+    frequent unmapped characters are lateral vein inequality and number,
+    leaf pits and gland dots, twig colour and diameter, stamen number
+    ('many') and exsertion, calyx lobe persistence, anther form, ovary
+    position text, intercostal venation, flower bud shape and pseudostalk,
+    and the intramarginal vein's looping and distance from the margin
+    (summary in raw/unmapped_terms.csv). Type and figure specimens are in
     raw/Ashton_2011_vouchers.csv (673 rows for 220 taxa, including types of
     basionyms and synonyms and 61 rows from 24 figure captions; transcribed
     in one pass and spot-checked only; 28 types with no status word printed
@@ -709,9 +707,9 @@ traits:
     methods: |
       Petiole length, with or without 'long' ('petioles stout, c. 6
       mm'); thickness not scored.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1543,22 +1541,19 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'round broadly_wedge-shaped'
     replace: 'rounded cuneate'
+  - trait_name: leaf_phyllotaxis
+    find: ternate
+    replace: whorled
+  - trait_name: flower_colour
+    find: yellow gold
+    replace: yellow_orange
+  - trait_name: leaf_phyllotaxis
+    find: subopposite alternate
+    replace: opposite alternate
+  - trait_name: flower_colour
+    find: magenta
+    replace: blue_purple
 taxonomic_updates:
-  - find: Syzygium barringtonioides var. barringtonioides
-    replace: Syzygium barringtonioides
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Syzygium castaneum subsp. castaneum
-    replace: Syzygium castaneum
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Syzygium claviflorum subsp. claviflorum
-    replace: Syzygium claviflorum
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
   - find: Syzygium eugeniforme
     replace: Syzygium eugeniiforme
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
@@ -1569,16 +1564,6 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
     taxonomic_resolution: species
-  - find: Syzygium garcinifolium var. garcinifolium
-    replace: Syzygium garciniifolium
-    reason: Fuzzy match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Syzygium garcinifolium var. patentinervium
-    replace: Syzygium garciniifolium var. patentinervium
-    reason: Fuzzy match of taxon name to a synonymous canonical name once punctuation
-      and filler words are removed in WCVP (WCVP version 16)
-    taxonomic_resolution: variety
   - find: Syzygium houttuyniifolium
     replace: Syzygium houttuyniifolia
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
@@ -1588,11 +1573,6 @@ taxonomic_updates:
     replace: Syzygium monticola
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Syzygium pycnanthum var. pycnanthum
-    replace: Syzygium pycnanthum
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
     taxonomic_resolution: species
 exclude_observations: .na
 questions:
@@ -1646,7 +1626,7 @@ questions:
     "Seeds 12, obovoid", while its ovary is "imperfectly 1--2-locular"
     (seeds_per_fruit; 1--2?). (b) Syzygium fossiramulosum (p. 209) is a
     "Subcanopy tree to 8 m tall, c. 12 mm diameter"
-    (plant_diameter_breast_height; 12 cm?). Decide the value to score for
+    (stem_diameter; 12 cm?). Decide the value to score for
     each, or leave them unscored. (c) Six leaf blade sizes print an average
     outside its own range and are scored as printed: Syzygium houttuynii
     width c. 3 (3.5--9) cm, S. jaherii width c. 3 (1.5--2.5) cm, S.
@@ -1670,12 +1650,10 @@ questions:
     venation obscure. Inflorescences ... to 2.5 cm long", S. bankense
     subsp. bankense p. 175); text after the subspecies name is
     nomenclature, distribution and ecology, and only 7 have a short
-    description there (scored at their rank). Following the formal
-    grammar (keys are not trait evidence) and Ng_2002 question 1, the
-    couplets are not scored and the species values are inherited. Decide
-    whether couplet text that is the only description of an infraspecific
-    taxon may be scored at its rank. Deferred to a cross-family decision
-    after Wave 4 (#262).
+    description there. May couplet text that is the only description of an
+    infraspecific taxon be scored at its rank? Answered (user, 2026-12-07):
+    a taxon described only inside a key is not scored; its text is kept as
+    unmapped rows. Applied in the wave 7 follow-up (#262).
   question9: |
     Anthers opening by lateral slits. Three genera have anthers "opening
     by lateral slits" (Rhodomyrtus p. 118), "dehiscing along lateral

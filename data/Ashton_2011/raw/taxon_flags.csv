@@ -1,5 +1,5 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
-Baeckea frutescens,species,accepted,19,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Baeckea frutescens,species,accepted,20,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Decaspermum parviflorum,species,accepted,33,
 Decaspermum vitis-idaea,species,accepted,36,
 Eugenia reinwardtiana,species,accepted,33,Only species of its genus in Sabah and Sarawak; heading unnumbered.
@@ -28,12 +28,12 @@ Syzygium attenuatum,species,accepted,28,
 Syzygium badescens,species,accepted,25,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
 Syzygium bakoense,species,accepted,24,
 Syzygium bankense,species,accepted,29,
-Syzygium bankense subsp. bankense,subspecies,accepted,29,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium bankense subsp. perparvifolium,subspecies,accepted,29,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium bankense subsp. bankense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium bankense subsp. perparvifolium,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium baramense,species,accepted,31,
 Syzygium barringtonioides,species,accepted,36,
-Syzygium barringtonioides var. barringtonioides,variety,accepted,36,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium barringtonioides var. quadrisepalum,variety,accepted,41,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
+Syzygium barringtonioides var. barringtonioides,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium barringtonioides var. quadrisepalum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium beccarii,species,accepted,37,
 Syzygium bicostatum,species,accepted,35,
 Syzygium biniflorum,species,accepted,34,
@@ -46,8 +46,8 @@ Syzygium calyptrocalyx,species,accepted,29,
 Syzygium capitatum,species,accepted,37,
 Syzygium caryophylliflorum,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium castaneum,species,accepted,32,
-Syzygium castaneum subsp. altecastaneum,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium castaneum subsp. castaneum,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium castaneum subsp. altecastaneum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium castaneum subsp. castaneum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium caudatilimbum,species,accepted,34,
 Syzygium caudatum,species,accepted,33,
 Syzygium cephalophorum,species,accepted,26,
@@ -55,8 +55,8 @@ Syzygium chaii,species,accepted,30,
 Syzygium chloranthum,species,accepted,31,
 Syzygium christmannii,species,accepted,30,
 Syzygium claviflorum,species,accepted,32,
-Syzygium claviflorum subsp. claviflorum,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium claviflorum subsp. tavaiense,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium claviflorum subsp. claviflorum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium claviflorum subsp. tavaiense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium cleistocalyx,species,accepted,28,
 Syzygium confertum,species,accepted,35,
 Syzygium conglobatum,species,accepted,28,
@@ -76,15 +76,15 @@ Syzygium faciflorum,species,accepted,27,
 Syzygium fastigiatum,species,accepted,38,
 Syzygium filiforme,species,accepted,39,
 Syzygium filiforme subsp. filiforme,subspecies,accepted,0,"Subspecies not recorded from Sabah or Sarawak (Thailand to Java; Brunei only in Borneo): not scored, nothing inherited."
-Syzygium filiforme subsp. paraiense,subspecies,accepted,39,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium filiforme subsp. paraiense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium flagrimonte,species,accepted,21,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium formosum,species,accepted,34,
 Syzygium fossiramulosum,species,accepted,19,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
 Syzygium fulvotomentosum,species,accepted,24,
 Syzygium fusticuliferum,species,accepted,27,
 Syzygium garcinifolium,species,accepted,37,
-Syzygium garcinifolium var. garcinifolium,variety,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium garcinifolium var. patentinervium,variety,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium garcinifolium var. garcinifolium,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium garcinifolium var. patentinervium,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium georgeae,species,accepted,28,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium glabratum,species,accepted,37,
 Syzygium gladiatum,species,accepted,38,
@@ -110,9 +110,9 @@ Syzygium karimatense,species,not confirmed in Sabah and Sarawak,0,Name recorded 
 Syzygium khoonmengianum,species,accepted,19,Description says 'Flowers unknown': no values for those organs copied down.
 Syzygium kiauense,species,accepted,35,
 Syzygium kinabaluense,species,accepted,25,
-Syzygium kinabaluense subsp. exiguifolium,subspecies,accepted,25,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium kinabaluense subsp. kinabaluense,subspecies,accepted,25,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium kinabaluense subsp. polycladum,subspecies,accepted,25,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium kinabaluense subsp. exiguifolium,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium kinabaluense subsp. kinabaluense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium kinabaluense subsp. polycladum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium korthalsianum,species,not confirmed in Sabah and Sarawak,0,Name recorded from Borneo by Merrill & Perry (1939) but not confirmed from Sabah and Sarawak (pp. 306--308); not scored.
 Syzygium kudatense,species,accepted,30,
 Syzygium kunstleri,species,accepted,28,
@@ -140,13 +140,13 @@ Syzygium napiforme,species,accepted,39,
 Syzygium neriifolium,species,accepted,25,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium nervosum,species,accepted,33,
 Syzygium nigricans,species,accepted,39,
-Syzygium nigricans subsp. nigricans,subspecies,accepted,39,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium nigricans subsp. phaeophyllum,subspecies,accepted,39,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium nigricans subsp. nigricans,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium nigricans subsp. phaeophyllum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium nigropunctatum,species,accepted,25,
 Syzygium nummularium,species,accepted,19,
 Syzygium oblanceolatum,species,accepted,32,
-Syzygium oblanceolatum subsp. kihamense,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium oblanceolatum subsp. kinabaluense,subspecies,accepted,32,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium oblanceolatum subsp. kihamense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium oblanceolatum subsp. kinabaluense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium oblatum,species,accepted,35,
 Syzygium odoardoi,species,accepted,21,
 Syzygium oligomyrum,species,accepted,33,
@@ -175,14 +175,14 @@ Syzygium pterophorum,species,accepted,26,Description says 'Fruits unknown': no v
 Syzygium punctilimbum,species,accepted,37,
 Syzygium pustulatum,species,accepted,32,
 Syzygium pycnanthum,species,accepted,38,
-Syzygium pycnanthum var. angustifolium,variety,accepted,41,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
-Syzygium pycnanthum var. pycnanthum,variety,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium pycnanthum var. angustifolium,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium pycnanthum var. pycnanthum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium pyrifolium,species,accepted,40,
 Syzygium quadricostatum,species,accepted,30,
 Syzygium racemosum,species,accepted,33,
-Syzygium racemosum subsp. calcimontanum,subspecies,accepted,33,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium racemosum subsp. racemosum,subspecies,accepted,38,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
-Syzygium ramiflorum,species,accepted,30,
+Syzygium racemosum subsp. calcimontanum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium racemosum subsp. racemosum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium ramiflorum,species,accepted,32,
 Syzygium rejangense,species,accepted,36,
 Syzygium remotifolium,species,accepted,28,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium rheophyticum,species,accepted,17,Description says 'Inflorescences and flowers unknown': no values for those organs copied down.
@@ -222,9 +222,9 @@ Syzygium treubii,species,accepted,33,
 Syzygium tubiflorum,species,accepted,25,
 Syzygium ultramaficum,species,accepted,27,Description says 'Fruits unknown': no values for those organs copied down.
 Syzygium urceolatum,species,accepted,37,
-Syzygium urceolatum subsp. kuchingense,subspecies,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium urceolatum subsp. palembanicum,subspecies,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Syzygium urceolatum subsp. urceolatum,subspecies,accepted,37,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Syzygium urceolatum subsp. kuchingense,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium urceolatum subsp. palembanicum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Syzygium urceolatum subsp. urceolatum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Syzygium valdecoriaceum,species,accepted,40,
 Syzygium valdevenosum,species,accepted,31,
 Syzygium valentissimum,species,accepted,26,Description says 'Fruits unknown': no values for those organs copied down.
@@ -238,23 +238,23 @@ Tristaniopsis beccarii,species,accepted,46,
 Tristaniopsis bilocularis,species,accepted,49,
 Tristaniopsis elliptica,species,accepted,44,
 Tristaniopsis kinabaluensis,species,accepted,34,
-Tristaniopsis kinabaluensis subsp. kinabaluensis,subspecies,accepted,33,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis kinabaluensis subsp. silamensis,subspecies,accepted,33,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Tristaniopsis kinabaluensis subsp. kinabaluensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Tristaniopsis kinabaluensis subsp. silamensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Tristaniopsis merguensis,species,accepted,43,
-Tristaniopsis merguensis subsp. merguensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis merguensis subsp. tavaiensis,subspecies,accepted,42,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Tristaniopsis merguensis subsp. merguensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Tristaniopsis merguensis subsp. tavaiensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Tristaniopsis microcarpa,species,accepted,41,
-Tristaniopsis microcarpa subsp. corymbosa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis microcarpa subsp. microcarpa,subspecies,accepted,41,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
+Tristaniopsis microcarpa subsp. corymbosa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Tristaniopsis microcarpa subsp. microcarpa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Tristaniopsis obovata,species,accepted,48,
 Tristaniopsis pentandra,species,accepted,42,
 Tristaniopsis rubiginosa,species,accepted,34,
 Tristaniopsis whiteana,species,accepted,45,
-Tristaniopsis whiteana subsp. monostemon,subspecies,accepted,44,Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.
-Tristaniopsis whiteana subsp. whiteana,subspecies,accepted,48,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
+Tristaniopsis whiteana subsp. monostemon,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Tristaniopsis whiteana subsp. whiteana,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Uromyrtus sarawakensis,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Whiteodendron moultonianum,species,accepted,38,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Xanthomyrtus flavida,species,accepted,45,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Xanthomyrtus flavida subsp. flavida,subspecies,accepted,54,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
-Xanthomyrtus flavida subsp. moultonii,subspecies,accepted,53,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
-Xanthomyrtus flavida subsp. taxifolia,subspecies,accepted,56,"Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species."
+Xanthomyrtus flavida,species,accepted,47,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Xanthomyrtus flavida subsp. flavida,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Xanthomyrtus flavida subsp. moultonii,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Xanthomyrtus flavida subsp. taxifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."

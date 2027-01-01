@@ -16,9 +16,9 @@ leaf intramarginal vein,description,170,Rhodamnia,unlobed,112
 twigs,size,167,Baeckea frutescens,Twigs c. 0.5 mm diameter apically,94
 leaves,colour,159,Decaspermum parviflorum,drying rust-brown and wrinkling,97
 rachis,description,127,Decaspermum parviflorum,rachis very slender,97
-leaves,description,118,Myrtaceae,without stipules or stipules rudimentary,87
 petiole,description,118,Myrtaceae,the petiole without knee,87
 fruits,description,117,Myrtaceae,or a rim following their loss,88
+leaves,description,116,Myrtaceae,without stipules or stipules rudimentary,87
 inflorescences,description,112,Myrtaceae,usually terminal or axillary,87
 rachis,count,106,Syzygium acuminatissimum,2--3x-branched,165
 leaf acumen,size,97,Decaspermum parviflorum,to 15 mm long,97
@@ -27,16 +27,16 @@ stamens,size,85,Decaspermum parviflorum,exserting to 3 mm long,97
 leaf intercostal venation,description,79,Tristaniopsis,indistinct,309
 fruits,size,76,Baeckea frutescens,with c. 3 mm wide apical crown of erect calyx lobes,94
 leaf intramarginal vein,size,73,Syzygium anthicoides,2--3 mm within margin,167
-inner bark,colour,70,Syzygium,astringent and blackening steel blades,123
+inner bark,colour,69,Syzygium,astringent and blackening steel blades,123
 leaf acumen,description,59,Decaspermum parviflorum,acumen slender,97
 flowers,description,54,Myrtaceae,generally shortly pedicellate,87
-hypanthium,description,52,Myrtaceae,hypanthium (= calyx and receptacle) generally more or less cupping the petals and stamens that are borne on a rim around or above the ovary,87
+hypanthium,description,49,Myrtaceae,hypanthium (= calyx and receptacle) generally more or less cupping the petals and stamens that are borne on a rim around or above the ovary,87
 styles,size,47,Decaspermum parviflorum,style longer than 3 mm,97
 bracts,description,46,Myrtaceae,paired,87
 flower bud,size,46,Osbornia octodonta,c. 1 x 1 mm deltoid acute calyx lobes,112
 leaf apex,description,46,Baeckea,apex sharp,94
 styles,description,43,Myrtaceae,columnar usually exceeding stamens at anthesis,87
-habit,description,40,Myrtaceae,often (if large) with low stout buttresses and sometimes stilt roots,87
+habit,description,39,Myrtaceae,often (if large) with low stout buttresses and sometimes stilt roots,87
 rachis,size,37,Syzygium ampullarium,c. 1 mm diameter,166
 leaf blade,description,36,Myrtaceae,more or less petiolate,87
 leaf midrib,description,34,Syzygium,midrib narrowly furrowed and often with bordering rim above,123
@@ -46,12 +46,12 @@ stamens,colour,31,Baeckea frutescens,stamens pale yellow,94
 petiole,colour,30,Syzygium anthicum,drying brown,167
 bracts,persistence,29,Myrtaceae,bracts and bracteoles caducous,87
 seeds,description,29,Baeckea,more or less angular,94
-bark,description,27,Seorsus,becoming scaly,120
+bark,description,26,Seorsus,becoming scaly,120
 calyx lobes,count,26,Rhodamnia,calyx lobes 4--5,112
 petals,description,26,Myrtaceae,petals generally present,87
 leaf venation,venation,25,Myrtaceae,venation mostly pinnate,87
-leaf base,description,21,Syzygium,base and apex various,123
 pseudostalk,description,21,Eugenia reinwardtiana,pseudostalk obscure,102
+leaf base,description,20,Syzygium,base and apex various,123
 fruits,persistence,19,Myrtaceae,Fruit crowned with a ring of persistent calyx lobes,88
 hypanthium,size,18,Decaspermum parviflorum,c. 2 mm across,97
 leaves,texture,18,Syzygium,more or less leathery,123
@@ -80,10 +80,10 @@ fruits,colour,10,Syzygium adenophyllum,drying pale milky mauve or honey-brown,16
 petiole,texture,10,Syzygium bujangii,blackish or partially corky cream,182
 sapwood,colour,10,Tristaniopsis,Sapwood waxy yellow,309
 flowers,count,9,Decaspermum,solitary and axillary or in terminal or subterminal racemes or in 3-flowered dichasia,96
-leaf blade,venation,9,Eugenia,pinnately veined,100
 pseudostalk,size,9,Syzygium acuminatissimum,pseudostalk c. 3 mm long,165
 bark,colour,8,Syzygium,Bark smooth and usually with a green scrape,123
 inflorescences,size,8,Syzygium anthicum,congested terminal or axillary panicle to 1 cm long,167
+leaf blade,venation,8,Eugenia,pinnately veined,100
 ovary,count,8,Myrtaceae,each locule with 1–many anatropous or campylotropous ovules,87
 pedicels,size,8,Syzygium filiforme,pedicel c. 5--7 mm long,207
 peduncle,description,8,Uromyrtus,peduncles recurved,323
