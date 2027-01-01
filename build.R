@@ -77,6 +77,10 @@ Bramley_2011_config <- dataset_configure("data/Bramley_2011/metadata.yml", defin
 Bramley_2011_raw <- dataset_process("data/Bramley_2011/data.csv", Bramley_2011_config, schema, resource_metadata, unit_conversions)
 Bramley_2011 <- dataset_update_taxonomy(Bramley_2011_raw, taxon_list)
 
+Bramley_2022_config <- dataset_configure("data/Bramley_2022/metadata.yml", definitions)
+Bramley_2022_raw <- dataset_process("data/Bramley_2022/data.csv", Bramley_2022_config, schema, resource_metadata, unit_conversions)
+Bramley_2022 <- dataset_update_taxonomy(Bramley_2022_raw, taxon_list)
+
 Burslem_2022_config <- dataset_configure("data/Burslem_2022/metadata.yml", definitions)
 Burslem_2022_raw <- dataset_process("data/Burslem_2022/data.csv", Burslem_2022_config, schema, resource_metadata, unit_conversions)
 Burslem_2022 <- dataset_update_taxonomy(Burslem_2022_raw, taxon_list)
@@ -407,6 +411,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Both_2019_2,
   Both_2021,
   Bramley_2011,
+  Bramley_2022,
   Burslem_2022,
   Burslem_2022_2,
   CampbellGasis_1996,
