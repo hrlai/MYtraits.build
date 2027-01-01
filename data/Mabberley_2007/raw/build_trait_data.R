@@ -29,9 +29,8 @@
 #   (one stamen per anther of the staminal tube); ovary locules as carpels
 #   (placentation axile); calyx lobe length as flower_sepal_length with
 #   entity_measured = calyx lobe.
-# - Subspecies described inside a key to subspecies are scored at subspecies
-#   rank and inherit silent traits from the species (after Ng_2002 question 1;
-#   Mabberley_2007 question 4). A single subspecies in the region carries the
+# - Subspecies described inside a key to subspecies are not scored
+#   (Mabberley_2007 question 4). A single subspecies in the region carries the
 #   description at subspecies rank.
 # - Genus descriptions are scored with the species scorers and reviewed: rows
 #   that do not hold for the genus are dropped (genus_drop below). The family
@@ -484,7 +483,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?(diam(eter|\\.)?|dbh)")
       if (!is.na(d)) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
           cq_text = x
         ))
@@ -494,9 +493,8 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?(diam(eter|\\.)?|dbh)")
       if (!is.na(d)) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
-          notes = "Bole diameter scored as plant_diameter_breast_height.",
           cq_text = x
         ))
       }
@@ -1450,21 +1448,10 @@ blocked <- function(d) {
 }
 copied <- blocked(copied)
 
-inherited <- flora_inherit_infraspecific(
-  own_rows = bind_rows(
-    own,
-    copied |> left_join(taxa |> select(block, rank), by = "block")
-  ) |>
-    filter(rank %in% c("species", "subspecies")),
-  members = members
-) |>
-  select(-rank) |>
-  blocked()
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
   select(-any_of(c("piece_text", "rank"))) |>
@@ -1512,6 +1499,7 @@ manual <- read_csv(
 out <- bind_rows(out, manual)
 
 out <- out |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1562,11 +1550,7 @@ flags <- taxa |>
             2
           ) ~ "One subspecies in Sabah and Sarawak: values are under the subspecies.",
       block %in%
-        key_described ~ "Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4).",
-      rank == "subspecies" &
-        has_description ~ "Subspecies with its own description; silent traits inherited from the species.",
-      rank ==
-        "subspecies" ~ "Subspecies with distribution only; species values inherited.",
+        key_described ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         unknown$block ~ "Some flowers unknown: no values for those flowers copied down or inherited.",
       TRUE ~ ""

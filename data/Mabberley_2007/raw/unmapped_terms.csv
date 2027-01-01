@@ -1,31 +1,31 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,162,Meliaceae,"Throughout the tropics and subtropics, with poor representation in temperate zones, the family comprises two subfamilies (Meliodeae and Swietenioideae [older name Cedreloideae]) of 49 or 50 genera ...",18
-leaflet lateral veins,count,112,Aglaia angustifolia,lateral veins 18--31 on each side of midrib,38
+leaflet lateral veins,count,110,Aglaia angustifolia,lateral veins 18--31 on each side of midrib,38
 inner bark,colour,109,Aglaia angustifolia,inner bark yellow-brown,37
-petiolules,size,106,Aglaia angustifolia,petiolules 0--0.5 cm long,38
+petiolules,size,105,Aglaia angustifolia,petiolules 0--0.5 cm long,38
 staminal tube,description,103,Aglaia,staminal tube more or less truncate at base,25
 anthers,description,100,Meliaceae,rarely,18
-stigma,description,98,Meliaceae,stigma or stylehead** discoid to capitate,18
 inflorescences,indumentum,96,Aglaia angustifolia,Inflorescences densely covered with brown stellate hairs,38
 leaflet lateral veins,description,96,Aglaia angustifolia,curved upwards,38
+stigma,description,96,Meliaceae,stigma or stylehead** discoid to capitate,18
 calyx,count,94,Aglaia,shallowly to deeply 3--5(--6)-lobed,25
 calyx,indumentum,92,Aglaia angustifolia,calyx deeply divided into 5 elliptical lobes with numerous stellate hairs outside,38
 lateral leaflets,description,92,Aglaia,lateral ones alternate,25
 sapwood,colour,92,Aglaia angustifolia,Sapwood pale yellowish brown,37
 twigs,description,86,Aphanamixis,Twigs with distinct petiole scars,109
 fruits,count,85,Aglaia,Fruit a 1--2(rarely 3--6)-seeded berry (?) or a 2--4-valved,25
-habit,description,84,Meliaceae,Trees,17
 petals,description,79,Aglaia,free or united at base,25
-inflorescences,description,77,Meliaceae,Inflorescences thyrsoid,17
+habit,description,77,Meliaceae,Trees,17
+inflorescences,description,76,Meliaceae,Inflorescences thyrsoid,17
 calyx,description,74,Meliaceae,calyx usually more or less lobed,17
-staminal tube,size,74,Aglaia angustifolia,staminal tube c. 0.8 x 1 mm,38
-inflorescences,size,72,Aglaia crassinervia,to 60 cm wide,43
 leaflet intercostal venation,venation,72,Aglaia angustifolia,intercostal venation usually faintly visible,38
 ovary,indumentum,72,Aglaia beccarii,with dense stellate scales,41
-twigs,size,69,Aglaia crassinervia,less than 0.25 mm diameter,43
-leaflets,indumentum,65,Aglaia,glabrous or sparsely to densely covered with hairs and/or scales,25
-fruits,description,64,Meliaceae,Fruit a capsule,18
+staminal tube,size,72,Aglaia angustifolia,staminal tube c. 0.8 x 1 mm,38
+inflorescences,size,71,Aglaia crassinervia,to 60 cm wide,43
+twigs,size,67,Aglaia crassinervia,less than 0.25 mm diameter,43
 leaflets,description,64,Meliaceae,leaflets usually entire,17
+leaflets,indumentum,64,Aglaia,glabrous or sparsely to densely covered with hairs and/or scales,25
+fruits,description,62,Meliaceae,Fruit a capsule,18
 leaflet acumen,size,60,Aglaia argentea,to 10 mm long,39
 calyx,size,59,Aglaia beccarii,calyx (0.5--)0.7--1.5 mm tall,41
 leaflet midrib,description,58,Aglaia angustifolia,midrib prominent below,38
@@ -39,9 +39,9 @@ petals,indumentum,51,Aglaia densisquama,outside with scales like that of the twi
 petiole,description,51,Aglaia,petiole usually terete,25
 staminal tube,indumentum,51,Azadirachta excelsa,glabrous outside,113
 leaves,description,48,Meliaceae,Leaves exstipulate (occasionally pseudostipules present),17
-latex,colour,47,Aglaia angustifolia,latex white,37
 staminal tube,count,47,Azadirachta,margin (8--)10-lobed,112
 twigs,colour,47,Aglaia bullata,greyish brown,42
+latex,colour,46,Aglaia angustifolia,latex white,37
 leaflet acumen,description,44,Aglaia angustifolia,acumen acute,38
 leaflets,colour,43,Meliaceae,sometimes with minute black glandular dots,17
 flowers,description,41,Meliaceae,Flowers bisexual and/or more usually,17
@@ -56,8 +56,8 @@ petiole,indumentum,32,Aglaia rivularis,densely covered with scales like that of 
 petiolules,description,32,Lansium,petiolules pulvinate at base,178
 pericarp,description,31,Azadirachta,endocarp thin,112
 buttresses,size,29,Aglaia argentea,1 m out and 4 cm thick,38
-inflorescences,count,27,Meliaceae,sometimes reduced to fascicles or solitary flowers,17
 buds,indumentum,26,Meliaceae,Buds scales absent or present,17
+inflorescences,count,25,Meliaceae,sometimes reduced to fascicles or solitary flowers,17
 fruits,indumentum,24,Aglaia argentea,densely covered with scales like that of the twigs,39
 fruits,size,24,Aglaia densisquama,with a long narrow beak to 1.5 cm long and a short broad stalk to 5 mm long,47
 infructescences,size,23,Aglaia beccarii,Infructescences to 15 cm long,41
@@ -72,7 +72,6 @@ bracts,indumentum,20,Aphanamixis polystachya,bracteoles scale-like,111
 pericarp,texture,20,Aglaia coriacea,leathery,43
 buds,description,19,Azadirachta,Buds thinly encrusted with resin,112
 inner bark,description,19,Aglaia cucullata,fibrous,44
-habit,size,18,Aglaia beccarii,sometimes flowering at 2.5 m tall,39
 aril,colour,17,Aglaia coriacea,white,43
 bark,colour,17,Aglaia coriacea,Bark brown with green and grey patches,42
 petals,count,17,Meliaceae,petals 3--7(--14) in 1 whorl or rarely in a spiral (some Chisocheton) to give up to 2 apparent whorls,17
@@ -82,15 +81,16 @@ pedicels,description,16,Azadirachta excelsa,articulated with pseudopedicel of sa
 petiolules,indumentum,16,Aglaia leucophylla,sparsely to densely covered with scales like that of the twigs,71
 stigma,count,16,Aglaia,stigma entire or with 2,25
 stigma,size,16,Aglaia coriacea,c. 0.6 mm across,43
-stipe,size,16,Aglaia argentea,stalk to 0.5 cm long,39
 bole,size,15,Aglaia sessilifolia,bole to 6 m,89
 fruits,colour,15,Aglaia pachyphylla,greyish green when young,82
+stipe,size,15,Aglaia argentea,stalk to 0.5 cm long,39
 germination,description,14,Aglaia,Germination subcryptocotylar,25
-infructescences,description,14,Aglaia pachyphylla,crowded in axils of leaves at ends of shoots,82
 leaflet blade,size,14,Aglaia cucullata,that of terminal leaflets sometimes reduced in size to c. 4 x 1.5 cm and folded at the base forming a pocket on the upper surface,44
 ovary,size,14,Aglaia hiernii,ovary c. 0.3 mm diameter,62
 petiole,size,14,Aglaia meliosmoides,with swelling to 0.5 cm long adjacent to the lamina,76
 buttresses,description,13,Aglaia squamulosa,buttresses (if present) L-shaped,97
+habit,size,13,Aglaia beccarii,sometimes flowering at 2.5 m tall,39
+infructescences,description,13,Aglaia pachyphylla,crowded in axils of leaves at ends of shoots,82
 leaflet base,description,13,Aglaia beccarii,symmetrical,41
 corolla,size,12,Aglaia angustifolia,corolla c. 1 x 1.5 mm,38
 disc,texture,12,Chisocheton patens,fleshy,132
@@ -101,12 +101,11 @@ petals,colour,12,Meliaceae,when fresh green,18
 rachis,description,12,Meliaceae,rachis very rarely winged,17
 pedicels,indumentum,11,Chisocheton crustularii,hispid,121
 lateral leaflets,indumentum,10,Aglaia lancifolia,below with dense reddish brown stellate hair or scales on the midrib,64
-leaflet apex,description,10,Aglaia angustifolia,apex caudate,38
 leaflet lateral veins,colour,10,Aglaia cucullata,rarely black when dry,44
-petals,size,10,Chukrasia,12--16 mm long,143
 petiolules,count,10,Aglaia edulis,petiolules 0.5--1.2(--2) cm long,48
 rachis,indumentum,10,Aglaia beccarii,rachis and petiolules without or with few scales or hairs like that of the twigs,41
 anthers,count,9,Meliaceae,anthers 3--10(--30) in 1 or,18
+leaflet apex,description,9,Aglaia angustifolia,apex caudate,38
 stigma,colour,9,Aglaia forbesii,black and shiny,57
 female inflorescences,description,8,Aglaia,females less-branched and bearing fewer flowers,25
 indumentum,description,8,Meliaceae,Indumentum of simple,17
@@ -118,6 +117,7 @@ leaflet midrib,indumentum,8,Aglaia densisquama,midrib and lateral veins on the u
 leaflets,venation,8,Aglaia leptantha,sparsely so on the lateral veins and rarely on the surface in between,70
 leaves,indumentum,8,Aglaia foveolata,scales or hairs like that of twigs few or dense on the midrib on both surfaces and absent to numerous on the rest of the lower surface,58
 ovary,count,8,Meliaceae,(1--)2--6(--20)-locular,18
+petals,size,8,Chukrasia,12--16 mm long,143
 filaments,indumentum,7,Toona ciliata,glabrous to pilose-villous,200
 leaf lateral veins,description,7,Aglaia luzoniensis,curving upwards,72
 leaf margin,description,7,Aglaia luzoniensis,margin planar,72
@@ -156,15 +156,12 @@ crown,description,4,Azadirachta excelsa,Crown rounded but rather open and uneven
 filaments,count,4,Toona ciliata,0.75--1.25(--1.75) mm long (female flowers),200
 flowers,size,4,Aglaia meliosmoides,either sessile or with a pedicel to 2 mm long,76
 fruits,venation,4,Dysoxylum brachybotrys,veined,155
-genus,description,4,Aglaia,imparipinnate or simple,25
-habit,count,4,Aglaia coriacea,usually unbranched with up to 10 leaves in a spiral at the apex,42
+genus,description,4,Aglaia,"imparipinnate, very rarely paripinnate or simple",25
 leaflets,texture,4,Aphanamixis borneensis,leaflets coriaceous (particularly at high altitudes),110
 antherodes,description,3,Aglaia,antherodes (= sterile anthers) in female flowers similar but not dehiscing and without pollen,25
 bark,texture,3,Aglaia pachyphylla,with large corky lenticels or with pits and regular longitudinal narrow fissures,82
 calyx lobes,size,3,Aphanamixis borneensis,calyx lobes 4--5 mm across,110
 fruits,texture,3,Sandoricum,outer mesocarp rather dry-fleshy or soft and fibrous,190
-habit,colour,3,Aglaia,bark with white latex,25
-habit,indumentum,3,Aglaia tomentosa subsp. cordata,those of adjacent hairs usually overlapping,106
 inner bark,size,3,Chisocheton koordersii,inner bark c. 5 mm thick,124
 lateral leaflets,venation,3,Aglaia subsessilis,with 5--8 lateral veins on each side of midrib and rounded base,100
 latex,description,3,Aglaia argentea,when present,38
@@ -188,6 +185,7 @@ bark,indumentum,2,Aglaia elaeagnoidea,stiff scroll-like scales,49
 buds,size,2,Dysoxylum macrocarpum,to 5 cm long,167
 calyx lobes,colour,2,Aphanamixis borneensis,pinkish,110
 filaments,colour,2,Vavaea amicorum,filaments white or pinkish becoming yellow with age,206
+habit,count,2,Aglaia coriacea,usually unbranched with up to 10 leaves in a spiral at the apex,42
 hilum,colour,2,Dysoxylum arborescens,white,154
 hilum,size,2,Dysoxylum arborescens,hilum c. 8 mm diameter,154
 inflorescences,colour,2,Vavaea,rarely subtended by a few subulate reduced leaves,204
@@ -201,7 +199,6 @@ leaflet lateral veins,indumentum,2,Chisocheton medusae,subpubescent above,130
 leaflet midrib,colour,2,Aglaia beccarii,sometimes pale green when dry,41
 leaflets,size,2,Aglaia sexipetala,short arms c. 0.5 mm long,90
 leaves,count,2,Chisocheton medusae,pseudogemmulate (imparipinnate and with up to 4 lateral leaflets on each side of rachis when young),130
-locules,count,2,Aglaia elliptica subsp. clementis,locules 2(--3),53
 male inflorescences,count,2,Aglaia,bearing up to 10,25
 ovules,description,2,Aglaia,placentation axial,25
 petiole,count,2,Dysoxylum grande,somewhat 3-angled,166
@@ -224,10 +221,8 @@ flowers,count,1,Dysoxylum grande,Flowers subsessile in cymules of 3--4,166
 flowers,presence,1,Aglaia bullata,Flowers unknown,42
 fruit,size,1,Walsura dehiscens,1.7--1.5 cm,210
 fruits,presence,1,Chisocheton crustularii,Fruits unknown,121
-habit,texture,1,Aglaia elliptica subsp. clementis,either coriaceous and recurved at the margin,53
-habit,venation,1,Aglaia tomentosa subsp. kabaensis,venation pale yellow or pale brown,105
+habit,colour,1,Aglaia,bark with white latex,25
 inflorescences and flowers,presence,1,Aglaia simplicifolia,Inflorescences and flowers unknown from Borneo,92
-intermediate,description,1,Chisocheton pentandrus subsp. medius,Intermediate in all features between subsp. paucijugus and subsp. pentandrus,135
 larger,description,1,Chisocheton cumingianus subsp. kinabaluensis,Larger branches with conspicuous petiole scars,122
 lateral,description,1,Dysoxylum crassum,Lateral buds supra-axillary,158
 lateral,indumentum,1,Dysoxylum crassum,pubescent,158
@@ -237,6 +232,7 @@ leaf midrib,indumentum,1,Aglaia luzoniensis,the midrib below densely covered wit
 leaf midrib,size,1,Aglaia sessilifolia,with a 5--10 mm long pulvinus-like swelling at 5--12 mm from the leaf base,89
 leaflet base,colour,1,Dysoxylum arborescens,drying blackish,152
 leaflet blade,texture,1,Dysoxylum acutangulum subsp. acutangulum,coriaceous,150
+locules,count,1,Aglaia lawii subsp. oligocarpa,locules 3,68
 locules,description,1,Lansium domesticum,the locules with undeveloped seeds filled with arillate tissue,182
 ovules,size,1,Dysoxylum rigidum,with 3--4 ovate lobes c. 4 mm long,175
 pedicels,colour,1,Chisocheton medusae,light-brown hirtellous,130

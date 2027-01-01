@@ -11,8 +11,8 @@ Aglaia densisquama,species,accepted,41,
 Aglaia edulis,species,accepted,51,
 Aglaia elaeagnoidea,species,accepted,54,
 Aglaia elliptica,species,accepted,54,
-Aglaia elliptica subsp. clementis,subspecies,accepted,47,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Aglaia elliptica subsp. elliptica,subspecies,accepted,50,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
+Aglaia elliptica subsp. clementis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Aglaia elliptica subsp. elliptica,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Aglaia erythrosperma,species,accepted,45,
 Aglaia exstipulata,species,accepted,0,One subspecies in Sabah and Sarawak: values are under the subspecies.
 Aglaia exstipulata subsp. brunneostellata,subspecies,accepted,41,One subspecies in Sabah and Sarawak: the description is under the subspecies (subspecies rank).
@@ -52,7 +52,7 @@ Aglaia sessilifolia,species,accepted,39,
 Aglaia sexipetala,species,accepted,38,
 Aglaia silvestris,species,accepted,39,
 Aglaia simplicifolia,species,accepted,26,Some flowers unknown: no values for those flowers copied down or inherited.
-Aglaia soepadmoi,species,accepted,30,
+Aglaia soepadmoi,species,accepted,31,
 Aglaia speciosa,species,accepted,48,
 Aglaia spectabilis,species,accepted,44,
 Aglaia squamulosa,species,accepted,37,
@@ -60,13 +60,13 @@ Aglaia stellatopilosa,species,accepted,39,
 Aglaia sterculioides,species,accepted,40,
 Aglaia subsessilis,species,accepted,38,
 Aglaia tenuicaulis,species,accepted,40,
-Aglaia tenuicaulis subsp. semengohensis,subspecies,accepted,37,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Aglaia tenuicaulis subsp. tenuicaulis,subspecies,accepted,36,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
+Aglaia tenuicaulis subsp. semengohensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Aglaia tenuicaulis subsp. tenuicaulis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Aglaia teysmanniana,species,accepted,49,
 Aglaia tomentosa,species,accepted,43,
-Aglaia tomentosa subsp. cordata,subspecies,accepted,43,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Aglaia tomentosa subsp. kabaensis,subspecies,accepted,42,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Aglaia tomentosa subsp. tomentosa,subspecies,accepted,45,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
+Aglaia tomentosa subsp. cordata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Aglaia tomentosa subsp. kabaensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Aglaia tomentosa subsp. tomentosa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Aglaia variisquama,species,accepted,47,
 Aphanamixis borneensis,species,accepted,43,
 Aphanamixis polystachya,species,accepted,49,
@@ -85,9 +85,9 @@ Chisocheton maxilla-pisticis,species,accepted,29,
 Chisocheton medusae,species,accepted,40,
 Chisocheton patens,species,accepted,43,
 Chisocheton pentandrus,species,accepted,40,
-Chisocheton pentandrus subsp. medius,subspecies,accepted,38,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Chisocheton pentandrus subsp. paucijugus,subspecies,accepted,40,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
-Chisocheton pentandrus subsp. pentandrus,subspecies,accepted,39,"Subspecies described inside the key to subspecies; scored at subspecies rank, silent traits inherited from the species (Mabberley_2007 question 4)."
+Chisocheton pentandrus subsp. medius,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Chisocheton pentandrus subsp. paucijugus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Chisocheton pentandrus subsp. pentandrus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Chisocheton polyandrus,species,accepted,32,
 Chisocheton ruber,species,accepted,36,
 Chisocheton sarasinorum,species,accepted,40,
