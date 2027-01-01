@@ -1,0 +1,42 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,3,Styracaceae,"12 genera and c. 190 species, mostly in the northern hemisphere, especially E Asia (absent from Australia and the Central Pacific). In Malesia, represented by 2 genera, Bruinsmia and Styrax, with t...",463
+seed,count,3,Styracaceae,"Seeds 1 to many per locule, with endosperm",463
+calyx,description,2,Styracaceae,"calyx tubular more or less adnate to the ovary, lobes if present valvate",463
+fruit,description,2,Styracaceae,"Fruits capsules (rarely berries), dehiscent or not",463
+leaf,indumentum,2,Styracaceae,mostly with stellate or lepidote indumentum,463
+pedicel,description,2,Bruinsmia,pedicels articulated,463
+petals,arrangement,2,Styracaceae,"lobes 4--7, valvate or imbricate",463
+stigma,shape,2,Styracaceae,"style 1, stigma punctiform to 3--5-lobed",463
+bark,description,1,Bruinsmia styracoides,"inner bark soft and stringy, pale brown becoming reddish brown on exposure with a jelly-like exudate that reddens on exposure",465
+bole,size,1,Bruinsmia styracoides,clear bole 23 m,465
+bracteoles,shape,1,Bruinsmia styracoides,"bracteoles narrow, 1--2.5 mm long",465
+buttresses,size,1,Bruinsmia styracoides,"trees over 25 m with buttresses c. 65--100 cm high, 5--7 cm thick and 65--80 cm out",465
+calyx,persistence,1,Styracaceae,"pericarp often thick and woody or corky, calyx persistent",463
+crown,size,1,Bruinsmia styracoides,crown large and spreading,465
+flower,phenology,1,Bruinsmia styracoides,buds and mature fruits develop simultaneously,465
+inflorescence,branching,1,Bruinsmia,"Inflorescences compound, dichotomous, terminal or axillary panicles",463
+inflorescence,indumentum,1,Bruinsmia styracoides,"Indumentum of young twigs, lower leaf surface and panicle dense, comprising stellate hairs, persisting only on inflorescences",465
+inner bark,colour,1,Bruinsmia styracoides,"inner bark soft and stringy, pale brown becoming reddish brown on exposure with a jelly-like exudate that reddens on exposure",465
+lateral veins,count,1,Bruinsmia styracoides,lateral veins 6--10 pairs,465
+leaf,arrangement,1,Styracaceae,"Leaves simple, spirally arranged or pseudo-alternate, margin entire or toothed",463
+ovary,arrangement,1,Styracaceae,ovary superior (rarely semi-inferior),463
+ovary,indumentum,1,Bruinsmia,ovary glabrous,465
+ovules,count,1,Bruinsmia styracoides,ovules many,465
+pedicel,size,1,Bruinsmia styracoides,"pedicels c. 1 mm, lengthening to 2--3 mm in fruit, articulated",465
+pericarp,texture,1,Styracaceae,"pericarp often thick and woody or corky, calyx persistent",463
+petals,indumentum,1,Bruinsmia styracoides,silvery hairy on both sides,465
+petiole,shape,1,Bruinsmia styracoides,"stalk grooved, 0.5--1.5 cm long",465
+plant,indumentum,1,Bruinsmia,Glabrate trees with flattened-angular twigs,463
+plant,size,1,Bruinsmia styracoides,flowering at 5 m,465
+sapwood,colour,1,Bruinsmia styracoides,Sapwood white,465
+seed,description,1,Styracaceae,"Seeds 1 to many per locule, with endosperm",463
+seed,shape,1,Bruinsmia styracoides,4-angular and very finely corrugated,465
+seed,size,1,Bruinsmia,"Seeds minute, 1–many per locule",465
+seed,surface,1,Bruinsmia styracoides,4-angular and very finely corrugated,465
+stamens,arrangement,1,Bruinsmia styracoides,5 longer (6--6.5 mm) alternate,465
+stamens,colour,1,Bruinsmia styracoides,"stamens yellow-orange, 10(--12)",465
+stamens,count,1,Styracaceae,stamens equal and alternate or double the number of petals,463
+stamens,description,1,Bruinsmia,corolla-lobes free without a staminal tube,465
+style,count,1,Styracaceae,"style 1, stigma punctiform to 3--5-lobed",463
+style,persistence,1,Bruinsmia,style base persistent,465
+twigs,indumentum,1,Bruinsmia styracoides,"Indumentum of young twigs, lower leaf surface and panicle dense, comprising stellate hairs, persisting only on inflorescences",465
