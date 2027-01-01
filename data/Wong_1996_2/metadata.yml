@@ -624,7 +624,10 @@ substitutions:
   - trait_name: sex_type
     find: 'dioecious polygamo-dioecious'
     replace: 'dioecious polygamodioecious'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Drimys
+    replace: Tasmannia
+    reason: 'Manual alignment: WCVP places the only species of Drimys in this treatment in Tasmannia (MYtraits curation, 2027-01-01)'
 exclude_observations: .na
 questions:
   question1: |

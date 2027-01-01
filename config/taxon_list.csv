@@ -1228,7 +1228,6 @@ Drepananthus ridleyi,Drepananthus ridleyi,species,accepted,WCVP,,Drepananthus,An
 Drimycarpus,Drimycarpus,genus,accepted,WCVP,,Drimycarpus,Anacardiaceae,,,,,Drimycarpus Hook.f.,2777879,2777879,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:1789-1,2777879,accepted
 Drimycarpus luridus,Drimycarpus luridus,species,accepted,WCVP,,Drimycarpus,Anacardiaceae,Drimycarpus luridus,,,,Drimycarpus luridus (Hook.f.) Ding Hou,2777881,2777879,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:69550-1,2777881,accepted
 Drimycarpus maximus,Drimycarpus maximus,species,accepted,WCVP,,Drimycarpus,Anacardiaceae,Drimycarpus maximus,,,,Drimycarpus maximus Kochummen,2777882,2777879,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:991544-1,2777882,accepted
-Drimys,Drimys,genus,accepted,WCVP,,Drimys,Winteraceae,,,,,Drimys J.R.Forst. & G.Forst.,2777885,2777885,WCVP_family_Winteraceae,urn:lsid:ipni.org:names:331575-2,2777885,accepted
 Aglaomorpha,Drynaria,genus,accepted,WCVP,,Drynaria,Polypodiaceae,,,,,Drynaria (Bory) J.Sm.,3189684,3189684,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:1003449-2,3189996,synonym
 Drynaria,Drynaria,genus,accepted,WCVP,,Drynaria,Polypodiaceae,,,,,Drynaria (Bory) J.Sm.,3189684,3189684,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:1003449-2,3189684,accepted
 Drynaria bonii,Drynaria bonii,species,accepted,WCVP,,Drynaria,Polypodiaceae,Drynaria bonii,,,,Drynaria bonii Christ,3153424,3189684,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:17246960-1,3153424,accepted
@@ -4082,6 +4081,7 @@ Taraxacum,Taraxacum,genus,accepted,WCVP,,Taraxacum,Asteraceae,,,,,Taraxacum F.H.
 Tarenna sp. [Tarenna sp8; Wright_2024],Tarenna sp. [Tarenna sp8; Wright_2024],genus,accepted,WCVP,,Tarenna,Rubiaceae,,,,,,,201680,WCVP_family_Rubiaceae,,201680,accepted
 Tarenna sp. [Tarenna sp8; Wright_2024_2],Tarenna sp. [Tarenna sp8; Wright_2024_2],genus,accepted,WCVP,,Tarenna,Rubiaceae,,,,,,,201680,WCVP_family_Rubiaceae,,201680,accepted
 Vernonia elliptica,Tarlmounia elliptica,species,accepted,WCVP,,Tarlmounia,Asteraceae,Tarlmounia elliptica,,,,"Tarlmounia elliptica (DC.) H.Rob., S.C.Keeley, Skvarla & R.Chan",3055614,3135047,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:77094700-1,3055613,synonym
+Tasmannia,Tasmannia,genus,accepted,WCVP,,Tasmannia,Winteraceae,,,,,Tasmannia R.Br. ex DC.,2518990,2518990,WCVP_family_Winteraceae,urn:lsid:ipni.org:names:100419-3,2518990,accepted
 Drimys piperita,Tasmannia piperita,species,accepted,WCVP,,Tasmannia,Winteraceae,Tasmannia piperita,,,,Tasmannia piperita (Hook.f.) Miers,2519000,2518990,WCVP_family_Winteraceae,urn:lsid:ipni.org:names:555245-1,2777968,synonym
 Streblus ilicifolius,Taxotrophis ilicifolia,species,accepted,WCVP,,Taxotrophis,Moraceae,Taxotrophis ilicifolia,,,,Taxotrophis ilicifolia (Kurz) S.Vidal,2516924,2516919,WCVP_family_Moraceae,urn:lsid:ipni.org:names:856697-1,2602869,synonym
 Streblus macrophyllus,Taxotrophis macrophylla,species,accepted,WCVP,,Taxotrophis,Moraceae,Taxotrophis macrophylla,,,,Taxotrophis macrophylla (Blume) Boerl.,2516910,2516919,WCVP_family_Moraceae,urn:lsid:ipni.org:names:856699-1,2602863,synonym
