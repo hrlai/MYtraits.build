@@ -62,14 +62,13 @@ dataset:
     has one infraspecific taxon in Sabah and Sarawak, that taxon's
     description is the local description and is scored at infraspecific
     rank (TFSS guide). Infraspecific taxa annotated in a key to varieties,
-    subspecies or forms have their short descriptions scored at their own
-    rank and inherit the other traits of the species description
-    (question 1); key couplets are not trait evidence. Ranges are minimum
-    and maximum, parenthetical extremes are extreme_range rows, a single or
-    'c.' value is a mean and 'up to' values are maxima. Hedged statements
-    are not scored. Population region is Sabah and Sarawak for the taxa's
-    own rows (TFSS guide); copied and inherited values have none. Keys and
-    figure captions are not trait evidence.
+    subspecies or forms are not scored and inherit nothing; their text is
+    kept as unmapped rows (question 1). Ranges are minimum and maximum,
+    parenthetical extremes are extreme_range rows, a single or 'c.' value is
+    a mean and 'up to' values are maxima. Hedged statements are not scored.
+    Population region is Sabah and Sarawak for the taxa's own rows (TFSS
+    guide); copied values have none. Keys and figure captions are not trait
+    evidence.
   original_file: |
     Myristicaceae.pdf (de Wilde 2000, Tree Flora of Sabah and Sarawak vol.
     3, pp. 335--473; electronic edition 2007)
@@ -83,36 +82,35 @@ dataset:
     Myristica simiarum) only one subspecies occurs in Sabah and Sarawak
     and its description is the local description, scored at subspecies
     rank with no species-rank morphology. Seventeen species have a key to
-    varieties, subspecies or forms with 41 annotated taxa (question 1; 25
-    with a short description of their own, 16 with distribution and
-    ecology only). Knema percoriacea formae are scored at rank forma
-    (question 2). Forma nana (K. latericia subsp. ridleyi) is named only in
-    a comparison remark, and the nutmeg Myristica fragrans only in the
-    family Uses and a remark under the key to Myristica (cultivated, not
-    treated); neither is scored (raw/taxon_flags.csv). Of 13,544 rows in
-    raw/trait_data.csv, 6,800 are mapped (4,394 from the taxa's own
-    descriptions, Ecology months and Notes, 887 copied from the family,
-    370 from genera and 1,149 inherited from species descriptions) and
-    6,744 are unmapped: 6,246 description clauses and 498 sentences of
-    Distribution, Ecology, Notes, Taxonomic notes, Uses and vernacular
-    names. Most frequent unmapped characters: lateral vein number and
-    relief, leaf texture (membranous, chartaceous, coriaceous), fruit shape
-    and number per infructescence, flower bud shape, twig diameter and
-    indumentum, leaf surface colour on drying, fruit stalk length, perianth
-    splitting depth, leaf dots, inner bark and sapwood colour, anthers and
-    androphore, peduncle length, altitude and habitat (summary in
+    varieties, subspecies or forms with 41 annotated taxa, which are not
+    scored (question 1). Knema percoriacea formae are among them, at rank
+    forma (question 2). Forma nana (K. latericia subsp. ridleyi) is named
+    only in a comparison remark, and the nutmeg Myristica fragrans only in
+    the family Uses and a remark under the key to Myristica (cultivated, not
+    treated); neither is scored (raw/taxon_flags.csv). Of 11,903 rows in
+    raw/trait_data.csv, 5,057 are mapped (4,151 from the taxa's own
+    descriptions, Ecology months and Notes, 643 copied from the family and
+    263 from genera) and 6,846 are unmapped: 6,077 description clauses and
+    769 sentences of Distribution, Ecology, Notes, Taxonomic notes, Uses,
+    vernacular names and infraspecific key annotations. Most frequent
+    unmapped characters: lateral vein number and relief, leaf texture
+    (membranous, chartaceous, coriaceous), fruit shape and number per
+    infructescence, flower bud shape, twig diameter and indumentum, leaf
+    surface colour on drying, fruit stalk length, perianth splitting depth,
+    leaf dots, inner bark and sapwood colour, anthers and androphore,
+    peduncle length, altitude and habitat (summary in
     raw/unmapped_terms.csv). The family Ecology months and bird dispersal
     and the M. crassa paroecious note (question 3) are in
-    raw/manual_rows.csv. Not scored: hedged statements (question 9), the
-    H. sterilis fruit length printed high to low (question 8), dried
-    colours of leaves, flowers and fruits, and the edible fruits of H.
-    fragillima (Uses; no trait). Flower pedicel lengths are scored here
-    (skill step 4) though DeWilde_2018 leaves them unmapped. One source
-    repair (a spelling typo) is in raw/source_fixes.csv. Types and types of
-    synonyms (452 rows, 107 taxa) are in raw/DeWilde_2000_vouchers.csv; the
-    figure plates are images and were not read for figure specimens. This
-    treatment and the FPM treatment DeWilde_2018 share their first author
-    but are separate sources; no description is shared.
+    raw/manual_rows.csv. Not scored: hedged statements (question 9), the H.
+    sterilis fruit length printed high to low (question 8), dried colours of
+    leaves, flowers and fruits, and the edible fruits of H. fragillima
+    (Uses; no trait). Flower pedicel lengths are scored here (skill step 4)
+    though DeWilde_2018 leaves them unmapped. One source repair (a spelling
+    typo) is in raw/source_fixes.csv. Types and types of synonyms (452 rows,
+    107 taxa) are in raw/DeWilde_2000_vouchers.csv; the figure plates are
+    images and were not read for figure specimens. This treatment and the
+    FPM treatment DeWilde_2018 share their first author but are separate
+    sources; no description is shared.
 identifiers: .na
 locations: .na
 contexts:
@@ -938,20 +936,10 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
     taxonomic_resolution: species
-  - find: Knema percoriacea forma fusca
-    replace: Knema percoriacea f. fusca
-    reason: Exact match of taxon name to an accepted/valid canonical name once punctuation
-      and filler words are removed in WCVP (WCVP version 16)
-    taxonomic_resolution: form
-  - find: Knema percoriacea forma sarawakensis
-    replace: Knema percoriacea f. sarawakensis
-    reason: Exact match of taxon name to an accepted/valid canonical name once punctuation
-      and filler words are removed in WCVP (WCVP version 16)
-    taxonomic_resolution: form
 exclude_observations: .na
 questions:
-  question1: 'Infraspecific taxa annotated in keys (provisional, after Ng_2002 question 1 and Mabberley_2007 question 4). Seventeen species give a full description and then a "Key to varieties", "Key to subspecies" or "Key to forms" whose taxa are annotated inside the key: nomenclature, sometimes a short description ("Tree up to 30 m tall. Leaves ... ; lateral veins 6--10 pairs ..."), then unlabelled distribution and ecology lines. The couplet lines are not scored; the short descriptions of 25 of these 41 taxa are scored at their own rank, and every annotated taxon inherits the traits it is silent on from the species description (flagged in raw/taxon_flags.csv). Decide: keep this treatment, or score annotated taxa only from their own text.'
-  question2: 'Formae. Knema percoriacea has a "Key to forms" with forma sarawakensis and forma fusca, each with a one-sentence twig description (printed 437). They are treated as infraspecific taxa (taxon_rank forma, names as printed "Knema percoriacea forma sarawakensis"), scored at their rank and inheriting from the species, not as informal forms merged into the species with a form context (standing rule for informal forms). Forma nana of K. latericia subsp. ridleyi is named only in a comparison remark and not scored. Confirm.'
+  question1: 'Infraspecific taxa annotated in keys. Seventeen species give a full description and then a "Key to varieties", "Key to subspecies" or "Key to forms" whose taxa are annotated inside the key: nomenclature, sometimes a short description ("Tree up to 30 m tall. Leaves ... ; lateral veins 6--10 pairs ..."), then unlabelled distribution and ecology lines. 25 of these 41 taxa have a short description. Should it be scored, and should these taxa inherit from the species? Answered (user, 2026-12-07): a taxon described only inside a key is not scored; its text is kept as unmapped rows. Applied in the wave 7 follow-up (#262).'
+  question2: 'Formae. Knema percoriacea has a "Key to forms" with forma sarawakensis and forma fusca, each with a one-sentence twig description (printed 437). They are treated as infraspecific taxa (taxon_rank forma, names as printed "Knema percoriacea forma sarawakensis"), not scored because they are described only in the key (question 1), and not treated as informal forms merged into the species with a form context (standing rule for informal forms). Forma nana of K. latericia subsp. ridleyi is named only in a comparison remark and not scored. Confirm.'
   question3: 'Myristica crassa Notes (printed 459): "Trees are occasionally paroecious, with male and female flowers in the same inflorescence". Scored sex_type = monoecious with commonness occasionally (1 row; raw/manual_rows.csv); the genus says "Dioecious, rarely monoecious or paroecious". sex_type has no paroecious level. Confirm the mapping.'
   question4: 'Anther counts (provisional rule, DeWilde_2018 question 3). The anthers are fused into a synandrium or sit on a staminal disc ("anthers 6--9, for the greater part connate"); each anther is scored as one fertile stamen in flower_fertile_stamens_count with entity_measured male flower. Unlike the FPM treatment, this one gives anther numbers, not locules, for Horsfieldia and Myristica too. Confirm.'
   question5: 'Flower buds (provisional rule, DeWilde_2018 question 4). Male and female flowers are described by their closed bud ("buds broadly ellipsoid or ovoid, 1.5--2.3 x 1.3--2 mm"), scored as bud_length and bud_width with entity_measured male flower bud or female flower bud; terminal leaf buds the same way with entity_measured leaf bud. Confirm.'
