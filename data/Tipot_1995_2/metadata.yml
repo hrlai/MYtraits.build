@@ -808,7 +808,17 @@ substitutions:
   - trait_name: stem_hairs
     find: 'tomentose'
     replace: 'hairy'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Connarus cullionensis
+    replace: Connarus sp. [Connarus cullionensis; Tipot_1995_2]
+    reason: Exact match of the first word of the taxon name to a genus in WCVP (WCVP
+      version 16)
+    taxonomic_resolution: genus
+  - find: Ellipanthus tomentosus subsp. tomentosus var. luzoniensis
+    replace: Ellipanthus tomentosus subsp. tomentosus
+    reason: Exact match of the first three words of the taxon name to an accepted
+      canonical name in WCVP (WCVP version 16)
+    taxonomic_resolution: subspecies
 exclude_observations: .na
 questions:
   question1: |
