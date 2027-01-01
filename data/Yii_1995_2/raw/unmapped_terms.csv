@@ -1,0 +1,33 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+calyx,description,3,Nyssaceae,calyx 5-toothed or absent,253
+petals,arrangement,3,Nyssaceae,corolla composed of 5(--10) imbricate petals,253
+section,text,3,Nyssaceae,"3 genera, with 8--10 species, distributed in N America, Mexico, E and SE Asia. In Sabah and Sarawak, represented by 1 genus (Nyssa) with 1 species (N. javanica).",253
+style,branching,2,Nyssa,"style with 2 appressed, curving, often torulose branches, stigmatose inside",255
+bark,surface,1,Nyssa javanica,"Bark grey, smooth to slightly flaky, with prominent corky lenticels",255
+bracts,persistence,1,Nyssa javanica,bracts persistent in hermaphrodite flowers,255
+calyx,persistence,1,Nyssa javanica,"Fruits ellipsoid drupes, slightly flattened, to 22 x 15 mm, crowned by small persistent calyx",255
+disc,shape,1,Nyssa,disc pulvinate,255
+flower,arrangement,1,Nyssa,"Flowers male or hermaphrodite, often in heads, in the axils of a bract and with 2 bracteoles",255
+fruit,shape,1,Nyssa javanica,"Fruits ellipsoid drupes, slightly flattened, to 22 x 15 mm, crowned by small persistent calyx",255
+inner bark,colour,1,Nyssa javanica,"inner bark dull yellow or pale brown, fibrous or laminated, staining dark blue after slash",255
+inner bark,texture,1,Nyssa javanica,"inner bark dull yellow or pale brown, fibrous or laminated, staining dark blue after slash",255
+lateral veins,count,1,Nyssa javanica,"lateral veins 8--11 pairs, hairy",255
+lateral veins,indumentum,1,Nyssa javanica,"lateral veins 8--11 pairs, hairy",255
+leaf,description,1,Nyssa javanica,base gradually narrowed toward stalk,255
+midrib,colour,1,Nyssa javanica,"midrib flushed reddish, slightly hairy",255
+ovary,fusion,1,Nyssa,"ovary 1-locular, connate with the calyx",255
+ovules,count,1,Nyssaceae,"ovule 1, pendulous, anatropous",253
+peduncle,description,1,Nyssa javanica,"stalk slightly angular, 10--50 mm long, glabrous or slightly hairy, bracteate",255
+petals,indumentum,1,Nyssa javanica,"petals 4--5, free, overlapping, recurved, shortly hairy",255
+petiole,indumentum,1,Nyssa javanica,"stalk 1.5--4 cm long, hairy",255
+pistillode,description,1,Nyssa,ovary and style rudimentary,255
+sapwood,colour,1,Nyssa javanica,"Sapwood heavy, yellowish white",255
+seed,description,1,Nyssaceae,"Seeds with scanty, oily endosperm; embryo straight",253
+seed,texture,1,Nyssa javanica,"Seed one, stone-like, grooved on one side and knobby on the other",255
+stamens,arrangement,1,Nyssaceae,the outer whorl opposite the petals in male flowers or as many as and alternate with the petals in hermaphrodite flowers,253
+stamens,count,1,Nyssa javanica,"stamens 8--10, inner whorl sterile",255
+stamens,description,1,Nyssa,stamens of the inner whorl partly sterile,255
+style,description,1,Nyssaceae,"ovary inferior, 1--2-loculed, with 1--2 basally united styles",253
+twigs,colour,1,Nyssa javanica,"Twigs green, with large scattered lenticels and leaf-scars",255
+twigs,indumentum,1,Nyssa javanica,"often covered with brown tomentum when young, gradually turning glabrous",255
+twigs,surface,1,Nyssa javanica,"Twigs green, with large scattered lenticels and leaf-scars",255
