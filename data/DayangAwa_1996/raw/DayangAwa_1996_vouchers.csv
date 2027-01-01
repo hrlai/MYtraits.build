@@ -1,0 +1,10 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Argusia argentea,type,LINN,,Konig,s.n.,1777,Ceylon,,Sri Lanka,"Type, p.95",No status word printed; type of the basionym Tournefortia argentea
+Argusia argentea,figure specimen,,,Mitchell,M 26,,,,,"Figure caption, p.96",Fig. 1A--C
+Cordia dichotoma,type,BM,,Sine coll.,s.n.,,New Caledonia,,New Caledonia,"Type, p.98",No status word printed
+Cordia dichotoma,figure specimen,,,SAN,92453,,,,,"Figure caption, p.99",Fig. 2A; B--E are from a fresh specimen
+Cordia subcordata,type,P,,Commerson,s.n.,,"""ex insulis Praliniis""",,,"Type, p.100",No status word printed
+Ehretia timorensis,figure specimen,,,Meh,FMS 10175,,,,,"Figure caption, p.102",Fig. 3A--C
+Pteleocarpa lamponga,holotype,L,,Teijsmann,s.n.,,"Sumatra, Lampong Prov.",,Indonesia,"Type, p.103",Type of the basionym Dodonaea ?lamponga
+Pteleocarpa lamponga,isotype,BO,,Teijsmann,s.n.,,"Sumatra, Lampong Prov.",,Indonesia,"Type, p.103",Type of the basionym Dodonaea ?lamponga
+Pteleocarpa lamponga,figure specimen,,,Enggoh,FDNB 10558,,,,,"Figure caption, p.104",Fig. 4D; A--C are from living trees cultivated at the FRIM arboretum
