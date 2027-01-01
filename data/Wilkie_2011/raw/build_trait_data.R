@@ -393,7 +393,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?(diam(eter|\\.)?|dbh)")
       if (!is.na(d)) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
           cq_text = x
         ))
@@ -1417,7 +1417,7 @@ taxa <- paras |>
     has_description = block %in% desc_paras$block
   )
 # Sterculia rubiginosa is described as a species and its three varieties in
-# the key to varieties; they inherit from the species. S. coccinea and S.
+# the key to varieties; they are not scored. S. coccinea and S.
 # cordata are described only through their one variety in the region.
 key_varieties <- paste(
   "Sterculia rubiginosa",
@@ -1508,19 +1508,10 @@ block_unknown <- function(d) {
 }
 copied <- block_unknown(copied)
 
-inherit_from <- bind_rows(own, copied |> mutate(rank = "species")) |>
-  filter(rank == "species")
-inherited <- flora_inherit_infraspecific(
-  inherit_from,
-  taxa |>
-    filter(block %in% key_varieties) |>
-    transmute(block, genus, group = NA_character_, species, rank)
-)
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
   left_join(
@@ -1570,6 +1561,7 @@ out <- bind_rows(out, manual) |>
   )
 
 out <- out |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1619,7 +1611,7 @@ flags <- taxa |>
           "Sterculia cordata var. montana"
         ) ~ "The only variety in Sabah and Sarawak: its description is scored at variety rank.",
       block %in%
-        key_varieties ~ "Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species.",
+        key_varieties ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         key_species ~ "Herb or shrub described only in the key to Melochia species (p. 362), in full: scored like the numbered species. Recorded in Borneo with no Sabah or Sarawak locality.",
       block %in%
