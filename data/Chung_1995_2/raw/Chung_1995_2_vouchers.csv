@@ -1,0 +1,19 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Sarcotheca diversifolia,holotype,L,,Teijsmann,HB 707 (= ? 706),,"West Sumatra, Sibolga, Morsala Island",,Indonesia,"Type, p.290",Type of the basionym Rourea diversifolia Miq.
+Sarcotheca diversifolia,isotype,BO,,Teijsmann,HB 707 (= ? 706),,"West Sumatra, Sibolga, Morsala Island",,Indonesia,"Type, p.290",Type of the basionym Rourea diversifolia Miq.
+Sarcotheca diversifolia,isotype,CAL,,Teijsmann,HB 707 (= ? 706),,"West Sumatra, Sibolga, Morsala Island",,Indonesia,"Type, p.290",Type of the basionym Rourea diversifolia Miq.
+Sarcotheca diversifolia,isotype,K,,Teijsmann,HB 707 (= ? 706),,"West Sumatra, Sibolga, Morsala Island",,Indonesia,"Type, p.290",Type of the basionym Rourea diversifolia Miq.
+Sarcotheca glauca,holotype,K,,Lobb,1857,,Borneo,,,"Type, p.291",Type of the basionym Connaropsis glauca Hook. f.
+Sarcotheca glauca,figure specimen,,,SAN,A 1195,,,,,"Figure caption, p.293",Fig. 1 A and B; caption read from the page image; series code.
+Sarcotheca glauca,figure specimen,,,SAN,72350,,,,,"Figure caption, p.293",Fig. 1 C; caption read from the page image; series code.
+Sarcotheca glauca,figure specimen,,,SAN,33562,,,,,"Figure caption, p.293",Fig. 1 D to F; caption read from the page image; series code.
+Sarcotheca glauca,figure specimen,,,SAN,33612,,,,,"Figure caption, p.293",Fig. 1 G and H; caption read from the page image; series code.
+Sarcotheca glauca,figure specimen,,,Chew,CWL 1423,,,,,"Figure caption, p.293",Fig. 1 I to L; caption read from the page image.
+Sarcotheca macrophylla,lectotype,L,,Müller,s.n.,,Borneo,,,"Type, p.292",Type of the accepted name.
+Sarcotheca macrophylla,isolectotype,BO,,Müller,s.n.,,Borneo,,,"Type, p.292",Type of the accepted name.
+Sarcotheca macrophylla,cited specimen,,,Beccari,PB 3166,,Marop,Sarawak,Malaysia,"Distribution, p.294",Only collection reported from Sarawak.
+Sarcotheca ochracea,holotype,L,,Haviland,2343,,Borneo,,,"Type, p.294",Type of the accepted name.
+Sarcotheca ochracea,isotype,K,,Haviland,2343,,Borneo,,,"Type, p.294",Type of the accepted name.
+Sarcotheca ochracea,isotype,SING,,Haviland,2343,,Borneo,,,"Type, p.294",Type of the accepted name.
+Sarcotheca rubrinervis,holotype,L,,Amdjah,1082,,East Borneo,,,"Type, p.294",Type of the accepted name.
+Sarcotheca rubrinervis,isotype,BO,,Amdjah,1082,,East Borneo,,,"Type, p.294",Type of the accepted name.

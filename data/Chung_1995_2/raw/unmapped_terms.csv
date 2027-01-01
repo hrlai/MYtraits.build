@@ -1,0 +1,68 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,11,Oxalidaceae,"6 genera with about 890 species, mostly in tropical or subtropical areas. In Malesia, 5 genera with 29 species, of which 14 are endemic. In Sabah and Sarawak, represented by 5 genera with 12 specie...",287
+inflorescence,count,6,Sarcotheca,"Inflorescences axillary or terminal panicles, one to several together",289
+inner bark,colour,6,Sarcotheca,inner bark reddish,289
+ovary,indumentum,6,Sarcotheca,"ovary glabrous to hairy, ovules 2 in each locule",289
+petals,shape,6,Oxalidaceae,"petals 5, clawed, often falling off early",287
+sepals,indumentum,6,Sarcotheca,abaxial surface strigose with appressed hairs,289
+buttresses,presence,5,Sarcotheca diversifolia,"Small to medium-sized tree to 30 m tall, 50 cm diameter, sometimes with equal buttresses to 2 m tall",290
+inflorescence,description,5,Sarcotheca,"Flowers heterodistylous, arranged in more or less stalked cymes, scattered along a simple or sparsely branched rachis",289
+inflorescence,indumentum,5,Sarcotheca diversifolia,"1--9 cm long, rusty hairy, becoming glabrous at mature state",290
+intercostal veins,description,5,Sarcotheca diversifolia,intercostal veins net-like,290
+lateral veins,description,5,Sarcotheca diversifolia,"lateral veins 2--5 pairs, prominent on both surfaces",290
+ovary,shape,5,Sarcotheca diversifolia,"ovary ellipsoid, puberulous to glabrous",291
+pedicel,size,5,Sarcotheca diversifolia,"Flower stalk with proximal part 2.5--5 mm long, distal part 1--3 mm long",291
+petals,size,5,Sarcotheca diversifolia,"apex rounded to emarginate, 1--2 mm long clawed",291
+petiolule,size,5,Sarcotheca diversifolia,"leaflet stalk 3.5--8 mm long, 0.75--2 mm thick",290
+sapwood,colour,5,Sarcotheca,Sapwood pale,289
+sepals,shape,5,Sarcotheca diversifolia,"sepals purplish, ovate to oblong, 2.5--5 x 1.5--3 mm, apex acute to emarginate",291
+bark,texture,3,Sarcotheca,"Bark reddish or reddish brown, scaly or dippled",289
+fruit,colour,3,Sarcotheca,"Fruits fleshy, red at least when dry, usually 5-ridged",289
+leaflet,shape,3,Sarcotheca diversifolia,apex acute to caudate,290
+sepals,colour,3,Sarcotheca diversifolia,"sepals purplish, ovate to oblong, 2.5--5 x 1.5--3 mm, apex acute to emarginate",291
+sepals,persistence,3,Oxalidaceae,"sepals 5, free or fused at the base, persistent",287
+flower,description,2,Oxalidaceae,"heterotristylous (with short, medium and long-styled forms), heterodistylous (with short and long-styled forms) or homostylous (with all styles of similar length)",287
+leaf,division,2,Oxalidaceae,compound with a terminal leaflet or simple,287
+petiole,description,2,Oxalidaceae,stalk usually with a basal joint,287
+seed,description,2,Oxalidaceae,endosperm fleshy; embryo straight,287
+anthers,description,1,Oxalidaceae,"anther dorsifixed, versatile, dehiscing extrorsely by longitudinal slits",287
+bark,size,1,Sarcotheca rubrinervis,"Bark smooth, thin, reddish to reddish brown",294
+bracts,description,1,Sarcotheca,cymes subtended by small caducous bracts,289
+buttresses,size,1,Sarcotheca diversifolia,"Small to medium-sized tree to 30 m tall, 50 cm diameter, sometimes with equal buttresses to 2 m tall",290
+cotyledons,description,1,Sarcotheca,"cotyledons thin, flat; germination epigeal",289
+disc,presence,1,Oxalidaceae,disc absent,287
+fruit,count,1,Oxalidaceae,Fruit a dry 5-valved capsule or a berry,287
+fruit,indumentum,1,Sarcotheca macrophylla,"Fruits dark red, subglobose, 6--11 x 5--8 mm, glabrescent, glossy",292
+fruit,shape,1,Sarcotheca ochracea,"Fruits bright red, subglobose to oblong with rounded apex, 8--15 x 6--15 mm",294
+fruit,texture,1,Oxalidaceae,Fruit a dry 5-valved capsule or a berry,287
+habitat,description,1,Dapania,Common woody climbers in primary lowland forests,288
+inflorescence,arrangement,1,Oxalidaceae,"Inflorescences axillary, pseudoterminal or on the branches, racemes, panicles or cymes, 1- to many-flowered",287
+inflorescence,branching,1,Sarcotheca diversifolia,"Inflorescences 1--4 panicles together, shorter than the subtending leaf, loosely branched",290
+inflorescence,size,1,Sarcotheca diversifolia,"Inflorescences 1--4 panicles together, shorter than the subtending leaf, loosely branched",290
+leaf,venation,1,Oxalidaceae,pinnately veined,287
+leaflet,persistence,1,Sarcotheca diversifolia,sometime falling off early but leaving a scar,290
+leaflet,size,1,Sarcotheca glauca,slightly larger on sterile twigs,291
+leaflet midrib,indumentum,1,Sarcotheca macrophylla,"midrib puberulous, sunken above",292
+midrib,surface,1,Sarcotheca macrophylla,"midrib puberulous, sunken above",292
+ovule,description,1,Oxalidaceae,"ovules anatropous, bitegmic, tenuinucellate (with a thin nucellus, Averrhoa) or crassi-nucellate (with a thick nucellus, Oxalis and Biophytum)",287
+pedicel,description,1,Oxalidaceae,stalk jointed,287
+petals,arrangement,1,Sarcotheca,"petals twisted, imbricate, free at base, usually fused above and falling off as a single unit",289
+petals,count,1,Oxalidaceae,"petals 5, clawed, often falling off early",287
+petals,fusion,1,Sarcotheca,"petals twisted, imbricate, free at base, usually fused above and falling off as a single unit",289
+petals,persistence,1,Oxalidaceae,"petals 5, clawed, often falling off early",287
+petals,surface,1,Sarcotheca,adaxial surface with minute papillae in the upper half,289
+petiolule,description,1,Sarcotheca,"leaf-stalks jointed, proximal parts and leaflet stalks swollen and wrinkled",289
+rachis,size,1,Sarcotheca diversifolia,"rachis 8--31 mm long, 0.75--2 mm thick",290
+seed,count,1,Sarcotheca diversifolia,"Seeds none to 7 per fruit, 6--7.5 x 4.5--5 mm, testa smooth",291
+seed,shape,1,Sarcotheca,"Seeds flat, without aril, testa reddish, smooth to wrinkled, hard",289
+sepals,count,1,Oxalidaceae,"sepals 5, free or fused at the base, persistent",287
+sepals,description,1,Sarcotheca,"sepals unequal, persistent (except in S. diversifolia), imbricate",289
+stamens,arrangement,1,Oxalidaceae,"stamens 10, arranged in two whorls, 5 opposite and 5 alternate with petals",287
+stamens,description,1,Sarcotheca,stamens all fertile,289
+stamens,persistence,1,Oxalidaceae,"persistent, of which 5 are sometimes sterile (staminodes)",287
+stem,branching,1,Biophytum,Herbs or usually sympodially branched dwarf shrubs,288
+styles,count,1,Oxalidaceae,"styles 5, of the same or different length, terminal, free, erect or recurved",287
+styles,description,1,Oxalidaceae,"styles 5, of the same or different length, terminal, free, erect or recurved",287
+styles,fusion,1,Oxalidaceae,"styles 5, of the same or different length, terminal, free, erect or recurved",287
+terminal leaflet,size,1,Sarcotheca diversifolia,terminal leaflet often twice the size of the other leaflets,290
+testa,texture,1,Sarcotheca,"Seeds flat, without aril, testa reddish, smooth to wrinkled, hard",289
