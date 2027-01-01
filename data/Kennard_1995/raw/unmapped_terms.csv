@@ -1,0 +1,45 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,7,Capparaceae,"Approximately 45 genera and 700 species in tropical and subtropical regions. In Sabah and Sarawak represented by 4 genera; Crateva with 2 species of trees, the other 3 genera are mainly shrubs, woo...",101
+seed,description,3,Capparaceae,"Seeds many, rarely 1 (Stixis), mostly kidney-shaped; endosperm scanty",101
+seed,shape,3,Crateva,"Seeds numerous, heart- or horseshoe-shaped, embedded in pulp",103
+flower,phenology,2,Capparaceae,mostly in bud until anthesis but in Crateva opening at a very early stage,101
+gynophore,size,2,Crateva,"gynophore approximately as long as the stamens; receptacle dish-shaped, floral parts not persistent",103
+inflorescence,arrangement,2,Capparaceae,"Inflorescences racemose or paniculate, terminal or lateral",101
+lateral veins,description,2,Crateva magna,"lateral veins 10--15 pairs, prominent beneath",103
+leaflet,colour,2,Crateva magna,paler beneath,103
+leaflet,texture,2,Crateva magna,Leaflets firmly herbaceous to slightly coriaceous,103
+ovary,shape,2,Crateva magna,"ovary oblong to cylindrical, gynophore 3.4--4.5 cm",103
+petals,description,2,Capparaceae,"petals 4 or (in Stixis) absent, equal or sometimes 2 of the petals slightly asymmetric and joined at the base",101
+petals,size,2,Crateva magna,"petals 4, ovate-spathulate with a 5--12 mm stalk, lobes 15--30 x 15--22 mm",103
+petiolule,size,2,Crateva magna,"usually subsessile, sometimes with stalk 3--6 mm long",103
+receptacle,shape,2,Capparaceae,receptacle more or less conical,101
+seed,count,2,Capparaceae,"Seeds many, rarely 1 (Stixis), mostly kidney-shaped; endosperm scanty",101
+sepals,shape,2,Crateva magna,"sepals 4, ovate, 2--3.5 x 1--1.5 mm",103
+twigs,surface,2,Crateva magna,"Twigs terete, lenticellate",103
+bracts,description,1,Capparaceae,"bracts, if present, small and caducous, rarely with stipular bracteoles",101
+bracts,presence,1,Crateva,"opening while green and young, subtended by bracts",103
+buds,size,1,Crateva,"stipules small, not persistent; axillary buds small",103
+filaments,colour,1,Crateva magna,"stamens 15--25, 3.5--4.5 cm long, filaments purple",103
+filaments,description,1,Crateva,"filaments at the very base connate with the gynophore, 5--7 cm, thread-like, pinkish violet",103
+flower,arrangement,1,Capparaceae,sometimes individual flowers axillary or serial,101
+flower,persistence,1,Crateva,"gynophore approximately as long as the stamens; receptacle dish-shaped, floral parts not persistent",103
+flower,shape,1,Capparaceae,"Flowers bisexual, regular or slightly irregular, sometimes big and showy",101
+flower,size,1,Capparaceae,"Flowers bisexual, regular or slightly irregular, sometimes big and showy",101
+fruit,description,1,Crateva,"Fruits are dispersed by water, possibly also by fish",103
+fruit,texture,1,Capparaceae,Fruit a leathery berry or a capsule,101
+fruit stalk,description,1,Crateva,"hanging on a thickened woody pedicel and androgynophore, together to 14 cm long; torus leaving a distinct scar",103
+inflorescence,description,1,Crateva,"Racemes terminal, corymbiform, either with arrested growth or growing through and developing into a leafy twig with lateral flowers",103
+inflorescence,shape,1,Crateva,"Racemes terminal, corymbiform, either with arrested growth or growing through and developing into a leafy twig with lateral flowers",103
+lateral leaflets,shape,1,Crateva magna,"lateral leaflets symmetrical, 8--17 x 2--6 cm",103
+leaf,description,1,Crateva,"sessile to shortly stalked, base of stalks bearing small appendages to 1 mm",103
+ovary,description,1,Capparaceae,"generally on a long gynophore, sometimes sessile, ovoid to cylindrical, with a small, simple sessile stigma",101
+pedicel,description,1,Crateva,pedicels leaving distinct scars on the rachis,103
+pericarp,surface,1,Crateva magna,pericarp covered with a yellow-greyish crust which eventually breaks off,104
+pericarp,texture,1,Crateva,"with tough, sometimes papillate skin",103
+sepals,arrangement,1,Capparaceae,"sepals 4, either equal or in two whorls of 2, free",101
+sepals,description,1,Crateva,"sepals 4, clawed, green",103
+stigma,description,1,Capparaceae,"generally on a long gynophore, sometimes sessile, ovoid to cylindrical, with a small, simple sessile stigma",101
+stipules,presence,1,Capparaceae,"stipules thorny, minute or absent",101
+stipules,size,1,Crateva,"stipules small, not persistent; axillary buds small",103
+twigs,description,1,Crateva,"Twigs round, glabrous, with distinct leaf-scars",103
+twigs,size,1,Crateva magna,"Inflorescences terminal on leafy twigs to 12 cm, bearing 20 to 100 flowers",103
