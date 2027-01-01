@@ -772,7 +772,10 @@ substitutions:
   - trait_name: seed_surface_hairs
     find: 'hairy'
     replace: 'hairs'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Gomphia
+    replace: Campylospermum
+    reason: 'Manual alignment: WCVP places the only species of Gomphia in this treatment in Campylospermum; the genus name alone is a synonym of Ouratea in WCVP (MYtraits curation, 2027-01-01)'
 exclude_observations: .na
 questions:
   question1: |
