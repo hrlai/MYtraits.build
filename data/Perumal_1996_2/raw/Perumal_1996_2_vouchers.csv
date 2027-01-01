@@ -1,0 +1,12 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Hibiscus borneensis,holotype,K,,Native Collector,1541,,"Borneo, Sarawak, Dulit Trail",Sarawak,Malaysia,"Type, p.237",Oxford Univ. Exp.
+Hibiscus borneensis,isotype,GH,,Native Collector,1541,,"Borneo, Sarawak, Dulit Trail",Sarawak,Malaysia,"Type, p.237",Oxford Univ. Exp.
+Hibiscus borneensis,isotype,L,,Native Collector,1541,,"Borneo, Sarawak, Dulit Trail",Sarawak,Malaysia,"Type, p.237",Oxford Univ. Exp.
+Hibiscus borneensis,isotype,SING,,Native Collector,1541,,"Borneo, Sarawak, Dulit Trail",Sarawak,Malaysia,"Type, p.237",Oxford Univ. Exp.
+Hibiscus macrophyllus,holotype,CAL,,Wallich,s.n.,,"Pakistan, Chittagong",,,"Type, p.238",Country as printed; Chittagong is now in Bangladesh
+Hibiscus tiliaceus subsp. tiliaceus,holotype,BM,"no. 258, vol. 3, fol. 51",Herb. Hermann,,,,,,"Type, p.239",
+Hibiscus tiliaceus subsp. tiliaceus,figure specimen,,,,S. 24529,,,,,"Figure caption, p.240",Fig. 1A--B; S. series number
+Hibiscus tiliaceus subsp. tiliaceus,figure specimen,,,Balu Perumal,100,,,,,"Figure caption, p.240",Fig. 1C--E
+Thespesia populnea,lectotype,BM,n. 258,Herb. Linn.,,,Ceylon,,Sri Lanka,"Type, p.241","Lectotype chosen by van Borssum Waalkes, 1966; type of the basionym Hibiscus populneus"
+Thespesia populnea,figure specimen,,,KEP,7574,,,,,"Figure caption, p.242",Fig. 2A--C
+Thespesia populnea,figure specimen,,,Balu Perumal,101,,,,,"Figure caption, p.242",Fig. 2D

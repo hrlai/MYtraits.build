@@ -1,0 +1,960 @@
+source:
+  dataset:
+    key: Perumal_1996_2
+    bibtype: InBook
+    year: 1996
+    author: Balu Perumal
+    title: Malvaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 2
+    editor: E. Soepadmo and K. M. Wong and L. G. Saw
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 233--243
+    isbn: 983-9592-56-4
+    doi: 10.26525/TFSS2015
+contributors:
+  data_collectors:
+    - last_name: Perumal
+      given_name: Balu
+      ORCID: .na
+      affiliation: World Wide Fund for Nature (WWF), Kuala Lumpur, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1996'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Malvaceae
+    of Sabah and Sarawak as part of the Tree Flora of Sabah and Sarawak.
+    Hibiscus and Thespesia are treated in full; five genera of herbs and
+    low shrubs are annotated only in the key to genera.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from
+    the text layer of the 2007 electronic version of the treatment, clause
+    by clause, from the family, genus and species descriptions, the key
+    to Hibiscus species and the key to genera. The electronic version
+    is retyped text (no scan). The text pages (233 to 239, 241 and 243;
+    PDF pages 7 to 13, 15 and 17) were compared with page renders: the
+    measurements agree with the text layer and no dash is missing, so there
+    is no raw/source_fixes.csv. Page 243 has no measurements and was read
+    in the text layer only. The space after some multiplication signs is
+    a symbol glyph in the text layer and is read as a space. The renders
+    come from the same electronic file, so a slip made when the 1996 print
+    was retyped would not show. A script checked that every clause is a
+    verbatim part of the text layer and that no word of a description is
+    left out. Each value keeps the clause it came from (trait_value_raw),
+    the source term (trait_value) and the page. Several values are listed
+    in text order. A measured range is recorded as minimum and maximum
+    values, a single or "c." value as a mean and "to X" as a maximum.
+    Categorical values stated singly and without qualification in a
+    family or genus description are applied to member species whose own
+    descriptions are silent (trait_scoring_method = inferred_from_family /
+    inferred_from_genus). Alternatives qualified by a commonness word
+    (sometimes, often) are recorded on separate rows.
+  original_file:
+    Malvaceae.pdf (Balu Perumal 1996, Tree Flora of Sabah and Sarawak vol.
+    2, pp. 233--243; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method
+    (from rank_scored_from) and source_id. Taxon names are as printed.
+    Family and genus descriptions are kept as family- and genus-rank
+    records as well as copied to the species. Species values have
+    population region Sabah and Sarawak; family, genus and copied values
+    have none. Hibiscus surattensis and H. radiatus have no numbered
+    account: they are described only in the key to species (pp. 236--237),
+    and the key line about each species alone and the text after its
+    name are scored. The key line they share ("Scrambling spiny shrub.
+    Leaves lobed") is not scored. H. radiatus is not native ("sometimes
+    planted, also a weed") and has no population region; neither has
+    the cultivated H. rosa-sinensis, which is only called a shrub under
+    Uses. Urena, Abelmoschus, Gossypium, Sida and Abutilon are annotated
+    only in the key to genera: only their habit is scored, at genus
+    rank. Hibiscus tiliaceus is treated only as subsp. tiliaceus, and
+    its values are kept at that rank. Every clause with no trait in
+    config/traits.yml stays in raw/trait_data.csv as an unmapped record
+    (summary in raw/unmapped_terms.csv): epicalyx, whole calyx, staminal
+    tube, stigmas, shapes and hairs of the stipules, ovary shape and
+    hairs, scales on twigs and leaves, tough fibrous bark, and seeds per
+    ovary chamber, and the Distribution, Ecology, Uses, Taxonomy, Notes
+    and Vernacular names paragraphs as far as the treatment has them
+    (raw/section_text.csv). The type and figure specimens are listed in
+    raw/Perumal_1996_2_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour as stated.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark; fissured and cracked scored as furrowed.
+  - var_in: extrafloral_nectaries
+    unit_in: .na
+    trait_name: extrafloral_nectaries
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Nectaries on the leaf veins as stated.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flower colour; the base colour and the colour of the centre
+      ('eye') are both scored. Maroon scored as red_brown, dark purple as
+      blue_purple.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Detailed flower colour; the base colour and the colour of the
+      centre ('eye') are both scored.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stamens joined into a tube (connate) that is joined to the corolla
+      base (adnate).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Placentation as stated.
+  - var_in: flower_ovary_length
+    unit_in: unit
+    trait_name: flower_ovary_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary length; the first number of the size pair.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_ovary_width
+    unit_in: unit
+    trait_name: flower_ovary_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovary diameter, or the second number of the size pair.
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Ovules in each ovary chamber (locule).
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of perianth parts in a whorl.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Radially symmetrical (actinomorphic) scored as
+      actinomorphic_general.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Corolla joined at the base to the staminal tube, scored as adnate.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal shape; 'obliquely obovate' scored as obovate.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width; the second number of a size pair.
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sepals free or joined; fused scored as connate.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the calyx lobes; the whole calyx stays unmapped.
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width of the calyx lobes; the whole calyx stays unmapped.
+  - var_in: flower_shape
+    unit_in: .na
+    trait_name: flower_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Corolla shape; bell-shaped scored as campanulate.
+  - var_in: flower_stigma_length
+    unit_in: unit
+    trait_name: flower_stigma_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stigma length.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of ovary chambers, scored as carpels; chambers made by false
+      partitions are not counted.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sex of the flowers as stated.
+  - var_in: flower_style_colour
+    unit_in: .na
+    trait_name: flower_style_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Style colour as stated.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length.
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Texture of the fruit; the layer, where one is named, is in
+      entity_measured.
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit opening as stated; 'not splitting' scored as indehiscent.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; the first number of a size pair.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape; globose scored as globoid.
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs on the fruit as stated.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit type as stated.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter.
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the primary and of the secondary peduncles
+      (entity_measured).
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Position and kind of inflorescence.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf tip shape as stated; caudate, cuspidate and emarginate have no
+      level and stay unmapped.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves spirally arranged scored as spiral.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape; heart-shaped scored as cordate.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Simple or compound leaves as stated.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture; 'thin-' and 'thick-' are dropped.
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Glaucous lower leaf surface as stated; 'only very slightly
+      glaucous' scored as subglaucous.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs on adult leaves as stated.
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves palmately lobed as stated.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade length; the first number of the size pair.
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves lobed or not, as stated; 'entire' as opposed to lobed scored
+      as unlobed.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin; crenate and crenulate scored as toothed_crenate.
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin undulate as stated.
+  - var_in: leaf_primary_vein_count
+    unit_in: unit
+    trait_name: leaf_primary_vein_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of palmate main veins at the leaf base.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf blade shape; 'broadly' elliptic, ovate and obovate scored as
+      the widely_ levels.
+  - var_in: leaf_stipule_length
+    unit_in: unit
+    trait_name: leaf_stipule_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stipule length.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules present or absent as stated.
+  - var_in: leaf_stipule_width
+    unit_in: unit
+    trait_name: leaf_stipule_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stipule width.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade width: the second number of the size pair, or the
+      diameter of an almost round blade ('across').
+  - var_in: life_history
+    unit_in: .na
+    trait_name: life_history
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Annual or perennial as stated, for the herbs.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower stalk (pedicel) length.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length; 'to X' is a maximum.
+  - var_in: plant_canopy_form
+    unit_in: .na
+    trait_name: plant_canopy_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Crown shape; cylindric scored as columnar.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated; 'scrambling shrub' scored as shrub and climber.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height; 'to X m' is a maximum.
+  - var_in: plant_physical_defence_structures
+    unit_in: .na
+    trait_name: plant_physical_defence_structures
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Prickles; the part is in entity_measured.
+  - var_in: pollination_vector_known
+    unit_in: .na
+    trait_name: pollination_vector_known
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Pollinators, stated once for the genus Hibiscus (p. 236).
+  - var_in: seed_colour
+    unit_in: .na
+    trait_name: seed_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed colour; brownish black scored as black.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape as stated; obovoid and trigonous have no level.
+  - var_in: seed_surface_hairs
+    unit_in: .na
+    trait_name: seed_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs on the seed coat as stated.
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Dotted with minute warts' scored as bumpy.
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Buttresses as stated.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter; the text states no height of measurement.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs on twigs as stated.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Twig shape in section as stated.
+substitutions:
+  - trait_name: bark_texture
+    find: 'fissured corky'
+    replace: 'furrowed corky'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: bark_texture
+    find: 'smooth fissures'
+    replace: 'smooth furrowed'
+  - trait_name: extrafloral_nectaries
+    find: 'extrafloral_nectaries'
+    replace: 'extrafloral_nectaries_present'
+  - trait_name: extrafloral_nectaries
+    find: 'nectaries'
+    replace: 'extrafloral_nectaries_present'
+  - trait_name: extrafloral_nectaries
+    find: 'without_extrafloral_nectaries'
+    replace: 'extrafloral_nectaries_absent'
+  - trait_name: flower_colour
+    find: 'white pinkish yellow'
+    replace: 'white_cream pink yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow dark_purple'
+    replace: 'yellow_orange blue_purple'
+  - trait_name: flower_colour
+    find: 'yellow maroon'
+    replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour_detailed
+    find: 'white pinkish yellow'
+    replace: 'white pink yellow'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'connate adnates'
+    replace: 'connate adnate'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_shape
+    find: 'bell-shaped'
+    replace: 'campanulate'
+  - trait_name: fruit_dehiscence
+    find: 'not_splitting'
+    replace: 'indehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'splitting'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'depressed_subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'globose obovoid'
+    replace: 'globoid obovoid'
+  - trait_name: fruit_shape
+    find: 'ovoid globose'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_surface_hairs
+    find: 'bristles'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'hirsute'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'sericeous'
+    replace: 'hairy'
+  - trait_name: fruit_type
+    find: 'capsules'
+    replace: 'capsule'
+  - trait_name: inflorescence_type
+    find: 'axillary racemes panicles'
+    replace: 'axillary raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'racemes panicles'
+    replace: 'raceme panicle'
+  - trait_name: inflorescence_type
+    find: 'solitary axillary terminal racemes panicles'
+    replace: 'solitary axillary terminal raceme panicle'
+  - trait_name: leaf_arrangement
+    find: 'spirally'
+    replace: 'spiral'
+  - trait_name: leaf_base_shape
+    find: 'heart-shaped truncate'
+    replace: 'cordate truncate'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'stellate-hairy'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'stellate-hairy glabrous'
+    replace: 'hairy glabrous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'stellate_hairy'
+    replace: 'hairy'
+  - trait_name: leaf_lobation
+    find: 'entire deeply_lobed'
+    replace: 'unlobed lobed_deep'
+  - trait_name: leaf_lobation
+    find: 'entire lobed'
+    replace: 'unlobed lobed'
+  - trait_name: leaf_lobation
+    find: 'lobed entire'
+    replace: 'lobed unlobed'
+  - trait_name: leaf_margin
+    find: 'crenate'
+    replace: 'toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'entire crenulate'
+    replace: 'entire toothed_crenate'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules'
+    replace: 'stipule_present'
+  - trait_name: plant_canopy_form
+    find: 'cylindric'
+    replace: 'columnar'
+  - trait_name: plant_canopy_form
+    find: 'dense'
+    replace: 'dense-crowned'
+  - trait_name: plant_growth_form
+    find: 'herb scrambling_shrub'
+    replace: 'herb shrub climber'
+  - trait_name: plant_growth_form
+    find: 'herbs shrubs'
+    replace: 'herb shrub'
+  - trait_name: plant_growth_form
+    find: 'herbs shrubs trees'
+    replace: 'herb shrub tree'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: plant_physical_defence_structures
+    find: 'prickles'
+    replace: 'prickle'
+  - trait_name: pollination_vector_known
+    find: 'birds'
+    replace: 'bird'
+  - trait_name: seed_shape
+    find: 'globose reniform'
+    replace: 'globoid reniform'
+  - trait_name: seed_surface_hairs
+    find: 'glabrous hairy'
+    replace: 'glabrous hairs'
+  - trait_name: seed_surface_hairs
+    find: 'glabrous stellate-hairy'
+    replace: 'glabrous hairs'
+  - trait_name: seed_surface_hairs
+    find: 'hairy'
+    replace: 'hairs'
+  - trait_name: seed_surface_hairs
+    find: 'short-hairy glabrous'
+    replace: 'hairs glabrous'
+  - trait_name: seed_surface_hairs
+    find: 'woolly_hairs'
+    replace: 'hairs'
+  - trait_name: seed_surface_texture
+    find: 'warts'
+    replace: 'bumpy'
+  - trait_name: stem_base_form
+    find: 'buttresses'
+    replace: 'buttressed'
+  - trait_name: stem_hairs
+    find: 'stellate-hairy'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'stellate_hairs'
+    replace: 'hairy'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    Hibiscus tiliaceus: the stipules are printed as "1--3.5 x 0.5--1 mm"
+    (p. 239). The text also says they leave ring-like scars, and those of
+    the two related species are 8--150 mm long, so cm seems meant. The size
+    is not scored. Is it cm?
+  question2: |
+    Hibiscus flowers are yellow with a dark purple or maroon centre. Both
+    colours are scored in flower_colour (yellow_orange and blue_purple or
+    red_brown). Should only the main colour be scored?
+  question3: |
+    For botanists: the ovary of Hibiscus tiliaceus is "10-locular (5
+    true and 5 false dissepiments)" (p. 239). Five carpels are scored.
+    In Thespesia populnea the ovary is only called "10-locular" (p. 241);
+    nothing is scored from that, and the genus says 5 chambers, or 10 with
+    false partitions. Agree?
+  question4: |
+    "Flowers are known to be pollinated by birds" is stated once for the
+    genus Hibiscus (p. 236). It is scored at genus rank and not copied to
+    the species. Agree?

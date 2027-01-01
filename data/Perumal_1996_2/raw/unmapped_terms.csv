@@ -1,0 +1,73 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,14,Malvaceae,"About 116 genera and 1550 species, distributed throughout the world, but mainly found in the tropics and subtropics. In Sabah and Sarawak, represented by 7 genera comprising 13 species and a hybrid...",233
+epicalyx,description,9,Malvaceae,"epicalyx usually present, usually persistent, with 3 to many free or connate leafy segments",233
+calyx,shape,8,Hibiscus,"calyx bell-shaped, distinctly 5-lobed, rarely splitting on one side, mostly with distinct venation, sometimes with nectaries, persistent",236
+seed,count,8,Hibiscus,"Seeds 3 to many per locule, globose or reniform",236
+staminal tube,description,8,Hibiscus,"that adnates to the base of corolla, mostly as long as or shorter than the petals, rarely longer",236
+stigma,shape,8,Hibiscus,"style 1, distally 5-branched, stigma discoid, capitate or obscure",236
+calyx,persistence,6,Malvaceae,"calyx connate at base, lobes valvate, persistent",233
+ovary,indumentum,6,Hibiscus surattensis,"ovary conical, densely hairy",236
+ovary,shape,6,Hibiscus surattensis,"ovary conical, densely hairy",236
+stipule,shape,6,Hibiscus surattensis,"stipules broad and leafy, at base auricled",236
+flower,arrangement,4,Malvaceae,"Flowers radially symmetrical, bisexual, 5-merous, solitary and axillary, or in terminal and/or axillary racemes or panicles, often in condensed clusters or solitary by reduction of the inflorescence",233
+petal apex,shape,4,Hibiscus borneensis,"petals obovate, 4--6.5 x 2--2.5 cm, apex rounded",237
+stipule,indumentum,4,Hibiscus borneensis,"Stipules large, 8--10 x 10 mm, orbicular to reniform, auricled, stellate-hairy",237
+bark,texture,3,Malvaceae,"Bark usually very fibrous, with slime canals",233
+calyx,glands,3,Hibiscus,"calyx bell-shaped, distinctly 5-lobed, rarely splitting on one side, mostly with distinct venation, sometimes with nectaries, persistent",236
+calyx,indumentum,3,Hibiscus borneensis,"stellate-tomentose outside, at base with a ring of fairly stiff stellate hairs inside",237
+corolla,colour,3,Hibiscus macrophyllus,"corolla large and showy, yellow with maroon eye, often turning red before falling",238
+leaf apex,shape,3,Hibiscus macrophyllus,apex cuspidate,238
+ovary,description,3,Hibiscus,"ovary mostly 5-locular, rarely 10-locular as a result of 5 false dissepiments",236
+pedicel,indumentum,3,Hibiscus macrophyllus,"pedicels stout, 1--2 cm long, stellate-hairy",238
+petal,indumentum,3,Hibiscus borneensis,"somewhat rough by coarse minute stellate hairs and short glandular hairs outside, at base with minute stellate hairs inside",237
+petiole,indumentum,3,Hibiscus macrophyllus,"petioles stout, 4--40 cm long, densely covered with coarse, shiny stellate hairs with long arms to 8--10 mm long",238
+plant,indumentum,3,Malvaceae,"Indumentum nearly always of stellate hairs or scales and simple hairs, sometimes of simple or stalked glandular hairs",233
+seed,shape,3,Hibiscus radiatus,"Seeds c. 4 per locule, trigonous",237
+staminal tube,indumentum,3,Hibiscus borneensis,"staminal tube as long as petals, 3.5--5.5 cm long, at base downy by slender stellate hairs, for the rest glabrous, bearing anthers almost throughout",238
+staminal tube,size,3,Hibiscus borneensis,"staminal tube as long as petals, 3.5--5.5 cm long, at base downy by slender stellate hairs, for the rest glabrous, bearing anthers almost throughout",238
+style,indumentum,3,Hibiscus borneensis,"styles 4--5 mm long, soft-hairy",238
+twigs,surface,3,Hibiscus borneensis,"Twig somewhat angular, covered with lenticels and minute stellate hairs",237
+calyx,size,2,Hibiscus borneensis,"calyx widely bell-shaped, 1.5--2 cm high, c. 1.5 cm wide, coriaceous",237
+calyx,texture,2,Hibiscus borneensis,"calyx widely bell-shaped, 1.5--2 cm high, c. 1.5 cm wide, coriaceous",237
+calyx lobes,shape,2,Hibiscus borneensis,"segments usually recurved, triangular, 6--7 mm wide and long",237
+corolla,size,2,Hibiscus,"corolla mostly large and showy, of various colours, often yellow with a dark purple centre",236
+fruit,description,2,Hibiscus tiliaceus subsp. tiliaceus,"Fruits globose to obovoid, c. 18 mm across, surrounded by a calyx cup",239
+leaf,indumentum,2,Hibiscus borneensis,"on both surfaces with scattered minute stellate hairs, early glabrescent",237
+leaf,venation,2,Malvaceae,"Leaves spirally arranged, simple, entire to deeply lobed, mostly palmately veined",233
+pedicel,description,2,Hibiscus,"pedicels mostly articulate, at apex rarely thickened into an obconical or discoid hypanthium",236
+plant,branching,2,Hibiscus borneensis,"crown narrow, appearing cylindric, low-branched",237
+staminal tube,colour,2,Hibiscus tiliaceus subsp. tiliaceus,"staminal tube 2.5--3 cm long, glabrous, yellow, bearing anthers throughout",239
+stem,description,2,Hibiscus surattensis,"Herb or low scrambling shrub, to 2 m tall, often rooting at the nodes",236
+stigma,colour,2,Hibiscus tiliaceus subsp. tiliaceus,"stigmas capitate, dark purple",239
+stigma,size,2,Hibiscus borneensis,"stigmas capitate, 1.5--2 mm wide",238
+style,branching,2,Hibiscus,"style 1, distally 5-branched, stigma discoid, capitate or obscure",236
+style,count,2,Malvaceae,"styles as many as or twice the number of ovary locules, mostly united to various degrees, stigmas as many as styles, on distinct style-arms or almost united",233
+anther,division,1,Malvaceae,"anthers dorsifixed, 1-locular",233
+anther,size,1,Thespesia populnea,anthers c. 1.5 mm across,241
+buttresses,description,1,Hibiscus tiliaceus subsp. tiliaceus,"Tree to 30 m tall, c. 40 cm diameter, without buttresses",239
+calyx,venation,1,Hibiscus,"calyx bell-shaped, distinctly 5-lobed, rarely splitting on one side, mostly with distinct venation, sometimes with nectaries, persistent",236
+calyx lobes,arrangement,1,Malvaceae,"calyx connate at base, lobes valvate, persistent",233
+corolla,description,1,Malvaceae,"corolla contortate (especially in bud), adnate at base to the staminal tube and falling off with it",233
+corolla,phenology,1,Thespesia populnea,"corolla bell-shaped, pale yellow with a maroon eye, fading pink on the tree and lasting several days",241
+corolla,surface,1,Hibiscus borneensis,"corolla white or pinkish, base pale yellow, shiny",237
+disc,presence,1,Malvaceae,"disc none, but nectariferous tissue present at the base of calyx",233
+flower,size,1,Thespesia populnea,"Flowers axillary, solitary, large",241
+fruit,count,1,Hibiscus,"Fruit a capsule, splitting loculicidally into 5--10 valves",236
+fruit,division,1,Thespesia,"Fruit a capsule, indehiscent or loculicidally dehiscent, 5--10-locular",241
+fruit apex,shape,1,Hibiscus macrophyllus,"Fruit 22--35 x 17--23 mm, ovoid to obovoid, acuminate, with a beak c. 5 mm long",238
+intercostal veins,description,1,Hibiscus borneensis,"at base 5--7-veined, with the veins and intercostal veins forming a cobweb-like pattern",237
+leaf,shape,1,Thespesia populnea,"ovate or oblong, triangular to cordate when young, 7--23 x5--16 cm",241
+leaf veins,glands,1,Hibiscus macrophyllus,inner 2--6 veins with extra floral nectaries,238
+ovary,division,1,Thespesia populnea,10-locular,241
+pedicel,size,1,Hibiscus tiliaceus subsp. tiliaceus,"pedicels short, stout, stellate-hairy",239
+petal,texture,1,Hibiscus tiliaceus subsp. tiliaceus,"petals fleshy, obovate, 5--7 x 4--5.5 cm, base rounded, apex rounded",239
+pollen,description,1,Malvaceae,"pollen grains spiny, very large (visible to unaided eye)",233
+seed,colour,1,Hibiscus borneensis,"Seeds c. 7 per locule, reniform, covered with long red-brown or yellowish woolly hairs",238
+seed,description,1,Malvaceae,endosperm usually oily; embryo mostly curved; cotyledons usually folded,233
+stamen,count,1,Malvaceae,"stamens many, connate into a long tube, developing centrifugally",233
+stigma,count,1,Malvaceae,"styles as many as or twice the number of ovary locules, mostly united to various degrees, stigmas as many as styles, on distinct style-arms or almost united",233
+stigma,indumentum,1,Hibiscus surattensis,"stigmas discoid, hairy",236
+stipule,persistence,1,Hibiscus macrophyllus,"Stipules 8--15 x 2--4 cm, initially cohering along the margins and enclosing the terminal buds, subsequently spreading and falling off, oblong, densely stellate-tomentose outside, sericeous inside",238
+stipule,size,1,Hibiscus tiliaceus subsp. tiliaceus,"Stipules 1--3.5 x 0.5--1 mm, ultimately spreading, ovate to oblong",239
+style,fusion,1,Malvaceae,"styles as many as or twice the number of ovary locules, mostly united to various degrees, stigmas as many as styles, on distinct style-arms or almost united",233
+twigs,indumentum,1,Thespesia populnea,"Twigs terete, densely covered with brown to silvery minute scales, early glabrescent",241
