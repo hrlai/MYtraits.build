@@ -1,0 +1,46 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,6,Monimiaceae,"About 33 genera and 320 species, mostly in the warmer parts of the southern hemisphere (Malesia, Australia, SW Pacific, islands in the western Indian Ocean and S America). In Sabah and Sarawak, rep...",245
+tepals,description,5,Monimiaceae,"tepals inconspicuous, rarely developing as distinct sepals and petals, decussate, in whorls or spirals",245
+lateral veins,description,4,Kibara,lateral veins arched and diminishing toward the margins,246
+stamens,count,4,Monimiaceae,"Male flowers with few to many stamens arranged in whorls, spirally or irregularly, filaments strap-shaped",245
+fruit,count,3,Kibara coriacea,on short swollen orange stalk; in clusters of 3--13,247
+inflorescence,arrangement,3,Monimiaceae,"Inflorescences cymes, solitary or fascicled, terminal or axillary, rarely on the trunk",245
+male flower,shape,3,Kibara coriacea,"Male flowers rounded, 1.5--2 mm across, hairy",247
+petiole,indumentum,3,Kibara coriacea,"stalk 5--25 mm long, slightly channelled above, pubescent or glabrous",247
+receptacle,description,3,Monimiaceae,"receptacles usually well-developed or rarely reduced, round, urceolate or bell-shaped",245
+seed coat,description,3,Kibara coriacea,"Seed coat membranous, orange when dried",247
+anthers,description,2,Monimiaceae,"anthers 2--4-loculed, opening through slits or valves",245
+carpels,count,2,Kibara,"carpels many, free on the inside of the receptacles; style very short; ovule 1",246
+female flower,shape,2,Kibara coriacea,"Female flowers larger than male flowers, rounded, about 3--5 mm across",247
+filaments,shape,2,Monimiaceae,"Male flowers with few to many stamens arranged in whorls, spirally or irregularly, filaments strap-shaped",245
+fruit,description,2,Monimiaceae,"Fruits achenes or drupes, rarely plumose",245
+fruit stalk,description,2,Kibara coriacea,on short swollen orange stalk; in clusters of 3--13,247
+inner bark,colour,2,Kibara coriacea,inner bark pale yellow,247
+male flower,size,2,Kibara,Male flowers usually smaller than the females,246
+seed,description,2,Monimiaceae,"Seed one; endosperm copious, oily; embryo straight; cotyledons appressed or divergent",245
+bark,texture,1,Kibara obtusa,"Bark scaly to shallowly fissured, pale yellow",247
+bracteoles,description,1,Kibara obtusa,"long, with a pair of small bracteoles",248
+carpels,description,1,Monimiaceae,"carpels few to many, sessile or stalked (stipitate), free or immersed in the receptacles",245
+carpels,indumentum,1,Kibara obtusa,"carpels about 13, hairy, with blunt stigmas",248
+endocarp,texture,1,Matthaea sancta,with thin bony endocarp,251
+female flower,description,1,Matthaea sancta,without any apical pore or gap but the upper half abscissing as a calyptra at anthesis to reveal numerous sessile carpels which are closely packed on a dish-like receptacle,251
+filaments,size,1,Matthaea,"stamens 4, free, filaments short",248
+fruit stalk,size,1,Matthaea,"Fruits long-stalked drupes, fleshy; one or more on the enlarged receptacle",248
+inflorescence,count,1,Kibara coriacea,"Inflorescence a terminal or axillary, simple 3-flowered or compound cyme",247
+inflorescence,size,1,Matthaea,"Inflorescences axillary, rarely terminal cymes, much shorter than leaves",248
+leaf,glands,1,Monimiaceae,usually with round oil-cells in the lamina,245
+leaf,indumentum,1,Kibara,"blades entire or toothed, usually with short, tufted, soft, brown hairs, gradually becoming glabrous",246
+male flower,description,1,Matthaea sancta,opening by a small gap between a pair of,248
+male flower,indumentum,1,Kibara coriacea,"Male flowers rounded, 1.5--2 mm across, hairy",247
+male receptacle,shape,1,Matthaea,Male receptacle subglobose,248
+midrib and lateral veins,indumentum,1,Kibara obtusa,"midrib and lateral veins prominent beneath, glabrous or with sparse stiff-hairs",247
+ovules,description,1,Monimiaceae,"ovule solitary, anatropous, erect or pendulous, with a thick nucellus (crassinucellar), bitegmic or unitegmic",245
+perianth lobes,shape,1,Matthaea sancta,lip-like perianth-lobes,251
+plant,description,1,Kibara,Trees or shrubs with aromatic smell,246
+seed coat,texture,1,Kibara,Seeds coniform; seed-coat membranous; embryo small,246
+staminodes,presence,1,Monimiaceae,Female flowers with or without staminodes,245
+stigma,shape,1,Kibara obtusa,"carpels about 13, hairy, with blunt stigmas",248
+style,size,1,Kibara,"carpels many, free on the inside of the receptacles; style very short; ovule 1",246
+terminal bud,shape,1,Kibara,"Terminal vegetative buds conical or pyramidal, surrounded by scale leaves",246
+twigs,colour,1,Matthaea sancta,"Twigs green, glabrous",248
+twigs,indumentum,1,Kibara coriacea,"Twigs slightly pubescent, gradually become glabrous",247

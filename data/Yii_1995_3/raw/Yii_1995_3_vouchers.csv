@@ -1,0 +1,7 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Kibara coriacea,type,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.247",No status word printed; type of the basionym Brongniartia coriacea Blume
+Kibara obtusa,holotype,L,,Blume,s.n.,,Celebes,,Indonesia,"Type, p.247",
+Kibara obtusa,figure specimen,,,,SAN 29844,,,,,"Figure caption, p.249",Parts A--G
+Kibara obtusa,figure specimen,,,,SAN 31104,,,,,"Figure caption, p.249",Parts H--I
+Matthaea sancta,holotype,L,,Blume,s.n.,,Sumatra and Borneo,,,"Type, p.248",Two places printed for one specimen
+Matthaea sancta,figure specimen,,,Steven,261,,,,,"Figure caption, p.250",
