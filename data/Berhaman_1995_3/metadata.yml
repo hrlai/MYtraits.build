@@ -1,0 +1,555 @@
+source:
+  dataset:
+    key: Berhaman_1995_3
+    bibtype: InBook
+    year: 1995
+    author: A. Berhaman
+    title: Clethraceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 181--185
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1010
+contributors:
+  data_collectors:
+    - last_name: Berhaman
+      given_name: A.
+      ORCID: .na
+      affiliation: Forest Research Centre, Sabah Forestry Department, Sandakan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Clethraceae of
+    Sabah and Sarawak, represented by three species of Clethra, as part of the
+    Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the text
+    layer of the 2007 electronic version of the treatment, clause by clause,
+    from the genus, variety and species descriptions. The electronic version is
+    retyped text (no scan). The pages with the figure and the descriptions (182
+    to 184; PDF pages 8 to 10) were compared with page renders: the measurements
+    agree with the text layer and no dash is missing, so there is no
+    raw/source_fixes.csv. The renders come from the same electronic file, so a
+    slip made when the 1995 print was retyped would not show. A script checked
+    that every clause is a verbatim part of the text layer (hyphens at line ends
+    joined) and that no word of a description is left out. The caption of the
+    figure was read from the page image, for vouchers only. Each value keeps the
+    clause it came from (trait_value_raw), the source term (trait_value) and the
+    page. Several values are listed in text order, and alternatives qualified by
+    a commonness word are recorded on separate rows. A measured range is
+    recorded as minimum and maximum values, a single or 'c.' value as a mean and
+    'to X' as a maximum. Categorical values stated singly and without
+    qualification in the genus description are applied to the species where its
+    own description is silent (trait_scoring_method = inferred_from_genus).
+  original_file:
+    Clethraceae.pdf (A. Berhaman 1995, Tree Flora of Sabah and Sarawak vol. 1,
+    pp. 181--185; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method (from
+    rank_scored_from) and source_id. Taxon names are as printed. The family has
+    one genus and no description of its own. The genus description is kept as
+    genus-rank records as well as copied to the variety and the species. Values
+    of the variety and the species have population region Sabah and Sarawak;
+    genus and copied values have none. Clethra canescens is represented by one
+    variety, var. clementis, which carries the description; it is scored at
+    variety rank and the species is not scored separately. The key (pp. 181 and
+    183) is not used as evidence. Every clause with no trait in
+    config/traits.yml stays in raw/trait_data.csv as an unmapped record (summary
+    in raw/unmapped_terms.csv), as do the Distribution, Ecology and similar
+    paragraphs (raw/section_text.csv). Type and figure specimens are listed in
+    raw/Berhaman_1995_3_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word with a level is scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface as stated; fissured scored as furrowed.
+  - var_in: flower_androecium_structural_merism
+    unit_in: unit
+    trait_name: flower_androecium_structural_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens in a whorl.
+  - var_in: flower_androecium_structural_whorls_count
+    unit_in: unit
+    trait_name: flower_androecium_structural_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamen whorls as stated.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length.
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the bract below a flower.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flower or petal colour; cream as white_cream.
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flower or petal colour as stated.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Filaments 'adnate to the corolla at base' (genus description) scored as
+      adnate.
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Placentation as stated.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of petals, one whorl.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petals 'generally free' (genus description).
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length; first dimension of 'L x W' read as length.
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal shape as stated; every term is scored.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width.
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers 'scented' scored as scent_produced.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the calyx lobes (entity_measured); of the calyx as printed for
+      C. pachyphylla (question 2).
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number from the ovary cells ('3-celled'), one per carpel.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; subglobose scored as globoid.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit type as stated.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit diameter.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type as stated; 'solitary terminal raceme' is
+      the number of racemes, not solitary flowers.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex shape as stated.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement along the twig as stated.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; leathery scored as coriaceous.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the lower leaf surface; hairs only on the midrib and veins count
+      as hairy, with a note.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) length; first dimension of 'L x W' read as length.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin as stated; serrate scored as toothed_serrate.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf shape; every term of a compound shape is scored, in text order.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules absent as stated.
+  - var_in: leaf_surface_reflectivity
+    unit_in: .na
+    trait_name: leaf_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf surface shiny or dull as stated.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) width.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape as stated; 'irregularly ovoid-angular' scored as ovoid,
+      subglobose as globoid.
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed size 'across'.
+substitutions:
+  - trait_name: bark_colour
+    find: 'pale_brown'
+    replace: 'brown_light'
+  - trait_name: bark_texture
+    find: 'fissured'
+    replace: 'furrowed'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white cream'
+    replace: 'white_cream'
+  - trait_name: flower_scent_production
+    find: 'scented'
+    replace: 'scent_produced'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: leaf_margin
+    find: 'serrate'
+    replace: 'toothed_serrate'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic obovate'
+    replace: 'oblong elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'oblong lanceolate elliptic'
+    replace: 'oblong lanceolate elliptical'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules_none'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: seed_shape
+    find: 'subglobose'
+    replace: 'globoid'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: the anthers of Clethra open "by apical valves" (p. 181).
+    flower_anther_dehiscence has levels for pores at the tip (poricidal), short
+    slits at the tip (short_apical_slits) and flap-like valves (flap_valvate).
+    It is left blank. Which one fits Clethra?
+  question2: |
+    For botanists: the description of Clethra pachyphylla gives "calyx
+    oblong-obovate, 3--4(--5) mm long" (p. 184), and the other two species
+    "calyx-lobes". The key (p. 183) gives "calyx-lobes 3--4 mm long" for C.
+    pachyphylla. The length is scored as that of the calyx lobes. Is that right?

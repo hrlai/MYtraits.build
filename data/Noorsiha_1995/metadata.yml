@@ -659,7 +659,11 @@ substitutions:
   - trait_name: wood_growth_ring_distinctiveness
     find: 'rather distinct'
     replace: 'moderately_distinct'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Aceraceae
+    replace: Sapindaceae sp. [Aceraceae; Noorsiha_1995]
+    reason: 'Manual alignment: Aceraceae is included in Sapindaceae in WCVP; no automatic match (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: family
 exclude_observations: .na
 questions:
   question1: |

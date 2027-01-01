@@ -1,0 +1,5 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Illiciaceae,family,accepted,0,Monogeneric family: no family description
+Illicium,genus,accepted,43,
+Illicium kinabaluense,species,accepted,67,
+Illicium stapfii,species,accepted,69,

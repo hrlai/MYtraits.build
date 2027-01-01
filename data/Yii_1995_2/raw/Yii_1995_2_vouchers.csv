@@ -1,0 +1,5 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Nyssa javanica,holotype,L,,Blume,s.n.,,Java,,Indonesia,"Type, p.255",Type of the basionym Agathisanthes javanica.
+Nyssa javanica,isotype,K,,Blume,s.n.,,Java,,Indonesia,"Type, p.255",Type of the basionym Agathisanthes javanica.
+Nyssa javanica,figure specimen,,,S,35531,,"Kelabit Highlands, Bario",Sarawak,Malaysia,"Figure caption, p.254","Fig. 1 A, F; caption read from the page image; series code. Locality from the Distribution paragraph, p.255."
+Nyssa javanica,figure specimen,,,SAN,42783,,,,,"Figure caption, p.254","Fig. 1 B-E; caption read from the page image; series code. The caption calls D-E female flowers, the text has hermaphrodite flowers."

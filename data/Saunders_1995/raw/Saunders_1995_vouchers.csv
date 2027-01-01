@@ -1,0 +1,9 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Illicium kinabaluense,holotype,A,,J. & M.S. Clemens,50154,,"British North Borneo, Mt. Kinabalu, Penibukan",Sabah,Malaysia,"Type, p.230",Type of the accepted name.
+Illicium kinabaluense,isotype,L,,J. & M.S. Clemens,50154,,"British North Borneo, Mt. Kinabalu, Penibukan",Sabah,Malaysia,"Type, p.230",Type of the accepted name.
+Illicium stapfii,type,PNH,,M.S. Clemens,10995,,"British North Borneo, Mt. Kinabalu, Marai Parai Spur",Sabah,Malaysia,"Type, p.230",Type of the accepted name.
+Illicium stapfii,holotype,UC,,E. Mjöberg,114,,Mt. Murud,Sarawak,Malaysia,"Taxonomy, p.231",Type of the synonym Illicium cauliflorum.
+Illicium stapfii,figure specimen,,,Carr,26441,,,,,"Figure caption, p.228",Fig. 1 A; caption read from the page image.
+Illicium stapfii,figure specimen,,,Beaman,9959,,,,,"Figure caption, p.228",Fig. 1 B; caption read from the page image.
+Illicium stapfii,figure specimen,,,Vermeulen & Duitermaat,1002,,,,,"Figure caption, p.228",Fig. 1 C-D; caption read from the page image.
+Illicium stapfii,figure specimen,,,Anderson,4554,,,,,"Figure caption, p.228",Fig. 1 E-F; caption read from the page image.
