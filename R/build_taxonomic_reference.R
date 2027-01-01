@@ -6,23 +6,42 @@
 #' names keep all their synonyms, so older names in a dataset still update.
 #' See `inst/notes/taxonomy/README.md`.
 #'
-#' Downloads (about 90 MB for the WCVP) and GBIF names are cached by
-#' taxonAlign.dataprep in `tools::R_user_dir("taxonAlign", "cache")`.
+#' The WCVP download (about 90 MB) is cached by taxonAlign.dataprep in
+#' `tools::R_user_dir("taxonAlign", "cache")`. The GBIF names are read from
+#' `gbif_dir`, fetched on 2026-11-16: GBIF now returns at most 1,000 names per
+#' request, and taxonAlign.dataprep stops after the first request (#378).
 #'
 #' @param wcvp_version WCVP version number. Pin it so an alignment can be
 #'   repeated.
 #' @param countries Two-letter ISO country codes passed to
 #'   `taxonAlign.dataprep::filter_to_country()`.
 #' @param output_path Where to write the reference (parquet).
+#' @param gbif_dir Folder holding the GBIF names, one file per country.
 #'
 #' @return The reference table, invisibly.
 build_mytraits_reference <- function(
   wcvp_version = 16,
   countries = c("MY", "BN", "SG"),
-  output_path = "inst/taxonomy/taxonomic_reference.parquet"
+  output_path = "inst/taxonomy/taxonomic_reference.parquet",
+  gbif_dir = "inst/notes/taxonomy/gbif_names"
 ) {
   wcvp <- taxonAlign.dataprep::load_WCVP(wcvp_version)
-  reference <- taxonAlign.dataprep::filter_to_country(wcvp, countries)
+  reference <- taxonAlign.dataprep::filter_to_country(
+    wcvp,
+    countries,
+    cache_dir = gbif_dir
+  )
+  # A cut-off list leaves accepted names out of the reference, so a wrong
+  # record of the same name can match without a warning
+  files <- list.files(gbif_dir, "\\.rds$", full.names = TRUE)
+  short <- files[vapply(files, \(f) nrow(readRDS(f)) <= 1000, logical(1))]
+  if (length(short) > 0) {
+    stop(
+      "GBIF names cut off at 1,000 or fewer in ",
+      paste(short, collapse = ", "),
+      ". Delete the file and see inst/notes/taxonomy/README.md."
+    )
+  }
   taxonAlign::check_taxonomic_reference(reference)
 
   reference <- reference |>

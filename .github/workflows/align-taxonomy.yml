@@ -19,18 +19,19 @@ name: Align taxonomy
 #   rebuild_taxon_list.R and opens a PR from taxonomy/full-rebuild with the
 #   waldo::compare() of the two builds.
 #
-# Nothing runs on a schedule: GBIF records drift, so a calendar rebuild can
-# change matches with no data change. bump-deps.yml leaves taxonAlign out of
-# its core runs for the same reason.
+# Nothing runs on a schedule: a calendar rebuild can change matches with no
+# data change. bump-deps.yml leaves taxonAlign out of its core runs for the
+# same reason.
 #
 # While a PR from the mode's branch is open, later runs leave it alone: its
 # branch may hold curator fixes. Merging the align PR changes data/**, so the
 # next run picks up datasets merged in the meantime. A run whose only names
 # left need review opens no PR; it lists them in the job summary.
 #
-# The WCVP download (about 90 MB) and GBIF names are cached by
-# taxonAlign.dataprep in tools::R_user_dir("taxonAlign", "cache"); the cache
-# key holds the WCVP version and the taxonAlign commits in uvr.lock.
+# The WCVP download (about 90 MB) is cached by taxonAlign.dataprep in
+# tools::R_user_dir("taxonAlign", "cache"); the cache key holds the WCVP
+# version and the taxonAlign commits in uvr.lock. The GBIF names are committed
+# in inst/notes/taxonomy/gbif_names/.
 #
 # Needs Settings > Actions > General > "Allow GitHub Actions to create and
 # approve pull requests". PRs opened with GITHUB_TOKEN do not trigger
@@ -110,7 +111,7 @@ jobs:
           lock=$(grep -A3 -E '^name = "taxonAlign(\.dataprep)?"' uvr.lock)
           hash=$(printf '%s\n%s\n' "$wcvp" "$lock" | sha256sum | cut -c1-16)
           echo "key=taxonalign-${{ runner.os }}-$hash" >> "$GITHUB_OUTPUT"
-      - name: Cache the WCVP and GBIF names
+      - name: Cache the WCVP
         if: steps.pr.outputs.open != 'true'
         uses: actions/cache@v6
         with:
