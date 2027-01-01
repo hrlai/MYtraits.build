@@ -1,0 +1,8 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Buxus rolfei,holotype,PNH,,Vidal,1033,,"Philippines, Luzon, Bulacan Prov., Angat",,Philippines,"Type, p.203",The holotype is probably lost; n.v.
+Buxus rolfei,isotype,A,A00048970,Vidal,1033,,"Philippines, Luzon, Bulacan Prov., Angat",,Philippines,"Type, p.203",The holotype is probably lost
+Buxus rolfei,isotype,K,K000768253,Vidal,1033,,"Philippines, Luzon, Bulacan Prov., Angat",,Philippines,"Type, p.203",The holotype is probably lost
+Buxus rolfei,isotype,K,K000768254,Vidal,1033,,"Philippines, Luzon, Bulacan Prov., Angat",,Philippines,"Type, p.203",The holotype is probably lost
+Buxus rolfei,figure specimen,,,,SAN 43669,,,,,"Figure caption, p.204",Fig. 1A; SAN series number
+Buxus rolfei,figure specimen,,,,SAN 2535,,,,,"Figure caption, p.204",Fig. 1B--E; SAN series number
+Buxus rolfei,figure specimen,,,Loher,6849,,,,,"Figure caption, p.204",Fig. 1F--H; Philippines; herbarium K; also the source of the seed size (p. 203)

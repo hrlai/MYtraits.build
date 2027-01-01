@@ -1,0 +1,38 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+filaments,description,3,Buxaceae,anthers sessile or with fairly long filaments,201
+leaf,venation,3,Buxaceae,"pinnately veined, sometimes tripliveined at base",201
+section,text,3,Buxaceae,"The Buxaceae comprises about 130--150 species in 5 genera (Buxus, Notobuxus, Pachysandra, Sarcococca and Styloceras), distributed worldwide in temperate, subtropical and tropical regions. Only the ...",201
+styles,description,3,Buxaceae,"styles 3 or sometimes 2, thick or flat, free and spreading or contiguous at base, persistent in fruit, stigma decurrent along the ventral fold of styles",201
+fruit,description,2,Buxaceae,"Fruits capsular, dehiscing loculicidally into three 2-horned valves (in Buxus and Notobuxus), or drupaceous (in Pachysandra, Sarcococca and Styloceras)",201
+inflorescence,description,2,Buxaceae,"Inflorescences axillary and terminal, condensed or lax racemes with a terminal female flower surrounded by lateral male flowers (in Buxus and Notobuxus) or spicate with male flowers in the upper an...",201
+inflorescence,indumentum,2,Buxus,"Inflorescences axillary and terminal, lax or condensed racemes comprising a terminal female flower surrounded by two or more lateral male flowers, glabrous or short-hairy",202
+pistillode,description,2,Buxaceae,"pistillode truncate or obtuse, 3-lobed, urceolate or absent (in Notobuxus and Styloceras)",201
+stamens,arrangement,2,Buxaceae,"when 4 then opposite the tepals, when 6 then two pairs opposite the inner tepals, the other 2 opposite the outer tepals, often inserted around nectariferous pistillode",201
+tepals,description,2,Buxaceae,"Male flowers: tepals usually 4, decussate, or absent (in Styloceras)",201
+anthers,count,1,Buxaceae,"dithecal, tetrasporangiate, dorsifixed, dehiscing longitudinally",201
+bark,colour,1,Buxus rolfei,"Bark thin, scaly, fissured, pale ochre",203
+bark,description,1,Buxus rolfei,"Bark thin, scaly, fissured, pale ochre",203
+bracts,count,1,Buxus,bracts often numerous,202
+bracts,description,1,Buxus rolfei,"bracts ovate, 2--3 x 1--1.3 mm, concave, greyish fine-hairy outside, glabrous inside, persistent in fruit",203
+disc,presence,1,Buxaceae,staminodes none; disc absent,201
+flower,description,1,Buxaceae,"sessile or pedicellate, hypogynous",201
+habit,branching,1,Buxus,"Monoecious, much-branched shrubs to small trees",202
+inflorescence,count,1,Buxus rolfei,"Inflorescences condensed, 2--3 per axil",203
+inner bark,colour,1,Buxus rolfei,inner bark pale yellow. Sapwood yellow,203
+lateral veins,count,1,Buxus rolfei,"midrib sunken above, raised beneath; lateral veins 10--16 pairs, curving and joining to form looping intramarginal veins near the margin, distinct on both surfaces; intercostal venation comprising ...",203
+leaf,arrangement,1,Buxaceae,"alternate (in Pachysandra, Sarcococca Lindl. and Styloceras) or opposite-decussate (in Buxus and Notobuxus Oliv.)",201
+leaf,description,1,Buxus rolfei,base cuneate and decurrent along petiole,203
+leaf,indumentum,1,Buxus,glabrous or initially pubescent on the midrib and veins beneath,202
+leaf,surface,1,Buxus rolfei,"upper surface of young leaves flat, that of older leaves often bullate",203
+leaf acumen,size,1,Buxus rolfei,"apex acute, acuminate, to subcaudate, acumen 1--2.5 cm long",203
+ovary,shape,1,Buxus rolfei,"ovary obovoid, c. 2 mm long",203
+ovules,arrangement,1,Buxaceae,"ovules 1--2 per locule, pendent, placentation axile",201
+pedicel,description,1,Buxaceae,"sessile or pedicellate, hypogynous",201
+petiole,description,1,Buxus,subsessile or short-petiolate,202
+sapwood,colour,1,Buxus rolfei,inner bark pale yellow. Sapwood yellow,203
+seed,description,1,Buxaceae,"black or blue, shining, often carunculate, mostly with rather fleshy endosperm",201
+stamens,count,1,Buxaceae,"stamens usually 4, sometimes 6--8(up to 45 in Styloceras)",201
+staminodes,presence,1,Buxaceae,staminodes none; disc absent,201
+stigma,description,1,Buxaceae,"styles 3 or sometimes 2, thick or flat, free and spreading or contiguous at base, persistent in fruit, stigma decurrent along the ventral fold of styles",201
+twigs,description,1,Buxus,Twigs tetragonous and pubescent when young,202
+twigs,indumentum,1,Buxus,becoming glabrous and subterete when older,202
