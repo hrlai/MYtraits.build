@@ -1,0 +1,35 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,7,Goodeniaceae,"16 genera, about 430 species, mostly Australian. In Malesia, 5 genera with 11 species. In Sabah and Sarawak, 5 species of Scaevola are documented.",213
+calyx,shape,6,Goodeniaceae,calyx tubular with distinct lobes,213
+leaf axils,indumentum,6,Goodeniaceae,leaf axils often with hair tufts,213
+bracts,description,5,Scaevola chanii,"first pair of bracts triangular-linear, small",216
+calyx,indumentum,5,Scaevola chanii,"calyx cup obovoid, glabrous, the lobes triangular, less than 1 mm long, pale pilose on the margins",216
+corolla,indumentum,5,Scaevola chanii,"corolla sparsely pale hairy on the outside, the fused part 4--6 mm long, the free lobes 4--6 mm long, pale pilose inside",216
+inflorescence,branching,5,Scaevola chanii,"Inflores-cences 1.5--2.5 cm long, branched only 1--2-times",216
+inflorescence,indumentum,5,Scaevola chanii,glabrous except for tufts of pale hairs in the bract axils,216
+lateral veins,description,5,Scaevola chanii,"lateral veins 4--8 pairs, inconspicuous",216
+stigma,indumentum,5,Scaevola chanii,"indusium around the stigma glabrous on the surface, densely pale hairy on the margin",216
+flower,description,4,Scaevola chanii,Flowers sessile,216
+bracts,presence,2,Goodeniaceae,"Inflorescences cymose, bracteate",213
+corolla,description,2,Goodeniaceae,"corolla members fused into one or two broad lip-like structures in the open flower, the lobes with thin membranous margins",213
+corolla,shape,2,Goodeniaceae,"corolla members fused into one or two broad lip-like structures in the open flower, the lobes with thin membranous margins",213
+petiole,indumentum,2,Scaevola muluensis,glabrous except for scattered short pale hairs on the stalk and tufts of short pale hairs in the leaf axils,217
+seed,description,2,Goodeniaceae,"Seeds 1–many, with endosperm",213
+anthers,description,1,Goodeniaceae,"anthers basifixed and introrse, 2-celled",213
+calyx,fusion,1,Scaevola,calyx-tube fused to the ovary,213
+disc,presence,1,Goodeniaceae,disc none,213
+filaments,shape,1,Goodeniaceae,"stamens 5, free, borne on the calyx, filaments linear",213
+fruit,description,1,Scaevola,"Fruits drupaceous, with a hard stone",214
+fruit,indumentum,1,Scaevola verticillata,glabrescent except for the hairy persistent calyx-lobes,218
+leaf,glands,1,Scaevola,the margins and tip provided with glands,213
+leaf,venation,1,Goodeniaceae,"Leaves spirally arranged or opposite, or whorled, simple, pinnately veined",213
+leaf base,shape,1,Scaevola sericea,base decurrent to the node,217
+ovary,description,1,Goodeniaceae,ovary 2-celled or imperfectly 1-celled,213
+ovules,count,1,Goodeniaceae,"ovules 1–many, placentation axile or basal",213
+petiole,description,1,Scaevola,leaf-stalks with broad insertion on the shoots,213
+stamens,arrangement,1,Goodeniaceae,"stamens 5, free, borne on the calyx, filaments linear",213
+stigma,description,1,Goodeniaceae,stigma surround-ed by a cup-shaped structure (indusium) with ciliate margin,213
+stone,description,1,Scaevola sericea,"The stones, with a corky outer layer, are buoyant and adapted to dispersal by sea currents",218
+stone,size,1,Scaevola sericea,"conspicuously ribbed, fleshy, stone to 8 mm across",217
+style,shape,1,Goodeniaceae,style cylindrical,213
+young leaves,indumentum,1,Scaevola chanii,"in the leaf axils, and tiny silvery round scales all over the young leaves",216
