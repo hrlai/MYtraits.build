@@ -999,31 +999,31 @@ from the other source, then check:
    `excluded_data`. Schema tests pass even when allowed-value mismatches exist.
    It also catches build failures after the schema checks. Yao_2010 was never
    processed.
-4. Align taxon names (after `dataset_process()` passes; names stay as
-   printed in `data.csv`). Follow "Add a new dataset's names" in
-   `inst/notes/taxonomy/README.md`, passing the `dataset_process()` output as
-   `database`: `build_align_taxon_names()` writes `taxonomic_updates` in
-   `metadata.yml`; review every fuzzy and unmatched name, and fix or delete a
-   wrong entry by hand (a fuzzy match that changes the genus is often wrong).
-   Matching ignores authors, so also compare the author of each species heading
-   with the matched name: a homonym can match exactly and be wrong (Andrews_2002
-   p. 17: *Ilex macrophylla* Wall. ex Hook.f. is *I. malayana*, but matched
-   Blume's *I. macrophylla*, a synonym of *I. latifolia*).
-   Do the same for genera, and check that each matched name is in the family
-   of the treatment (Nooteboom_2013: *Davallia hymenophylloides* (Blume) Kuhn
-   matched *Lindsaea pectinata*, in another family; Hovenkamp_2013: the fern
-   genus *Belvisia* matched one in Lecythidaceae).
-   Rerun `dataset_process()`, then `build_update_taxon_list()` adds the new
-   aligned names to `config/taxon_list.csv`. Report unmatched names and the
-   fuzzy matches kept.
-   This step is best-effort. It needs the WCVP reference, and building it
-   needs network access to `sftp.kew.org` and `api.gbif.org` (see
+4. Align taxon names (after `dataset_process()` passes; names stay as printed in
+   `data.csv`). In a wave, skip this step: `align-taxonomy.yml` does it after
+   the merge ("Rounds and parallel processing"). Otherwise follow "Add a new
+   dataset's names" in `inst/notes/taxonomy/README.md`, passing the
+   `dataset_process()` output as `database`: `build_align_taxon_names()` writes
+   `taxonomic_updates` in `metadata.yml`; review every fuzzy and unmatched name,
+   and fix or delete a wrong entry by hand (a fuzzy match that changes the genus
+   is often wrong). Matching ignores authors, so also compare the author of each
+   species heading with the matched name: a homonym can match exactly and be
+   wrong (Andrews_2002 p. 17: *Ilex macrophylla* Wall. ex Hook.f. is
+   *I. malayana*, but matched Blume's *I. macrophylla*, a synonym of
+   *I. latifolia*). Do the same for genera, and check that each matched name is
+   in the family of the treatment (Nooteboom_2013: *Davallia hymenophylloides*
+   (Blume) Kuhn matched *Lindsaea pectinata*, in another family; Hovenkamp_2013:
+   the fern genus *Belvisia* matched one in Lecythidaceae). Rerun
+   `dataset_process()`, then `build_update_taxon_list()` adds the new aligned
+   names to `config/taxon_list.csv`. Report unmatched names and the fuzzy
+   matches kept. This step is best-effort. It needs the WCVP reference, and
+   building it needs network access to `sftp.kew.org` and `api.gbif.org` (see
    "Environment" in the taxonomy README). If the reference cannot be built
    (network or permissions), do not wait: leave `taxonomic_updates` and
    `config/taxon_list.csv` alone and open the PR. State in its report that
-   alignment was skipped and why (the error, or the refused host or
-   command). The dataset lands with no `family` for its taxa; `check-pr.yml`
-   lists them, and `align-taxonomy.yml` aligns them after merge.
+   alignment was skipped and why (the error, or the refused host or command).
+   The dataset lands with no `family` for its taxa; `check-pr.yml` lists them,
+   and `align-taxonomy.yml` aligns them after merge.
 5. Check completeness independently of schema tests: compare all accepted
    species and infraspecific headings, description and later sections, unmapped
    clauses, and type/figure vouchers against the source. Passing QA does not
@@ -1120,8 +1120,11 @@ traits; mention them in the report.
 
 ## Rounds and parallel processing
 
-A wave runs as short rounds: a few family PRs, then one follow-up PR, then the
-next round. The parent issue lists the rounds and the merge order.
+A wave is a set of family PRs, then one follow-up PR with one full rebuild
+(user, 2027-01-01, after wave 7). The parent issue lists the PRs, and one
+follow-up issue collects the script and dictionary points of all of them. Each
+session adds its points there when it ends, and reads the list before it
+starts. Changes to the text of this skill go in the family PR itself.
 
 **Family PRs.** One agent and one branch per issue, from
 `.github/prompts/extract-flora.md`. Treatments of 45 pages or fewer share an
@@ -1129,7 +1132,7 @@ issue and a PR: up to four, about 100 pages together (user, 2026-12-22).
 Completion requires the source reconciliation in step 11, not just
 `dataset_test()` passing.
 
-- Families in one round can run in parallel. Each extraction needs only its own
+- Families in one wave can run in parallel. Each extraction needs only its own
   PDF, so it can run in the cloud. Work that rebuilds other datasets
   (`scripts/`, the dictionary) needs every PDF, so it runs locally.
 - Two local families at once need a worktree each, with junctions to the main
@@ -1145,22 +1148,21 @@ Completion requires the source reconciliation in step 11, not just
   new rows of `config/taxon_list.csv` (wave 7). So local families that run in
   parallel do not rebuild. They keep new dictionary terms in their own script
   and list them under "Skill issues not fixed"; the follow-up PR adds them.
-- Before a round starts, ask the user to archive the last round's finished
+- Before a wave starts, ask the user to archive the last wave's finished
   sessions: each holds about 270 MB of memory.
-- Merge in the parent issue's order. When one merges, each open family PR of
-  the round merges `origin/main`, keeps both sets of dictionary rows,
-  regenerates `build.R` and `config/taxon_list.csv`, reruns its own build and
-  says so in its summary.
+- Each family PR branches from `origin/main`, not from another open PR, so the
+  PRs merge in any order. They leave `config/taxon_list.csv` alone (step 11.4):
+  in wave 7 it conflicted in almost every merge. After a merge,
+  `align-taxonomy.yml` aligns the new names and opens a PR. An open family PR
+  merges `origin/main` and regenerates `build.R` before its own merge.
 
-**Follow-up PR.** After the round's families merge, one local session works
-through their "Skill issues not fixed": fix what is general, run the full
+**Follow-up PR.** After the wave's families merge, one local session works
+through the follow-up issue: fix what is general, review the diff, run the full
 `flora_rebuild()`, and give everything left a home (**DEFER**: this file's open
-questions, an issue, or a `metadata.yml` question). It then updates the next
-round's issues with what changed.
+questions, an issue, or a `metadata.yml` question). It also renders the three
+reports (`inst/notes/`).
 
-**Next round.** Start it when the follow-up PR merges. If this round's PRs wait
-only for review, start the next round's families anyway from `origin/main` and
-merge `main` before opening their PRs. Keep at most two rounds open.
+**Next wave.** Start it when the follow-up PR merges.
 
 ## Changing this skill
 
@@ -1182,7 +1184,7 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   that dataset's `metadata.yml`, until a second family confirms it; then drop
   the marker in a `confirmed` change.
 - Never edit `config/traits.yml` from a family branch.
-- In a wave, leave changes to `scripts/` to the round's follow-up PR, unless no
+- In a wave, leave changes to `scripts/` to the follow-up PR, unless no
   workaround in `raw/` is possible: parallel families would conflict, and each
   change costs a full rebuild.
 - Commit each logical change separately from data commits, with the prefix
