@@ -1,0 +1,9 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Styphelia abnormis,holotype,P,,D’Urville & Lesson,s.n.,1825,New Guinea,,,"Type, p.161",Type of the basionym Leucopogon abnormis
+Styphelia abnormis,figure specimen,,,Mohd. Shah & Kadim,MS 946,,,,,"Figure caption, p.162",Fig. 1A--B
+Styphelia abnormis,figure specimen,,,SAN,85553,,,,,"Figure caption, p.162",Fig. 1C--F
+Styphelia malayana var. malayana,type,,,Jack,s.n.,,Singapore,,Singapore,"Type, p.161",Type of the basionym Leucopogon malayanus; printed as not preserved
+Styphelia suaveolens,holotype,K,,Low,s.n.,,Mt Kinabalu,Sabah,Malaysia,"Type, p.163",Type of the basionym Leucopogon suaveolens
+Trochocarpa celebica,holotype,BO,,Abendanon,s.n.,1909,Central Celebes,,Indonesia,"Type, p.164",Type of the basionym Styphelia celebica
+Trochocarpa celebica,figure specimen,,,SAN,54715,,,,,"Figure caption, p.165",Fig. 2A--B
+Trochocarpa celebica,figure specimen,,,SAN,82977,,,,,"Figure caption, p.165",Fig. 2C--F
