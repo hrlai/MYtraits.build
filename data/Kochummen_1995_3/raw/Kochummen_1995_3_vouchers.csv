@@ -1,0 +1,20 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Brackenridgea hookeri,type,K,,Philips,s.n.,,Penang,Penang,Malaysia,"Type, p.259","No status word printed; type of the basionym Gomphia hookeri"
+Brackenridgea hookeri,figure specimen,,,,S. 27231,,,,,"Figure caption, p.261",
+Brackenridgea palustris,holotype,FI,,Beccari,PB 3472,,Borneo,,,"Type, p.260",
+Brackenridgea palustris,isotype,A,,Beccari,PB 3472,,Borneo,,,"Type, p.260",
+Brackenridgea palustris,isotype,K,,Beccari,PB 3472,,Borneo,,,"Type, p.260",
+Brackenridgea palustris,isotype,P,,Beccari,PB 3472,,Borneo,,,"Type, p.260",
+Euthemis leucocarpa,neotype,K,,Wallich,2516,,Singapore,,Singapore,"Type, p.263",
+Euthemis leucocarpa,figure specimen,,,,SAN 84753,,,,,"Figure caption, p.264",Fig. 2A-B
+Euthemis minor,neotype,K,,Wallich,2517,,Singapore,,Singapore,"Type, p.263",
+Gomphia serrata,type,L,,Koenig,25,,Ceylon,,Sri Lanka,"Type, p.265","No status word printed; type of the basionym Meesia serrata"
+Gomphia serrata,figure specimen,,,,S. 38696,,,,,"Figure caption, p.266",Fig. 3A-B
+Gomphia serrata,figure specimen,,,,S. 32942,,,,,"Figure caption, p.266",Fig. 3C-E
+Schuurmansia elegans,type,L,,Zippelius,s.n.,,Amboina,,Indonesia,"Type, p.268",No status word printed
+Schuurmansia elegans,cited specimen,,,,SAN A 3636,,,Sabah,Malaysia,"Distribution, p.268",
+Schuurmansia elegans,cited specimen,,,Nooteboom,1517,,,Sarawak,Malaysia,"Distribution, p.268",
+Schuurmansia elegans,figure specimen,,,,SAN 132717,,,,,"Figure caption, p.269",Fig. 4
+Schuurmansiella angustifolia,type,K,,Lobb,s.n.,,,Sarawak,Malaysia,"Type, p.268","No status word printed; type of the basionym Schuurmansia angustifolia"
+Schuurmansiella angustifolia,figure specimen,,,,S. 21431,,,,,"Figure caption, p.269",Fig. 5A and C
+Schuurmansiella angustifolia,figure specimen,,,Anderson,8368,,,,,"Figure caption, p.269",Fig. 5B

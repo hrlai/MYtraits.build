@@ -1,0 +1,16 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Ochnaceae,family,accepted,23,
+Neckia serrata,species,described in key,21,"The only species of its genus, described only in the key to genera (p. 258); the text after the genus name and the key lead about it alone are scored at species rank."
+Indovethia calophylla,species,described in key,19,"The only species of its genus, described only in the key to genera (p. 258); the text after the genus name and the key lead about it alone are scored at species rank."
+Brackenridgea,genus,accepted,17,
+Brackenridgea hookeri,species,accepted,33,
+Brackenridgea palustris,species,accepted,28,
+Euthemis,genus,accepted,14,
+Euthemis leucocarpa,species,accepted,28,
+Euthemis minor,species,accepted,29,Leaf size repaired: range dashes lost (p. 265).
+Gomphia,genus,accepted,13,
+Gomphia serrata,species,accepted,42,
+Schuurmansia,genus,accepted,13,
+Schuurmansia elegans,species,accepted,30,
+Schuurmansiella,genus,accepted,12,
+Schuurmansiella angustifolia,species,accepted,31,
