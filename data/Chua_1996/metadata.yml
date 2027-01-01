@@ -1,0 +1,544 @@
+source:
+  dataset:
+    key: Chua_1996
+    bibtype: InBook
+    year: 1996
+    author: L. S. L. Chua
+    title: Santalaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 2
+    editor: E. Soepadmo and K. M. Wong and L. G. Saw
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 257--262
+    isbn: 983-9592-56-4
+    doi: 10.26525/TFSS2018
+contributors:
+  data_collectors:
+    - last_name: Chua
+      given_name: L. S. L.
+      ORCID: .na
+      affiliation: Forest Research Institute Malaysia, Kepong, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1996'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Santalaceae
+    of Sabah and Sarawak, represented by five genera, of which two
+    (Exocarpos and Scleropyrum, one species each) have tree species, as
+    part of the Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and, for the
+    habit of two genera that have no description, from the key to genera.
+    The electronic version is retyped text (no scan). The text pages (257,
+    258, 260 and 262; PDF pages 7, 8, 10 and 12) were compared with page
+    renders: the measurements agree with the text layer and no dash is
+    missing, so there is no raw/source_fixes.csv. The space after some
+    multiplication signs is a symbol glyph in the text layer and is read
+    as a space. The renders come from the same electronic file, so a slip
+    made when the 1996 print was retyped would not show. A script checked
+    that every clause is a verbatim part of the text layer and that no
+    word of a description is left out. Each value keeps the clause it came
+    from (trait_value_raw), the source term (trait_value) and the page.
+    Several values are listed in text order. A measured range is recorded
+    as minimum and maximum values, a single or "c." value as a mean and
+    "to X" as a maximum. Categorical values stated singly and without
+    qualification in a family or genus description are applied to member
+    species whose own descriptions are silent (trait_scoring_method =
+    inferred_from_family / inferred_from_genus). Alternatives qualified by
+    a commonness word (sometimes, often) are recorded on separate rows.
+  original_file:
+    Santalaceae.pdf (L. S. L. Chua 1996, Tree Flora of Sabah and Sarawak
+    vol. 2, pp. 257--262; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method
+    (from rank_scored_from) and source_id. Taxon names are as printed.
+    Family and genus descriptions are kept as family- and genus-rank
+    records as well as copied to the species. Species values have
+    population region Sabah and Sarawak; family, genus and copied values
+    have none. Phacellaria, Dendrotrophe and Dendromyza are described
+    only in annotations to the key to genera (p. 258): only the habit is
+    scored, at genus rank, and the annotation is kept as text. The only
+    habit given for Phacellaria is a key lead shared by the three genera,
+    so nothing is scored for it. The running head of p. 259 (a figure page)
+    prints "NYCTAGINACEAE (LATIFF)" by mistake. Every clause with no trait
+    in config/traits.yml stays in raw/trait_data.csv as an unmapped record
+    (summary in raw/unmapped_terms.csv): ovules per ovary, chambers of an
+    ovary with incomplete walls, disc, stigma, receptacle size, inner bark
+    and wood colour, and midrib and veins, and the Distribution, Ecology,
+    Uses, Taxonomy and Vernacular names paragraphs as far as the treatment
+    has them (raw/section_text.csv). The type and figure specimens are
+    listed in raw/Chua_1996_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; greyish brown scored as grey and brown.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark; fissured and cracked scored as furrowed.
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Swollen, fleshy fruit receptacle scored as receptacle (question 1).
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anthers opening lengthwise scored as longitudinal_slit.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of fertile stamens.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of perianth lobes scored as perianth merism.
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Radially symmetrical (actinomorphic) scored as
+      actinomorphic_general.
+  - var_in: flower_perianth_whorls_count
+    unit_in: unit
+    trait_name: flower_perianth_whorls_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Perianth 'in one series' scored as one whorl.
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sex of the flowers as stated.
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Texture of the fruit; the layer, where one is named, is in
+      entity_measured.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; the first number of a size pair.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape; globose scored as globoid, pear-shaped as obovoid.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit type as stated.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter.
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Position and kind of inflorescence.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf tip shape as stated; caudate, cuspidate and emarginate have no
+      level and stay unmapped.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves spirally arranged scored as spiral.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf base shape as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Simple or compound leaves as stated.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture; 'thin-' and 'thick-' are dropped.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade length; the first number of the size pair.
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin recurved scored as revolute.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves alternate or opposite as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf blade shape; 'broadly' elliptic, ovate and obovate scored as
+      the widely_ levels.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules present or absent as stated.
+  - var_in: leaf_type
+    unit_in: .na
+    trait_name: leaf_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves reduced to minute scales scored as scale.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf blade width; the second number of the size pair.
+  - var_in: parasitic
+    unit_in: .na
+    trait_name: parasitic
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hemiparasitic as stated, of the shrubs in the family and of
+      Dendromyza.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole length; 'to X' is a maximum.
+  - var_in: plant_climbing_mechanism
+    unit_in: .na
+    trait_name: plant_climbing_mechanism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stems twining as stated in the key to genera.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Climbing shrubs scored as climber and shrub, woody climbers as
+      climber_woody.
+  - var_in: plant_growth_substrate
+    unit_in: .na
+    trait_name: plant_growth_substrate
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Epiphytic as stated of some shrubs in the family.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height; 'to X m' is a maximum.
+  - var_in: plant_physical_defence_structures
+    unit_in: .na
+    trait_name: plant_physical_defence_structures
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Spines on the trunk; 'bole without spine' scored as absent.
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seeds per fruit as stated.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter; the text states no height of measurement.
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shrubs erect as stated.
+substitutions:
+  - trait_name: bark_colour
+    find: 'greyish_brown'
+    replace: 'grey brown'
+  - trait_name: bark_texture
+    find: 'smooth fissured'
+    replace: 'smooth furrowed'
+  - trait_name: dispersal_appendage
+    find: 'fleshy_receptacle'
+    replace: 'receptacle'
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinally'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_perianth_symmetry
+    find: 'radially_symmetrical'
+    replace: 'actinomorphic_general'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'ovoid pear-shaped'
+    replace: 'ovoid obovoid'
+  - trait_name: leaf_arrangement
+    find: 'spirally'
+    replace: 'spiral'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_shape
+    find: 'oblong-ovate broadly_elliptic'
+    replace: 'oblong ovate widely_elliptical'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules_absent'
+    replace: 'stipule_absent'
+  - trait_name: leaf_type
+    find: 'reduced_to_minute_scales'
+    replace: 'scale'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees climbing shrubs'
+    replace: 'tree climber shrub'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: plant_growth_form
+    find: 'woody_climbers'
+    replace: 'climber_woody'
+  - trait_name: plant_growth_substrate
+    find: 'epiphytic'
+    replace: 'epiphyte'
+  - trait_name: plant_physical_defence_structures
+    find: 'spines'
+    replace: 'spine'
+  - trait_name: plant_physical_defence_structures
+    find: 'spiny'
+    replace: 'spine'
+  - trait_name: plant_physical_defence_structures
+    find: 'without_spine'
+    replace: 'absent'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: the fruit of Exocarpos sits on a receptacle that is
+    "swollen, fleshy" (p. 260). It is scored as a dispersal appendage
+    (dispersal_appendage = receptacle), although the source does not name
+    an animal that eats it. Agree?
+  question2: |
+    Spines on the trunk of Scleropyrum wallichianum ("spines on bole to
+    8 cm long", p. 262) are scored as plant_physical_defence_structures =
+    spine with entity_measured = trunk. Their length has no trait and stays
+    unmapped.

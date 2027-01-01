@@ -1,0 +1,53 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,8,Santalaceae,"Worldwide, with 37 genera and about 1400 species. In Sabah and Sarawak, represented by 5 genera and 6 (--9) species, of which only 2 genera with 2 species are trees.",257
+ovules,count,3,Santalaceae,"ovary superior or inferior, 1- or incompletely 5--12-locular, with 1--5 pendulous ovules, placentation free",257
+filament,size,2,Exocarpos,"stamens 4--5, filament short, broad",260
+flower,size,2,Santalaceae,"Flowers small, radially symmetrical, unisexual or bisexual",257
+inflorescence,description,2,Exocarpos,Inflorescences an axillary spike or sometimes reduced to a sessile cluster of flowers,260
+inflorescence,indumentum,2,Exocarpos latifolius,"Inflorescences an axillary spike, 0.5--2.5 cm long, often branched, tomentose",260
+intercostal veins,description,2,Exocarpos latifolius,"veins raised on both surfaces, intercostal veins indistinct",260
+perianth lobes,indumentum,2,Exocarpos latifolius,"Flowers tiny; perianth lobes 5, broadly triangular-ovate, hairy",260
+receptacle,shape,2,Santalaceae,"inserted on a shallow, cup-like receptacle, perigynous or epigynous",257
+stamens,arrangement,2,Santalaceae,"stamens 3--5, opposite perianth lobes",257
+stigma,shape,2,Exocarpos,"stigma blunt, sessile",260
+style,size,2,Santalaceae,style very short or none,257
+anther,division,1,Santalaceae,"anthers basifixed or almost so, 2-locular, dehiscing longitudinally",257
+bract,presence,1,Santalaceae,usually bracteate,257
+bract,shape,1,Scleropyrum wallichianum,bracts triangular,262
+disc,division,1,Scleropyrum wallichianum,disc 5-lobed,262
+disc,glands,1,Exocarpos,disc glandular,260
+disc,presence,1,Santalaceae,"disc present, often thickened and lobed at margin, rarely absent",257
+disc,shape,1,Scleropyrum,disc annular,260
+fruit,surface,1,Exocarpos latifolius,"Fruit globose, scurfy, c. 0.8 x 0.7 cm",260
+fruit,texture,1,Scleropyrum,"Fruit a drupe, ovoid or pear-shaped, stony, without swollen receptacle",260
+fruit stalk,size,1,Scleropyrum wallichianum,"stalk stout, c. 2.5 cm long",262
+inflorescence,arrangement,1,Scleropyrum,Inflorescence an erect or hanging spike at leafless nodes on twigs or on the bole,260
+inflorescence,branching,1,Exocarpos latifolius,"Inflorescences an axillary spike, 0.5--2.5 cm long, often branched, tomentose",260
+infructescence axis,size,1,Scleropyrum wallichianum,"Infructescence axis 15--30 cm long, stout, on drying finely grooved, scarred by fallen flower stalks",262
+infructescence axis,surface,1,Scleropyrum wallichianum,"Infructescence axis 15--30 cm long, stout, on drying finely grooved, scarred by fallen flower stalks",262
+inner bark,colour,1,Scleropyrum wallichianum,"inner bark brown. Sapwood yellow to white, hard",262
+lateral veins,description,1,Scleropyrum wallichianum,"lateral veins 3--5 pairs, very distant, looping away from the margin",262
+leaf,colour,1,Scleropyrum wallichianum,"Leaves spirally arranged to alternate, often drying green, coriaceous",262
+leaf,persistence,1,Santalaceae,persistent or caducous,257
+leaf,venation,1,Exocarpos latifolius,"base broadly attenuate to rounded, margin recurved, apex rounded to emarginate, 3-veined at the base",260
+leaf apex,shape,1,Exocarpos latifolius,"base broadly attenuate to rounded, margin recurved, apex rounded to emarginate, 3-veined at the base",260
+leaf margin,description,1,Scleropyrum wallichianum,"base broadly rounded or cuneate, margin recurved when dry, apex acute",262
+midrib,surface,1,Scleropyrum wallichianum,midrib sunken on the upper surface,262
+ovary,division,1,Santalaceae,"ovary superior or inferior, 1- or incompletely 5--12-locular, with 1--5 pendulous ovules, placentation free",257
+ovules,arrangement,1,Santalaceae,"ovary superior or inferior, 1- or incompletely 5--12-locular, with 1--5 pendulous ovules, placentation free",257
+ovules,description,1,Exocarpos,"ovule 1, anatropous",260
+perianth lobes,arrangement,1,Santalaceae,lobes valvate in bud,257
+perianth lobes,persistence,1,Scleropyrum wallichianum,perianth lobes sometimes persistent,262
+perianth lobes,shape,1,Exocarpos latifolius,"Flowers tiny; perianth lobes 5, broadly triangular-ovate, hairy",260
+receptacle,colour,1,Santalaceae,"receptacle often enlarged, fleshy and coloured",257
+receptacle,description,1,Scleropyrum,"Fruit a drupe, ovoid or pear-shaped, stony, without swollen receptacle",260
+receptacle,size,1,Exocarpos latifolius,"receptacle obovoid, 0.4--0.7 cm long",260
+sapwood,colour,1,Scleropyrum wallichianum,"inner bark brown. Sapwood yellow to white, hard",262
+sapwood,texture,1,Scleropyrum wallichianum,"inner bark brown. Sapwood yellow to white, hard",262
+seed,description,1,Santalaceae,"Seeds 1 to several per fruit, entire or lobed, without testa",257
+seed,shape,1,Santalaceae,"Seeds 1 to several per fruit, entire or lobed, without testa",257
+spines,size,1,Scleropyrum wallichianum,spines on bole to 8 cm long,262
+stems,description,1,Dendrotrophe,Woody climbers; stems not twining,258
+stigma,description,1,Exocarpos,"stigma blunt, sessile",260
+stigma,division,1,Santalaceae,stigma entire or 2--5-lobed,257
+veins,surface,1,Exocarpos latifolius,"veins raised on both surfaces, intercostal veins indistinct",260
