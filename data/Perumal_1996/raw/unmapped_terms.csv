@@ -1,0 +1,30 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,6,Daphniphyllaceae,"A monogeneric family comprising about 9 species, widely distributed in E Asia and Malesia extending from India to C China, Japan, and Malesia. In Sabah and Sarawak, represented by 2 species.",155
+staminodes,presence,3,Daphniphyllum,staminodes sometimes present,155
+style,description,3,Daphniphyllum,"styles short, united basally, stigmas thick, recurved",155
+anthers,shape,2,Daphniphyllum laurinum,"Anthers crescent-shaped, introrse, filaments short",156
+calyx,persistence,2,Daphniphyllum laurinum,Calyx in female flower persistent,156
+calyx,shape,2,Daphniphyllum laurinum,"females with a bell-shaped, 4-lobed calyx",156
+intercostal veins,description,2,Daphniphyllum laurinum,intercostal veins faintly scalariform,156
+style,persistence,2,Daphniphyllum laurinum,Fruit with minute styles,156
+anthers,size,1,Daphniphyllum glaucescens,"anthers usually oblong or ellipsoid, 0.6--1.5 x 0.2--0.5 mm, extrorse",156
+bracts,description,1,Daphniphyllum,"bracts basal, caducous",155
+calyx lobes,arrangement,1,Daphniphyllum,"calyx 2--6-lobed, lobes imbricate in bud, basally united",155
+filaments,size,1,Daphniphyllum laurinum,"Anthers crescent-shaped, introrse, filaments short",156
+lateral veins,description,1,Daphniphyllum glaucescens,lateral veins 7--12 pairs,156
+leaf,colour,1,Daphniphyllum glaucescens,"greyish brown, glaucous and papillose below",156
+leaf,surface,1,Daphniphyllum glaucescens,"greyish brown, glaucous and papillose below",156
+leaf,venation,1,Daphniphyllum,"Leaves spirally arranged, simple, entire, pinnately veined",155
+midrib,surface,1,Daphniphyllum glaucescens,"midrib prominent below, somewhat impressed above",156
+ovules,description,1,Daphniphyllum,"ovules 2 per locule, subapical, pendulous, anatropous",155
+pedicel,shape,1,Daphniphyllum glaucescens,"pedicels terete, 6--16 mm long, c. 0.2 mm thick",156
+pedicel,size,1,Daphniphyllum glaucescens,"pedicels terete, 6--16 mm long, c. 0.2 mm thick",156
+petals,presence,1,Daphniphyllum,petals absent,155
+petiole,shape,1,Daphniphyllum glaucescens,"petioles narrowly triangular in cross-section, 1--4.5 cm long, c. 0.7 mm thick",156
+petiole,size,1,Daphniphyllum glaucescens,"petioles narrowly triangular in cross-section, 1--4.5 cm long, c. 0.7 mm thick",156
+pistillodes,presence,1,Daphniphyllum laurinum,"males with the calyx 3--4-lobed, pistillodes rarely present",156
+plant,description,1,Daphniphyllum laurinum,restricted to lowland forest,156
+seed,description,1,Daphniphyllum,"endosperm thick, oily; embryo tiny, apical",155
+stamens,arrangement,1,Daphniphyllum,"males with 5--12 stamens, radially arranged",155
+stigma,description,1,Daphniphyllum,"styles short, united basally, stigmas thick, recurved",155
+twigs,description,1,Daphniphyllum glaucescens,"Twigs terete, brown, marked with many triangular leaf scars",156

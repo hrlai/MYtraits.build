@@ -1,0 +1,24 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Daphniphyllum laurinum,holotype,K,,Wallich,1836,,Singapore,,Singapore,"Type, p.156",Type of the basionym Gouphia laurina
+Daphniphyllum laurinum,isotype,BM,,Wallich,1836,,Singapore,,Singapore,"Type, p.156",Type of the basionym Gouphia laurina
+Daphniphyllum laurinum,isotype,E,,Wallich,1836,,Singapore,,Singapore,"Type, p.156",Type of the basionym Gouphia laurina
+Daphniphyllum glaucescens,holotype,L,,Blume,1908,,"Java, Mt. Salak",,Indonesia,"Type, p.156",
+Daphniphyllum glaucescens,isotype,NY,,Blume,1908,,"Java, Mt. Salak",,Indonesia,"Type, p.156",
+Daphniphyllum glaucescens,isotype,US,,Blume,1908,,"Java, Mt. Salak",,Indonesia,"Type, p.156",
+Daphniphyllum glaucescens subsp. dichotomum,lectotype,UC,,Clemens,s.n.,,"Ranau, Mt. Kinabalu",Sabah,Malaysia,"Key to subspecies, p.158","Designated by Huang, 1966"
+Daphniphyllum glaucescens subsp. dichotomum,isolectotype,A,,Clemens,s.n.,,"Ranau, Mt. Kinabalu",Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,isolectotype,BO,,Clemens,s.n.,,"Ranau, Mt. Kinabalu",Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,isolectotype,L,,Clemens,s.n.,,"Ranau, Mt. Kinabalu",Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,isolectotype,NY,,Clemens,s.n.,,"Ranau, Mt. Kinabalu",Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,cited specimen,,,Clemens,10946,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,cited specimen,,,Clemens,30912,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,cited specimen,,,Clemens,32385,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,cited specimen,,,,SAN 79578,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. dichotomum,cited specimen,,,,S. 30884,,"Mt. Api, Ulu Melinau, Baram District",Sarawak,Malaysia,"Key to subspecies, p.158",
+Daphniphyllum glaucescens subsp. borneense,holotype,K,,Haviland,1070,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",Type of the basionym Daphniphyllum borneense
+Daphniphyllum glaucescens subsp. borneense,isotype,BM,,Haviland,1070,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",Type of the basionym Daphniphyllum borneense
+Daphniphyllum glaucescens subsp. borneense,isotype,L,,Haviland,1070,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",Type of the basionym Daphniphyllum borneense
+Daphniphyllum glaucescens subsp. borneense,isotype,UC,,Haviland,1070,,Mt. Kinabalu,Sabah,Malaysia,"Key to subspecies, p.158",Type of the basionym Daphniphyllum borneense
+Daphniphyllum glaucescens subsp. borneense,figure specimen,,,,SAN 56346,,,,,"Figure caption, p.157",Fig. 1A-C
+Daphniphyllum glaucescens subsp. borneense,figure specimen,,,,SAN 54275,,,,,"Figure caption, p.157",Fig. 1D-F
+Daphniphyllum glaucescens subsp. borneense,figure specimen,,,,SAN 21965,,,,,"Figure caption, p.157",Fig. 1G-I
