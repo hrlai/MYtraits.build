@@ -1,0 +1,45 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+carpels,description,3,Winteraceae,each a conduplicate (lengthwise folded) structure with 2 stigmatic crests forming a ventral pair of ridges or a completely closed structure with a terminal style and stigma,403
+filaments,shape,3,Winteraceae,filaments club-shaped and slightly flattened or tapering,403
+petals,count,3,Winteraceae,"petals none, or 2–many, in whorls of (2--)3 or in spirals, free",403
+section,text,3,Winteraceae,"About 5 genera, c. 60 species, Old and New World but principally southern hemisphere. Drimys (represented by section Drimys) is the only genus extending to the New World (S Mexico to Cape Horn) and...",403
+calyx,persistence,2,Drimys,"calyx a hood-like structure enclosing the flower bud, rupturing and falling as the flower opens",404
+calyx,shape,2,Drimys,"calyx a hood-like structure enclosing the flower bud, rupturing and falling as the flower opens",404
+carpels,fusion,2,Winteraceae,carpels free or fused or sometimes initially connate and later separating,403
+carpels,shape,2,Drimys,"carpels free, globular to ovoid, slightly laterally flattened, sessile or short-stalked",404
+inflorescence,arrangement,2,Winteraceae,"Inflorescence axillary or terminal, of a solitary flower or several flowers spirally and closely arranged on a very short flowering shoot, or a condensed shoot with 1--2 orders of very short branch...",403
+leaf,description,2,Winteraceae,"typically with pale translucent dots on the lower side, often with aromatic tissue",403
+leaf,glands,2,Winteraceae,"typically with pale translucent dots on the lower side, often with aromatic tissue",403
+stamens,arrangement,2,Winteraceae,stamens 5–numerous (more than 100) in 1–several whorls,403
+anthers,description,1,Winteraceae,anthers opening by slits,403
+calyx,colour,1,Drimys piperita,"calyx hood-like, 2--12 mm long, rupturing into 2 (sometimes more) parts as the flower opens, pale green with reddish apex, caducous",406
+calyx,size,1,Drimys piperita,"calyx hood-like, 2--12 mm long, rupturing into 2 (sometimes more) parts as the flower opens, pale green with reddish apex, caducous",406
+filaments,colour,1,Drimys piperita,"filaments slightly flattened, tapering, 1--5 mm long, white and pink-tinged",406
+flower,sex,1,Drimys,or (in section Drimys) always bisexual,404
+follicles,description,1,Drimys piperita,"follicles globular to blunt-ellipsoid to obovoid, 5--15 x 3--8 mm, each marked by a dark brown longitudinal thickening (the remains of the stigmatic crest), short-stalked",406
+follicles,surface,1,Drimys piperita,"follicles globular to blunt-ellipsoid to obovoid, 5--15 x 3--8 mm, each marked by a dark brown longitudinal thickening (the remains of the stigmatic crest), short-stalked",406
+fruit,count,1,Drimys piperita,Fruit of (1--)3--12(--15) follicles,406
+inner bark,colour,1,Drimys piperita,"inner bark pale brown, thin, aromatic when bruised",406
+inner bark,description,1,Drimys piperita,"inner bark pale brown, thin, aromatic when bruised",406
+intercostal veins,description,1,Drimys piperita,"intercostal veins loosely to densely reticulate, immersed in the blade in fresh material, slightly prominent on both sides in dried specimens",406
+lateral veins,description,1,Drimys piperita,"lateral veins (6--)10--14 pairs, immersed in the blade in fresh material, flat to slightly prominent on both sides in dried specimens, branching conspicuously towards the margin, sometimes reddish ...",406
+leaf,colour,1,Drimys piperita,Leaves reddish when young,406
+leaf base,shape,1,Drimys piperita,base usually cuneate and slightly decurrent on the petiole to obtuse,406
+midrib,colour,1,Drimys piperita,"midrib slightly grooved to flat or slightly prominent on the upper side, prominent on the lower side, often reddish in fresh specimens",406
+midrib,surface,1,Drimys piperita,"midrib slightly grooved to flat or slightly prominent on the upper side, prominent on the lower side, often reddish in fresh specimens",406
+ovules,count,1,Drimys,"ovules several to many, in 2 rows within the carpel",404
+ovules,description,1,Winteraceae,"ovules 1 or several to many (and then in 2 rows (“laminar placentation”) within the carpel), anatropous",403
+peduncle,presence,1,Drimys,with (in section Drimys) or without distinct peduncles,404
+petals,description,1,Drimys piperita,"petals (2--)5--12(--15), narrowly blunt-elliptic to oblanceolate, 4--18 x 1.5--6 mm, white, spreading to strongly folded back in the open flower",406
+petiole,surface,1,Drimys piperita,"petiole (3--)7--25 mm long, shallowly grooved on the upper side",406
+plant,size,1,Drimys piperita,Shrub less than 1 m high or tree to 12 m high and 25 cm diameter,406
+sapwood,colour,1,Drimys piperita,Sapwood pale yellow to white,406
+scale leaves,description,1,Drimys piperita,"scale-leaves triangular to ovate, papery, 3--12 x 1--6 mm, caducous",406
+seed,count,1,Drimys piperita,Seeds many per follicle,406
+seed,description,1,Winteraceae,Seeds with copious endosperm; embryo minute,403
+seed,shape,1,Drimys,Seeds straight to strongly curved,404
+sepals,count,1,Winteraceae,"sepals 2--6, valvate to spirally inserted, overlapping and slightly twisted, or basally fused and cup-like or nearly completely fused and hood-like and rupturing into 2 or more parts",403
+sepals,description,1,Winteraceae,"sepals 2--6, valvate to spirally inserted, overlapping and slightly twisted, or basally fused and cup-like or nearly completely fused and hood-like and rupturing into 2 or more parts",403
+stamens,presence,1,Drimys piperita,(in female flowers: stamens none),406
+stigma,description,1,Drimys piperita,stigmatic crest pale brown and extending nearly the entire carpel length,406
+wood,description,1,Winteraceae,Wood without true xylem vessels,403

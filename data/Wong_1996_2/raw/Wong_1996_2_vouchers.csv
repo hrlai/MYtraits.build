@@ -1,0 +1,9 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Drimys piperita,holotype,K,,Low,s.n.,,"Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.406",
+Drimys piperita,isotype,UC,,Low,s.n.,,"Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.406",
+Drimys piperita,figure specimen,,,Chew et al.,1056,,,,,"Figure caption, p.405","Fig. 1A, B, J"
+Drimys piperita,figure specimen,,,Ding Hou,249,,,,,"Figure caption, p.405",Fig. 1C
+Drimys piperita,figure specimen,,,,SAN 29058,,,,,"Figure caption, p.405","Fig. 1D, E"
+Drimys piperita,figure specimen,,,,SAN 57540,,,,,"Figure caption, p.405",Fig. 1F
+Drimys piperita,figure specimen,,,,SAN 123345,,,,,"Figure caption, p.405",Fig. 1G
+Drimys piperita,figure specimen,,,,SAN 41271,,,,,"Figure caption, p.405",Fig. 1H
