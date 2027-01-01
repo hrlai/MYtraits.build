@@ -1,0 +1,7 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Clethraceae,family,accepted,0,Monogeneric family: no family description
+Clethra,genus,accepted,22,
+Clethra canescens,species,accepted,0,Single variety in the region carries the description; species not scored
+Clethra canescens var. clementis,variety,accepted,53,
+Clethra longispicata,species,accepted,53,
+Clethra pachyphylla,species,accepted,53,

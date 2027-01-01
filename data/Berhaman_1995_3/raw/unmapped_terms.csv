@@ -1,0 +1,35 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,5,Clethraceae,"A small monogeneric family in the Ericales of about 65 species distributed in the temperate, tropical American and Asiatic-Malesian regions.",181
+anthers,shape,3,Clethra canescens var. clementis,"anthers obovate, 0.5--0.8 mm long",183
+bracts,persistence,3,Clethra,"bracts mostly caducous during anthesis, rarely subpersistent",181
+bracts,shape,3,Clethra canescens var. clementis,"bracts subulate, hairy, c. 5 mm long",183
+filaments,indumentum,3,Clethra canescens var. clementis,"filaments glabrous, 3--3.5 mm long",183
+flowers,arrangement,3,Clethra canescens var. clementis,"Inflorescence axis slender, 1--2 mm thick, covered with a fine rusty tomentum of both smaller and larger stellate or fascicled hairs, flowers densely arranged along the rachis",183
+inflorescence axis,indumentum,3,Clethra canescens var. clementis,"Inflorescence axis slender, 1--2 mm thick, covered with a fine rusty tomentum of both smaller and larger stellate or fascicled hairs, flowers densely arranged along the rachis",183
+inflorescence axis,size,3,Clethra canescens var. clementis,"Inflorescence axis slender, 1--2 mm thick, covered with a fine rusty tomentum of both smaller and larger stellate or fascicled hairs, flowers densely arranged along the rachis",183
+inner bark,colour,3,Clethra canescens var. clementis,inner bark pale yellow,183
+lateral veins,count,3,Clethra canescens var. clementis,"lateral veins 10--14 pairs, looping towards the margin",183
+midrib,indumentum,3,Clethra canescens var. clementis,"midrib sunken on upper side, glabrous to sparsely covered with stellate hairs and rusty tomentum on lower side",183
+ovary,indumentum,3,Clethra canescens var. clementis,ovary densely covered with straight hairs,183
+petiole,indumentum,3,Clethra canescens var. clementis,"stalk 1--1.5(--2.2) cm long, glabrous to sparsely stellate-hairy",183
+sapwood,colour,3,Clethra canescens var. clementis,Sapwood yellowish,183
+style,indumentum,3,Clethra canescens var. clementis,"style glabrous, 2.5--3.7 mm long",183
+calyx,shape,2,Clethra longispicata,"calyx-lobes narrowly ovate-subdeltoid, 2--3 mm long",184
+anthers,description,1,Clethra,"anthers dorsifixed, opening by apical valves",181
+calyx,count,1,Clethra,"calyx-lobes 5(--6), persistent, alternate with the petals",181
+calyx,indumentum,1,Clethra canescens var. clementis,"calyx-lobes 1.5--2 mm, covered with stellate and fascicled hairs",183
+calyx,persistence,1,Clethra,"calyx-lobes 5(--6), persistent, alternate with the petals",181
+filaments,colour,1,Clethra longispicata,"filaments white, glabrous, 1--1.5 mm long",184
+filaments,fusion,1,Clethra,to the corolla at base,181
+fruit,count,1,Clethra,"Fruit a capsule, 3-loculed, enclosed by the persistent calyx",181
+fruit,shape,1,Clethra pachyphylla,"Fruit depressed-globose, 2.5--3 mm diameter",184
+inflorescence,count,1,Clethra,"Inflorescence a solitary terminal raceme, or (usually) a terminal raceme and several lower approximate racemes, from the axils of reduced or caducous leaves",181
+leaf,description,1,Clethra longispicata,"base cuneate, rarely almost rounded, apex shortly acuminate",184
+leaf,glands,1,Clethra,"margin serrate with glandular teeth, more rarely entire",181
+leaf,venation,1,Clethra,"lateral veins and midrib sunken on upper side, prominent on the lower side",181
+ovules,count,1,Clethra,"ovules many, small, anatropous",181
+petals,description,1,Clethra canescens var. clementis,"petals white, spathulate, glabrous, fimbriate, 4--5 mm long",183
+seed,count,1,Clethra,"Seeds many, small",181
+seed,description,1,Clethra,endosperm fleshy; embryo cylindrical,181
+seed,shape,1,Clethra pachyphylla,"Seed subtrigonous, 1--1.2 mm across",184
+style,description,1,Clethra,"style simple, projecting out of the flower, sometimes divided into three apical lobes, each lobe stigmatic at the top",181
