@@ -1,0 +1,13 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Opiliaceae,family,accepted,28,
+Cansjera,genus,accepted,14,
+Cansjera rheedei,species,accepted,55,
+Champereia,genus,accepted,21,
+Champereia manillana,species,accepted,76,Only var. manillana in the region; var. longistaminea of S China is not scored.
+Champereia manillana var. manillana,variety,accepted,35,
+Lepionurus,genus,accepted,14,
+Lepionurus sylvestris,species,accepted,61,
+Melientha,genus,accepted,15,
+Melientha suavis,species,accepted,42,
+Opilia,genus,key annotation,1,Described only in the key to genera (pp. 208--209): only the habit is scored.
+Urobotrya,genus,key annotation,1,Described only in the key to genera (pp. 208--209): only the habit is scored.

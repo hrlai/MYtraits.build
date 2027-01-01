@@ -1,0 +1,19 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Cansjera rheedei,holotype,P-JU,,Sonnerat,s.n.,,“Inde (fl.)”,,India,"Type, p.210",Herb. Jussieu 3926; n.v.
+Cansjera rheedei,figure specimen,,,,S 38642,,,,,"Figure caption, p.211",Fig. 1A--B; S series number
+Cansjera rheedei,figure specimen,,,,KL 3190,,,,,"Figure caption, p.211",Fig. 1C
+Cansjera rheedei,figure specimen,,,Alvins,1863,,,,,"Figure caption, p.211",Fig. 1D--H
+Champereia manillana,holotype,L,L0039100,G.S. Perrottet,2125,,"Philippines, Luzon, Manila",,Philippines,"Type, p.212",
+Champereia manillana var. manillana,figure specimen,,,,SAN 118505,,,,,"Figure caption, p.213",Fig. 2A--C; SAN series number
+Champereia manillana var. manillana,figure specimen,,,,SAN 86783,,,,,"Figure caption, p.213",Fig. 2D--F; SAN series number
+Champereia manillana var. manillana,figure specimen,,,,SAN 26129,,,,,"Figure caption, p.213",Fig. 2G--I; SAN series number
+Lepionurus sylvestris,holotype,L,L0039105,Blume,s.n.,,Java,,Indonesia,"Type, p.215",
+Lepionurus sylvestris,isotype,K,K000685039,Blume,s.n.,,Java,,Indonesia,"Type, p.215",
+Lepionurus sylvestris,figure specimen,,,,SAN 142644,,,,,"Figure caption, p.217",Fig. 3A--C; SAN series number
+Lepionurus sylvestris,figure specimen,,,,SAN 35141,,,,,"Figure caption, p.217",Fig. 3D--G; SAN series number
+Melientha suavis,lectotype,P,,Pierre,557,1870-04,"Cambodia, Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.218",Lectotype chosen by Hiepko (1979); n.v.
+Melientha suavis,isolectotype,A,A00035924,Pierre,557,1870-04,"Cambodia, Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.218",Lectotype chosen by Hiepko (1979)
+Melientha suavis,isolectotype,K,K000685037,Pierre,557,1870-04,"Cambodia, Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.218",Lectotype chosen by Hiepko (1979)
+Melientha suavis,isolectotype,L,L0039106,Pierre,557,1870-04,"Cambodia, Sampong Tong Prov., Mt. Chereev",,Cambodia,"Type, p.218",Lectotype chosen by Hiepko (1979)
+Melientha suavis,figure specimen,,,,RSNB 2518,,,,,"Figure caption, p.219",Fig. 4A--C; also the type of Melientha suavis subsp. macrocarpa Hiepko
+Melientha suavis,figure specimen,,,,KEP 80403,,,,,"Figure caption, p.219",Fig. 4D; KEP series number
