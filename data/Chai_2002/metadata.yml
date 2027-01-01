@@ -64,11 +64,10 @@ dataset:
     (trait_scoring_method inferred_from_family / inferred_from_genus);
     statements naming a genus, species, 'some' or 'few' are not copied, and
     flower, fruit or seed values are not copied to taxa whose flowers, fruits
-    or seeds are unknown. The varieties inherit the species values they are
-    silent on (inferred_from_species). Colours of dried specimens, immature
-    fruits and young states are not scored. Keys and figure captions are not
-    trait evidence; type and figure specimens are in
-    raw/Chai_2002_vouchers.csv.
+    or seeds are unknown. Varieties described only inside a key are not
+    scored and inherit nothing. Colours of dried specimens, immature fruits
+    and young states are not scored. Keys and figure captions are not trait
+    evidence; type and figure specimens are in raw/Chai_2002_vouchers.csv.
   original_file: |
     Sapotaceae.pdf (Chai & Yii 2002, Tree Flora of Sabah and Sarawak vol. 4,
     pp. 203--345)
@@ -90,19 +89,19 @@ dataset:
     Isonandra lanceolata has a species description and two varieties
     described in its key to varieties; Payena obscura has a species
     description and two varieties given only a distribution there; the four
-    varieties inherit the species values (Ng_2002 question 1). Pouteria sp.
-    1 (Incompletely known species, p. 342) is described but not scored
-    (question 5). All are listed in raw/taxon_flags.csv. Family and genus
-    descriptions are kept as family- and genus-rank records as well as
-    copied to member taxa. Species and variety description values have
-    population region Sabah and Sarawak (TFSS guide); copied and inherited
-    values have none. The later sections hold no scorable observation:
-    Ecology gives habitats and altitudes, Uses timber, gutta-percha and
-    edible fruits. Of 12,174 rows in raw/trait_data.csv, 6,400 are mapped
-    (5,566 from the taxa's own descriptions, 442 copied from the family, 176
-    from genera, 216 inherited by the varieties) and 5,774 are unmapped:
-    5,146 description clauses and 628 sentences of the later sections. The
-    most frequent unmapped characters are intercostal venation, lateral vein
+    varieties are not scored and their text is kept as unmapped rows (user,
+    2026-12-07). Pouteria sp. 1 (Incompletely known species, p. 342) is
+    described but not scored (question 5). All are listed in
+    raw/taxon_flags.csv. Family and genus descriptions are kept as family-
+    and genus-rank records as well as copied to member taxa. Species and
+    variety description values have population region Sabah and Sarawak
+    (TFSS guide); copied values have none. The later sections hold no
+    scorable observation: Ecology gives habitats and altitudes, Uses timber,
+    gutta-percha and edible fruits. Of 11,863 rows in raw/trait_data.csv,
+    6,212 are mapped (5,593 from the taxa's own descriptions, 442 copied
+    from the family, 177 from genera) and 5,651 are unmapped: 5,006
+    description clauses and 645 sentences of the later sections. The most
+    frequent unmapped characters are intercostal venation, lateral vein
     number and relief, midrib relief, the petiole, twig shape, size and
     indumentum, the indumentum of ovary, style, pedicels and stipules, the
     corolla lobe shape, anther and filament shape and size, inner bark
@@ -718,9 +717,9 @@ traits:
     replicates: .na
     methods: |
       Crown shape ('crown dense, globose').
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1359,11 +1358,6 @@ substitutions:
     find: 'compressed_ellipsoid'
     replace: 'ellipsoid_flattened'
 taxonomic_updates:
-  - find: Isonandra lanceolata var. lanceolata
-    replace: Isonandra lanceolata
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
   - find: Madhuca sarawahensis
     replace: Madhuca sarawakensis
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
