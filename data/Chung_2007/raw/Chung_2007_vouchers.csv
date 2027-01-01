@@ -1,0 +1,11 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Weinmannia aphanoneura,holotype,K,,Richards,1716,,"Borneo, Sarawak, Miri Division, Marudi District, Dulit Ridge",Sarawak,Malaysia,"Type, p.4",Photo at KEP
+Weinmannia aphanoneura,figure specimen,,,,S 8785,,,,,"Figure caption, p.5",Fig. 1A--H; S series number
+Weinmannia aphanoneura,figure specimen,,,Burtt & Martin,B 5487,,,,,"Figure caption, p.5",Fig. 1I--J
+Weinmannia clemensiae,holotype,BO,,Clemens,27880,,"Borneo, Sabah, Mt. Kinabalu, near Kamborangah",Sabah,Malaysia,"Type, p.7",
+Weinmannia clemensiae,isotype,K,,Clemens,27880,,"Borneo, Sabah, Mt. Kinabalu, near Kamborangah",Sabah,Malaysia,"Type, p.7",Photo at KEP
+Weinmannia clemensiae,isotype,L,,Clemens,27880,,"Borneo, Sabah, Mt. Kinabalu, near Kamborangah",Sabah,Malaysia,"Type, p.7",
+Weinmannia fraxinea,holotype,LINN-SM,,Smith,s.n.,,"Maluku, Honimoa",,Indonesia,"Type, p.8",Type of the basionym Pterophylla fraxinea
+Weinmannia fraxinea,figure specimen,,,Nooteboom & Chai,1696,,,,,"Figure caption, p.6","Fig. 2A, C"
+Weinmannia fraxinea,figure specimen,,,SAN,56254,,,,,"Figure caption, p.6",Fig. 2B
+Weinmannia fraxinea,figure specimen,,,SAN,84928,,,,,"Figure caption, p.6",Fig. 2D--E

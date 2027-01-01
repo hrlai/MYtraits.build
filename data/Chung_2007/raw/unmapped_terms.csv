@@ -1,0 +1,83 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+disc,description,5,Cunoniaceae,"disc free, annular or composed of segments, rarely adnate to the ovary, or absent",1
+section,text,5,Cunoniaceae,"About 27 genera, with c. 300 species. Mostly native to the southern hemisphere (especially in Australia, New Guinea, and New Caledonia), but extending into the tropics in C America, W Indies, S Pac...",1
+stipule,description,5,Cunoniaceae,"Stipules interpetiolar, one pair per node between petiole bases, triangular to ovate or almost orbicular, sometimes bifurcate to deeply divided at apex",1
+calyx lobes,persistence,4,Weinmannia,styles usually persistent; calyx lobes persistent or not,3
+leaf,division,4,Cunoniaceae,"Leaves opposite and decussate, imparipinnate, trifoliolate or unifoliolate, usually petiolate",1
+leaflet,surface,4,Weinmannia,domatia absent; blades with or without multicellular trichome bases,2
+petal apex,shape,4,Weinmannia,"petals 4, usually elliptic, ovate or obovate, base constricted, apex rounded or irregularly emarginate, membranous, often ciliolate",3
+petiole and rachis,shape,4,Weinmannia,petiole and rachis sometimes winged,2
+twigs,surface,4,Cunoniaceae,"Twigs almost flat or angular when young, becoming terete with lenticels and longitudinal fissures when older",1
+calyx lobes,indumentum,3,Weinmannia aphanoneura,"calyx lobes 0.5--0.8 x 0.4--0.9 mm, glabrous",4
+disc,size,3,Weinmannia aphanoneura,"disc lobes 0.3--0.5 mm long, oblong and discrete or with thin flanges forming an almost continuous disc",4
+fruit valves,size,3,Weinmannia aphanoneura,Fruit valves 2.5--3.5 x 1.3--1.5 mm at dehiscence,4
+inflorescence,count,3,Weinmannia aphanoneura,Inflorescences usually of 1 or 2 pairs of opposite dyads,4
+lateral veins,surface,3,Weinmannia aphanoneura,"midrib prominent below, slightly sunken above; lateral and intercostal veins flat on both surfaces",4
+leaflet,size,3,Weinmannia,"lateral ones often with an unequal base, frequently smaller than the terminal leaflets",2
+leaflet margin,count,3,Weinmannia aphanoneura,"margin flat or slightly recurved, crenate, with 6--11 notches on each side of the largest lateral leaflets",4
+midrib,surface,3,Weinmannia aphanoneura,"midrib prominent below, slightly sunken above; lateral and intercostal veins flat on both surfaces",4
+ovary,indumentum,3,Weinmannia aphanoneura,"ovary c. 1 mm long, densely pubescent",4
+pedicel,indumentum,3,Weinmannia aphanoneura,"pedicels 1.8--3.6 mm long, puberulous",4
+peduncle,indumentum,3,Weinmannia aphanoneura,"peduncles 0.3--1.9 cm long, glabrous or adpressed puberulent",4
+petiole and rachis,indumentum,3,Weinmannia aphanoneura,"petiole and rachis semiterete, flat, slightly ridged or channelled above, sometimes narrowly winged, wings extending to 1 mm on either side of midline, glabrous or tomentose",4
+petiolules,size,3,Weinmannia aphanoneura,"lateral leaflets almost sessile, drying chesnut-brown",4
+pistillode,description,3,Weinmannia aphanoneura,"pistillodes 0.5--0.7 mm long, pubescent, styles 0.1--0.2 mm long, incurved",4
+pistillode,size,3,Weinmannia aphanoneura,"pistillodes 0.5--0.7 mm long, pubescent, styles 0.1--0.2 mm long, incurved",4
+raceme axis,indumentum,3,Weinmannia aphanoneura,"individual racemes 7--8(--14) cm long, axes puberulent, rarely tomentose",4
+rachis,size,3,Weinmannia aphanoneura,rachis segments between pairs of leaflets 0.5--1.9 cm long,4
+staminodes,size,3,Weinmannia aphanoneura,Female flowers: staminodes to 1.7 mm long,4
+stipule,indumentum,3,Weinmannia aphanoneura,"abaxial surface glabrous or strigose towards the base, adaxial surface glabrous",4
+style,shape,3,Weinmannia aphanoneura,"styles c. 1.8 mm long, straight",4
+inner bark,colour,2,Weinmannia aphanoneura,"Bark dark brown, scaly; inner bark brownish",4
+leaflet,colour,2,Weinmannia aphanoneura,"drying chestnut below, grey or dark chestnut above",4
+ovary,fusion,2,Cunoniaceae,"ovary superior, (2--)3--5(--14)-carpellate, syncarpous, each carpel with its own free style",1
+sapwood,colour,2,Weinmannia aphanoneura,Sapwood pale yellow,4
+seed,indumentum,2,Weinmannia,usually with a tuft of hairs at each end or sometimes hairy all over (outside Borneo),3
+stamens,count,2,Cunoniaceae,"stamens usually twice as many as sepals, alternipetalous ones often slightly longer than alternisepalous stamens, filaments usually slender and longer than petals",1
+style,fusion,2,Cunoniaceae,"ovary superior, (2--)3--5(--14)-carpellate, syncarpous, each carpel with its own free style",1
+style,indumentum,2,Weinmannia,"ovary ovoid, 2-locular, styles 2, free, subulate, glabrous, furrowed on adaxial side",3
+anther,description,1,Cunoniaceae,"anthers dorsifixed, versatile, opening longitudinally",1
+anther,shape,1,Weinmannia,"anthers broadly cordate, deeply incised at base and apiculate at apex",3
+bark,surface,1,Weinmannia fraxinea,"Bark grey to dark brown, smooth and lenticellate to fissured and scaly",8
+bark,texture,1,Weinmannia aphanoneura,"Bark dark brown, scaly; inner bark brownish",4
+bract,description,1,Weinmannia,"buds inserted singly or in small fascicles, each bud or fascicle subtended by a carinate, often caducous bract",3
+bud,description,1,Weinmannia,Terminal and lateral vegetative buds enclosed by a pair of bud scales (stipules),2
+calyx lobes,arrangement,1,Weinmannia,"calyx lobes 4, aestivation imbricate",3
+calyx lobes,shape,1,Weinmannia fraxinea,"calyx lobes triangular, 0.6--0.9 mm long, hirsute at base",8
+domatia,presence,1,Weinmannia,domatia absent; blades with or without multicellular trichome bases,2
+filaments,description,1,Cunoniaceae,"stamens usually twice as many as sepals, alternipetalous ones often slightly longer than alternisepalous stamens, filaments usually slender and longer than petals",1
+filaments,shape,1,Weinmannia,"stamens twice as many as calyx lobes, filaments filiform",3
+flower,sex,1,Weinmannia clemensiae,Flowers unisexual (or sometimes ?bisexual),7
+flower bud,arrangement,1,Weinmannia,"buds inserted singly or in small fascicles, each bud or fascicle subtended by a carinate, often caducous bract",3
+fruit,colour,1,Weinmannia,"valves coriaceous, boat-shaped, with a dark exocarp and smooth, yellow endocarp with extended margins",3
+fruit,description,1,Weinmannia,Fruits septifragal capsules dehiscing from the apex; free central column often present,3
+fruit,size,1,Cunoniaceae,"Fruits dehicent, capsular, usually small",1
+fruit valves,shape,1,Weinmannia,"valves coriaceous, boat-shaped, with a dark exocarp and smooth, yellow endocarp with extended margins",3
+inflorescence,arrangement,1,Weinmannia,arranged in groups of two,2
+inner bark,texture,1,Weinmannia fraxinea,"inner bark red-brown, fibrous with cream wedges outwards",8
+lateral veins,arrangement,1,Weinmannia clemensiae,"midrib prominent below, sunken above; lateral veins almost at 90° angle to midrib, prominent below; intercostal venation obscure",7
+leaflet,arrangement,1,Weinmannia clemensiae,"lateral leaflets sessile, inserted almost at 90° to the rachis",7
+leaflet,indumentum,1,Weinmannia fraxinea,glabrous except for hirsute hairs on midrib below and sometimes also above towards base,8
+leaflet,venation,1,Cunoniaceae,"Leaflets pinnately veined, margin crenate to serrate or entire",1
+midrib,indumentum,1,Weinmannia clemensiae,midrib sericeous,7
+ovary,shape,1,Weinmannia,"ovary ovoid, 2-locular, styles 2, free, subulate, glabrous, furrowed on adaxial side",3
+ovule,arrangement,1,Cunoniaceae,"ovules (1--)2–many in each locule, often in two rows, placentation axile to pendulous",1
+pedicel,presence,1,Weinmannia,"Flowers unisexual or bisexual, pedicellate, 4-merous",3
+peduncle,shape,1,Cunoniaceae,"Inflorescences axillary or terminal, paniculate, thrysoid or racemose with a straight peduncle, or capitate",1
+petal,indumentum,1,Weinmannia,"petals 4, usually elliptic, ovate or obovate, base constricted, apex rounded or irregularly emarginate, membranous, often ciliolate",3
+petal,texture,1,Weinmannia,"petals 4, usually elliptic, ovate or obovate, base constricted, apex rounded or irregularly emarginate, membranous, often ciliolate",3
+petals,count,1,Cunoniaceae,"petals as many as sepals, alternate with them",1
+plant,branching,1,Weinmannia,Branching not dichotomous,2
+plant,indumentum,1,Cunoniaceae,Indumentum of simple hairs,1
+raceme,count,1,Weinmannia,individual racemes with up to 100 or more flowers,3
+seed,description,1,Cunoniaceae,"Seeds small, glabrous or hairy; endosperm starchy",1
+seed,shape,1,Weinmannia,"Seeds elliptic in outline and circular in transverse section, minutely sculptured",3
+seed,size,1,Weinmannia clemensiae,"Seeds (immature) c. 0.9 mm long, with tuft of hairs at both ends",7
+seed,surface,1,Weinmannia,"Seeds elliptic in outline and circular in transverse section, minutely sculptured",3
+sepals,arrangement,1,Cunoniaceae,"sepals 3--6(--9), usually 4 or 5, imbricate, free or basally connate",1
+stigma,description,1,Cunoniaceae,"styles often diverging and ending in a small inconspicuous stigma, or rarely with decurrent stigmas",1
+stigma,shape,1,Weinmannia,"stigmas terminal, small or sometimes capitate and papillose",3
+stipule,size,1,Weinmannia aphanoneura,"(rarely spathulate, c. 0.6 x 0.4 cm)",4
+style,description,1,Cunoniaceae,"styles often diverging and ending in a small inconspicuous stigma, or rarely with decurrent stigmas",1
+style,persistence,1,Weinmannia,styles usually persistent; calyx lobes persistent or not,3
+twigs,shape,1,Weinmannia,"Twigs sometimes slightly thickened or flattened at nodes, often with prominent pale lenticels",2
