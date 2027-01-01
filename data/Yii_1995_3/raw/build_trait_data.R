@@ -54,12 +54,12 @@ family <- taxon(
   P(245),
   C(
     "Trees or shrubs, rarely woody climbers",
-    k("plant_growth_form", "trees shrubs", "tree shrub"),
+    k("plant_growth_form", "trees shrubs", "tree shrub", q = "usually"),
     k("plant_growth_form", "woody_climbers", "climber_woody", q = "rarely")
   ),
   C(
     "Leaves simple, decussate or rarely alternate or in whorls of three",
-    k("leaf_compoundness"),
+    k("leaf_compoundness", "simple", "simple"),
     k("leaf_arrangement", "decussate", "decussate", q = "usually"),
     k("leaf_phyllotaxis", "alternate whorls", "alternate whorled", q = "rarely")
   ),

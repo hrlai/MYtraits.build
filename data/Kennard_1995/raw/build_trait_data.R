@@ -277,7 +277,7 @@ capparis <- annotated(
   "Capparis",
   C(
     "Shrubs, woody climbers, or rarely small trees",
-    k("plant_growth_form", "shrubs woody climbers"),
+    k("plant_growth_form", "shrubs woody climbers", q = "usually"),
     k("plant_growth_form", "trees", q = "rarely")
   ),
   C(

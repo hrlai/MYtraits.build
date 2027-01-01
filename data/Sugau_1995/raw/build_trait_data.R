@@ -208,7 +208,12 @@ pittosporum <- taxon(
   ),
   C(
     "Flowers few to many, in fascicles, thyrses or corymbs, seldom solitary",
-    k("inflorescence_type", "thyrses corymbs", "panicle corymb"),
+    k(
+      "inflorescence_type",
+      "thyrses corymbs",
+      "panicle corymb",
+      q = "usually"
+    ),
     k("inflorescence_type", "solitary", "solitary", q = "seldom"),
     "inflorescence | arrangement | fascicles"
   ),
@@ -375,7 +380,11 @@ ferrugineum <- taxon(
     k("fruit_shape"),
     v("fruit_length", "0.5--1 cm")
   ),
-  valves("2-valved, generally notched and mucronate apically", tip),
+  C(
+    "2-valved, generally notched and mucronate apically",
+    "fruit | count | valves",
+    tip
+  ),
   C(
     "narrowed towards the often hairy base, rugose",
     rugose,
