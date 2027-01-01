@@ -473,3 +473,8 @@ questions:
     For botanists: the cotyledons of Agathis are "leaf-like" (p. 28). This is
     scored as cotyledon_function foliaceous (photosynthetic). Are the cotyledons
     green and above the ground in the species of Borneo?
+  question4: |
+    For botanists: the seeds of Agathis borneensis are "c. 12 x 9 mm" here (p.
+    29) and "c. 5.5 x 3.5 mm" in the Flora of Peninsular Malaysia (Lim_2010, p.
+    64). Both are kept in their own dataset. Which size is right, or do the two
+    measure different parts of the winged seed?
