@@ -378,6 +378,8 @@ Artocarpus teysmannii,Artocarpus teysmannii,species,accepted,WCVP,,Artocarpus,Mo
 Artocarpus tomentosulus,Artocarpus tomentosulus,species,accepted,WCVP,,Artocarpus,Moraceae,Artocarpus tomentosulus,,,,Artocarpus tomentosulus F.M.Jarrett,2654100,2653915,WCVP_family_Moraceae,urn:lsid:ipni.org:names:582650-1,2654100,accepted
 Arytera,Arytera,genus,accepted,WCVP,,Arytera,Sapindaceae,,,,,Arytera Blume,2654165,2654165,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:36288-1,2654165,accepted
 Arytera litoralis,Arytera litoralis,species,accepted,WCVP,,Arytera,Sapindaceae,Arytera litoralis,,,,Arytera litoralis Blume,2654191,2654165,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:782086-1,2654191,accepted
+Ascarina,Ascarina,genus,accepted,WCVP,,Ascarina,Chloranthaceae,,,,,Ascarina J.R.Forst. & G.Forst.,2654497,2654497,WCVP_family_Chloranthaceae,urn:lsid:ipni.org:names:7049-1,2654497,accepted
+Ascarina philippinensis,Ascarina philippinensis,species,accepted,WCVP,,Ascarina,Chloranthaceae,Ascarina philippinensis,,,,Ascarina philippinensis C.B.Rob.,2654508,2654497,WCVP_family_Chloranthaceae,urn:lsid:ipni.org:names:167770-1,2654508,accepted
 Aspleniaceae,Aspleniaceae,family,accepted,WCVP,,,Aspleniaceae,,,,,Aspleniaceae,WCVP_family_Aspleniaceae,,WCVP_family_Aspleniaceae,,WCVP_family_Aspleniaceae,accepted
 Asplenium,Asplenium,genus,accepted,WCVP,,Asplenium,Aspleniaceae,,,,,Asplenium L.,3189810,3189810,WCVP_family_Aspleniaceae,urn:lsid:ipni.org:names:328226-2,3189810,accepted
 Asplenium affine,Asplenium affine,species,accepted,WCVP,,Asplenium,Aspleniaceae,Asplenium affine,,,,Asplenium affine Sw.,3145670,3189810,WCVP_family_Aspleniaceae,urn:lsid:ipni.org:names:17038750-1,3145670,accepted
@@ -762,6 +764,8 @@ Chisocheton setosus,Chisocheton setosus,species,accepted,WCVP,,Chisocheton,Melia
 Chisocheton sp. [Chisocheton seramic; Both_2019_2],Chisocheton sp. [Chisocheton seramic; Both_2019_2],genus,accepted,WCVP,,Chisocheton,Meliaceae,,,,,,,2718880,WCVP_family_Meliaceae,,2718880,accepted
 Chisocheton tomentosus,Chisocheton tomentosus,species,accepted,WCVP,,Chisocheton,Meliaceae,Chisocheton tomentosus,,,,Chisocheton tomentosus (Roxb.) Mabb.,2719022,2718880,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:577954-1,2719022,accepted
 Chisocheton velutinus,Chisocheton velutinus,species,accepted,WCVP,,Chisocheton,Meliaceae,Chisocheton velutinus,,,,Chisocheton velutinus Mabb.,2719026,2718880,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:60435659-2,2719026,accepted
+Chloranthaceae,Chloranthaceae,family,accepted,WCVP,,,Chloranthaceae,,,,,Chloranthaceae,WCVP_family_Chloranthaceae,,WCVP_family_Chloranthaceae,,WCVP_family_Chloranthaceae,accepted
+Chloranthus,Chloranthus,genus,accepted,WCVP,,Chloranthus,Chloranthaceae,,,,,Chloranthus Sw.,2719120,2719120,WCVP_family_Chloranthaceae,urn:lsid:ipni.org:names:7052-1,2719120,accepted
 Chonemorpha,Chonemorpha,genus,accepted,WCVP,,Chonemorpha,Apocynaceae,,,,,Chonemorpha G.Don,39722,39722,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:331489-2,39722,accepted
 Chonemorpha fragrans,Chonemorpha fragrans,species,accepted,WCVP,,Chonemorpha,Apocynaceae,Chonemorpha fragrans,,,,Chonemorpha fragrans (Moon) Alston,39736,39722,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:78008-1,39736,accepted
 Chonemorpha verrucosa,Chonemorpha verrucosa,species,accepted,WCVP,,Chonemorpha,Apocynaceae,Chonemorpha verrucosa,,,,Chonemorpha verrucosa (Blume) D.J.Middleton,39757,39722,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:975383-1,39757,accepted
@@ -1889,6 +1893,7 @@ Harpullia,Harpullia,genus,accepted,WCVP,,Harpullia,Sapindaceae,,,,,Harpullia Rox
 Harpullia arborea,Harpullia arborea,species,accepted,WCVP,,Harpullia,Sapindaceae,Harpullia arborea,,,,Harpullia arborea (Blanco) Radlk.,2839774,2839769,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:783304-1,2839774,accepted
 Harpullia cupanioides,Harpullia cupanioides,species,accepted,WCVP,,Harpullia,Sapindaceae,Harpullia cupanioides,,,,Harpullia cupanioides Roxb.,2839784,2839769,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:783313-1,2839784,accepted
 Harrisonia perforata,Harrisonia perforata,species,accepted,WCVP,,Harrisonia,Rutaceae,Harrisonia perforata,,,,Harrisonia perforata (Blanco) Merr.,2839900,2839888,WCVP_family_Rutaceae,urn:lsid:ipni.org:names:813738-1,2839900,accepted
+Hedyosmum,Hedyosmum,genus,accepted,WCVP,,Hedyosmum,Chloranthaceae,,,,,Hedyosmum Sw.,2840856,2840856,WCVP_family_Chloranthaceae,urn:lsid:ipni.org:names:7058-1,2840856,accepted
 Helicia,Helicia,genus,accepted,WCVP,,Helicia,Proteaceae,,,,,Helicia Lour.,2842926,2842926,WCVP_family_Proteaceae,urn:lsid:ipni.org:names:32922-1,2842926,accepted
 Helicia attenuata,Helicia attenuata,species,accepted,WCVP,,Helicia,Proteaceae,Helicia attenuata,,,,Helicia attenuata (Jack) Blume,2842937,2842926,WCVP_family_Proteaceae,urn:lsid:ipni.org:names:704373-1,2842937,accepted
 Helicia obovata,Helicia attenuata,species,accepted,WCVP,,Helicia,Proteaceae,Helicia attenuata,,,,Helicia attenuata (Jack) Blume,2842937,2842926,WCVP_family_Proteaceae,urn:lsid:ipni.org:names:704373-1,2843034,synonym
@@ -2140,7 +2145,11 @@ Isonandra,Isonandra,genus,accepted,WCVP,,Isonandra,Sapotaceae,,,,,Isonandra Wigh
 Isonandra borneensis,Isonandra borneensis,species,accepted,WCVP,,Isonandra,Sapotaceae,Isonandra borneensis,,,,Isonandra borneensis H.J.Lam,103081,103072,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:787018-1,103081,accepted
 Isonandra lanceolata,Isonandra lanceolata,species,accepted,WCVP,,Isonandra,Sapotaceae,Isonandra lanceolata,,,,Isonandra lanceolata Wight,103105,103072,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:787042-1,103105,accepted
 Isonandra lanceolata var. gracilis,Isonandra lanceolata,species,accepted,WCVP,,Isonandra,Sapotaceae,Isonandra lanceolata,,,,Isonandra lanceolata Wight,103105,103072,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:787042-1,103113,synonym
+Ixonanthaceae,Ixonanthaceae,family,accepted,WCVP,,,Ixonanthaceae,,,,,Ixonanthaceae,WCVP_family_Ixonanthaceae,,WCVP_family_Ixonanthaceae,,WCVP_family_Ixonanthaceae,accepted
+Ixonanthes,Ixonanthes,genus,accepted,WCVP,,Ixonanthes,Ixonanthaceae,,,,,Ixonanthes Jack,2867879,2867879,WCVP_family_Ixonanthaceae,urn:lsid:ipni.org:names:24939-1,2867879,accepted
 Ixonanthes icosandra,Ixonanthes icosandra,species,accepted,WCVP,,Ixonanthes,Ixonanthaceae,Ixonanthes icosandra,,,,Ixonanthes icosandra Jack,2867889,2867879,WCVP_family_Ixonanthaceae,urn:lsid:ipni.org:names:544276-1,2867889,accepted
+Ixonanthes petiolaris,Ixonanthes petiolaris,species,accepted,WCVP,,Ixonanthes,Ixonanthaceae,Ixonanthes petiolaris,,,,Ixonanthes petiolaris Blume,2867897,2867879,WCVP_family_Ixonanthaceae,urn:lsid:ipni.org:names:544284-1,2867897,accepted
+Ixonanthes reticulata,Ixonanthes reticulata,species,accepted,WCVP,,Ixonanthes,Ixonanthaceae,Ixonanthes reticulata,,,,Ixonanthes reticulata Jack,2867899,2867879,WCVP_family_Ixonanthaceae,urn:lsid:ipni.org:names:544286-1,2867899,accepted
 Ixora concinna,Ixora concinna,species,accepted,WCVP,,Ixora,Rubiaceae,Ixora concinna,,,,Ixora concinna R.Br. ex Hook.f.,103372,103177,WCVP_family_Rubiaceae,urn:lsid:ipni.org:names:60469129-2,103372,accepted
 Ixora congesta,Ixora congesta,species,accepted,WCVP,,Ixora,Rubiaceae,Ixora congesta,,,,Ixora congesta Roxb.,103379,103177,WCVP_family_Rubiaceae,urn:lsid:ipni.org:names:753858-1,103379,accepted
 Ixora grandifolia,Ixora grandifolia,species,accepted,WCVP,,Ixora,Rubiaceae,Ixora grandifolia,,,,Ixora grandifolia Zoll. & Moritzi,103533,103177,WCVP_family_Rubiaceae,urn:lsid:ipni.org:names:754011-1,103533,accepted
@@ -2819,6 +2828,10 @@ Mosla,Mosla,genus,accepted,WCVP,,Mosla,Lamiaceae,,,,,Mosla (Benth.) Buch.-Ham. e
 Mosla dianthera,Mosla dianthera,species,accepted,WCVP,,Mosla,Lamiaceae,Mosla dianthera,,,,Mosla dianthera (Buch.-Ham. ex Roxb.) Maxim.,130180,130172,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:452193-1,130180,accepted
 Murraya,Murraya,genus,accepted,WCVP,,Murraya,Rutaceae,,,,,Murraya J.Koenig,2510444,2510444,WCVP_family_Rutaceae,urn:lsid:ipni.org:names:331787-2,2510444,accepted
 Murraya paniculata,Murraya paniculata,species,accepted,WCVP,,Murraya,Rutaceae,Murraya paniculata,,,,Murraya paniculata (L.) Jack,2510469,2510444,WCVP_family_Rutaceae,urn:lsid:ipni.org:names:774441-1,2510469,accepted
+Myrica,Myrica,genus,accepted,WCVP,,Myrica,Myricaceae,,,,,Myrica L.,2501755,2501755,WCVP_family_Myricaceae,urn:lsid:ipni.org:names:30023028-2,2501755,accepted
+Myrica esculenta,Myrica esculenta,species,accepted,WCVP,,Myrica,Myricaceae,Myrica esculenta,,,,Myrica esculenta Buch.-Ham. ex D.Don,2500704,2501755,WCVP_family_Myricaceae,urn:lsid:ipni.org:names:585517-1,2500704,accepted
+Myrica javanica,Myrica javanica,species,accepted,WCVP,,Myrica,Myricaceae,Myrica javanica,,,,Myrica javanica Blume,2500874,2501755,WCVP_family_Myricaceae,urn:lsid:ipni.org:names:585543-1,2500874,accepted
+Myricaceae,Myricaceae,family,accepted,WCVP,,,Myricaceae,,,,,Myricaceae,WCVP_family_Myricaceae,,WCVP_family_Myricaceae,,WCVP_family_Myricaceae,accepted
 Myristica,Myristica,genus,accepted,WCVP,,Myristica,Myristicaceae,,,,,Myristica Gronov.,2500594,2500594,WCVP_family_Myristicaceae,urn:lsid:ipni.org:names:331788-2,2500594,accepted
 Myristica beccarii,Myristica beccarii,species,accepted,WCVP,,Myristica,Myristicaceae,Myristica beccarii,,,,Myristica beccarii Warb.,2500546,2500594,WCVP_family_Myristicaceae,urn:lsid:ipni.org:names:585981-1,2500546,accepted
 Myristica borneensis,Myristica borneensis,species,accepted,WCVP,,Myristica,Myristicaceae,Myristica borneensis,,,,Myristica borneensis Warb.,2500547,2500594,WCVP_family_Myristicaceae,urn:lsid:ipni.org:names:585987-1,2500547,accepted
@@ -3537,6 +3550,7 @@ Saraca declinata,Saraca declinata,species,accepted,WCVP,,Saraca,Fabaceae,Saraca 
 Saraca hullettii,Saraca hullettii,species,accepted,WCVP,,Saraca,Fabaceae,Saraca hullettii,,,,Saraca hullettii Prain,2592085,2592102,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:517897-1,2592085,accepted
 Sarawakodendron,Sarawakodendron,genus,accepted,WCVP,,Sarawakodendron,Celastraceae,,,,,Sarawakodendron Ding Hou,2481188,2481188,WCVP_family_Celastraceae,urn:lsid:ipni.org:names:6675-1,2481188,accepted
 Sarawakodendron filamentosum,Sarawakodendron filamentosum,species,accepted,WCVP,,Sarawakodendron,Celastraceae,Sarawakodendron filamentosum,,,,Sarawakodendron filamentosum Ding Hou,2481181,2481188,WCVP_family_Celastraceae,urn:lsid:ipni.org:names:162746-1,2481181,accepted
+Sarcandra,Sarcandra,genus,accepted,WCVP,,Sarcandra,Chloranthaceae,,,,,Sarcandra Gardner,2484615,2484615,WCVP_family_Chloranthaceae,urn:lsid:ipni.org:names:7062-1,2484615,accepted
 Sarcosperma,Sarcosperma,genus,accepted,WCVP,,Sarcosperma,Sapotaceae,,,,,Sarcosperma Hook.f.,185351,185351,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:36873-1,185351,accepted
 Sarcosperma paniculatum,Sarcosperma paniculatum,species,accepted,WCVP,,Sarcosperma,Sapotaceae,Sarcosperma paniculatum,,,,Sarcosperma paniculatum (King) Stapf & King,185365,185351,WCVP_family_Sapotaceae,urn:lsid:ipni.org:names:789446-1,185365,accepted
 Sarcotheca,Sarcotheca,genus,accepted,WCVP,,Sarcotheca,Oxalidaceae,,,,,Sarcotheca Blume,3004808,3004808,WCVP_family_Oxalidaceae,urn:lsid:ipni.org:names:24968-1,3004808,accepted
@@ -4067,6 +4081,8 @@ Taraxacum,Taraxacum,genus,accepted,WCVP,,Taraxacum,Asteraceae,,,,,Taraxacum F.H.
 Tarenna sp. [Tarenna sp8; Wright_2024],Tarenna sp. [Tarenna sp8; Wright_2024],genus,accepted,WCVP,,Tarenna,Rubiaceae,,,,,,,201680,WCVP_family_Rubiaceae,,201680,accepted
 Tarenna sp. [Tarenna sp8; Wright_2024_2],Tarenna sp. [Tarenna sp8; Wright_2024_2],genus,accepted,WCVP,,Tarenna,Rubiaceae,,,,,,,201680,WCVP_family_Rubiaceae,,201680,accepted
 Vernonia elliptica,Tarlmounia elliptica,species,accepted,WCVP,,Tarlmounia,Asteraceae,Tarlmounia elliptica,,,,"Tarlmounia elliptica (DC.) H.Rob., S.C.Keeley, Skvarla & R.Chan",3055614,3135047,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:77094700-1,3055613,synonym
+Tasmannia,Tasmannia,genus,accepted,WCVP,,Tasmannia,Winteraceae,,,,,Tasmannia R.Br. ex DC.,2518990,2518990,WCVP_family_Winteraceae,urn:lsid:ipni.org:names:100419-3,2518990,accepted
+Drimys piperita,Tasmannia piperita,species,accepted,WCVP,,Tasmannia,Winteraceae,Tasmannia piperita,,,,Tasmannia piperita (Hook.f.) Miers,2519000,2518990,WCVP_family_Winteraceae,urn:lsid:ipni.org:names:555245-1,2777968,synonym
 Streblus ilicifolius,Taxotrophis ilicifolia,species,accepted,WCVP,,Taxotrophis,Moraceae,Taxotrophis ilicifolia,,,,Taxotrophis ilicifolia (Kurz) S.Vidal,2516924,2516919,WCVP_family_Moraceae,urn:lsid:ipni.org:names:856697-1,2602869,synonym
 Streblus macrophyllus,Taxotrophis macrophylla,species,accepted,WCVP,,Taxotrophis,Moraceae,Taxotrophis macrophylla,,,,Taxotrophis macrophylla (Blume) Boerl.,2516910,2516919,WCVP_family_Moraceae,urn:lsid:ipni.org:names:856699-1,2602863,synonym
 Tectona,Tectona,genus,accepted,WCVP,,Tectona,Lamiaceae,,,,,Tectona L.f.,202017,202017,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:332001-2,202017,accepted
@@ -4330,6 +4346,7 @@ Willughbeia flavescens,Willughbeia flavescens,species,accepted,WCVP,,Willughbeia
 Willughbeia grandiflora,Willughbeia grandiflora,species,accepted,WCVP,,Willughbeia,Apocynaceae,Willughbeia grandiflora,,,,Willughbeia grandiflora Dyer ex Hook.f.,214751,214717,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:82794-1,214751,accepted
 Willughbeia oblonga,Willughbeia oblonga,species,accepted,WCVP,,Willughbeia,Apocynaceae,Willughbeia oblonga,,,,Willughbeia oblonga Dyer ex Hook.f.,214764,214717,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:82803-1,214764,accepted
 Willughbeia tenuiflora,Willughbeia tenuiflora,species,accepted,WCVP,,Willughbeia,Apocynaceae,Willughbeia tenuiflora,,,,Willughbeia tenuiflora Dyer ex Hook.f.,214776,214717,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:82814-1,214776,accepted
+Winteraceae,Winteraceae,family,accepted,WCVP,,,Winteraceae,,,,,Winteraceae,WCVP_family_Winteraceae,,WCVP_family_Winteraceae,,WCVP_family_Winteraceae,accepted
 Wollastonia,Wollastonia,genus,accepted,WCVP,,Wollastonia,Asteraceae,,,,,Wollastonia DC. ex Decne.,3133773,3133773,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:11543-1,3133773,accepted
 Wollastonia biflora,Wollastonia biflora,species,accepted,WCVP,,Wollastonia,Asteraceae,Wollastonia biflora,,,,Wollastonia biflora (L.) DC.,3121738,3133773,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:260687-1,3121738,accepted
 Wrightia,Wrightia,genus,accepted,WCVP,,Wrightia,Apocynaceae,,,,,Wrightia R.Br.,214883,214883,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:60443770-2,214883,accepted
