@@ -1,0 +1,4 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Aceraceae,family,accepted,17,
+Acer,genus,accepted,8,
+Acer laurinum,species,accepted,64,
