@@ -37,11 +37,11 @@ for a pattern no row shows, and then drop one that it replaces.
 | `data/Beentje_2023` | Pandanaceae, FPM vol. 10 | born-digital PDF, scripted clause parser, 50 species | first monocot; syncarp is not the fruit; palmoid growth forms; cultivated and not-native taxa scored with notes; hand rows for clauses whose subject is two chunks back |
 | `data/Jaman_2020` | Cyatheaceae, FPM ferns vol. 3 | born-digital PDF, 21 species, hand-scored pieces | tree ferns; fern rules confirmed; pinnae, pinnules and lobes as leaflets by `entity_measured`; multi-level family value copied by hand |
 | `data/Kochummen_2000` | Moraceae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Soepadmo_2000, 171 species and 5 single-infra taxa | figs and syncarps are not fruits (colour only); 72 Ficus species described only in the key, fed to the parser; stranglers as hemiepiphytes; genus Ecology pollinator copied down |
-| `data/Hou_2000` | Leguminosae-Caesalpinioideae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Ashton_2004, 42 species and 6 infraspecific taxa | compound leaves (leaf vs leaflet sentence, leaflet pairs, bipinnate pinnae); pods; subfamily as the family rank; key-only genera; varieties in a key inherit |
-| `data/Ashton_2004` | Dipterocarpaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Soepadmo_2000, 267 species and 40 subspecies | largest family so far, one run; nut is the fruit, calyx wings unmapped; subspecies in key annotations inherit; descriptions split by figure pages; family Ecology by hand |
+| `data/Hou_2000` | Leguminosae-Caesalpinioideae, TFSS vol. 3 | 2007 electronic text, scripted clause parser after Ashton_2004, 42 species and 6 infraspecific taxa | compound leaves (leaf vs leaflet sentence, leaflet pairs, bipinnate pinnae); pods; subfamily as the family rank; key-only genera |
+| `data/Ashton_2004` | Dipterocarpaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Soepadmo_2000, 267 species and 40 subspecies | largest family so far, one run; nut is the fruit, calyx wings unmapped; subspecies described only in a key not scored; descriptions split by figure pages; family Ecology by hand |
 | `data/Nooteboom_2010` | Symplocaceae, FPM vol. 1 | scanned PDF, OCR draft cleaned by script and every page image-checked, scripted clause parser after Prance_2012, 22 species and 18 infraspecific taxa | single-variety species carry the description at variety rank; varieties with no description inherit; calyx lobes as sepals; comma lists of alternatives not scored; a Singapore-only species flagged |
 | `data/DeKok_2023` | Ebenaceae, FPM vol. 10 | born-digital PDF, scripted clause parser after Ng_2002, 63 species and 9 varieties | FPM counterpart of Ng_2002; "Leaves:" and "Male flowers:" pieces; chunk parts (tube, lobes, apex, base); corolla tube and lobes measured apart; collection months from Ecology; one local variety described under the species |
-| `data/Phoon_2012` | Olacaceae, FPM vol. 3 | born-digital PDF, `flora_hand()`, 10 species and 3 varieties | FPM counterpart of Tipot_1995; varieties in a key and with descriptions; monotypic genera with no description; flowers described from a Laos specimen not scored; cited dispersers get `source_id` |
+| `data/Phoon_2012` | Olacaceae, FPM vol. 3 | born-digital PDF, `flora_hand()`, 10 species and 3 varieties | FPM counterpart of Tipot_1995; varieties in a key and with descriptions; monotypic genera with no description; flowers described from a Laos specimen scored with no region; cited dispersers get `source_id` |
 | `data/Tawan_2004` | Thymelaeaceae, TFSS vol. 5 | 2008 electronic text (";" as U+037E), scripted clause parser after Kochummen_1995_2, 36 species | one perianth whorl (calyx lobes as sepals and merism, its tube as flower shape); petaloid appendages and parastyles have no trait; immature fruits and incompletely known species ("sp. 1") not scored; sizes that contradict the description kept unmapped; 3 species described in full only in a key, fed to the parser |
 | `data/Bramley_2011` | Lamiaceae s.l., TFSS vol. 7 | born-digital PDF (en dash printed as U+0001 in places), scripted clause parser after Middleton_2004, 51 species and 2 key-only species | simple and compound (also unifoliolate) leaves in one family; two-lipped corollas measured lobe by lobe (`entity_measured`); one-seeded pyrenes counted as seeds; locules are half carpels |
 
@@ -328,11 +328,10 @@ invent an unprinted character.
   at its rank and list the taxon in `taxon_flags.csv` (as in Kochummen_2000).
   A taxon with its own treatment after the key is scored as above. A
   climbing variety annotated in a key to *species* still gets its habit
-  (standing rule).
-  **DEFER** (user, 2026-12-22): merged datasets that still score or inherit for
-  these taxa (Adema_1996, Ashton_2004, Ashton_2011, Chai_2002, DeWilde_2000,
-  Hou_2000, Jones_1995, Mabberley_2007, Ng_2002, Wilkie_2011) stay as they are;
-  #262 tracks their rebuild. Do not copy their parsers' handling of keys.
+  (standing rule). In TFSS, call `flora_unscore_key_taxa()` just before
+  `flora_merge_duplicate_keys()`: it empties the infraspecific taxa of each
+  species that has its own description (Ashton_2004). Do not use it for FPM,
+  where a variety can have its own treatment after the key.
 - A **forma** ("forma sarawakensis W.J. de Wilde") is a formal infraspecific
   rank (`taxon_rank = forma`, name as printed "Knema percoriacea forma
   sarawakensis"; alignment writes "f."). Treat it like a variety. It is not an
@@ -664,21 +663,37 @@ had 60 species-level headings, and contained infraspecific headings.
 ### 4. Parse descriptions (B, with G helpers)
 
 Tiny family (about 1 to 3 taxa) or one taxon paper: create rows directly with
-`flora_hand()` (Yao_2010 pattern), using the verified text source chosen in step
-2. A one-species family does not require hand transcription when its PDF text
-layer is reliable. Larger family: write `raw/build_trait_data.R` using
+`flora_hand()` (Yao_2010 pattern), using the verified text source chosen
+in step 2. A one-species family does not require hand transcription when its PDF
+text layer is reliable. Larger family: write `raw/build_trait_data.R` using
 `flora_parse.R` and the dictionary CSV. The parser itself (organ detection,
 clause rules) is bespoke because families differ; keep it short by reusing the
 helpers. In particular, do not write a local copy of `flora_chunk_pages()` (page
 of each clause), `flora_usually()` (a plain state beside a rarer one),
-`flora_character_of()` (what an unscored clause is about) or
-`flora_leaf_hairs()` (hairy or glabrous from the two leaf surfaces;
-`flora_finalise()` adds hairs on the midrib or veins). Do not assign with `<<-`
+`flora_character_of()` (what an unscored clause is about),
+`flora_split_position()` ("axillary, rarely terminal cymes": a commonness word
+for each position) or `flora_leaf_hairs()` (hairy or glabrous from the two leaf
+surfaces; `flora_finalise()` adds hairs on the midrib or veins). The shared
+steps also read "(rarely white)" as an alternative (only in text without
+numbers, so not "(rarely 5-lobed)"), "as small as 1.5 mm" and
+"10+ florets" as minimums, and skip teeth and rows when counting, so write no
+local step for these. Do not assign with `<<-`
 (Jarl flags it): collect a scorer's rows with `flora_collector()`, walk chunks
 whose organ carries over in a `for` loop (take the organ of a `;` piece from
 its first chunk: matched on the whole piece, "petiole 8--30 mm long, glands
 small" goes to the glands, Middleton_2011_2), and keep other shared state in an
 environment made with `new.env()`.
+
+Four things have no shared code, because the right answer depends on the
+sentence (#363). Read them after the first run and add hand rows:
+
+- a second size in a clause that is about something else ("stalks 2--12 mm,
+  extending in fruit to 37 mm", *Ageratum conyzoides*, Beentje_2021 p. 21);
+- "(elsewhere 4.5--34 x 5--24 cm)" in a species description, scored with no
+  region and a note (*Premna tomentosa*, Bramley_2022 p. 159);
+- fresh and dried sizes of one fruit (*Vitex gamosepala*, Bramley_2022 p. 197);
+- "tube", "lobes" and "lips", which belong to the calyx or the corolla,
+  whichever was named last (*Teijsmanniodendron*, Bramley_2022 pp. 183--192).
 
 **Survey the phrasing before writing rules.** Split the segmented text into
 sentences tagged with taxon and section, grep keyword families into a scratch
@@ -721,30 +736,30 @@ skill").
   short-creeping or long-creeping": `erect` is a `stem_growth_habit`, the others
   a `rhizome_form`), which copied an erect rhizome to creeping species before
   the fix in Lindsay_2020 (*Adiantum*, p. 115): drop those rows from the
-  higher-rank rows. Check the leaf arrangement of every family for this: "leaves
-  opposite or in whorls or spirally arranged" (Middleton_2011_2, p. 14) gives
-  `spiral` alone in `leaf_arrangement`, because the other two words are
-  `leaf_phyllotaxis`. Two words for one level ("climbers or scramblers",
-  *Anodendron*, Middleton_2011 p. 120) are one value, but the function rejects
-  them: drop the second word from the text while copying (see `Middleton_2011`).
-  A commonness word earlier in the piece also qualifies the unqualified chunks
-  after it ("Bark generally greyish, smooth": smooth is not universal); set the
-  row's `piece_qualified` column to TRUE and `flora_copy_down()` bars it. A
-  qualified row that adds no level is not an alternative: Syzygium "leaves
-  opposite, rarely subopposite or partially in 3s" scores `opposite` twice, so
-  its `usually` row is copied (user, 2026-12-08, #273; the unscored "in 3s" does
-  not stop it). Chunks before the word stay unqualified: "Leaves simple, entire,
-  alternate, usually distichous" copies simple, entire and alternate
-  (provisional, DeWilde_2018 question 11). Most specific rank wins (group,
-  genus, family), counting every row that states the trait: when that rank's row
-  is rejected, nothing is copied (genus Castanopsis "spirally arranged or
-  distichous" stops the family "spirally arranged", Soepadmo_2000).
-  `entity_measured` is part of the trait: male and female (or other entity)
-  values are tested and copied separately, so give higher-rank rows the same
-  `entity_measured` labels as the species rows. `attr(, "rejected")` lists
-  agreement-test failures (`reason = "agreement"`) and statements naming an
-  alternative (`"alternative"`); inspect it and preserve other ineligible
-  clauses separately in the bespoke parser.
+  higher-rank rows. The function checks this for the leaf arrangement only:
+  "leaves opposite or in whorls or spirally arranged" (Middleton_2011_2, p. 14)
+  gives `spiral` alone in `leaf_arrangement`, because the other two words are
+  `leaf_phyllotaxis`, and is not copied. Two words for one level ("climbers or
+  scramblers", *Anodendron*, Middleton_2011 p. 120) are one value, but the
+  function rejects them: drop the second word from the text while copying (see
+  `Middleton_2011`). A commonness word earlier in the piece also qualifies the
+  unqualified chunks after it ("Bark generally greyish, smooth": smooth is not
+  universal); set the row's `piece_qualified` column to TRUE and
+  `flora_copy_down()` bars it. A qualified row that adds no level is not an
+  alternative: Syzygium "leaves opposite, rarely subopposite or partially in 3s"
+  scores `opposite` twice, so its `usually` row is copied (user, 2026-12-08,
+  #273; the unscored "in 3s" does not stop it). Chunks before the word stay
+  unqualified: "Leaves simple, entire, alternate, usually distichous" copies
+  simple, entire and alternate (provisional, DeWilde_2018 question 11). Most
+  specific rank wins (group, genus, family), counting every row that states the
+  trait: when that rank's row is rejected, nothing is copied (genus Castanopsis
+  "spirally arranged or distichous" stops the family "spirally arranged",
+  Soepadmo_2000). `entity_measured` is part of the trait: male and female (or
+  other entity) values are tested and copied separately, so give higher-rank
+  rows the same `entity_measured` labels as the species rows.
+  `attr(, "rejected")` lists agreement-test failures (`reason = "agreement"`)
+  and statements naming an alternative (`"alternative"`); inspect it and
+  preserve other ineligible clauses separately in the bespoke parser.
 - Do not copy a value for an organ to a species whose description says the
   organ is unknown or not seen in the region ("Male inflorescence unknown"):
   filter the copied rows by `entity_measured` (Beentje_2023 question 12).
@@ -1125,9 +1140,11 @@ Completion requires the source reconciliation in step 11, not just
   be deleted.
 - One full `flora_rebuild()` at a time on a computer, with no skill tests or
   database build beside it: it uses half the cores for half an hour or more
-  (#311). So local families that run in parallel do not rebuild. They keep new
-  dictionary terms in their own script and list them under "Skill issues not
-  fixed"; the follow-up PR adds them.
+  (#311). Do not run `pre-commit` or commit while `build.R` runs: it sets
+  unstaged files aside, and on Windows it failed on the open files and dropped
+  new rows of `config/taxon_list.csv` (wave 7). So local families that run in
+  parallel do not rebuild. They keep new dictionary terms in their own script
+  and list them under "Skill issues not fixed"; the follow-up PR adds them.
 - Before a round starts, ask the user to archive the last round's finished
   sessions: each holds about 270 MB of memory.
 - Merge in the parent issue's order. When one merges, each open family PR of
@@ -1171,6 +1188,13 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
 - Commit each logical change separately from data commits, with the prefix
   `skill:`. The commit body states the problem, the evidence (taxon and page)
   and the change. Dictionary additions get their own commit.
+- Before the full rebuild, review your own diff of `scripts/` and `assets/`
+  (Claude Code: `/ponytail-review`, where installed). Try each new step on
+  clauses it must not touch ("cymes 3-flowered, bracts 3-lobed"), check that
+  each new function and dictionary row has a use in the data, and delete the
+  local copies that it replaces. In wave 7 this found one bug and six smaller
+  points, but only after 66 of 77 datasets were rebuilt, so the rebuild had to
+  start again (#363).
 - After changing `scripts/` or `assets/`, run `scripts/test-flora-*.R`, then
   rerun `raw/build_trait_data.R` and `flora_make_data(id)` for every other
   `data/<id>/` built with these scripts (`flora_rebuild()`, "Rerunning processed
@@ -1185,6 +1209,12 @@ all FPM and TFSS treatments. An agent processing a family may edit `SKILL.md`,
   change, first rebuild only the datasets whose kept text has the term, mapped
   or not: `git grep -liE "<term>" -- 'data/*/raw/trait_data.csv'`. Correct the
   term until their diffs are right, then run one full rebuild before the PR.
+- A new word also needs a `substitutions:` entry in the `metadata.yml` of each
+  dataset that has it ("straw-coloured" -> `yellow`, *Leptonychia caudata*,
+  Wilkie_2011). Without it the build drops the value as "Unsupported trait
+  value" and every test still passes: compare `excluded_data` before and after.
+  A taxon that loses all its rows also needs its `taxonomic_updates:` entry
+  removed.
 - Do not rebuild unchanged `main` first: the committed files are the baseline.
   If the full rebuild changes a dataset you cannot explain, rebuild that dataset
   alone with the scripts and dictionary of `origin/main`. The same diff there
