@@ -1045,13 +1045,18 @@ score_chunk <- function(cl, block, rank) {
           paste0("(", rng, unit_re, ") (?:in )?(?:diameter|dbh)")
         )[, 2]
         if (!is.na(g)) {
+          at_bh <- str_detect(lx, "dbh|breast height")
           add(mut(
-            num_rows("plant_diameter_breast_height", g, cq_text = lx),
+            num_rows(
+              if (at_bh) "plant_diameter_breast_height" else "stem_diameter",
+              g,
+              cq_text = lx
+            ),
             trait_value_raw = x,
-            notes = if (str_detect(lx, "dbh")) {
+            notes = if (at_bh) {
               NA_character_
             } else {
-              "Trunk diameter scored as plant_diameter_breast_height."
+              "Trunk diameter; no height of measurement stated."
             }
           ))
         }

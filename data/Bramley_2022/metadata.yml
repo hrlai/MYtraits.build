@@ -1052,8 +1052,9 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: |
-      Trunk diameter of trees, treelets and shrubs that can be small
-      trees. The height of measurement is mostly not stated.
+      Trunk diameter of trees printed with 'dbh' (diameter at breast
+      height). Diameters with no height of measurement are in
+      stem_diameter.
   - var_in: plant_growth_form
     unit_in: .na
     trait_name: plant_growth_form
@@ -1162,6 +1163,18 @@ traits:
     methods: |
       Buttressed or fluted trunks; buttresses printed as 'if present'
       are not scored.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk, bole or stem diameter of trees, treelets and shrubs that
+      can be small trees. The flora does not state the height of
+      measurement, so the value need not be from the base of the plant.
+      Diameters printed with 'dbh' are in plant_diameter_breast_height.
   - var_in: stem_growth_habit
     unit_in: .na
     trait_name: stem_growth_habit
@@ -2569,18 +2582,20 @@ questions:
     petioles of V. vestita as cm.
   question2: |
     Lobes of two-lipped flowers. The flora measures the lobes one by one
-    ('central lobe of lower lip', 'side lobes', 'upper lip'). As in
-    Bramley_2011 (question 2) all are scored as
+    ('central lobe of lower lip', 'side lobes', 'upper lip'). All are
+    scored as
     flower_corolla_lobe_length and flower_petal_width, with the lip or
     lobe named in entity_measured, so one species can have up to three
-    sizes. Is this right, or should one lobe stand for the flower?
+    sizes. For botanists: is this right, or should one lobe stand for
+    the flower? Bramley_2011 (question 2) asks the same.
   question3: |
     Seeds per fruit from nutlets and stones. The fruit of this family
     parts into four nutlets, or holds small stones (pyrenes), with one
     seed each. 'Four nutlets' is scored as 4 seeds per fruit, and a
     drupe 'with 4 pyrenes' too, with a note. Sizes, colours and surfaces
     of nutlets are scored as fruit traits, with entity_measured nutlet.
-    Is this right? Bramley_2011 (question 3) does the same.
+    For botanists: is this right? Bramley_2011 (question 3) asks the
+    same.
   question4: |
     Sizes with no dimension. For some organs the flora prints a size
     without 'long' or 'wide': 'petioles 2.5--6.5 cm' (Callicarpa
@@ -2597,7 +2612,8 @@ questions:
     treatment, issue #372). For naturalised species, whose rows have no
     region at all, a value beyond the local range is scored as an
     extreme (Gmelina asiatica, Salvia misella). Statements about a whole
-    genus elsewhere are not scored.
+    genus elsewhere are not scored. Is this right? Answered (maintainer,
+    2027-01-01): yes, such values stay as extremes.
   question6: |
     Which species are native. The 13 taxa that the flora calls
     naturalised, introduced or, for Leucas lavandulifolia, 'probably not
@@ -2617,18 +2633,21 @@ questions:
     For botanists: how much do the fleshy fruits of Callicarpa and Vitex
     shrink on drying? Should the dried sizes be kept?
   question8: |
-    Trunk diameters. 'Bole to 50 cm diameter' is scored as
-    plant_diameter_breast_height, although the height of measurement is
-    not stated, as in earlier datasets. This is also done for small
-    trees or shrubs with 'stem 3 cm diameter' (Clerodendrum johorense,
-    Gmelina elliptica, G. philippensis, Premna interrupta, P.
-    trichostoma), with a note. Is it right for these five? Stem
+    Trunk diameters. The flora prints 'bole to 30 cm diameter' (Vitex
+    millsii) and, for small trees or shrubs, 'stem to 3 cm diameter'
+    (Clerodendrum johorense) without the height of measurement. Are
+    these scored as plant_diameter_breast_height? Answered (maintainer,
+    2027-01-01): no, follow AusTraits. A diameter with no height of
+    measurement is stem_diameter, with a note;
+    plant_diameter_breast_height is used only where the flora prints
+    'dbh' (Callicarpa maingayi, C. pentandra, Tectona grandis). Stem
     thickness of herbs and pure climbers is not scored.
   question9: |
     Sphenodesme pentandra. Its two varieties, var. pentandra and var.
     wallichiana, have headings but no descriptions (p. 175); they differ
-    in the hairs and lobes of the calyx only. Both take the values of
-    the species. Is this right?
+    in the hairs and lobes of the calyx only. Do both take the values of
+    the species? Settled by an existing rule: varieties with no
+    description take the values of their species, as in Nooteboom_2010.
   question10: |
     Leucas zeylanica is called a 'short-lived herb' (p. 111). For
     botanists: does it live for one year (annual), or a few years
@@ -2640,6 +2659,7 @@ questions:
     calyx lobes (p. 5). They are scored dispersal_appendage = wings,
     dispersers = wind and dispersal_syndrome = anemochory, and copied to
     the species. Is wings right, although the fruit itself has none?
+    Answered (maintainer, 2027-01-01): yes, keep wings and wind.
   question12: |
     Pollinators. The family Ecology (p. 4) says that only Leonurus
     japonicus is pollinated by birds, from birds seen on it in Java, and
