@@ -1,0 +1,19 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Agathis borneensis,syntype,B,,Beccari,491,,,Sarawak,Malaysia,"Type, p.29",Syntype of the accepted name.
+Agathis borneensis,syntype,B,,Beccari,596,,,Sarawak,Malaysia,"Type, p.29",Syntype of the accepted name.
+Agathis borneensis,syntype,K,,Beccari,596,,,Sarawak,Malaysia,"Type, p.29",Syntype of the accepted name.
+Agathis borneensis,figure specimen,,,S,9633,,,,,"Figure caption, p.31","Fig. 1 (all); caption read from the page image; series code."
+Agathis endertii,holotype,BO,,bb.,21694,,Southern Borneo,,Indonesia,"Type, p.29",Type of the accepted name; series code.
+Agathis kinabaluensis,holotype,L,,de Laubenfels,P625,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis kinabaluensis,isotype,A,,de Laubenfels,P625,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis kinabaluensis,isotype,K,,de Laubenfels,P625,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis kinabaluensis,isotype,SAN,,de Laubenfels,P625,,Mt. Kinabalu,Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis lenticula,holotype,L,,de Laubenfels,P619,,"Mt. Kinabalu, Park HQ",Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis lenticula,isotype,A,,de Laubenfels,P619,,"Mt. Kinabalu, Park HQ",Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis lenticula,isotype,K,,de Laubenfels,P619,,"Mt. Kinabalu, Park HQ",Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis lenticula,isotype,SAN,,de Laubenfels,P619,,"Mt. Kinabalu, Park HQ",Sabah,Malaysia,"Type, p.30",Type of the accepted name.
+Agathis orbicula,holotype,L,,de Laubenfels,P614,,Lawas,Sarawak,Malaysia,"Type, p.32",Type of the accepted name.
+Agathis orbicula,isotype,A,,de Laubenfels,P614,,Lawas,Sarawak,Malaysia,"Type, p.32",Type of the accepted name.
+Agathis orbicula,isotype,K,,de Laubenfels,P614,,Lawas,Sarawak,Malaysia,"Type, p.32",Type of the accepted name.
+Agathis orbicula,isotype,SAN,,de Laubenfels,P614,,Lawas,Sarawak,Malaysia,"Type, p.32",Type of the accepted name.
+Agathis orbicula,isotype,SAR,,de Laubenfels,P614,,Lawas,Sarawak,Malaysia,"Type, p.32",Type of the accepted name.

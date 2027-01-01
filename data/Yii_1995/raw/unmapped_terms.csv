@@ -1,0 +1,36 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,7,Araucariaceae,"2 genera (Agathis and Araucaria) and 40 species, chiefly in countries bordering the South Pacific Ocean (Indo-China, Malesia, New Caledonia, Australia, New Zealand, Melanesia, and South America). I...",27
+bark,surface,6,Agathis,"Bark light-grey to greyish brown, usually smooth and lenticellate when young",27
+cone scales,shape,6,Araucariaceae,cone-scales wedge-shaped,27
+inner bark,colour,6,Agathis,"inner bark granular, reddish brown",27
+inner bark,texture,6,Agathis,"inner bark granular, reddish brown",27
+juvenile leaves,shape,6,Agathis,juvenile leaves distinctly larger than the adult leaves and often have more acuminate apices,28
+juvenile leaves,size,6,Agathis,juvenile leaves distinctly larger than the adult leaves and often have more acuminate apices,28
+pollen cones,shape,6,Araucariaceae,"Male cones solitary, lateral or rarely terminal, cylindrical, consisting of numerous spirally arranged microsporophylls, each bearing a few to numerous microsporangia at the abaxial or lower side o...",27
+cone scales,size,5,Agathis borneensis,"seed-scales 30--40 x 25--28 mm, roughly triangular in shape with well rounded apical margin",29
+exudate,colour,5,Araucariaceae,"Exudate resinous, colourless or slightly whitish",27
+microsporophylls,shape,5,Agathis borneensis,"microsporophylls 6--7 x 4.5--5 mm, with broad, rounded apex",29
+microsporophylls,size,5,Agathis borneensis,"microsporophylls 6--7 x 4.5--5 mm, with broad, rounded apex",29
+pollen cones,size,5,Agathis borneensis,"Male cones oblong, 4--7 cm long, 20--25 mm across, on short peduncles, 2--10 mm long",29
+seed wing,size,4,Agathis borneensis,"Seeds flattened ovoid, c. 12 x 9 mm, with one well-developed wing, c. 20 x 16 mm",29
+plant,description,3,Agathis borneensis,Emergent tree to 55 m tall and 100 cm diameter,29
+cotyledons,count,2,Araucariaceae,cotyledons either in 2 fused pairs or of 4 independent units,27
+leaf,venation,2,Araucariaceae,scale- or needle-like or broad leathery blades with many faint closed longitudinal veins,27
+bole,shape,1,Agathis,"Bole straight and cylindrical, often swollen at the base or with large superficial roots",27
+buds,description,1,Agathis,"Terminal buds globular, usually covered with several pairs of overlapping scales",27
+buds,shape,1,Agathis,"Terminal buds globular, usually covered with several pairs of overlapping scales",27
+cone scales,arrangement,1,Araucariaceae,"Female cones solitary, terminal on robust shoots or pedunculate with bracts at the base, ovoid or round, consisting of an axis with numerous spirally arranged seed-scales (megasporophylls), each be...",27
+cones,arrangement,1,Araucariaceae,Male and female cones on separate branches,27
+leaf,description,1,Agathis orbicula,"broadly rounded to slightly angled at the apex, tapering toward the base",32
+leaf,shape,1,Agathis lenticula,"when adult lenti-cular, 5--7 x 1.7--2.4 cm, leathery, glaucous on the undersurface, apex and base more or less acute",30
+leaf,texture,1,Araucariaceae,scale- or needle-like or broad leathery blades with many faint closed longitudinal veins,27
+microsporophylls,description,1,Araucariaceae,"Male cones solitary, lateral or rarely terminal, cylindrical, consisting of numerous spirally arranged microsporophylls, each bearing a few to numerous microsporangia at the abaxial or lower side o...",27
+petiole,shape,1,Agathis,"Petioles usually very short, hardly distinguishable from the blades, slightly channelled above",27
+petiole,size,1,Agathis,"Petioles usually very short, hardly distinguishable from the blades, slightly channelled above",27
+pollen cones,arrangement,1,Araucariaceae,"Male cones solitary, lateral or rarely terminal, cylindrical, consisting of numerous spirally arranged microsporophylls, each bearing a few to numerous microsporangia at the abaxial or lower side o...",27
+pollen cones,description,1,Agathis,"Male cones subtended by several pairs of bracts, sessile or shortly pedunculate",28
+seed,description,1,Agathis orbicula,Seeds similar to that of A. lenticula,32
+seed,presence,1,Araucariaceae,Seed winged or not,27
+seed,shape,1,Agathis kinabaluensis,"Seed c. 11 x 7 mm, distinctly acute at one end and with a broad wing c. 20 x 12 mm at the other",30
+seed cones,arrangement,1,Araucariaceae,"Female cones solitary, terminal on robust shoots or pedunculate with bracts at the base, ovoid or round, consisting of an axis with numerous spirally arranged seed-scales (megasporophylls), each be...",27
+twigs,colour,1,Agathis,"Twigs glabrous, greenish",27

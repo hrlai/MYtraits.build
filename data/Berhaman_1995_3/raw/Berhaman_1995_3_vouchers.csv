@@ -1,0 +1,9 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Clethra canescens,type,L,,Reinwardt,s.n.,1821,"Celebes, Minahasa, Mt. Klabat",,Indonesia,"Type, p.183",Type of the accepted name.
+Clethra canescens var. clementis,type,PNH,,Clemens,11148,,"British North Borneo, Mt. Kinabalu",Sabah,Malaysia,"Type, p.183",Type of the basionym Clethra clementis; printed as destroyed.
+Clethra longispicata,type,BO,,Rachmat,553,,"C Celebes, Mt. Nanakan",,Indonesia,"Type, p.184",Type of the accepted name.
+Clethra longispicata,type,L,,Rachmat,553,,"C Celebes, Mt. Nanakan",,Indonesia,"Type, p.184",Type of the accepted name.
+Clethra pachyphylla,type,PNH,,Clemens,10692,,"British North Borneo, Mt. Kinabalu, Paka Caves",Sabah,Malaysia,"Type, p.184",Type of the accepted name.
+Clethra pachyphylla,type,UC,,Clemens,10692,,"British North Borneo, Mt. Kinabalu, Paka Caves",Sabah,Malaysia,"Type, p.184",Type of the accepted name.
+Clethra pachyphylla,figure specimen,,,SAN,65004,,,,,"Figure caption, p.182","Fig. 1 (all except C, D); caption read from the page image; series code."
+Clethra pachyphylla,figure specimen,,,Nooteboom & Chai,2267,,,,,"Figure caption, p.182","Fig. 1 C, D; caption read from the page image."
