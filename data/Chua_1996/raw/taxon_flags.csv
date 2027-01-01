@@ -1,0 +1,9 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Santalaceae,family,accepted,26,
+Phacellaria,genus,key annotation,0,"Annotated only in the key to genera (p. 258), no detailed treatment; nothing is scored: the only habit ('Climbers or hemiparasitic shrubs, sometimes epiphytic', p. 257) is a key lead shared by three genera. Species named there: P. malayana."
+Dendrotrophe,genus,key annotation,1,"Annotated only in the key to genera (p. 258), no detailed treatment; only the habit is scored, at genus rank. Species named there: none."
+Dendromyza,genus,key annotation,3,"Annotated only in the key to genera (p. 258), no detailed treatment; only the habit is scored, at genus rank. Species named there: D. reinwardtiana."
+Exocarpos,genus,accepted,15,
+Exocarpos latifolius,species,accepted,29,
+Scleropyrum,genus,accepted,9,
+Scleropyrum wallichianum,species,accepted,31,

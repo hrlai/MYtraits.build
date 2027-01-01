@@ -1,0 +1,50 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+leaf veins,description,7,Epacridaceae,"Leaves spirally arranged, simple, stiff and coriaceous, with several longitudinal main veins",159
+section,text,7,Epacridaceae,"About 31 genera and 400 species, extending from Myanmar and Thailand, Indo-China, Malesia to the Pacific islands, Australia, New Zealand, Hawaii and the SW part of South America; Australia and Tasm...",159
+corolla lobes,indumentum,6,Styphelia,"corolla lobes valvate, recurved in open flower, inner side hairy on the upper half, outside glabrous",160
+fruit,division,6,Styphelia,"Fruit globose to ellipsoid with a hard stone, containing (2--)5(--10) locules, base covered with persistent sepals (in Bornean taxa)",160
+bracteole,count,5,Styphelia,"bracteoles 2, opposite, ovate, keeled dorsally, margin ciliate",160
+bracteole,description,5,Styphelia,"bracteoles 2, opposite, ovate, keeled dorsally, margin ciliate",160
+sepal,indumentum,5,Styphelia,sepals with ciliate margin,160
+anther,description,4,Epacridaceae,"anthers 1-locular, dehiscing by a longitudinal slit, becoming inverted during development",159
+anther,shape,4,Styphelia abnormis,"stamens with filament 0.5 mm long, anthers oblong, 0.6--0.7 mm long, slightly exserted",161
+bracteole,indumentum,4,Styphelia abnormis,"bracteoles 2, opposite, ovate, 1.3--2 x 1--1.5 mm, keeled dorsally ending in a short mucro, margin ciliate, glabrous on surface",161
+corolla tube,description,4,Styphelia abnormis,"corolla tube c. 2 mm long, tube hidden by sepals",161
+inflorescence,indumentum,4,Styphelia abnormis,"Inflorescences axillary, minutely puberulent, 1--3(--4) mm long, with 1--2, rarely 3 flowers",161
+leaf,surface,4,Styphelia abnormis,"Leaves sessile, upper surface waxy and glabrous, lower surface not or only very slightly glaucous, glabrous",161
+leaf margin,indumentum,4,Styphelia abnormis,"base narrow and truncate, subglabrous, margin finely serrulate-ciliate",161
+ovary,indumentum,4,Styphelia abnormis,"ovary globose, c. 1 mm across, glabrous, styles 1.2--1.5 mm long, glabrous",161
+ovary,shape,4,Styphelia abnormis,"ovary globose, c. 1 mm across, glabrous, styles 1.2--1.5 mm long, glabrous",161
+sepal,shape,4,Styphelia abnormis,"sepals ovate, 2--3 x 1.2--1.5 mm, glabrous on both surfaces",161
+style,indumentum,4,Styphelia abnormis,"ovary globose, c. 1 mm across, glabrous, styles 1.2--1.5 mm long, glabrous",161
+style,persistence,4,Styphelia abnormis,"Fruits broadly ellipsoid with truncate apex, to 3 x 1.5--2 mm, tipped with a persistent style, glabrous",161
+corolla lobes,arrangement,3,Epacridaceae,"corolla tube present, lobes valvate or imbricate",159
+leaf base,indumentum,3,Styphelia abnormis,"base narrow and truncate, subglabrous, margin finely serrulate-ciliate",161
+sepal,persistence,3,Epacridaceae,"sepals free, coriaceous, imbricate and persistent",159
+stamens,arrangement,3,Epacridaceae,"inserted in the corolla tube, alternate with the corolla lobes, included or exserted",159
+style,shape,3,Styphelia,"style attenuate, stigma a slight swelling",160
+corolla lobes,description,2,Styphelia,"corolla lobes valvate, recurved in open flower, inner side hairy on the upper half, outside glabrous",160
+disc,division,2,Epacridaceae,disc entire or 5-lobed,159
+filament,shape,2,Styphelia,"stamens 5, attached at or near the top of the corolla tube, filaments short, filiform",160
+fruit,description,2,Epacridaceae,"Fruit with a single hard stone (pyrene) containing several locules, or with several 1-locular stones",159
+petiole,indumentum,2,Styphelia suaveolens,"petioles shorter than 1 mm, subglabrous or minutely puberulent up to the leaf base",164
+seed,count,2,Styphelia,Seed one in each locule,160
+stigma,shape,2,Styphelia,"style attenuate, stigma a slight swelling",160
+twigs,indumentum,2,Styphelia,"young branches minutely puberulent, becoming glabrous and fissured in older parts",160
+twigs,surface,2,Styphelia,"young branches minutely puberulent, becoming glabrous and fissured in older parts",160
+anther,division,1,Epacridaceae,"anthers 1-locular, dehiscing by a longitudinal slit, becoming inverted during development",159
+bract,count,1,Trochocarpa,"bracts below the flowers 2 (opposite) or 7--10, margin ciliate",164
+bract,indumentum,1,Trochocarpa,"bracts below the flowers 2 (opposite) or 7--10, margin ciliate",164
+bract,size,1,Epacridaceae,"Inflorescence an axillary and/or terminal raceme, with very short-stalked flowers, each flower subtended by small bracts",159
+inflorescence,count,1,Styphelia suaveolens,"Inflorescences terminal, minutely puberulent, 1--3 in a leaf axil, 3--6(--9) mm long, each with 4--9(--13) flowers",164
+leaf apex,description,1,Styphelia suaveolens,"base cuneate, margin glabrous and sometimes ciliate toward the apex, apex acute without a stiff sharp slender point",163
+leaf apex,indumentum,1,Styphelia malayana var. malayana,"apex acute or acuminate with a conspicuous stiff sharp slender point, glabrous or minutely puberulent",163
+pedicel,size,1,Epacridaceae,"Inflorescence an axillary and/or terminal raceme, with very short-stalked flowers, each flower subtended by small bracts",159
+peduncle,size,1,Styphelia,Inflorescence a short raceme or a solitary flower terminating a short peduncle,160
+pistillode,size,1,Styphelia suaveolens,"in male flowers, filaments of stamens c. 1 mm long, anthers oblong, 1--1.5 mm, exserted, reduced pistil columnar, c. 2 mm long",164
+seed,description,1,Epacridaceae,Seeds small; embryo straight; endosperm fleshy,159
+seed,size,1,Epacridaceae,Seeds small; embryo straight; endosperm fleshy,159
+sepal,arrangement,1,Epacridaceae,"sepals free, coriaceous, imbricate and persistent",159
+sepal,texture,1,Epacridaceae,"sepals free, coriaceous, imbricate and persistent",159
+shrub,size,1,Trochocarpa celebica,Low shrub or tree,166
+staminode,size,1,Styphelia suaveolens,"in female flower, filaments of stamens c. 0.5 mm long, anthers reduced, c. 0.3 mm long, less exserted compared to those in the male flower",164

@@ -1,0 +1,8 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Exocarpos latifolius,type,BM,,R. Brown,s.n.,1802-11-06,"Queensland, Coen River",Queensland,Australia,"Type, p.260",No status word printed
+Exocarpos latifolius,type,BRI,,R. Brown,s.n.,1802-11-06,"Queensland, Coen River",Queensland,Australia,"Type, p.260",No status word printed
+Exocarpos latifolius,figure specimen,,,SAN,134615,,,,,"Figure caption, p.259",Fig. 1
+Scleropyrum wallichianum,type,GH,,Wight,Cat. no. 948,,,,,"Type, p.262",Type of the basionym Sphaerocarya wallichianum; no status word printed
+Scleropyrum wallichianum,type,M,,Wight,Cat. no. 948,,,,,"Type, p.262",Type of the basionym Sphaerocarya wallichianum; no status word printed
+Scleropyrum wallichianum,figure specimen,,,SAN,50943,,,,,"Figure caption, p.261",Fig. 2A--C
+Scleropyrum wallichianum,figure specimen,,,SAN,122235,,,,,"Figure caption, p.261",Fig. 2D

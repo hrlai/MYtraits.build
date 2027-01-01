@@ -117,6 +117,10 @@ Cheek_2012_config <- dataset_configure("data/Cheek_2012/metadata.yml", definitio
 Cheek_2012_raw <- dataset_process("data/Cheek_2012/data.csv", Cheek_2012_config, schema, resource_metadata, unit_conversions)
 Cheek_2012 <- dataset_update_taxonomy(Cheek_2012_raw, taxon_list)
 
+Chua_1996_config <- dataset_configure("data/Chua_1996/metadata.yml", definitions)
+Chua_1996_raw <- dataset_process("data/Chua_1996/data.csv", Chua_1996_config, schema, resource_metadata, unit_conversions)
+Chua_1996 <- dataset_update_taxonomy(Chua_1996_raw, taxon_list)
+
 Chung_1995_config <- dataset_configure("data/Chung_1995/metadata.yml", definitions)
 Chung_1995_raw <- dataset_process("data/Chung_1995/data.csv", Chung_1995_config, schema, resource_metadata, unit_conversions)
 Chung_1995 <- dataset_update_taxonomy(Chung_1995_raw, taxon_list)
@@ -124,6 +128,10 @@ Chung_1995 <- dataset_update_taxonomy(Chung_1995_raw, taxon_list)
 Chung_1995_2_config <- dataset_configure("data/Chung_1995_2/metadata.yml", definitions)
 Chung_1995_2_raw <- dataset_process("data/Chung_1995_2/data.csv", Chung_1995_2_config, schema, resource_metadata, unit_conversions)
 Chung_1995_2 <- dataset_update_taxonomy(Chung_1995_2_raw, taxon_list)
+
+Chung_1996_config <- dataset_configure("data/Chung_1996/metadata.yml", definitions)
+Chung_1996_raw <- dataset_process("data/Chung_1996/data.csv", Chung_1996_config, schema, resource_metadata, unit_conversions)
+Chung_1996 <- dataset_update_taxonomy(Chung_1996_raw, taxon_list)
 
 Chung_2002_config <- dataset_configure("data/Chung_2002/metadata.yml", definitions)
 Chung_2002_raw <- dataset_process("data/Chung_2002/data.csv", Chung_2002_config, schema, resource_metadata, unit_conversions)
@@ -244,6 +252,14 @@ Kulip_1995 <- dataset_update_taxonomy(Kulip_1995_raw, taxon_list)
 Latiff_1996_config <- dataset_configure("data/Latiff_1996/metadata.yml", definitions)
 Latiff_1996_raw <- dataset_process("data/Latiff_1996/data.csv", Latiff_1996_config, schema, resource_metadata, unit_conversions)
 Latiff_1996 <- dataset_update_taxonomy(Latiff_1996_raw, taxon_list)
+
+Latiff_1996_2_config <- dataset_configure("data/Latiff_1996_2/metadata.yml", definitions)
+Latiff_1996_2_raw <- dataset_process("data/Latiff_1996_2/data.csv", Latiff_1996_2_config, schema, resource_metadata, unit_conversions)
+Latiff_1996_2 <- dataset_update_taxonomy(Latiff_1996_2_raw, taxon_list)
+
+Lim_1996_config <- dataset_configure("data/Lim_1996/metadata.yml", definitions)
+Lim_1996_raw <- dataset_process("data/Lim_1996/data.csv", Lim_1996_config, schema, resource_metadata, unit_conversions)
+Lim_1996 <- dataset_update_taxonomy(Lim_1996_raw, taxon_list)
 
 Lim_2010_config <- dataset_configure("data/Lim_2010/metadata.yml", definitions)
 Lim_2010_raw <- dataset_process("data/Lim_2010/data.csv", Lim_2010_config, schema, resource_metadata, unit_conversions)
@@ -517,8 +533,10 @@ MYtraits_raw <- traits.use::bind_databases(
   Carle_2025,
   Chai_2002,
   Cheek_2012,
+  Chua_1996,
   Chung_1995,
   Chung_1995_2,
+  Chung_1996,
   Chung_2002,
   Coode_2018,
   DeKok_2023,
@@ -549,6 +567,8 @@ MYtraits_raw <- traits.use::bind_databases(
   Kochummen_2000,
   Kulip_1995,
   Latiff_1996,
+  Latiff_1996_2,
+  Lim_1996,
   Lim_2010,
   Lindsay_2020,
   Mabberley_2007,
