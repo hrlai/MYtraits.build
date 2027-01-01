@@ -380,6 +380,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   does not mean "nearly" (subulate, suberose, subtending, subcanopy) are
   skipped by `flora_sub_re`; add a new one there. "Nearly entire" and
   "nearly globose" are not "sub" terms and stay unscored.
+- **"Semi-evergreen"** (provisional, Noorsiha_1995 question 1) is
+  `semi_deciduous`: the crown thins but is not bare (*Acer laurinum*, p. 3).
+  The dictionary reads it as `evergreen`, so score it in the build script.
 - **Colour markings and tinges are not the colour** (user, 2026-10-30). Score
   only the ground colour. Stripes, spots, blotches, veins, "-tinged",
   "suffused", "flushed" and part-of-organ colours ("basally reddish", "red
