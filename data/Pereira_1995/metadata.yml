@@ -842,7 +842,10 @@ substitutions:
   - trait_name: stem_base_form
     find: 'buttresses'
     replace: 'buttressed'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Turpinia
+    replace: Dalrympelea
+    reason: 'Manual alignment: WCVP places all six species of Turpinia in this treatment in Dalrympelea; the exact match was to Turpinia Raf., a synonym of Rhus (MYtraits curation, 2027-01-01)'
 exclude_observations: .na
 questions:
   question1: |

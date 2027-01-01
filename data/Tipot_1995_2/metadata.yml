@@ -808,7 +808,20 @@ substitutions:
   - trait_name: stem_hairs
     find: 'tomentose'
     replace: 'hairy'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Connarus cullionensis
+    replace: Connarus culionensis
+    reason: 'Manual alignment: spelling variant of Connarus culionensis Merr., the name the flora cites (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: species
+  - find: Connarus monocarpus
+    replace: Connarus monocarpos
+    reason: 'Manual alignment: the flora cites C. monocarpus L., spelled C. monocarpos in WCVP; the exact match was to C. monocarpus Wight & Arn., a different plant (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: species
+  - find: Ellipanthus tomentosus subsp. tomentosus var. luzoniensis
+    replace: Ellipanthus tomentosus subsp. tomentosus
+    reason: Exact match of the first three words of the taxon name to an accepted
+      canonical name in WCVP (WCVP version 16)
+    taxonomic_resolution: subspecies
 exclude_observations: .na
 questions:
   question1: |
