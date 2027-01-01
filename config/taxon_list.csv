@@ -1,5 +1,7 @@
 aligned_name,taxon_name,taxon_rank,taxonomic_status,taxonomic_dataset,taxon_name_alternatives,genus,family,binomial,trinomial,taxon_distribution,establishment_means,scientific_name,taxon_id,taxon_id_genus,taxon_id_family,scientific_name_id,aligned_name_taxon_id,aligned_name_taxonomic_status
 Abroma,Abroma,genus,accepted,WCVP,,Abroma,Malvaceae,,,,,Abroma Jacq.,2610163,2610163,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:30190221-2,2610163,accepted
+Acer,Acer,genus,accepted,WCVP,,Acer,Sapindaceae,,,,,Acer L.,2615354,2615354,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:328248-2,2615354,accepted
+Acer laurinum,Acer laurinum,species,accepted,WCVP,,Acer,Sapindaceae,Acer laurinum,,,,Acer laurinum Hassk.,2615844,2615354,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:781361-1,2615844,accepted
 Acmella,Acmella,genus,accepted,WCVP,,Acmella,Asteraceae,,,,,Acmella Rich. ex Pers.,3133731,3133731,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:30001327-2,3133731,accepted
 Acmella ciliata,Acmella ciliata,species,accepted,WCVP,,Acmella,Asteraceae,Acmella ciliata,,,,Acmella ciliata (Kunth) Cass.,3123723,3133731,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:174534-1,3123723,accepted
 Acmella paniculata,Acmella paniculata,species,accepted,WCVP,,Acmella,Asteraceae,Acmella paniculata,,,,Acmella paniculata (Wall. ex DC.) R.K.Jansen,3123804,3133731,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:914780-1,3123804,accepted
@@ -539,6 +541,8 @@ Bruguiera cylindrica,Bruguiera cylindrica,species,accepted,WCVP,,Bruguiera,Rhizo
 Bruguiera gymnorhiza,Bruguiera gymnorhiza,species,accepted,WCVP,,Bruguiera,Rhizophoraceae,Bruguiera gymnorhiza,,,,Bruguiera gymnorhiza (L.) Lam. ex Savigny,2684038,2684024,WCVP_family_Rhizophoraceae,urn:lsid:ipni.org:names:719532-1,2684038,accepted
 Bruguiera parviflora,Bruguiera parviflora,species,accepted,WCVP,,Bruguiera,Rhizophoraceae,Bruguiera parviflora,,,,Bruguiera parviflora (Roxb.) Wight & Arn. ex Griff.,2684048,2684024,WCVP_family_Rhizophoraceae,urn:lsid:ipni.org:names:719542-1,2684048,accepted
 Bruguiera sexangula,Bruguiera sexangula,species,accepted,WCVP,,Bruguiera,Rhizophoraceae,Bruguiera sexangula,,,,Bruguiera sexangula (Lour.) Poir.,2684052,2684024,WCVP_family_Rhizophoraceae,urn:lsid:ipni.org:names:719546-1,2684052,accepted
+Bruinsmia,Bruinsmia,genus,accepted,WCVP,,Bruinsmia,Styracaceae,,,,,Bruinsmia Boerl. & Koord.,2684058,2684058,WCVP_family_Styracaceae,urn:lsid:ipni.org:names:38895-1,2684058,accepted
+Bruinsmia styracoides,Bruinsmia styracoides,species,accepted,WCVP,,Bruinsmia,Styracaceae,Bruinsmia styracoides,,,,Bruinsmia styracoides Boerl. & Koord.,2684061,2684058,WCVP_family_Styracaceae,urn:lsid:ipni.org:names:826316-1,2684061,accepted
 Buchanania,Buchanania,genus,accepted,WCVP,,Buchanania,Anacardiaceae,,,,,Buchanania Spreng.,2684751,2684751,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:1755-1,2684751,accepted
 Buchanania arborescens,Buchanania arborescens,species,accepted,WCVP,,Buchanania,Anacardiaceae,Buchanania arborescens,,,,Buchanania arborescens (Blume) Blume,2684757,2684751,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:69275-1,2684757,accepted
 Buchanania insignis,Buchanania insignis,species,accepted,WCVP,,Buchanania,Anacardiaceae,Buchanania insignis,,,,Buchanania insignis Blume,2684788,2684751,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:69295-1,2684788,accepted
@@ -910,6 +914,7 @@ Dasymaschalon,Dasymaschalon,genus,accepted,WCVP,,Dasymaschalon,Annonaceae,,,,,Da
 Dasymaschalon dasymaschalum,Dasymaschalon dasymaschalum,species,accepted,WCVP,,Dasymaschalon,Annonaceae,Dasymaschalon dasymaschalum,,,,Dasymaschalon dasymaschalum (Blume) I.M.Turner,2604143,2757616,WCVP_family_Annonaceae,urn:lsid:ipni.org:names:77085883-1,2604143,accepted
 Dasymaschalon ellipticum,Dasymaschalon ellipticum,species,accepted,WCVP,,Dasymaschalon,Annonaceae,Dasymaschalon ellipticum,,,,Dasymaschalon ellipticum Nurmawati,2757627,2757616,WCVP_family_Annonaceae,urn:lsid:ipni.org:names:50425737-2,2757627,accepted
 Dasymaschalon minutiflorum,Dasymaschalon minutiflorum,species,accepted,WCVP,,Dasymaschalon,Annonaceae,Dasymaschalon minutiflorum,,,,Dasymaschalon minutiflorum (Nurmawati) Jing Wang & R.M.K.Saunders,2913740,2757616,WCVP_family_Annonaceae,urn:lsid:ipni.org:names:77117688-1,2913740,accepted
+Datiscaceae,Datiscaceae,family,accepted,WCVP,,,Datiscaceae,,,,,Datiscaceae,WCVP_family_Datiscaceae,,WCVP_family_Datiscaceae,,WCVP_family_Datiscaceae,accepted
 Davallia,Davallia,genus,accepted,WCVP,,Davallia,Polypodiaceae,,,,,Davallia Sm.,3189723,3189723,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:328429-2,3189723,accepted
 Davallia affinis,Davallia affinis,species,accepted,WCVP,,Davallia,Polypodiaceae,Davallia affinis,,,,Davallia affinis Hook.,3183298,3189723,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:17077860-1,3183298,accepted
 Davallia angustata,Davallia angustata,species,accepted,WCVP,,Davallia,Polypodiaceae,Davallia angustata,,,,Davallia angustata Wall. ex Hook. & Grev.,3153380,3189723,WCVP_family_Polypodiaceae,urn:lsid:ipni.org:names:17077940-1,3153380,accepted
@@ -2842,6 +2847,8 @@ Ocimum basilicum,Ocimum basilicum,species,accepted,WCVP,,Ocimum,Lamiaceae,Ocimum
 Ocimum gratissimum,Ocimum gratissimum,species,accepted,WCVP,,Ocimum,Lamiaceae,Ocimum gratissimum,,,,Ocimum gratissimum L.,136923,136790,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:452969-1,136923,accepted
 Ocimum tenuiflorum,Ocimum tenuiflorum,species,accepted,WCVP,,Ocimum,Lamiaceae,Ocimum tenuiflorum,,,,Ocimum tenuiflorum L.,137105,136790,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:453130-1,137105,accepted
 Ocimum × africanum,Ocimum × africanum,species,accepted,WCVP,,Ocimum,Lamiaceae,Ocimum × africanum,,,,Ocimum × africanum Lour.,136798,136790,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:452853-1,136798,accepted
+Octomeles,Octomeles,genus,accepted,WCVP,,Octomeles,Tetramelaceae,,,,,Octomeles Miq.,2386231,2386231,WCVP_family_Tetramelaceae,urn:lsid:ipni.org:names:14143-1,2386231,accepted
+Octomeles sumatrana,Octomeles sumatrana,species,accepted,WCVP,,Octomeles,Tetramelaceae,Octomeles sumatrana,,,,Octomeles sumatrana Miq.,2386232,2386231,WCVP_family_Tetramelaceae,urn:lsid:ipni.org:names:316100-1,2386232,accepted
 Olacaceae,Olacaceae,family,accepted,WCVP,,,Olacaceae,,,,,Olacaceae,WCVP_family_Olacaceae,,WCVP_family_Olacaceae,,WCVP_family_Olacaceae,accepted
 Olax,Olax,genus,accepted,WCVP,,Olax,Olacaceae,,,,,Olax L.,2400254,2400254,WCVP_family_Olacaceae,urn:lsid:ipni.org:names:28242-1,2400254,accepted
 Olax imbricata,Olax imbricata,species,accepted,WCVP,,Olax,Olacaceae,Olax imbricata,,,,Olax imbricata Roxb.,2400232,2400254,WCVP_family_Olacaceae,urn:lsid:ipni.org:names:608104-1,2400232,accepted
@@ -3675,6 +3682,7 @@ Strophanthus singaporianus,Strophanthus singaporianus,species,accepted,WCVP,,Str
 Strophanthus wallichii,Strophanthus wallichii,species,accepted,WCVP,,Strophanthus,Apocynaceae,Strophanthus wallichii,,,,Strophanthus wallichii A.DC.,198299,198180,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:81964-1,198299,accepted
 Struchium sparganophorum,Struchium sparganophorum,species,accepted,WCVP,,Struchium,Asteraceae,Struchium sparganophorum,,,,Struchium sparganophorum (L.) Kuntze,3052067,3136845,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:1059151-2,3052067,accepted
 Strychnos,Strychnos,genus,accepted,WCVP,,Strychnos,Loganiaceae,,,,,Strychnos L.,2598056,2598056,WCVP_family_Loganiaceae,urn:lsid:ipni.org:names:30010060-2,2598056,accepted
+Styracaceae,Styracaceae,family,accepted,WCVP,,,Styracaceae,,,,,Styracaceae,WCVP_family_Styracaceae,,WCVP_family_Styracaceae,,WCVP_family_Styracaceae,accepted
 Swietenia,Swietenia,genus,accepted,WCVP,,Swietenia,Meliaceae,,,,,Swietenia Jacq.,2601124,2601124,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:26846-1,2601124,accepted
 Swintonia,Swintonia,genus,accepted,WCVP,,Swintonia,Anacardiaceae,,,,,Swintonia Griff.,2480602,2480602,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:1928-1,2480602,accepted
 Swintonia acuta,Swintonia acuta,species,accepted,WCVP,,Swintonia,Anacardiaceae,Swintonia acuta,,,,Swintonia acuta Engl.,2480604,2480602,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:71522-1,2480604,accepted
@@ -4035,6 +4043,9 @@ Trigonachras,Trigonachras,genus,accepted,WCVP,,Trigonachras,Sapindaceae,,,,,Trig
 Trigonachras acuta,Trigonachras acuta,species,accepted,WCVP,,Trigonachras,Sapindaceae,Trigonachras acuta,,,,Trigonachras acuta (Hiern) Radlk.,2520922,2520923,WCVP_family_Sapindaceae,urn:lsid:ipni.org:names:785510-1,2520922,accepted
 Trigonachras sp. [Trigonachras sp. A; Adema_1996],Trigonachras sp. [Trigonachras sp. A; Adema_1996],genus,accepted,WCVP,,Trigonachras,Sapindaceae,,,,,,,2520923,WCVP_family_Sapindaceae,,2520923,accepted
 Trigonachras sp. [Trigonachras sp. B; Adema_1996],Trigonachras sp. [Trigonachras sp. B; Adema_1996],genus,accepted,WCVP,,Trigonachras,Sapindaceae,,,,,,,2520923,WCVP_family_Sapindaceae,,2520923,accepted
+Trigoniaceae,Trigoniaceae,family,accepted,WCVP,,,Trigoniaceae,,,,,Trigoniaceae,WCVP_family_Trigoniaceae,,WCVP_family_Trigoniaceae,,WCVP_family_Trigoniaceae,accepted
+Trigoniastrum,Trigoniastrum,genus,accepted,WCVP,,Trigoniastrum,Trigoniaceae,,,,,Trigoniastrum Miq.,2513215,2513215,WCVP_family_Trigoniaceae,urn:lsid:ipni.org:names:332031-2,2513215,accepted
+Trigoniastrum hypoleucum,Trigoniastrum hypoleucum,species,accepted,WCVP,,Trigoniastrum,Trigoniaceae,Trigoniastrum hypoleucum,,,,Trigoniastrum hypoleucum Miq.,2513204,2513215,WCVP_family_Trigoniaceae,urn:lsid:ipni.org:names:692803-1,2513204,accepted
 Trigonobalanus,Trigonobalanus,genus,accepted,WCVP,,Trigonobalanus,Fagaceae,,,,,Trigonobalanus Forman,208732,208732,WCVP_family_Fagaceae,urn:lsid:ipni.org:names:16078-1,208732,accepted
 Trigonobalanus verticillata,Trigonobalanus verticillata,species,accepted,WCVP,,Trigonobalanus,Fagaceae,Trigonobalanus verticillata,,,,Trigonobalanus verticillata Forman,208735,208732,WCVP_family_Fagaceae,urn:lsid:ipni.org:names:360431-1,208735,accepted
 Trigonostemon laevigatus,Trigonostemon laevigatus,species,accepted,WCVP,,Trigonostemon,Euphorbiaceae,Trigonostemon laevigatus,,,,Trigonostemon laevigatus Müll.Arg.,208852,208791,WCVP_family_Euphorbiaceae,urn:lsid:ipni.org:names:358026-1,208852,accepted
