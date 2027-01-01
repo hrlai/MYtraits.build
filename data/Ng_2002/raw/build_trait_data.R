@@ -24,9 +24,8 @@
 #   entity_measured = "<sex> flower corolla", never for a corolla "in bud".
 # - The accrescent fruit calyx is not the fruit: its sentence stays unmapped.
 #   Fruit stalks and numbers of fruits per cluster are unmapped too.
-# - Varieties of six species are described inside a key to varieties; those
-#   descriptions are scored at variety rank and silent traits are inherited
-#   from the species (Ng_2002 question 1).
+# - Varieties of six species are described inside a key to varieties
+#   and are not scored (Ng_2002 question 1).
 # - Colours and surfaces on dried specimens are not scored.
 suppressPackageStartupMessages(library(tidyverse))
 source("data/Ng_2002/raw/segment_source.R")
@@ -985,21 +984,10 @@ blocked <- function(d) {
 }
 copied <- blocked(copied)
 
-inherited <- flora_inherit_infraspecific(
-  own_rows = bind_rows(
-    own,
-    copied |> left_join(taxa |> select(block, rank), by = "block")
-  ) |>
-    filter(rank %in% c("species", "variety")),
-  members = members
-) |>
-  select(-rank) |>
-  blocked()
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
   select(-any_of(c("piece_text", "rank"))) |>
@@ -1039,6 +1027,7 @@ out <- bind_rows(
   )
 
 out <- out |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1069,9 +1058,9 @@ flags <- taxa |>
       block ==
         "Diospyros curranii" ~ "One variety in Sabah and Sarawak: the description is under var. curranii (variety rank).",
       rank == "variety" &
-        has_description ~ "Variety described inside the key to varieties; scored at variety rank, silent traits inherited from the species (Ng_2002 question 1).",
+        has_description ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       rank ==
-        "variety" ~ "Variety in the key to varieties with distribution only; species values inherited (Ng_2002 question 1).",
+        "variety" ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         unknown$block ~ "Some flowers unknown (male, female or both): no values for those flowers copied down or inherited.",
       TRUE ~ ""
