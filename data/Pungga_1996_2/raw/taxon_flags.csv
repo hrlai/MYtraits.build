@@ -1,0 +1,4 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Ctenolophonaceae,family,accepted,0,"Monogeneric family: no family description, only a comparison with related families."
+Ctenolophon,genus,accepted,20,
+Ctenolophon parvifolius,species,accepted,43,

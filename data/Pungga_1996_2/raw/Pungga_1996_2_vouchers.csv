@@ -1,0 +1,5 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Ctenolophon parvifolius,holotype,K,,Maingay,KD 382,,Malaya,,Malaysia,"Type, p.153",
+Ctenolophon parvifolius,isotype,L,,Maingay,KD 382,,Malaya,,Malaysia,"Type, p.153",
+Ctenolophon parvifolius,figure specimen,,,,S. 29917,,,,,"Figure caption, p.152",Fig. 1A-D
+Ctenolophon parvifolius,figure specimen,,,,S. 14777,,,,,"Figure caption, p.152",Fig. 1E-H
