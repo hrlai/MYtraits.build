@@ -57,6 +57,10 @@ Berhaman_1995_2_config <- dataset_configure("data/Berhaman_1995_2/metadata.yml",
 Berhaman_1995_2_raw <- dataset_process("data/Berhaman_1995_2/data.csv", Berhaman_1995_2_config, schema, resource_metadata, unit_conversions)
 Berhaman_1995_2 <- dataset_update_taxonomy(Berhaman_1995_2_raw, taxon_list)
 
+Berhaman_1995_3_config <- dataset_configure("data/Berhaman_1995_3/metadata.yml", definitions)
+Berhaman_1995_3_raw <- dataset_process("data/Berhaman_1995_3/data.csv", Berhaman_1995_3_config, schema, resource_metadata, unit_conversions)
+Berhaman_1995_3 <- dataset_update_taxonomy(Berhaman_1995_3_raw, taxon_list)
+
 Bojo_1995_config <- dataset_configure("data/Bojo_1995/metadata.yml", definitions)
 Bojo_1995_raw <- dataset_process("data/Bojo_1995/data.csv", Bojo_1995_config, schema, resource_metadata, unit_conversions)
 Bojo_1995 <- dataset_update_taxonomy(Bojo_1995_raw, taxon_list)
@@ -313,6 +317,10 @@ Pungga_1996_config <- dataset_configure("data/Pungga_1996/metadata.yml", definit
 Pungga_1996_raw <- dataset_process("data/Pungga_1996/data.csv", Pungga_1996_config, schema, resource_metadata, unit_conversions)
 Pungga_1996 <- dataset_update_taxonomy(Pungga_1996_raw, taxon_list)
 
+Saunders_1995_config <- dataset_configure("data/Saunders_1995/metadata.yml", definitions)
+Saunders_1995_raw <- dataset_process("data/Saunders_1995/data.csv", Saunders_1995_config, schema, resource_metadata, unit_conversions)
+Saunders_1995 <- dataset_update_taxonomy(Saunders_1995_raw, taxon_list)
+
 Schirarend_1995_config <- dataset_configure("data/Schirarend_1995/metadata.yml", definitions)
 Schirarend_1995_raw <- dataset_process("data/Schirarend_1995/data.csv", Schirarend_1995_config, schema, resource_metadata, unit_conversions)
 Schirarend_1995 <- dataset_update_taxonomy(Schirarend_1995_raw, taxon_list)
@@ -405,6 +413,14 @@ Yao_2015_config <- dataset_configure("data/Yao_2015/metadata.yml", definitions)
 Yao_2015_raw <- dataset_process("data/Yao_2015/data.csv", Yao_2015_config, schema, resource_metadata, unit_conversions)
 Yao_2015 <- dataset_update_taxonomy(Yao_2015_raw, taxon_list)
 
+Yii_1995_config <- dataset_configure("data/Yii_1995/metadata.yml", definitions)
+Yii_1995_raw <- dataset_process("data/Yii_1995/data.csv", Yii_1995_config, schema, resource_metadata, unit_conversions)
+Yii_1995 <- dataset_update_taxonomy(Yii_1995_raw, taxon_list)
+
+Yii_1995_2_config <- dataset_configure("data/Yii_1995_2/metadata.yml", definitions)
+Yii_1995_2_raw <- dataset_process("data/Yii_1995_2/data.csv", Yii_1995_2_config, schema, resource_metadata, unit_conversions)
+Yii_1995_2 <- dataset_update_taxonomy(Yii_1995_2_raw, taxon_list)
+
 Yii_1996_config <- dataset_configure("data/Yii_1996/metadata.yml", definitions)
 Yii_1996_raw <- dataset_process("data/Yii_1996/data.csv", Yii_1996_config, schema, resource_metadata, unit_conversions)
 Yii_1996 <- dataset_update_taxonomy(Yii_1996_raw, taxon_list)
@@ -422,6 +438,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Beentje_2023,
   Berhaman_1995,
   Berhaman_1995_2,
+  Berhaman_1995_3,
   Bojo_1995,
   Both_2019,
   Both_2019_2,
@@ -486,6 +503,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Prance_2012,
   Prance_2012_2,
   Pungga_1996,
+  Saunders_1995,
   Schirarend_1995,
   Smith_2016,
   Soepadmo_1996,
@@ -509,6 +527,8 @@ MYtraits_raw <- traits.use::bind_databases(
   Wright_2024_2,
   Yao_2010,
   Yao_2015,
+  Yii_1995,
+  Yii_1995_2,
   Yii_1996,
   NULL)
 
