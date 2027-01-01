@@ -1,0 +1,16 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Malvaceae,family,accepted,22,
+Urena,genus,key annotation,2,"Annotated only in the key to genera (p. 234), no detailed treatment; only the habit is scored, at genus rank. Species named there: U. lobata."
+Abelmoschus,genus,key annotation,1,"Annotated only in the key to genera (p. 234), no detailed treatment; only the habit is scored, at genus rank. Species named there: A. moschatus and A. esculentus (cultivated)."
+Gossypium,genus,key annotation,1,"Annotated only in the key to genera (p. 235), no detailed treatment; only the habit is scored, at genus rank. Species named there: G. barbadense var. acuminatum (cultivated)."
+Sida,genus,key annotation,2,"Annotated only in the key to genera (p. 235), no detailed treatment; only the habit is scored, at genus rank. Species named there: S. rhombifolia subsp. rhombifolia and subsp. retusa, S. acuta."
+Abutilon,genus,key annotation,2,"Annotated only in the key to genera (p. 235), no detailed treatment; only the habit is scored, at genus rank. Species named there: A. indicum."
+Hibiscus,genus,accepted,17,
+Hibiscus rosa-sinensis,species,cultivated,15,"Cultivated; named only under Uses of the family (p. 233), where it is called a shrub. No population region."
+Hibiscus surattensis,species,described in key,30,Described only in the key to Hibiscus species (p. 236); its key lead and the text after the name are scored.
+Hibiscus radiatus,species,described in key,29,Described only in the key to Hibiscus species (p. 237); its key lead and the text after the name are scored. Not native: no population region.
+Hibiscus borneensis,species,accepted,74,
+Hibiscus macrophyllus,species,accepted,68,
+Hibiscus tiliaceus subsp. tiliaceus,subspecies,accepted,53,The only subspecies treated; the whole account is headed 'subsp. tiliaceus'.
+Thespesia,genus,accepted,13,
+Thespesia populnea,species,accepted,54,

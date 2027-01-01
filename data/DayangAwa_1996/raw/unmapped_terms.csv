@@ -1,0 +1,70 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,14,Boraginaceae,"A large family of about 113 genera and 2400 species, distributed throughout the world. In Sabah and Sarawak, represented by 7 genera with 9 species.",93
+calyx,persistence,7,Boraginaceae,"calyx tubular, cup- or bell-shaped with (4--)5(--8) teeth or lobes, usually persistent in fruit",93
+intercostal veins,description,6,Argusia argentea,"midrib sunken or grooved on the upper leaf surface, lateral veins 3--4 pairs, intercostal veins obscurely reticulate",95
+lateral veins,description,6,Argusia argentea,"midrib sunken or grooved on the upper leaf surface, lateral veins 3--4 pairs, intercostal veins obscurely reticulate",95
+stamens,arrangement,6,Boraginaceae,"stamens as many as corolla lobes, inserted on the corolla tube, alternating with corolla lobes",93
+calyx,shape,5,Boraginaceae,"calyx tubular, cup- or bell-shaped with (4--)5(--8) teeth or lobes, usually persistent in fruit",93
+fruit,division,5,Argusia,"Fruits drupaceous, dry when mature, breaking up into 2-seeded nutlets",95
+inflorescence,branching,5,Boraginaceae,"Inflorescences spikes, cymes or racemes, often dichotomously branched and composed of 1 or more scorpioid or helicoid cymes, uncoiling as the flowers open, very rarely a solitary flower",93
+midrib,surface,5,Argusia argentea,"midrib sunken or grooved on the upper leaf surface, lateral veins 3--4 pairs, intercostal veins obscurely reticulate",95
+stamens,description,5,Argusia argentea,"anthers ovate-oblong, c. 1.5 mm long, half-exerted from the open corolla throat, apex acute, thickened, mucronulate",97
+stigma,shape,5,Boraginaceae,"stigmas mostly capitate, bilobed or 4-lobed",93
+anther,shape,4,Argusia,"anthers on very short filaments, mucronulate at apex",95
+calyx,size,4,Argusia argentea,"calyx 1.5--2 mm long, lobes fleshy, oblong to suborbicular, densely appressed hairy outside, glabrous inside, not much enlarged in fruit",95
+fruit,texture,4,Cordia,"Fruit a 1--4-seeded drupe with bony endocarp and watery or glutinous mesocarp, or rarely without fleshy mesocarp and hence a nut surrounded by or seated on the persistent calyx",97
+calyx,indumentum,3,Argusia,"calyx bell-shaped, 5-lobed, densely hairy",95
+corolla lobes,shape,3,Argusia argentea,margin entire,95
+corolla tube,shape,3,Argusia,"corolla tube cylindrical or bell-shaped, lobes spreading, conduplicate in bud",95
+fruit,colour,3,Cordia cylindristachya,"Fruit a fleshy drupe, yellowish and turning red when ripe",98
+ovary,division,3,Cordia,"ovary glabrous, 4-locular, with 1 ovule in each locule",97
+style,branching,3,Cordia,"style terminal, dichotomous, of a simple column at base then dividing into 2 branches, which in turn fork to produce the 4 ultimate branches each bearing a capitate or clavate stigma",97
+calyx lobes,shape,2,Argusia argentea,"calyx 1.5--2 mm long, lobes fleshy, oblong to suborbicular, densely appressed hairy outside, glabrous inside, not much enlarged in fruit",95
+corolla lobes,arrangement,2,Argusia,"corolla tube cylindrical or bell-shaped, lobes spreading, conduplicate in bud",95
+corolla lobes,count,2,Boraginaceae,"corolla gamopetalous, 4--7-lobed, funnel-shaped or bell-shaped",93
+filaments,indumentum,2,Boraginaceae,"filaments slender, often hairy at the base",93
+filaments,shape,2,Boraginaceae,"filaments slender, often hairy at the base",93
+leaf,colour,2,Ehretia timorensis,"Leaves thin-coriaceous, glabrous, drying dark brown to black, lower surface paler",101
+leaf,surface,2,Cordia cylindristachya,Leaves scabrid,98
+ovary,description,2,Ehretia,"ovary entire, 4-ovulate, style terminal, divided into 2 branches above the midpoint, stigmas capitate or elongate",101
+ovary,indumentum,2,Argusia argentea,"ovary subglobose, 0.8--1.5 mm diameter, glabrous",97
+ovary,shape,2,Boraginaceae,"ovary superior, entire, 4-lobed or rarely 2-lobed, carpels 2",93
+seed,description,2,Boraginaceae,"Seeds with or without endosperm; embryo straight or curved, radicle short",93
+stamens,count,2,Boraginaceae,"stamens as many as corolla lobes, inserted on the corolla tube, alternating with corolla lobes",93
+style,count,2,Boraginaceae,"style 1, terminal or arising from the middle part of ovary lobes, generally simple",93
+anther,division,1,Boraginaceae,"anthers 2-locular, splitting lengthwise, basifixed or subdorsifixed, introrse",93
+bract,presence,1,Argusia,"in terminal, ebracteate, forked scorpioid cymes often combined into branched panicles or corymbs",95
+calyx,description,1,Cordia dichotoma,"calyx 4--8 mm long, opening by bursting irregularly at apex, not enlarged after anthesis",98
+calyx lobes,count,1,Ehretia,"calyx small, deeply divided into 5 segments, not enclosing the corolla in bud, persistent",101
+calyx lobes,texture,1,Argusia argentea,"calyx 1.5--2 mm long, lobes fleshy, oblong to suborbicular, densely appressed hairy outside, glabrous inside, not much enlarged in fruit",95
+corolla lobes,indumentum,1,Argusia argentea,"or subdenticulate, base abruptly narrowed, outer surface strigose down the middle",97
+corolla tube,size,1,Pteleocarpa,"corolla tube short, 5-lobed",103
+crown,shape,1,Pteleocarpa lamponga,crown bushy; bole straight,103
+disc,shape,1,Boraginaceae,disc if present annular,93
+filaments,size,1,Argusia,"anthers on very short filaments, mucronulate at apex",95
+flower,arrangement,1,Argusia argentea,"Flowers numerous, initially crowded in compact groups but later displayed in crowded, two-ranked, elongated pairs of scorpioid cymes 2--10 cm long",95
+flower,description,1,Ehretia timorensis,"Flowers small, numerous, sessile or subsessile",101
+flower,phenology,1,Cordia cylindristachya,"Flowers c. 1 cm across, white, crowded in a terminal spicate cyme, the distal flowers open first",98
+flower,sex,1,Cordia,"Flowers usually 5-merous, bilaterally symmetrical, polygamous, usually male and hermaphrodite",97
+fruit,count,1,Boraginaceae,"Fruit of 4 nutlets or a 1--4-seeded nut, a drupe, or a samara",93
+fruit,description,1,Cordia subcordata,completely and tightly enclosed by the enlarged tin-walled persistent calyx,100
+fruit,shape,1,Pteleocarpa lamponga,"Fruits flat, winged, broadly elliptic to orbicular, c. 5.5 x 5 cm",105
+inflorescence,arrangement,1,Cordia subcordata,"Inflorescences terminal, laxly cymose, 3--5 cm long, 1--4-times forked, 5--20-flowered, often displaced to pseudoterminal position opposing the leaves",100
+inflorescence,indumentum,1,Argusia argentea,"Young branches, leaves and inflorescences covered with appressed silky white hairs",95
+inflorescence,shape,1,Cordia,"Inflorescences laxly paniculate, glomerate, capitate, or spicate cymes",97
+inner bark,colour,1,Pteleocarpa lamponga,"inner bark pale brown or pale orange, laminated",103
+inner bark,texture,1,Pteleocarpa lamponga,"inner bark pale brown or pale orange, laminated",103
+leaf,shape,1,Cordia,"Leaves entire, dentate, or crenate-lobed, spirally arranged, alternate, or subopposite",97
+leaf,size,1,Cordia dichotoma,"ovate or orbicular, 4--16 x 13--10 cm",98
+ovary,size,1,Pteleocarpa lamponga,"ovary c. 3 mm long, stipe c. 1 mm",105
+pedicel,description,1,Cordia dichotoma,pedicels articulate,98
+pedicel,presence,1,Argusia,"Flowers bisexual, 5-merous, sessile or pedicellate",95
+plant,branching,1,Argusia argentea,Shrub or much-branched small tree to 10 m tall,95
+plant,description,1,Cordia,"Trees, shrubs, or climbers (not in Borneo)",97
+plant,indumentum,1,Boraginaceae,parts often scabrid- or hispid-hairy,93
+sapwood,colour,1,Pteleocarpa lamponga,Sapwood pale yellow-brown,103
+seed,shape,1,Pteleocarpa lamponga,"Seed 1 per fruit, elongate",105
+sepals,arrangement,1,Pteleocarpa lamponga,"sepals 5, c. 2 mm long, imbricate",103
+shrub,description,1,Ehretia,Trees or erect or rarely scandent shrubs,101
+style,arrangement,1,Boraginaceae,"style 1, terminal or arising from the middle part of ovary lobes, generally simple",93
+trunk,shape,1,Pteleocarpa lamponga,crown bushy; bole straight,103

@@ -137,9 +137,17 @@ Chung_2002_config <- dataset_configure("data/Chung_2002/metadata.yml", definitio
 Chung_2002_raw <- dataset_process("data/Chung_2002/data.csv", Chung_2002_config, schema, resource_metadata, unit_conversions)
 Chung_2002 <- dataset_update_taxonomy(Chung_2002_raw, taxon_list)
 
+Chung_2007_config <- dataset_configure("data/Chung_2007/metadata.yml", definitions)
+Chung_2007_raw <- dataset_process("data/Chung_2007/data.csv", Chung_2007_config, schema, resource_metadata, unit_conversions)
+Chung_2007 <- dataset_update_taxonomy(Chung_2007_raw, taxon_list)
+
 Coode_2018_config <- dataset_configure("data/Coode_2018/metadata.yml", definitions)
 Coode_2018_raw <- dataset_process("data/Coode_2018/data.csv", Coode_2018_config, schema, resource_metadata, unit_conversions)
 Coode_2018 <- dataset_update_taxonomy(Coode_2018_raw, taxon_list)
+
+DayangAwa_1996_config <- dataset_configure("data/DayangAwa_1996/metadata.yml", definitions)
+DayangAwa_1996_raw <- dataset_process("data/DayangAwa_1996/data.csv", DayangAwa_1996_config, schema, resource_metadata, unit_conversions)
+DayangAwa_1996 <- dataset_update_taxonomy(DayangAwa_1996_raw, taxon_list)
 
 DeKok_2023_config <- dataset_configure("data/DeKok_2023/metadata.yml", definitions)
 DeKok_2023_raw <- dataset_process("data/DeKok_2023/data.csv", DeKok_2023_config, schema, resource_metadata, unit_conversions)
@@ -337,6 +345,10 @@ Perumal_1996_config <- dataset_configure("data/Perumal_1996/metadata.yml", defin
 Perumal_1996_raw <- dataset_process("data/Perumal_1996/data.csv", Perumal_1996_config, schema, resource_metadata, unit_conversions)
 Perumal_1996 <- dataset_update_taxonomy(Perumal_1996_raw, taxon_list)
 
+Perumal_1996_2_config <- dataset_configure("data/Perumal_1996_2/metadata.yml", definitions)
+Perumal_1996_2_raw <- dataset_process("data/Perumal_1996_2/data.csv", Perumal_1996_2_config, schema, resource_metadata, unit_conversions)
+Perumal_1996_2 <- dataset_update_taxonomy(Perumal_1996_2_raw, taxon_list)
+
 Phoon_2012_config <- dataset_configure("data/Phoon_2012/metadata.yml", definitions)
 Phoon_2012_raw <- dataset_process("data/Phoon_2012/data.csv", Phoon_2012_config, schema, resource_metadata, unit_conversions)
 Phoon_2012 <- dataset_update_taxonomy(Phoon_2012_raw, taxon_list)
@@ -372,6 +384,10 @@ Pungga_1996_3 <- dataset_update_taxonomy(Pungga_1996_3_raw, taxon_list)
 Saunders_1995_config <- dataset_configure("data/Saunders_1995/metadata.yml", definitions)
 Saunders_1995_raw <- dataset_process("data/Saunders_1995/data.csv", Saunders_1995_config, schema, resource_metadata, unit_conversions)
 Saunders_1995 <- dataset_update_taxonomy(Saunders_1995_raw, taxon_list)
+
+Saw_2007_config <- dataset_configure("data/Saw_2007/metadata.yml", definitions)
+Saw_2007_raw <- dataset_process("data/Saw_2007/data.csv", Saw_2007_config, schema, resource_metadata, unit_conversions)
+Saw_2007 <- dataset_update_taxonomy(Saw_2007_raw, taxon_list)
 
 Schirarend_1995_config <- dataset_configure("data/Schirarend_1995/metadata.yml", definitions)
 Schirarend_1995_raw <- dataset_process("data/Schirarend_1995/data.csv", Schirarend_1995_config, schema, resource_metadata, unit_conversions)
@@ -538,7 +554,9 @@ MYtraits_raw <- traits.use::bind_databases(
   Chung_1995_2,
   Chung_1996,
   Chung_2002,
+  Chung_2007,
   Coode_2018,
+  DayangAwa_1996,
   DeKok_2023,
   DeWilde_2000,
   DeWilde_2007,
@@ -588,6 +606,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Pereira_1995,
   Pereira_1996,
   Perumal_1996,
+  Perumal_1996_2,
   Phoon_2012,
   Pinard_2002,
   Prance_1995,
@@ -597,6 +616,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Pungga_1996_2,
   Pungga_1996_3,
   Saunders_1995,
+  Saw_2007,
   Schirarend_1995,
   Smith_2016,
   Soepadmo_1996,

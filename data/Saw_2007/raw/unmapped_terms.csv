@@ -1,0 +1,50 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,4,Hernandiaceae,"Four genera (Gyrocarpus Jacq., Hernandia L., Illigera Blume and Sparattanthelium Mart.) with about 60 species; in tropical regions of Asia, Africa, C America and Mexico. Three species in 2 genera (...",11
+cupule,description,3,Hernandiaceae,"Fruits indehiscent, drupe-like and enclosed by inflated, fleshy, expanded cupule (Hernandia) or dry and nut-like with 2--4 lateral wings (Illigera)",11
+filaments,glands,3,Hernandiaceae,"filaments with two basal glands, or with one dorsal gland, or without glands",11
+female flower,glands,2,Hernandia,"ovary somewhat compressed laterally, style sigmoid or straight, at base often thickened and surrounded by 4--5(--10--12) free or connate glands, stigma dilated or irregularly lobed",12
+fruit,description,2,Hernandiaceae,"Fruits indehiscent, drupe-like and enclosed by inflated, fleshy, expanded cupule (Hernandia) or dry and nut-like with 2--4 lateral wings (Illigera)",11
+inflorescence,arrangement,2,Hernandia,"Inflorescence usually at and towards the tips of branchlets; all parts finely pubescent, rarely glabrous; peduncles distinct",12
+leaf,venation,2,Hernandiaceae,"simple (lobed or unlobed) and palmately or pedately veined, or palmately compound with 3(--5) pinnately veined leaflets",11
+seed,description,2,Hernandiaceae,"Seed 1, without endosperm; embryo straight; cotyledons large, fused and ruminate (Hernandia) or free and more or less planoconvex or slightly unequal (Illigera)",11
+staminodes,presence,2,Hernandiaceae,interstaminal staminodes present or absent,11
+stigma,shape,2,Hernandiaceae,"style simple, in male flowers absent or reduced, stigma discoid and oblique or capitate",11
+tepals,arrangement,2,Hernandiaceae,perianth sepaloid with 3--8 imbricate or valvate segments (tepals) in 1 or 2 whorls,11
+anther,description,1,Hernandiaceae,"anthers 2-locular, dehiscing through 2 lateral or apical valves",11
+anther,division,1,Hernandiaceae,"anthers 2-locular, dehiscing through 2 lateral or apical valves",11
+bark,surface,1,Hernandia nymphaeifolia,"Bark grey-brown, smooth to rough, lenticellate",13
+bract,presence,1,Hernandiaceae,"Inflorescences axillary or terminal, much-branched, compound cymes or corymbose thyrses, with or without bracts",11
+bracteoles,description,1,Hernandia,"Flowers: bracteoles of male flowers more or less equal, those of female flowers united into a cupule partly or wholly surrounding the ovary, accrescent at maturity",12
+cupule,colour,1,Hernandia nymphaeifolia,"Cupule (in fruit) loosely enclosing the drupe, inflated, bell-shaped, fleshy, waxy, white or reddish, margin of the orifice entire and slightly revolute",13
+cupule,size,1,Hernandia nymphaeifolia,"cupule at anthesis c. 2 x 3 mm, margin entire of slightly undulate",13
+fruit apex,shape,1,Hernandia,"with or without an umbo (wart) at apex, at maturity enclosed by the inflated, fleshy cupule",12
+fruit apex,size,1,Hernandia nymphaeifolia,"apex with an umbo, 8--10 mm wide, 2--3 mm high",13
+inflorescence,branching,1,Hernandiaceae,"Inflorescences axillary or terminal, much-branched, compound cymes or corymbose thyrses, with or without bracts",11
+inflorescence,description,1,Hernandia,"ultimate (distal) partial inflorescences (cymules) comprising 2 lateral pedicelled male flowers and 1 central subsessile female (rarely bisexual) flower, subtended by an involucre of 4 bracts",12
+inflorescence,indumentum,1,Hernandia,"Inflorescence usually at and towards the tips of branchlets; all parts finely pubescent, rarely glabrous; peduncles distinct",12
+inner bark,colour,1,Hernandia nymphaeifolia,"inner bark thick, fibrous, soft, yellow to dirty brown",13
+inner bark,texture,1,Hernandia nymphaeifolia,"inner bark thick, fibrous, soft, yellow to dirty brown",13
+involucral bracts,count,1,Hernandia,"ultimate (distal) partial inflorescences (cymules) comprising 2 lateral pedicelled male flowers and 1 central subsessile female (rarely bisexual) flower, subtended by an involucre of 4 bracts",12
+involucral bracts,shape,1,Hernandia nymphaeifolia,involucral bracts elliptic to obovate 2--6 x 1--3.5 mm,13
+lateral veins,description,1,Hernandia nymphaeifolia,"midrib and veins flat to slightly raised above, raised below; midrib with 2--4 pairs of lateral veins",13
+leaf,description,1,Hernandia nymphaeifolia,"peltate (rarely non-peltate or barely peltate), attached to the petiole at (0--)0.5--3 cm from margin",13
+leaf,shape,1,Hernandia,"Leaves spirally arranged, simple, peltate or not, palmately 3--9-veined, veins arching towards apex",12
+midrib,surface,1,Hernandia nymphaeifolia,"midrib and veins flat to slightly raised above, raised below; midrib with 2--4 pairs of lateral veins",13
+ovary,description,1,Hernandia nymphaeifolia,ovary enveloped up to halfway by the cupule,13
+ovary,shape,1,Hernandia,"ovary somewhat compressed laterally, style sigmoid or straight, at base often thickened and surrounded by 4--5(--10--12) free or connate glands, stigma dilated or irregularly lobed",12
+ovule,description,1,Hernandiaceae,"ovary inferior, 1-locular, with 1 pendulous ovule",11
+pedicel,presence,1,Hernandia nymphaeifolia,"Female flowers 4-merous, more or less sessile, 8--10 mm long",13
+peduncle,presence,1,Hernandia,"Inflorescence usually at and towards the tips of branchlets; all parts finely pubescent, rarely glabrous; peduncles distinct",12
+pistillode,presence,1,Hernandia,Male flowers 3--5(--6)-merous; pistillode absent or style rudimentary,12
+plant,branching,1,Hernandia nymphaeifolia,"Tree, 20--35 m tall, 50--100 cm diameter; bole short, low branching",13
+sapwood,colour,1,Hernandia nymphaeifolia,Sapwood white to yellow to pale orange,13
+seeds,texture,1,Hernandia,"Seeds with a hard, sometimes spongy testa; cotyledons fused, ruminate",12
+stamens,arrangement,1,Hernandiaceae,"stamens 3--7 in a single whorl opposite the tepals, or if the tepals in two whorls, inserted opposite the outer tepals",11
+stigma,colour,1,Hernandia nymphaeifolia,"style 3--4 mm long, papillose, stigma pink",13
+style,description,1,Hernandiaceae,"style simple, in male flowers absent or reduced, stigma discoid and oblique or capitate",11
+style,shape,1,Hernandia,"ovary somewhat compressed laterally, style sigmoid or straight, at base often thickened and surrounded by 4--5(--10--12) free or connate glands, stigma dilated or irregularly lobed",12
+style,surface,1,Hernandia nymphaeifolia,"style 3--4 mm long, papillose, stigma pink",13
+trunk,shape,1,Hernandia nymphaeifolia,"Tree, 20--35 m tall, 50--100 cm diameter; bole short, low branching",13
+twigs,description,1,Hernandia nymphaeifolia,"Twigs 0.5--1 cm diameter apically, smooth, with a broad pith",13
+twigs,size,1,Hernandia nymphaeifolia,"Twigs 0.5--1 cm diameter apically, smooth, with a broad pith",13
+twigs,surface,1,Hernandia nymphaeifolia,"Twigs 0.5--1 cm diameter apically, smooth, with a broad pith",13
