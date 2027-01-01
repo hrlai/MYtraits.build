@@ -102,11 +102,11 @@ flora_sources <- unique(traits$dataset_id[traits$source == "Flora"]) |>
     tibble(
       dataset_id = id,
       flora = str_extract(src$booktitle, "^[^,]+"),
-      # Titles that differ from the metadata: Bramley_2011, Middleton_2011 and
-      # Parris_2010.
+      # Titles that differ from the metadata: Bramley_2011, Middleton_2011,
+      # Middleton_2011_2 and Parris_2010.
       family = str_replace_all(src$title, c(
         " s\\.l\\.$" = "",
-        "subfam\\. Apocynoideae" = "Subfam. Apocynoideae",
+        "subfam\\. (?=Apocynoideae|Rauvolfioideae)" = "Subfam. ",
         "^Grammitidaceae$" = "Polypodiaceae subfam. Grammitidoideae"
       ))
     )
