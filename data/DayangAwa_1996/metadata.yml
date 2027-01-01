@@ -984,7 +984,10 @@ substitutions:
   - trait_name: stem_hairs
     find: 'silky_hairs'
     replace: 'hairy'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Argusia
+    replace: Heliotropium
+    reason: 'Manual alignment: WCVP places the only species of Argusia in this treatment in Heliotropium (MYtraits curation, 2027-01-01)'
 exclude_observations: .na
 questions:
   question1: |
