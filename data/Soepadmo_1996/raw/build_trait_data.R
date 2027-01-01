@@ -34,7 +34,7 @@ ratio <- function(x) {
 }
 perianth <- function(x, em) lw("flower_sepal", x, em)
 merism <- function(x, em) n("flower_perianth_merism", x, em)
-dbh <- function(x) v("plant_diameter_breast_height", x)
+dbh <- function(x) v("stem_diameter", x)
 buttress <- function(q = NULL) {
   k("stem_base_form", "buttresses", "buttressed", q = q)
 }

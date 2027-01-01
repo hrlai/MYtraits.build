@@ -68,8 +68,8 @@ dataset:
     inferred_from_genus); statements naming a genus, species, 'some',
     'most' or 'many' are not copied, and flower or fruit values are not
     copied to taxa whose flowers or fruits are unknown. The varieties of
-    Sterculia rubiginosa inherit the species values they are silent on
-    (inferred_from_species). Colours of dried specimens are not scored.
+    Sterculia rubiginosa, described only inside a key, are not scored and
+    inherit nothing (question 5). Colours of dried specimens are not scored.
     Keys and figure captions are not trait evidence; type and figure
     specimens are in raw/Wilkie_2011_vouchers.csv.
   original_file: |
@@ -85,43 +85,42 @@ dataset:
     description; Sterculia coccinea and S. cordata are described only
     through their one variety in the region (var. coccinea, var. montana),
     which is scored at variety rank (question 6). Sterculia rubiginosa has
-    three varieties described in its key to varieties (question 5). Two
-    incompletely known species (Sterculia campaniflora, S. elmeri; p. 407)
-    have nomenclature only and are not scored. The climbing genus Byttneria
-    (c. 4 species) and the shrubby genus Abroma (less than 4 m tall) are
-    described only by genus annotations in the key to genera (pp.
-    332--333). Only their habit is scored, at their own rank and not
-    copied down (raw/manual_rows.csv; standing rule, user 2026-11-04); each
-    annotation is kept as one unmapped row. Melochia corchorifolia (herbs or
-    shrubs) is described only in the key to Melochia species (p. 362) and
-    scored in full; it is recorded in Borneo with no Sabah or Sarawak
-    locality, so its population region is blank. All are listed in
-    raw/taxon_flags.csv. Family and genus descriptions are kept as family-
-    and genus-rank records as well as copied to member taxa. Species and
-    variety description values have population region Sabah and Sarawak
-    (TFSS guide); copied and inherited values have none. Ecology statements
-    scored by hand: flowering throughout the year (Commersonia bartramia;
-    the genus Kleinhovia, one species) and seeds dispersed by frugivorous
-    birds (genus Sterculia). Uses (planted shade trees, seeds eaten as nuts)
-    are not traits. Sizes of winged seeds (Pterospermum, Pterygota,
-    Melochia) include the wing and are not scored. Kleinhovia hospita
-    prints its leaves as "(3--)6--16 x (--3)6--16 cm", a source typo whose
-    intended value is not certain; the size stays unmapped. Of 5,067 rows
-    in raw/trait_data.csv, 2,339 are mapped (1,991 from the taxa's own
-    descriptions and the hand rows, 46 copied from the family, 164 from
-    genera, 138 inherited by the Sterculia rubiginosa varieties) and 2,728
-    are unmapped: 2,240 description clauses, 484 sentences of Distribution,
-    Ecology, Uses, Notes and vernacular names, and 4 key annotation rows.
-    The most frequent unmapped characters are leaf texture, stipule
-    persistence, lateral vein number, petiole indumentum, sapwood and inner
-    bark colour, calyx form and lobe shape, androgynophore size and
-    indumentum, twig indumentum (mostly glabrescent or listed with other
-    organs), anther arrangement and style and stigma form (summary in
-    raw/unmapped_terms.csv). Type and figure specimens are in
-    raw/Wilkie_2011_vouchers.csv (132 type rows for 53 taxa, including
-    types of basionyms and heterotypic synonyms, and 44 rows from the 16
-    figure captions; transcribed in one pass and spot-checked only; six
-    types with no status word printed are 'type').
+    three varieties described only in its key to varieties, which are not
+    scored (question 5). Two incompletely known species (Sterculia
+    campaniflora, S. elmeri; p. 407) have nomenclature only and are not
+    scored. The climbing genus Byttneria (c. 4 species) and the shrubby
+    genus Abroma (less than 4 m tall) are described only by genus
+    annotations in the key to genera (pp. 332--333). Only their habit is
+    scored, at their own rank and not copied down (raw/manual_rows.csv;
+    standing rule, user 2026-11-04); each annotation is kept as one unmapped
+    row. Melochia corchorifolia (herbs or shrubs) is described only in the
+    key to Melochia species (p. 362) and scored in full; it is recorded in
+    Borneo with no Sabah or Sarawak locality, so its population region is
+    blank. All are listed in raw/taxon_flags.csv. Family and genus
+    descriptions are kept as family- and genus-rank records as well as
+    copied to member taxa. Species and variety description values have
+    population region Sabah and Sarawak (TFSS guide); copied values have
+    none. Ecology statements scored by hand: flowering throughout the year
+    (Commersonia bartramia; the genus Kleinhovia, one species) and seeds
+    dispersed by frugivorous birds (genus Sterculia). Uses (planted shade
+    trees, seeds eaten as nuts) are not traits. Sizes of winged seeds
+    (Pterospermum, Pterygota, Melochia) include the wing and are not scored.
+    Kleinhovia hospita prints its leaves as "(3--)6--16 x (--3)6--16 cm", a
+    source typo whose intended value is not certain; the size stays
+    unmapped. Of 4,894 rows in raw/trait_data.csv, 2,199 are mapped (1,992
+    from the taxa's own descriptions and the hand rows, 46 copied from the
+    family, 161 from genera) and 2,695 are unmapped: 2,217 description
+    clauses, 474 sentences of Distribution, Ecology, Uses, Notes and
+    vernacular names, and 4 key annotation rows. The most frequent unmapped
+    characters are leaf texture, stipule persistence, lateral vein number,
+    petiole indumentum, sapwood and inner bark colour, calyx form and lobe
+    shape, androgynophore size and indumentum, twig indumentum (mostly
+    glabrescent or listed with other organs), anther arrangement and style
+    and stigma form (summary in raw/unmapped_terms.csv). Type and figure
+    specimens are in raw/Wilkie_2011_vouchers.csv (132 type rows for 53
+    taxa, including types of basionyms and heterotypic synonyms, and 44 rows
+    from the 16 figure captions; transcribed in one pass and spot-checked
+    only; six types with no status word printed are 'type').
 identifiers: .na
 locations: .na
 contexts:
@@ -676,9 +675,9 @@ traits:
     methods: |
       Petiole length from the petiole piece of the leaf sentence; petiolules
       not scored.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1269,6 +1268,9 @@ substitutions:
   - trait_name: inflorescence_type
     find: 'capitate'
     replace: 'head'
+  - trait_name: fruit_colour
+    find: straw-coloured
+    replace: yellow
 taxonomic_updates:
   - find: Sterculia coccinea var. coccinea
     replace: Sterculia coccinea
@@ -1328,10 +1330,10 @@ questions:
     Varieties described in a key. Sterculia rubiginosa has a full species
     description and a "Key to varieties" (pp. 403--404) whose three
     varieties (var. setistipula, var. rubiginosa, var. divaricata) are
-    described inside the key. As in Ng_2002 question 1 and Mabberley_2007
-    question 4, the couplet lines are dropped, the text after each variety
-    name is scored at variety rank, and the varieties inherit the species
-    values they are silent on (rank_scored_from = species). Confirm.
+    described inside the key. Should the text after each variety name be
+    scored at variety rank? Answered (user, 2026-12-07): a taxon described
+    only inside a key is not scored; its text is kept as unmapped rows.
+    Applied in the wave 7 follow-up (#262).
   question6: |
     Species described through their one variety. Sterculia coccinea and S.
     cordata have no species description; each prints one variety (var.

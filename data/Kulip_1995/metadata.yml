@@ -762,9 +762,9 @@ traits:
     methods: |
       Length of the leaf stalk; in pinnate leaves the stalk below the lowest
       leaflets.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1098,7 +1098,7 @@ questions:
     very narrow next to the width; "12--23" or "12--30" may be meant. Scored as
     printed (leaf_length and leaf_width, 4 rows). Keep, or exclude the length?
   question4: |
-    Trunk diameter of Quassia indica (plant_diameter_breast_height, 1 row;
+    Trunk diameter of Quassia indica (stem_diameter, 1 row;
     p. 439): "to 20 m and 8 cm diameter". This is thin for a 20 m tree, and "80
     cm" may be meant. Scored as printed. Keep, or exclude?
   question5: |

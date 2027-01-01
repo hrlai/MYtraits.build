@@ -658,8 +658,9 @@ questions:
     the widest point". Unmapped: C. edentata "to 40 cm diameter" and C.
     macrocarpa "to 34 cm diameter" (position not stated; bases not
     swollen), and C. cantafolia "diameter at narrowest point to 25 cm".
-    Decide whether the unstated diameters should be scored as
-    stem_diameter.
+    Should the unstated diameters be scored as stem_diameter? Answered
+    (user, 2027-01-01): yes, with a note that no height of measurement is
+    stated (#363).
   question16: |
     Open upper bounds. C. cantafolia "to 5.5 m or more tall" (plant_height)
     and "Leaves to 50 or more" (C. cantafolia, C. clivicola subsp.

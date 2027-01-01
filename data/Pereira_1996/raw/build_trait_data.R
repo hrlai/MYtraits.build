@@ -27,7 +27,7 @@ habit <- function(raw, height, dbh) {
     raw,
     k("plant_growth_form"),
     v("plant_height", height),
-    v("plant_diameter_breast_height", dbh)
+    v("stem_diameter", dbh)
   )
 }
 buttresses <- function(raw) {

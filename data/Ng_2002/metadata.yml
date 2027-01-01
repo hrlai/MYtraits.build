@@ -54,11 +54,11 @@ dataset:
     species and varieties silent on the trait (trait_scoring_method
     inferred_from_genus); statements qualified 'usually', 'most' or 'a few'
     are not copied, and flower values are not copied to taxa whose male or
-    female flowers are reported unknown. Varieties inherit the species
-    values they are silent on. Colours of dried specimens ('drying black'),
-    immature fruits and young states are not scored. Keys and figure
-    captions are not trait evidence; type and figure specimens are in
-    raw/Ng_2002_vouchers.csv.
+    female flowers are reported unknown. Varieties described only inside a
+    key are not scored and inherit nothing (question 1). Colours of dried
+    specimens ('drying black'), immature fruits and young states are not
+    scored. Keys and figure captions are not trait evidence; type and figure
+    specimens are in raw/Ng_2002_vouchers.csv.
   original_file: |
     Ebenaceae.pdf (Ng 2002, Tree Flora of Sabah and Sarawak vol. 4,
     pp. 29--100)
@@ -67,29 +67,27 @@ dataset:
     the columns added by flora_make_data(). Taxon names are as printed. All
     75 accepted species with a heading are segmented; 74 have their own
     description, and D. curranii is described under its one variety in the
-    region, var. curranii. Eleven varieties of D. curranii, ferruginescens,
-    lanceifolia, penibukanensis and pilosanthera are described inside the
-    keys to varieties and are scored at variety rank; the varieties of D.
-    toposia and D. venosa and D. ferruginescens var. ferruginescens have
-    only a distribution there and inherit the species values (question 1).
-    D. sororia (Excluded species, p. 100; = Ilex borneensis) and D.
-    curranii var. kalimantanensis (Notes, p. 52; Kalimantan only) are not
-    scored. All are listed in raw/taxon_flags.csv. The genus description is
-    kept as genus-rank records as well as copied to member taxa. Species
-    and variety values have population region Sabah and Sarawak (TFSS
-    guide). One source repair fixes a spelling (raw/source_fixes.csv). Of
-    5,357 rows in raw/trait_data.csv, 3,102 are mapped (1,991 from the
-    taxa's own descriptions, 857 copied from the genus, 254
-    inherited from the species by its varieties) and 2,255 are unmapped:
-    1,772 description clauses and 483 sentences of the later sections. The
-    most frequent unmapped characters are fruit symmetry and dried surface,
-    the accrescent fruit calyx (lobe number, shape, size, indumentum),
-    lateral vein number, looping and relief, intercostal venation, midrib
-    relief, dried leaf colour, twig indumentum and colour, and the fruit
-    stalk length (summary in raw/unmapped_terms.csv). Type and figure
-    specimens are in raw/Ng_2002_vouchers.csv (151 type rows for 80 taxa and
-    45 rows from the six figure captions; transcribed in one pass and
-    spot-checked only).
+    region, var. curranii, scored at variety rank. The 15 varieties of D.
+    ferruginescens, lanceifolia, penibukanensis, pilosanthera, toposia and
+    venosa are described only inside the keys to varieties and are not
+    scored; their text is kept as unmapped rows (question 1). D. sororia
+    (Excluded species, p. 100; = Ilex borneensis) and D. curranii var.
+    kalimantanensis (Notes, p. 52; Kalimantan only) are not scored. All are
+    listed in raw/taxon_flags.csv. The genus description is kept as
+    genus-rank records as well as copied to member taxa. Species and variety
+    values have population region Sabah and Sarawak (TFSS guide). One source
+    repair fixes a spelling (raw/source_fixes.csv). Of 4,912 rows in
+    raw/trait_data.csv, 2,569 are mapped (1,864 from the taxa's own
+    descriptions, 705 copied from the genus) and 2,343 are unmapped: 1,674
+    description clauses and 669 sentences of the later sections. The most
+    frequent unmapped characters are fruit symmetry and dried surface, the
+    accrescent fruit calyx (lobe number, shape, size, indumentum), lateral
+    vein number, looping and relief, intercostal venation, midrib relief,
+    dried leaf colour, twig indumentum and colour, and the fruit stalk
+    length (summary in raw/unmapped_terms.csv). Type and figure specimens
+    are in raw/Ng_2002_vouchers.csv (151 type rows for 80 taxa and 45 rows
+    from the six figure captions; transcribed in one pass and spot-checked
+    only).
 identifiers: .na
 locations: .na
 contexts:
@@ -641,6 +639,12 @@ substitutions:
   - trait_name: leaf_base_shape
     find: 'rounded cuneate subcordate'
     replace: 'rounded cuneate cordate'
+  - trait_name: leaf_shape
+    find: elliptic rhombic
+    replace: elliptical rhomboidal
+  - trait_name: leaf_shape
+    find: rhombic
+    replace: rhomboidal
 taxonomic_updates:
   - find: Diospyros brainiana
     replace: Diospyros sp. [Diospyros brainiana; Ng_2002]
@@ -656,21 +660,6 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
     taxonomic_resolution: species
-  - find: Diospyros lanceifolia var. consanguinea
-    replace: Diospyros lanceifolia
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Diospyros lanceifolia var. renageorgei
-    replace: Diospyros lanceifolia
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
-  - find: Diospyros pilosanthera var. pilosanthera
-    replace: Diospyros pilosanthera
-    reason: Exact match of the first two words of the taxon name to a synonymous canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
   - find: Diospyros piscicarpa
     replace: Diospyros piscicapa
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
@@ -681,25 +670,18 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
       and filler words are removed in WCVP (WCVP version 16)
     taxonomic_resolution: species
-  - find: Diospyros toposia var. toposia
-    replace: Diospyros toposia
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name in WCVP (WCVP version 16)
-    taxonomic_resolution: species
 exclude_observations: .na
 questions:
   question1: |
-    Varieties described inside the keys to varieties. For D. curranii,
-    ferruginescens, lanceifolia, penibukanensis and pilosanthera the
-    variety names, their short descriptions, distribution and notes are
-    printed inside the key to varieties, between its couplets, not as
-    separate treatments after the species. They are scored at variety
-    rank, and each variety inherits the species values it is silent on (11
-    varieties; about 160 rows of their own). The varieties of D. toposia
-    and D. venosa and D. ferruginescens var. ferruginescens have only a
-    distribution in the key and inherit all species values. Confirm that key
-    text may be scored for these varieties, or ask for variety rows to be
-    dropped.
+    Varieties described inside the keys to varieties. For D. ferruginescens,
+    lanceifolia, penibukanensis and pilosanthera the variety names, their
+    short descriptions, distribution and notes are printed inside the key to
+    varieties, between its couplets, not as separate treatments after the
+    species. The varieties of D. toposia and D. venosa and D. ferruginescens
+    var. ferruginescens have only a distribution in the key. May key text be
+    scored for these varieties? Answered (user, 2026-12-07): a taxon
+    described only inside a key is not scored; its text is kept as unmapped
+    rows. Applied in the wave 7 follow-up (#262).
   question2: |
     Calyx lobe number as merism. Ng gives the number of calyx lobes or
     teeth of male and female flowers ("calyx divided into 4 lobes", "into 3

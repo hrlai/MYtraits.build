@@ -195,8 +195,8 @@ Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,Twigs terete,terete,terete,mode,,"Description, p.439",13,439,,Tawan_2004,terete,inferred_from_species
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,plant_height,x,18--40 m tall,18,18,minimum,m,"Description, p.439",13,439,,Tawan_2004,18,inferred_from_species
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,plant_height,x,18--40 m tall,40,40,maximum,m,"Description, p.439",13,439,,Tawan_2004,40,inferred_from_species
-Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--60 cm diameter,30,30,minimum,cm,"Description, p.439",13,439,,Tawan_2004,30,inferred_from_species
-Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--60 cm diameter,60,60,maximum,cm,"Description, p.439",13,439,,Tawan_2004,60,inferred_from_species
+Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--60 cm diameter,30,30,minimum,cm,"Description, p.439",13,439,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--60 cm diameter,60,60,maximum,cm,"Description, p.439",13,439,Trunk diameter; no height of measurement stated.,Tawan_2004,60,inferred_from_species
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--13 cm,6,6,minimum,cm,"Description, p.439",13,439,Dimension 1 of '6--13 × 2.5--5.5 cm' interpreted as length.,Tawan_2004,6,inferred_from_species
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--13 cm,13,13,maximum,cm,"Description, p.439",13,439,Dimension 1 of '6--13 × 2.5--5.5 cm' interpreted as length.,Tawan_2004,13,inferred_from_species
 Aetoxylon sympetalum,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--5.5 cm,2.5,2.5,minimum,cm,"Description, p.439",13,439,Dimension 2 of '6--13 × 2.5--5.5 cm' interpreted as width.,Tawan_2004,2.5,inferred_from_species
@@ -257,8 +257,8 @@ Amyxa pluricornis,species,species,genus,,,,,seed_surface_texture,x,smooth,smooth
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,Twigs terete,terete,terete,mode,,"Description, p.440",14,440,,Tawan_2004,terete,inferred_from_species
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,plant_height,x,10--21 m tall,10,10,minimum,m,"Description, p.440",14,440,,Tawan_2004,10,inferred_from_species
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,plant_height,x,10--21 m tall,21,21,maximum,m,"Description, p.440",14,440,,Tawan_2004,21,inferred_from_species
-Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10--30 cm diameter,10,10,minimum,cm,"Description, p.440",14,440,,Tawan_2004,10,inferred_from_species
-Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10--30 cm diameter,30,30,maximum,cm,"Description, p.440",14,440,,Tawan_2004,30,inferred_from_species
+Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10--30 cm diameter,10,10,minimum,cm,"Description, p.440",14,440,Trunk diameter; no height of measurement stated.,Tawan_2004,10,inferred_from_species
+Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10--30 cm diameter,30,30,maximum,cm,"Description, p.440",14,440,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,8,8,minimum,cm,"Description, p.440",14,440,Dimension 1 of '8--15 × 3--5 cm' interpreted as length.,Tawan_2004,8,inferred_from_species
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,15,15,maximum,cm,"Description, p.440",14,440,Dimension 1 of '8--15 × 3--5 cm' interpreted as length.,Tawan_2004,15,inferred_from_species
 Amyxa pluricornis,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--5 cm,3,3,minimum,cm,"Description, p.440",14,440,Dimension 2 of '8--15 × 3--5 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -317,7 +317,7 @@ Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,seed_shape,x,ovoid,ov
 Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,seed_surface_hairs,x,sparsely puberulous,puberulous,hairs,mode,,"Description, p.445",19,445,,Tawan_2004,puberulous,inferred_from_species
 Aquilaria beccariana,species,species,,sometimes,Sabah and Sarawak,,,stem_base_form,x,trunk sometimes fluted at base,fluted,fluted,mode,,"Description, p.445",19,445,,Tawan_2004,fluted,inferred_from_species
 Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.445",19,445,,Tawan_2004,20,inferred_from_species
-Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 36 cm diameter,36,36,maximum,cm,"Description, p.445",19,445,,Tawan_2004,36,inferred_from_species
+Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 36 cm diameter,36,36,maximum,cm,"Description, p.445",19,445,Trunk diameter; no height of measurement stated.,Tawan_2004,36,inferred_from_species
 Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--27 cm,7,7,minimum,cm,"Description, p.445",19,445,Dimension 1 of '7--27 × 3--8 cm' interpreted as length.,Tawan_2004,7,inferred_from_species
 Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--27 cm,27,27,maximum,cm,"Description, p.445",19,445,Dimension 1 of '7--27 × 3--8 cm' interpreted as length.,Tawan_2004,27,inferred_from_species
 Aquilaria beccariana,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--8 cm,3,3,minimum,cm,"Description, p.445",19,445,Dimension 2 of '7--27 × 3--8 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -354,7 +354,7 @@ Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade e
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,leaf_surface_reflectivity,x,shining on both surfaces,shining,shiny,mode,,"Description, p.445",19,445,,Tawan_2004,shining,inferred_from_species
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree to 40 m tall,tree,tree,mode,,"Description, p.445",19,445,,Tawan_2004,tree,inferred_from_species
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.445",19,445,,Tawan_2004,40,inferred_from_species
-Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.445",19,445,,Tawan_2004,60,inferred_from_species
+Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.445",19,445,Trunk diameter; no height of measurement stated.,Tawan_2004,60,inferred_from_species
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--7 cm,6,6,minimum,cm,"Description, p.445",19,445,Dimension 1 of '6--7 × 3--4 cm' interpreted as length.,Tawan_2004,6,inferred_from_species
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--7 cm,7,7,maximum,cm,"Description, p.445",19,445,Dimension 1 of '6--7 × 3--4 cm' interpreted as length.,Tawan_2004,7,inferred_from_species
 Aquilaria malaccensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--4 cm,3,3,minimum,cm,"Description, p.445",19,445,Dimension 2 of '6--7 × 3--4 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -411,7 +411,7 @@ Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,seed_shape,x,Seeds ov
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,seed_surface_hairs,x,hairy,hairy,hairs,mode,,"Description, p.446",20,446,,Tawan_2004,hairy,inferred_from_species
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,stem_hairs,x,pubescent,pubescent,hairy,mode,,"Description, p.446",20,446,,Tawan_2004,pubescent,inferred_from_species
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,plant_height,x,c. 21 m tall,21,21,mean,m,"Description, p.446",20,446,,Tawan_2004,21,inferred_from_species
-Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,c. 25 cm diameter,25,25,mean,cm,"Description, p.446",20,446,,Tawan_2004,25,inferred_from_species
+Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,stem_diameter,x,c. 25 cm diameter,25,25,mean,cm,"Description, p.446",20,446,Trunk diameter; no height of measurement stated.,Tawan_2004,25,inferred_from_species
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--7.5 cm,5,5,minimum,cm,"Description, p.446",20,446,Dimension 1 of '5--7.5 × 2.3--3.5 cm' interpreted as length.,Tawan_2004,5,inferred_from_species
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--7.5 cm,7.5,7.5,maximum,cm,"Description, p.446",20,446,Dimension 1 of '5--7.5 × 2.3--3.5 cm' interpreted as length.,Tawan_2004,7.5,inferred_from_species
 Aquilaria microcarpa,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.3--3.5 cm,2.3,2.3,minimum,cm,"Description, p.446",20,446,Dimension 2 of '5--7.5 × 2.3--3.5 cm' interpreted as width.,Tawan_2004,2.3,inferred_from_species
@@ -468,8 +468,8 @@ Gonystylus affinis,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,g
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,Twigs terete,terete,terete,mode,,"Description, p.452",26,452,,Tawan_2004,terete,inferred_from_species
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,,plant_height,x,20--50 m tall,20,20,minimum,m,"Description, p.452",26,452,,Tawan_2004,20,inferred_from_species
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,,plant_height,x,20--50 m tall,50,50,maximum,m,"Description, p.452",26,452,,Tawan_2004,50,inferred_from_species
-Gonystylus affinis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,25--80 cm diameter,25,25,minimum,cm,"Description, p.452",26,452,,Tawan_2004,25,inferred_from_species
-Gonystylus affinis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,25--80 cm diameter,80,80,maximum,cm,"Description, p.452",26,452,,Tawan_2004,80,inferred_from_species
+Gonystylus affinis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,25--80 cm diameter,25,25,minimum,cm,"Description, p.452",26,452,Trunk diameter; no height of measurement stated.,Tawan_2004,25,inferred_from_species
+Gonystylus affinis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,25--80 cm diameter,80,80,maximum,cm,"Description, p.452",26,452,Trunk diameter; no height of measurement stated.,Tawan_2004,80,inferred_from_species
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--16 cm,12,12,minimum,cm,"Description, p.452",26,452,Dimension 1 of '12--16 × 5--6.5 cm' interpreted as length.,Tawan_2004,12,inferred_from_species
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--16 cm,16,16,maximum,cm,"Description, p.452",26,452,Dimension 1 of '12--16 × 5--6.5 cm' interpreted as length.,Tawan_2004,16,inferred_from_species
 Gonystylus affinis,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--6.5 cm,5,5,minimum,cm,"Description, p.452",26,452,Dimension 2 of '12--16 × 5--6.5 cm' interpreted as width.,Tawan_2004,5,inferred_from_species
@@ -644,8 +644,8 @@ Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tr
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.454",28,454,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,plant_height,x,25--50 m tall,25,25,minimum,m,"Description, p.454",28,454,,Tawan_2004,25,inferred_from_species
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,plant_height,x,25--50 m tall,50,50,maximum,m,"Description, p.454",28,454,,Tawan_2004,50,inferred_from_species
-Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--100 cm diameter,30,30,minimum,cm,"Description, p.454",28,454,,Tawan_2004,30,inferred_from_species
-Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--100 cm diameter,100,100,maximum,cm,"Description, p.454",28,454,,Tawan_2004,100,inferred_from_species
+Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--100 cm diameter,30,30,minimum,cm,"Description, p.454",28,454,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--100 cm diameter,100,100,maximum,cm,"Description, p.454",28,454,Trunk diameter; no height of measurement stated.,Tawan_2004,100,inferred_from_species
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--15 cm,4,4,minimum,cm,"Description, p.454",28,454,Dimension 1 of '4--15 × 2--7 cm' interpreted as length.,Tawan_2004,4,inferred_from_species
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--15 cm,15,15,maximum,cm,"Description, p.454",28,454,Dimension 1 of '4--15 × 2--7 cm' interpreted as length.,Tawan_2004,15,inferred_from_species
 Gonystylus bancanus,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--7 cm,2,2,minimum,cm,"Description, p.454",28,454,Dimension 2 of '4--15 × 2--7 cm' interpreted as width.,Tawan_2004,2,inferred_from_species
@@ -719,7 +719,7 @@ Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,stem_base_form,x,sl
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.455",29,455,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,plant_height,x,24--35 m tall,24,24,minimum,m,"Description, p.455",29,455,,Tawan_2004,24,inferred_from_species
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,plant_height,x,24--35 m tall,35,35,maximum,m,"Description, p.455",29,455,,Tawan_2004,35,inferred_from_species
-Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.455",29,455,,Tawan_2004,60,inferred_from_species
+Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.455",29,455,Trunk diameter; no height of measurement stated.,Tawan_2004,60,inferred_from_species
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,leaf_length,x,15--22 cm,15,15,minimum,cm,"Description, p.455",29,455,Dimension 1 of '15--22 × 5--8 cm' interpreted as length.,Tawan_2004,15,inferred_from_species
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,leaf_length,x,15--22 cm,22,22,maximum,cm,"Description, p.455",29,455,Dimension 1 of '15--22 × 5--8 cm' interpreted as length.,Tawan_2004,22,inferred_from_species
 Gonystylus borneënsis,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--8 cm,5,5,minimum,cm,"Description, p.455",29,455,Dimension 2 of '15--22 × 5--8 cm' interpreted as width.,Tawan_2004,5,inferred_from_species
@@ -778,8 +778,8 @@ Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,stem_base_form,x,bu
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.456",30,456,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,plant_height,x,20--40 m tall,20,20,minimum,m,"Description, p.456",30,456,,Tawan_2004,20,inferred_from_species
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,plant_height,x,20--40 m tall,40,40,maximum,m,"Description, p.456",30,456,,Tawan_2004,40,inferred_from_species
-Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--100 cm diameter,30,30,minimum,cm,"Description, p.456",30,456,,Tawan_2004,30,inferred_from_species
-Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--100 cm diameter,100,100,maximum,cm,"Description, p.456",30,456,,Tawan_2004,100,inferred_from_species
+Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--100 cm diameter,30,30,minimum,cm,"Description, p.456",30,456,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--100 cm diameter,100,100,maximum,cm,"Description, p.456",30,456,Trunk diameter; no height of measurement stated.,Tawan_2004,100,inferred_from_species
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,leaf_length,x,14--26 cm,14,14,minimum,cm,"Description, p.456",30,456,Dimension 1 of '14--26 × 5--10 cm' interpreted as length.,Tawan_2004,14,inferred_from_species
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,leaf_length,x,14--26 cm,26,26,maximum,cm,"Description, p.456",30,456,Dimension 1 of '14--26 × 5--10 cm' interpreted as length.,Tawan_2004,26,inferred_from_species
 Gonystylus brunnescens,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--10 cm,5,5,minimum,cm,"Description, p.456",30,456,Dimension 2 of '14--26 × 5--10 cm' interpreted as width.,Tawan_2004,5,inferred_from_species
@@ -838,8 +838,8 @@ Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,seed_surface_ref
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.457",31,457,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,plant_height,x,6--10 m tall,6,6,minimum,m,"Description, p.457",31,457,,Tawan_2004,6,inferred_from_species
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,plant_height,x,6--10 m tall,10,10,maximum,m,"Description, p.457",31,457,,Tawan_2004,10,inferred_from_species
-Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10--25 cm diameter,10,10,minimum,cm,"Description, p.457",31,457,,Tawan_2004,10,inferred_from_species
-Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10--25 cm diameter,25,25,maximum,cm,"Description, p.457",31,457,,Tawan_2004,25,inferred_from_species
+Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10--25 cm diameter,10,10,minimum,cm,"Description, p.457",31,457,Trunk diameter; no height of measurement stated.,Tawan_2004,10,inferred_from_species
+Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10--25 cm diameter,25,25,maximum,cm,"Description, p.457",31,457,Trunk diameter; no height of measurement stated.,Tawan_2004,25,inferred_from_species
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,leaf_length,x,30--40 cm,30,30,minimum,cm,"Description, p.457",31,457,Dimension 1 of '30--40 × 8--12 cm' interpreted as length.,Tawan_2004,30,inferred_from_species
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,leaf_length,x,30--40 cm,40,40,maximum,cm,"Description, p.457",31,457,Dimension 1 of '30--40 × 8--12 cm' interpreted as length.,Tawan_2004,40,inferred_from_species
 Gonystylus calophylloides,species,species,,,Sabah and Sarawak,,,leaf_width,x,8--12 cm,8,8,minimum,cm,"Description, p.457",31,457,Dimension 2 of '30--40 × 8--12 cm' interpreted as width.,Tawan_2004,8,inferred_from_species
@@ -942,8 +942,8 @@ Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,plant_growth_form
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttresses to 2 m tall,buttress,buttressed,mode,,"Description, p.458",32,458,,Tawan_2004,buttress,inferred_from_species
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,plant_height,x,20--40 m tall,20,20,minimum,m,"Description, p.458",32,458,,Tawan_2004,20,inferred_from_species
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,plant_height,x,20--40 m tall,40,40,maximum,m,"Description, p.458",32,458,,Tawan_2004,40,inferred_from_species
-Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--80 cm diameter,30,30,minimum,cm,"Description, p.458",32,458,,Tawan_2004,30,inferred_from_species
-Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--80 cm diameter,80,80,maximum,cm,"Description, p.458",32,458,,Tawan_2004,80,inferred_from_species
+Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--80 cm diameter,30,30,minimum,cm,"Description, p.458",32,458,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--80 cm diameter,80,80,maximum,cm,"Description, p.458",32,458,Trunk diameter; no height of measurement stated.,Tawan_2004,80,inferred_from_species
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--21 cm,10,10,minimum,cm,"Description, p.458",32,458,Dimension 1 of '10--21 × 4--10 cm' interpreted as length.,Tawan_2004,10,inferred_from_species
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--21 cm,21,21,maximum,cm,"Description, p.458",32,458,Dimension 1 of '10--21 × 4--10 cm' interpreted as length.,Tawan_2004,21,inferred_from_species
 Gonystylus consanguineus,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--10 cm,4,4,minimum,cm,"Description, p.458",32,458,Dimension 2 of '10--21 × 4--10 cm' interpreted as width.,Tawan_2004,4,inferred_from_species
@@ -994,8 +994,8 @@ Gonystylus costalis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade obl
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree,tree,tree,mode,,"Description, p.459",33,459,,Tawan_2004,tree,inferred_from_species
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,plant_height,x,5--10 m tall,5,5,minimum,m,"Description, p.459",33,459,,Tawan_2004,5,inferred_from_species
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,plant_height,x,5--10 m tall,10,10,maximum,m,"Description, p.459",33,459,,Tawan_2004,10,inferred_from_species
-Gonystylus costalis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,8--10 cm diameter,8,8,minimum,cm,"Description, p.459",33,459,,Tawan_2004,8,inferred_from_species
-Gonystylus costalis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,8--10 cm diameter,10,10,maximum,cm,"Description, p.459",33,459,,Tawan_2004,10,inferred_from_species
+Gonystylus costalis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,8--10 cm diameter,8,8,minimum,cm,"Description, p.459",33,459,Trunk diameter; no height of measurement stated.,Tawan_2004,8,inferred_from_species
+Gonystylus costalis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,8--10 cm diameter,10,10,maximum,cm,"Description, p.459",33,459,Trunk diameter; no height of measurement stated.,Tawan_2004,10,inferred_from_species
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--45 cm,25,25,minimum,cm,"Description, p.459",33,459,Dimension 1 of '25--45 × 8--14 cm' interpreted as length.,Tawan_2004,25,inferred_from_species
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--45 cm,45,45,maximum,cm,"Description, p.459",33,459,Dimension 1 of '25--45 × 8--14 cm' interpreted as length.,Tawan_2004,45,inferred_from_species
 Gonystylus costalis,species,species,,,Sabah and Sarawak,,,leaf_width,x,8--14 cm,8,8,minimum,cm,"Description, p.459",33,459,Dimension 2 of '25--45 × 8--14 cm' interpreted as width.,Tawan_2004,8,inferred_from_species
@@ -1091,7 +1091,7 @@ Gonystylus eximius,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade elli
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree,tree,tree,mode,,"Description, p.460",34,460,,Tawan_2004,tree,inferred_from_species
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,terete,terete,terete,mode,,"Description, p.460",34,460,,Tawan_2004,terete,inferred_from_species
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,,plant_height,x,to 5 m tall,5,5,maximum,m,"Description, p.460",34,460,,Tawan_2004,5,inferred_from_species
-Gonystylus eximius,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10 cm diameter,10,10,mean,cm,"Description, p.460",34,460,,Tawan_2004,10,inferred_from_species
+Gonystylus eximius,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10 cm diameter,10,10,mean,cm,"Description, p.460",34,460,Trunk diameter; no height of measurement stated.,Tawan_2004,10,inferred_from_species
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,,leaf_length,x,33--48 cm,33,33,minimum,cm,"Description, p.460",34,460,Dimension 1 of '33--48 × 9--15 cm' interpreted as length.,Tawan_2004,33,inferred_from_species
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,,leaf_length,x,33--48 cm,48,48,maximum,cm,"Description, p.460",34,460,Dimension 1 of '33--48 × 9--15 cm' interpreted as length.,Tawan_2004,48,inferred_from_species
 Gonystylus eximius,species,species,,,Sabah and Sarawak,,,leaf_width,x,9--15 cm,9,9,minimum,cm,"Description, p.460",34,460,Dimension 2 of '33--48 × 9--15 cm' interpreted as width.,Tawan_2004,9,inferred_from_species
@@ -1154,8 +1154,8 @@ Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttr
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.461",35,461,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,plant_height,x,30--55 m tall,30,30,minimum,m,"Description, p.461",35,461,,Tawan_2004,30,inferred_from_species
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,plant_height,x,30--55 m tall,55,55,maximum,m,"Description, p.461",35,461,,Tawan_2004,55,inferred_from_species
-Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40--80 cm diameter,40,40,minimum,cm,"Description, p.461",35,461,,Tawan_2004,40,inferred_from_species
-Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40--80 cm diameter,80,80,maximum,cm,"Description, p.461",35,461,,Tawan_2004,80,inferred_from_species
+Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,40--80 cm diameter,40,40,minimum,cm,"Description, p.461",35,461,Trunk diameter; no height of measurement stated.,Tawan_2004,40,inferred_from_species
+Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,40--80 cm diameter,80,80,maximum,cm,"Description, p.461",35,461,Trunk diameter; no height of measurement stated.,Tawan_2004,80,inferred_from_species
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12 cm,5,5,minimum,cm,"Description, p.461",35,461,Dimension 1 of '5--12 × 2--5 cm' interpreted as length.,Tawan_2004,5,inferred_from_species
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12 cm,12,12,maximum,cm,"Description, p.461",35,461,Dimension 1 of '5--12 × 2--5 cm' interpreted as length.,Tawan_2004,12,inferred_from_species
 Gonystylus forbesii,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--5 cm,2,2,minimum,cm,"Description, p.461",35,461,Dimension 2 of '5--12 × 2--5 cm' interpreted as width.,Tawan_2004,2,inferred_from_species
@@ -1220,7 +1220,7 @@ Gonystylus keithii,species,species,,,Sabah and Sarawak,,,seed_surface_reflectivi
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x,testa smooth,smooth,smooth,mode,,"Description, p.463",37,463,,Tawan_2004,smooth,inferred_from_species
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.463",37,463,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.463",37,463,,Tawan_2004,25,inferred_from_species
-Gonystylus keithii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 46 cm diameter,46,46,maximum,cm,"Description, p.463",37,463,,Tawan_2004,46,inferred_from_species
+Gonystylus keithii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 46 cm diameter,46,46,maximum,cm,"Description, p.463",37,463,Trunk diameter; no height of measurement stated.,Tawan_2004,46,inferred_from_species
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,leaf_length,x,13--24 cm,13,13,minimum,cm,"Description, p.463",37,463,Dimension 1 of '13--24 × 4--9 cm' interpreted as length.,Tawan_2004,13,inferred_from_species
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,leaf_length,x,13--24 cm,24,24,maximum,cm,"Description, p.463",37,463,Dimension 1 of '13--24 × 4--9 cm' interpreted as length.,Tawan_2004,24,inferred_from_species
 Gonystylus keithii,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--9 cm,4,4,minimum,cm,"Description, p.463",37,463,Dimension 2 of '13--24 × 4--9 cm' interpreted as width.,Tawan_2004,4,inferred_from_species
@@ -1285,8 +1285,8 @@ Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,Twigs terete,terete,terete,mode,,"Description, p.463",37,463,,Tawan_2004,terete,inferred_from_species
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,plant_height,x,27--36 m tall,27,27,minimum,m,"Description, p.463",37,463,,Tawan_2004,27,inferred_from_species
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,plant_height,x,27--36 m tall,36,36,maximum,m,"Description, p.463",37,463,,Tawan_2004,36,inferred_from_species
-Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--45 cm diameter,30,30,minimum,cm,"Description, p.463",37,463,,Tawan_2004,30,inferred_from_species
-Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--45 cm diameter,45,45,maximum,cm,"Description, p.463",37,463,,Tawan_2004,45,inferred_from_species
+Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--45 cm diameter,30,30,minimum,cm,"Description, p.463",37,463,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--45 cm diameter,45,45,maximum,cm,"Description, p.463",37,463,Trunk diameter; no height of measurement stated.,Tawan_2004,45,inferred_from_species
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--20 cm,10,10,minimum,cm,"Description, p.463",37,463,Dimension 1 of '10--20 × 4--8 cm' interpreted as length.,Tawan_2004,10,inferred_from_species
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--20 cm,20,20,maximum,cm,"Description, p.463",37,463,Dimension 1 of '10--20 × 4--8 cm' interpreted as length.,Tawan_2004,20,inferred_from_species
 Gonystylus lucidulus,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--8 cm,4,4,minimum,cm,"Description, p.463",37,463,Dimension 2 of '10--20 × 4--8 cm' interpreted as width.,Tawan_2004,4,inferred_from_species
@@ -1346,7 +1346,7 @@ Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,plant_growth_form,
 Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttresses to 3 m tall,buttress,buttressed,mode,,"Description, p.464",38,464,,Tawan_2004,buttress,inferred_from_species
 Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.464",38,464,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 45 m tall,45,45,maximum,m,"Description, p.464",38,464,,Tawan_2004,45,inferred_from_species
-Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 100 cm diameter,100,100,maximum,cm,"Description, p.464",38,464,,Tawan_2004,100,inferred_from_species
+Gonystylus macrophyllus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 100 cm diameter,100,100,maximum,cm,"Description, p.464",38,464,Trunk diameter; no height of measurement stated.,Tawan_2004,100,inferred_from_species
 Gonystylus macrophyllus,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(3--)13--28(--40) cm,13,13,minimum,cm,"Description, p.464",38,464,Dimension 1 of '(3--)13--28(--40) × (2--)5--9(--15) cm' interpreted as length.,Tawan_2004,13,inferred_from_species
 Gonystylus macrophyllus,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(3--)13--28(--40) cm,28,28,maximum,cm,"Description, p.464",38,464,Dimension 1 of '(3--)13--28(--40) × (2--)5--9(--15) cm' interpreted as length.,Tawan_2004,28,inferred_from_species
 Gonystylus macrophyllus,species,species,,extreme_range,Sabah and Sarawak,,,leaf_length,x,(3--)13--28(--40) cm,3,3,minimum,cm,"Description, p.464",38,464,Dimension 1 of '(3--)13--28(--40) × (2--)5--9(--15) cm' interpreted as length.,Tawan_2004,3,inferred_from_species
@@ -1426,8 +1426,8 @@ Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.465",39,465,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,plant_height,x,27--40 m tall,27,27,minimum,m,"Description, p.465",39,465,,Tawan_2004,27,inferred_from_species
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,plant_height,x,27--40 m tall,40,40,maximum,m,"Description, p.465",39,465,,Tawan_2004,40,inferred_from_species
-Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,50--80 cm diameter,50,50,minimum,cm,"Description, p.465",39,465,,Tawan_2004,50,inferred_from_species
-Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,50--80 cm diameter,80,80,maximum,cm,"Description, p.465",39,465,,Tawan_2004,80,inferred_from_species
+Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,stem_diameter,x,50--80 cm diameter,50,50,minimum,cm,"Description, p.465",39,465,Trunk diameter; no height of measurement stated.,Tawan_2004,50,inferred_from_species
+Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,stem_diameter,x,50--80 cm diameter,80,80,maximum,cm,"Description, p.465",39,465,Trunk diameter; no height of measurement stated.,Tawan_2004,80,inferred_from_species
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,8,8,minimum,cm,"Description, p.465",39,465,Dimension 1 of '8--15 × 4--8 cm' interpreted as length.,Tawan_2004,8,inferred_from_species
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,15,15,maximum,cm,"Description, p.465",39,465,Dimension 1 of '8--15 × 4--8 cm' interpreted as length.,Tawan_2004,15,inferred_from_species
 Gonystylus maingayi,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--8 cm,4,4,minimum,cm,"Description, p.465",39,465,Dimension 2 of '8--15 × 4--8 cm' interpreted as width.,Tawan_2004,4,inferred_from_species
@@ -1490,8 +1490,8 @@ Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.466",40,466,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,plant_height,x,18--25 m tall,18,18,minimum,m,"Description, p.466",40,466,,Tawan_2004,18,inferred_from_species
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,plant_height,x,18--25 m tall,25,25,maximum,m,"Description, p.466",40,466,,Tawan_2004,25,inferred_from_species
-Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--60 cm diameter,30,30,minimum,cm,"Description, p.466",40,466,,Tawan_2004,30,inferred_from_species
-Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30--60 cm diameter,60,60,maximum,cm,"Description, p.466",40,466,,Tawan_2004,60,inferred_from_species
+Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--60 cm diameter,30,30,minimum,cm,"Description, p.466",40,466,Trunk diameter; no height of measurement stated.,Tawan_2004,30,inferred_from_species
+Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30--60 cm diameter,60,60,maximum,cm,"Description, p.466",40,466,Trunk diameter; no height of measurement stated.,Tawan_2004,60,inferred_from_species
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--15 cm,7,7,minimum,cm,"Description, p.466",40,466,Dimension 1 of '7--15 × 3--6 cm' interpreted as length.,Tawan_2004,7,inferred_from_species
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--15 cm,15,15,maximum,cm,"Description, p.466",40,466,Dimension 1 of '7--15 × 3--6 cm' interpreted as length.,Tawan_2004,15,inferred_from_species
 Gonystylus micranthus,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--6 cm,3,3,minimum,cm,"Description, p.466",40,466,Dimension 2 of '7--15 × 3--6 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -1549,7 +1549,7 @@ Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Sm
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.467",41,467,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,twigs,stem_shape,x,Twigs terete,terete,terete,mode,,"Description, p.467",41,467,,Tawan_2004,terete,inferred_from_species
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 5 m tall,5,5,maximum,m,"Description, p.467",41,467,,Tawan_2004,5,inferred_from_species
-Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10 cm diameter,10,10,mean,cm,"Description, p.467",41,467,,Tawan_2004,10,inferred_from_species
+Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10 cm diameter,10,10,mean,cm,"Description, p.467",41,467,Trunk diameter; no height of measurement stated.,Tawan_2004,10,inferred_from_species
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--32 cm,25,25,minimum,cm,"Description, p.467",41,467,Dimension 1 of '25--32 × 6--8 cm' interpreted as length.,Tawan_2004,25,inferred_from_species
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--32 cm,32,32,maximum,cm,"Description, p.467",41,467,Dimension 1 of '25--32 × 6--8 cm' interpreted as length.,Tawan_2004,32,inferred_from_species
 Gonystylus nervosus,species,species,,,Sabah and Sarawak,,,leaf_width,x,6--8 cm,6,6,minimum,cm,"Description, p.467",41,467,Dimension 2 of '25--32 × 6--8 cm' interpreted as width.,Tawan_2004,6,inferred_from_species
@@ -1626,7 +1626,7 @@ Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade ell
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree to 10 m tall,tree,tree,mode,,"Description, p.468",42,468,,Tawan_2004,tree,inferred_from_species
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.468",42,468,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.468",42,468,,Tawan_2004,10,inferred_from_species
-Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,20 cm diameter,20,20,mean,cm,"Description, p.468",42,468,,Tawan_2004,20,inferred_from_species
+Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,20 cm diameter,20,20,mean,cm,"Description, p.468",42,468,Trunk diameter; no height of measurement stated.,Tawan_2004,20,inferred_from_species
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--18 cm,9,9,minimum,cm,"Description, p.468",42,468,Dimension 1 of '9--18 × 3--6 cm' interpreted as length.,Tawan_2004,9,inferred_from_species
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--18 cm,18,18,maximum,cm,"Description, p.468",42,468,Dimension 1 of '9--18 × 3--6 cm' interpreted as length.,Tawan_2004,18,inferred_from_species
 Gonystylus othmanii,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--6 cm,3,3,minimum,cm,"Description, p.468",42,468,Dimension 2 of '9--18 × 3--6 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -1680,7 +1680,7 @@ Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,x,
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade oblong-elliptic to almost oblong,oblong elliptic,oblong elliptical,mode,,"Description, p.469",43,469,,Tawan_2004,oblong elliptic,inferred_from_species
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree to 10 m tall,tree,tree,mode,,"Description, p.469",43,469,,Tawan_2004,tree,inferred_from_species
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.469",43,469,,Tawan_2004,10,inferred_from_species
-Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,12.5 cm diameter,12.5,12.5,mean,cm,"Description, p.469",43,469,,Tawan_2004,12.5,inferred_from_species
+Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,12.5 cm diameter,12.5,12.5,mean,cm,"Description, p.469",43,469,Trunk diameter; no height of measurement stated.,Tawan_2004,12.5,inferred_from_species
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--12 cm,8,8,minimum,cm,"Description, p.469",43,469,Dimension 1 of '8--12 × 2--4 cm' interpreted as length.,Tawan_2004,8,inferred_from_species
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--12 cm,12,12,maximum,cm,"Description, p.469",43,469,Dimension 1 of '8--12 × 2--4 cm' interpreted as length.,Tawan_2004,12,inferred_from_species
 Gonystylus pendulus,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--4 cm,2,2,minimum,cm,"Description, p.469",43,469,Dimension 2 of '8--12 × 2--4 cm' interpreted as width.,Tawan_2004,2,inferred_from_species
@@ -1728,7 +1728,7 @@ Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade 
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree c. 25 m tall,tree,tree,mode,,"Description, p.469",43,469,,Tawan_2004,tree,inferred_from_species
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,stem_hairs,x,densely golden-brown tomentellous,tomentellous,hairy,mode,,"Description, p.469",43,469,,Tawan_2004,tomentellous,inferred_from_species
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,plant_height,x,c. 25 m tall,25,25,mean,m,"Description, p.469",43,469,,Tawan_2004,25,inferred_from_species
-Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 50 cm diameter,50,50,maximum,cm,"Description, p.469",43,469,,Tawan_2004,50,inferred_from_species
+Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 50 cm diameter,50,50,maximum,cm,"Description, p.469",43,469,Trunk diameter; no height of measurement stated.,Tawan_2004,50,inferred_from_species
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--32 cm,25,25,minimum,cm,"Description, p.469",43,469,Dimension 1 of '25--32 × 8--15 cm' interpreted as length.,Tawan_2004,25,inferred_from_species
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,leaf_length,x,25--32 cm,32,32,maximum,cm,"Description, p.469",43,469,Dimension 1 of '25--32 × 8--15 cm' interpreted as length.,Tawan_2004,32,inferred_from_species
 Gonystylus spectabilis,species,species,,,Sabah and Sarawak,,,leaf_width,x,8--15 cm,8,8,minimum,cm,"Description, p.469",43,469,Dimension 2 of '25--32 × 8--15 cm' interpreted as width.,Tawan_2004,8,inferred_from_species
@@ -1779,7 +1779,7 @@ Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree to 15 m tall,tree,tree,mode,,"Description, p.470",44,470,,Tawan_2004,tree,inferred_from_species
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.470",44,470,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.470",44,470,,Tawan_2004,15,inferred_from_species
-Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 20 cm diameter,20,20,maximum,cm,"Description, p.470",44,470,,Tawan_2004,20,inferred_from_species
+Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 20 cm diameter,20,20,maximum,cm,"Description, p.470",44,470,Trunk diameter; no height of measurement stated.,Tawan_2004,20,inferred_from_species
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--20 cm,12,12,minimum,cm,"Description, p.470",44,470,Dimension 1 of '12--20 × 5--9 cm' interpreted as length.,Tawan_2004,12,inferred_from_species
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--20 cm,20,20,maximum,cm,"Description, p.470",44,470,Dimension 1 of '12--20 × 5--9 cm' interpreted as length.,Tawan_2004,20,inferred_from_species
 Gonystylus stenosepalus,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--9 cm,5,5,minimum,cm,"Description, p.470",44,470,Dimension 2 of '12--20 × 5--9 cm' interpreted as width.,Tawan_2004,5,inferred_from_species
@@ -1842,8 +1842,8 @@ Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,seed_surface_texture,
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttresses to 2.3 m tall,buttress,buttressed,mode,,"Description, p.473",47,473,,Tawan_2004,buttress,inferred_from_species
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,plant_height,x,25--35 m tall,25,25,minimum,m,"Description, p.473",47,473,,Tawan_2004,25,inferred_from_species
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,plant_height,x,25--35 m tall,35,35,maximum,m,"Description, p.473",47,473,,Tawan_2004,35,inferred_from_species
-Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,35--70 cm diameter,35,35,minimum,cm,"Description, p.473",47,473,,Tawan_2004,35,inferred_from_species
-Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,35--70 cm diameter,70,70,maximum,cm,"Description, p.473",47,473,,Tawan_2004,70,inferred_from_species
+Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,35--70 cm diameter,35,35,minimum,cm,"Description, p.473",47,473,Trunk diameter; no height of measurement stated.,Tawan_2004,35,inferred_from_species
+Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,35--70 cm diameter,70,70,maximum,cm,"Description, p.473",47,473,Trunk diameter; no height of measurement stated.,Tawan_2004,70,inferred_from_species
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--13 cm,8,8,minimum,cm,"Description, p.473",47,473,Dimension 1 of '8--13 × 4--6 cm' interpreted as length.,Tawan_2004,8,inferred_from_species
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--13 cm,13,13,maximum,cm,"Description, p.473",47,473,Dimension 1 of '8--13 × 4--6 cm' interpreted as length.,Tawan_2004,13,inferred_from_species
 Gonystylus velutinus,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--6 cm,4,4,minimum,cm,"Description, p.473",47,473,Dimension 2 of '8--13 × 4--6 cm' interpreted as width.,Tawan_2004,4,inferred_from_species
@@ -1913,8 +1913,8 @@ Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,stem_base_form,x,but
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Twigs glabrous,glabrous,glabrous,mode,,"Description, p.474",48,474,,Tawan_2004,glabrous,inferred_from_species
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,plant_height,x,30--36 m tall,30,30,minimum,m,"Description, p.474",48,474,,Tawan_2004,30,inferred_from_species
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,plant_height,x,30--36 m tall,36,36,maximum,m,"Description, p.474",48,474,,Tawan_2004,36,inferred_from_species
-Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40--80 cm diameter,40,40,minimum,cm,"Description, p.474",48,474,,Tawan_2004,40,inferred_from_species
-Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40--80 cm diameter,80,80,maximum,cm,"Description, p.474",48,474,,Tawan_2004,80,inferred_from_species
+Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,40--80 cm diameter,40,40,minimum,cm,"Description, p.474",48,474,Trunk diameter; no height of measurement stated.,Tawan_2004,40,inferred_from_species
+Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,40--80 cm diameter,80,80,maximum,cm,"Description, p.474",48,474,Trunk diameter; no height of measurement stated.,Tawan_2004,80,inferred_from_species
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,bark_thickness,x,3--5 mm thick,3,3,minimum,mm,"Description, p.474",48,474,,Tawan_2004,3,inferred_from_species
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,bark_thickness,x,3--5 mm thick,5,5,maximum,mm,"Description, p.474",48,474,,Tawan_2004,5,inferred_from_species
 Gonystylus xylocarpus,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--17 cm,7,7,minimum,cm,"Description, p.474",48,474,Dimension 1 of '7--17 × 5--9 cm' interpreted as length.,Tawan_2004,7,inferred_from_species
@@ -1972,7 +1972,7 @@ Phaleria capitata,species,species,,sometimes,Sabah and Sarawak,,,leaf_margin_pos
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade elliptic-oblong,elliptic oblong,elliptical oblong,mode,,"Description, p.476",50,476,,Tawan_2004,elliptic oblong,inferred_from_species
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Shrub or small tree to 10 m tall,shrub tree,shrub tree,mode,,"Description, p.476",50,476,,Tawan_2004,shrub tree,inferred_from_species
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.476",50,476,,Tawan_2004,10,inferred_from_species
-Phaleria capitata,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 15 cm diameter,15,15,maximum,cm,"Description, p.476",50,476,,Tawan_2004,15,inferred_from_species
+Phaleria capitata,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 15 cm diameter,15,15,maximum,cm,"Description, p.476",50,476,Trunk diameter; no height of measurement stated.,Tawan_2004,15,inferred_from_species
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,leaf_length,x,11--26 cm,11,11,minimum,cm,"Description, p.476",50,476,Dimension 1 of '11--26 × 3--10 cm' interpreted as length.,Tawan_2004,11,inferred_from_species
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,leaf_length,x,11--26 cm,26,26,maximum,cm,"Description, p.476",50,476,Dimension 1 of '11--26 × 3--10 cm' interpreted as length.,Tawan_2004,26,inferred_from_species
 Phaleria capitata,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--10 cm,3,3,minimum,cm,"Description, p.476",50,476,Dimension 2 of '11--26 × 3--10 cm' interpreted as width.,Tawan_2004,3,inferred_from_species
@@ -2201,7 +2201,7 @@ Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blade elliptic-oblong or lanceolate,elliptic oblong lanceolate,elliptical oblong lanceolate,mode,,"Description, p.483",57,483,,Tawan_2004,elliptic oblong lanceolate,inferred_from_species
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree,tree,tree,mode,,"Description, p.483",57,483,,Tawan_2004,tree,inferred_from_species
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,plant_height,x,to 7 m tall,7,7,maximum,m,"Description, p.483",57,483,,Tawan_2004,7,inferred_from_species
-Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 8 cm diameter,8,8,maximum,cm,"Description, p.483",57,483,,Tawan_2004,8,inferred_from_species
+Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 8 cm diameter,8,8,maximum,cm,"Description, p.483",57,483,Trunk diameter; no height of measurement stated.,Tawan_2004,8,inferred_from_species
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--12 cm,6,6,minimum,cm,"Description, p.483",57,483,Dimension 1 of '6--12 × 1.5--3.5 cm' interpreted as length.,Tawan_2004,6,inferred_from_species
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,leaf_length,x,6--12 cm,12,12,maximum,cm,"Description, p.483",57,483,Dimension 1 of '6--12 × 1.5--3.5 cm' interpreted as length.,Tawan_2004,12,inferred_from_species
 Wikstroemia polyantha,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--3.5 cm,1.5,1.5,minimum,cm,"Description, p.483",57,483,Dimension 2 of '6--12 × 1.5--3.5 cm' interpreted as width.,Tawan_2004,1.5,inferred_from_species

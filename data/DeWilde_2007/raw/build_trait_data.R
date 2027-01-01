@@ -305,9 +305,8 @@ score_chunk <- function(cl, rank) {
       add(cat_rows("plant_growth_form", str_extract(lx, "^[^0-9]*")))
       size("plant_height", "tall\\b")
       size(
-        "plant_diameter_breast_height",
-        "diameter\\b",
-        notes = "Trunk diameter scored as plant_diameter_breast_height."
+        "stem_diameter",
+        "diameter\\b"
       )
       add(cat_rows("stem_base_form", lx))
     },

@@ -384,14 +384,14 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: 'Petiole length.'
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
     replicates: .na
-    methods: 'Bole or stem diameter (''bole to 40 cm diameter'', ''to 15 m tall and 15 cm diameter'') scored as diameter at breast height; a leading ''to'' makes it a maximum.'
+    methods: 'Bole or stem diameter (''bole to 40 cm diameter'', ''to 15 m tall and 15 cm diameter''); no height of measurement stated; a leading ''to'' makes it a maximum.'
   - var_in: plant_growth_form
     unit_in: .na
     trait_name: plant_growth_form

@@ -316,7 +316,9 @@ questions:
     "12 cm diameter including leaf bases" (C. incisoserrata) are scored as
     stem_diameter with entity_measured trunk (6 rows); "c. 8 fronds in
     crown" (C. alternans) as leaf_count (1 row). stem_diameter is defined at
-    the plant base and the position is not printed. Confirm both mappings.'
+    the plant base and the position is not printed. Confirm the leaf_count
+    mapping; the diameter is answered (user, 2027-01-01): a trunk diameter
+    with no height of measurement is stem_diameter, with a note (#363).'
   question2:
     'Leaf hairs on pinna axes: hairs (not scales) on the costa, costules,
     costulets or veins are scored leaf_hairs_adult_leaves = hairy with

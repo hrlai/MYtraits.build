@@ -25,8 +25,8 @@ Dipterocarpus eurynchus,species,accepted,23,
 Dipterocarpus fagineus,species,accepted,33,
 Dipterocarpus fusiformis,species,accepted,24,
 Dipterocarpus geniculatus,species,accepted,27,
-Dipterocarpus geniculatus subsp. geniculatus,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Dipterocarpus geniculatus subsp. grandis,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Dipterocarpus geniculatus subsp. geniculatus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dipterocarpus geniculatus subsp. grandis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dipterocarpus glabrigemmatus,species,accepted,28,
 Dipterocarpus globosus,species,accepted,29,
 Dipterocarpus gracilis,species,accepted,32,
@@ -43,13 +43,13 @@ Dipterocarpus oblongifolius,species,accepted,29,
 Dipterocarpus ochraceus,species,accepted,29,
 Dipterocarpus pachyphyllus,species,accepted,34,
 Dipterocarpus palembanicus,species,accepted,31,
-Dipterocarpus palembanicus subsp. borneensis,subspecies,accepted,31,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Dipterocarpus palembanicus subsp. palembanicus,subspecies,accepted,31,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Dipterocarpus palembanicus subsp. borneensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dipterocarpus palembanicus subsp. palembanicus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dipterocarpus rigidus,species,accepted,31,
 Dipterocarpus sarawakensis,species,accepted,29,
 Dipterocarpus stellatus,species,accepted,33,
-Dipterocarpus stellatus subsp. parvus,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Dipterocarpus stellatus subsp. stellatus,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Dipterocarpus stellatus subsp. parvus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dipterocarpus stellatus subsp. stellatus,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dipterocarpus sublamellatus,species,accepted,32,
 Dipterocarpus tempehes,species,accepted,32,
 Dipterocarpus validus,species,accepted,32,
@@ -65,8 +65,8 @@ Dryobalanops rappa,species,accepted,35,
 Hopea aequalis,species,accepted,26,
 Hopea altocollina,species,accepted,31,
 Hopea andersonii,species,accepted,32,
-Hopea andersonii subsp. andersonii,subspecies,accepted,32,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Hopea andersonii subsp. basalticola,subspecies,accepted,32,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Hopea andersonii subsp. andersonii,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Hopea andersonii subsp. basalticola,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Hopea beccariana,species,accepted,29,
 Hopea bracteata,species,accepted,29,
 Hopea bullatifolia,species,accepted,23,
@@ -116,8 +116,8 @@ Parashorea tomentella,species,accepted,26,
 Shorea acuminatissima,species,accepted,36,
 Shorea acuta,species,accepted,39,
 Shorea agamii,species,accepted,28,
-Shorea agamii subsp. agamii,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea agamii subsp. diminuta,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Shorea agamii subsp. agamii,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea agamii subsp. diminuta,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Shorea albida,species,accepted,36,
 Shorea almon,species,accepted,33,
 Shorea alutacea,species,accepted,31,
@@ -191,9 +191,9 @@ Shorea macrantha,species,accepted,36,
 Shorea macrobalanos,species,accepted,35,
 Shorea macrophylla,species,accepted,39,
 Shorea macroptera,species,accepted,42,
-Shorea macroptera subsp. baillonii,subspecies,accepted,42,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea macroptera subsp. macropterifolia,subspecies,accepted,42,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea macroptera subsp. sandakanensis,subspecies,accepted,42,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Shorea macroptera subsp. baillonii,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea macroptera subsp. macropterifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea macroptera subsp. sandakanensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Shorea materialis,species,accepted,35,
 Shorea maxwelliana,species,accepted,30,
 Shorea mecistopteryx,species,accepted,37,
@@ -206,19 +206,19 @@ Shorea obovoidea,species,accepted,37,
 Shorea obscura,species,accepted,38,
 Shorea ochracea,species,accepted,36,
 Shorea ovalis,species,accepted,36,
-Shorea ovalis subsp. ovalis,subspecies,accepted,36,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea ovalis subsp. sarawakensis,subspecies,accepted,36,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Shorea ovalis subsp. ovalis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea ovalis subsp. sarawakensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Shorea ovata,species,accepted,35,
 Shorea pachyphylla,species,accepted,37,
 Shorea palembanica,species,accepted,36,
 Shorea pallidifolia,species,accepted,35,
 Shorea parvifolia,species,accepted,33,
-Shorea parvifolia subsp. parvifolia,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea parvifolia subsp. velutinata,subspecies,accepted,33,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Shorea parvifolia subsp. parvifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea parvifolia subsp. velutinata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Shorea parvistipulata,species,accepted,31,
-Shorea parvistipulata subsp. albifolia,subspecies,accepted,31,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea parvistipulata subsp. nebulosa,subspecies,accepted,31,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Shorea parvistipulata subsp. parvistipulata,subspecies,accepted,31,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Shorea parvistipulata subsp. albifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea parvistipulata subsp. nebulosa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Shorea parvistipulata subsp. parvistipulata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Shorea patoiensis,species,accepted,35,
 Shorea pauciflora,species,accepted,35,
 Shorea peltata,species,accepted,26,
@@ -273,25 +273,25 @@ Vatica endertii,species,accepted,27,
 Vatica glabrata,species,accepted,26,
 Vatica globosa,species,accepted,26,
 Vatica granulata,species,accepted,24,
-Vatica granulata subsp. granulata,subspecies,accepted,24,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica granulata subsp. sabaensis,subspecies,accepted,24,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica granulata subsp. granulata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica granulata subsp. sabaensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Vatica havilandii,species,accepted,25,
 Vatica maingayi,species,accepted,29,
 Vatica mangachapoi,species,accepted,27,
-Vatica mangachapoi subsp. mangachapoi,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica mangachapoi subsp. obtusifolia,subspecies,accepted,27,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica mangachapoi subsp. mangachapoi,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica mangachapoi subsp. obtusifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Vatica maritima,species,accepted,27,
 Vatica micrantha,species,accepted,29,
 Vatica nitens,species,accepted,28,
 Vatica oblongifolia,species,accepted,28,
-Vatica oblongifolia subsp. crassilobata,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica oblongifolia subsp. elliptifolia,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica oblongifolia subsp. multinervosa,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica oblongifolia subsp. oblongifolius,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica oblongifolia subsp. selakoensis,subspecies,accepted,28,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica oblongifolia subsp. crassilobata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica oblongifolia subsp. elliptifolia,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica oblongifolia subsp. multinervosa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica oblongifolia subsp. oblongifolius,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica oblongifolia subsp. selakoensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Vatica odorata,species,accepted,26,
-Vatica odorata subsp. mindanensis,subspecies,accepted,26,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica odorata subsp. odorata,subspecies,accepted,26,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica odorata subsp. mindanensis,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica odorata subsp. odorata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Vatica parvifolia,species,accepted,27,
 Vatica patentinervia,species,accepted,26,
 Vatica pedicellata,species,accepted,30,
@@ -301,8 +301,8 @@ Vatica rotata,species,accepted,24,
 Vatica rynchocarpa,species,accepted,26,
 Vatica sarawakensis,species,accepted,28,
 Vatica umbonata,species,accepted,25,
-Vatica umbonata subsp. acrocarpa,subspecies,accepted,25,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
-Vatica umbonata subsp. umbonata,subspecies,accepted,25,Subspecies treated in a key annotation (distribution and ecology only); species rows inherited.
+Vatica umbonata subsp. acrocarpa,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Vatica umbonata subsp. umbonata,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Vatica venulosa,species,accepted,0,No species description: the one subspecies in Sabah and Sarawak carries the description.
 Vatica venulosa subsp. venulosa,subspecies,accepted,27,Only subspecies in Sabah and Sarawak; its description is the local description of the species.
 Vatica vinosa,species,accepted,25,

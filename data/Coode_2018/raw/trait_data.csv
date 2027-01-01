@@ -3029,7 +3029,6 @@ Sloanea malayana,species,species,,,,,,pedicel_length,x,pedicels 2--3 cm long,3,3
 Sloanea malayana,species,species,,,,,,pedicel_length,x,pedicels 2--3 cm long,2,2,minimum,cm,"Description, p.122",96,122,,
 Sloanea malayana,species,species,,,,,,petiole_length,x,"petioles 2.5--6.5 cm long, more-or-less channelled above, sparsely pubescent",6.5,6.5,maximum,cm,"Description, p.122",96,122,,
 Sloanea malayana,species,species,,,,,,petiole_length,x,"petioles 2.5--6.5 cm long, more-or-less channelled above, sparsely pubescent",2.5,2.5,minimum,cm,"Description, p.122",96,122,,
-Sloanea malayana,species,species,,,,,,plant_diameter_breast_height,x,"bole to 80 cm diameter, base fluted with steep buttresses",80,80,maximum,cm,"Description, p.122",96,122,Bole diameter; height of measurement not stated.,
 Sloanea malayana,species,species,,,,,,plant_growth_form,x,Medium-sized tree to 30 m tall,tree,tree,mode,,"Description, p.122",96,122,,
 Sloanea malayana,species,species,,,,,,plant_height,x,Medium-sized tree to 30 m tall,30,30,maximum,m,"Description, p.122",96,122,,
 Sloanea malayana,species,species,,,,,,seed_colour,x,"Seeds 1--3 per locule, 1.5--3 cm long, pale yellow ripening black, covered half to three quarters by a yellow to orange aril",black,black,mode,,"Description, p.124",98,124,,
@@ -3037,6 +3036,7 @@ Sloanea malayana,species,species,,,,,,seed_germination_time,x,Germination is epi
 Sloanea malayana,species,species,,,,,,seed_germination_time,x,Germination is epigeal over a period of 11--28 days.,11,11,minimum,d,"Ecology, p.124",98,124,Cited from Ng (2014).,Ng_2014
 Sloanea malayana,species,species,,,,,,seedling_germination_location,x,Germination is epigeal over a period of 11--28 days.,epigeal,epigeal,mode,,"Ecology, p.124",98,124,Cited from Ng (2014).,Ng_2014
 Sloanea malayana,species,species,,,,,,stem_base_form,x,"bole to 80 cm diameter, base fluted with steep buttresses",fluted buttress,fluted buttressed,mode,,"Description, p.122",96,122,,
+Sloanea malayana,species,species,,,,,,stem_diameter,x,"bole to 80 cm diameter, base fluted with steep buttresses",80,80,maximum,cm,"Description, p.122",96,122,Bole diameter; height of measurement not stated.,
 Sloanea malayana,species,species,,,,,twigs,stem_hairs,x,"Twigs dark, sulcate, adpressed-silky when young",silky,hairy,mode,,"Description, p.122",96,122,,
 Sloanea sigun,species,species,,,,,,bark_colour,x,"Bark smooth, dark brown",dark_brown,brown_dark,mode,,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,,,,,bark_texture,x,"Bark smooth, dark brown",smooth,smooth,mode,,"Description, p.126",100,126,,
@@ -3086,7 +3086,6 @@ Sloanea sigun,species,species,,extreme_range,,,,pedicel_length,x,pedicels (1.5--
 Sloanea sigun,species,species,,usually,,,,petiole_length,x,"petioles (2--)4--5 cm long, generally rather slender and straight with a pulvinus at each end, glabrous",5,5,maximum,cm,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,usually,,,,petiole_length,x,"petioles (2--)4--5 cm long, generally rather slender and straight with a pulvinus at each end, glabrous",4,4,minimum,cm,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,extreme_range,,,,petiole_length,x,"petioles (2--)4--5 cm long, generally rather slender and straight with a pulvinus at each end, glabrous",2,2,minimum,cm,"Description, p.126",100,126,,
-Sloanea sigun,species,species,,,,,,plant_diameter_breast_height,x,"bole to 70 cm diameter, sometimes buttressed",70,70,maximum,cm,"Description, p.126",100,126,Bole diameter; height of measurement not stated.,
 Sloanea sigun,species,species,,,,,,plant_growth_form,x,Medium-sized to big trees 20--40 m tall,trees,tree,mode,,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,,,,,plant_height,x,Medium-sized to big trees 20--40 m tall,40,40,maximum,m,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,,,,,plant_height,x,Medium-sized to big trees 20--40 m tall,20,20,minimum,m,"Description, p.126",100,126,,
@@ -3095,6 +3094,7 @@ Sloanea sigun,species,species,,,,,,seed_length,x,"Seeds black, (1--) 4 per locul
 Sloanea sigun,species,species,,,,,,seed_length,x,"Seeds black, (1--) 4 per locule, more-or-less oblong, 10--11 x c. 5 mm, the apex enclosed in an orange waxy aril covering a quarter to a third of the total surface, not apparently joined to the funicle detached at the rim from the testa",10,10,minimum,mm,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,,,,,seed_width,x,"Seeds black, (1--) 4 per locule, more-or-less oblong, 10--11 x c. 5 mm, the apex enclosed in an orange waxy aril covering a quarter to a third of the total surface, not apparently joined to the funicle detached at the rim from the testa",5,5,mean,mm,"Description, p.126",100,126,,
 Sloanea sigun,species,species,,sometimes,,,,stem_base_form,x,"bole to 70 cm diameter, sometimes buttressed",buttress,buttressed,mode,,"Description, p.126",100,126,,
+Sloanea sigun,species,species,,,,,,stem_diameter,x,"bole to 70 cm diameter, sometimes buttressed",70,70,maximum,cm,"Description, p.126",100,126,Bole diameter; height of measurement not stated.,
 Sloanea sigun,species,species,,,,,twigs,stem_hairs,x,"Twigs glabrous, except for adpressed-hairy buds",glabrous,glabrous,mode,,"Description, p.126",100,126,,
 Elaeocarpaceae,family,species,,,,,,,,Indumentum of simple hairs,,,mode,,"Description, p.33",7,33,UNMAPPED: indumentum | indumentum | indumentum characters,
 Elaeocarpaceae,family,species,,,,,,,,"Stipules present, though often caducous",,,mode,,"Description, p.33",7,33,UNMAPPED: stipules | description | stipule presence / persistence / shape / length,

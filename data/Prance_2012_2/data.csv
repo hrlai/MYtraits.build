@@ -10,10 +10,12 @@ Lecythidaceae,family,species,,,,,,fruit_constitution,x,fleshy or woody | then wo
 Lecythidaceae,family,species,,,,,,fruit_dehiscence,x,Fruits indehiscent,indehiscent,indehiscent,mode,,"Description, p.173",7,173,The source limits dehiscent fruits to the neotropics.,Prance_2012_2,indehiscent,inferred_from_family
 Lecythidaceae,family,species,,,,,,inflorescence_type,x,Inflorescences terminal | axillary or cauline | simple racemes or spike to 1 m long or panicles with 2 or 3 orders of racemose or spicate branches or fascicles or flowers solitary,terminal axillary raceme spike panicle racemose spicate solitary,terminal axillary raceme spike panicle solitary,mode,,"Description, p.173",7,173,Also or only on branches or trunk (no level for that).,Prance_2012_2,terminal axillary raceme spike panicle racemose spicate solitary,inferred_from_family
 Lecythidaceae,family,species,,often,,,,leaf_arrangement,x,often arranged in clusters at the tips of the twigs,in_clusters,clustered,mode,,"Description, p.173",7,173,,Prance_2012_2,in_clusters,inferred_from_family
-Lecythidaceae,family,species,,,,,,leaf_arrangement,x,Leaves alternate or spiral,spiral,spiral,mode,,"Description, p.173",7,173,,Prance_2012_2,spiral,inferred_from_family
+Lecythidaceae,family,species,,rarely,,,,leaf_arrangement,x,", rarely opposite and clustered",clustered,clustered,mode,,"Description, p.173",7,173,,Prance_2012_2,clustered,inferred_from_family
+Lecythidaceae,family,species,,usually,,,,leaf_arrangement,x,Leaves alternate or spiral,spiral,spiral,mode,,"Description, p.173",7,173,,Prance_2012_2,spiral,inferred_from_family
 Lecythidaceae,family,species,,,,,,leaf_compoundness,x,simple,simple,simple,mode,,"Description, p.173",7,173,,Prance_2012_2,simple,inferred_from_family
 Lecythidaceae,family,species,,usually,,,,leaf_margin,x,margins usually entire pinnately nerved,entire,entire,mode,,"Description, p.173",7,173,,Prance_2012_2,entire,inferred_from_family
-Lecythidaceae,family,species,,,,,,leaf_phyllotaxis,x,Leaves alternate or spiral,alternate,alternate,mode,,"Description, p.173",7,173,,Prance_2012_2,alternate,inferred_from_family
+Lecythidaceae,family,species,,rarely,,,,leaf_phyllotaxis,x,", rarely opposite and clustered",opposite,opposite,mode,,"Description, p.173",7,173,,Prance_2012_2,opposite,inferred_from_family
+Lecythidaceae,family,species,,usually,,,,leaf_phyllotaxis,x,Leaves alternate or spiral,alternate,alternate,mode,,"Description, p.173",7,173,,Prance_2012_2,alternate,inferred_from_family
 Lecythidaceae,family,species,,rarely,,,,plant_growth_form,x,rarely shrubs,shrubs,shrub,mode,,"Description, p.173",7,173,,Prance_2012_2,shrubs,inferred_from_family
 Lecythidaceae,family,species,,usually,,,,plant_growth_form,x,Small to large trees,trees,tree,mode,,"Description, p.173",7,173,,Prance_2012_2,trees,inferred_from_family
 Lecythidaceae,family,species,,usually,,,,flower_perianth_merism,x,petals 3--6(--8),3,3,minimum,{count},"Description, p.173",7,173,Petals counted (Mabberley_2007 question 3).,Prance_2012_2,3,inferred_from_family
@@ -269,7 +271,7 @@ Barringtonia augusta,species,species,,,Peninsular Malaysia,,,seed_surface_textur
 Barringtonia augusta,species,species,,usually,Peninsular Malaysia,,,plant_height,x,8--15(--20) m tall,8,8,minimum,m,"Description, p.185",19,185,,Prance_2012_2,8,inferred_from_species
 Barringtonia augusta,species,species,,usually,Peninsular Malaysia,,,plant_height,x,8--15(--20) m tall,15,15,maximum,m,"Description, p.185",19,185,,Prance_2012_2,15,inferred_from_species
 Barringtonia augusta,species,species,,extreme_range,Peninsular Malaysia,,,plant_height,x,8--15(--20) m tall,20,20,maximum,m,"Description, p.185",19,185,,Prance_2012_2,20,inferred_from_species
-Barringtonia augusta,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 45 cm diameter,45,45,maximum,cm,"Description, p.185",19,185,,Prance_2012_2,45,inferred_from_species
+Barringtonia augusta,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 45 cm diameter,45,45,maximum,cm,"Description, p.185",19,185,Trunk diameter; no height of measurement stated.,Prance_2012_2,45,inferred_from_species
 Barringtonia augusta,species,species,,,Peninsular Malaysia,,,petiole_length,x,5--10 mm,5,5,minimum,mm,"Description, p.185",19,185,Dimension not named; read as the length (question 4).,Prance_2012_2,5,inferred_from_species
 Barringtonia augusta,species,species,,,Peninsular Malaysia,,,petiole_length,x,5--10 mm,10,10,maximum,mm,"Description, p.185",19,185,Dimension not named; read as the length (question 4).,Prance_2012_2,10,inferred_from_species
 Barringtonia augusta,species,species,,,Peninsular Malaysia,,,leaf_length,x,24--70 cm,24,24,minimum,cm,"Description, p.185",19,185,Dimension 1 of '24--70 × 7--19 cm' interpreted as length.,Prance_2012_2,24,inferred_from_species
@@ -338,7 +340,7 @@ Barringtonia badia,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lamina o
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tree to 35 m tall,tree,tree,mode,,"Description, p.186",20,186,,Prance_2012_2,tree,inferred_from_species
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,seed_shape,x,ovoid,ovoid,ovoid,mode,,"Description, p.186",20,186,,Prance_2012_2,ovoid,inferred_from_species
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.186",20,186,,Prance_2012_2,35,inferred_from_species
-Barringtonia badia,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 45 cm diameter,45,45,maximum,cm,"Description, p.186",20,186,,Prance_2012_2,45,inferred_from_species
+Barringtonia badia,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 45 cm diameter,45,45,maximum,cm,"Description, p.186",20,186,Trunk diameter; no height of measurement stated.,Prance_2012_2,45,inferred_from_species
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,petiole_length,x,to 8 mm long,8,8,maximum,mm,"Description, p.186",20,186,,Prance_2012_2,8,inferred_from_species
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,leaf_length,x,14--28 cm,14,14,minimum,cm,"Description, p.186",20,186,Dimension 1 of '14--28 × 6--13 cm' interpreted as length.,Prance_2012_2,14,inferred_from_species
 Barringtonia badia,species,species,,,Peninsular Malaysia,,,leaf_length,x,14--28 cm,28,28,maximum,cm,"Description, p.186",20,186,Dimension 1 of '14--28 × 6--13 cm' interpreted as length.,Prance_2012_2,28,inferred_from_species
@@ -374,7 +376,7 @@ Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lamin
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree to 10--18 m tall,tree,tree,mode,,"Description, p.186",20,186,,Prance_2012_2,tree,inferred_from_species
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,plant_height,x,to 10--18 m tall,10,10,minimum,m,"Description, p.186",20,186,,Prance_2012_2,10,inferred_from_species
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,plant_height,x,to 10--18 m tall,18,18,maximum,m,"Description, p.186",20,186,,Prance_2012_2,18,inferred_from_species
-Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 20 cm diameter,20,20,maximum,cm,"Description, p.186",20,186,,Prance_2012_2,20,inferred_from_species
+Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 20 cm diameter,20,20,maximum,cm,"Description, p.186",20,186,Trunk diameter; no height of measurement stated.,Prance_2012_2,20,inferred_from_species
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,petiole_length,x,2--6 cm long,2,2,minimum,cm,"Description, p.186",20,186,,Prance_2012_2,2,inferred_from_species
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,petiole_length,x,2--6 cm long,6,6,maximum,cm,"Description, p.186",20,186,,Prance_2012_2,6,inferred_from_species
 Barringtonia chaniana,species,species,,,Peninsular Malaysia,,,leaf_length,x,14--26 cm,14,14,minimum,cm,"Description, p.186",20,186,Dimension 1 of '14--26 × 7--10 cm' interpreted as length.,Prance_2012_2,14,inferred_from_species
@@ -490,7 +492,7 @@ Barringtonia corneri,species,species,,,Peninsular Malaysia,,,stem_branching_form
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,stem_growth_habit,x,Leaves in rosettes at end of branches with adventitious roots around leaf bases,in_rosettes,rosette,mode,,"Description, p.188",22,188,,Prance_2012_2,in_rosettes,inferred_from_species
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,plant_height,x,5--10 m tall,5,5,minimum,m,"Description, p.188",22,188,,Prance_2012_2,5,inferred_from_species
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,plant_height,x,5--10 m tall,10,10,maximum,m,"Description, p.188",22,188,,Prance_2012_2,10,inferred_from_species
-Barringtonia corneri,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 5 cm diameter,5,5,maximum,cm,"Description, p.188",22,188,,Prance_2012_2,5,inferred_from_species
+Barringtonia corneri,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 5 cm diameter,5,5,maximum,cm,"Description, p.188",22,188,Trunk diameter; no height of measurement stated.,Prance_2012_2,5,inferred_from_species
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,leaf_length,x,35--66 cm,35,35,minimum,cm,"Description, p.188",22,188,Dimension 1 of '35--66 × 8--15 cm' interpreted as length.,Prance_2012_2,35,inferred_from_species
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,leaf_length,x,35--66 cm,66,66,maximum,cm,"Description, p.188",22,188,Dimension 1 of '35--66 × 8--15 cm' interpreted as length.,Prance_2012_2,66,inferred_from_species
 Barringtonia corneri,species,species,,,Peninsular Malaysia,,,leaf_width,x,8--15 cm,8,8,minimum,cm,"Description, p.188",22,188,Dimension 2 of '35--66 × 8--15 cm' interpreted as width.,Prance_2012_2,8,inferred_from_species
@@ -535,7 +537,7 @@ Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lam
 Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree to 8(--10) m tall,tree,tree,mode,,"Description, p.190",24,190,,Prance_2012_2,tree,inferred_from_species
 Barringtonia filirachis,species,species,,usually,Peninsular Malaysia,,,plant_height,x,to 8(--10) m tall,8,8,maximum,m,"Description, p.190",24,190,,Prance_2012_2,8,inferred_from_species
 Barringtonia filirachis,species,species,,extreme_range,Peninsular Malaysia,,,plant_height,x,to 8(--10) m tall,10,10,maximum,m,"Description, p.190",24,190,,Prance_2012_2,10,inferred_from_species
-Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,c. 6 cm diameter,6,6,mean,cm,"Description, p.190",24,190,,Prance_2012_2,6,inferred_from_species
+Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,stem_diameter,x,c. 6 cm diameter,6,6,mean,cm,"Description, p.190",24,190,Trunk diameter; no height of measurement stated.,Prance_2012_2,6,inferred_from_species
 Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--1 cm long,0.5,0.5,minimum,cm,"Description, p.190",24,190,,Prance_2012_2,0.5,inferred_from_species
 Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--1 cm long,1,1,maximum,cm,"Description, p.190",24,190,,Prance_2012_2,1,inferred_from_species
 Barringtonia filirachis,species,species,,,Peninsular Malaysia,,,leaf_length,x,3--13 cm,3,3,minimum,cm,"Description, p.190",24,190,Dimension 1 of '3--13 × 1.5--5.5 cm' interpreted as length.,Prance_2012_2,3,inferred_from_species
@@ -588,8 +590,8 @@ Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lam
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree or shrub 3--16 m tall,tree shrub,tree shrub,mode,,"Description, p.191",25,191,,Prance_2012_2,tree shrub,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,plant_height,x,3--16 m tall,3,3,minimum,m,"Description, p.191",25,191,,Prance_2012_2,3,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,plant_height,x,3--16 m tall,16,16,maximum,m,"Description, p.191",25,191,,Prance_2012_2,16,inferred_from_species
-Barringtonia fusiformis,species,species,,usually,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 30(--70) cm diameter,30,30,maximum,cm,"Description, p.191",25,191,,Prance_2012_2,30,inferred_from_species
-Barringtonia fusiformis,species,species,,extreme_range,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 30(--70) cm diameter,70,70,maximum,cm,"Description, p.191",25,191,,Prance_2012_2,70,inferred_from_species
+Barringtonia fusiformis,species,species,,usually,Peninsular Malaysia,,,stem_diameter,x,to 30(--70) cm diameter,30,30,maximum,cm,"Description, p.191",25,191,Trunk diameter; no height of measurement stated.,Prance_2012_2,30,inferred_from_species
+Barringtonia fusiformis,species,species,,extreme_range,Peninsular Malaysia,,,stem_diameter,x,to 30(--70) cm diameter,70,70,maximum,cm,"Description, p.191",25,191,Trunk diameter; no height of measurement stated.,Prance_2012_2,70,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.25--0.5 cm long,0.25,0.25,minimum,cm,"Description, p.191",25,191,,Prance_2012_2,0.25,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.25--0.5 cm long,0.5,0.5,maximum,cm,"Description, p.191",25,191,,Prance_2012_2,0.5,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,leaf_length,x,9--28 cm,9,9,minimum,cm,"Description, p.191",25,191,Dimension 1 of '9--28 × 2.5--8.5 cm' interpreted as length.,Prance_2012_2,9,inferred_from_species
@@ -602,6 +604,7 @@ Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,flower_petal_sha
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,calyx in bud,flower_sepal_fusion,x,Calyx open in bud,open,free,mode,,"Description, p.192",26,192,Prance_2012_2 question 2.,Prance_2012_2,open,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,fruit_colour,x,ripening pale yellowish brown and scurfy,yellow brown,yellow brown,mode,,"Description, p.192",26,192,,Prance_2012_2,yellow brown,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,fruit_shape,x,Fruits fusiform to ovoid,fusiform ovoid,fusiform ovoid,mode,,"Description, p.192",26,192,,Prance_2012_2,fusiform ovoid,inferred_from_species
+Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,ripening pale yellowish brown and scurfy,scurfy,scaly,mode,,"Description, p.192",26,192,,Prance_2012_2,scurfy,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,inflorescence_type,x,Inflorescence a terminal raceme,terminal raceme,terminal raceme,mode,,"Description, p.192",26,192,,Prance_2012_2,terminal raceme,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acute to acuminate,acute acuminate,acute acuminate,mode,,"Description, p.192",26,192,,Prance_2012_2,acute acuminate,inferred_from_species
 Barringtonia fusiformis,species,species,,,Peninsular Malaysia,,,seed_shape,x,ovoid,ovoid,ovoid,mode,,"Description, p.192",26,192,,Prance_2012_2,ovoid,inferred_from_species
@@ -810,8 +813,8 @@ Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,seed_surface_tex
 Barringtonia macrocarpa,species,species,,sometimes,Peninsular Malaysia,,,stem_base_form,x,bole sometimes fluted at base,fluted,fluted,mode,,"Description, p.196",30,196,,Prance_2012_2,fluted,inferred_from_species
 Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,plant_height,x,1.5--13 m tall,1.5,1.5,minimum,m,"Description, p.196",30,196,,Prance_2012_2,1.5,inferred_from_species
 Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,plant_height,x,1.5--13 m tall,13,13,maximum,m,"Description, p.196",30,196,,Prance_2012_2,13,inferred_from_species
-Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,15--60 cm diameter,15,15,minimum,cm,"Description, p.196",30,196,,Prance_2012_2,15,inferred_from_species
-Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,15--60 cm diameter,60,60,maximum,cm,"Description, p.196",30,196,,Prance_2012_2,60,inferred_from_species
+Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,stem_diameter,x,15--60 cm diameter,15,15,minimum,cm,"Description, p.196",30,196,Trunk diameter; no height of measurement stated.,Prance_2012_2,15,inferred_from_species
+Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,stem_diameter,x,15--60 cm diameter,60,60,maximum,cm,"Description, p.196",30,196,Trunk diameter; no height of measurement stated.,Prance_2012_2,60,inferred_from_species
 Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--1.5 cm long,0.5,0.5,minimum,cm,"Description, p.196",30,196,,Prance_2012_2,0.5,inferred_from_species
 Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--1.5 cm long,1.5,1.5,maximum,cm,"Description, p.196",30,196,,Prance_2012_2,1.5,inferred_from_species
 Barringtonia macrocarpa,species,species,,,Peninsular Malaysia,,,leaf_length,x,30--70 cm,30,30,minimum,cm,"Description, p.196",30,196,Dimension 1 of '30--70 × 6--18 cm' interpreted as length.,Prance_2012_2,30,inferred_from_species
@@ -931,7 +934,7 @@ Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,leaf_shape,x,la
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,leaf_surface_colour,x,yellowish green on both surfaces,green,green,mode,,"Description, p.199",33,199,,Prance_2012_2,green,inferred_from_species
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree to 10 m tall,tree,tree,mode,,"Description, p.199",33,199,,Prance_2012_2,tree,inferred_from_species
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.199",33,199,,Prance_2012_2,10,inferred_from_species
-Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 35 cm diameter,35,35,maximum,cm,"Description, p.199",33,199,,Prance_2012_2,35,inferred_from_species
+Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 35 cm diameter,35,35,maximum,cm,"Description, p.199",33,199,Trunk diameter; no height of measurement stated.,Prance_2012_2,35,inferred_from_species
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--2 cm long,1,1,minimum,cm,"Description, p.199",33,199,,Prance_2012_2,1,inferred_from_species
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--2 cm long,2,2,maximum,cm,"Description, p.199",33,199,,Prance_2012_2,2,inferred_from_species
 Barringtonia maxwelliana,species,species,,,Peninsular Malaysia,,,leaf_length,x,6--13 cm,6,6,minimum,cm,"Description, p.199",33,199,Dimension 1 of '6--13 × 4--10 cm' interpreted as length.,Prance_2012_2,6,inferred_from_species
@@ -981,7 +984,7 @@ Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lam
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree 8--20 m tall,tree,tree,mode,,"Description, p.199",33,199,,Prance_2012_2,tree,inferred_from_species
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,plant_height,x,8--20 m tall,8,8,minimum,m,"Description, p.199",33,199,,Prance_2012_2,8,inferred_from_species
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,plant_height,x,8--20 m tall,20,20,maximum,m,"Description, p.199",33,199,,Prance_2012_2,20,inferred_from_species
-Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 95 cm diameter,95,95,maximum,cm,"Description, p.199",33,199,,Prance_2012_2,95,inferred_from_species
+Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 95 cm diameter,95,95,maximum,cm,"Description, p.199",33,199,Trunk diameter; no height of measurement stated.,Prance_2012_2,95,inferred_from_species
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,petiole_length,x,to 5 mm long,5,5,maximum,mm,"Description, p.199",33,199,,Prance_2012_2,5,inferred_from_species
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,leaf_length,x,15--37 cm,15,15,minimum,cm,"Description, p.199",33,199,Dimension 1 of '15--37 × 4--9 cm' interpreted as length.,Prance_2012_2,15,inferred_from_species
 Barringtonia norshamiae,species,species,,,Peninsular Malaysia,,,leaf_length,x,15--37 cm,37,37,maximum,cm,"Description, p.199",33,199,Dimension 1 of '15--37 × 4--9 cm' interpreted as length.,Prance_2012_2,37,inferred_from_species
@@ -1056,7 +1059,7 @@ Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,leaf_margin,x,ma
 Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lamina obovate,obovate,obovate,mode,,"Description, p.201",35,201,,Prance_2012_2,obovate,inferred_from_species
 Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree to 10 m tall,tree,tree,mode,,"Description, p.201",35,201,,Prance_2012_2,tree,inferred_from_species
 Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.201",35,201,,Prance_2012_2,10,inferred_from_species
-Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,c. 20 cm diameter,20,20,mean,cm,"Description, p.201",35,201,,Prance_2012_2,20,inferred_from_species
+Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,stem_diameter,x,c. 20 cm diameter,20,20,mean,cm,"Description, p.201",35,201,Trunk diameter; no height of measurement stated.,Prance_2012_2,20,inferred_from_species
 Barringtonia payensiana,species,species,,,Peninsular Malaysia,,,petiole_length,x,c. 15 mm long,15,15,mean,mm,"Description, p.201",35,201,,Prance_2012_2,15,inferred_from_species
 Barringtonia payensiana,species,species,,usually,Peninsular Malaysia,,,leaf_length,x,21--35(--50) cm,21,21,minimum,cm,"Description, p.201",35,201,Dimension 1 of '21--35(--50) × 6.5--14.5 cm' interpreted as length.,Prance_2012_2,21,inferred_from_species
 Barringtonia payensiana,species,species,,usually,Peninsular Malaysia,,,leaf_length,x,21--35(--50) cm,35,35,maximum,cm,"Description, p.201",35,201,Dimension 1 of '21--35(--50) × 6.5--14.5 cm' interpreted as length.,Prance_2012_2,35,inferred_from_species
@@ -1094,7 +1097,7 @@ Barringtonia pendula,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lamina
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Large tree,tree,tree,mode,,"Description, p.202",36,202,,Prance_2012_2,tree,inferred_from_species
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,plant_height,x,15--47 m tall,15,15,minimum,m,"Description, p.202",36,202,,Prance_2012_2,15,inferred_from_species
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,plant_height,x,15--47 m tall,47,47,maximum,m,"Description, p.202",36,202,,Prance_2012_2,47,inferred_from_species
-Barringtonia pendula,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.202",36,202,,Prance_2012_2,60,inferred_from_species
+Barringtonia pendula,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 60 cm diameter,60,60,maximum,cm,"Description, p.202",36,202,Trunk diameter; no height of measurement stated.,Prance_2012_2,60,inferred_from_species
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,petiole_length,x,1.5--6 cm long,1.5,1.5,minimum,cm,"Description, p.202",36,202,,Prance_2012_2,1.5,inferred_from_species
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,petiole_length,x,1.5--6 cm long,6,6,maximum,cm,"Description, p.202",36,202,,Prance_2012_2,6,inferred_from_species
 Barringtonia pendula,species,species,,,Peninsular Malaysia,,,leaf_length,x,11--36 cm,11,11,minimum,cm,"Description, p.202",36,202,Dimension 1 of '11--36 × 4--9 cm' interpreted as length.,Prance_2012_2,11,inferred_from_species
@@ -1291,8 +1294,8 @@ Barringtonia rimata,species,species,,,Peninsular Malaysia,,,leaf_surface_colour,
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Treelet or small tree 2--15 m tall,treelet tree,tree,mode,,"Description, p.207",41,207,,Prance_2012_2,treelet tree,inferred_from_species
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,plant_height,x,2--15 m tall,2,2,minimum,m,"Description, p.207",41,207,,Prance_2012_2,2,inferred_from_species
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,plant_height,x,2--15 m tall,15,15,maximum,m,"Description, p.207",41,207,,Prance_2012_2,15,inferred_from_species
-Barringtonia rimata,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,3--8 cm diameter,3,3,minimum,cm,"Description, p.207",41,207,,Prance_2012_2,3,inferred_from_species
-Barringtonia rimata,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,3--8 cm diameter,8,8,maximum,cm,"Description, p.207",41,207,,Prance_2012_2,8,inferred_from_species
+Barringtonia rimata,species,species,,,Peninsular Malaysia,,,stem_diameter,x,3--8 cm diameter,3,3,minimum,cm,"Description, p.207",41,207,Trunk diameter; no height of measurement stated.,Prance_2012_2,3,inferred_from_species
+Barringtonia rimata,species,species,,,Peninsular Malaysia,,,stem_diameter,x,3--8 cm diameter,8,8,maximum,cm,"Description, p.207",41,207,Trunk diameter; no height of measurement stated.,Prance_2012_2,8,inferred_from_species
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,petiole_length,x,6--12 cm long,6,6,minimum,cm,"Description, p.207",41,207,,Prance_2012_2,6,inferred_from_species
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,petiole_length,x,6--12 cm long,12,12,maximum,cm,"Description, p.207",41,207,,Prance_2012_2,12,inferred_from_species
 Barringtonia rimata,species,species,,,Peninsular Malaysia,,,leaf_length,x,20--60 cm,20,20,minimum,cm,"Description, p.207",41,207,Dimension 1 of '20--60 × 5--14 cm' interpreted as length.,Prance_2012_2,20,inferred_from_species
@@ -1352,7 +1355,7 @@ Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,plant_growth_f
 Barringtonia scortechinii,species,species,,sometimes,Peninsular Malaysia,,,stem_base_form,x,bole sometimes with buttresses 2 m high,buttress,buttressed,mode,,"Description, p.208",42,208,,Prance_2012_2,buttress,inferred_from_species
 Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,plant_height,x,2--40 m tall,2,2,minimum,m,"Description, p.208",42,208,,Prance_2012_2,2,inferred_from_species
 Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,plant_height,x,2--40 m tall,40,40,maximum,m,"Description, p.208",42,208,,Prance_2012_2,40,inferred_from_species
-Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 40 cm diameter,40,40,maximum,cm,"Description, p.208",42,208,,Prance_2012_2,40,inferred_from_species
+Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 40 cm diameter,40,40,maximum,cm,"Description, p.208",42,208,Trunk diameter; no height of measurement stated.,Prance_2012_2,40,inferred_from_species
 Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--5 cm long,0.5,0.5,minimum,cm,"Description, p.208",42,208,,Prance_2012_2,0.5,inferred_from_species
 Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,petiole_length,x,0.5--5 cm long,5,5,maximum,cm,"Description, p.208",42,208,,Prance_2012_2,5,inferred_from_species
 Barringtonia scortechinii,species,species,,,Peninsular Malaysia,,,leaf_length,x,8--21 cm,8,8,minimum,cm,"Description, p.208",42,208,Dimension 1 of '8--21 × 5--7.5 cm' interpreted as length.,Prance_2012_2,8,inferred_from_species
@@ -1501,7 +1504,7 @@ Careya arborea,species,species,,,Peninsular Malaysia,,,leaf_margin,x,margin fine
 Careya arborea,species,species,,,Peninsular Malaysia,,,leaf_shape,x,lamina broadly ovate to obovate,broadly_ovate obovate,widely_ovate obovate,mode,,"Description, p.211",45,211,,Prance_2012_2,broadly_ovate obovate,inferred_from_species
 Careya arborea,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Small tree to 12 m or medium-sized tree to 25 m tall,tree,tree,mode,,"Description, p.211",45,211,,Prance_2012_2,tree,inferred_from_species
 Careya arborea,species,species,,,Peninsular Malaysia,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.211",45,211,,Prance_2012_2,25,inferred_from_species
-Careya arborea,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 40 cm diameter,40,40,maximum,cm,"Description, p.211",45,211,,Prance_2012_2,40,inferred_from_species
+Careya arborea,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 40 cm diameter,40,40,maximum,cm,"Description, p.211",45,211,Trunk diameter; no height of measurement stated.,Prance_2012_2,40,inferred_from_species
 Careya arborea,species,species,,,Peninsular Malaysia,,,petiole_length,x,to 4 cm long,4,4,maximum,cm,"Description, p.211",45,211,,Prance_2012_2,4,inferred_from_species
 Careya arborea,species,species,,,Peninsular Malaysia,,,leaf_length,x,13.5--23 cm,13.5,13.5,minimum,cm,"Description, p.211",45,211,Dimension 1 of '13.5--23 × 10--16.5 cm' interpreted as length.,Prance_2012_2,13.5,inferred_from_species
 Careya arborea,species,species,,,Peninsular Malaysia,,,leaf_length,x,13.5--23 cm,23,23,maximum,cm,"Description, p.211",45,211,Dimension 1 of '13.5--23 × 10--16.5 cm' interpreted as length.,Prance_2012_2,23,inferred_from_species
@@ -1555,7 +1558,7 @@ Planchonia grandis,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,T
 Planchonia grandis,species,species,,,Peninsular Malaysia,,,seed_shape,x,obliquely ovoid,ovoid,ovoid,mode,,"Description, p.214",48,214,,Prance_2012_2,ovoid,inferred_from_species
 Planchonia grandis,species,species,,sometimes,Peninsular Malaysia,,,stem_base_form,x,sometimes with small buttresses to 1.5 m high and 20 cm thick,buttress,buttressed,mode,,"Description, p.214",48,214,,Prance_2012_2,buttress,inferred_from_species
 Planchonia grandis,species,species,,,Peninsular Malaysia,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.214",48,214,,Prance_2012_2,40,inferred_from_species
-Planchonia grandis,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,1 m diameter,1,1,mean,m,"Description, p.214",48,214,,Prance_2012_2,1,inferred_from_species
+Planchonia grandis,species,species,,,Peninsular Malaysia,,,stem_diameter,x,1 m diameter,1,1,mean,m,"Description, p.214",48,214,Trunk diameter; no height of measurement stated.,Prance_2012_2,1,inferred_from_species
 Planchonia grandis,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--1.5 cm long,1,1,minimum,cm,"Description, p.214",48,214,,Prance_2012_2,1,inferred_from_species
 Planchonia grandis,species,species,,,Peninsular Malaysia,,,petiole_length,x,1--1.5 cm long,1.5,1.5,maximum,cm,"Description, p.214",48,214,,Prance_2012_2,1.5,inferred_from_species
 Planchonia grandis,species,species,,,Peninsular Malaysia,,,leaf_length,x,5--17 cm,5,5,minimum,cm,"Description, p.214",48,214,Dimension 1 of '5--17 × 4--9 cm' interpreted as length.,Prance_2012_2,5,inferred_from_species
@@ -1600,7 +1603,7 @@ Planchonia valida,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,Tr
 Planchonia valida,species,species,,,Peninsular Malaysia,,,stem_base_form,x,bole to 1 m diameter with buttresses to 4 m high,buttress,buttressed,mode,,"Description, p.216",50,216,,Prance_2012_2,buttress,inferred_from_species
 Planchonia valida,species,species,,,Peninsular Malaysia,,,stem_shape,x,Twigs angular,angular,angular,mode,,"Description, p.216",50,216,,Prance_2012_2,angular,inferred_from_species
 Planchonia valida,species,species,,,Peninsular Malaysia,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.216",50,216,,Prance_2012_2,35,inferred_from_species
-Planchonia valida,species,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,to 1 m diameter,1,1,maximum,m,"Description, p.216",50,216,,Prance_2012_2,1,inferred_from_species
+Planchonia valida,species,species,,,Peninsular Malaysia,,,stem_diameter,x,to 1 m diameter,1,1,maximum,m,"Description, p.216",50,216,Trunk diameter; no height of measurement stated.,Prance_2012_2,1,inferred_from_species
 Planchonia valida,species,species,,,Peninsular Malaysia,,,leaf_stipule_length,x,c. 4 mm,4,4,mean,mm,"Description, p.216",50,216,Dimension 1 of 'c. 4 × 1 mm' interpreted as length.,Prance_2012_2,4,inferred_from_species
 Planchonia valida,species,species,,,Peninsular Malaysia,,,leaf_stipule_width,x,c. 1 mm,1,1,mean,mm,"Description, p.216",50,216,Dimension 2 of 'c. 4 × 1 mm' interpreted as width.,Prance_2012_2,1,inferred_from_species
 Planchonia valida,species,species,,usually,Peninsular Malaysia,,,petiole_length,x,1(--2.5) cm long,1,1,mean,cm,"Description, p.216",50,216,,Prance_2012_2,1,inferred_from_species
@@ -1774,12 +1777,12 @@ Barringtonia acutangula subsp. spicata,subspecies,species,,usually,Peninsular Ma
 Barringtonia acutangula subsp. spicata,subspecies,species,,usually,Peninsular Malaysia,,,flower_colour_detailed,x,petals red,red,red,mode,,"Description, p.183",17,183,,Prance_2012_2,red,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,flower_opening_time,x,Corner (1988) reported that it is night-flowering,night-flowering,night,mode,,"Ecology, p.183",17,183,,Corner_1988,night-flowering,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,fruit_shape,x,Fruits oblong to almost globular,oblong,oblong,mode,,"Description, p.183",17,183,,Prance_2012_2,oblong,inferred_from_species
-Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,4- or 8-ribbed or winged,ribbed,ribbed,mode,,"Description, p.183",17,183,,Prance_2012_2,ribbed,inferred_from_species
+Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,fruit_surface_texture,x,4- or 8-ribbed or winged | pale yellowish brown-scurfy,ribbed scurfy,ribbed scaly,mode,,"Description, p.183",17,183,,Prance_2012_2,ribbed scurfy,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,plant_growth_form,x,Shrub or small bushy | multi-stemmed tree to 12 m tall and 25 cm diameter,shrub tree,shrub tree,mode,,"Description, p.183",17,183,,Prance_2012_2,shrub tree,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,stem_branching_form,x,multi-stemmed tree to 12 m tall and 25 cm diameter,multi-stemmed,multi-stemmed,mode,,"Description, p.183",17,183,,Prance_2012_2,multi-stemmed,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,stem_growth_habit,x,Shrub or small bushy,bushy,bushy,mode,,"Description, p.183",17,183,,Prance_2012_2,bushy,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,plant_height,x,to 12 m tall,12,12,maximum,m,"Description, p.183",17,183,,Prance_2012_2,12,inferred_from_species
-Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,plant_diameter_breast_height,x,25 cm diameter,25,25,mean,cm,"Description, p.183",17,183,,Prance_2012_2,25,inferred_from_species
+Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,stem_diameter,x,25 cm diameter,25,25,mean,cm,"Description, p.183",17,183,Trunk diameter; no height of measurement stated.,Prance_2012_2,25,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,pedicel_length,x,to 1 mm long,1,1,maximum,mm,"Description, p.183",17,183,,Prance_2012_2,1,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,fruit_length,x,2--3 cm long,2,2,minimum,cm,"Description, p.183",17,183,,Prance_2012_2,2,inferred_from_species
 Barringtonia acutangula subsp. spicata,subspecies,species,,,Peninsular Malaysia,,,fruit_length,x,2--3 cm long,3,3,maximum,cm,"Description, p.183",17,183,,Prance_2012_2,3,inferred_from_species

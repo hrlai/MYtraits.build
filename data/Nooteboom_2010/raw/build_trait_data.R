@@ -296,9 +296,8 @@ score_chunk <- function(cl) {
   in_flower <- so %in% c("flowers", "inflorescences")
   dbh <- function(d, cq_text) {
     dr <- num_rows(
-      "plant_diameter_breast_height",
+      "stem_diameter",
       str_remove(d, "\\s?diam.*"),
-      notes = "Bole or stem diameter scored as diameter at breast height.",
       cq_text = cq_text
     )
     # "to 10 m tall and c. 12 cm diameter": the "to" bounds both

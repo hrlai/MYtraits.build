@@ -434,7 +434,7 @@ deplanchea_bancana <- bind_rows(
     p = "p36"
   ),
   s$rng(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "25--70 cm diameter",
     "25",
     "70",
@@ -755,7 +755,7 @@ dolichandrone_spathacea <- bind_rows(
     p = "p37"
   ),
   s$rng(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "10--40 cm diameter",
     "10",
     "40",
@@ -1123,7 +1123,7 @@ oroxylum_indicum <- bind_rows(
   ),
   s$rng("plant_height", "20--40 m tall", "20", "40", "m", p = "p38"),
   s$rng(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "10--40 cm diameter",
     "10",
     "40",
@@ -1482,7 +1482,7 @@ radermachera_pinnata <- bind_rows(
   s$row("plant_growth_form", "Tree 8--40 m tall", "tree", "tree", p = "p42"),
   s$rng("plant_height", "Tree 8--40 m tall", "8", "40", "m", p = "p42"),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "30 cm diameter",
     "30",
     "30",
@@ -1741,7 +1741,7 @@ radermachera_ramiflora <- bind_rows(
     notes = "Range dash restored (raw/source_fixes.csv)."
   ),
   s$rng(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "30--50 cm diameter",
     "30",
     "50",

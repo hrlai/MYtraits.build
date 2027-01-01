@@ -245,7 +245,7 @@ score_chunk <- function(cl) {
         str_remove(lx, "\\s*\\b(to |c\\. )?\\d.*$")
       ),
       len_rows("plant_height", x, "tall\\b"),
-      len_rows("plant_diameter_breast_height", x, "diameter\\b")
+      len_rows("stem_diameter", x, "diameter\\b")
     ),
     trunk = ,
     buttresses = if (!str_detect(lx, "absent")) {

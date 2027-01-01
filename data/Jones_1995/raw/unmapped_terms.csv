@@ -2,27 +2,27 @@ organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,69,Rutaceae,"A cosmopolitan family comprising approximately 160 genera and 1650 species, distributed largely in tropical and subtropical parts of the world, with good representation in arid areas of the warm te...",351
 petals,description,52,Rutaceae,alternate with the sepals,351
 sepals,description,51,Rutaceae,usually imbricate,351
-lateral veins,count,41,Acronychia pedunculata,lateral veins 7--14 pairs,358
+lateral veins,count,38,Acronychia pedunculata,lateral veins 7--14 pairs,358
 fruits,description,34,Acronychia,with septicidal fissures or without,358
 petals,indumentum,32,Pleiospermium,glabrous or finely hairy below,409
 ovary,indumentum,31,Burkillanthus,sparsely hairy,361
-style,description,31,Acronychia,style twisted,358
 ovary,description,30,Acronychia,with septicidal fissures or without,358
+style,description,30,Acronychia,style twisted,358
 stamens,description,29,Rutaceae,equal or unequal,351
 stigma,description,29,Rutaceae,stigma small or broad,351
 sepals,indumentum,28,Pleiospermium,glabrous to finely hairy,409
 seeds,description,27,Rutaceae,with or without endosperm,351
 petiolules,size,26,Burkillanthus malaccensis,petiolules 2--2.5 mm long,362
-flowers,description,24,Rutaceae,or flowers seldom solitary,351
 filaments,indumentum,23,Acronychia,usually densely ciliate at the base,358
 fruit wall,description,23,Acronychia,with or without evident mesocarp,358
 lateral veins,description,23,Burkillanthus malaccensis,deeply sunken above,362
 branches,armature,21,Acronychia,Branches unarmed,358
+flowers,description,21,Rutaceae,or flowers seldom solitary,351
 petiole,description,21,Rutaceae,petioles sometimes winged,351
 seeds,count,21,Rutaceae,Seeds usually 1 per carpel,351
-disc,description,20,Rutaceae,disc surrounding base of ovary,351
 fruit wall,texture,20,Rutaceae,pericarp leathery to woody or fleshy,351
 anthers,description,19,Acronychia,anthers ovoid to ellipsoid,358
+disc,description,19,Rutaceae,disc surrounding base of ovary,351
 petals,count,19,Rutaceae,petals 4--5,351
 stigma,count,18,Acronychia,stigma shallowly 4-lobed,358
 filaments,description,17,Rutaceae,filaments free or fused basally,351
@@ -34,7 +34,7 @@ leaflets,description,15,Burkillanthus,becoming stiff when older,361
 leaflets,texture,15,Burkillanthus,leaflets thinly leathery,361
 style,indumentum,15,Burkillanthus,glabrous,361
 disc,indumentum,14,Clausena,glabrous,369
-anthers,glands,13,Rutaceae,often gland-tipped,351
+anthers,glands,12,Rutaceae,often gland-tipped,351
 embryo,description,12,Rutaceae,embryo straight or curved,351
 buds,indumentum,11,Glycosmis chlorosperma,minutely hairy,373
 fruit wall,indumentum,11,Melicope accedens,endocarp glabrous,386
@@ -81,9 +81,7 @@ acumen,size,3,Glycosmis macrantha,acumen 1--2 cm long,375
 armature,armature,3,Monanthocitrus,spines axillary and paired or single,402
 armature,size,3,Citrus halimii,Spines on youngest branches of saplings straight to 2.5 cm long,365
 blade,texture,3,Citrus,blades thinly leathery to leathery,362
-buds,size,3,Clausena calciphila,c. 2 mm long,370
 filaments,colour,3,Tetractomia,tapered,412
-inflorescences,size,3,Clausena calciphila,to 40 cm long in fruit,370
 leaves,colour,3,Maclurodendron parviflorum,drying pale green,381
 ovary,size,3,Burkillanthus malaccensis,ovary 6.5--7 mm long,362
 petals,glands,3,Acronychia,pellucid-dotted,358
@@ -101,6 +99,7 @@ base,description,2,Maclurodendron parviflorum,base narrow,381
 blade,venation,2,Lunasia,leaf blades pinnately veined,379
 bole,description,2,Merrillia caloxylon,bole short,398
 branches,size,2,Pleiospermium latialatum,and main branches armed with paired spines to 3 cm long,409
+buds,size,2,Clausena calciphila,c. 2 mm long,370
 disc,colour,2,Clausena calciphila,yellowish,370
 embryo,glands,2,Lunasia,cotyledons oily.,379
 embryo,texture,2,Glycosmis,fleshy.,371
@@ -109,6 +108,7 @@ fruit wall,size,2,Acronychia pedunculata,epicarp when dry to 3 mm thick,361
 fruits,glands,2,Rutaceae,with or without oil-droplets,351
 fruits,indumentum,2,Tetractomia tetrandrum,glabrous or nearly so.,414
 fruits,size,2,Severinia disticha,to 1.5 cm wide,411
+inflorescences,size,2,Clausena calciphila,to 40 cm long in fruit,370
 midrib,description,2,Merope angulata,midrib prominent below,395
 midrib,indumentum,2,Melicope accedens,midrib sometimes velvety above and below,386
 ovary,count,2,Burkillanthus,fluted with 5 grooves,361
@@ -128,14 +128,12 @@ blade,description,1,Lunasia,becoming stiff when older,379
 blade,size,1,Lunasia amara var. amara,6--60 x (up to) 18 cm,380
 bracts,description,1,Micromelum minutum var. minutum,bracts short deltoid-linear,400
 branches,colour,1,Merope angulata,with paired,395
-buds,colour,1,Glycosmis chlorosperma var. elmeri,buds brownish.,373
 calyx,count,1,Merope,5-lobed,395
 calyx,indumentum,1,Clausena excavata var. excavata,hairy,370
 calyx,size,1,Monanthocitrus oblanceolata,Flowers with calyx c. 2 mm wide,402
 carpels,count,1,Rutaceae,carpels 4--5,351
 carpels,indumentum,1,Tetractomia tetrandrum,glabrous or sparsely hairy,414
 disc,glands,1,Glycosmis cyanocarpa var. platyphylla,minutely lobed or glandular,374
-disc,size,1,Glycosmis chlorosperma var. bidiensis,0.8--0.9 mm wide,373
 endosperm,colour,1,Zanthoxylum,endosperm white,416
 flowers,count,1,Zanthoxylum,or perianth segments 6--8 and undifferentiated,416
 fruit wall,colour,1,Citrus,middle layer (mesocarp or albedo) white,362

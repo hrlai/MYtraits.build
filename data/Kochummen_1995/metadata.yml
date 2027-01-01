@@ -546,9 +546,9 @@ traits:
     replicates: .na
     methods: |
       Petiole thickness near the base. Extracted from the species descriptions (trait scoring method).
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1074,11 +1074,11 @@ questions:
     in data.csv (taxon names Burseraceae, Canarium, ...), in addition to the
     copies on member taxa. Coode_2018 kept only the copies. Keep both?
   question9: |
-    Stem diameter ("40 cm diameter") is recorded as
-    plant_diameter_breast_height maximum, though the height of measurement
-    is not stated. S. apiculata "rarely more than 30 m tall" is not scored;
-    S. oblongifolia "30 m tall, very rarely to 50 m tall" is recorded as 30
-    (usually) and 50 maximum (very rarely). Confirm.
+    Stem diameter ("40 cm diameter") is recorded as stem_diameter maximum,
+    with a note that no height of measurement is stated (answered: user,
+    2027-01-01, #363). S. apiculata "rarely more than 30 m tall" is not
+    scored; S. oblongifolia "30 m tall, very rarely to 50 m tall" is
+    recorded as 30 (usually) and 50 maximum (very rarely). Confirm.
   question10: |
     Hedged statements are not scored (default): D. expansa inflorescences
     "probably lateral on axillary shoots". Confirm.

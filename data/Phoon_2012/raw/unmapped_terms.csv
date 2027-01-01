@@ -38,11 +38,11 @@ twigs,surface,6,Harmandia mekongensis,"Twigs drying black, slender, 1--4(--6) mm
 bark,texture,4,Harmandia mekongensis,"Bark grey-brown, scaly",307
 calyx,colour,4,Erythropalum scandens,"calyx yellow turning orange red to deep red, enlarging and covering the drupe almost entirely, splitting into 3--6 segments and recurved in the mature fruit",306
 filaments,indumentum,4,Anacolosa,"filaments flat, glabrous at base, hairy at apex",301
-fruit,colour,4,Harmandia mekongensis,glaucous green turning to purple-black with a waxy bloom when dry,309
 fruit,description,4,Anacolosa,"calyx not enlarging nor splitting in the fruit; nectary disc persistent, enlarging and surrounding the drupe; style persistent",301
 bark,surface,3,Anacolosa frutescens,"Bark grey to brown, smooth or with horizontal rings or lenticellate",301
 bole,size,3,Ochanostachys amentacea,"usually with short buttresses, to 46 cm tall, 10 cm thick",310
 disc,presence,3,Scorodocarpus borneensis,staminodes none; nectary none,318
+fruit,colour,3,Harmandia mekongensis,glaucous green turning to purple-black with a waxy bloom when dry,309
 inflorescence,count,3,Anacolosa frutescens,Flowers in clusters of (2--)5--15 per fascicle,303
 inflorescence,indumentum,3,Olax imbricata,"Inflorescences racemes, (5--)10--15 mm long, usually branched, many-flowered, sparsely pubescent",313
 leaf,texture,3,Anacolosa frutescens,chartaceous or occasionally coriaceous when dried,303
@@ -50,7 +50,6 @@ ovary,size,3,Anacolosa frutescens,"ovary base immersed into nectary disc, the ex
 ovules,count,3,Erythropalum scandens,ovules 2 or 3 per locule,306
 petals,division,3,Olax,"petals 3, entirely or distal half splitting and appearing to be 6 (rarely 5), free or connate in pairs",313
 plant,armature,3,Olacaceae,"occasionally with tendrils (Erythropalum) or thorns (Olax, Ximenia)",299
-plant,size,3,Anacolosa frutescens,Small tree to 15 m tall (in Borneo to 30 m),301
 staminodes,description,3,Olax,"staminodes 5, filaments terete, narrowed towards tip, glabrous",313
 staminodes,presence,3,Olacaceae,staminodes rarely present,299
 anthers,description,2,Anacolosa,"connective thick, anthers minute, staminodes none",301
@@ -61,6 +60,7 @@ flower bud,colour,2,Anacolosa frutescens,buds whitish green,303
 leaf,colour,2,Olax scandens,dark to yellowish green when dry,316
 petiole,surface,2,Olax imbricata,"petioles slender, 3--8 mm long, 1.5--2(--3) mm diameter, glabrous, not thickened, shallowly grooved above when old",313
 plant,presence,2,Olax,tendrils none,312
+plant,size,2,Harmandia mekongensis,flowering at 6 m tall,307
 seed,shape,2,Harmandia mekongensis,Seed oblong to ellipsoid,309
 stamens,count,2,Olax,"stamens 8, epipetalous",313
 stigma,shape,2,Ximenia,"stigma small and capitate, inconspicuously lobed",326

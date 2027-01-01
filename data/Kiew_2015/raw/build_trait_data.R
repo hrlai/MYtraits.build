@@ -1888,11 +1888,14 @@ n_nouchali <- bind_rows(
     q = "rarely",
     p = "p217"
   ),
-  s$un(
+  s$row(
+    "flower_colour",
     "(elsewhere rosy red)",
-    "flower | colour outside the flora region (not scored)",
+    "rosy red",
+    "red_brown",
     region = "",
-    p = "p217"
+    p = "p217",
+    notes = "Stated for plants elsewhere, not in Peninsular Malaysia."
   ),
   s$un("7--18, elliptic", "petals | number, shape", p = "p217"),
   s$ext(

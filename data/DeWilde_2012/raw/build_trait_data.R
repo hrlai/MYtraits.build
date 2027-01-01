@@ -41,16 +41,10 @@ dict <- flora_load_dict(
 dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
-  life_history = c("\\bannual\\b" = "annual", "\\bperennial\\b" = "perennial"),
-  stem_growth_habit = c(
-    "\\bclimbing\\b" = "climbing",
-    "\\bcreeping\\b" = "creeping"
-  ),
+  dispersal_appendage = c("\\bwing-like\\b" = ""),
   bark_colour = c("\\bpale\\b" = ""),
   leaf_compoundness = c("\\bentire or \\S+-palmately lobed\\b" = "simple"),
   leaf_lamina_division = c(
-    "\\bpalmately lobed or 3-foliolate\\b" = "palmately_lobed trifoliate",
-    "\\bpalmately ([\\d(][\\d()–]*-)?lobed\\b" = "palmately_lobed",
     "\\bsubpalmately [\\d(][\\d()–]*-foliolate\\b" = "palmately_compound",
     # "3–5-foliolate": trifoliate is one state of several
     "–\\)?\\d-foliolate" = ""
@@ -59,19 +53,10 @@ local_terms <- list(
     "\\bnot lobed\\b" = "unlobed",
     "\\bentire\\b" = "unlobed",
     "\\bshallowly or deeply\\b.*-lobed\\b" = "lobed_shallow lobed_deep",
-    "\\bshallowly( [^ ,;]+)?-lobed\\b" = "lobed_shallow",
-    "\\bfaintly [a-z ]*lobed\\b" = "lobed_shallow",
-    "\\bdeeply( palmately)? [\\d(][^ ,;]*-lobed\\b" = "lobed_deep"
+    "\\bfaintly [a-z ]*lobed\\b" = "lobed_shallow"
   ),
   leaf_shape = c(
-    "\\bcircular\\b" = "orbicular",
-    "\\bcordiform\\b" = "cordate",
-    "\\breniform\\b" = "reniform",
     "\\bhastate\\b" = ""
-  ),
-  leaf_base_shape = c(
-    "\\bhastate\\b" = "hastate",
-    "\\bsagittate\\b" = "sagittate"
   ),
   leaf_margin = c("\\bteeth\\b" = "toothed"),
   leaf_margin_posture = c("\\bwavy-dentate\\b" = ""),
@@ -91,54 +76,28 @@ local_terms <- list(
   ),
   # as in "greenish white"
   flower_colour = c("\\bgreenish (?=cream)" = ""),
-  flower_petal_shape = c(
-    "\\bobovate\\b" = "obovate",
-    "\\bovate\\b" = "ovate",
-    "\\belliptic\\b" = "elliptical",
-    "\\boblong\\b" = "oblong",
-    "\\blanceolate\\b" = "lanceolate",
-    "\\btriangular\\b" = "triangular",
-    "\\brhomboid\\b" = "rhomboidal"
-  ),
-  flower_anther_attachment = c(
-    "\\bbasi-dorsifixed\\b" = "dorsifixed_at_base"
-  ),
-  flower_anther_orientation = c("\\blateral-introrse\\b" = "introrse"),
-  flower_anther_dehiscence = c(
-    "\\bvertical slit\\b" = "longitudinal_slit",
-    "\\btransverse slit\\b" = "transverse_slit"
-  ),
   flower_ovary_position = c(
     "\\b3/4 inferior\\b" = "three_quarters_inferior",
     "\\blargely inferior\\b" = "",
     "\\blargely or completely inferior\\b" = ""
   ),
-  fruit_type = c("\\bpepo\\b" = "pepo"),
   fruit_dehiscence = c(
     "\\bnot dehiscent\\b" = "indehiscent",
     "\\bopening\\b|\\bbursting\\b|\\bsplitting\\b|\\b3-valved\\b" = "dehiscent"
   ),
   fruit_fleshiness = c("\\bjuicy\\b" = "fleshy"),
   fruit_shape = c(
-    "\\bhalf-globose\\b" = "hemispheric",
-    "\\bcylindrical-clavate\\b" = "cylindrical clavate",
-    "\\bclaviform\\b" = "clavate"
+    "\\bcylindrical-clavate\\b" = "cylindrical clavate"
   ),
-  fruit_constitution = c("\\bcartilaginous\\b" = "cartilaginous"),
   fruit_surface_texture = c(
     "\\bsoft-spiny\\b|\\bspiny\\b|\\bsoft spines\\b" = "spiny",
-    "\\bridges\\b" = "ribbed",
-    "\\bpustulate\\b" = "bumpy",
-    "\\bpitted\\b" = "pitted"
+    "\\bridges\\b" = "ribbed"
   ),
   seed_colour = c("(?<![a-z])grey\\b" = "grey"),
   seed_surface_reflectivity = c("\\bdull (?=[a-z])" = ""),
   seed_surface_texture = c(
-    "\\b(almost|nearly) smooth\\b" = "",
-    "\\bscrobiculate\\b|\\bpitted\\b" = "pitted",
-    "\\bwarted\\b|\\bverrucose\\b|\\btubercled\\b" = "bumpy"
-  ),
-  dispersal_appendage = c("\\bwing-like\\b" = "")
+    "\\b(almost|nearly) smooth\\b" = ""
+  )
 )
 for (t in names(local_terms)) {
   dict[[t]] <- c(local_terms[[t]], dict[[t]])
@@ -1267,14 +1226,7 @@ add_leaf_hairs <- function(cl) {
   h <- cl |>
     filter(sent_organ == "leaves") |>
     mutate(
-      organ = if_else(organ == "both surfaces", "lamina", organ),
-      text = text |>
-        str_remove("(?i)^laminas? ") |>
-        str_replace("(?i)^upper and lower surface\\b", "both surfaces") |>
-        str_remove_all("more-or-less |, at least.*") |>
-        str_replace("(.*) on upper surface", "above \\1")
-    ) |>
-    mutate(
+      text = str_remove_all(text, "(?i)^laminas? |, at least.*"),
       # "hispid or scabrous-hairy" is hairy either way
       text = if (any(str_detect(text[organ != "petioles"], "glabr"))) {
         text
@@ -1283,13 +1235,6 @@ add_leaf_hairs <- function(cl) {
       }
     ) |>
     flora_leaf_hairs()
-  either <- which(str_detect(cl$text, "^both surfaces glabrous or hairy$"))
-  if (is.null(h) && length(either)) {
-    h <- list(
-      ids = cl$id[either],
-      row = cat_rows("leaf_hairs_adult_leaves", "glabrous or hairy")
-    )
-  }
   cl$used <- cl$id %in% h$ids
   if (!is.null(h)) {
     h$row$trait_value_raw <- paste(cl$raw[cl$used], collapse = ", ")

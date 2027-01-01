@@ -790,9 +790,9 @@ traits:
     methods: |
       'Twining climbers' in the key to genera (Myxopyrum;
       raw/manual_rows.csv).
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1244,6 +1244,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'rough warts'
     replace: 'rough bumpy'
+  - trait_name: fruit_colour
+    find: greyish green
+    replace: grey green
 taxonomic_updates:
   - find: Chionanthus balgooyiana
     replace: Chionanthus balgooyanus

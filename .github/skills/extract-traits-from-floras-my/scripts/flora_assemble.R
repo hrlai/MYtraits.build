@@ -326,6 +326,21 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
         higher$trait_value_raw,
         "(?i)\\b(or|if)\\b.*\\b(axil|terminal)"
       ))
+  # "Leaves opposite or in whorls or spirally arranged" (Rauvolfioideae,
+  # Middleton_2011_2 p. 14): `spiral` in leaf_arrangement is one of three
+  # states, the others being in leaf_phyllotaxis. "Spiral or distichous" has
+  # one phyllotaxis (alternate) and two arrangements, so it is not meant here
+  two_phyllotaxes <- higher_rows |>
+    filter(trait %in% "leaf_phyllotaxis") |>
+    summarise(
+      n = n_distinct(unlist(str_split(trait_value_clean, " "))),
+      .by = block
+    ) |>
+    filter(n > 1)
+  alt <- alt |
+    (higher$trait == "leaf_arrangement" &
+      higher$block %in% two_phyllotaxes$block &
+      str_detect(higher$trait_value_raw, "\\bor\\b"))
   higher$.in_list <- NULL
   alt_rejected <- higher[alt, ] |>
     transmute(
@@ -529,6 +544,54 @@ flora_inherit_infraspecific <- function(own_rows, members) {
     select(-species)
 }
 
+# Infraspecific taxa described only inside a key get no values, neither their own
+# nor copied ones (user, 2026-12-07; SKILL.md "Infraspecific taxa"); their text
+# stays as unmapped rows. In TFSS these are the infraspecific taxa of a species
+# that has a description of its own; a taxon that carries the description for
+# its species has no species rows beside it. Not for FPM, where a variety can
+# have its own treatment after the key. Takes the rows just before
+# flora_merge_duplicate_keys().
+flora_unscore_key_taxa <- function(d) {
+  described <- d |>
+    filter(
+      taxon_rank == "species",
+      !is.na(trait),
+      is.na(rank_scored_from),
+      str_detect(source_section, "^Description")
+    ) |>
+    pull(taxon_name)
+  d <- d |>
+    mutate(
+      in_key = taxon_rank %in%
+        c("subspecies", "variety", "subvariety", "forma") &
+        word(taxon_name, 1, 2) %in% described
+    )
+  notes <- d |>
+    filter(in_key, is.na(rank_scored_from), !is.na(trait_value_raw)) |>
+    distinct(taxon_name, trait_value_raw, .keep_all = TRUE) |>
+    mutate(
+      across(
+        any_of(c(
+          "commonness_qualifier",
+          "population_region",
+          "form",
+          "entity_measured",
+          "trait",
+          "trait_value",
+          "trait_value_clean",
+          "value_type",
+          "unit",
+          "source_id"
+        )),
+        \(x) NA_character_
+      ),
+      source_section = "Infraspecific annotation",
+      notes = "UNMAPPED: section | text | infraspecific annotation"
+    )
+  bind_rows(filter(d, !in_key), notes) |>
+    select(-in_key)
+}
+
 # Merge categorical rows that share every key column, including
 # rank_scored_from, but differ in value (two clauses of one description that
 # map to one trait; Yao_2010 bark texture, "rarely ovate or falcate" split in
@@ -600,10 +663,32 @@ flora_finalise <- function(rows, traits) {
       across(
         c(trait_value_raw, trait_value, notes),
         \(x) {
-          str_replace_all(x, "(?<=[0-9)(])\\s?[\u2013-]\\s?(?=[0-9()])", "--")
+          x |>
+            str_replace_all("(?<=[0-9)(])\\s?\u2013\\s?(?=[0-9()])", "--") |>
+            # a hyphen, but not that of "3- or 5- (or 7-)foliolate"
+            # (Gynostemma, DeWilde_2012 p. 81)
+            str_replace_all(
+              "(?<=[0-9)(])\\s?-\\s?(?=[0-9]|\\((?!or\\b)|\\)(?! ?[a-z]))",
+              "--"
+            )
         }
       ),
-      notes = flora_vein_count_note(notes, trait_value_raw)
+      notes = flora_vein_count_note(notes, trait_value_raw),
+      # a trunk diameter of no stated height (scoring_rules.md, "Trunk
+      # diameters"), unless a note says so or the text says "diameter at base"
+      notes = if_else(
+        trait %in%
+          "stem_diameter" &
+          !str_detect(
+            paste(coalesce(notes, ""), trait_value_raw),
+            "(?i)height of measurement|position on the stem|diameter at (the )?(base|widest)"
+          ),
+        str_trim(paste(
+          coalesce(notes, ""),
+          "Trunk diameter; no height of measurement stated."
+        )),
+        notes
+      )
     ) |>
     select(any_of(flora_trait_data_cols))
 }

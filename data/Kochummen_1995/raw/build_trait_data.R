@@ -447,7 +447,7 @@ parse_description <- function(par_row) {
         if (!is.na(d)) {
           v <- str_extract(d, num)
           num_rows(
-            "plant_diameter_breast_height",
+            "stem_diameter",
             tibble(
               value = as.numeric(v),
               value_type = "maximum",

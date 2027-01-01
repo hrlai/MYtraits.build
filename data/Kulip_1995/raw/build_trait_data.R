@@ -263,7 +263,7 @@ ailanthus_integrifolia <- taxon(
     "Tree to 55 m tall, 65 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 55 m"),
-    v("plant_diameter_breast_height", "to 65 cm")
+    v("stem_diameter", "to 65 cm")
   ),
   C("Bark smooth, light brown or grey", k("bark_texture"), k("bark_colour")),
   C(
@@ -369,7 +369,7 @@ ailanthus_triphysa <- taxon(
     "Tree to 60 m tall and 50 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 60 m"),
-    v("plant_diameter_breast_height", "to 50 cm")
+    v("stem_diameter", "to 50 cm")
   ),
   C(
     "Bark pale brown, smooth to lenticellate",
@@ -506,7 +506,7 @@ allantospermum_borneense <- taxon(
     "Tree, to 90 m tall and 60 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 90 m", note = "Kulip_1995 question 1."),
-    v("plant_diameter_breast_height", "to 60 cm")
+    v("stem_diameter", "to 60 cm")
   ),
   C(
     "bole fluted and often crooked; buttresses sharp and spreading, to 3 m high",
@@ -796,7 +796,7 @@ eurycoma_longifolia <- taxon(
     "Spindly unbranched tree or shrub, to 8 m tall and 15 cm diameter, or with a few upright branches, each crowned by an umbrella-like rosette of leaves",
     k("plant_growth_form"),
     v("plant_height", "to 8 m"),
-    v("plant_diameter_breast_height", "to 15 cm"),
+    v("stem_diameter", "to 15 cm"),
     "plant | branching",
     "leaf | arrangement | rosette at the branch tips, not at ground level"
   ),
@@ -905,7 +905,7 @@ irvingia_malayana <- taxon(
     "Medium-sized to large tree reaching 50 m tall and 50 cm diameter, with big limbs",
     k("plant_growth_form"),
     v("plant_height", "to 50 m"),
-    v("plant_diameter_breast_height", "to 50 cm"),
+    v("stem_diameter", "to 50 cm"),
     "plant | branching"
   ),
   C(
@@ -1039,7 +1039,7 @@ picrasma_javanica <- taxon(
     "Tree to 24 m tall and 25 cm diameter; bole fluted",
     k("plant_growth_form"),
     v("plant_height", "to 24 m"),
-    v("plant_diameter_breast_height", "to 25 cm"),
+    v("stem_diameter", "to 25 cm"),
     k("stem_base_form")
   ),
   C(
@@ -1196,7 +1196,7 @@ quassia_borneensis <- taxon(
     "Tree to 25 m tall and 25 cm diameter; buttresses low",
     k("plant_growth_form"),
     v("plant_height", "to 25 m"),
-    v("plant_diameter_breast_height", "to 25 cm"),
+    v("stem_diameter", "to 25 cm"),
     k("stem_base_form")
   ),
   C(
@@ -1316,7 +1316,7 @@ quassia_indica <- taxon(
     k("plant_growth_form"),
     v("plant_height", "to 20 m"),
     v(
-      "plant_diameter_breast_height",
+      "stem_diameter",
       "to 8 cm",
       note = "Kulip_1995 question 4."
     )

@@ -100,11 +100,15 @@ unnamed_dimension,taxonomist,"When a size does not say which dimension it is ('b
 unnamed_species,taxonomist,"Have these unnamed species ('sp. 1', 'incompletely known species') been identified since, and should described but unnamed species be recorded?"
 whole_plant_glabrous,taxonomist,"When a flora says only 'Parts glabrous', may we record both the leaves and the twigs as hairless?"
 epiphyte_height,taxonomist,"Floras give the height at which an epiphyte was seen or collected ('1-2 m up on tree trunks'). May we record it as the greatest height at which the plant grows, or is it only where collectors could reach?"
-fern_growth_habit,taxonomist,"May we record the way a fern's rhizome grows ('spirally climbing') or hangs ('arching and pendulous') as the habit of its stem?"
+fern_growth_habit,taxonomist,May we record the way a fern's rhizome grows ('spirally climbing') or hangs ('arching and pendulous') as the habit of its stem?
 fern_plantlets,taxonomist,"Ferns can form new plants on their fronds: buds or plantlets ('proliferous near apex') and bulbils at the tip. Are these one way of spreading or two, and which are viviparous (the young plant grows while still attached)?"
 frond_arrangement,taxonomist,"How should the placing of fern fronds on the rhizome be recorded: 'stipes in whorls' as whorled or as a close spiral, 'in two rows' as distichous, and a 'dense tuft' as fasciculate or crowded?"
 frond_count,taxonomist,"When a fern has '8-20 fronds in a tuft', may we take one tuft as one plant and record the number as leaves per plant?"
 frond_dimorphism,taxonomist,"When does a fern count as having two kinds of frond: only when 'strongly dimorphic', also when 'slightly dimorphic', or when simple and divided fronds grow on one rhizome?"
 inflorescence_from_fruits,taxonomist,"When only the fruiting stage is known ('Infructescences spicate'), may we record the inflorescence type from it?"
-lamina_division_depth,taxonomist,"How deep must a fern blade be cut to count as pinnatisect (cut to the midrib) and not pinnatipartite (cut most of the way)? Many blades here are cut to a wing only 0.1-0.5 mm wide."
+lamina_division_depth,taxonomist,How deep must a fern blade be cut to count as pinnatisect (cut to the midrib) and not pinnatipartite (cut most of the way)? Many blades here are cut to a wing only 0.1-0.5 mm wide.
 uneven_leaf_sides,taxonomist,"When the parts of one leaf or leaflet differ (upper margin toothed and lower entire, teeth only near the tip, unequal sides of the base), should we record each part with its name, all together, or only one?"
+dried_fruit_size,taxonomist,"Some fleshy fruits are measured only on dried specimens. Is the dried size close enough to record, or does the fruit shrink too much?"
+life_span_terms,taxonomist,"A flora calls a plant a 'short-lived herb'. Does it live for one year (annual), two years (biennial) or a few years (a short-lived perennial)?"
+native_status,taxonomist,"Which of these species are native to Peninsular Malaysia, and which are introduced? The flora gives no status or is unsure."
+regional_record,taxonomist,"These species are treated in full, but the flora says that they are not yet collected in the region or only grown there. Have they since been found wild in Peninsular Malaysia, and do the descriptions fit the plants there?"

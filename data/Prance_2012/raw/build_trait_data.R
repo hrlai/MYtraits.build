@@ -325,9 +325,8 @@ score_chunk <- function(cl) {
       d <- grab(x, "diam(eter|\\.)?")
       if (!is.na(d)) {
         dr <- num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?diam.*"),
-          notes = "Bole diameter scored as diameter at breast height.",
           cq_text = x
         )
         # "bole to 30 m tall and 1 m diameter": the "to" bounds both

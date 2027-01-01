@@ -659,3 +659,81 @@ stopifnot(
 )
 
 cat("ok\n")
+
+# wave 7 follow-up (#363)
+s <- flora_split_sentences(
+  "Recorded for subfam. Zanonioideae. Seen in Malay. Nat. J. 12 and Curr. Sci. 5."
+)
+stopifnot(length(s) == 2, endsWith(s[1], "Zanonioideae"))
+stopifnot(
+  flora_norm("Capsule c. 9 mm diam. Seeds ovoid") ==
+    "Capsule c. 9 mm diameter. Seeds ovoid",
+  flora_norm("3 mm diam., red") == "3 mm diameter, red"
+)
+# a rarer state in brackets is an alternative, but not beside a size
+aside <- \(x) as.vector(flora_drop_asides(x))
+stopifnot(aside("fleshy (sometimes hard in dried specimens)") == "fleshy")
+stopifnot(
+  aside("pale yellow (rarely white)") == "pale yellow, rarely white",
+  aside("trees (rarely more)") == "trees",
+  aside("5 cm long (rarely glabrous)") == "5 cm long"
+)
+infl <- \(x) {
+  r <- flora_split_position(flora_cat_rows("inflorescence_type", x, seed))
+  r <- arrange(r, trait_value_clean)
+  paste(r$trait_value_clean, coalesce(r$cq, "-"))
+}
+stopifnot(
+  identical(
+    infl("axillary and rarely terminal cymes"),
+    c("axillary -", "cyme -", "terminal rarely")
+  ),
+  identical(
+    infl("axillary and usually also terminal"),
+    c("axillary -", "terminal usually")
+  )
+)
+colour <- \(x) flora_cat_rows("flower_colour", x, seed)$trait_value_clean
+stopifnot(
+  colour("white with a red 'eye'") == "white_cream",
+  identical(colour("white with a red eye or pink"), "white_cream pink")
+)
+stopifnot(
+  flora_cat_rows("leaf_shape", "ovate or more rarely elliptic", seed)$cq ==
+    c("usually", "rarely")
+)
+# open-ended numbers, and teeth that are no flowers
+one <- \(x, v) flora_count_rows("flowers_per_inflorescence", x, v)$value_type
+stopifnot(
+  one("10+ florets", "10") == "minimum",
+  one("60 to several hundred florets", "60") == "minimum",
+  one("10 florets", "10") == "mean",
+  flora_value_rows(
+    "leaf_length",
+    "1.5 mm",
+    cq_text = "as small as 1.5 mm"
+  )$value_type ==
+    "minimum",
+  is.null(one("ray florets 2- to 3-dentate", "2")),
+  is.null(one("ray florets in 2 rows", "2")),
+  one("cymes 3-flowered, bracts 3-lobed", "3") == "mean"
+)
+stopifnot(
+  flora_calendar("September through March") == "yyynnnnnyyyy",
+  flora_calendar("every month except February and April") == "ynynyyyyyyyy"
+)
+hairs <- \(organ, text) {
+  flora_leaf_hairs(tibble(
+    organ,
+    text,
+    id = seq_along(text)
+  ))$row$trait_value_clean
+}
+stopifnot(
+  hairs("lamina", "upper and lower surface hispid") == "hairy",
+  hairs("lamina", "both surfaces glabrous or hairy") == "glabrous hairy",
+  hairs("lamina", "glabrous") == "glabrous",
+  hairs("lower surface", "lower surface more-or-less hairy") == "hairy",
+  # one surface only
+  is.null(hairs("upper surface", "upper surface glabrous"))
+)

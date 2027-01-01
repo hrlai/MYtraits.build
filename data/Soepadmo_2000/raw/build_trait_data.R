@@ -290,7 +290,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?diam(eter|\\.)?")
       if (!is.na(d)) {
         dr <- num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?diam.*"),
           cq_text = x
         )
@@ -555,7 +555,10 @@ score_chunk <- function(cl) {
       # colour of the ripe fruit, not of its hairs or of young fruit
       if (
         !str_detect(lx, hair_re) &&
-          !str_detect(lx, "young|immature|unripe|scar|part|dried|dry")
+          !str_detect(
+            lx,
+            "young|immature|unripe|scar|part|dried|dry|covered with"
+          )
       ) {
         add(cat_rows("fruit_colour", core))
       }

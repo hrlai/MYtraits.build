@@ -14,7 +14,7 @@ Heritiera magnifica,species,accepted,26,"Description says 'Male flowers unknown'
 Heritiera simplicifolia,species,accepted,37,
 Heritiera sumatrana,species,accepted,40,
 Kleinhovia hospita,species,accepted,31,Only species of its genus in Sabah and Sarawak; heading unnumbered.
-Leptonychia caudata,species,accepted,50,Only species of its genus in Sabah and Sarawak; heading unnumbered.
+Leptonychia caudata,species,accepted,51,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Melochia umbellata,species,accepted,39,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Pterocymbium tinctorium,species,accepted,39,
 Pterocymbium tubulatum,species,accepted,42,
@@ -49,9 +49,9 @@ Sterculia parvifolia,species,accepted,47,
 Sterculia rhoidifolia,species,accepted,44,
 Sterculia rhynchophylla,species,accepted,41,Description says 'Seeds unknown': no values for those organs copied down.
 Sterculia rubiginosa,species,accepted,47,
-Sterculia rubiginosa var. divaricata,variety,accepted,47,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
-Sterculia rubiginosa var. rubiginosa,variety,accepted,47,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
-Sterculia rubiginosa var. setistipula,variety,accepted,48,"Variety described in the key to varieties (pp. 403--404): scored at variety rank, silent traits inherited from the species."
+Sterculia rubiginosa var. divaricata,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Sterculia rubiginosa var. rubiginosa,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Sterculia rubiginosa var. setistipula,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Sterculia scortechinii,species,accepted,34,
 Sterculia stipulata,species,accepted,45,
 Melochia corchorifolia,species,accepted,14,"Herb or shrub described only in the key to Melochia species (p. 362), in full: scored like the numbered species. Recorded in Borneo with no Sabah or Sarawak locality."

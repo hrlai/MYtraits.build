@@ -1371,8 +1371,7 @@ pallens <- taxon(
   C(
     "Tree 12--15 (elsewhere to 35) m tall",
     k("plant_growth_form"),
-    v("plant_height", "12--15 m"),
-    "plant | size | height elsewhere, outside the region"
+    v("plant_height", "12--15 m")
   ),
   C(
     "bole strongly fluted and with buttresses",
@@ -1778,6 +1777,37 @@ own <- bind_rows(
   pallens,
   ridleyi,
   rotundifolium
+)
+# Values of plants outside the region: no region and a note (SKILL.md, Regions)
+own <- bind_rows(
+  own,
+  taxon(
+    "Alangium pallens",
+    "species",
+    P(164),
+    C(
+      "(elsewhere to 35) m tall",
+      v(
+        "plant_height",
+        "to 35 m",
+        note = "Stated for plants elsewhere, not in Peninsular Malaysia."
+      )
+    )
+  ),
+  taxon(
+    "Alangium rotundifolium",
+    "species",
+    P(167),
+    C(
+      "(1--2 in Borneo) mm long",
+      v(
+        "flower_sepal_length",
+        "1--2 mm",
+        em = lobe,
+        note = "Stated for plants in Borneo, not in Peninsular Malaysia."
+      )
+    )
+  )
 )
 one_var <- "The only variety in Peninsular Malaysia; it carries the description of the species."
 flags <- distinct(own, block, rank) |>

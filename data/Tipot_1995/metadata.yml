@@ -613,9 +613,9 @@ traits:
     replicates: .na
     methods: |
       Climbing organs as stated.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -876,7 +876,7 @@ questions:
   question3: |
     Strombosia ceylanica (p. 284) is printed "40 m tall, 60 cm diameter"
     without "to", unlike every other species. Both are scored as means with
-    a note (plant_height, plant_diameter_breast_height). The page image of
+    a note (plant_height, stem_diameter). The page image of
     the 2007 electronic version reads the same, so nothing was lost in the
     text layer; only the 1995 print can show whether "to" was dropped in
     retyping. Should they be maximum values?

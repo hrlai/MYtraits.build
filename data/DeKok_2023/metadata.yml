@@ -740,6 +740,9 @@ substitutions:
   - trait_name: stem_hairs
     find: velutinous
     replace: hairy
+  - trait_name: leaf_shape
+    find: elliptic sub-rhombic
+    replace: elliptical rhomboidal
 taxonomic_updates:
   - find: Diospyros ferrea var. ferrea
     replace: Diospyros ferrea

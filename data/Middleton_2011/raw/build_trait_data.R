@@ -470,9 +470,8 @@ score_chunk <- function(cl, block, rank) {
       }
       if (!climbs) {
         size(
-          "plant_diameter_breast_height",
-          "diameter",
-          notes = "Trunk diameter scored as plant_diameter_breast_height."
+          "stem_diameter",
+          "diameter"
         )
       }
       if (!str_detect(lx, "absent")) {

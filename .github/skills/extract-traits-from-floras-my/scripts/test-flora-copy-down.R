@@ -600,3 +600,103 @@ stopifnot(
   .flora_names_alt("adnate to free", "adnate")
 )
 cat("ok\n")
+
+# three states over two traits (Rauvolfioideae, Middleton_2011_2 p. 14): the one
+# arrangement is not copied; two arrangements of one phyllotaxis still are
+arr <- tibble(
+  block = "Fam",
+  rank = "family",
+  trait = c("leaf_phyllotaxis", "leaf_arrangement"),
+  trait_value_raw = "leaves opposite or in whorls or spirally arranged",
+  trait_value = c("opposite whorls", "spirally"),
+  trait_value_clean = c("opposite whorled", "spiral"),
+  value_type = "mode",
+  cq = NA_character_,
+  entity_measured = NA_character_,
+  pdf_page = 1L,
+  printed_page = 1L
+)
+none <- arr[0, ]
+arr_members <- tibble(
+  block = "Aus bus",
+  genus = "Aus",
+  group = NA_character_,
+  species = "Aus bus",
+  rank = "species"
+)
+out <- flora_copy_down(arr, none, arr_members)
+stopifnot("leaf_arrangement" %notin% out$trait)
+
+# the hyphen of a count is no range (Gynostemma, DeWilde_2012 p. 81)
+fin <- flora_finalise(
+  tibble(
+    taxon_name = "Aus bus",
+    trait = NA_character_,
+    value_type = NA_character_,
+    notes = NA_character_,
+    source_section = "Description",
+    printed_page = 1L,
+    trait_value = NA_character_,
+    trait_value_raw = c("3- or 5- (or 7-)foliolate", "(4\u2013)5-7 cm")
+  ),
+  list()
+)
+stopifnot(
+  identical(fin$trait_value_raw, c("3- or 5- (or 7-)foliolate", "(4--)5--7 cm"))
+)
+
+# a taxon described only in a key under a described species gives no values, its
+# text stays; a variety that carries the species description keeps its rows
+key <- tibble(
+  taxon_name = c(
+    "Aus bus",
+    "Aus bus var. cus",
+    "Aus bus var. cus",
+    "Aus dus var. eus"
+  ),
+  taxon_rank = c("species", "variety", "variety", "variety"),
+  rank_scored_from = c(NA, NA, "species", NA),
+  trait = "leaf_shape",
+  trait_value_raw = c("ovate", "leaves linear", "ovate", "oblong"),
+  trait_value = c("ovate", "linear", "ovate", "oblong"),
+  source_section = c(
+    "Description",
+    "Key to varieties",
+    "Description",
+    "Description"
+  ),
+  notes = NA_character_
+)
+out <- flora_unscore_key_taxa(key)
+stopifnot(
+  identical(
+    out$taxon_name[!is.na(out$trait)],
+    c("Aus bus", "Aus dus var. eus")
+  ),
+  identical(out$trait_value_raw[is.na(out$trait)], "leaves linear"),
+  out$source_section[is.na(out$trait)] == "Infraspecific annotation"
+)
+
+# a trunk diameter says that no height is stated, unless the text or a note does
+dia <- flora_finalise(
+  tibble(
+    taxon_name = "Aus bus",
+    trait = "stem_diameter",
+    value_type = "maximum",
+    notes = NA_character_,
+    source_section = "Description",
+    printed_page = 1L,
+    trait_value = "30",
+    trait_value_raw = c(
+      "30 cm diameter; bole fluted, tapering at base",
+      "to 30 cm diameter at base"
+    )
+  ),
+  list()
+)
+stopifnot(
+  identical(
+    dia$notes,
+    c("Trunk diameter; no height of measurement stated.", NA)
+  )
+)

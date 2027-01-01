@@ -57,12 +57,12 @@ dataset:
     to member taxa silent on the trait when every member that states the
     trait agrees (trait_scoring_method inferred_from_family /
     inferred_from_genus); statements naming a genus, section or 'some',
-    'most' or 'many' species are not copied. Subspecies treated only in a key
-    annotation inherit the species rows (inferred_from_species). The family
-    Ecology statements on pollination, breeding system, mycorrhiza, seed
-    dormancy and dispersal are in raw/manual_rows.csv at family rank and are
-    not copied down. Keys and figure captions are not trait evidence; type
-    and figure specimens are in raw/Ashton_2004_vouchers.csv.
+    'most' or 'many' species are not copied. Subspecies treated only in a
+    key annotation are not scored and inherit nothing (question 11). The
+    family Ecology statements on pollination, breeding system, mycorrhiza,
+    seed dormancy and dispersal are in raw/manual_rows.csv at family rank
+    and are not copied down. Keys and figure captions are not trait
+    evidence; type and figure specimens are in raw/Ashton_2004_vouchers.csv.
   original_file: |
     Dipterocarpaceae.pdf (Ashton 2004, Tree Flora of Sabah and Sarawak vol.
     5, pp. 63--388; electronic edition 2008)
@@ -77,30 +77,30 @@ dataset:
     S. hemsleyana, Vatica venulosa) are represented by their one subspecies
     in Sabah and Sarawak, whose description is scored at subspecies rank. 33
     further subspecies of 13 species are treated only in key annotations
-    (distribution and ecology) and inherit the species rows. There are no
-    excluded, cultivated or incompletely known taxa. The printed page range
-    of this electronic edition (63--388) differs from the volume contents
-    list (61); page numbers in this dataset are those printed in the PDF.
-    Family and genus descriptions are kept as family- and genus-rank records
-    as well as copied to member taxa. Species and subspecies description
-    values have population region Sabah and Sarawak (TFSS guide); copied and
-    inherited values have none. Three source repairs change values
-    (raw/source_fixes.csv; question 8). The fruit is measured on the nut;
-    the wing-like calyx lobes have no trait (question 1). Of 25,022 rows in
-    raw/trait_data.csv, 9,319 are mapped (6,160 from the taxa's own
-    descriptions, 2,199 copied from the family, 272 from genera, 688
-    inherited by key-annotated subspecies) and 15,703 are unmapped: 13,604
-    description clauses and 2,099 sentences of Distribution, Ecology, Uses,
-    Notes, vernacular names, conservation status and subspecies key
-    annotations. The most frequent unmapped characters are fruit calyx
-    (wing) size, shape and number; lateral vein number and relief;
-    intercostal venation; twig size; leaf texture and dried colour; midrib
-    relief; stipule size, shape and persistence; nut shape and style remnant;
-    ovary and style form; bracteoles; inner bark and sapwood; indumentum
-    sentences listing several organs; canopy position; altitude, soils and
-    distribution (summary in raw/unmapped_terms.csv). Type and figure
-    specimens are in raw/Ashton_2004_vouchers.csv (292 type citations and
-    the 36 figure captions; the figure rows were spot-checked only).
+    (distribution and ecology) and are not scored (question 11). There are
+    no excluded, cultivated or incompletely known taxa. The printed page
+    range of this electronic edition (63--388) differs from the volume
+    contents list (61); page numbers in this dataset are those printed in
+    the PDF. Family and genus descriptions are kept as family- and
+    genus-rank records as well as copied to member taxa. Species and
+    subspecies description values have population region Sabah and Sarawak
+    (TFSS guide); copied values have none. Three source repairs change
+    values (raw/source_fixes.csv; question 8). The fruit is measured on the
+    nut; the wing-like calyx lobes have no trait (question 1). Of 23,797
+    rows in raw/trait_data.csv, 8,668 are mapped (6,320 from the taxa's own
+    descriptions, 1,916 copied from the family, 432 from genera) and 15,129
+    are unmapped: 13,083 description clauses and 2,046 sentences of
+    Distribution, Ecology, Uses, Notes, vernacular names, conservation
+    status and subspecies key annotations. The most frequent unmapped
+    characters are fruit calyx (wing) size, shape and number; lateral vein
+    number and relief; intercostal venation; twig size; leaf texture and
+    dried colour; midrib relief; stipule size, shape and persistence; nut
+    shape and style remnant; ovary and style form; bracteoles; inner bark
+    and sapwood; indumentum sentences listing several organs; canopy
+    position; altitude, soils and distribution (summary in
+    raw/unmapped_terms.csv). Type and figure specimens are in
+    raw/Ashton_2004_vouchers.csv (292 type citations and the 36 figure
+    captions; the figure rows were spot-checked only).
 identifiers: .na
 locations: .na
 contexts:
@@ -460,9 +460,9 @@ traits:
     replicates: .na
     methods: |
       Crown shape from the habit sentence (hemispherical, spreading, dense as dense-crowned, open as open-crowned; question).
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1101,16 +1101,6 @@ taxonomic_updates:
     reason: Fuzzy match of taxon name to a synonymous canonical name in WCVP v16 once
       punctuation and filler words are removed (2026-11-09)
     taxonomic_resolution: species
-  - find: Shorea agamii subsp. agamii
-    replace: Shorea sp. [Shorea agamii subsp. agamii; Ashton_2004]
-    reason: Exact match of the first word of the taxon name to a genus in WCVP v16
-      (2026-11-09)
-    taxonomic_resolution: genus
-  - find: Shorea agamii subsp. diminuta
-    replace: Shorea agamae subsp. diminuta
-    reason: Fuzzy match of taxon name to a synonymous canonical name in WCVP v16 once
-      punctuation and filler words are removed (2026-11-09)
-    taxonomic_resolution: subspecies
   - find: Shorea asahii
     replace: Shorea asahi
     reason: 'Manual alignment: exact match in WCVP v16 outside MY/BN/SG after spelling
@@ -1121,25 +1111,10 @@ taxonomic_updates:
     reason: Exact match of the first two words of the taxon name to a synonymous canonical
       name (2026-11-09)
     taxonomic_resolution: species
-  - find: Shorea parvifolia subsp. parvifolia
-    replace: Shorea parvifolia
-    reason: Exact match of the first two words of the taxon name to a synonymous canonical
-      name (2026-11-09)
-    taxonomic_resolution: species
   - find: Shorea waltonii
     replace: Shorea waltoni
     reason: Fuzzy match of taxon name to a synonymous canonical name in WCVP v16 once
       punctuation and filler words are removed (2026-11-09)
-    taxonomic_resolution: species
-  - find: Vatica oblongifolia subsp. oblongifolius
-    replace: Vatica oblongifolia
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name (2026-11-09)
-    taxonomic_resolution: species
-  - find: Vatica umbonata subsp. umbonata
-    replace: Vatica umbonata
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name (2026-11-09)
     taxonomic_resolution: species
 exclude_observations: .na
 questions:
@@ -1222,14 +1197,16 @@ questions:
   question11: |
     Subspecies. Seven species have one subspecies in Sabah and Sarawak whose
     description is scored at subspecies rank. 33 subspecies of 13 species are
-    treated only in key annotations (distribution and ecology); they inherit
-    the species rows (rank_scored_from = species). Species clauses naming a
+    treated only in key annotations (distribution and ecology). Should they
+    inherit the species rows? Answered (user, 2026-12-07): a taxon described
+    only inside a key is not scored; its text is kept as unmapped rows.
+    Applied in the wave 7 follow-up (#262). Species clauses naming a
     subspecies ("10--15 x 6--10 cm (subsp. agamii) or narrowly ovate,
     4.5--10 x 2.5--4 cm (subsp. diminuta)", Shorea agamii p. 220) are left
-    unmapped rather than assigned to the subspecies, and where one piece gives
-    two sizes for two forms (Shorea ovalis leaf blade, p. 302) only the first
-    is scored. Confirm, or ask for subspecies values to be scored from these
-    clauses.
+    unmapped rather than assigned to the subspecies, and where one piece
+    gives two sizes for two forms (Shorea ovalis leaf blade, p. 302) only
+    the first is scored. Confirm, or ask for subspecies values to be scored
+    from these clauses.
   question12: |
     Canopy position. Nearly every habit names a canopy position
     ("emergent", "main canopy", "subcanopy", "understorey"; 247 taxa),

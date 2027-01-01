@@ -1,9 +1,9 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Olacaceae,family,accepted,29,Family Distribution says 11 species; 10 accepted species headings are printed.
 Anacolosa,genus,accepted,19,
-Anacolosa frutescens,species,accepted,68,
+Anacolosa frutescens,species,accepted,69,
 Erythropalum scandens,species,accepted,75,
-Harmandia mekongensis,species,accepted,51,Flower description taken from a Laos specimen (p. 309); kept unmapped.
+Harmandia mekongensis,species,accepted,68,Flower description taken from a Laos specimen (p. 309); kept unmapped.
 Ochanostachys amentacea,species,accepted,88,
 Olax,genus,accepted,15,
 Olax imbricata,species,accepted,63,
@@ -11,7 +11,7 @@ Olax scandens,species,accepted,77,
 Scorodocarpus borneensis,species,accepted,79,
 Strombosia,genus,accepted,17,
 Strombosia ceylanica,species,accepted,27,Species description plus two varieties with their own descriptions.
-Strombosia ceylanica var. ceylanica,variety,accepted,70,
+Strombosia ceylanica var. ceylanica,variety,accepted,71,
 Strombosia ceylanica var. macrophylla,variety,accepted,50,Described as new in 'Kew Bull. (in press)'; mature flowers unknown.
 Strombosia javanica,species,accepted,68,
 Ximenia,genus,accepted,14,

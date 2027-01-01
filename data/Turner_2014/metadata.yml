@@ -462,9 +462,9 @@ traits:
     replicates: .na
     methods: |
       Petiole length from the petiole piece; petiole thickness unmapped.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1066,6 +1066,12 @@ substitutions:
   - trait_name: flower_colour
     find: 'pink mauve'
     replace: 'pink blue_purple'
+  - trait_name: plant_growth_form
+    find: shrubs shrublets
+    replace: shrub subshrub
+  - trait_name: seed_surface_texture
+    find: rugose pitted
+    replace: rough pitted
 taxonomic_updates:
   - find: Goniothalamus parallelivenius
     replace: Goniothalamus parallelovenius

@@ -103,10 +103,10 @@ row (step 6), and the undecided cases ("Open questions for the user").
   aside that is a rarer state ("Fruit a fleshy drupe (rarely dry)") is a
   commonness alternative: rewrite it as ", rarely dry" first. After the first
   run, read all unmapped asides: "pale yellow (rarely white)" (*Operculina
-  riedeliana*, Staples_2015 p. 187) had lost its white. Check the notes too:
-  in "bright red (or white)" (*Ipomoea quamoclit*, p. 160) the white cultivar
-  "has not been seen in Peninsular Malaysia", so white follows the standing rule
-  "Regions" (Staples_2015, scored before that rule, has red only). Count "(" and
+  riedeliana*, Staples_2015 p. 187) had lost its white. The shared step now
+  reads "(rarely ...)" as an alternative; a plain "(or white)" is still dropped,
+  so check the notes for it: the white cultivar of *Ipomoea quamoclit* (p. 160)
+  "has not been seen in Peninsular Malaysia" (Regions). Count "(" and
   ")" in every Description paragraph first: a missing ")" makes the rest of the
   paragraph one aside, and nothing after it is split or scored. Repair it in
   `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
@@ -194,9 +194,9 @@ row (step 6), and the undecided cases ("Open questions for the user").
   skill, with a note that no height is stated. Use
   `plant_diameter_breast_height` only when the text prints "dbh" or "breast
   height" ("bole to 35 cm dbh", *Callicarpa pentandra*). Diameters of climbing
-  stems and herbs are not scored. The other 54 flora datasets that use
-  `plant_diameter_breast_height` still have it, with or without a printed
-  "dbh", until the follow-up PR (#363).
+  stems and herbs are not scored. `flora_finalise()` writes the note. Look for
+  "dbh" in the source text, not in `trait_value_raw`, which often holds the
+  number only (DeKok_2023, where every bole is "dbh").
 - **Mapping misfits** (record every one as a metadata question):
   `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`; fruit,
   seed or bud "diameter" -> `fruit_width` / `seed_width` / `bud_width` (user,
@@ -476,8 +476,7 @@ of small flowers (florets) inside a ring of bracts.
   the organ, not the word (*Vernonia cinerea* p. 131, *Synedrella nodiflora*
   p. 121).
 - Read every number of every species after the first run. In Beentje_2021 the
-  parser took teeth ("2- to 3-dentate" rays) and rows ("in 1--several rows") for
-  numbers of florets, a stalk "extending in fruit to 37 mm" for the head, and
+  parser took a stalk "extending in fruit to 37 mm" for the head, and
   "achenes with pappus to 6 mm" for the achene.
 
 ## Habit and life form
@@ -662,9 +661,8 @@ of small flowers (florets) inside a ring of bracts.
   across the year end wrapping round, with a note that they are months of
   collections (Kiew_2015 did the same). Volume 5 prints lists with spans:
   "Flowering in March, June through December" (*Argyreia penangiana*,
-  Staples_2015 p. 83). `flora_calendar()` does not read "through", "until" or
-  "every month except": change them to "to", or to the list of months, before
-  calling it, and read every season row. "Fruiting all year round" is every
+  Staples_2015 p. 83), or "every month except February". `flora_calendar()`
+  reads these; still read every season row. "Fruiting all year round" is every
   month (standing rule "Tropical, aseasonal").
 - **Opening time of flowers** (user, 2026-12-31). `flower_opening_time` is the
   time at which the flowers open, as in AusTraits, not how long they stay

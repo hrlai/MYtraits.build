@@ -311,9 +311,8 @@ score_chunk <- function(cl, rank, flower_measured) {
             d <- paste("to", d)
           }
           add(flora_value_rows(
-            "plant_diameter_breast_height",
-            d,
-            notes = "Trunk diameter scored as plant_diameter_breast_height."
+            "stem_diameter",
+            d
           ))
         }
       }

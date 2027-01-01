@@ -455,9 +455,9 @@ traits:
     replicates: .na
     methods: |
       Petiole length as stated.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -886,8 +886,11 @@ questions:
     Confirm.
   question9: |
     "Tree up to 30 m tall, 50 cm diameter" gives plant_height maximum and
-    plant_diameter_breast_height maximum (100 species each); the height of
-    the diameter measurement is not stated. Confirm.
+    stem_diameter maximum (100 species each); the height of the diameter
+    measurement is not stated. Answered (user, 2027-01-01): a trunk diameter
+    with no height of measurement is stem_diameter, with a note, as in the
+    AusTraits sister skill; only a printed "dbh" or "breast height" is
+    plant_diameter_breast_height (#363).
   question10: |
     New mapping: "forming an angle of 40--60 degrees with the midrib" ->
     leaf_secondary_vein_angle minimum and maximum (146 rows, unit deg; "c.

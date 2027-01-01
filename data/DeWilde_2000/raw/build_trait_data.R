@@ -342,9 +342,8 @@ score_chunk <- function(cl) {
       d <- grab(x, "diam(eter|\\.)?")
       if (!is.na(d)) {
         dr <- num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?diam.*"),
-          notes = "Bole diameter scored as diameter at breast height.",
           cq_text = x
         )
         add(dr)
@@ -1094,14 +1093,13 @@ taxa <- paras |>
     has_description = block %in% desc_paras$block
   )
 # copy-down members: taxa with a description, and infraspecific taxa
-# annotated in a key without one (they inherit their species description;
-# Ng_2002, Mabberley_2007)
+# annotated in a key without one (emptied by flora_unscore_key_taxa())
 members <- taxa |>
   filter(has_description | rank %in% infra_ranks) |>
   transmute(block, genus, group = NA_character_, species, rank)
 
-# Organs a description says are not seen or unknown get no copied or
-# inherited value. "Male flowers are not known in var. pilocarpa" (K.
+# Organs a description says are not seen or unknown get no copied
+# value. "Male flowers are not known in var. pilocarpa" (K.
 # hirtella Notes, printed 413).
 unseen <- desc_paras |>
   group_by(block) |>
@@ -1112,12 +1110,6 @@ unseen <- desc_paras |>
     male = str_detect(text, "Male flowers (not seen|unknown)"),
     fruit = str_detect(text, "Fruits (not seen|unknown)")
   ) |>
-  bind_rows(tibble(
-    block = "Knema hirtella var. pilocarpa",
-    female = FALSE,
-    male = TRUE,
-    fruit = FALSE
-  )) |>
   group_by(block) |>
   summarise(across(c(female, male, fruit), any), .groups = "drop")
 female_traits <- c(
@@ -1160,17 +1152,10 @@ copied <- flora_copy_down(
   members = members
 ) |>
   drop_unseen()
-inherited <- flora_inherit_infraspecific(
-  own_rows = own |> filter(rank %notin% c("genus", "family")),
-  members = members
-) |>
-  select(-rank) |>
-  drop_unseen()
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   pheno_rows |> mutate(rank_scored_from = NA_character_),
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
@@ -1214,6 +1199,7 @@ out <- bind_rows(
     source_id = NA_character_
   ) |>
   bind_rows(manual |> mutate(across(c(pdf_page, printed_page), as.integer))) |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1260,9 +1246,9 @@ flags <- taxa |>
       rank != "species" & species %in% single_infra ~
         "Single infraspecific taxon in Sabah and Sarawak; its description is the local description of the species (infraspecific rank).",
       rank != "species" & has_description ~
-        "Annotated in the key to infraspecific taxa; its short description is scored at its rank, other traits inherited from the species description (provisional, question 1).",
+        "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       rank != "species" ~
-        "Annotated in the key to infraspecific taxa with distribution and ecology only; traits inherited from the species description (provisional, question 1).",
+        "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       TRUE ~ ""
     )
   ) |>

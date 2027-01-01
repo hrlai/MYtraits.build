@@ -319,9 +319,8 @@ score_chunk <- function(cl) {
         d <- grab(hx, "diameter")
         if (!is.na(d)) {
           add(num_rows(
-            "plant_diameter_breast_height",
+            "stem_diameter",
             str_remove(d, "\\s?diameter.*"),
-            notes = "Trunk diameter scored as plant_diameter_breast_height.",
             cq_text = hx
           ))
         }

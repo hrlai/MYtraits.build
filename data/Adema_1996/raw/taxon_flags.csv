@@ -1,6 +1,6 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Alectryon glaber,species,accepted,37,
-Allophylus cobbe,species,accepted,42,
+Allophylus cobbe,species,accepted,43,
 Arytera litoralis,species,accepted,54,
 Cubilia cubili,species,accepted,47,
 Dictyoneura acuminata,species,accepted,0,No species description: the single local infraspecific taxon carries the description.
@@ -9,9 +9,9 @@ Dimocarpus dentatus,species,accepted,38,
 Dimocarpus fumatus,species,accepted,0,No species description: the single local infraspecific taxon carries the description.
 Dimocarpus fumatus subsp. fumatus,subspecies,accepted,37,
 Dimocarpus longan,species,accepted,41,
-Dimocarpus longan subsp. longan var. longan,variety,accepted,40,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Dimocarpus longan subsp. malesianus var. echinatus,variety,accepted,40,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Dimocarpus longan subsp. malesianus var. malesianus,variety,accepted,42,Infraspecific treatment printed inside a key; its description is scored at its own rank.
+Dimocarpus longan subsp. longan var. longan,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dimocarpus longan subsp. malesianus var. echinatus,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Dimocarpus longan subsp. malesianus var. malesianus,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Ganophyllum falcatum,species,accepted,42,
 Glenniea philippinensis,species,accepted,44,
 Glenniea thorelii,species,accepted,39,
@@ -44,17 +44,17 @@ Mischocarpus sundaicus,species,accepted,39,
 Nephelium aculeatum,species,accepted,24,
 Nephelium compressum,species,accepted,38,
 Nephelium cuspidatum,species,accepted,41,
-Nephelium cuspidatum var. cuspidatum subvar. cuspidatum,subvariety,accepted,39,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium cuspidatum var. eriopetalum,variety,accepted,39,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium cuspidatum var. multinerve,variety,accepted,38,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium cuspidatum var. ophioides subvar. beccarianum,subvariety,accepted,39,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium cuspidatum var. robustum,variety,accepted,38,Infraspecific treatment printed inside a key; its description is scored at its own rank.
+Nephelium cuspidatum var. cuspidatum subvar. cuspidatum,subvariety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium cuspidatum var. eriopetalum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium cuspidatum var. multinerve,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium cuspidatum var. ophioides subvar. beccarianum,subvariety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium cuspidatum var. robustum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium daedaleum,species,accepted,31,
 Nephelium havilandii,species,accepted,33,
 Nephelium lappaceum,species,accepted,33,
-Nephelium lappaceum var. lappaceum,variety,accepted,38,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium lappaceum var. pallens,variety,accepted,42,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Nephelium lappaceum var. xanthioides,variety,accepted,35,Infraspecific treatment printed inside a key; its description is scored at its own rank.
+Nephelium lappaceum var. lappaceum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium lappaceum var. pallens,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Nephelium lappaceum var. xanthioides,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium macrophyllum,species,accepted,28,
 Nephelium maingayi,species,accepted,35,
 Nephelium meduseum,species,accepted,31,
@@ -74,8 +74,8 @@ Trigonachras sp. A,species,accepted,29,"Unnamed species, kept under its printed 
 Trigonachras sp. B,species,accepted,25,"Unnamed species, kept under its printed label."
 Tristiropsis ferruginea,species,accepted,36,
 Xerospermum laevigatum,species,accepted,44,
-Xerospermum laevigatum subsp. acuminatum,subspecies,accepted,43,Infraspecific treatment printed inside a key; its description is scored at its own rank.
-Xerospermum laevigatum subsp. laevigatum,subspecies,accepted,43,Infraspecific treatment printed inside a key; its description is scored at its own rank.
+Xerospermum laevigatum subsp. acuminatum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
+Xerospermum laevigatum subsp. laevigatum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Xerospermum noronhianum,species,accepted,44,
 Zollingeria borneensis,species,accepted,45,
 Cardiospermum,genus,key annotation,2,"Climbing genus annotated only in the key to genera (p. 265); habit scored at genus rank, rest of the annotation unmapped."

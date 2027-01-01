@@ -445,7 +445,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?(diam(eter|\\.)?|dbh)")
       if (!is.na(d) && !str_detect(lx, "buttress|bole|twig")) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
           cq_text = x
         ))
@@ -1295,7 +1295,7 @@ taxa <- paras |>
     has_description = block %in% desc_paras$block
   )
 # Isonandra lanceolata and Payena obscura are described as species; their
-# varieties (in the keys to varieties) inherit from the species.
+# varieties (in the keys to varieties) are not scored.
 key_varieties <- taxa$block[taxa$rank == "variety"]
 members <- taxa |>
   filter(
@@ -1379,14 +1379,6 @@ block_unknown <- function(d) {
 }
 copied <- block_unknown(copied)
 
-inherit_from <- bind_rows(own, copied |> mutate(rank = "species")) |>
-  filter(rank == "species")
-inherited <- flora_inherit_infraspecific(
-  inherit_from,
-  taxa |>
-    filter(block %in% key_varieties) |>
-    transmute(block, genus, group = NA_character_, species, rank)
-)
 
 cultivated <- taxa$block[taxa$status == "cultivated"]
 cultivated_note <- c(
@@ -1397,7 +1389,6 @@ cultivated_note <- c(
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
   left_join(
@@ -1457,6 +1448,7 @@ manual <- read_csv(
 out <- bind_rows(out, manual)
 
 out <- out |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1498,9 +1490,9 @@ flags <- taxa |>
       status == "cultivated" ~ cultivated_note[block],
       block %in%
         key_varieties &
-        has_description ~ "Variety described in the key to varieties: scored at variety rank, silent traits inherited from the species (Ng_2002 question 1).",
+        has_description ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
-        key_varieties ~ "Variety in the key to varieties with distribution only; species values inherited (Ng_2002 question 1).",
+        key_varieties ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         sole_species ~ "Only species of its genus in Sabah and Sarawak; heading unnumbered.",
       !is.na(what) ~ paste0(

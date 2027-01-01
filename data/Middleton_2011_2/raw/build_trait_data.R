@@ -39,7 +39,6 @@ dict <- dict[names(dict) %in% names(traits)]
 # terms of this treatment not in the shared dictionary, ahead of its rows
 local_terms <- list(
   plant_growth_form = c("\\bcreepers?\\b" = "climber"),
-  bark_texture = c("\\bcorky lenticels\\b" = ""),
   leaf_petiole_presence = c(
     "\\bsubsessile\\b" = "",
     "\\bpetiolate\\b" = "petiole_present",
@@ -47,28 +46,14 @@ local_terms <- list(
   ),
   leaf_apex_shape = c("\\b(short )?blunt acuminate\\b" = "acuminate"),
   inflorescence_type = c(
-    "\\bumbelliform or paniculate cymes\\b" = "cyme",
-    "\\bumbelliform\\b" = "",
-    "\\bpleiochasi(um|a)\\b" = "cyme"
-  ),
-  flower_petal_shape = c(
-    "\\bobovate\\b" = "obovate",
-    "\\bovate\\b" = "ovate",
-    "\\belliptic\\b" = "elliptical",
-    "\\boblong\\b" = "oblong",
-    "\\borbicular\\b" = "orbicular",
-    "\\bfalcate\\b" = "falcate",
-    "\\blanceolate\\b" = "lanceolate",
-    "\\blinear\\b" = "linear"
+    "\\bumbelliform\\b(?! or paniculate cymes)" = ""
   ),
   flower_ovary_position = c("\\bsemi-inferior\\b" = "half_inferior"),
-  fruit_type = c("\\bberry-like capsule\\b" = "capsule"),
   fruit_shape = c(
     "\\b(slightly|weakly) (laterally )?(flattened|compressed)\\b" = "",
     "\\bflattened to various degrees\\b" = ""
   ),
   seed_shape = c(
-    "\\bflattened-ellipsoid\\b" = "ellipsoid_flattened",
     "\\bcompressed ovoid\\b" = "ovoid_flattened",
     "\\bcylindrical\\b" = "cylindrical"
   ),
@@ -451,14 +436,11 @@ dim_rows <- \(traits3, x, em = NA_character_) {
   flora_dim_rows(traits3, x, flora_grab_dims, em)
 }
 mut <- \(r, ...) if (is.null(r)) NULL else mutate(r, ...)
-# "oblong or more rarely elliptic": the splitter knows "or rarely" only
 cat_rows <- \(trait, x, em = NA_character_) {
-  y <- str_replace_all(
-    flora_drop_asides(x),
-    "\\bor more rarely\\b",
-    "or rarely"
+  mut(
+    flora_cat_rows(trait, flora_drop_asides(x), dict, em),
+    trait_value_raw = x
   )
-  mut(flora_cat_rows(trait, y, dict, em), trait_value_raw = x)
 }
 add_note <- \(r, n) {
   mut(r, notes = str_squish(paste(coalesce(notes, ""), n)))
@@ -482,20 +464,13 @@ infl_rows <- function(x) {
     str_remove("^most frequently ") |>
     str_remove("^or of compound pleiochasia and then ") |>
     str_replace("forming (a |large )terminal", "forming \\1")
+  r <- mut(cat_rows("inflorescence_type", y), trait_value_raw = x)
   # "axillary and usually also terminal", "axillary and rarely terminal cymes":
   # the qualifier is of the second place only
-  m <- str_match(
-    y,
-    "\\baxillary and (usually|rarely) (also )?terminal( cymes)?$"
-  )
-  if (!is.na(m[1, 1])) {
-    return(bind_rows(
-      row("inflorescence_type", "axillary", raw = x),
-      row("inflorescence_type", "terminal", cq = m[1, 2], raw = x),
-      if (!is.na(m[1, 4])) row("inflorescence_type", "cymes", "cyme", raw = x)
-    ))
+  if (str_detect(y, "\\baxillary and (usually|rarely) (also )?terminal\\b")) {
+    r <- select(flora_split_position(r), -position)
   }
-  mut(cat_rows("inflorescence_type", y), trait_value_raw = x)
+  r
 }
 
 # Sizes with a doubtful unit or number, or of fruits "(possibly immature)"
@@ -616,9 +591,8 @@ score_chunk <- function(cl, block, rank) {
         }
       }
       size(
-        "plant_diameter_breast_height",
-        "diameter",
-        notes = "Trunk diameter scored as plant_diameter_breast_height."
+        "stem_diameter",
+        "diameter"
       )
       # "buttresses usually absent or low" gives no state
       if (!str_detect(lx, "absent")) {
@@ -1160,12 +1134,7 @@ inherited <- flora_inherit_infraspecific(own, members) |>
   select(-rank) |>
   blocked()
 copied <- flora_copy_down(
-  # "opposite or in whorls or spirally arranged": alternatives over two traits
-  higher_rows = filter(
-    own,
-    rank %in% c("family", "genus"),
-    !(rank == "family" & trait %in% "leaf_arrangement")
-  ),
+  higher_rows = filter(own, rank %in% c("family", "genus")),
   own_rows = bind_rows(
     own,
     left_join(inherited, taxa, by = "block")

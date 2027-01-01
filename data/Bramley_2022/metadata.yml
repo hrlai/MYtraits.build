@@ -2540,6 +2540,12 @@ substitutions:
   - trait_name: stem_shape
     find: 'tetragonal'
     replace: 'angular'
+  - trait_name: flower_anther_dehiscence
+    find: longitudinal_slit pore-like_opening_at_the_apex_then_splitting
+    replace: longitudinal_slit poricidal
+  - trait_name: flower_colour_detailed
+    find: lavender violet blue
+    replace: purple violet blue
 taxonomic_updates:
   - find: Labiatae
     replace: Lamiaceae

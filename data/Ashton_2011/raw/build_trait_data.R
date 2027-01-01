@@ -506,7 +506,7 @@ score_chunk <- function(cl) {
       }
       if (!is.na(d) && !str_detect(lx, "buttress|bole|twig") && !open_bound) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
           cq_text = x
         ))
@@ -1383,9 +1383,9 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 # image-checked; ovary "imperfectly 1–2-locular"); "c. 12 mm diameter" for an
 # 8 m tree (S. fossiramulosum p. 209; cm?).
 misprints <- tribble(
-  ~block                    , ~trait                         , ~organ  , ~character , ~detail                                                                                             ,
-  "Osbornia"                , "seeds_per_fruit"              , "seeds" , "count"    , "'Seeds 12' may be a misprint for 1--2; not scored (Ashton_2011 question 6)"                        ,
-  "Syzygium fossiramulosum" , "plant_diameter_breast_height" , "habit" , "size"     , "'c. 12 mm diameter' for an 8 m tree may be a misprint for cm; not scored (Ashton_2011 question 6)"
+  ~block                    , ~trait            , ~organ  , ~character , ~detail                                                                                             ,
+  "Osbornia"                , "seeds_per_fruit" , "seeds" , "count"    , "'Seeds 12' may be a misprint for 1--2; not scored (Ashton_2011 question 6)"                        ,
+  "Syzygium fossiramulosum" , "stem_diameter"   , "habit" , "size"     , "'c. 12 mm diameter' for an 8 m tree may be a misprint for cm; not scored (Ashton_2011 question 6)"
 )
 for (k in seq_len(nrow(misprints))) {
   hit <- own$block == misprints$block[k] & own$trait %in% misprints$trait[k]
@@ -1466,7 +1466,7 @@ taxa <- paras |>
   )
 # Melaleuca cajuputi is described through its one subspecies in the region;
 # the other infraspecific taxa sit in keys to subspecies or varieties after a
-# species description and inherit from it. S. filiforme subsp. filiforme is not
+# species description and are not scored. S. filiforme subsp. filiforme is not
 # recorded from Sabah or Sarawak (Brunei only in Borneo): not scored.
 single_infra <- "Melaleuca cajuputi subsp. cumingiana"
 out_of_region <- "Syzygium filiforme subsp. filiforme"
@@ -1557,14 +1557,6 @@ block_unknown <- function(d) {
 }
 copied <- block_unknown(copied)
 
-inherit_from <- bind_rows(own, copied |> mutate(rank = "species")) |>
-  filter(rank == "species")
-inherited <- flora_inherit_infraspecific(
-  inherit_from,
-  taxa |>
-    filter(block %in% key_infra) |>
-    transmute(block, genus, group = NA_character_, species, rank)
-)
 
 # "four are only known in cultivation" (Syzygium Distribution, p. 124): scored
 # with a note and no regional scope (standing rule on cultivated taxa)
@@ -1580,7 +1572,6 @@ out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   own_unscored |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
   left_join(
@@ -1650,6 +1641,7 @@ out <- bind_rows(out, manual) |>
   )
 
 out <- out |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1700,9 +1692,9 @@ flags <- taxa |>
         out_of_region ~ "Subspecies not recorded from Sabah or Sarawak (Thailand to Java; Brunei only in Borneo): not scored, nothing inherited.",
       block %in%
         key_infra &
-        has_description ~ "Infraspecific taxon in a key to subspecies or varieties with a short description: scored at its rank, silent traits inherited from the species.",
+        has_description ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
-        key_infra ~ "Infraspecific taxon in a key to subspecies or varieties with distribution only (its key couplet is not scored): species values inherited.",
+        key_infra ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       block %in%
         sole_species ~ "Only species of its genus in Sabah and Sarawak; heading unnumbered.",
       block %in%

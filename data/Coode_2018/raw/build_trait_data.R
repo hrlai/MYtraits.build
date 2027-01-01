@@ -426,7 +426,7 @@ parse_description <- function(par_row) {
         dbh <- str_extract(mp, paste0("to ", num, " cm diameter"))
         if (!is.na(dbh)) {
           add_num(
-            "plant_diameter_breast_height",
+            "stem_diameter",
             num_rows(parse_range(dbh)),
             raw,
             "cm",

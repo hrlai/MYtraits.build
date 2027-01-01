@@ -809,9 +809,9 @@ traits:
     methods: |
       Petiole length; a single size with no dimension named is read as the
       length (question 4).
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1216,6 +1216,12 @@ substitutions:
   - trait_name: flower_colour_detailed
     find: 'red crimson pink'
     replace: 'red pink'
+  - trait_name: fruit_surface_texture
+    find: scurfy
+    replace: scaly
+  - trait_name: fruit_surface_texture
+    find: ribbed scurfy
+    replace: ribbed scaly
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

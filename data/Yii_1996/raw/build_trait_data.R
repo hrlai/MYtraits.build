@@ -235,7 +235,7 @@ l_piriformis <- taxon(
     "Tree to 15 m tall, 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 15 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "Leaves coriaceous, greyish green and glabrous above",
@@ -307,7 +307,7 @@ l_pustulata <- taxon(
     "Tree to 17 m tall, 60 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 17 m"),
-    v("plant_diameter_breast_height", "to 60 cm")
+    v("stem_diameter", "to 60 cm")
   ),
   C(
     "Leaves oblong-elliptic 10--17 x 4--6 cm",
@@ -382,7 +382,7 @@ l_speciosa <- taxon(
     "Tree to 10 m tall, 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 10 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "Leaves elliptic-oblong, 5--19 x 4--8 cm",
@@ -515,7 +515,7 @@ p_acidula <- taxon(
     "Shrub or tree to 10 m tall, 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 10 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C("stem usually short and stocky", "bole | shape"),
   C(

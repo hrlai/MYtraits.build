@@ -80,12 +80,13 @@ dataset:
     garden escape A. trapeziforme and A. capillus-veneris, whose status is
     uncertain, are scored like native species, with a note on their rows and in
     raw/taxon_flags.csv. The family division ("simple to tripinnate or more"),
-    habit, rhizome and stipe are not copied down. Sizes stated for other
-    regions (H. angustifolia in Java, H. flexuosa elsewhere) and sizes of dried,
-    inrolled fronds are not scored. Rhizome scales of A. alleniae: "size not
-    measured" (p. 117). Adiantum hispidulum is named in the genus Notes only
-    and not scored. Types and figure specimens are in
-    raw/Lindsay_2020_vouchers.csv; four types are illustrations.
+    habit, rhizome and stipe are not copied down. Values stated for other
+    regions (H. angustifolia in Java, H. flexuosa elsewhere) are scored with
+    no region and a note. Sizes of dried, inrolled fronds are not scored.
+    Rhizome scales of A. alleniae: "size not measured" (p. 117). Adiantum
+    hispidulum is named in the genus Notes only and not scored. Types and
+    figure specimens are in raw/Lindsay_2020_vouchers.csv; four types are
+    illustrations.
 identifiers: .na
 locations: .na
 contexts:

@@ -479,7 +479,7 @@ colubrina_beccariana <- taxon(
   ),
   C(
     "bole up to 20 m, diameter to 50 cm",
-    v("plant_diameter_breast_height", "to 50 cm"),
+    v("stem_diameter", "to 50 cm"),
     "bole | size | height"
   ),
   C("sometimes with weak buttresses", k("stem_base_form")),
@@ -685,7 +685,7 @@ rhamnus_borneensis <- taxon(
   C("crown small", "crown | size"),
   C(
     "bole straight, diameter to 20 cm",
-    v("plant_diameter_breast_height", "to 20 cm"),
+    v("stem_diameter", "to 20 cm"),
     "bole | shape"
   ),
   C("Bark rugulose", "bark | surface | rugulose"),
@@ -1111,7 +1111,7 @@ ziziphus_angustifolius <- taxon(
     k("plant_growth_form"),
     k("plant_physical_defence_structures"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 40 cm")
+    v("stem_diameter", "to 40 cm")
   ),
   C("crown narrow conical", "crown | shape"),
   C("bole straight, rarely crooked, up to 20 m high", "bole | shape"),

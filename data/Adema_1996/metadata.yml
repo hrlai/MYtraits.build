@@ -58,8 +58,9 @@ dataset:
     Every unscored clause stays in raw/trait_data.csv as an unmapped row, as do
     the Distribution, Ecology, Uses, Notes and unlabelled distribution
     paragraphs (one row per sentence). Months are scored from Ecology text.
-    Family and genus values are copied down to silent members, and
-    infraspecific taxa inherit species values for silent traits.
+    Family and genus values are copied down to silent members. Infraspecific
+    taxa described only inside a key are not scored and inherit nothing
+    (question 9).
   original_file: |
     Sapindaceae.pdf (Adema, Leenhouts & van Welzen 1996, Tree Flora of Sabah and
     Sarawak vol. 2, pp. 263--374; electronic edition 2007)
@@ -494,9 +495,9 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: 'Petiole length as stated.'
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1096,31 +1097,6 @@ substitutions:
     find: 'obtuse obtusely_acuminate'
     replace: 'obtuse acuminate'
 taxonomic_updates:
-  - find: Dimocarpus longan subsp. longan var. longan
-    replace: Dimocarpus longan subsp. longan
-    reason: Exact match of the first three words of the taxon name to an accepted
-      canonical name (2026-11-09)
-    taxonomic_resolution: subspecies
-  - find: Dimocarpus longan subsp. malesianus var. echinatus
-    replace: Dimocarpus longan subsp. malesianus
-    reason: Exact match of the first three words of the taxon name to an accepted
-      canonical name (2026-11-09)
-    taxonomic_resolution: subspecies
-  - find: Dimocarpus longan subsp. malesianus var. malesianus
-    replace: Dimocarpus longan subsp. malesianus
-    reason: Exact match of the first three words of the taxon name to an accepted
-      canonical name (2026-11-09)
-    taxonomic_resolution: subspecies
-  - find: Nephelium cuspidatum var. cuspidatum subvar. cuspidatum
-    replace: Nephelium cuspidatum var. cuspidatum
-    reason: Exact match of the first three words of the taxon name to an accepted
-      canonical name (2026-11-09)
-    taxonomic_resolution: variety
-  - find: Nephelium cuspidatum var. ophioides subvar. beccarianum
-    replace: Nephelium cuspidatum
-    reason: Exact match of the first two words of the taxon name to an accepted canonical
-      name (2026-11-09)
-    taxonomic_resolution: species
   - find: Trigonachras sp. A
     replace: Trigonachras sp. [Trigonachras sp. A; Adema_1996]
     reason: Exact match of the first word of the taxon name to a genus in WCVP v16
@@ -1176,12 +1152,13 @@ questions:
   question9: >-
     Infraspecific treatments printed inside keys (Dimocarpus longan varieties,
     Nephelium cuspidatum varieties and subvarieties, N. lappaceum varieties,
-    Xerospermum laevigatum subspecies) have their own description text. These
-    are scored at infraspecific rank and also inherit species values for silent
-    traits. The TFSS guide expects infraspecific annotations without
-    descriptions. Confirm that these descriptions should be scored. The two
-    Lepisanthes divaricata formae have only a key lead and nomenclature and are
-    not scored.
+    Xerospermum laevigatum subspecies) have their own description text. The
+    TFSS guide expects infraspecific annotations without descriptions.
+    Should these descriptions be scored? Answered (user, 2026-12-07): a
+    taxon described only inside a key is not scored; its text is kept as
+    unmapped rows. Applied in the wave 7 follow-up (#262). The two
+    Lepisanthes divaricata formae have only a key lead and nomenclature and
+    are not scored.
   question10: >-
     Two description chunks give a second value for a trait already scored in
     the same context (Xerospermum laevigatum inflorescences 'to 20 cm long if
@@ -1190,11 +1167,11 @@ questions:
     noting 'second statement'. Decide whether to add a context (e.g. growth
     form) and score them.
   question11: >-
-    Family (223 rows) and genus (486 rows) values are copied down to member
-    species silent on a trait when unqualified, single-level and agreeing with
-    every member that scores the trait (flora_copy_down). Confirm copy-down from
-    the family description, which covers Sapindaceae worldwide rather than only
-    Sabah and Sarawak.
+    Family (135 rows) and genus (350 rows) values are copied down to member
+    species silent on a trait when unqualified, single-level and agreeing
+    with every member that scores the trait (flora_copy_down). Confirm
+    copy-down from the family description, which covers Sapindaceae
+    worldwide rather than only Sabah and Sarawak.
   question12: >-
     Phenology: months are scored from Ecology sentences that name them
     ('Flowering in August to May' -> wrap-around range). Qualifiers such as

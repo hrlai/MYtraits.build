@@ -52,7 +52,7 @@ garlic <- "plant | description | garlic smell"
 narrowed <- "leaf | shape | base narrowed has no level"
 veins <- c("lateral veins | count", "lateral veins | surface | relief")
 incomplete <- "ovary | count | cells of an incompletely septate ovary"
-laos <- "from a Laos specimen (Harmand 1322), outside the region"
+laos <- "Laos specimen (Harmand 1322); scored parts are rows of their own"
 
 family <- taxon(
   "Olacaceae",
@@ -261,12 +261,11 @@ anacolosa_frutescens <- taxon(
   C(
     "Small tree to 15 m tall (in Borneo to 30 m)",
     k("plant_growth_form"),
-    v("plant_height", "to 15 m"),
-    "plant | size | height in Borneo, outside the region"
+    v("plant_height", "to 15 m")
   ),
   C(
     "Bole straight or crooked, to 20 cm diameter",
-    v("plant_diameter_breast_height", "to 20 cm"),
+    v("stem_diameter", "to 20 cm"),
     "bole | shape"
   ),
   C("buttresses none", "bole | presence | buttresses"),
@@ -655,15 +654,14 @@ harmandia_mekongensis <- taxon(
     "Small to medium monoecious trees to 23 m tall (in Borneo to 30 m)",
     k("plant_growth_form"),
     k("sex_type"),
-    v("plant_height", "to 23 m"),
-    "plant | size | height in Borneo, outside the region"
+    v("plant_height", "to 23 m")
   ),
   C("flowering at 6 m tall", "plant | size | height at first flowering"),
   C("without a strong garlic smell", garlic),
   C("without tendrils or thorns", no_thorns("without thorns")),
   C(
     "Bole straight or slightly forking, to 36 cm diameter",
-    v("plant_diameter_breast_height", "to 36 cm"),
+    v("stem_diameter", "to 36 cm"),
     "bole | shape"
   ),
   C("base fluted", k("stem_base_form")),
@@ -815,7 +813,7 @@ ochanostachys_amentacea <- taxon(
   C(
     "Bole straight or fluted, to 80 cm diameter",
     k("stem_base_form"),
-    v("plant_diameter_breast_height", "to 80 cm"),
+    v("stem_diameter", "to 80 cm"),
     "bole | shape"
   ),
   C(
@@ -1462,7 +1460,7 @@ scorodocarpus_borneensis <- taxon(
   C("without tendrils or thorns", no_thorns("without thorns")),
   C(
     "Bole straight or crooked, to 122 cm diameter",
-    v("plant_diameter_breast_height", "to 122 cm"),
+    v("stem_diameter", "to 122 cm"),
     "bole | shape"
   ),
   C(
@@ -1778,7 +1776,7 @@ var_ceylanica <- taxon(
   ),
   C(
     "Bole occasionally slightly tapering at base, to 60 cm diameter",
-    v("plant_diameter_breast_height", "to 60 cm"),
+    v("stem_diameter", "to 60 cm"),
     "bole | shape"
   ),
   C(
@@ -1883,8 +1881,7 @@ var_ceylanica <- taxon(
       "fruit_colour",
       "green",
       note = "Only colour printed for Peninsular Malaysia; ripeness not stated."
-    ),
-    "fruit | colour | in Borneo, outside the region"
+    )
   ),
   C("ovoid, ellipsoid or obovoid", k("fruit_shape")),
   C(
@@ -1913,7 +1910,7 @@ var_macrophylla <- taxon(
   ),
   C(
     "Bole to 17 mm diameter",
-    v("plant_diameter_breast_height", "to 17 mm")
+    v("stem_diameter", "to 17 mm")
   ),
   C(
     "Twigs to 6 mm diameter, finely lenticellate, usually drying yellowish brown",
@@ -2017,7 +2014,7 @@ strombosia_javanica <- taxon(
   C(
     "Bole straight or fluted, to 61 cm diameter",
     k("stem_base_form"),
-    v("plant_diameter_breast_height", "to 61 cm"),
+    v("stem_diameter", "to 61 cm"),
     "bole | shape"
   ),
   C(
@@ -2271,7 +2268,7 @@ var_americana <- taxon(
   ),
   C(
     "Bole to 12 cm diameter",
-    v("plant_diameter_breast_height", "to 12 cm")
+    v("stem_diameter", "to 12 cm")
   ),
   C(
     "Twigs 3--6 mm diameter, lenticellate, young twigs straight",
@@ -2422,6 +2419,77 @@ var_americana <- taxon(
   )
 )
 
+# Values of plants outside the region: no region and a note (SKILL.md, Regions)
+borneo <- "Stated for plants in Borneo, not in Peninsular Malaysia."
+lao <- "From a Laos specimen (Harmand 1322); flowers are rarely collected in Peninsular Malaysia (p. 309)."
+elsewhere <- bind_rows(
+  taxon(
+    "Anacolosa frutescens",
+    "species",
+    P(301),
+    C("(in Borneo to 30 m)", v("plant_height", "to 30 m", note = borneo))
+  ),
+  taxon(
+    "Harmandia mekongensis",
+    "species",
+    P(307),
+    C("(in Borneo to 30 m)", v("plant_height", "to 30 m", note = borneo)),
+    C(
+      "Flowers unisexual",
+      k("flower_structural_sex_type", note = lao)
+    ),
+    C("petals green", k("flower_colour", note = lao)),
+    C(
+      "connate at base and forming a fleshy, glabrous urceolate tube, c. 1.5 mm long",
+      k("flower_petal_fusion", "connate", "connate", note = lao),
+      v("flower_tube_length", "c. 1.5 mm", em = "corolla tube", note = lao)
+    ),
+    C(
+      "Male flowers: petals 4; stamens 4",
+      n("flower_perianth_merism", "4", em = "male flower", note = lao),
+      n("flower_fertile_stamens_count", "4", em = "male flower", note = lao)
+    ),
+    C(
+      "filaments glabrous, 1--1.5 mm long",
+      v("flower_filament_length", "1--1.5 mm", em = "male flower", note = lao)
+    ),
+    C(
+      "anthers cordate, c. 0.5 mm long",
+      v("flower_anther_length", "c. 0.5 mm", em = "male flower", note = lao)
+    ),
+    C(
+      "Female flowers: petals 6--8",
+      n("flower_perianth_merism", "6--8", em = "female flower", note = lao)
+    ),
+    C("ovary superior", k("flower_ovary_position", note = lao)),
+    C(
+      "conical, c. 1 mm long",
+      v("flower_ovary_length", "c. 1 mm", note = lao)
+    ),
+    C(
+      "style shortly conical, c. 0.5 mm long",
+      v("flower_style_length", "c. 0.5 mm", note = lao)
+    ),
+    C(
+      "stigma shortly 3-lobed",
+      n(
+        "flower_structural_carpels_count",
+        "3",
+        note = paste(
+          "Carpel number from the stigma lobes (placentation not axile).",
+          lao
+        )
+      )
+    )
+  ),
+  taxon(
+    "Strombosia ceylanica var. ceylanica",
+    "variety",
+    P(323),
+    C("(in Borneo pink to purple)", k("fruit_colour", note = borneo))
+  )
+)
+
 own <- bind_rows(
   family,
   anacolosa,
@@ -2440,7 +2508,8 @@ own <- bind_rows(
   strombosia_javanica,
   ximenia,
   ximenia_americana,
-  var_americana
+  var_americana,
+  elsewhere
 )
 flags <- distinct(own, block, rank)
 

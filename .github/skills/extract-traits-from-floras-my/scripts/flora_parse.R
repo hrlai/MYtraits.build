@@ -65,6 +65,9 @@ flora_norm <- function(x) {
       "\\1 \\3 to \\2 \\3"
     ) |>
     str_replace_all("\u00ad", "") |>
+    # "9 mm diam. Seeds ovoid": this stop also ends the sentence
+    str_replace_all("\\bdiam\\.(?= [A-Z])", "diameter.") |>
+    str_replace_all("\\bdiam\\.", "diameter") |>
     # a full stop with no space after it ("pinkish.Twigs", DeWilde_2018
     # p. 161); a capital before the stop ("E.glaber") is left alone
     str_replace_all("(?<=[a-z])\\.(?=[A-Z][a-z])", ". ") |>
@@ -133,6 +136,10 @@ flora_split_sentences <- function(x) {
       "|subgen|\\bsect|subsect|\\bser",
       # place names: "Mt. Tawai", "Bt. Raya", "Sg. Pahang", "4th Div."
       "|\\bMt|\\bBt|\\bSg|\\bDiv|\\bRd|\\bProv",
+      # ranks and cited works: "Subfam. Zanonioideae" (DeWilde_2012 p. 57),
+      # "Malay. Nat. J." (Staples_2015 p. 136), "Gard. Bull." (Bramley_2022)
+      "|\\b[Ss]ubfam|\\bTrop|\\bBot|\\bCurr|\\bSci|\\bMalay|\\bNat|\\bEcol",
+      "|\\bGard|\\bBull|\\bFl|\\bpers|\\bHort|\\bSyst|\\bEvol|\\bPhytochem",
       ")\\.\\s+(?=[A-Z])"
     )
   )[[1]]
@@ -180,6 +187,22 @@ flora_label_only <- function(text, piece_text) {
 # "(including acumen)", "(possibly more, petals strongly incurved)". Asides are
 # kept in attr(, "asides") so a hedge can still go in `notes`.
 flora_drop_asides <- function(x) {
+  # "pale yellow (rarely white)" (Operculina riedeliana, Staples_2015 p. 187):
+  # a rarer state, not an aside. Not beside a size, where the commonness word
+  # would pass to the number, and not "(rarely more)" or "(sometimes hard in
+  # dried specimens)" (Phaleria, Tawan_2004 p. 475).
+  if (!str_detect(x, "\\d")) {
+    x <- str_replace_all(
+      x,
+      paste0(
+        "\\s*\\((?:or )?((?:very )?(?:rarely|sometimes|occasionally|seldom)) ",
+        "(?!(?:more|less|longer|shorter|larger|smaller|wider|fewer)\\b)",
+        "(?![^()]*\\bdried\\b)",
+        "([^()]*)\\)"
+      ),
+      ", \\1 \\2"
+    )
+  }
   re <- "\\((?![\u2013\\d]|c\\.)[^)]*\\)"
   asides <- str_extract_all(x, re)[[1]]
   out <- str_squish(str_remove_all(x, re))
@@ -473,6 +496,9 @@ flora_load_dict <- function(file) {
 # flora_absence_level_re. Returns one row per commonness qualifier: cq,
 # trait_value (source terms), trait_value_clean (levels), trait.
 flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
+  # "caudate or more rarely long acuminate" (Kopsia larutensis,
+  # Middleton_2011_2 p. 66)
+  txt <- str_replace_all(txt, "(?i)\\bmore rarely\\b", "rarely")
   d <- dict[[trait]]
   chunks <- unlist(str_split(
     txt,
@@ -573,11 +599,14 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
     na.rm = TRUE
   ) &&
     !any(str_detect(out$cq, "rarely|seldom|some|occas|less"), na.rm = TRUE)
+  # "axillary and usually also terminal" (Chilocarpus obtusifolius,
+  # Middleton_2011_2 p. 48): an added state, so the first takes no word
+  added <- any(str_detect(chunks, "(?i)^and [a-z ]+ also\\b"))
   out <- out |>
     arrange(ci, pos) |>
     mutate(
       term = str_replace_all(str_to_lower(term), " ", "_"),
-      cq = if (!all(is.na(cq)) && !other_commoner) {
+      cq = if (!all(is.na(cq)) && !other_commoner && !added) {
         coalesce(cq, "usually")
       } else {
         cq
@@ -643,7 +672,7 @@ flora_row <- function(
 # more than 1 mm" is a maximum; "to 15 m tall and 25 cm" and "to 20 m tall, 20
 # cm" (Fagraea blumei, Wong_1996 p. 202) make the second size a maximum.
 # "at least 7" is a minimum, but "to at least 12" is the largest seen, so a
-# maximum. NA without such words before `value`.
+# maximum. Open-ended counts ("10+") are minimums. NA without such words before `value`.
 .flora_than <- function(text, value) {
   if (
     str_detect(
@@ -659,6 +688,22 @@ flora_row <- function(
   )
   if (!is.na(least[1])) {
     return(if (is.na(least[2])) "minimum" else "maximum")
+  }
+  # "as small as 1.5 mm" (Blumea riparia, Beentje_2021 p. 40), "10+ florets",
+  # "60 to several hundred"
+  if (
+    str_detect(
+      str_to_lower(text),
+      paste0(
+        "\\bas (small|short|few|little) as (c\\. ?)?([\\d.]+ [x\u00d7] )?",
+        value,
+        "(?![\\d.]\\d|\\d)|(?<![\\d.])",
+        value,
+        "(\\+(?!\\w)|( to |\u2013|--)(many|several|numerous)\\b)"
+      )
+    )
+  ) {
+    return("minimum")
   }
   m <- str_match(
     str_to_lower(text),
@@ -778,7 +823,19 @@ flora_count_rows <- function(
   cq_text = raw
 ) {
   r <- flora_parse_range(paste(value_txt, "mm"))
-  if (is.null(r)) {
+  # "ray florets 2- to 3-dentate" (Sphagneticola calendulacea, Beentje_2021
+  # p. 114) and "in 2 rows" count teeth and rows, not flowers; "3-flowered,
+  # bracts 3-lobed" still counts flowers
+  not_flowers <- paste0(
+    "(\\d+[- ]{0,2}(to|or) )?\\d+[- ]{0,2}",
+    "(dentate|denticulate|toothed|lobed|seriate|rows?\\b)"
+  )
+  if (
+    is.null(r) ||
+      (trait == "flowers_per_inflorescence" &&
+        str_detect(cq_text, not_flowers) &&
+        !str_detect(str_remove_all(cq_text, not_flowers), "\\d"))
+  ) {
     return(NULL)
   }
   lead <- str_remove(
@@ -913,7 +970,16 @@ flora_cat_rows <- function(
   ) {
     return(NULL)
   }
-  s <- flora_score_cat(x, trait, dict, negation_re)
+  txt <- x
+  if (trait == "flower_colour") {
+    # "white with a red 'eye'" (Kopsia deverrei, Middleton_2011_2 p. 60) is
+    # white
+    txt <- str_remove_all(
+      txt,
+      "(?i) with an? [^;]*?\\beye\\b['\u2019\u201d\"]?"
+    )
+  }
+  s <- flora_score_cat(txt, trait, dict, negation_re)
   if (is.null(s)) {
     return(NULL)
   }
@@ -968,13 +1034,51 @@ flora_cat_rows <- function(
   out
 }
 
+# Position and kind of an inflorescence in separate rows, so that the commonness
+# word of one does not reach the other ("cymes, typically axillary, less often
+# terminal", Convolvulaceae, Staples_2015 p. 55). The kind takes no word when the
+# clause has two positions and one kind ("axillary and rarely terminal cymes",
+# Willughbeia, Middleton_2011_2 p. 102). `d` is a table of flora_row() rows.
+# flora_merge_duplicate_keys() joins the two again when both are unqualified.
+flora_split_position <- function(d) {
+  pos_re <- "^(axillary|terminal)$"
+  take <- \(x, pos) {
+    w <- str_split_1(x, " ")
+    paste(w[str_detect(w, pos_re) == pos], collapse = " ")
+  }
+  d$position <- d$trait %in%
+    "inflorescence_type" &
+    str_detect(d$trait_value_clean, "axillary|terminal")
+  both <- d$position &
+    str_detect(
+      d$trait_value_clean,
+      "cyme|corymb|head|panicle|raceme|solitary|spike|umbel"
+    )
+  kinds <- d[both, ]
+  kinds$position <- FALSE
+  for (v in c("trait_value", "trait_value_clean")) {
+    kinds[[v]] <- map_chr(kinds[[v]], take, pos = FALSE)
+    d[[v]][both] <- map_chr(d[[v]][both], take, pos = TRUE)
+  }
+  one_kind <- map_lgl(kinds$trait_value_raw, \(x) {
+    sum(d$position & d$trait_value_raw == x) > 1 &&
+      sum(kinds$trait_value_raw == x) == 1 &&
+      !any(
+        d$trait %in% "inflorescence_type" & !d$position & d$trait_value_raw == x
+      )
+  })
+  kinds$cq[one_kind] <- NA_character_
+  bind_rows(d, kinds)
+}
+
 #' Month calendar from flowering or fruiting text
 #'
 #' Reads the months named in a phenology clause ("Flowering in March--May
 #' and September", "fruiting from November to February") as a 12-character
 #' `y`/`n` string, January first. A dash, "to" or "-" between two months
 #' joins them into a span, wrapping past December, as does "between March and
-#' May". "Throughout the year", "(the whole) year round", "year-round" or
+#' May"; "through" and "until" read as "to". "Every month except February"
+#' gives the other eleven. "Throughout the year", "(the whole) year round", "year-round" or
 #' "all (the) year" give every month. Seasons are
 #' never converted (standing rule "Tropical, aseasonal"); a clause with no
 #' month gives `NA`, and so does "not throughout the year". Short names
@@ -999,6 +1103,19 @@ flora_calendar <- function(x) {
       c("\\bSept\\b\\.?" = "September")
   )
   month_re <- paste(months, collapse = "|")
+  # "every month except February and April" (Xenostegia tridentata,
+  # Staples_2015 p. 198)
+  except <- str_match(x, "(?i)every month except (.*)")[, 2]
+  if (!is.na(except)) {
+    cal <- flora_calendar(except)
+    return(if (is.na(cal)) cal else chartr("yn", "ny", cal))
+  }
+  # "September through March" (Argyreia kunstleri, Staples_2015 p. 75)
+  x <- str_replace_all(
+    x,
+    paste0("\\b(through|until) (?=", month_re, ")"),
+    "to "
+  )
   # "between September and February" is a span (Soepadmo_2000)
   x <- str_replace_all(
     x,
@@ -1186,12 +1303,36 @@ flora_size_rows <- function(
 # Leaf indumentum is stated per surface ("upper surface ..., glabrous, lower
 # surface early glabrescent"): hairy when a surface is hairy, glabrous when
 # both are; nothing when a surface is glabrescent or only young leaves are
-# described. Chunks of the lamina and surface pieces are read in order;
-# `cl_leaf` is the clause table of one leaf sentence (columns organ, text, id).
+# described. "Both surfaces glabrous or hairy" (Zanonia, DeWilde_2012 p. 144)
+# keeps both states. A lamina called "glabrous" with no surface named is
+# glabrous (Alsomitra, p. 65). Chunks of the lamina and surface pieces are read
+# in order; `cl_leaf` is the clause table of one leaf sentence (columns organ,
+# text, id).
 flora_leaf_hairs <- function(cl_leaf) {
   ch <- cl_leaf |>
     filter(
-      organ %in% c("lamina", "upper surface", "lower surface", "apex", "base")
+      organ %in%
+        c(
+          "lamina",
+          "upper surface",
+          "lower surface",
+          "both surfaces",
+          "apex",
+          "base"
+        )
+    ) |>
+    mutate(
+      printed = text,
+      text = text |>
+        str_remove_all("(?i)\\bmore[- ]or[- ]less ") |>
+        # "upper and lower surface hispid" (Mukia maderaspatana, p. 109),
+        # "both sides" (Staples_2015)
+        str_replace(
+          "(?i)\\b(upper and lower surfaces?|both sides)\\b",
+          "both surfaces"
+        ) |>
+        # "hairs on upper surface" (Trichosanthes borneensis, p. 131)
+        str_replace("(?i)^(.*) on (upper|lower) surface$", "\\2 surface \\1")
     )
   if (!nrow(ch)) {
     return(NULL)
@@ -1212,6 +1353,25 @@ flora_leaf_hairs <- function(cl_leaf) {
     surf[i] <- cur
   }
   lx <- str_to_lower(ch$text)
+  either <- str_detect(
+    lx,
+    "^both surfaces (glabrous or hairy|hairy or glabrous)$"
+  )
+  if (any(either)) {
+    return(list(
+      row = flora_row(
+        "leaf_hairs_adult_leaves",
+        "glabrous hairy",
+        raw = ch$printed[either][1]
+      ),
+      ids = ch$id[either][1]
+    ))
+  }
+  # no surface named in any chunk: the whole lamina
+  bare <- ch$organ == "lamina" & str_detect(lx, "^(laminas? )?glabrous$")
+  if (any(bare) && all(is.na(surf))) {
+    surf[bare] <- "both"
+  }
   h <- str_detect(lx, paste0("glabr|", flora_hair_re)) & !is.na(surf)
   if (!any(h)) {
     return(NULL)
@@ -1231,7 +1391,7 @@ flora_leaf_hairs <- function(cl_leaf) {
   }
   hairy <- str_detect(hx, flora_hair_re) &
     !str_detect(hx, "^(upper surface |lower surface )?glabrous\\b")
-  raw <- paste(ch$text[h], collapse = ", ")
+  raw <- paste(ch$printed[h], collapse = ", ")
   if (any(hairy)) {
     return(list(
       row = flora_row("leaf_hairs_adult_leaves", "hairy", raw = raw),

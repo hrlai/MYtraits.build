@@ -235,9 +235,9 @@ traits:
     methods:
       'Typical height (mean) with extremes on extreme_range rows, from the
       species description.'
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -586,7 +586,7 @@ questions:
     reddish brown -> brown; leaf hairs subglabrous -> glabrous; fruit diameter
     -> fruit_width; bud diameter -> bud_width; actinomorphic ->
     actinomorphic_general; spike-like -> spike; carpel count 5 inferred from
-    5-locular ovary; bole diameter to 10 cm -> plant_diameter_breast_height
+    5-locular ovary; bole diameter to 10 cm -> stem_diameter
     (height of measurement not stated).'
   question6:
     "The sentence 'glossy above, sparsely minutely pubescent, subglabrous

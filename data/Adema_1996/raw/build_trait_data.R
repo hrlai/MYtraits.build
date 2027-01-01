@@ -505,7 +505,7 @@ score_chunk <- function(
       d <- grab(x, "(in )?diam(eter|\\.)?|dbh")
       if (!is.na(d)) {
         dr <- num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?diam.*|\\s?dbh"),
           cq_text = x
         )
@@ -1292,17 +1292,10 @@ copied <- flora_copy_down(
   own_rows = own,
   members = members
 )
-# a subvariety inherits from its species, whose description covers it
-inherited <- flora_inherit_infraspecific(
-  own_rows = own |> filter(rank != "genus", rank != "family"),
-  members = members
-) |>
-  select(-rank)
 
 out <- bind_rows(
   own |> mutate(rank_scored_from = NA_character_),
   copied,
-  inherited,
   pheno_rows |> mutate(rank_scored_from = NA_character_),
   later_unmapped |> mutate(rank_scored_from = NA_character_)
 ) |>
@@ -1344,6 +1337,7 @@ out <- bind_rows(
     ) |>
       mutate(across(c(pdf_page, printed_page), as.integer))
   ) |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1396,7 +1390,7 @@ flags <- taxa |>
         str_detect(
           block,
           paste(in_key_species, collapse = "|")
-        ) ~ "Infraspecific treatment printed inside a key; its description is scored at its own rank.",
+        ) ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
       TRUE ~ ""
     )
   ) |>

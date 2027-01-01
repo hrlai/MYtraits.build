@@ -1022,9 +1022,13 @@ c_edentata <- bind_rows(
     p = "p157"
   ),
   s$row("plant_height", "to 7 m tall", "7", "7", "maximum", "m", p = "p157"),
-  s$un(
+  s$row(
+    "stem_diameter",
     "to 40 cm diameter",
-    "stem | diameter, position not stated (candidate stem_diameter)",
+    "40",
+    "40",
+    "maximum",
+    "cm",
     p = "p157"
   ),
   s$row(
@@ -1305,9 +1309,13 @@ c_macrocarpa <- bind_rows(
     p = "p159"
   ),
   s$row("plant_height", "to 12 m tall", "12", "12", "maximum", "m", p = "p159"),
-  s$un(
+  s$row(
+    "stem_diameter",
     "to 34 cm diameter",
-    "stem | diameter, position not stated (candidate stem_diameter)",
+    "34",
+    "34",
+    "maximum",
+    "cm",
     p = "p159"
   ),
   s$row(

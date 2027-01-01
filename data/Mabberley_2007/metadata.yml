@@ -61,12 +61,13 @@ dataset:
     into unmapped rows. Unqualified single-level genus values are copied to
     member species and subspecies silent on the trait (trait_scoring_method
     inferred_from_genus); flower values are not copied to taxa whose flowers
-    are reported unknown. Subspecies inherit the species values they are
-    silent on. Colours of dried specimens, immature fruits, young states,
-    glabrescent organs and hedged statements are not scored. Four planted
-    taxa described only in keys get their habit by hand
-    (raw/manual_rows.csv). Keys and figure captions are not trait evidence;
-    type and figure specimens are in raw/Mabberley_2007_vouchers.csv.
+    are reported unknown. Subspecies described only inside a key are not
+    scored and inherit nothing (question 4). Colours of dried specimens,
+    immature fruits, young states, glabrescent organs and hedged statements
+    are not scored. Four planted taxa described only in keys get their habit
+    by hand (raw/manual_rows.csv). Keys and figure captions are not trait
+    evidence; type and figure specimens are in
+    raw/Mabberley_2007_vouchers.csv.
   original_file: |
     Meliaceae.pdf (Mabberley, Pannell, Edmonds & Sing 2007, Tree Flora of
     Sabah and Sarawak vol. 6, pp. 17--218)
@@ -78,32 +79,31 @@ dataset:
     cumingianus, Dysoxylum acutangulum, D. mollissimum) are described under
     their one subspecies in the region, at subspecies rank. Ten subspecies of
     Aglaia elliptica, A. tenuicaulis, A. tomentosa and Chisocheton
-    pentandrus are described inside the keys to subspecies and are scored at
-    subspecies rank, inheriting the species values they are silent on
-    (question 4). The four incompletely known species (Chisocheton sp. B,
-    Chisocheton sp. nov. aff. diversifolius, Dysoxylum sp. 3, Walsura sp. A)
-    are not scored. The planted genera Melia, Swietenia, Khaya and Cedrela,
-    described only in the key to genera, and Azadirachta indica, described
-    only in the key to Azadirachta, have their habit only (question 5). All
-    are listed in raw/taxon_flags.csv. Genus descriptions are kept as
-    genus-rank records as well as copied to member taxa; of the family
-    description only radial symmetry is scored (family rank). Species and
-    subspecies values have population region Sabah and Sarawak (TFSS
-    guide). Four source repairs fix three decimals split in the text layer
-    and one comma printed for a full stop (raw/source_fixes.csv). Two
-    misprinted sizes are left unscored (Walsura dehiscens fruit
-    "1.7--1.5 cm", p. 210; Aglaia subsessilis seed "0.6--10 mm", p. 100).
-    Of 13,096 rows in raw/trait_data.csv, 5,605 are mapped (5,066 from the
-    taxa's own descriptions or key annotations, 219 copied from the genus,
-    320 inherited from the species by subspecies) and 7,491 are unmapped:
-    6,381 description clauses and 1,110 sentences of the later sections.
-    The most frequent unmapped characters are lateral vein number, inner
-    bark and sapwood colour, petiolule length, the staminal tube, anther and
-    stigma shape, calyx lobe number and indumentum, inflorescence and twig
-    indumentum (scales have no hair level) and inflorescence width (summary
-    in raw/unmapped_terms.csv). Type and figure specimens are in
-    raw/Mabberley_2007_vouchers.csv (516 rows for 137 taxa, 116 of them
-    from figure captions; transcribed in one pass and spot-checked only).
+    pentandrus are described only inside the keys to subspecies and are not
+    scored; their text is kept as unmapped rows (question 4). The four
+    incompletely known species (Chisocheton sp. B, Chisocheton sp. nov. aff.
+    diversifolius, Dysoxylum sp. 3, Walsura sp. A) are not scored. The
+    planted genera Melia, Swietenia, Khaya and Cedrela, described only in
+    the key to genera, and Azadirachta indica, described only in the key to
+    Azadirachta, have their habit only (question 5). All are listed in
+    raw/taxon_flags.csv. Genus descriptions are kept as genus-rank records
+    as well as copied to member taxa; of the family description only radial
+    symmetry is scored (family rank). Species and subspecies values have
+    population region Sabah and Sarawak (TFSS guide). Four source repairs
+    fix three decimals split in the text layer and one comma printed for a
+    full stop (raw/source_fixes.csv). Two misprinted sizes are left unscored
+    (Walsura dehiscens fruit "1.7--1.5 cm", p. 210; Aglaia subsessilis seed
+    "0.6--10 mm", p. 100). Of 12,812 rows in raw/trait_data.csv, 5,339 are
+    mapped (5,116 from the taxa's own descriptions, 223 copied from the
+    genus) and 7,473 are unmapped: 6,254 description clauses and 1,219
+    sentences of the later sections. The most frequent unmapped characters
+    are lateral vein number, inner bark and sapwood colour, petiolule
+    length, the staminal tube, anther and stigma shape, calyx lobe number
+    and indumentum, inflorescence and twig indumentum (scales have no hair
+    level) and inflorescence width (summary in raw/unmapped_terms.csv). Type
+    and figure specimens are in raw/Mabberley_2007_vouchers.csv (516 rows
+    for 137 taxa, 116 of them from figure captions; transcribed in one pass
+    and spot-checked only).
 identifiers: .na
 locations: .na
 contexts:
@@ -580,9 +580,9 @@ traits:
     replicates: .na
     methods: |
       Petiole length from the petiole piece of the leaf sentence.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1643,6 +1643,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'subrotund obovate'
     replace: 'orbicular obovate'
+  - trait_name: leaf_compoundness
+    find: paripinnate simple
+    replace: compound simple
 taxonomic_updates:
   - find: Dysoxylum mollissimum subsp. mollissimum
     replace: Dysoxylum mollissimum
@@ -1674,11 +1677,10 @@ questions:
     Subspecies described inside the keys to subspecies. For Aglaia
     elliptica, A. tenuicaulis, A. tomentosa and Chisocheton pentandrus the
     subspecies names, short descriptions, distribution and ecology are
-    printed between the couplets of a key to subspecies. They are scored at
-    subspecies rank (10 subspecies, 295 rows of their own), and each
-    subspecies inherits the species values it is silent on, as for the
-    varieties of Ng_2002 (question 1). Confirm, or ask for the subspecies
-    rows to be dropped.
+    printed between the couplets of a key to subspecies. Should these 10
+    subspecies be scored at subspecies rank? Answered (user, 2026-12-07): a
+    taxon described only inside a key is not scored; its text is kept as
+    unmapped rows. Applied in the wave 7 follow-up (#262).
   question5: |
     Planted taxa described only in keys. The key to genera prints full
     genus descriptions of the planted Melia, Swietenia, Khaya and Cedrela

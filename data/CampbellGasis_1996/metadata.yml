@@ -418,9 +418,9 @@ traits:
     replicates: .na
     methods: |
       Petiole thickness scored as width; typical value on a usually row and the parenthetical extreme on an extreme_range row.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -567,9 +567,11 @@ questions:
     flower_stamen_length.
   question7: |
     "Shrub or tree to 20 m tall, 40 cm diameter" (p. 376): "to" is read as
-    governing the diameter as well, so plant_diameter_breast_height is
+    governing the diameter as well, so stem_diameter is
     scored as a 40 cm maximum (1 row). The height at which diameter was
-    measured is not stated. Keep as maximum, or record as mean?
+    measured is not stated. Keep as maximum, or record as mean? The trait is
+    answered (user, 2027-01-01): a trunk diameter with no height of
+    measurement is stem_diameter, with a note (#363).
   question8: |
     Term mappings to confirm: leaf margin "serrulate" to toothed_serrate;
     leaf "narrow-oblong" to narrowly_oblong; "radially symmetrical" to

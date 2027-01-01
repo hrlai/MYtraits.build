@@ -1,45 +1,45 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
-section,text,96,Sapindaceae,"About 150 genera with c. 2000 species, widespread in tropical and subtropical regions of the world, especially well represented in South America",264
-sepals,description,64,Sapindaceae,rarely more,263
-inflorescences,description,62,Sapindaceae,pseudoterminal,263
-leaflets,texture,62,Ganophyllum,Leaflets herbaceous to stiffly parchment-like,289
-fruits,description,57,Alectryon,Fruits sessile or short-stalked,271
-lateral veins,description,57,Alectryon glaber,ending free or in marginal teeth,273
-leaflets,description,55,Sapindaceae,Leaflets alternate to opposite,263
-petals,description,55,Sapindaceae,free,263
-petiolules,size,55,Alectryon glaber,petiolules 1--8 mm long,273
-intercostal veins,venation,52,Glenniea,intercostal veins and veinlets finely reticulate,291
-leaflets,indumentum,52,Alectryon,Leaflets variably hairy to glabrous,271
-lateral veins,size,48,Alectryon glaber,lateral veins 0.5--2 cm apart,273
-midrib,description,46,Alectryon glaber,midrib slightly raised above,273
+section,text,97,Sapindaceae,"About 150 genera with c. 2000 species, widespread in tropical and subtropical regions of the world, especially well represented in South America",264
+leaflets,texture,61,Ganophyllum,Leaflets herbaceous to stiffly parchment-like,289
+inflorescences,description,60,Sapindaceae,pseudoterminal,263
+sepals,description,60,Sapindaceae,rarely more,263
+fruits,description,55,Alectryon,Fruits sessile or short-stalked,271
+lateral veins,description,55,Alectryon glaber,ending free or in marginal teeth,273
+petals,description,54,Sapindaceae,free,263
+leaflets,description,51,Sapindaceae,Leaflets alternate to opposite,263
+intercostal veins,venation,50,Glenniea,intercostal veins and veinlets finely reticulate,291
+petiolules,size,47,Alectryon glaber,petiolules 1--8 mm long,273
+leaflets,indumentum,46,Alectryon,Leaflets variably hairy to glabrous,271
 disc,indumentum,44,Alectryon,glabrous,271
-petals,count,42,Sapindaceae,petals absent or 2--6,263
-intercostal veins,description,39,Glenniea,slightly raised on both sides,291
-margin,description,37,Arytera,margin entire,276
-apex,description,36,Mischocarpus,apex emarginate,329
-base,description,36,Alectryon,the base usually deeply cleft,271
+lateral veins,size,44,Alectryon glaber,lateral veins 0.5--2 cm apart,273
+midrib,description,42,Alectryon glaber,midrib slightly raised above,273
+petals,count,40,Sapindaceae,petals absent or 2--6,263
+intercostal veins,description,38,Glenniea,slightly raised on both sides,291
 disc,description,36,Sapindaceae,disc complete or interrupted,263
-lateral veins,venation,36,Alectryon,lateral veins ending free or the upper ones looping and joining near the margin,271
 petiole,description,35,Arytera,petioles subterete,276
 bracts,description,34,Sapindaceae,bracts and bracteoles present,263
-flowers,description,33,Sapindaceae,in female flowers present as staminodes with non-opening anthers,263
+margin,description,34,Arytera,margin entire,276
+apex,description,33,Mischocarpus,apex emarginate,329
 fruit wall,texture,33,Cubilia,fruit wall coriaceous,279
+base,description,32,Alectryon,the base usually deeply cleft,271
+flowers,description,32,Sapindaceae,in female flowers present as staminodes with non-opening anthers,263
+lateral veins,venation,32,Alectryon,lateral veins ending free or the upper ones looping and joining near the margin,271
 ovary,description,32,Sapindaceae,lobed or not,263
 petiolules,description,32,Arytera,petiolules usually consisting of pulvinus only,276
-domatia,description,31,Arytera,domatia usually present,276
 filaments,indumentum,30,Sapindaceae,filaments glabrous or hairy,263
-fruit wall,description,29,Alectryon,fruit wall smooth or slightly warty,271
 fruits,count,29,Alectryon,1(or more)-lobed,271
 ovary,indumentum,29,Arytera,hairy,276
-inflorescences,indumentum,28,Trigonachras,hairy,362
-rachis,indumentum,28,Arytera litoralis,hairy when young,277
-sepals,indumentum,28,Dimocarpus,densely tomentose outside,284
+fruit wall,description,28,Alectryon,fruit wall smooth or slightly warty,271
+domatia,description,27,Arytera,domatia usually present,276
 style,description,27,Sapindaceae,style usually apical,263
-acumen,description,26,Glenniea,acumen rounded,291
 indumentum,indumentum,26,Sapindaceae,Indumentum usually of solitary simple hairs,263
+inflorescences,indumentum,26,Trigonachras,hairy,362
 petals,indumentum,26,Nephelium,hairy on both sides,333
+acumen,description,25,Glenniea,acumen rounded,291
 anthers,indumentum,25,Arytera,anthers pilose or glabrous,276
 petal blade,size,25,Arytera litoralis,claw 0.1--0.4 mm long,277
+rachis,indumentum,25,Arytera litoralis,hairy when young,277
+sepals,indumentum,25,Dimocarpus,densely tomentose outside,284
 cymules,description,24,Guioa,cymules in cincinnate to dichasial clusters,295
 petal scales,description,24,Sapindaceae,scales crested or not,263
 fruits,indumentum,23,Allophylus,mostly almost glabrous when ripe,273
@@ -47,11 +47,10 @@ seeds,description,23,Sapindaceae,sometimes compressed,263
 stigma,description,23,Alectryon,stigma grooved or with reflexed lobes,271
 petiole,size,22,Alectryon glaber,(0.5--)1--2 mm thick,271
 petal blade,description,21,Mischocarpus,without crest,329
-sepals,count,21,Sapindaceae,and then the outer 1 or 2 much smaller than the inner three,263
 fruit wall,indumentum,20,Alectryon,hairy or late glabrescent outside,271
 ovules,count,20,Sapindaceae,ovules 1 or 2 per locule,263
-appendages,description,19,Nephelium,warty to spiny,333
 petal scales,indumentum,19,Lepisanthes,sometimes only represented by a hairy rim or a pair of small auricles,309
+sepals,count,19,Sapindaceae,and then the outer 1 or 2 much smaller than the inner three,263
 hilum,description,18,Cubilia,hilum large,279
 lobes,description,18,Arytera,the lobes distinctly recurved in fruit,276
 petal blade,indumentum,18,Trigonachras,claw densely ciliate,362
@@ -59,6 +58,7 @@ anthers,description,17,Cubilia,anthers adnate,279
 cymules,count,17,Dictyoneura,cymules 1–few-flowered,281
 lobes,size,17,Alectryon glaber,0.9--1.0 x 0.75--0.9 cm,273
 pedicels,description,17,Guioa,pedicels articulate,295
+appendages,description,16,Nephelium,warty to spiny,333
 pseudostipules,description,16,Ganophyllum,pseudostipules absent,289
 rachis,description,16,Arytera,rachis subterete,276
 arillode,description,14,Dimocarpus,arillode thin,284
@@ -72,12 +72,11 @@ indumentum,description,13,Arytera,Indumentum of solitary,276
 inflorescences,colour,13,Guioa,usually few-flowered,295
 leaves,description,13,Ganophyllum,leaves,289
 anthers,colour,12,Mischocarpus,connective with a lighter coloured wart at the top,330
-appendages,size,12,Cubilia cubili,to 2 mm long,281
 filaments,description,12,Cubilia,filaments flattened,279
 habit,description,12,Cubilia,Medium-sized,279
 leaflets,colour,12,Guioa,white,295
 ovary,count,12,Allophylus,ovary deeply 2(--3)-lobed,273
-rachis,size,12,Arytera litoralis,rachis 0.8--11.5 cm long,277
+appendages,size,11,Cubilia cubili,to 2 mm long,281
 cymules,colour,11,Cubilia,cymules many-flowered,279
 leaflets,venation,11,Paranephelium,if margin dentate then each second lateral vein ending in a tooth,352
 ovules,description,11,Sapindaceae,ascending,263
@@ -86,6 +85,7 @@ sepals,colour,11,Arytera,dark brown when dry.,276
 inflorescences,size,10,Alectryon glaber,unbranched or with branches to 4 cm long,273
 petal scales,count,10,Trigonachras,scales 1(--2),362
 petiole and rachis,description,10,Alectryon,petiole and rachis not winged,271
+rachis,size,10,Arytera litoralis,rachis 0.8--11.5 cm long,277
 twigs,indumentum,10,Allophylus cobbe,Twigs glabrous except for the sparsely appressed hairy terminal bud or more or less persistently thinly to densely covered with often stellately tufted,274
 inner bark,colour,9,Guioa bijuga,inner bark yellow to red to brown,297
 twigs,size,9,Lepisanthes divaricata,Twigs 3--13 mm diameter,316
@@ -108,7 +108,6 @@ stigma,count,7,Sapindaceae,stigma entire with 1--3 lines or grooves of stigmatic
 testa,description,7,Dimocarpus,testa shiny,284
 arillode,colour,6,Dimocarpus,translucent-white,284
 embryo,size,6,Guioa bijuga,embryo 7--9 x 5--7 mm.,297
-flowers,indumentum,6,Ganophyllum,glabrous,289
 fruit stalk,description,6,Guioa,stalk narrow and high to broadly obconical and indistinguishable,295
 fruit wall,colour,6,Pometia,white,357
 hilum,size,6,Pometia,c. 5 mm diameter.,357
@@ -116,19 +115,19 @@ lobes,indumentum,6,Lepisanthes kinabaluensis,glabrous,321
 style,indumentum,6,Dimocarpus,variably hairy at least in the lower half,284
 testa,texture,6,Dictyoneura,testa parchment-like or a more-or-less hard shell,281
 twigs,description,6,Allophylus cobbe,appressed to patent,274
-acumen,size,5,Lepisanthes senegalensis,acumen to 5 cm long,324
 bracts,indumentum,5,Arytera,hairy outside,276
 branches,size,5,Dimocarpus dentatus,to 20 cm long,286
 calyx,count,5,Arytera,calyx 5-dentate to 5-partite,276
 calyx,indumentum,5,Cubilia,densely tomentulose on both surfaces,279
 disc,size,5,Allophylus cobbe,disc 0.2--0.8 mm high,274
+flowers,indumentum,5,Ganophyllum,glabrous,289
 flowers,size,5,Cubilia cubili,in female flowers 1.5--2 x 3--4 mm,281
 fruit wall,size,5,Dimocarpus longan,fruit wall smooth to warty or with spines to 1 cm long,287
-fruits,size,5,Glenniea thorelii,then transversely ovoid and c. 1.25 x 1.5 x 1.25 cm,293
 inner bark,description,5,Guioa bijuga,fibrous,297
 petals,colour,5,Guioa,petals between two adjacent large sepals usually with reduced blade and scales,295
 petiolules,count,5,Arytera,usually 1-grooved,276
 seeds,indumentum,5,Lepisanthes,glabrous or sometimes hairy testa,309
+acumen,size,4,Lepisanthes senegalensis,acumen to 5 cm long,324
 anthers,size,4,Lepisanthes amoena,anthers 1.5--1.8 mm,314
 appendages,indumentum,4,Cubilia,warty and densely hairy,279
 base,indumentum,4,Nephelium compressum,base sometimes woolly inside,336
@@ -138,8 +137,8 @@ disc,count,4,Dimocarpus,5-lobed,284
 fruit lobes,description,4,Dimocarpus dentatus,Fruit lobes subglobose,286
 fruit lobes,size,4,Dimocarpus dentatus,c. 16 x 15 mm,286
 fruits,colour,4,Alectryon glaber,keeled and shouldered to slightly grooved,273
+fruits,size,4,Glenniea thorelii,then transversely ovoid and c. 1.25 x 1.5 x 1.25 cm,293
 habit,size,4,Glenniea philippinensis,Monoecious tree to 18 m tall,292
-leaflets,size,4,Lepisanthes alata,sessile or petiolules to 2 mm long,311
 lobes,colour,4,Lepisanthes kinabaluensis,brown,321
 pedicels,indumentum,4,Arytera,pedicels hairy,276
 petal blade,count,4,Mischocarpus,blade basally usually with 2 auricles or scales,329
@@ -172,16 +171,13 @@ bracts,count,2,Glenniea thorelii,bracts and bracteoles 3-angular,293
 branches,count,2,Pometia,distal cymules reduced to 2 seemingly collateral,356
 calyx,texture,2,Mischocarpus pentapetalus,subcoriaceous to slightly fleshy,332
 domatia,count,2,Guioa diplopetala,domatia absent or in the form of 1 to many small sacs (or pockets),298
-domatia,indumentum,2,Nephelium havilandii,domatia absent or present as exposed glands or covered by a tuft of hairs,341
 flowers,colour,2,Cubilia cubili,Flowers copper-coloured,279
 flowers,count,2,Lepisanthes alata,sessile fascicles of 3--5(--7) along the rachis,311
 glands,venation,2,Trigonachras sp. B,small glands present in the axils of lower lateral veins,365
 habit,indumentum,2,Mischocarpus pentapetalus,all young parts puberulous,330
 heartwood,colour,2,Guioa bijuga,heartwood pinkish brown,297
-inflorescences,count,2,Lepisanthes senegalensis,3-flowered,324
-lateral veins,indumentum,2,Paranephelium xestophyllum,sunken or flat to slightly raised in a groove and hairy beneath,355
+leaflets,size,2,Lepisanthes alata,sessile or petiolules to 2 mm long,311
 lobes,count,2,Litchi,lobes to 0.3--0.5x the length of the tube,327
-midrib,indumentum,2,Lepisanthes multijuga,very sparsely hairy to glabrous beneath,321
 petals,texture,2,Harpullia arborea,petals membranous,307
 petiole and rachis,size,2,Lepisanthes alata,wings 3--8 mm wide,311
 petiolules,indumentum,2,Rhysotoechia koordersii,glabrous,362
@@ -207,20 +203,23 @@ buttresses,description,1,Pometia,often buttressed,356
 calyx,venation,1,Mischocarpus pentapetalus,1(--3)-veined,332
 cymules,indumentum,1,Dimocarpus fumatus subsp. fumatus,sparsely hairy,286
 disc,texture,1,Paranephelium,thinly fleshy,352
+domatia,indumentum,1,Nephelium havilandii,domatia absent or present as exposed glands or covered by a tuft of hairs,341
 exudate,colour,1,Pometia,with a red exudate when cut,356
 filaments,size,1,Cubilia cubili,stamen filaments c. 1 x 0.2 mm,281
-flowers,texture,1,Xerospermum laevigatum subsp. acuminatum,fleshy or the inner ones partly petaloid,371
 fruit lobes,colour,1,Xerospermum noronhianum,red or dark brown,372
 fruit lobes,indumentum,1,Dimocarpus fumatus subsp. fumatus,glabrous,286
 fruit parts,size,1,Cubilia cubili,Fruit parts 3--4(--5) x 2--2.5 cm,281
 fruit stalk,count,1,Harpullia arborea,stalks to 4.5(--7) mm long,307
 fruit wall,venation,1,Harpullia arborea,prominently veined to smooth,307
 indumentum,colour,1,Lepisanthes rubiginosa,sometimes silvery grey,323
+inflorescences,count,1,Lepisanthes senegalensis,3-flowered,324
 inner bark,size,1,Zollingeria borneensis,c. 0.7 cm thick,374
+lateral veins,indumentum,1,Paranephelium xestophyllum,sunken or flat to slightly raised in a groove and hairy beneath,355
 leaves,count,1,Lepisanthes falcata subsp. borneensis,Leaves each with 4--10 leaflets,317
 margin,colour,1,Guioa diplopetala,white,298
 margin,size,1,Paranephelium,margin with an erect rim to tubular collar up to 1 mm high,352
 midrib,colour,1,Arytera litoralis,concolorous with lamina to reddish brown or yellowish,277
+midrib,indumentum,1,Lepisanthes multijuga,very sparsely hairy to glabrous beneath,321
 pedicels,count,1,Xerospermum laevigatum,1.5--2.5(--3.5) mm thick.,369
 peduncles,colour,1,Allophylus cobbe,laxly to densely flowered,274
 petal blade,colour,1,Paranephelium,blade variably developed to nearly completely reduced,352

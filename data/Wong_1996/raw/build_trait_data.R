@@ -492,7 +492,7 @@ score <- function(organ, x) {
       ),
       # "to 20 m tall, 12 cm diameter": the "to" covers both
       flora_value_rows(
-        "plant_diameter_breast_height",
+        "stem_diameter",
         str_replace(coalesce(flora_grab(x, "diam"), ""), "^(?=\\d)", "to ")
       )
     ),
