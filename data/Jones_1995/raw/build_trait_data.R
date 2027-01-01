@@ -548,7 +548,7 @@ score_chunk <- function(
         # "to 25 m tall and 60 cm in diameter": the "to" bounds both values
         add(
           num_rows(
-            "plant_diameter_breast_height",
+            "stem_diameter",
             str_remove(d, "\\s?(in )?diam.*|\\s?dbh"),
             notes = "Stem diameter as printed; height of measurement not stated.",
             cq_text = x
@@ -1296,13 +1296,6 @@ copied <- copied |>
     )
   ) |>
   select(-from_block, -man_section, -man_raw)
-# The three Glycosmis chlorosperma varieties have their own descriptions in
-# the key; silent traits are inherited from the species description.
-inherited <- flora_inherit_infraspecific(
-  own_rows = species_rows,
-  members = members
-) |>
-  select(-rank)
 
 out <- bind_rows(
   own |>
@@ -1314,7 +1307,6 @@ out <- bind_rows(
       )
     ),
   copied,
-  inherited,
   manual |> filter(rank %notin% c("family", "genus")),
   manual |>
     filter(rank %in% c("family", "genus")) |>
@@ -1352,6 +1344,7 @@ out <- bind_rows(
     notes,
     source_id
   ) |>
+  flora_unscore_key_taxa() |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(
@@ -1411,7 +1404,7 @@ flags <- bind_rows(
           str_detect(
             block,
             "^Glycosmis chlorosperma"
-          ) ~ "Variety treatment printed inside the key to varieties; its description is scored at its own rank and silent traits are inherited from the species.",
+          ) ~ "Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07).",
         rank ==
           "variety" ~ "Only variety in Sabah and Sarawak; its description is the local description of the species (TFSS guide).",
         block ==

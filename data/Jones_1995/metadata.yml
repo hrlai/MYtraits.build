@@ -57,13 +57,13 @@ dataset:
     written by hand (raw/manual_rows.csv). Family and genus values are
     copied down to silent members when every member that scores the trait
     agrees and the higher-rank statement is not one of several alternatives;
-    the Glycosmis chlorosperma varieties inherit species values for silent
-    traits. A measured range is recorded as minimum and maximum, a single or
-    "c." value as a mean and "to X" as a maximum; parenthetical extremes are
-    on extreme_range rows. Keys were not used as trait evidence, except
-    the descriptions of Zanthoxylum scandens and Z. nitidum, printed only in
-    the key to species, and the habit of genera annotated only in a key
-    (raw/manual_rows.csv).
+    the Glycosmis chlorosperma varieties, described only inside a key, are
+    not scored and inherit nothing (question 6). A measured range is
+    recorded as minimum and maximum, a single or "c." value as a mean and
+    "to X" as a maximum; parenthetical extremes are on extreme_range rows.
+    Keys were not used as trait evidence, except the descriptions of
+    Zanthoxylum scandens and Z. nitidum, printed only in the key to species,
+    and the habit of genera annotated only in a key (raw/manual_rows.csv).
   original_file: |
     Rutaceae.pdf (Jones 1995, Tree Flora of Sabah and Sarawak vol. 1,
     pp. 351--419; electronic edition 2007)
@@ -74,15 +74,15 @@ dataset:
     Clausena excavata, Glycosmis cyanocarpa, G. sapindoides, Lunasia amara,
     Micromelum minutum, Murraya paniculata). The three Glycosmis
     chlorosperma varieties are treated inside the key to varieties; their
-    descriptions are scored at variety rank. The scandent Zanthoxylum scandens and
-    Z. nitidum are described only in the key to species (p. 417) and scored in
-    full like the numbered species. The scandent genera Toddalia, Luvunga and
-    Paramignya are annotated only in keys: only their habit is scored, at
-    genus rank and not copied down, and each annotation is kept as one
-    unmapped row. The cultivated species (eight Citrus, Clausena lansium,
-    Glycosmis parviflora, Murraya koenigii, M. exotica) are also annotated
-    only in keys, with origin and uses but no habit, so nothing is scored.
-    All are listed in raw/taxon_flags.csv. The
+    descriptions are kept as unmapped rows (question 6). The scandent
+    Zanthoxylum scandens and Z. nitidum are described only in the key to
+    species (p. 417) and scored in full like the numbered species. The
+    scandent genera Toddalia, Luvunga and Paramignya are annotated only in
+    keys: only their habit is scored, at genus rank and not copied down, and
+    each annotation is kept as one unmapped row. The cultivated species
+    (eight Citrus, Clausena lansium, Glycosmis parviflora, Murraya koenigii,
+    M. exotica) are also annotated only in keys, with origin and uses but no
+    habit, so nothing is scored. All are listed in raw/taxon_flags.csv. The
     author notes that the occurrence of Melicope glabra in Sabah needs
     confirmation; it is scored as treated. Flowering and fruiting months are
     not given in this treatment. The clause-to-trait mapping is a scripted
@@ -493,9 +493,9 @@ traits:
     basis_of_value: measurement
     replicates: .na
     methods: 'Petiole length as stated.'
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -940,7 +940,7 @@ substitutions:
     replace: 'netted'
   - trait_name: seed_surface_texture
     find: 'smoothish rugose'
-    replace: 'smooth wrinkled'
+    replace: 'smooth rough'
   - trait_name: stem_hairs
     find: 'glabrous velvety'
     replace: 'glabrous hairy'
@@ -1054,10 +1054,10 @@ questions:
   question6: |
     The Glycosmis chlorosperma varieties (bidiensis, chlorosperma, elmeri)
     are printed inside the key to varieties, each with its own short
-    description. Following data/Adema_1996, these descriptions are scored at
-    variety rank and silent traits are inherited from the species
     description. data/Kochummen_1995 (same volume) kept such key annotations
-    unmapped. Which treatment should apply?
+    unmapped. Which treatment should apply? Answered (user, 2026-12-07): a
+    taxon described only inside a key is not scored; its text is kept as
+    unmapped rows. Applied in the wave 7 follow-up (#262).
   question7: |
     The family Ecology paragraph (p. 352) names dispersal agents by genus
     ("birds (Melicope, Zanthoxylum), wind (Tetractomia), water (Merope), and
