@@ -1,0 +1,62 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,24,Connaraceae,"A pantropical family with 16 genera and c. 300--350 species, predominantly African. In Sabah and Sarawak, represented by 6 genera with at least 27 species.",187
+fruit,shape,8,Connarus,"Fruits pod-like, opening lengthwise",189
+fruit stalk,presence,7,Connaraceae,"Fruits follicular, smooth, finely striate, or warty, reddish, stalked, with persistent calyx",187
+inflorescence,indumentum,6,Connarus grandis,Inflorescences usually densely fulvous-tomentose,190
+inflorescence,branching,4,Connarus lucens,Inflorescences broadly branched,191
+calyx,persistence,3,Connaraceae,"Fruits follicular, smooth, finely striate, or warty, reddish, stalked, with persistent calyx",187
+fruit stalk,size,3,Connarus agamae,densely fulvous-tomentose inside; stipe 1--1.5 cm long,195
+inflorescence,arrangement,3,Connaraceae,"Inflorescences paniculate, axillary or terminal, rarely on branches",187
+inflorescence,count,3,Connarus monocarpus,Inflorescences many-flowered,191
+lateral veins,description,3,Connarus agamae,"lateral veins 8--15 pairs, straight, strongly looped and closed toward the margin but not joining",195
+leaf,division,3,Connaraceae,"pinnate with terminal leaflet (imparipinnate), rarely unifoliolate",187
+leaflet,shape,3,Connaraceae,"leaflets not always opposite, pinnately veined or 3-veined, base often slightly peltate",187
+pericarp,indumentum,3,Connarus odoratus,"pericarp thin, minutely wrinkled outside, densely pubescent inside",192
+pericarp,size,3,Connarus odoratus,"pericarp thin, minutely wrinkled outside, densely pubescent inside",192
+petiole,description,3,Ellipanthus,"Leaves alternate, unifoliolate, with a prominent joint at the base",195
+sepals,indumentum,3,Connarus monocarpus,"Sepals usually distinctly keeled, pubescent outside, glabrous inside",191
+sepals,shape,3,Connarus monocarpus,"Sepals usually distinctly keeled, pubescent outside, glabrous inside",191
+stamens,description,3,Connaraceae,"stamens free or joined at base, in two whorls, inner (epipetalous) rudimentary",187
+arillode,colour,2,Connarus,"basal part partially enveloped by a fleshy, yellow arillode",189
+arillode,shape,2,Ellipanthus beccarii,Seed with a small cupular arilloid,196
+fruit,colour,2,Connarus impressinervis,"bright orange-red, drying brown, apex rounded",190
+fruit,indumentum,2,Connarus impressinervis,"Fruits obliquely obovoid, glabrous, stipitate, sparsely tomentose, slightly compressed",190
+intercostal veins,description,2,Connarus agamae,"intercostal veins reticulate, inconspicuous above",195
+leaflet,indumentum,2,Connarus agamae,"glabrous above, drying reddish brown",195
+petals,indumentum,2,Connarus,petals nearly always hairy,189
+petiole,indumentum,2,Connarus euphlebius,"Branchlets, petioles, rachises and petiolules densely ferruginous hairy",191
+petiolule,indumentum,2,Connarus euphlebius,"Branchlets, petioles, rachises and petiolules densely ferruginous hairy",191
+rachis,indumentum,2,Connarus euphlebius,"Branchlets, petioles, rachises and petiolules densely ferruginous hairy",191
+stigma,shape,2,Connarus,"ovary 1-carpellate, stigma capitate",189
+bracts,description,1,Ellipanthus,"bracts caducous, lanceolate, small",195
+cotyledons,shape,1,Connaraceae,"cotyledons thick, flat",187
+flower,glands,1,Connarus,"sepals, petals, stamens punctate, seen as dark gland-dots in herbarium materials",189
+fruit,description,1,Connaraceae,"splitting ventrally or dorsally, rarely circumscise at the base or indehiscent",187
+fruit,surface,1,Connaraceae,"Fruits follicular, smooth, finely striate, or warty, reddish, stalked, with persistent calyx",187
+inflorescence,description,1,Connarus impressinervis,"Inflorescences on short condensed panicles, peduncles stout",190
+inner bark,colour,1,Ellipanthus tomentosus subsp. tomentosus var. luzoniensis,inner bark reddish brown,197
+lateral veins,colour,1,Connarus lucens,lateral veins drying purplish brown,191
+leaflet,arrangement,1,Connaraceae,"leaflets not always opposite, pinnately veined or 3-veined, base often slightly peltate",187
+leaflet,colour,1,Connarus agamae,"glabrous above, drying reddish brown",195
+leaflet,glands,1,Connarus,leaflets almost always pellucid-glandular punctate,189
+leaflet,venation,1,Connaraceae,"leaflets not always opposite, pinnately veined or 3-veined, base often slightly peltate",187
+leaflet midrib,indumentum,1,Ellipanthus tomentosus subsp. tomentosus var. luzoniensis,midrib tomentose above,197
+ovary,count,1,Connaraceae,"ovary superior, usually 5-carpellate (in Connarus and Ellipanthus only 1-carpellate)",187
+ovary,shape,1,Ellipanthus,"ovary 1-carpellate, flattened ovoid, style slender, stigmas disk-shaped to bilobed",195
+ovule,description,1,Connaraceae,"ovules 2 in each carpel, orthotropous or anatropous",187
+petals,arrangement,1,Ellipanthus,"petals free, imbricate in bud",195
+petals,glands,1,Connarus agamae,"petals linear, punctate on both sides",195
+petiole,shape,1,Connaraceae,base of petioles and petiolules swollen,187
+petiolule,shape,1,Connaraceae,base of petioles and petiolules swollen,187
+petiolule,size,1,Connarus euphlebius,"Leaflets 1--4 pairs, petiolules 2--5 mm long",191
+plant,indumentum,1,Connarus lucens,Glabrous climber,191
+plant,sex,1,Ellipanthus,"Flowers 4--5-merous, protandrous, unisexual (and then plants dioecious) or bisexual",195
+sapwood,colour,1,Ellipanthus tomentosus subsp. tomentosus var. luzoniensis,Sapwood pale yellow,197
+seed,count,1,Connaraceae,"Seeds one per carpel, with an arillode or sarcotesta, with or without endosperm",187
+seed,description,1,Connaraceae,"Seeds one per carpel, with an arillode or sarcotesta, with or without endosperm",187
+sepals,arrangement,1,Ellipanthus,"sepals densely hairy outside, valvate in bud",195
+sepals,description,1,Connarus,"sepals thick and fleshy, not accrescent in fruit",189
+sepals,texture,1,Connarus,"sepals thick and fleshy, not accrescent in fruit",189
+stamens,count,1,Ellipanthus,"stamens twice as many as petals, connate at base",195
+style,shape,1,Ellipanthus,"ovary 1-carpellate, flattened ovoid, style slender, stigmas disk-shaped to bilobed",195
+twigs,indumentum,1,Connarus agamae,"Twigs thinly pubescent, glabrescent",195

@@ -1,0 +1,25 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Connaraceae,family,accepted,25,
+Agelaea,genus,key annotation,3,"Annotated only in the key to genera (pp. 188-189), no detailed treatment; only the habit is scored, at genus rank."
+Roureopsis,genus,key annotation,2,"Annotated only in the key to genera (pp. 188-189), no detailed treatment; only the habit is scored, at genus rank."
+Cnestis,genus,key annotation,1,"Annotated only in the key to genera (pp. 188-189), no detailed treatment; only the habit is scored, at genus rank."
+Rourea,genus,key annotation,2,"Annotated only in the key to genera (pp. 188-189), no detailed treatment; only the habit is scored, at genus rank."
+Connarus,genus,accepted,17,
+Connarus impressinervis,species,described in key,18,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus grandis,species,described in key,19,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus lucens,species,described in key,18,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus monocarpus,species,described in key,16,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus winkleri,species,described in key,19,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus euphlebius,species,described in key,21,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus odoratus,species,described in key,20,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus villosus,species,described in key,22,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus cullionensis,species,described in key,19,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus semidecandrus,species,described in key,19,"Described only in the key to Connarus species (pp. 190-192); the text after the name is scored in full, the key leads are not."
+Connarus agamae,species,accepted,39,
+Ellipanthus,genus,accepted,21,
+Ellipanthus beccarii,species,accepted,32,
+Ellipanthus tomentosus subsp. tomentosus var. luzoniensis,variety,accepted,38,The only infraspecific taxon of E. tomentosus in the region; the description (p. 197) is scored at its rank.
+Connarus sp. A,species,unnamed species,0,"Unnamed species in the key to Connarus species (p. 190), known from one collection; text kept unmapped, no trait scored."
+Connarus sp. B,species,unnamed species,0,"Unnamed species in the key to Connarus species (p. 190), known from one collection; text kept unmapped, no trait scored."
+Ellipanthus beccarii var. beccarii,variety,infraspecific annotation,0,"Annotated only in the key to varieties (p. 196); the full description is that of the species. Annotation kept unmapped, no trait scored."
+Ellipanthus beccarii var. peltatus,variety,infraspecific annotation,0,"Annotated only in the key to varieties (p. 196); the full description is that of the species. Annotation kept unmapped, no trait scored."
