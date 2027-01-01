@@ -1,0 +1,20 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,4,Illiciaceae,"The family contains only one genus, Illicium, which has been the source of considerable discussion regarding its evolutionary relationhips. Its affinities with the Magnoliales have long been recogn...",227
+petiole,shape,3,Illicium,petioles with groove on adaxial surface,227
+flowers,arrangement,2,Illicium,"Flowers solitary or in clusters of 2--3, mostly axillary, sometimes borne on the stem",227
+lateral veins,count,2,Illicium kinabaluense,midrib slightly impressed above and prominent below; lateral veins 5--8 per side,230
+leaf,count,2,Illicium kinabaluense,"Leaves clustered in ""pseudowhorls"" of up to 6 leaves",230
+midrib,surface,2,Illicium kinabaluense,midrib slightly impressed above and prominent below; lateral veins 5--8 per side,230
+carpels,fusion,1,Illicium,"gynoecium of (5--)7--15(--21), free, superior carpels, arranged in a single whorl, obliquely attached to receptacle",227
+filaments,size,1,Illicium,"androecium of (4--) numerous (up to c. 50) stamens, spirally arranged in one to several series, filaments short, thick",227
+flowers,count,1,Illicium,"Flowers solitary or in clusters of 2--3, mostly axillary, sometimes borne on the stem",227
+fruit,shape,1,Illicium,"Fruits of single-seeded follicles, star-shaped",229
+leaf,arrangement,1,Illicium,often clustered to give appearance of whorls of 3--6 at distal nodes,227
+leaf,description,1,Illicium,"base generally attenuate, decurrent, apex generally acuminate",227
+leaf,venation,1,Illicium,venation pinnate,227
+ovules,description,1,Illicium,"carpel unilocular, with single, near-basal, anatropous, bitegmic (with 2 layers of integument), crassinucellar (with a thick nucellus) ovule",227
+perianth,arrangement,1,Illicium,overlapping,227
+plant,glands,1,Illicium,aromatic with scattered ethereal oil cells,227
+seed,description,1,Illicium,"Seeds solitary in each segment, glossy, brown, with copious oily endosperm",229
+stamens,arrangement,1,Illicium,"androecium of (4--) numerous (up to c. 50) stamens, spirally arranged in one to several series, filaments short, thick",227
+stigma,surface,1,Illicium,"stigma dry, nonpapillate, decurrent",227
