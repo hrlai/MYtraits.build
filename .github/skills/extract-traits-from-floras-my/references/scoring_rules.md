@@ -218,7 +218,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   (CampbellGasis_1996). In Lamiaceae a false wall splits each carpel, so the
   locules are not counted as carpels (provisional, Bramley_2011 question 4).
   Provisional (Cheek_2012 question 4): tepal length of a flower with one
-  perianth whorl and no petals -> `flower_sepal_length`; capsule valve length
+  perianth whorl and no petals -> `flower_sepal_length`. Provisional
+  (Saunders_1995 question 1): a perianth of many parts that is "not
+  differentiated into sepals and petals" (*Illicium*) ->
+  `flower_tepal_length` and `flower_tepal_width`; name the outermost, largest
+  or innermost tepals in `entity_measured`. Capsule valve length
   ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal colour ->
   `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth lobes and
   asks again (question 1). Provisional (Prance_2012 questions 2, 3 and 7):
