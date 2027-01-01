@@ -645,7 +645,16 @@ substitutions:
   - trait_name: sex_type
     find: 'monoecious_with_bisexual_flowers dioecious'
     replace: 'hermaphrodite dioecious'
-taxonomic_updates: .na
+taxonomic_updates:
+  - find: Epacridaceae
+    replace: Ericaceae sp. [Epacridaceae; Lim_1996]
+    reason: 'Manual alignment: Epacridaceae is included in Ericaceae in WCVP; no automatic match (MYtraits curation, 2027-01-01)'
+    taxonomic_resolution: family
+  - find: Styphelia malayana var. malayana
+    replace: Styphelia malayana subsp. malayana
+    reason: Fuzzy match of taxon name to an accepted/valid canonical name once punctuation
+      and filler words are removed in WCVP (WCVP version 16)
+    taxonomic_resolution: subspecies
 exclude_observations: .na
 questions:
   question1: |
