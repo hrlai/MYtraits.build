@@ -1,0 +1,55 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Symplocaceae,family,accepted,0,Monogeneric family: no family description.
+Symplocos,genus,accepted,32,
+Symplocos adenophylla,species,accepted,63,
+Symplocos anomala,species,accepted,50,
+Symplocos borneensis,species,accepted,36,
+Symplocos brachybotrys,species,described in key,43,"Described only in the key to Symplocos species (lead 3, p. 391); its key lead and the text after the name are scored."
+Symplocos buxifolia,species,accepted,46,
+Symplocos buxifolioides,species,accepted,46,
+Symplocos celastrifolia,species,accepted,57,
+Symplocos cerasifolia,species,accepted,56,"The Notes (p. 404) say that only var. cerasifolia occurs in the region; the account has no heading for it, so it is filed at species rank."
+Symplocos cochinchinensis,species,accepted,40,
+Symplocos cochinchinensis subsp. cochinchinensis var. cochinchinensis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 405); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos cochinchinensis subsp. laurina var. laurina,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 406); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos colombonensis,species,accepted,41,
+Symplocos costatifructa,species,accepted,58,
+Symplocos crassipes,species,accepted,38,
+Symplocos crassipes var. havilandii,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 408); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos crassipes var. ernae,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 410); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos crassipes var. penangiana,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 410); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos crassipes var. rufomarginata,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 410); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos deflexa,species,accepted,51,
+Symplocos fasciculata,species,accepted,53,
+Symplocos gambliana,species,described in key,36,"Described only in the key to Symplocos species (lead 7, p. 392); its key lead and the text after the name are scored."
+Symplocos goodeniacea,species,accepted,48,
+Symplocos henschelii,species,accepted,59,
+Symplocos henschelii var. henschelii,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 414); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos henschelii var. maingayi,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 416); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos iliaspaiensis,species,accepted,48,
+Symplocos iliaspaiensis var. iliaspaiensis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 417); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos iliaspaiensis var. pedunculata,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 417); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos johniana,species,described in key,46,"Described only in the key to Symplocos species (lead 28, pp. 395 and 397); its key lead and the text after the name are scored."
+Symplocos laeteviridis,species,accepted,38,
+Symplocos laeteviridis var. alabensis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 418); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. alternifolia,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 418); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. velutinosa,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 419); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. laeteviridis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 419); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. mjöbergii,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 419); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. basirotunda,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 420); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. pauciflora,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 420); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos laeteviridis var. kinabaluensis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 420); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos leochaii,species,described in key,45,"Described only in the key to Symplocos species (lead 14, p. 393); its key lead and the text after the name are scored."
+Symplocos odoratissima,species,accepted,54,
+Symplocos odoratissima var. odoratissima,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 422); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos odoratissima var. wenzelii,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 422); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos ophirensis,species,accepted,51,
+Symplocos ophirensis subsp. cumingiana var. cumingiana,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 423); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos ophirensis subsp. perakensis var. perakensis,variety,infraspecific annotation,0,"Described only in the key to varieties (p. 424); the full description is that of the species. Text kept unmapped, no trait scored."
+Symplocos pendula,species,accepted,0,No description of its own; see var. hirtistylis.
+Symplocos pendula var. hirtistylis,variety,accepted,51,The only variety of S. pendula in the region; the description (p. 425) is scored at its rank.
+Symplocos polyandra,species,accepted,50,
+Symplocos rubiginosa,species,accepted,52,
+Symplocos trichomarginalis,species,described in key,42,"Described only in the key to Symplocos species (lead 27, p. 395); its key lead and the text after the name are scored."
+Symplocos tricoccata,species,accepted,55,
+Symplocos zizyphoides,species,accepted,51,

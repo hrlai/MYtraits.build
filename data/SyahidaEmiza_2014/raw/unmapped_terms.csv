@@ -1,0 +1,55 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,12,Opiliaceae,"Eleven genera with about 33 species, widespread in the tropics and subtropics. In Malesia, 7 genera (Cansjera, Champereia, Gjellerupia Lauterb., Lepionurus, Melientha, Opilia and Urobotrya), of whi...",207
+bracts,description,8,Opiliaceae,"bracts narrowly ovate or scale-like, caducous, rarely persistent",207
+stigma,description,8,Opiliaceae,"style short or absent, stigma entire or shallowly lobed",207
+disc,description,7,Opiliaceae,"disc usually present, lobed or annular",207
+leaf,venation,7,Opiliaceae,"pinnately veined, trinerved or triplinerved at base",207
+inflorescence,arrangement,6,Opiliaceae,"Inflorescences axillary, ramiflorous or cauliflorous, rarely terminal, paniculate (Champereia and Melientha), raceme-like (Lepionurus, Opilia and Urobotrya), or spicate (Cansjera)",207
+ovary,shape,6,Cansjera,"ovary ovoid to cylindrical, style short, as long as or hardly exceeding the perianth tube, stigma capitate, 4-lobed",209
+seed,description,6,Opiliaceae,"endosperm oily; embryo terete, radicle opposite to the basal hilum, very short; cotyledons 3--4, linear, much longer than radicle",207
+fruit stalk,size,5,Cansjera,shortly pedicelled or sessile,209
+lateral veins,count,5,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes sparsely strigose; lateral veins 2--4 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",210
+leaf,surface,5,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes sparsely strigose; lateral veins 2--4 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",210
+leaf,texture,5,Opiliaceae,"blades often finely tubercled by cystoliths when dry, extremely variable in shape and size",207
+perianth lobes,description,5,Cansjera,"perianth lobes united into a campanulate or urceolate tube, lobes small, reflexed",209
+flower,arrangement,4,Champereia,"Female flowers arranged singly or in clusters along the branches of the inflorescence, pedicellate, (4--)5(--6)-merous",212
+inflorescence,description,4,Opiliaceae,"Inflorescences axillary, ramiflorous or cauliflorous, rarely terminal, paniculate (Champereia and Melientha), raceme-like (Lepionurus, Opilia and Urobotrya), or spicate (Cansjera)",207
+inflorescence,indumentum,4,Cansjera,"rachis strigose; bracts minute, usually persistent",209
+inner bark,colour,4,Champereia,inner bark whitish to creamy; sapwood pale orange to yellowish,212
+pedicel,description,4,Champereia,Bisexual flowers distinctly pedicelled,212
+anthers,shape,3,Cansjera rheedei,"anthers broadly ovoid, dorsifixed",210
+filaments,shape,3,Cansjera,"stamens 4, shorter or as long as perianth tube, filaments filiform",209
+fruit,description,3,Opiliaceae,"pericarp thin, mesocarp fleshy, endocarp woody or crustaceous",207
+petiole,indumentum,3,Cansjera rheedei,"petioles 2--5 mm long, c. 1 mm thick, minutely strigose",210
+sapwood,colour,3,Champereia,inner bark whitish to creamy; sapwood pale orange to yellowish,212
+stamens,arrangement,3,Opiliaceae,stamens as many as and opposite perianth lobes,207
+stamens,size,3,Cansjera,"stamens 4, shorter or as long as perianth tube, filaments filiform",209
+twigs,indumentum,3,Cansjera,Twigs when young pubescent,209
+leaf,shape,2,Opiliaceae,"blades often finely tubercled by cystoliths when dry, extremely variable in shape and size",207
+perianth,size,2,Opiliaceae,"perianth minute, uniseriate, 4--5-lobed",207
+petiole,description,2,Champereia manillana,"Leaves coriaceous to chartaceous, petioled or subsessile",214
+staminodes,size,2,Champereia manillana,"staminodes minute, c. 0.2 mm long",214
+style,description,2,Opiliaceae,"style short or absent, stigma entire or shallowly lobed",207
+anthers,count,1,Opiliaceae,"anthers 2-loculed, longitudinally dehiscent",207
+anthers,size,1,Melientha,"filaments very short, attached to the base of the perianth lobes, anthers relatively large",216
+branches,arrangement,1,Melientha,"Dioecious small trees with narrow crown and spreading, drooping branches",216
+crown,shape,1,Melientha,"Dioecious small trees with narrow crown and spreading, drooping branches",216
+filaments,description,1,Melientha,"filaments very short, attached to the base of the perianth lobes, anthers relatively large",216
+flower bud,colour,1,Lepionurus sylvestris,"bud green, break off easily",216
+fruit,arrangement,1,Lepionurus sylvestris,Fruits single or in clusters of 2--3,216
+fruit,count,1,Cansjera,Fruits 1 or 3 per infructescence,209
+habit,size,1,Urobotrya,"Shrubs or small trees, 1--5 m tall",209
+hypanthium,shape,1,Lepionurus sylvestris,"perianth tube c. 0.5 mm long, resting on the cupular hypanthium",216
+infructescence,size,1,Champereia manillana,Infructescences 3--10 cm long,214
+leaf,description,1,Champereia manillana,"margin entire, wavy when young",214
+midrib,indumentum,1,Cansjera rheedei,"midrib prominent on both surfaces, glabrous or sometimes sparsely strigose; lateral veins 2--4 pairs, prominent on both surfaces; intercostal venation reticulate, very fine on both surfaces",210
+ovary,arrangement,1,Champereia,"ovary small, conical, half immersed in the disc, stigma sessile",212
+ovary,count,1,Opiliaceae,"1-loculed, 1-ovuled",207
+pedicel,indumentum,1,Lepionurus sylvestris,"pedicels 1--2 mm long, glabrous",216
+perianth,count,1,Opiliaceae,"perianth minute, uniseriate, 4--5-lobed",207
+perianth tube,size,1,Lepionurus sylvestris,"perianth tube c. 0.5 mm long, resting on the cupular hypanthium",216
+petiole,size,1,Melientha,petioles short,216
+seed,size,1,Opiliaceae,"Seeds one per fruit, large",207
+stem,size,1,Opilia,"Woody climbers to 9 m long, c. 5 cm diameter, or erect shrubs or small trees",208
+style,persistence,1,Cansjera rheedei,"style c. 1 mm long, persistent, whitish",210
+twigs,colour,1,Champereia,"Twigs pale yellow, smooth, wrinkled when dry, glabrous",212

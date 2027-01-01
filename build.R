@@ -205,6 +205,10 @@ Jones_1995_config <- dataset_configure("data/Jones_1995/metadata.yml", definitio
 Jones_1995_raw <- dataset_process("data/Jones_1995/data.csv", Jones_1995_config, schema, resource_metadata, unit_conversions)
 Jones_1995 <- dataset_update_taxonomy(Jones_1995_raw, taxon_list)
 
+Julius_2014_config <- dataset_configure("data/Julius_2014/metadata.yml", definitions)
+Julius_2014_raw <- dataset_process("data/Julius_2014/data.csv", Julius_2014_config, schema, resource_metadata, unit_conversions)
+Julius_2014 <- dataset_update_taxonomy(Julius_2014_raw, taxon_list)
+
 Jutta_2012_config <- dataset_configure("data/Jutta_2012/metadata.yml", definitions)
 Jutta_2012_raw <- dataset_process("data/Jutta_2012/data.csv", Jutta_2012_config, schema, resource_metadata, unit_conversions)
 Jutta_2012 <- dataset_update_taxonomy(Jutta_2012_raw, taxon_list)
@@ -333,6 +337,10 @@ Parris_2010_config <- dataset_configure("data/Parris_2010/metadata.yml", definit
 Parris_2010_raw <- dataset_process("data/Parris_2010/data.csv", Parris_2010_config, schema, resource_metadata, unit_conversions)
 Parris_2010 <- dataset_update_taxonomy(Parris_2010_raw, taxon_list)
 
+Pearce_2004_config <- dataset_configure("data/Pearce_2004/metadata.yml", definitions)
+Pearce_2004_raw <- dataset_process("data/Pearce_2004/data.csv", Pearce_2004_config, schema, resource_metadata, unit_conversions)
+Pearce_2004 <- dataset_update_taxonomy(Pearce_2004_raw, taxon_list)
+
 Pereira_1995_config <- dataset_configure("data/Pereira_1995/metadata.yml", definitions)
 Pereira_1995_raw <- dataset_process("data/Pereira_1995/data.csv", Pereira_1995_config, schema, resource_metadata, unit_conversions)
 Pereira_1995 <- dataset_update_taxonomy(Pereira_1995_raw, taxon_list)
@@ -432,6 +440,10 @@ SyahidaEmiza_2013 <- dataset_update_taxonomy(SyahidaEmiza_2013_raw, taxon_list)
 SyahidaEmiza_2013_2_config <- dataset_configure("data/SyahidaEmiza_2013_2/metadata.yml", definitions)
 SyahidaEmiza_2013_2_raw <- dataset_process("data/SyahidaEmiza_2013_2/data.csv", SyahidaEmiza_2013_2_config, schema, resource_metadata, unit_conversions)
 SyahidaEmiza_2013_2 <- dataset_update_taxonomy(SyahidaEmiza_2013_2_raw, taxon_list)
+
+SyahidaEmiza_2014_config <- dataset_configure("data/SyahidaEmiza_2014/metadata.yml", definitions)
+SyahidaEmiza_2014_raw <- dataset_process("data/SyahidaEmiza_2014/data.csv", SyahidaEmiza_2014_config, schema, resource_metadata, unit_conversions)
+SyahidaEmiza_2014 <- dataset_update_taxonomy(SyahidaEmiza_2014_raw, taxon_list)
 
 Tawan_2004_config <- dataset_configure("data/Tawan_2004/metadata.yml", definitions)
 Tawan_2004_raw <- dataset_process("data/Tawan_2004/data.csv", Tawan_2004_config, schema, resource_metadata, unit_conversions)
@@ -571,6 +583,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Inagawa_2023,
   Jaman_2020,
   Jones_1995,
+  Julius_2014,
   Jutta_2012,
   Kaye_2013,
   Kennard_1995,
@@ -603,6 +616,7 @@ MYtraits_raw <- traits.use::bind_databases(
   NorEzzawanis_2010_2,
   Numata_2000,
   Parris_2010,
+  Pearce_2004,
   Pereira_1995,
   Pereira_1996,
   Perumal_1996,
@@ -628,6 +642,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Sugau_1996_2,
   SyahidaEmiza_2013,
   SyahidaEmiza_2013_2,
+  SyahidaEmiza_2014,
   Tawan_2004,
   Thomas_1995,
   Thomas_1995_2,
