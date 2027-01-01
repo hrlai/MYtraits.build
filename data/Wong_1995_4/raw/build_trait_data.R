@@ -205,9 +205,10 @@ scaevola <- taxon(
     "calyx-tube fused to the ovary",
     "calyx | fusion | tube fused to the ovary"
   ),
+  # Split before "to form", which the copy-down reads as an alternative (#378).
+  C("corolla members all fused", petal_fusion("fused", "connate")),
   C(
-    "corolla members all fused to form a broad lip-like structure in the open flower",
-    petal_fusion("fused", "connate"),
+    "to form a broad lip-like structure in the open flower",
     "corolla | shape | one lip"
   ),
   C(
