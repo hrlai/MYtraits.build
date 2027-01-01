@@ -1,0 +1,6 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Ascarina philippinensis,holotype,PNH,,Williams,2541,,"Mindanao, Mt. Apo",,Philippines,"Type, p.133",Destroyed
+Ascarina philippinensis,isotype,K,,Williams,2541,,"Mindanao, Mt. Apo",,Philippines,"Type, p.133",
+Ascarina philippinensis,isotype,NY,,Williams,2541,,"Mindanao, Mt. Apo",,Philippines,"Type, p.133",
+Ascarina philippinensis,figure specimen,,,,SAN 134198,,,,,"Figure caption, p.132",Fig. 1A--C
+Ascarina philippinensis,figure specimen,,,Kokawa & Hotta,5989,,,,,"Figure caption, p.132",Fig. 1D--G

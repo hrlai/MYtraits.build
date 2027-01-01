@@ -1,0 +1,36 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,6,Chloranthaceae,"Four genera with about 80 species, distributed mainly in the tropics but extending south to New Zealand (Ascarina) and north to Japan, China, Korea and E Russia (Chloranthus and Sarcandra). In Saba...",129
+bract,presence,2,Chloranthaceae,"male flowers with or without bract, stamens 1--3 or numerous (Hedyosmum) and organised in a cone-like structure",129
+fruit,description,2,Ascarina,epidermis without stomata,131
+lateral veins,description,2,Ascarina,lateral veins close together (not more than 10 mm apart) and subparallel for the most part,131
+plant,sex,2,Hedyosmum,"Monoecious or dioecious herbs, shrubs or treelets",130
+stigma,shape,2,Chloranthaceae,"style short or absent, stigmas truncate, 2-lipped, depressed subcapitate, or rarely linear or clavate",129
+anthers,shape,1,Ascarina,"Flowers: males bracteate, reduced to 1--5 subsessile or sessile anthers, each with 2 parallel linear locules, opening lengthwise",131
+anthers,size,1,Ascarina philippinensis,"Flowers: males whitish or pale greenish yellow, with 2 collateral stamens, anthers 2.5--4 x 1--1.5 mm, the projecting connective subacuminate",133
+bract,count,1,Ascarina,"females consisting of an exposed sessile ovoid-globose ovary, without outer bracts or with 2 often caducous inner bracts (and if the flowers are paired then also with bracteoles)",131
+bract,shape,1,Ascarina philippinensis,"bracts ovate, inconspicuous, 1.5--3 x 1--2 mm",133
+endocarp,colour,1,Ascarina philippinensis,endocarp pale yellow,133
+female flower,arrangement,1,Ascarina philippinensis,"females congested, usually separated by not more than 2 mm",133
+female flower,description,1,Chloranthaceae,"female flowers exposed or enclosed by a cup-shaped bract, with a perianth-like structure attached to the ovary",129
+flower,description,1,Chloranthaceae,bisexual flowers with an anther-bearing structure attached to one side of the ovary,129
+fruit,arrangement,1,Chloranthaceae,"Fruit a fleshy drupe, ovoid, obovoid or globose to ellipsoid, small, free or in a cluster enclosed by the bract",129
+inflorescence,branching,1,Ascarina,"Inflorescences compound spikes with several spreading branches, bracteate",131
+inflorescence,sex,1,Chloranthaceae,"Inflorescences spicate, paniculate, or capitate, axillary or terminal, unisexual or bisexual",129
+infructescence,size,1,Ascarina,Infructescence branches coarse (1--1.5 cm thick),131
+leaf,colour,1,Ascarina philippinensis,"Leaves coriaceous, glossy on the upper side, somewhat paler on the lower side",133
+leaf,glands,1,Ascarina,"margins frequently serrate or crenate, teeth often gland-tipped",131
+leaf,venation,1,Chloranthaceae,"blade pinnately veined, serrate or dentate, the teeth often thickened at the tips",129
+leaf apex,shape,1,Ascarina philippinensis,"base cuneate, margin crenate with thickened teeth, apex acute to shortly cuspidate",133
+midrib,surface,1,Ascarina philippinensis,"midrib prominent, finely longitudinally ridged, lateral veins 12--14 pairs, subparallel for the most part, fine and slightly raised on both sides",133
+ovary,shape,1,Ascarina,"females consisting of an exposed sessile ovoid-globose ovary, without outer bracts or with 2 often caducous inner bracts (and if the flowers are paired then also with bracteoles)",131
+ovules,description,1,Chloranthaceae,"ovary usually inferior, 1-locular, ovules solitary, orthotropous, pendulous, with two-layered integuments and thick nucellus",129
+perianth,presence,1,Chloranthaceae,Flowers without sepals and petals,129
+petiole,description,1,Chloranthaceae,petioles often connected by an interpetiolar ridge at the base or joined into a distinct sheath,129
+plant,description,1,Chloranthaceae,tissues typically aromatic,129
+seed,description,1,Chloranthaceae,"Seeds subglobose, without aril",129
+stem,description,1,Ascarina philippinensis,Twigs easily broken,133
+stem,shape,1,Chloranthaceae,Nodes of stem and branch typically conspicuously swollen,129
+stipule,persistence,1,Ascarina philippinensis,"Stipules linear to ovate-boat-shaped, 1--2.5 mm long, often caducous",133
+stipule,shape,1,Ascarina philippinensis,"Stipules linear to ovate-boat-shaped, 1--2.5 mm long, often caducous",133
+stipule,size,1,Ascarina,Stipules very small,131
+style,size,1,Chloranthaceae,"style short or absent, stigmas truncate, 2-lipped, depressed subcapitate, or rarely linear or clavate",129
