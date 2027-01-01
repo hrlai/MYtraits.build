@@ -90,10 +90,11 @@ clethra <- taxon(
     n("flower_androecium_structural_whorls_count", "2"),
     n("flower_androecium_structural_merism", "5(--6)")
   ),
-  # Split after "adnate": flora_copy_down() takes "adnate to the corolla" for
-  # a choice of two terms.
-  C("filaments adnate", filament_fusion("adnate", "adnate")),
-  C("to the corolla at base", "filaments | fusion | to the corolla base"),
+  C(
+    "filaments adnate to the corolla at base",
+    filament_fusion("adnate", "adnate"),
+    "filaments | fusion | to the corolla base"
+  ),
   C(
     "anthers dorsifixed, opening by apical valves",
     k("flower_anther_attachment"),

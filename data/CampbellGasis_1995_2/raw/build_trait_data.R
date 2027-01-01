@@ -1255,18 +1255,10 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# The flowers of four species are not known. "Evergreen" is not copied: the
-# genus Ecology has the trees "often shortly deciduous". The genus hairs of
-# twigs would contradict the species without hairs; each species states them.
-no_flowers <- paste(
-  "Engelhardia",
-  c("danumensis", "kinabaluensis", "mendalomensis", "mersingensis")
-)
-copied <- filter(
-  copied,
-  !(block %in% no_flowers & str_starts(trait, "flower_")),
-  trait %notin% c("leaf_phenology", "stem_hairs")
-)
+# "Evergreen" is not copied: the genus Ecology has the trees "often shortly
+# deciduous". The genus hairs of twigs would contradict the species without
+# hairs; each species states them.
+copied <- filter(copied, trait %notin% c("leaf_phenology", "stem_hairs"))
 
 out <- bind_rows(own, sections, copied) |>
   transmute(

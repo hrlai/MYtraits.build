@@ -867,7 +867,6 @@ Xanthophyllum havilandii,species,species,,,Sabah and Sarawak,,longest petal,flow
 Xanthophyllum havilandii,species,species,,,Sabah and Sarawak,,,flower_anther_length,x,anthers c. 1 mm long,1,1,mean,mm,"Description, p.257",45,257,,DeWilde_2007,1,inferred_from_species
 Xanthophyllum havilandii,species,species,,,Sabah and Sarawak,,,fruit_width,x,c. 1.5 cm diameter,1.5,1.5,mean,cm,"Description, p.257",45,257,Diameter scored as fruit_width.,DeWilde_2007,1.5,inferred_from_species
 Xanthophyllum havilandii,species,species,,,Sabah and Sarawak,,,seeds_per_fruit,x,Seed 1,1,1,mean,{count}/{count},"Description, p.257",45,257,,DeWilde_2007,1,inferred_from_species
-Xanthophyllum heterophyllum,species,species,family,,,,,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Family description, p.219",7,219,Copied from the Polygalaceae description.,DeWilde_2007,superior,inferred_from_family
 Xanthophyllum heterophyllum,species,species,family,,,,,leaf_compoundness,x,Leaves simple,simple,simple,mode,,"Family description, p.219",7,219,Copied from the Polygalaceae description.,DeWilde_2007,simple,inferred_from_family
 Xanthophyllum heterophyllum,species,species,family,,,,,leaf_margin,x,entire,entire,entire,mode,,"Family description, p.219",7,219,Copied from the Polygalaceae description.,DeWilde_2007,entire,inferred_from_family
 Xanthophyllum heterophyllum,species,species,family,,,,,leaf_stipule_presence,x,Stipules absent,absent,stipule_absent,mode,,"Family description, p.219",7,219,Copied from the Polygalaceae description.,DeWilde_2007,absent,inferred_from_family

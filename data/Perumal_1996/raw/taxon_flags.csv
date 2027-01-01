@@ -2,6 +2,6 @@ taxon_name,taxon_rank,status,n_mapped_rows,flag
 Daphniphyllaceae,family,accepted,0,Monogeneric family: no family description.
 Daphniphyllum,genus,accepted,22,
 Daphniphyllum laurinum,species,described in key,30,"Described only in the key to Daphniphyllum species (p. 156); its key lead, the only text with its habit, and the text after the name are scored."
-Daphniphyllum glaucescens,species,accepted,55,
+Daphniphyllum glaucescens,species,accepted,56,
 Daphniphyllum glaucescens subsp. dichotomum,subspecies,infraspecific annotation,0,"Annotated only in the key to subspecies (p. 158); the full description is that of the species. Annotation kept unmapped, no trait scored."
 Daphniphyllum glaucescens subsp. borneense,subspecies,infraspecific annotation,0,"Annotated only in the key to subspecies (p. 158); the full description is that of the species. Annotation kept unmapped, no trait scored."

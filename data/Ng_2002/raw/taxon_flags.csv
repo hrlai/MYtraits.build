@@ -2,16 +2,16 @@ taxon_name,taxon_rank,status,n_mapped_rows,flag
 Diospyros alatella,species,accepted,28,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros andamanica,species,accepted,41,
 Diospyros areolata,species,accepted,37,
-Diospyros beccarioides,species,accepted,23,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros beccarioides,species,accepted,22,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros blancoi,species,accepted,37,
 Diospyros borneensis,species,accepted,34,
-Diospyros brainiana,species,accepted,22,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros brainiana,species,accepted,21,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros britanno-borneensis,species,accepted,31,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros buxifolia,species,accepted,37,
 Diospyros cauliflora,species,accepted,36,
 Diospyros clementium,species,accepted,22,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros confertiflora,species,accepted,37,
-Diospyros cordata,species,accepted,24,
+Diospyros cordata,species,accepted,19,
 Diospyros coriacea,species,accepted,30,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros crockerensis,species,accepted,41,
 Diospyros curranii,species,accepted,0,One variety in Sabah and Sarawak: the description is under var. curranii (variety rank).
@@ -22,8 +22,8 @@ Diospyros dictyoneura,species,accepted,37,
 Diospyros diepenhorstii,species,accepted,35,
 Diospyros discocalyx,species,accepted,33,
 Diospyros elliptifolia,species,accepted,43,
-Diospyros eriantha,species,accepted,24,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
-Diospyros eucalyptifolia,species,accepted,29,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros eriantha,species,accepted,23,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros eucalyptifolia,species,accepted,28,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros euphlebia,species,accepted,31,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros evena,species,accepted,36,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros everettii,species,accepted,30,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
@@ -56,7 +56,7 @@ Diospyros mindanaensis,species,accepted,38,
 Diospyros muricata,species,accepted,37,
 Diospyros neurosepala,species,accepted,28,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros oligantha,species,accepted,40,
-Diospyros parabuxifolia,species,accepted,24,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros parabuxifolia,species,accepted,23,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros pendula,species,accepted,37,
 Diospyros penibukanensis,species,accepted,36,
 Diospyros penibukanensis var. penibukanensis,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
@@ -67,10 +67,10 @@ Diospyros pilosanthera var. elmeri,variety,accepted,0,"Described only inside a k
 Diospyros pilosanthera var. pilosanthera,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Diospyros piscicarpa,species,accepted,30,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros plectosepala,species,accepted,41,
-Diospyros puncticulosa,species,accepted,24,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros puncticulosa,species,accepted,23,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros pyrrhocarpa,species,accepted,37,
 Diospyros ridleyi,species,accepted,35,
-Diospyros rigida,species,accepted,25,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
+Diospyros rigida,species,accepted,24,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros rufa,species,accepted,36,
 Diospyros siamang,species,accepted,30,"Some flowers unknown (male, female or both): no values for those flowers copied down or inherited."
 Diospyros simaloerensis,species,accepted,30,

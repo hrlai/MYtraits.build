@@ -495,12 +495,6 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# A species with its own bark texture keeps that one: flora_copy_down() tests
-# entity_measured separately, so it would add the "mature bark" of the genus.
-own_bark <- own |>
-  filter(rank == "species", trait %in% "bark_texture") |>
-  pull(block)
-copied <- filter(copied, !(trait == "bark_texture" & block %in% own_bark))
 out <- bind_rows(own, sections, copied) |>
   transmute(
     taxon_name = block,

@@ -761,12 +761,17 @@ skill").
   and statements naming an alternative (`"alternative"`); inspect it and
   preserve other ineligible clauses separately in the bespoke parser.
 - Do not copy a value for an organ to a species whose description says the
-  organ is unknown or not seen in the region ("Male inflorescence unknown"):
-  filter the copied rows by `entity_measured` (Beentje_2023 question 12).
-  "Flowers unknown" (Kiew_2002 p. 137), "Fruits and Seeds unknown" and fruits
-  or seeds "not seen" (*Aganosma wallichii*, Middleton_2011 p. 115) block
-  the copy-down for those organs the same way (Kiew_2010:
-  family "1-seeded achenes" kept at family rank only).
+  organ is unknown or not seen in the region (Beentje_2023 question 12).
+  `flora_copy_down()` does this for inflorescences, flowers, fruits and seeds,
+  also for one sex ("Male inflorescence unknown"), when the clause is in
+  `own_rows`, mapped or not ("Flowers unknown", Kiew_2002 p. 137). "Mature
+  fruits unknown" stops nothing, because younger ones were seen.
+- **Crowded or clustered leaves keep the arrangement of their genus** (user,
+  2027-01-01). Both can be true: *Nyssa javanica* is "crowded toward the end of
+  the twigs" in a genus with leaves "spirally arranged" (Yii_1995_2 p. 255).
+  `flora_copy_down()` adds `spiral` (or `distichous`, ...) as a row of its own
+  marked with its rank. AusTraits also lets the two stand together
+  (*Terminalia*, `crowded spiral`).
 - An exception that names a species stops the copy to that species: "axillary
   cymes, rarely flowers in fascicles (E. javanicus)" (Euonymus,
   Kochummen_1995_2 p. 114) copies nothing on the inflorescence to E. javanicus.
