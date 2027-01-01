@@ -51,8 +51,8 @@ clethra <- taxon(
   C("crowded towards the end of the shoots", k("leaf_arrangement")),
   C(
     "margin serrate with glandular teeth, more rarely entire",
-    k("leaf_margin", "serrate", "toothed_serrate"),
-    k("leaf_margin", "entire", "entire", q = "rarely"),
+    k("leaf_margin", "serrate", "toothed_serrate", q = "usually"),
+    k("leaf_margin", "entire", "entire", q = "more rarely"),
     "leaf | glands | on the margin"
   ),
   C(

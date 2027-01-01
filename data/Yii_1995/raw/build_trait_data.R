@@ -51,7 +51,7 @@ araucariaceae <- taxon(
   C(
     "Monoecious trees or rarely shrubs",
     k("sex_type"),
-    k("plant_growth_form", "trees", "tree"),
+    k("plant_growth_form", "trees", "tree", q = "usually"),
     k("plant_growth_form", "shrubs", "shrub", q = "rarely")
   ),
   exudate("Exudate resinous, colourless or slightly whitish"),
@@ -258,7 +258,7 @@ endertii <- taxon(
   C(
     "base cuneate rounded, apex broadly acute or rarely blunt",
     cuneate_rounded,
-    k("leaf_apex_shape", "acute", "acute"),
+    k("leaf_apex_shape", "acute", "acute", q = "usually"),
     k("leaf_apex_shape", "blunt", "obtuse", q = "rarely")
   ),
   male_cones(
@@ -315,7 +315,11 @@ kinabaluensis <- taxon(
   C(
     "base cuneate rounded, apex slightly acuminate or more or less round and blunt with distinct tips on smaller leaves",
     cuneate_rounded,
-    k("leaf_apex_shape", "acuminate round", "acuminate rounded")
+    k(
+      "leaf_apex_shape",
+      "acuminate round blunt",
+      "acuminate rounded obtuse"
+    )
   ),
   male_cones(
     "Male cones cylindrical, 1.8--3 cm long, 8--10 mm across, nearly sessile or on very short peduncles"

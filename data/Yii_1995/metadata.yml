@@ -417,8 +417,8 @@ substitutions:
     find: 'female cones'
     replace: 'strobilus'
   - trait_name: leaf_apex_shape
-    find: 'acuminate round'
-    replace: 'acuminate rounded'
+    find: 'acuminate round blunt'
+    replace: 'acuminate rounded obtuse'
   - trait_name: leaf_apex_shape
     find: 'blunt'
     replace: 'obtuse'
