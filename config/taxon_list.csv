@@ -1964,8 +1964,9 @@ Heynea,Heynea,genus,accepted,WCVP,,Heynea,Meliaceae,,,,,Heynea Roxb.,2849018,284
 Heynea trijuga,Heynea trijuga,species,accepted,WCVP,,Heynea,Meliaceae,Heynea trijuga,,,,Heynea trijuga Roxb. ex Sims,2849031,2849018,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:578838-1,2849031,accepted
 Hibiscus,Hibiscus,genus,accepted,WCVP,,Hibiscus,Malvaceae,,,,,Hibiscus L.,2849448,2849448,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:328182-2,2849448,accepted
 Hibiscus borneensis,Hibiscus borneensis,species,accepted,WCVP,,Hibiscus,Malvaceae,Hibiscus borneensis,,,,Hibiscus borneensis Airy Shaw,2849608,2849448,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:560026-1,2849608,accepted
-Hibiscus sp. [Hibiscus rosa-sinensis; Perumal_1996_2],Hibiscus sp. [Hibiscus rosa-sinensis; Perumal_1996_2],genus,accepted,WCVP,,Hibiscus,Malvaceae,,,,,,,2849448,WCVP_family_Malvaceae,,2849448,accepted
+Hibiscus macrophyllus,Hibiscus macrophyllus,species,accepted,WCVP,,Hibiscus,Malvaceae,Hibiscus macrophyllus,,,,Hibiscus macrophyllus Roxb. ex Hornem.,2850145,2849448,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:60458301-2,2850145,accepted
 Hibiscus tiliaceus subsp. tiliaceus,Hibiscus tiliaceus subsp. tiliaceus,subspecies,accepted,WCVP,,Hibiscus,Malvaceae,Hibiscus tiliaceus,Hibiscus tiliaceus subsp. tiliaceus,,,Hibiscus tiliaceus subsp. tiliaceus,3265231,2849448,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:67412-3,3265231,accepted
+Hibiscus × rosa-sinensis,Hibiscus × rosa-sinensis,species,accepted,WCVP,,Hibiscus,Malvaceae,Hibiscus × rosa-sinensis,,,,Hibiscus × rosa-sinensis L.,2850448,2849448,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:560756-1,2850448,accepted
 Hodgsonia,Hodgsonia,genus,accepted,WCVP,,Hodgsonia,Cucurbitaceae,,,,,Hodgsonia Hook.f. & Thomson,2852179,2852179,WCVP_family_Cucurbitaceae,urn:lsid:ipni.org:names:13309-1,2852179,accepted
 Hodgsonia macrocarpa,Hodgsonia macrocarpa,species,accepted,WCVP,,Hodgsonia,Cucurbitaceae,Hodgsonia macrocarpa,,,,Hodgsonia macrocarpa (Blume) Cogn.,2852182,2852179,WCVP_family_Cucurbitaceae,urn:lsid:ipni.org:names:292940-1,2852182,accepted
 Holarrhena,Holarrhena,genus,accepted,WCVP,,Holarrhena,Apocynaceae,,,,,Holarrhena R.Br.,99592,99592,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:2371-1,99592,accepted
@@ -3367,6 +3368,7 @@ Pternandra coerulescens,Pternandra coerulescens,species,accepted,WCVP,,Pternandr
 Pterocymbium,Pterocymbium,genus,accepted,WCVP,,Pterocymbium,Malvaceae,,,,,Pterocymbium R.Br.,2552132,2552132,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:924866-1,2552132,accepted
 Pterocymbium tinctorium,Pterocymbium tinctorium,species,accepted,WCVP,,Pterocymbium,Malvaceae,Pterocymbium tinctorium,,,,Pterocymbium tinctorium (Blanco) Merr.,2552047,2552132,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:824714-1,2552047,accepted
 Pterocymbium tubulatum,Pterocymbium tubulatum,species,accepted,WCVP,,Pterocymbium,Malvaceae,Pterocymbium tubulatum,,,,Pterocymbium tubulatum (Mast.) Pierre,2552048,2552132,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:824715-1,2552048,accepted
+Pterophylla,Pterophylla,genus,accepted,WCVP,,Pterophylla,Cunoniaceae,,,,,Pterophylla D.Don,2543668,2543668,WCVP_family_Cunoniaceae,urn:lsid:ipni.org:names:37132-1,2543668,accepted
 Weinmannia aphanoneura,Pterophylla aphanoneura,species,accepted,WCVP,,Pterophylla,Cunoniaceae,Pterophylla aphanoneura,,,,Pterophylla aphanoneura (Airy Shaw) Pillon & H.C.Hopkins,3276073,2543668,WCVP_family_Cunoniaceae,urn:lsid:ipni.org:names:77234594-1,2466600,synonym
 Weinmannia clemensiae,Pterophylla clemensiae,species,accepted,WCVP,,Pterophylla,Cunoniaceae,Pterophylla clemensiae,,,,Pterophylla clemensiae (Steenis) Pillon & H.C.Hopkins,3286223,2543668,WCVP_family_Cunoniaceae,urn:lsid:ipni.org:names:77303399-1,2465883,synonym
 Weinmannia fraxinea,Pterophylla fraxinea,species,accepted,WCVP,,Pterophylla,Cunoniaceae,Pterophylla fraxinea,,,,Pterophylla fraxinea D.Don,2543669,2543668,WCVP_family_Cunoniaceae,urn:lsid:ipni.org:names:792483-1,2465021,synonym
@@ -4175,7 +4177,6 @@ Olea borneensis,Tetrapilus borneensis,species,accepted,WCVP,,Tetrapilus,Oleaceae
 Olea brachiata,Tetrapilus brachiatus,species,accepted,WCVP,,Tetrapilus,Oleaceae,Tetrapilus brachiatus,,,,Tetrapilus brachiatus Lour.,356961,356912,WCVP_family_Oleaceae,urn:lsid:ipni.org:names:611193-1,355134,synonym
 Olea rubrovenia,Tetrapilus rubrovenius,species,accepted,WCVP,,Tetrapilus,Oleaceae,Tetrapilus rubrovenius,,,,Tetrapilus rubrovenius (Elmer) L.A.S.Johnson,356956,356912,WCVP_family_Oleaceae,urn:lsid:ipni.org:names:611204-1,355242,synonym
 Thespesia,Thespesia,genus,accepted,WCVP,,Thespesia,Malvaceae,,,,,Thespesia Sol. ex Corrêa,2515596,2515596,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:332010-2,2515596,accepted
-Hibiscus macrophyllus,Thespesia populnea,species,accepted,WCVP,,Thespesia,Malvaceae,Thespesia populnea,,,,Thespesia populnea (L.) Sol. ex Corrêa,2515863,2515596,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:564713-1,2850146,illegitimate
 Thespesia populnea,Thespesia populnea,species,accepted,WCVP,,Thespesia,Malvaceae,Thespesia populnea,,,,Thespesia populnea (L.) Sol. ex Corrêa,2515863,2515596,WCVP_family_Malvaceae,urn:lsid:ipni.org:names:564713-1,2515863,accepted
 Thevetia,Thevetia,genus,accepted,WCVP,,Thevetia,Apocynaceae,,,,,Thevetia L.,203877,203877,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:332011-2,203877,accepted
 Thottea,Thottea,genus,accepted,WCVP,,Thottea,Aristolochiaceae,,,,,Thottea Rottb.,2438197,2438197,WCVP_family_Aristolochiaceae,urn:lsid:ipni.org:names:3169-1,2438197,accepted
@@ -4204,7 +4205,6 @@ Tithonia diversifolia,Tithonia diversifolia,species,accepted,WCVP,,Tithonia,Aste
 Toona,Toona,genus,accepted,WCVP,,Toona,Meliaceae,,,,,Toona M.Roem.,2515121,2515121,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:26849-1,2515121,accepted
 Toona ciliata,Toona ciliata,species,accepted,WCVP,,Toona,Meliaceae,Toona ciliata,,,,Toona ciliata M.Roem.,2515118,2515121,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:579299-1,2515118,accepted
 Toona sureni,Toona sureni,species,accepted,WCVP,,Toona,Meliaceae,Toona sureni,,,,Toona sureni (Blume) Merr.,2515095,2515121,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:579316-1,2515095,accepted
-Argusia,Tournefortia,genus,accepted,WCVP,,Tournefortia,Boraginaceae,,,,,Tournefortia L.,2437454,2437454,WCVP_family_Boraginaceae,urn:lsid:ipni.org:names:329801-2,2650616,synonym
 Rhus borneensis,Toxicodendron borneense,species,accepted,WCVP,,Toxicodendron,Anacardiaceae,Toxicodendron borneense,,,,Toxicodendron borneense (Stapf) Gillis,2435068,2435072,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:71672-1,2422909,synonym
 Rhus nodosa,Toxicodendron nodosum,species,accepted,WCVP,,Toxicodendron,Anacardiaceae,Toxicodendron nodosum,,,,Toxicodendron nodosum (Blume) Kuntze,2435048,2435072,WCVP_family_Anacardiaceae,urn:lsid:ipni.org:names:71753-1,2421033,synonym
 Trachelospermum,Trachelospermum,genus,accepted,WCVP,,Trachelospermum,Apocynaceae,,,,,Trachelospermum Lem.,207072,207072,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:2604-1,207072,accepted
@@ -4392,7 +4392,6 @@ Walsura pachycaulon,Walsura pachycaulon,species,accepted,WCVP,,Walsura,Meliaceae
 Walsura grandifolia,Walsura pinnata,species,accepted,WCVP,,Walsura,Meliaceae,Walsura pinnata,,,,Walsura pinnata Hassk.,2450804,2450763,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:579940-1,2450740,synonym
 Walsura pinnata,Walsura pinnata,species,accepted,WCVP,,Walsura,Meliaceae,Walsura pinnata,,,,Walsura pinnata Hassk.,2450804,2450763,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:579940-1,2450804,accepted
 Walsura sarawakensis,Walsura sarawakensis,species,accepted,WCVP,,Walsura,Meliaceae,Walsura sarawakensis,,,,Walsura sarawakensis T.Clark,2450800,2450763,WCVP_family_Meliaceae,urn:lsid:ipni.org:names:977521-1,2450800,accepted
-Weinmannia,Weinmannia,genus,accepted,WCVP,,Weinmannia,Cunoniaceae,,,,,Weinmannia L.,2464806,2464806,WCVP_family_Cunoniaceae,urn:lsid:ipni.org:names:328438-2,2464806,accepted
 Whiteodendron,Whiteodendron,genus,accepted,WCVP,,Whiteodendron,Myrtaceae,,,,,Whiteodendron Steenis,214658,214658,WCVP_family_Myrtaceae,urn:lsid:ipni.org:names:27793-1,214658,accepted
 Whiteodendron moultonianum,Whiteodendron moultonianum,species,accepted,WCVP,,Whiteodendron,Myrtaceae,Whiteodendron moultonianum,,,,Whiteodendron moultonianum (W.W.Sm.) Steenis,214659,214658,WCVP_family_Myrtaceae,urn:lsid:ipni.org:names:602721-1,214659,accepted
 Wikstroemia,Wikstroemia,genus,accepted,WCVP,,Wikstroemia,Thymelaeaceae,,,,,Wikstroemia Endl.,2465334,2465334,WCVP_family_Thymelaeaceae,urn:lsid:ipni.org:names:332063-2,2465334,accepted
