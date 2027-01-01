@@ -1,0 +1,721 @@
+source:
+  dataset:
+    key: Wong_1995_4
+    bibtype: InBook
+    year: 1995
+    author: K. M. Wong
+    title: Goodeniaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 213--218
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1014
+  source:
+  - key: Lesko_1969
+    bibtype: Article
+    year: 1969
+    author: G. L. Lesko and R. B. Walker
+    title: Effect of Sea Water on Seed Germination in Two Pacific Atoll Beach Species
+    journal: Ecology
+    volume: 50
+    pages: 730--734
+    doi: 10.2307/1936271
+contributors:
+  data_collectors:
+    - last_name: Wong
+      given_name: K. M.
+      ORCID: .na
+      affiliation: Forest Research Centre, Sabah Forestry Department, Sandakan, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Goodeniaceae
+    of Sabah and Sarawak, represented by Scaevola (5 species), as part of the
+    Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and the Ecology
+    paragraph of Scaevola sericea. The electronic version is retyped text (no
+    scan). The pages with species descriptions (214 and 216 to 218; PDF pages
+    8 and 10 to 12) were compared with page renders: every range and
+    measurement agrees with the text layer and no dash is missing, so there is
+    no raw/source_fixes.csv. The renders come from the same electronic file,
+    so a slip made when the 1995 print was retyped would not show. A script
+    checked that every clause is a verbatim part of the text layer and that no
+    word of a description is left out. The key was not used. Each value keeps
+    the clause it came from (trait_value_raw), the source term (trait_value)
+    and the page. Several values are listed in text order, and alternatives
+    qualified by a commonness word (extreme values in brackets only) are
+    recorded on separate rows. A measured range is recorded as minimum and
+    maximum values, a single or "c." value as a mean and "to X" as a maximum.
+    Categorical values stated singly and without qualification in the family
+    or genus description are applied to member species whose own descriptions
+    are silent, when every member that describes the trait agrees
+    (trait_scoring_method = inferred_from_family / inferred_from_genus). The
+    climbing habit of the family and genus ('scrambling-climbing plants') and
+    the ovary position of the genus ('inferior or semi-inferior') are not
+    applied to the species, which are all shrubs or small trees.
+  original_file:
+    Goodeniaceae.pdf (K. M. Wong 1995, Tree Flora of Sabah and Sarawak vol. 1,
+    pp. 213--218; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method (from
+    rank_scored_from) and source_id. Taxon names are as printed. Family and
+    genus descriptions are kept as family- and genus-rank records as well as
+    copied to member species. Species values have population region Sabah and
+    Sarawak; family, genus and copied values have none. Every clause with no
+    trait in config/traits.yml stays in raw/trait_data.csv as an unmapped
+    record (summary in raw/unmapped_terms.csv): the hair tufts in the leaf
+    axils, lateral veins, bracts, the calyx cup, the indusium (the cup around
+    the stigma), the number of times an inflorescence branches, and the
+    Distribution, Ecology, Uses and Taxonomy paragraphs
+    (raw/section_text.csv). The text layer prints the range dash as a minus
+    sign; raw/ uses the en dash. The specimens cited as types and the figure
+    specimen are listed in raw/Wong_1995_4_vouchers.csv. The source of the
+    germination sentence is kept as source_id Lesko_1969.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word with a level is scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface as stated.
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Adapted to dispersal by sea currents' (S. sericea, p. 218) scored as
+      hydrochory.
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Dispersal by sea currents' (S. sericea, p. 218) scored as
+      water_currents.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Anther length.
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Direction in which the anthers open, as stated.
+  - var_in: flower_corolla_lobe_length
+    unit_in: unit
+    trait_name: flower_corolla_lobe_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the free lobes of the corolla (entity_measured = corolla
+      lobe).
+  - var_in: flower_dichogamy
+    unit_in: .na
+    trait_name: flower_dichogamy
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers protandrous, family description.
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stamens free, family description.
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Placentation as stated.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary inferior or semi-inferior (half_inferior), genus description.
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      'Ovules 1 per ovary cell', genus description.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of sepals, petals or flower parts ('5-merous').
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Corolla members fused, scored as connate.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the calyx lobes (entity_measured = calyx lobe); the three
+      kinds of lobe of S. verticillata are on separate rows. 'Less than 1 mm'
+      is a maximum of 1 mm.
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number from the ovary cells (question 1).
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Style length.
+  - var_in: flower_tube_length
+    unit_in: unit
+    trait_name: flower_tube_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the fused part of the corolla (entity_measured = corolla
+      tube).
+  - var_in: flowering_time
+    unit_in: .na
+    trait_name: flowering_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Flowers and fruits all year round' (S. sericea, p. 218), scored as
+      flowering in every month.
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Colour of the ripe fruit.
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruits 'fleshy', S. sericea.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; first dimension of 'L x W' read as length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; every term is scored; subglobose scored as
+      globoid.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Slightly ridged' and 'ribbed' scored as ribbed.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Capsular scored as capsule, drupaceous as drupe.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter.
+  - var_in: fruiting_time
+    unit_in: .na
+    trait_name: fruiting_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Flowers and fruits all year round' (S. sericea, p. 218), scored as
+      fruiting in every month.
+  - var_in: germination_cues
+    unit_in: .na
+    trait_name: germination_cues
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Will germinate only with fresh water as after being washed ashore on a
+      rainy day' (S. sericea, p. 218, citing Lesko and Walker 1969), scored as
+      rain (question 3).
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Inflorescence length.
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Peduncle length.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type as stated.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf apex shape as stated.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement along the twig as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple, as stated.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; succulent scored as fleshy.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the lamina; hairs stated only for the lower side have
+      entity_measured = lower surface. The tufts of hairs in the leaf axils
+      and hairs on the stalk are not leaf hairs.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) length; first dimension of 'L x W' read as length.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin as stated; every term is scored; subentire scored as entire.
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Margin 'recurved strongly' scored as revolute, S. verticillata.
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf stalks 'nil or very short' scored as absent and present, S.
+      sericea.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves opposite or whorled, as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf shape; every term of a compound shape is scored, in text order.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Stipules none', family description.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Leaf (lamina) width.
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pedicel length.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: plant_climbing_mechanism
+    unit_in: .na
+    trait_name: plant_climbing_mechanism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Scrambling-climbing plants', family and genus descriptions only.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated; treelet scored as tree, 'scrambling-climbing plants' as
+      climber.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of seeds in a fruit; '1--many' gives the minimum only.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+substitutions:
+  - trait_name: bark_colour
+    find: 'grey greenish'
+    replace: 'grey green'
+  - trait_name: bark_colour
+    find: 'yellowish green grey'
+    replace: 'yellow green grey'
+  - trait_name: dispersal_syndrome
+    find: 'dispersal by sea currents'
+    replace: 'hydrochory'
+  - trait_name: dispersers
+    find: 'sea currents'
+    replace: 'water_currents'
+  - trait_name: flower_ovary_position
+    find: 'inferior semi-inferior'
+    replace: 'inferior half_inferior'
+  - trait_name: flower_petal_fusion
+    find: 'fused'
+    replace: 'connate'
+  - trait_name: fruit_shape
+    find: 'obovoid subglobose'
+    replace: 'obovoid globoid'
+  - trait_name: fruit_surface_texture
+    find: 'ridged'
+    replace: 'ribbed'
+  - trait_name: fruit_type
+    find: 'capsular drupaceous'
+    replace: 'capsule drupe'
+  - trait_name: fruit_type
+    find: 'drupaceous'
+    replace: 'drupe'
+  - trait_name: germination_cues
+    find: 'fresh water as on a rainy day'
+    replace: 'rain'
+  - trait_name: inflorescence_type
+    find: 'cymose'
+    replace: 'cyme'
+  - trait_name: leaf_constitution
+    find: 'succulent coriaceous'
+    replace: 'fleshy coriaceous'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'glabrous hairy tomentose'
+    replace: 'glabrous hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'scattered_hairs short-hairy velvety'
+    replace: 'hairy'
+  - trait_name: leaf_hairs_adult_leaves
+    find: 'tomentose'
+    replace: 'hairy'
+  - trait_name: leaf_margin
+    find: 'crenate'
+    replace: 'toothed_crenate'
+  - trait_name: leaf_margin
+    find: 'crenate dentate'
+    replace: 'toothed_crenate toothed_dentate'
+  - trait_name: leaf_margin
+    find: 'crenate subentire'
+    replace: 'toothed_crenate entire'
+  - trait_name: leaf_margin
+    find: 'entire crenate dentate'
+    replace: 'entire toothed_crenate toothed_dentate'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_petiole_presence
+    find: 'nil very_short'
+    replace: 'petiole_absent petiole_present'
+  - trait_name: leaf_phyllotaxis
+    find: 'in_whorls'
+    replace: 'whorled'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules_none'
+    replace: 'stipule_absent'
+  - trait_name: plant_growth_form
+    find: 'shrub treelet'
+    replace: 'shrub tree'
+  - trait_name: plant_growth_form
+    find: 'shrubs trees climbing_plants'
+    replace: 'shrub tree climber'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs herbs climbing_plants'
+    replace: 'tree shrub herb climber'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: the ovary is "2-celled or imperfectly 1-celled" in the
+    family (p. 213) and "1--2-celled" in Scaevola (p. 214). Each cell is
+    counted as one carpel (flower_structural_carpels_count: 2 in the family, 1
+    to 2 in the genus; not copied to the species). The ovary of this family is
+    made of 2 carpels, so the minimum of 1 is probably too low. Keep it, or
+    use 2?
+  question2: |
+    For botanists: the calyx lobes of Scaevola sericea are "2--3 mm,
+    elongating to 5--7 mm long" (p. 217). Only 2--3 mm is scored
+    (flower_sepal_length); 5--7 mm is read as the length in fruit and is not
+    scored. Agree?
+  question3: |
+    Seeds of Scaevola sericea "will germinate only with fresh water as after
+    being washed ashore on a rainy day" (p. 218, citing Lesko and Walker
+    1969). This is scored as germination_cues = rain. The cue may be fresh
+    water after salt water, which has no level. Keep rain?

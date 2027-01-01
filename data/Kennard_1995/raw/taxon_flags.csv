@@ -1,0 +1,8 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Capparaceae,family,accepted,24,
+Crateva,genus,accepted,25,
+Crateva magna,species,accepted,58,
+Crateva religiosa,species,accepted,56,
+Cleome,genus,key annotation,1,"Annotated only in the key to genera (p. 102), no detailed treatment; only the habit is scored, at genus rank."
+Capparis,genus,key annotation,2,"Annotated only in the key to genera (p. 102), no detailed treatment; only the habit is scored, at genus rank."
+Stixis,genus,key annotation,1,"Annotated only in the key to genera (p. 102), no detailed treatment; only the habit is scored, at genus rank."

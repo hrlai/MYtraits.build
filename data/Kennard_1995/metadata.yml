@@ -1,0 +1,741 @@
+source:
+  dataset:
+    key: Kennard_1995
+    bibtype: InBook
+    year: 1995
+    author: D. Kennard
+    title: Capparaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 101--106
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1007
+contributors:
+  data_collectors:
+    - last_name: Kennard
+      given_name: Deborah
+      ORCID: .na
+      affiliation: Department of Botany, University of Florida, U.S.A.
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Capparaceae of
+    Sabah and Sarawak, represented by Crateva (2 species), as part of the Tree
+    Flora of Sabah and Sarawak. Cleome, Capparis and Stixis are only annotated
+    in the key to genera.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the
+    text layer of the 2007 electronic version of the treatment, clause by
+    clause, from the family, genus and species descriptions and sentences on
+    dispersal in the family and genus Ecology paragraphs. The electronic
+    version is retyped text (no scan). The pages with species descriptions
+    (103 and 104; PDF pages 9 and 10) were compared with page renders: every
+    range and measurement agrees with the text layer and no dash is missing,
+    so there is no raw/source_fixes.csv. The renders come from the same
+    electronic file, so a slip made when the 1995 print was retyped would not
+    show. A script checked that every clause is a verbatim part of the text
+    layer and that no word of a description is left out. Keys were not used,
+    except the annotations of Cleome, Capparis and Stixis in the key to genera
+    (p. 102), which give their habit. Each value keeps the clause it came from
+    (trait_value_raw), the source term (trait_value) and the page. Several
+    values are listed in text order, and alternatives qualified by a
+    commonness word (mostly, usually, often, sometimes, rarely) are recorded
+    on separate rows. A measured range is recorded as minimum and maximum
+    values, a single or "c." value as a mean and "to X" as a maximum.
+    Categorical values stated singly and without qualification in the family
+    or genus description are applied to member species whose own descriptions
+    are silent, when every member that describes the trait agrees
+    (trait_scoring_method = inferred_from_family / inferred_from_genus). Water
+    dispersal, stated for the fruits of the whole genus Crateva, is applied to
+    both species the same way; the dispersal agents of the family (birds,
+    bats, ants) name no species and are not.
+  original_file:
+    Capparaceae.pdf (Deborah Kennard 1995, Tree Flora of Sabah and Sarawak
+    vol. 1, pp. 101--106; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method (from
+    rank_scored_from) and source_id. Taxon names are as printed. Family and
+    genus descriptions are kept as family- and genus-rank records as well as
+    copied to member species. Species values have population region Sabah and
+    Sarawak; family, genus and copied values have none. Every clause with no
+    trait in config/traits.yml stays in raw/trait_data.csv as an unmapped
+    record (summary in raw/unmapped_terms.csv): the gynophore, lateral veins,
+    leaflet stalks, the horseshoe- or heart-shaped seeds, the colour of the
+    filaments, and the Distribution, Ecology, Uses and Taxonomy paragraphs
+    (raw/section_text.csv). 'Suggesting pollination by butterflies and moths'
+    (p. 101) and 'possibly also by fish' (p. 103) are hedged and not scored;
+    'flowering and fruiting irregular' (pp. 104 and 106) names no months and
+    does not say whether it is irregular between or within years. The two
+    types printed are listed in raw/Kennard_1995_vouchers.csv; the figure (p.
+    105) names no specimen.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word with a level is scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark smooth, genus description.
+  - var_in: dispersal_syndrome
+    unit_in: .na
+    trait_name: dispersal_syndrome
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Fruits are dispersed by water' (Crateva, p. 103) scored as hydrochory
+      and copied to the species.
+  - var_in: dispersal_unit
+    unit_in: .na
+    trait_name: dispersal_unit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Fruits are dispersed by water' (Crateva, p. 103).
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Water (Crateva, p. 103), copied to the species; birds, bats and ants
+      'cited as dispersal agents' (p. 101) at family rank only.
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Anther attachment as stated.
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour, genus description ('first white then cream-coloured').
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal colour, genus description ('first white then cream-coloured').
+  - var_in: flower_diameter
+    unit_in: unit
+    trait_name: flower_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Flower diameter ('across').
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of stamens; 'to many' gives the minimum only.
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Filaments free, or connate with the gynophore (the stalk of the ovary),
+      which is scored as adnate (fused to another organ).
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Filament length.
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Ovary position as stated.
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of sepals, petals or flower parts ('5-merous').
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers 'regular' scored as actinomorphic_general.
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petals often free, two of them sometimes joined at the base (connate),
+      family description.
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal length without the stalk of 5--12 mm (entity_measured = petal
+      blade), C. magna. The petal sizes of C. religiosa are not scored
+      (question 3).
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Petal shape as stated; every term is scored.
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petal width (entity_measured = petal blade), C. magna.
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sepals free, family description.
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Sepal length; first dimension of 'L x W' read as length.
+  - var_in: flower_sepal_width
+    unit_in: unit
+    trait_name: flower_sepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Sepal width.
+  - var_in: flower_stamen_length
+    unit_in: unit
+    trait_name: flower_stamen_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Stamen length; 'to 11 cm' (C. religiosa) is above the allowed range and
+      is excluded at the build (question 4).
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Carpel number from the ovary locules, family description (question 1).
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Flowers bisexual or unisexual as stated.
+  - var_in: flowers_per_inflorescence
+    unit_in: unit
+    trait_name: flowers_per_inflorescence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Number of flowers in an inflorescence; 'few to 25' gives the maximum
+      only.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit length; first dimension of 'L x W' read as length.
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit shape as stated; every term is scored; round, subglobose and
+      globose scored as globoid.
+  - var_in: fruit_surface_texture
+    unit_in: .na
+    trait_name: fruit_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Papillate skin scored as bumpy.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Fruit type as stated, family and genus descriptions.
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Fruit width or diameter.
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Inflorescence position and type as stated; 'individual flowers axillary'
+      scored as solitary axillary; 'corymbiform' racemes scored as racemes
+      only.
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Apex shape of the leaflets (entity_measured = leaflet).
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement along the twig as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves described by their leaflets scored as compound; simple or
+      trifoliolate in the family.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Texture of the leaflets (entity_measured = leaflet); herbaceous has no
+      level.
+  - var_in: leaf_lamina_division
+    unit_in: .na
+    trait_name: leaf_lamina_division
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Trifoliolate or palmately lobed as stated, family and genus
+      descriptions.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of a leaflet (entity_measured = leaflet, or lateral leaflets in
+      C. magna); first dimension of 'L x W' read as length.
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple and entire (unlobed) or 'deeply 5--7-lobed', family
+      description.
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves 'petioled' (family). 'Sessile to shortly stalked' (Crateva) is
+      not scored (question 2).
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement at the node as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the leaflets (entity_measured = leaflet), as stated.
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Stipules 'small, not persistent' scored as present, genus description.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width of a leaflet (entity_measured = leaflet, or lateral leaflets in C.
+      magna).
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Pedicel length.
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole (leaf stalk) length.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated; for Cleome, Capparis and Stixis from their annotations
+      in the key to genera (p. 102).
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: seed_colour
+    unit_in: .na
+    trait_name: seed_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Dark-brown scored as red_brown.
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length; first dimension of 'L x W' read as length.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Kidney-shaped scored as reniform, family description; horseshoe-shaped
+      and heart-shaped (Crateva) have no level.
+  - var_in: seed_surface_reflectivity
+    unit_in: .na
+    trait_name: seed_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seeds 'dull', C. magna.
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed width, or diameter ('across') in C. magna.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter printed after the height; 'to' is read as applying to
+      both. Height of measurement not stated.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the twigs (entity_measured = twigs) as stated.
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Cross-section of the twigs (entity_measured = twigs); round scored as
+      terete.
+substitutions:
+  - trait_name: dispersal_syndrome
+    find: 'dispersed by water'
+    replace: 'hydrochory'
+  - trait_name: dispersal_unit
+    find: 'fruits'
+    replace: 'fruit'
+  - trait_name: flower_colour
+    find: 'white cream'
+    replace: 'white_cream'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'connate_with_the_gynophore'
+    replace: 'adnate'
+  - trait_name: flower_filament_fusion_categorical
+    find: 'free connate_with_the_gynophore'
+    replace: 'free adnate'
+  - trait_name: flower_perianth_symmetry
+    find: 'regular'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_petal_fusion
+    find: 'joined'
+    replace: 'connate'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'round oblong'
+    replace: 'globoid oblong'
+  - trait_name: fruit_shape
+    find: 'subglobose ovoid'
+    replace: 'globoid ovoid'
+  - trait_name: fruit_surface_texture
+    find: 'papillate'
+    replace: 'bumpy'
+  - trait_name: fruit_type
+    find: 'berries'
+    replace: 'berry'
+  - trait_name: inflorescence_type
+    find: 'individual_flowers axillary'
+    replace: 'solitary axillary'
+  - trait_name: inflorescence_type
+    find: 'racemose paniculate terminal'
+    replace: 'raceme panicle terminal'
+  - trait_name: leaf_compoundness
+    find: 'leaflets'
+    replace: 'compound'
+  - trait_name: leaf_compoundness
+    find: 'simple foliolate'
+    replace: 'simple compound'
+  - trait_name: leaf_lamina_division
+    find: 'palmately_lobed trifoliolate'
+    replace: 'palmately_lobed trifoliate'
+  - trait_name: leaf_lamina_division
+    find: 'trifoliolate'
+    replace: 'trifoliate'
+  - trait_name: leaf_lobation
+    find: 'entire deeply_lobed'
+    replace: 'unlobed lobed_deep'
+  - trait_name: leaf_petiole_presence
+    find: 'petioled'
+    replace: 'petiole_present'
+  - trait_name: leaf_stipule_presence
+    find: 'stipules'
+    replace: 'stipule_present'
+  - trait_name: plant_growth_form
+    find: 'herbs'
+    replace: 'herb'
+  - trait_name: plant_growth_form
+    find: 'shrubs woody_climbers'
+    replace: 'shrub climber_woody'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs woody_climbers herbs'
+    replace: 'tree shrub climber_woody herb'
+  - trait_name: plant_growth_form
+    find: 'woody_climbers'
+    replace: 'climber_woody'
+  - trait_name: seed_colour
+    find: 'dark-brown'
+    replace: 'red_brown'
+  - trait_name: seed_shape
+    find: 'kidney-shaped'
+    replace: 'reniform'
+  - trait_name: stem_shape
+    find: 'round'
+    replace: 'terete'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: the ovary of the family is "1--6-loculed" (p. 101). Each
+    locule is counted as one carpel (flower_structural_carpels_count, 1 to 6,
+    family record only). A 1-loculed ovary of this family has 2 or more
+    carpels, so the minimum of 1 is probably too low. Keep the values, or drop
+    them?
+  question2: |
+    For botanists: leaves of Crateva are "sessile to shortly stalked" (p.
+    103), but both species have a petiole of 3--11 cm (C. magna) or (3--)6--10
+    cm (C. religiosa). The genus sentence is not scored; it may describe the
+    leaflets. Agree?
+  question3: |
+    For botanists: the petals of Crateva religiosa are "upper pair 2--3 x 1--2
+    mm, lower pair smaller, 5--20 mm stalked" (p. 104). Petals shorter than
+    their stalks, in flowers up to 5 cm across, suggest that 2--3 x 1--2 cm
+    was meant. The sizes are not scored. Should they be scored as cm?
+  question4: |
+    Stamens of Crateva religiosa are "to 11 cm long" (p. 104).
+    flower_stamen_length stops at 100 mm in config/traits.yml, so this one
+    value (110 mm) is excluded at the build. It fits the long stamens of the
+    genus (filaments 5--7 cm, p. 103). Ask AusTraits for a wider range (1
+    row)?

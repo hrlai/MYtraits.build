@@ -189,6 +189,10 @@ Kaye_2013_config <- dataset_configure("data/Kaye_2013/metadata.yml", definitions
 Kaye_2013_raw <- dataset_process("data/Kaye_2013/data.csv", Kaye_2013_config, schema, resource_metadata, unit_conversions)
 Kaye_2013 <- dataset_update_taxonomy(Kaye_2013_raw, taxon_list)
 
+Kennard_1995_config <- dataset_configure("data/Kennard_1995/metadata.yml", definitions)
+Kennard_1995_raw <- dataset_process("data/Kennard_1995/data.csv", Kennard_1995_config, schema, resource_metadata, unit_conversions)
+Kennard_1995 <- dataset_update_taxonomy(Kennard_1995_raw, taxon_list)
+
 Kiew_1995_config <- dataset_configure("data/Kiew_1995/metadata.yml", definitions)
 Kiew_1995_raw <- dataset_process("data/Kiew_1995/data.csv", Kiew_1995_config, schema, resource_metadata, unit_conversions)
 Kiew_1995 <- dataset_update_taxonomy(Kiew_1995_raw, taxon_list)
@@ -345,6 +349,10 @@ Sterck_2001_config <- dataset_configure("data/Sterck_2001/metadata.yml", definit
 Sterck_2001_raw <- dataset_process("data/Sterck_2001/data.csv", Sterck_2001_config, schema, resource_metadata, unit_conversions)
 Sterck_2001 <- dataset_update_taxonomy(Sterck_2001_raw, taxon_list)
 
+Sugau_1995_config <- dataset_configure("data/Sugau_1995/metadata.yml", definitions)
+Sugau_1995_raw <- dataset_process("data/Sugau_1995/data.csv", Sugau_1995_config, schema, resource_metadata, unit_conversions)
+Sugau_1995 <- dataset_update_taxonomy(Sugau_1995_raw, taxon_list)
+
 SyahidaEmiza_2013_config <- dataset_configure("data/SyahidaEmiza_2013/metadata.yml", definitions)
 SyahidaEmiza_2013_raw <- dataset_process("data/SyahidaEmiza_2013/data.csv", SyahidaEmiza_2013_config, schema, resource_metadata, unit_conversions)
 SyahidaEmiza_2013 <- dataset_update_taxonomy(SyahidaEmiza_2013_raw, taxon_list)
@@ -389,6 +397,10 @@ Wong_1995_3_config <- dataset_configure("data/Wong_1995_3/metadata.yml", definit
 Wong_1995_3_raw <- dataset_process("data/Wong_1995_3/data.csv", Wong_1995_3_config, schema, resource_metadata, unit_conversions)
 Wong_1995_3 <- dataset_update_taxonomy(Wong_1995_3_raw, taxon_list)
 
+Wong_1995_4_config <- dataset_configure("data/Wong_1995_4/metadata.yml", definitions)
+Wong_1995_4_raw <- dataset_process("data/Wong_1995_4/data.csv", Wong_1995_4_config, schema, resource_metadata, unit_conversions)
+Wong_1995_4 <- dataset_update_taxonomy(Wong_1995_4_raw, taxon_list)
+
 Wong_1996_config <- dataset_configure("data/Wong_1996/metadata.yml", definitions)
 Wong_1996_raw <- dataset_process("data/Wong_1996/data.csv", Wong_1996_config, schema, resource_metadata, unit_conversions)
 Wong_1996 <- dataset_update_taxonomy(Wong_1996_raw, taxon_list)
@@ -420,6 +432,10 @@ Yii_1995 <- dataset_update_taxonomy(Yii_1995_raw, taxon_list)
 Yii_1995_2_config <- dataset_configure("data/Yii_1995_2/metadata.yml", definitions)
 Yii_1995_2_raw <- dataset_process("data/Yii_1995_2/data.csv", Yii_1995_2_config, schema, resource_metadata, unit_conversions)
 Yii_1995_2 <- dataset_update_taxonomy(Yii_1995_2_raw, taxon_list)
+
+Yii_1995_3_config <- dataset_configure("data/Yii_1995_3/metadata.yml", definitions)
+Yii_1995_3_raw <- dataset_process("data/Yii_1995_3/data.csv", Yii_1995_3_config, schema, resource_metadata, unit_conversions)
+Yii_1995_3 <- dataset_update_taxonomy(Yii_1995_3_raw, taxon_list)
 
 Yii_1996_config <- dataset_configure("data/Yii_1996/metadata.yml", definitions)
 Yii_1996_raw <- dataset_process("data/Yii_1996/data.csv", Yii_1996_config, schema, resource_metadata, unit_conversions)
@@ -471,6 +487,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Jones_1995,
   Jutta_2012,
   Kaye_2013,
+  Kennard_1995,
   Kiew_1995,
   Kiew_2002,
   Kiew_2010,
@@ -510,6 +527,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Soepadmo_2000,
   Staples_2015,
   Sterck_2001,
+  Sugau_1995,
   SyahidaEmiza_2013,
   SyahidaEmiza_2013_2,
   Tawan_2004,
@@ -521,6 +539,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Wong_1995,
   Wong_1995_2,
   Wong_1995_3,
+  Wong_1995_4,
   Wong_1996,
   Wong_2010,
   Wright_2024,
@@ -529,6 +548,7 @@ MYtraits_raw <- traits.use::bind_databases(
   Yao_2015,
   Yii_1995,
   Yii_1995_2,
+  Yii_1995_3,
   Yii_1996,
   NULL)
 

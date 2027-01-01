@@ -1,0 +1,18 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Scaevola chanii,holotype,SAN,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,isotype,K,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,isotype,KEP,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,isotype,L,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,isotype,SAR,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,isotype,SNP,,"Chan, Jamal & Wong",WKM 2360,,"Mt. Kinabalu, summit trail, 2900 m alt.",Sabah,Malaysia,"Type, p.214",
+Scaevola chanii,figure specimen,,,"Chan, Jamal & Wong",WKM 2360,,,,,"Figure caption, p.215",Drawn in Fig. 1
+Scaevola micrantha,type,W,,Haenke,124,,Philippines,,Philippines,"Type, p.216",No status word printed
+Scaevola muluensis,holotype,SAN,,Argent & Jermy,1011,,"4th Division, Gunong Api",Sarawak,Malaysia,"Type, p.217",
+Scaevola muluensis,isotype,E,,Argent & Jermy,1011,,"4th Division, Gunong Api",Sarawak,Malaysia,"Type, p.217",
+Scaevola muluensis,isotype,L,,Argent & Jermy,1011,,"4th Division, Gunong Api",Sarawak,Malaysia,"Type, p.217",
+Scaevola muluensis,isotype,SAR,,Argent & Jermy,1011,,"4th Division, Gunong Api",Sarawak,Malaysia,"Type, p.217",
+Scaevola sericea,type,C,,G. Forster,s.n.,,"Pacific, Niue Is.",,,"Type, p.217",No status word printed
+Scaevola verticillata,holotype,L,,Meijer,SAN 22818,,"Ranau, Mt. Tambuyokon",Sabah,Malaysia,"Type, p.218",
+Scaevola verticillata,isotype,K,,Meijer,SAN 22818,,"Ranau, Mt. Tambuyokon",Sabah,Malaysia,"Type, p.218",
+Scaevola verticillata,isotype,SAN,,Meijer,SAN 22818,,"Ranau, Mt. Tambuyokon",Sabah,Malaysia,"Type, p.218",
+Scaevola verticillata,isotype,SAR,,Meijer,SAN 22818,,"Ranau, Mt. Tambuyokon",Sabah,Malaysia,"Type, p.218",
