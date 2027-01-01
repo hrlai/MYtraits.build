@@ -75,18 +75,19 @@ dataset:
     which carries the description, so there are no species-rank records for
     them. The genus Alangium is placed in Alangiaceae in the Tree Flora of
     Sabah and Sarawak (Berhaman_1995_2); the family is kept as printed in each
-    source. Values that the text gives for other regions ("elsewhere",
-    "in Borneo", "not in Malesia") are not scored. Species values have
-    population region Peninsular Malaysia; family, genus and copied values
-    have none. Every clause with no trait in config/traits.yml stays in
-    raw/trait_data.csv as an unmapped record (summary in
-    raw/unmapped_terms.csv): lateral vein number and venation, twig colour and
-    diameter, size of the corolla in bud, length of ovary with calyx, calyx
-    limb, stigma shape, hairs of the inflorescence, petals, filaments and
-    style, dried leaf colour, fruits per infructescence, and the
-    Distribution, Ecology, Uses, Notes, Taxonomy, Conservation status and
-    Vernacular name paragraphs (raw/section_text.csv). Type, cited and figure
-    specimens are listed in raw/DeWilde_2021_vouchers.csv.
+    source. Values that the text gives for other regions ("elsewhere", "in
+    Borneo") are scored with no region and a note (A. pallens height, A.
+    rotundifolium calyx lobes). Species values have population region
+    Peninsular Malaysia; family, genus and copied values have none. Every
+    clause with no trait in config/traits.yml stays in raw/trait_data.csv as
+    an unmapped record (summary in raw/unmapped_terms.csv): lateral vein
+    number and venation, twig colour and diameter, size of the corolla in
+    bud, length of ovary with calyx, calyx limb, stigma shape, hairs of the
+    inflorescence, petals, filaments and style, dried leaf colour, fruits
+    per infructescence, and the Distribution, Ecology, Uses, Notes,
+    Taxonomy, Conservation status and Vernacular name paragraphs
+    (raw/section_text.csv). Type, cited and figure specimens are listed in
+    raw/DeWilde_2021_vouchers.csv.
 identifiers: .na
 locations: .na
 contexts:

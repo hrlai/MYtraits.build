@@ -85,20 +85,20 @@ dataset:
     as copied to member species. Species description and species Ecology
     values have population region Peninsular Malaysia; the Nymphaea genus
     flowering statement has Malaysia; statements cited from Williamson &
-    Schneider (1994) and family and genus values have none. Statements
-    explicitly from outside the flora region (Thailand, Borneo, Sumatra,
-    Sri Lanka, "elsewhere") and from cultivation in aquaria are kept as
-    unmapped records only. Leaf surface colour, reflectivity and hairs are
-    recorded per surface in entity_measured (upper surface, lower surface).
-    Every clause with no trait in config/traits.yml stays in
-    raw/trait_data.csv as an unmapped record (summary in
-    raw/unmapped_terms.csv): leaf position in the water (floating,
-    submerged, emergent), pedicel length, sepal number, width and colour,
-    petal and corolla-lobe number, corolla length, staminodes, vein number
-    and relief, basal lobes and sinus, petiole hairs and colour, rhizome
-    size, fruit shape, seed number, anthesis time, water depth, habitat,
-    distribution, conservation status, uses and taxonomy. No source repairs
-    were needed. Type and figure specimens are in
+    Schneider (1994) and family and genus values have none. The flower
+    colour of N. nouchali elsewhere is scored with no region and a note.
+    Other statements from outside the flora region (Thailand, Borneo,
+    Sumatra, Sri Lanka) and from cultivation in aquaria are kept as unmapped
+    records only. Leaf surface colour, reflectivity and hairs are recorded
+    per surface in entity_measured (upper surface, lower surface). Every
+    clause with no trait in config/traits.yml stays in raw/trait_data.csv as
+    an unmapped record (summary in raw/unmapped_terms.csv): leaf position in
+    the water (floating, submerged, emergent), pedicel length, sepal number,
+    width and colour, petal and corolla-lobe number, corolla length,
+    staminodes, vein number and relief, basal lobes and sinus, petiole hairs
+    and colour, rhizome size, fruit shape, seed number, anthesis time, water
+    depth, habitat, distribution, conservation status, uses and taxonomy. No
+    source repairs were needed. Type and figure specimens are in
     raw/Kiew_2015_vouchers.csv; raw/taxon_flags.csv lists the taxa.
 identifiers: .na
 locations: .na
@@ -838,6 +838,9 @@ substitutions:
   - trait_name: vegetative_reproduction_ability
     find: 'propagate vegetatively'
     replace: 'vegetative'
+  - trait_name: flower_colour
+    find: rosy red
+    replace: red_brown
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

@@ -113,7 +113,7 @@ note_text <- c(
   scales = "Scales only, which are not hairs.",
   fewsp = "A few species of the genus, on earth banks.",
   dareicarpa = "Said of H. dareicarpa.",
-  java = "Wider plants in Java (to 3.6 mm) are not scored.",
+  java = "Wider plants in Java (to 3.6 mm) are scored with no region.",
   dimorph = paste(
     "The family is described as monomorphic, but the two kinds of frond differ in shape here",
     Q(7)
@@ -554,6 +554,19 @@ out <- bind_rows(
     printed_page = as.character(printed_page),
     notes,
     source_id
+  ) |>
+  # values of plants outside the region: no region and a note (SKILL.md, Regions)
+  bind_rows(
+    tribble(
+      ~taxon_name                , ~trait       , ~trait_value_raw                   , ~trait_value        , ~trait_value_clean  , ~value_type , ~unit , ~pdf_page , ~printed_page , ~notes                                                     ,
+      "Haplopteris angustifolia" , "leaf_width" , "(to 3.6 mm wide in Java)"         , "3.6"               , "3.6"               , "maximum"   , "mm"  , "33"      , "139"         , "Stated for plants in Java, not in Peninsular Malaysia."   ,
+      "Haplopteris flexuosa"     , "leaf_shape" , "(to linear-lanceolate elsewhere)" , "linear-lanceolate" , "linear lanceolate" , "mode"      , NA    , "40"      , "146"         , "Stated for plants elsewhere, not in Peninsular Malaysia."
+    ) |>
+      mutate(
+        taxon_rank = "species",
+        entity_measured = "lamina",
+        source_section = "Description"
+      )
   ) |>
   flora_merge_duplicate_keys() |>
   flora_copy_genus_facts(taxa$block[taxa$rank == "species"]) |>

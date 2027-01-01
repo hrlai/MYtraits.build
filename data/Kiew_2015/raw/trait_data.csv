@@ -114,6 +114,8 @@ Nymphaea,genus,species,genus,,,,,stem_growth_habit,x,"Herbaceous, rhizomatous pe
 Nymphaea nouchali,species,species,genus,,,,,dispersal_appendage,x,arillate,arillate,aril,mode,,"Genus description, p.216",17,216,Copied from the Nymphaea description.,
 Nymphaea nouchali,species,species,genus,,,,,dispersal_syndrome,x,"The seeds are dispersed by water, the fleshy, sac-like aril is air-filled so the seed floats (Mabberley, 2008).",dispersed by water,hydrochory,mode,,"Genus Ecology, p.216",17,216,Copied from the Nymphaea description.,Mabberley_2008
 Nymphaea nouchali,species,species,,,Peninsular Malaysia,,,flower_anther_colour,x,anthers pale yellow to dirty white,pale_yellow dirty_white,yellow white,mode,,"Description, p.217",18,217,,
+Nymphaea nouchali,species,species,,,,,,flower_colour,x,(elsewhere rosy red),rosy red,red_brown,mode,,"Description, p.217",18,217,"Stated for plants elsewhere, not in Peninsular Malaysia.",
+Nymphaea nouchali,species,species,,,,,,flower_colour_detailed,x,(elsewhere rosy red),red,red,mode,,"Description, p.217",18,217,"Stated for plants elsewhere, not in Peninsular Malaysia.",
 Nymphaea nouchali,species,species,,rarely,Peninsular Malaysia,,,flower_colour,x,rarely white,white,white_cream,mode,,"Description, p.217",18,217,,
 Nymphaea nouchali,species,species,,rarely,Peninsular Malaysia,,,flower_colour_detailed,x,rarely white,white,white,mode,,"Description, p.217",18,217,,
 Nymphaea nouchali,species,species,,usually,Peninsular Malaysia,,,flower_colour,x,"petals shorter than sepals, violet-blue, purple with bluish tinge, pale blue, rarely white (elsewhere rosy red)",violet-blue purple pale_blue,blue_purple,mode,,"Description, p.217",18,217,,
@@ -411,7 +413,6 @@ Nymphaea nouchali,species,species,,usually,Peninsular Malaysia,,,flower_sepal_le
 Nymphaea nouchali,species,species,,extreme_range,Peninsular Malaysia,,,flower_sepal_length,x,"sepals 4, pale brown or green with a pink margin, lanceolate, (17--)26(--44) x 7(--14) mm",17,17,minimum,mm,"Description, p.217",18,217,,
 Nymphaea nouchali,species,species,,extreme_range,Peninsular Malaysia,,,flower_sepal_length,x,"sepals 4, pale brown or green with a pink margin, lanceolate, (17--)26(--44) x 7(--14) mm",44,44,maximum,mm,"Description, p.217",18,217,,
 Nymphaea nouchali,species,species,,,Peninsular Malaysia,,,,,"sepals 4, pale brown or green with a pink margin, lanceolate, ... x 7(--14) mm, joined at base for 6 mm, narrowed to a point",,,mode,,"Description, p.217",18,217,"UNMAPPED: sepals | description | number, colour, shape, width (candidate flower_sepal_width), fusion, apex",
-Nymphaea nouchali,species,species,,,,,,,,(elsewhere rosy red),,,mode,,"Description, p.217",18,217,UNMAPPED: flower | colour | colour outside the flora region (not scored),
 Nymphaea nouchali,species,species,,,Peninsular Malaysia,,,,,"7--18, elliptic",,,mode,,"Description, p.217",18,217,"UNMAPPED: petals | description | number, shape",
 Nymphaea nouchali,species,species,,usually,Peninsular Malaysia,,,flower_petal_length,x,16--25(--40) x 4--11 mm,16,16,minimum,mm,"Description, p.217",18,217,,
 Nymphaea nouchali,species,species,,usually,Peninsular Malaysia,,,flower_petal_length,x,16--25(--40) x 4--11 mm,25,25,maximum,mm,"Description, p.217",18,217,,
