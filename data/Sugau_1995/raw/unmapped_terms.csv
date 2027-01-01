@@ -1,0 +1,62 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+fruit,count,8,Pittosporaceae,"Fruit a berry or a loculicidal, 2- or 6-valved capsule",297
+section,text,8,Pittosporaceae,"9 genera restricted to the Old World, chiefly Australian; 6 genera are completely restricted to Australia; and 2 in E Malesia and Australia; 1 (Pittosporum) is widely distributed and the sole repre...",297
+fruit,shape,6,Pittosporum ferrugineum,"2-valved, generally notched and mucronate apically",299
+infructescence stalk,description,6,Pittosporum ferrugineum,"infructescence-stalks 1--5 cm long, hairy",299
+lateral veins,description,6,Pittosporum ferrugineum,"lateral veins 5--9 pairs, flat above",299
+midrib,surface,6,Pittosporum ferrugineum,midrib sharp on the lower side but depressed on the upper side,299
+seed,arrangement,6,Pittosporum ferrugineum,attached on a placenta halfway to the apex of the fruit,299
+inflorescence,arrangement,5,Pittosporaceae,"sometimes on bare branches, often also as fascicles of flowers",297
+intercostal veins,description,5,Pittosporum ferrugineum,"intercostal veins reticulate, fine",299
+stigma,shape,5,Pittosporaceae,"style simple, stigma simple and thickened, or lobed",297
+inflorescence,count,4,Pittosporaceae,"Inflorescence a few- to many-flowered, axillary or terminal, bracteate corymbose panicle, raceme or thyrse",297
+infructescence,count,4,Pittosporum ferrugineum,"Fruits capsular, 1--16 in an infructescence",299
+inner bark,colour,4,Pittosporum ferrugineum,inner bark yellowish,299
+petals,shape,4,Pittosporum,"petals generally ligulate, free or united in the lower part, the free segments spreading or recurved",298
+sapwood,colour,4,Pittosporum ferrugineum,"Sapwood pale yellow, soft",299
+sepals,shape,4,Pittosporum ferrugineum,"sepals lanceolate to linear, 2--4 mm long, generally rusty hairy",299
+leaf margin,shape,3,Pittosporum linearifolium,margins slightly recurved when dry,300
+ovary,description,3,Pittosporaceae,"ovary superior, sometimes shortly stalked, mostly 1-chambered, sometimes completely or incompletely 2-chambered",297
+ovary,indumentum,3,Pittosporum ferrugineum,"ovary ellipsoid or cylindric, sessile, densely rusty hairy",299
+ovary,shape,3,Pittosporum ferrugineum,"ovary ellipsoid or cylindric, sessile, densely rusty hairy",299
+seed,count,3,Pittosporaceae,"Seeds few to many per fruit, embedded in a resinous or oily pulp or fluid, seldom winged",297
+seed,description,3,Pittosporaceae,"Seeds few to many per fruit, embedded in a resinous or oily pulp or fluid, seldom winged",297
+anthers,shape,2,Pittosporum,"anthers generally oblong in male flowers, sagittate and smaller in female flowers",298
+calyx,size,2,Pittosporum ramiflorum,"sepals united at their base in a shallow cup, 1.5--2 mm high, otherwise free, with rounded apices",302
+flower,description,2,Pittosporum linearifolium,Flowers unknown,300
+flower,sex,2,Pittosporaceae,"Flowers regular, mostly 5-merous, bisexual or functionally unisexual",297
+leaf,surface,2,Pittosporum longisepalum,"on the lower side, not bullate on the upper side",302
+leaf apex,shape,2,Pittosporum resiniferum,apex abruptly cuspidate,303
+leaf apex,size,2,Pittosporum longisepalum,"apex acuminate, acumen 0.5--0.8 cm",300
+ovules,count,2,Pittosporaceae,"ovules numerous, anatropous with one integument",297
+sepals,indumentum,2,Pittosporum ferrugineum,"sepals lanceolate to linear, 2--4 mm long, generally rusty hairy",299
+anthers,description,1,Pittosporaceae,"anthers 2-celled, introrse, basifixed",297
+bark,description,1,Pittosporaceae,bark resinous,297
+bark,size,1,Pittosporum resiniferum,"Bark thin, whitish to dark brown",303
+bracteoles,count,1,Pittosporaceae,bracteoles often 2,297
+bracts,persistence,1,Pittosporum ramiflorum,"bracts ovate, c. 1--1.5 mm, caducous",302
+bracts,shape,1,Pittosporum ramiflorum,"bracts ovate, c. 1--1.5 mm, caducous",302
+filaments,description,1,Pittosporum,"stamen filaments slender in male flowers, somewhat shorter and slightly broadened at the base in female flowers",298
+fruit,colour,1,Pittosporum silamense,"Fruits 10--18 in an infructescence, greenish to blue when unripe, black when ripe",303
+fruit,indumentum,1,Pittosporum ferrugineum,"narrowed towards the often hairy base, rugose",299
+fruit,texture,1,Pittosporum resiniferum,"capsule globose to ellipsoid, 1.7--2 cm long, very hard when dry",303
+fruit stalk,texture,1,Pittosporum ramiflorum,"Fruits varying in number, on woody stalks, ellipsoid to obovoid, compressed, 1--1.5 cm long",302
+indumentum,description,1,Pittosporaceae,indumentum if present consisting of simple hairs,297
+leaf,colour,1,Pittosporum ferrugineum,pale brown on both surfaces,299
+leaf,shape,1,Pittosporum ramiflorum,"plane, subcoriaceous, glabrous when mature",302
+leaf,venation,1,Pittosporaceae,"simple, mostly entire, pinnately veined",297
+ovary,size,1,Pittosporum longisepalum,"ovary ellipsoid, subsessile, densely hairy to 1 mm long from the base, stipe with 5 furrows, c. 2 x 1--1.5 mm",302
+ovules,description,1,Pittosporaceae,"ovules numerous, anatropous with one integument",297
+petals,arrangement,1,Pittosporum,"petals generally ligulate, free or united in the lower part, the free segments spreading or recurved",298
+petals,description,1,Pittosporaceae,"petals 5, often narrowed at the base and loosely joined as a tube, overlapping, caducous",297
+plant,phenology,1,Pittosporum,"Trees or shrubs, with rhythmic growth; terminal bud protected by scale leaves",298
+seed,shape,1,Pittosporum ramiflorum,"very irregular in shape to roundish, flat, 2--3 mm diameter",302
+sepals,arrangement,1,Pittosporaceae,"sepals 5, free or connate at the base, overlapping",297
+stamens,arrangement,1,Pittosporaceae,"stamens 5, inserted on the sepals, erect, free, or slightly connivent at the base",297
+style,description,1,Pittosporaceae,"style simple, stigma simple and thickened, or lobed",297
+style,indumentum,1,Pittosporum ferrugineum,"style 1--1.5 mm long, glabrous",299
+style,size,1,Pittosporum,"style in female flowers short and with a 2--5-lobed capitate stigma, in male flowers longer and with obscure stigmas",298
+terminal bud,description,1,Pittosporum,"Trees or shrubs, with rhythmic growth; terminal bud protected by scale leaves",298
+testa,size,1,Pittosporaceae,"testa thin, smooth",297
+young leaves,indumentum,1,Pittosporum,"Leaves entire, often hairy when young",298
+young shoots,indumentum,1,Pittosporum ferrugineum,Young shoot more or less densely covered with caducous rusty brown hairs,299

@@ -1,0 +1,12 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Pittosporum ferrugineum,type,BM,,,,,Hort. Kew,,,"Type, p.299","No status word printed; cultivated plant, native of New Guinea (fide Aiton)"
+Pittosporum linearifolium,holotype,SAN,,L. Madani,SAN 89542,,"Ranau, Bukit Ampuan",Sabah,Malaysia,"Type, p.300",
+Pittosporum linearifolium,isotype,K,,L. Madani,SAN 89542,,"Ranau, Bukit Ampuan",Sabah,Malaysia,"Type, p.300",
+Pittosporum linearifolium,isotype,KEP,,L. Madani,SAN 89542,,"Ranau, Bukit Ampuan",Sabah,Malaysia,"Type, p.300",
+Pittosporum linearifolium,isotype,SAR,,L. Madani,SAN 89542,,"Ranau, Bukit Ampuan",Sabah,Malaysia,"Type, p.300",
+Pittosporum linearifolium,figure specimen,,,L. Madani,SAN 89542,,,,,"Figure caption, p.301",
+Pittosporum longisepalum,holotype,L,,Clemens,35096,,"Mt. Kinabalu, Ranau",Sabah,Malaysia,"Type, p.300",Printed as British North Borneo
+Pittosporum longisepalum,isotype,K,,Clemens,35096,,"Mt. Kinabalu, Ranau",Sabah,Malaysia,"Type, p.300",Printed as British North Borneo
+Pittosporum ramiflorum,type,P,,Zollinger,2139,,"Java, Gede",,Indonesia,"Type, p.302",No status word printed; type of the basionym Glyaspermum ramiflorum
+Pittosporum resiniferum,lectotype,K,,Holmes,s.n.,,Philippines,,Philippines,"Type, p.303",Designated in this treatment
+Pittosporum silamense,holotype,SAN,,Joseph et al.,SAN 120894,,"Lahad Datu, Mt. Silam",Sabah,Malaysia,"Type, p.303",
