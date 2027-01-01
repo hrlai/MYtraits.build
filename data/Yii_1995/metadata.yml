@@ -1,0 +1,475 @@
+source:
+  dataset:
+    key: Yii_1995
+    bibtype: InBook
+    year: 1995
+    author: P. C. Yii
+    title: Araucariaceae
+    booktitle: Tree Flora of Sabah and Sarawak, Volume 1
+    editor: E. Soepadmo and K. M. Wong
+    publisher:
+      Sabah Forestry Department and Forest Research Institute Malaysia and
+      Sarawak Forestry Department
+    place: Kepong, Malaysia
+    pages: 27--32
+    isbn: 983-9592-34-3
+    doi: 10.26525/TFSS1004
+contributors:
+  data_collectors:
+    - last_name: Yii
+      given_name: P. C.
+      ORCID: .na
+      affiliation: Sarawak Forestry Department, Kuching, Malaysia
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '1995'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    To describe the morphology, distribution and ecology of the Araucariaceae of
+    Sabah and Sarawak, represented by five species of Agathis, as part of the
+    Tree Flora of Sabah and Sarawak.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Trait values were transcribed by hand (raw/build_trait_data.R) from the text
+    layer of the 2007 electronic version of the treatment, clause by clause,
+    from the family, genus and species descriptions. The electronic version is
+    retyped text (no scan). The pages with the species descriptions and the
+    figure (29 to 32; PDF pages 9 to 12) were compared with page renders: the
+    measurements agree with the text layer and no dash is missing, so there is
+    no raw/source_fixes.csv. The renders come from the same electronic file, so
+    a slip made when the 1995 print was retyped would not show. A script checked
+    that every clause is a verbatim part of the text layer (hyphens at line ends
+    joined) and that no word of a description is left out. The caption of the
+    figure was read from the page image, for vouchers only. Each value keeps the
+    clause it came from (trait_value_raw), the source term (trait_value) and the
+    page. Several values are listed in text order, and alternatives qualified by
+    a commonness word are recorded on separate rows. A measured range is
+    recorded as minimum and maximum values, a single or 'c.' value as a mean and
+    'to X' as a maximum. Categorical values stated singly and without
+    qualification in the family or genus description are applied to the species
+    where its own description is silent (trait_scoring_method =
+    inferred_from_family / inferred_from_genus).
+  original_file:
+    Araucariaceae.pdf (P. C. Yii 1995, Tree Flora of Sabah and Sarawak vol. 1,
+    pp. 27--32; electronic version 2007)
+  notes: |
+    data.csv is raw/trait_data.csv (written by raw/build_trait_data.R) with
+    three columns added by flora_make_data(): value (the source term for
+    categorical traits, mapped with substitutions), trait_scoring_method (from
+    rank_scored_from) and source_id. Taxon names are as printed. Family and
+    genus descriptions are kept as family- and genus-rank records as well as
+    copied to the species. Species values have population region Sabah and
+    Sarawak; family, genus and copied values have none. The plants are conifers:
+    the seed (female) cone is scored in the fruit traits with entity_measured
+    'seed cone' and fruit type strobilus, as in Lim_2010. Pollen (male) cones,
+    microsporophylls, cone scales, seed wings (size) and juvenile leaves have no
+    trait and stay unmapped. A species with its own bark texture does not take
+    the 'mature bark' texture of the genus. The seeds of A. orbicula, 'similar
+    to that of A. lenticula', are not scored. The microsporophylls of A.
+    endertii ('c. 25 x 20 mm', p. 29) are wider than its male cone (7--10 mm),
+    probably for 2.5 x 2 mm; the clause is kept as printed. The key (p. 28) is
+    not used as evidence. Agathis borneensis is also scored in Lim_2010 from the
+    Flora of Peninsular Malaysia. Every clause with no trait in
+    config/traits.yml stays in raw/trait_data.csv as an unmapped record (summary
+    in raw/unmapped_terms.csv), as do the Distribution, Ecology and similar
+    paragraphs (raw/section_text.csv). Type and figure specimens are listed in
+    raw/Yii_1995_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark colour; every colour word with a level is scored.
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Outer bark surface as stated; young and mature bark are kept apart
+      (entity_measured). Flakes scored as flaky.
+  - var_in: cotyledon_function
+    unit_in: .na
+    trait_name: cotyledon_function
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Cotyledons 'leaf-like' scored as foliaceous (question 3).
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seeds with one or two wings scored as wings.
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Mature seed cone (entity_measured) 'woody', family description.
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the seed cone (entity_measured); first dimension of 'L x W' read
+      as length (questions 1 and 2).
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the seed cone (entity_measured); round and spherical scored as
+      globoid.
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed (female) cone scored as strobilus (question 1).
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width of the seed cone (entity_measured); wider than long in two species
+      (question 2).
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Apex of the adult leaves as stated; blunt scored as obtuse, round as
+      rounded.
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf arrangement along the twig as stated; spiral on older branches,
+      decussate on young twigs in the genus.
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Base of the adult leaves as stated.
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves simple.
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf texture as stated; leathery scored as coriaceous.
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Lower leaf surface (entity_measured) glaucous, 'slightly' as subglaucous.
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Adult leaves glabrous.
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Length of the adult leaves; first dimension of 'L x W' read as length.
+      Juvenile leaves are not scored.
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaf margin as stated.
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Number of leaves at a node as stated.
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Shape of the adult leaves; every term is scored, in text order.
+      'Lenticular' has no level.
+  - var_in: leaf_type
+    unit_in: .na
+    trait_name: leaf_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Leaves scale-like, needle-like or broad, family description only.
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Width of the adult leaves.
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Habit as stated.
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Plant height.
+  - var_in: root_system_type
+    unit_in: .na
+    trait_name: root_system_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      'Often ... with large superficial roots' (genus description) scored as
+      shallow_rooted, as in Lim_2010.
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed length without the wing; first dimension of 'L x W' read as length.
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Seed shape as stated; 'flattened ovoid' scored as ovoid_flattened.
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Seed width without the wing.
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Monoecious as stated in the family description.
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Trunk diameter; height of measurement not stated.
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Hairs of the twigs.
+substitutions:
+  - trait_name: bark_colour
+    find: 'dark_brown'
+    replace: 'brown_dark'
+  - trait_name: bark_colour
+    find: 'grey purplish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'greyish_brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'light_grey greyish_brown'
+    replace: 'grey brown'
+  - trait_name: bark_texture
+    find: 'flakes'
+    replace: 'flaky'
+  - trait_name: cotyledon_function
+    find: 'leaf-like'
+    replace: 'foliaceous'
+  - trait_name: dispersal_appendage
+    find: 'wing'
+    replace: 'wings'
+  - trait_name: fruit_shape
+    find: 'ovoid round'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'spherical'
+    replace: 'globoid'
+  - trait_name: fruit_type
+    find: 'female cones'
+    replace: 'strobilus'
+  - trait_name: leaf_apex_shape
+    find: 'acuminate round'
+    replace: 'acuminate rounded'
+  - trait_name: leaf_apex_shape
+    find: 'blunt'
+    replace: 'obtuse'
+  - trait_name: leaf_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: leaf_glaucousness
+    find: 'slightly_glaucous'
+    replace: 'subglaucous'
+  - trait_name: leaf_phyllotaxis
+    find: 'opposite whorls'
+    replace: 'opposite whorled'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic ovate'
+    replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'lanceolate ovate elliptic'
+    replace: 'lanceolate ovate elliptical'
+  - trait_name: leaf_type
+    find: 'scale needle broad'
+    replace: 'scale needle broadleaf'
+  - trait_name: plant_growth_form
+    find: 'shrubs'
+    replace: 'shrub'
+  - trait_name: plant_growth_form
+    find: 'trees'
+    replace: 'tree'
+  - trait_name: root_system_type
+    find: 'superficial'
+    replace: 'shallow_rooted'
+  - trait_name: seed_shape
+    find: 'flattened ovoid'
+    replace: 'ovoid_flattened'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: |
+    For botanists: the female cones of Agathis are scored with the fruit traits
+    (fruit_type strobilus, fruit_length, fruit_width, fruit_shape), with
+    entity_measured "seed cone", as in Lim_2010 (question 3). Is that the right
+    place for cones?
+  question2: |
+    For botanists: the female cones of Agathis endertii are "shortly ovoid, c.
+    4.5 x 7 cm" (p. 29) and those of A. kinabaluensis "ovoid, c. 8 x 11 cm" (p.
+    30). The first number is read as length, as in the other species, so both
+    cones are wider than long. Is that right, or are the numbers printed as
+    width x length?
+  question3: |
+    For botanists: the cotyledons of Agathis are "leaf-like" (p. 28). This is
+    scored as cotyledon_function foliaceous (photosynthetic). Are the cotyledons
+    green and above the ground in the species of Borneo?
