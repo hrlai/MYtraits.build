@@ -249,7 +249,7 @@ p_grandis <- taxon(
     "Shrub or tree to 30 m high, c. 100 cm diameter, usually much smaller",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "c. 100 cm")
+    v("stem_diameter", "c. 100 cm")
   ),
   C("with large exposed roots", "roots | description"),
   P(255),

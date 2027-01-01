@@ -362,9 +362,9 @@ traits:
     replicates: .na
     methods: |
       Genus description: crown spreading with age (initially conical, not scored).
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -538,8 +538,11 @@ questions:
     surface is stigmatic. Confirm the mapping, or leave unmapped.
   question7: |
     Bole "27--100(--200) cm diameter" (p. 88) is scored as
-    plant_diameter_breast_height; the height of measurement is not stated
-    (same treatment as Yao_2010). Confirm.
+    stem_diameter; the height of measurement is not stated (same treatment
+    as Yao_2010). Answered (user, 2027-01-01): a trunk diameter with no
+    height of measurement is stem_diameter, with a note, as in the AusTraits
+    sister skill; only a printed "dbh" or "breast height" is
+    plant_diameter_breast_height (#363).
   question8: |
     Judgement mappings to check: bark greyish brown -> brown; inner bark
     pale brown -> brown_light, pinkish -> pink; bark scaly-fissured ->

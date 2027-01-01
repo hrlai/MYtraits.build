@@ -389,9 +389,8 @@ score_chunk <- function(cl, block) {
           add(flora_value_rows("plant_height_climbing_plant", h))
         }
         size(
-          "plant_diameter_breast_height",
-          "diameter",
-          notes = "Trunk diameter scored as plant_diameter_breast_height."
+          "stem_diameter",
+          "diameter"
         )
       } else if (str_detect(lx, "^rarely a liana")) {
         add(cat_rows("plant_growth_form", lx))

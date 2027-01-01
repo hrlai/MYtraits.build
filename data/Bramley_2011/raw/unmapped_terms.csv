@@ -58,7 +58,6 @@ petiole,description,11,Clerodendrum,petioles not swollen at either ends,34
 stamens,colour,11,Clerodendrum adenophysum,stamens white,36
 flower part,colour,10,Premna serratifolia,green to yellowish white,48
 leaflets,surface,10,Teijsmanniodendron bintuluense,not bullate,54
-leaves,description,10,Lamiaceae,without stipules,1
 midrib,description,10,Callicarpa teneriflora,midrib impressed above,33
 corolla tube,shape,9,Lamiaceae,hypocrateriform (salver-shaped) or funnel-shaped,1
 fruiting calyx,persistence,9,Callicarpa anomala,enclosed by the persistent calyx,17
@@ -69,6 +68,7 @@ filaments,colour,8,Callicarpa pentandra,filaments purple,28
 fruits,indumentum,8,Lamiaceae,hairy or rarely winged,2
 leaf base,description,8,Callicarpa anomala,not inhabited by ants,17
 leaves,count,8,Callicarpa,sometimes with one apparently alternate leaf between opposite pairs,13
+leaves,description,8,Lamiaceae,without stipules,1
 stigma,colour,8,Clerodendrum adenophysum,stigma pale green,36
 stigma,division,8,Lamiaceae,stigma bi-lobed,2
 stigma,size,8,Callicarpa erioclona,c. 1 mm wide,18
@@ -130,7 +130,6 @@ corolla tube,size,3,Premna odorata,1--2 mm across,45
 flower part,division,3,Callicarpa pentandra,especially on the lobes,28
 fruit apex,indumentum,3,Teijsmanniodendron latiffii,densely hirsute outside,64
 fruit apex,surface,3,Teijsmanniodendron bintuluense,longitudinally striate when dry,54
-fruits,count,3,Lamiaceae,or schizocarps splitting into 2 two-seeded or 4 one-seeded mericarps (nutlets),2
 fruits,shape,3,Vitex negundo,Fruits (when dried) ellipsoid,81
 heartwood,texture,3,Teijsmanniodendron ahernianum,heartwood very hard,53
 leaflets,description,3,Vitex,leaflets (when fresh) herbaceous,77
@@ -161,6 +160,7 @@ corolla lobes,indumentum,2,Premna odorata,lobes glabrous to sparsely hairy,45
 filaments,division,2,Vitex negundo,slightly to strongly didynamous,81
 filaments,size,2,Callicarpa erioclona,arising 0.25--0.5 mm from the base of the corolla tube,18
 flowers,size,2,Teijsmanniodendron bintuluense,c. 0.5 mm long,54
+fruits,count,2,Gmelina,4- or rarely 2-locular,37
 fruits,size,2,Teijsmanniodendron punctatum,1--1.5 cm (immature) diameter,66
 inner bark,texture,2,Teijsmanniodendron bogoriense,slash very hard to brittle,54
 lateral leaflets,description,2,Teijsmanniodendron bullatum,that of lateral leaflets distinctly oblique,56

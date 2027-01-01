@@ -69,7 +69,7 @@ dataset:
     as copied to species. Species description values have population region
     Sabah and Sarawak (TFSS guide); family and genus values have no region.
     Stem diameter ("100 cm diameter") is recorded as
-    plant_diameter_breast_height maximum, as in Kochummen_1995; the height of
+    stem_diameter maximum, as in Kochummen_1995; the height of
     measurement is not stated. No hedged statement is scored: "apparently
     confined" (G. sumatranum Ecology), "more or less of equal size"
     (C. equisetifolia bracteoles) and "superficially resembling" (family
@@ -285,9 +285,9 @@ traits:
     replicates: .na
     methods: |
       Thickness of the green needle-shaped twigs or their internodes (entity measured cladode), as in the AusTraits flora datasets.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement

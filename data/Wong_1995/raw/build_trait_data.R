@@ -28,7 +28,7 @@ habit <- function(raw, height, dbh = NULL) {
     raw,
     k("plant_growth_form"),
     v("plant_height", height),
-    if (!is.null(dbh)) v("plant_diameter_breast_height", dbh)
+    if (!is.null(dbh)) v("stem_diameter", dbh)
   )
 }
 two_ranks <- function(term) k("leaf_arrangement", term, "distichous")

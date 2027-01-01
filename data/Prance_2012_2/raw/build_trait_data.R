@@ -227,13 +227,13 @@ score_chunk <- function(cl) {
         keyword = "(tall\\b|$)"
       ),
       len_rows(
-        "plant_diameter_breast_height",
+        "stem_diameter",
         str_remove(x, "^.*tall and "),
         keyword = "diameter\\b"
       )
     ),
     bole = list(
-      len_rows("plant_diameter_breast_height", x, keyword = "diameter\\b"),
+      len_rows("stem_diameter", x, keyword = "diameter\\b"),
       cat_rows("stem_base_form", lx)
     ),
     buttresses = list(cat_rows("stem_base_form", lx)),

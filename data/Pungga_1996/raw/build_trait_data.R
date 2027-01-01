@@ -429,7 +429,7 @@ casuarina_equisetifolia <- bind_rows(
     p = "p121"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "Monoecious trees to 40 m tall, 100 cm diameter",
     100,
     100,
@@ -696,7 +696,7 @@ ceuthostoma_terminale <- bind_rows(
     p = "p123"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "Tree to 30 m tall, 30 cm diameter",
     30,
     30,
@@ -954,7 +954,7 @@ gymnostoma_nobile <- bind_rows(
     p = "p125"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "Tree to 40 m tall, 50 cm diameter",
     50,
     50,
@@ -1103,7 +1103,7 @@ gymnostoma_sumatranum <- bind_rows(
     p = "p127"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "Tree to 20 m tall, 60 cm diameter",
     60,
     60,

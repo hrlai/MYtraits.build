@@ -348,7 +348,7 @@ sp <- bind_rows(
     p = "p376"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "Shrub or tree to 20 m tall, 40 cm diameter",
     "40",
     "40",

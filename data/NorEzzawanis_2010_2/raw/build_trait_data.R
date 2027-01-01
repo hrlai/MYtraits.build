@@ -368,7 +368,7 @@ sp <- bind_rows(
     p = "p88"
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     H,
     "27",
     "27",
@@ -379,7 +379,7 @@ sp <- bind_rows(
     notes = "Stem 'diameter'; height of measurement not stated."
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     H,
     "100",
     "100",
@@ -390,7 +390,7 @@ sp <- bind_rows(
     notes = "Stem 'diameter'; height of measurement not stated."
   ),
   s$row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     H,
     "200",
     "200",

@@ -161,7 +161,7 @@ anacolosa_frutescens <- taxon(
     "Erect shrub or small slender tree, to 30 m tall and 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "Bark smooth to papery or mottled, greenish grey",
@@ -307,7 +307,7 @@ harmandia_mekongensis <- taxon(
     "Medium-sized tree to 30 m tall, 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "Bark thin, pale brown to whitish, flaky",
@@ -466,7 +466,7 @@ ochanostachys_amentacea <- taxon(
     "Small to medium-sized tree, to 30 m tall, 70 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 70 cm")
+    v("stem_diameter", "to 70 cm")
   ),
   C(
     "bole straight to (often) rather poorly formed",
@@ -618,7 +618,7 @@ scorodocarpus_borneensis <- taxon(
     "Medium-sized to large tree, to 40 m tall, 80 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 40 m"),
-    v("plant_diameter_breast_height", "to 80 cm")
+    v("stem_diameter", "to 80 cm")
   ),
   C(
     "all parts with garlic smell especially when crushed or cut",
@@ -807,7 +807,7 @@ strombosia_javanica <- taxon(
     "Tree to 40 m tall, 100 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 40 m"),
-    v("plant_diameter_breast_height", "to 100 cm")
+    v("stem_diameter", "to 100 cm")
   ),
   C("bole straight, often with knobs", "bole | shape"),
   C(
@@ -910,7 +910,7 @@ strombosia_ceylanica <- taxon(
       note = "Printed '40 m tall' without 'to'; may be a maximum."
     ),
     v(
-      "plant_diameter_breast_height",
+      "stem_diameter",
       "60 cm",
       note = "Printed '60 cm diameter' without 'to'; may be a maximum."
     )

@@ -587,9 +587,9 @@ traits:
     replicates: .na
     methods: |
       Petiole (leaf stalk) length.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement

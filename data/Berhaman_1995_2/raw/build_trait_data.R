@@ -34,7 +34,7 @@ inner_bark <- "inner bark | colour"
 sapwood <- "sapwood | colour"
 veins <- "lateral veins | count"
 at_base <- "leaf | venation | veins at base"
-dbh <- "plant_diameter_breast_height"
+dbh <- "stem_diameter"
 one_locule <- function(x) {
   n(
     "flower_structural_carpels_count",

@@ -311,7 +311,7 @@ d <- bind_rows(
     "m"
   ),
   row(
-    "plant_diameter_breast_height",
+    "stem_diameter",
     "bole smooth, columnar, to 10 cm diameter",
     "10",
     "10",

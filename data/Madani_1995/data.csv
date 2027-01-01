@@ -146,7 +146,7 @@ Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves e
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree to 25 m tall,tree,tree,mode,,"Description, p.324",10,324,,Madani_1995,tree,inferred_from_species
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttresses to 1 m high,buttresses,buttressed,mode,,"Description, p.324",10,324,,Madani_1995,buttresses,inferred_from_species
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.324",10,324,,Madani_1995,25,inferred_from_species
-Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,45 cm diameter,45,45,mean,cm,"Description, p.324",10,324,,Madani_1995,45,inferred_from_species
+Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,stem_diameter,x,45 cm diameter,45,45,mean,cm,"Description, p.324",10,324,Trunk diameter; no height of measurement stated.,Madani_1995,45,inferred_from_species
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--17 cm,7,7,minimum,cm,"Description, p.324",10,324,Dimension 1 of '7--17 × 2--8 cm' interpreted as length.,Madani_1995,7,inferred_from_species
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--17 cm,17,17,maximum,cm,"Description, p.324",10,324,Dimension 1 of '7--17 × 2--8 cm' interpreted as length.,Madani_1995,17,inferred_from_species
 Bruguiera cylindrica,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--8 cm,2,2,minimum,cm,"Description, p.324",10,324,Dimension 2 of '7--17 × 2--8 cm' interpreted as width.,Madani_1995,2,inferred_from_species
@@ -187,7 +187,7 @@ Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves 
 Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree to 35 m tall,tree,tree,mode,,"Description, p.325",11,325,,Madani_1995,tree,inferred_from_species
 Bruguiera gymnorrhiza,species,species,,often,Sabah and Sarawak,,,stem_base_form,x,often with buttresses to 1 m high,buttresses,buttressed,mode,,"Description, p.325",11,325,,Madani_1995,buttresses,inferred_from_species
 Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.325",11,325,,Madani_1995,35,inferred_from_species
-Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,45 cm diameter,45,45,mean,cm,"Description, p.325",11,325,,Madani_1995,45,inferred_from_species
+Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,stem_diameter,x,45 cm diameter,45,45,mean,cm,"Description, p.325",11,325,Trunk diameter; no height of measurement stated.,Madani_1995,45,inferred_from_species
 Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--20 cm,8,8,minimum,cm,"Description, p.325",11,325,Dimension 1 of '8--20 × 4--7 cm' interpreted as length.,Madani_1995,8,inferred_from_species
 Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--20 cm,20,20,maximum,cm,"Description, p.325",11,325,Dimension 1 of '8--20 × 4--7 cm' interpreted as length.,Madani_1995,20,inferred_from_species
 Bruguiera gymnorrhiza,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--7 cm,4,4,minimum,cm,"Description, p.325",11,325,Dimension 2 of '8--20 × 4--7 cm' interpreted as width.,Madani_1995,4,inferred_from_species
@@ -229,7 +229,7 @@ Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,t
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves elliptic-oblong,elliptic oblong,elliptical oblong,mode,,"Description, p.325",11,325,,Madani_1995,elliptic oblong,inferred_from_species
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tree to 30 m tall,tree,tree,mode,,"Description, p.325",11,325,,Madani_1995,tree,inferred_from_species
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.325",11,325,,Madani_1995,30,inferred_from_species
-Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,45 cm diameter,45,45,mean,cm,"Description, p.325",11,325,,Madani_1995,45,inferred_from_species
+Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,stem_diameter,x,45 cm diameter,45,45,mean,cm,"Description, p.325",11,325,Trunk diameter; no height of measurement stated.,Madani_1995,45,inferred_from_species
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,8,8,minimum,cm,"Description, p.325",11,325,Dimension 1 of '8--15 × 2.5--5 cm' interpreted as length.,Madani_1995,8,inferred_from_species
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--15 cm,15,15,maximum,cm,"Description, p.325",11,325,Dimension 1 of '8--15 × 2.5--5 cm' interpreted as length.,Madani_1995,15,inferred_from_species
 Bruguiera parviflora,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--5 cm,2.5,2.5,minimum,cm,"Description, p.325",11,325,Dimension 2 of '8--15 × 2.5--5 cm' interpreted as width.,Madani_1995,2.5,inferred_from_species
@@ -273,7 +273,7 @@ Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Tr
 Bruguiera sexangula,species,species,,sometimes,Sabah and Sarawak,,,root_system_type,x,stilt-roots sometimes developing,stilt-root,stilt_roots,mode,,"Description, p.326",12,326,,Madani_1995,stilt-root,inferred_from_species
 Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,stem_base_form,x,buttresses to 1 m high,buttresses,buttressed,mode,,"Description, p.326",12,326,,Madani_1995,buttresses,inferred_from_species
 Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.326",12,326,,Madani_1995,40,inferred_from_species
-Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,60 cm diameter,60,60,mean,cm,"Description, p.326",12,326,,Madani_1995,60,inferred_from_species
+Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,stem_diameter,x,60 cm diameter,60,60,mean,cm,"Description, p.326",12,326,Trunk diameter; no height of measurement stated.,Madani_1995,60,inferred_from_species
 Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--14 cm,8,8,minimum,cm,"Description, p.326",12,326,Dimension 1 of '8--14 × 3--6 cm' interpreted as length.,Madani_1995,8,inferred_from_species
 Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--14 cm,14,14,maximum,cm,"Description, p.326",12,326,Dimension 1 of '8--14 × 3--6 cm' interpreted as length.,Madani_1995,14,inferred_from_species
 Bruguiera sexangula,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--6 cm,3,3,minimum,cm,"Description, p.326",12,326,Dimension 2 of '8--14 × 3--6 cm' interpreted as width.,Madani_1995,3,inferred_from_species
@@ -364,7 +364,7 @@ Carallia brachiata,species,species,,sometimes,Sabah and Sarawak,,,root_system_ty
 Carallia brachiata,species,species,,,Sabah and Sarawak,,,seed_shape,x,Seeds globose,globose,globoid,mode,,"Description, p.330",16,330,,Madani_1995,globose,inferred_from_species
 Carallia brachiata,species,species,,sometimes,Sabah and Sarawak,,,stem_base_form,x,sometimes buttressed and sometimes with stilt-roots,buttressed,buttressed,mode,,"Description, p.330",16,330,,Madani_1995,buttressed,inferred_from_species
 Carallia brachiata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.330",16,330,,Madani_1995,35,inferred_from_species
-Carallia brachiata,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,70 cm diameter,70,70,mean,cm,"Description, p.330",16,330,,Madani_1995,70,inferred_from_species
+Carallia brachiata,species,species,,,Sabah and Sarawak,,,stem_diameter,x,70 cm diameter,70,70,mean,cm,"Description, p.330",16,330,Trunk diameter; no height of measurement stated.,Madani_1995,70,inferred_from_species
 Carallia brachiata,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12.5 cm,5,5,minimum,cm,"Description, p.330",16,330,Dimension 1 of '5--12.5 × 2--7.5 cm' interpreted as length.,Madani_1995,5,inferred_from_species
 Carallia brachiata,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12.5 cm,12.5,12.5,maximum,cm,"Description, p.330",16,330,Dimension 1 of '5--12.5 × 2--7.5 cm' interpreted as length.,Madani_1995,12.5,inferred_from_species
 Carallia brachiata,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--7.5 cm,2,2,minimum,cm,"Description, p.330",16,330,Dimension 2 of '5--12.5 × 2--7.5 cm' interpreted as width.,Madani_1995,2,inferred_from_species
@@ -468,7 +468,7 @@ Ceriops decandra,species,species,,,Sabah and Sarawak,,,leaf_intramarginal_vein,x
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves obovate to elliptic-oblong,obovate elliptic oblong,obovate elliptical oblong,mode,,"Description, p.335",21,335,,Madani_1995,obovate elliptic oblong,inferred_from_species
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Shrub to small tree to 15 m tall,shrub tree,shrub tree,mode,,"Description, p.335",21,335,,Madani_1995,shrub tree,inferred_from_species
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.335",21,335,,Madani_1995,15,inferred_from_species
-Ceriops decandra,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,30 cm diameter,30,30,mean,cm,"Description, p.335",21,335,,Madani_1995,30,inferred_from_species
+Ceriops decandra,species,species,,,Sabah and Sarawak,,,stem_diameter,x,30 cm diameter,30,30,mean,cm,"Description, p.335",21,335,Trunk diameter; no height of measurement stated.,Madani_1995,30,inferred_from_species
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,leaf_length,x,4.5--10 cm,4.5,4.5,minimum,cm,"Description, p.335",21,335,Dimension 1 of '4.5--10 × 2.5--6 cm' interpreted as length.,Madani_1995,4.5,inferred_from_species
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,leaf_length,x,4.5--10 cm,10,10,maximum,cm,"Description, p.335",21,335,Dimension 1 of '4.5--10 × 2.5--6 cm' interpreted as length.,Madani_1995,10,inferred_from_species
 Ceriops decandra,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--6 cm,2.5,2.5,minimum,cm,"Description, p.335",21,335,Dimension 2 of '4.5--10 × 2.5--6 cm' interpreted as width.,Madani_1995,2.5,inferred_from_species
@@ -505,7 +505,7 @@ Ceriops tagal,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves obovate 
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small to medium-sized tree,tree,tree,mode,,"Description, p.336",22,336,,Madani_1995,tree,inferred_from_species
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,root_system_type,x,with small stilt-roots,stilt-root,stilt_roots,mode,,"Description, p.336",22,336,,Madani_1995,stilt-root,inferred_from_species
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m,25,25,maximum,m,"Description, p.336",22,336,,Madani_1995,25,inferred_from_species
-Ceriops tagal,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,45 cm diameter,45,45,mean,cm,"Description, p.336",22,336,,Madani_1995,45,inferred_from_species
+Ceriops tagal,species,species,,,Sabah and Sarawak,,,stem_diameter,x,45 cm diameter,45,45,mean,cm,"Description, p.336",22,336,Trunk diameter; no height of measurement stated.,Madani_1995,45,inferred_from_species
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12 cm,5,5,minimum,cm,"Description, p.336",22,336,Dimension 1 of '5--12 × 2--7 cm' interpreted as length.,Madani_1995,5,inferred_from_species
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--12 cm,12,12,maximum,cm,"Description, p.336",22,336,Dimension 1 of '5--12 × 2--7 cm' interpreted as length.,Madani_1995,12,inferred_from_species
 Ceriops tagal,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--7 cm,2,2,minimum,cm,"Description, p.336",22,336,Dimension 2 of '5--12 × 2--7 cm' interpreted as width.,Madani_1995,2,inferred_from_species
@@ -539,7 +539,7 @@ Gynotroches axillaris,species,species,,usually,Sabah and Sarawak,,,leaf_constitu
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves ovate to elliptic-oblong or lanceolate,ovate elliptic oblong lanceolate,ovate elliptical oblong lanceolate,mode,,"Description, p.339",25,339,,Madani_1995,ovate elliptic oblong lanceolate,inferred_from_species
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small or medium-sized tree,tree,tree,mode,,"Description, p.339",25,339,,Madani_1995,tree,inferred_from_species
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,plant_height,x,to 35 m tall,35,35,maximum,m,"Description, p.339",25,339,,Madani_1995,35,inferred_from_species
-Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,70 cm diameter,70,70,mean,cm,"Description, p.339",25,339,,Madani_1995,70,inferred_from_species
+Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,stem_diameter,x,70 cm diameter,70,70,mean,cm,"Description, p.339",25,339,Trunk diameter; no height of measurement stated.,Madani_1995,70,inferred_from_species
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--15 cm,5,5,minimum,cm,"Description, p.339",25,339,Dimension 1 of '5--15 × 3--7.5 cm' interpreted as length.,Madani_1995,5,inferred_from_species
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--15 cm,15,15,maximum,cm,"Description, p.339",25,339,Dimension 1 of '5--15 × 3--7.5 cm' interpreted as length.,Madani_1995,15,inferred_from_species
 Gynotroches axillaris,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--7.5 cm,3,3,minimum,cm,"Description, p.339",25,339,Dimension 2 of '5--15 × 3--7.5 cm' interpreted as width.,Madani_1995,3,inferred_from_species
@@ -609,7 +609,7 @@ Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,leaf_margin,x,margin 
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves oblong to obovate-oblong,oblong obovate,oblong obovate,mode,,"Description, p.343",29,343,,Madani_1995,oblong obovate,inferred_from_species
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small to medium-sized tree,tree,tree,mode,,"Description, p.343",29,343,,Madani_1995,tree,inferred_from_species
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.343",29,343,,Madani_1995,25,inferred_from_species
-Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,60 cm diameter,60,60,mean,cm,"Description, p.343",29,343,,Madani_1995,60,inferred_from_species
+Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,stem_diameter,x,60 cm diameter,60,60,mean,cm,"Description, p.343",29,343,Trunk diameter; no height of measurement stated.,Madani_1995,60,inferred_from_species
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--17 cm,8,8,minimum,cm,"Description, p.343",29,343,Dimension 1 of '8--17 × 3.5--7 cm' interpreted as length.,Madani_1995,8,inferred_from_species
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--17 cm,17,17,maximum,cm,"Description, p.343",29,343,Dimension 1 of '8--17 × 3.5--7 cm' interpreted as length.,Madani_1995,17,inferred_from_species
 Pellacalyx axillaris,species,species,,,Sabah and Sarawak,,,leaf_width,x,3.5--7 cm,3.5,3.5,minimum,cm,"Description, p.343",29,343,Dimension 2 of '8--17 × 3.5--7 cm' interpreted as width.,Madani_1995,3.5,inferred_from_species
@@ -646,7 +646,7 @@ Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,leaf_margin,x,margin 
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves narrowly oblong to ovate-oblong,narrowly_oblong ovate oblong,narrowly_oblong ovate oblong,mode,,"Description, p.344",30,344,,Madani_1995,narrowly_oblong ovate oblong,inferred_from_species
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree to 10 m tall,tree,tree,mode,,"Description, p.344",30,344,,Madani_1995,tree,inferred_from_species
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 10 m tall,10,10,maximum,m,"Description, p.344",30,344,,Madani_1995,10,inferred_from_species
-Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,10 cm diameter,10,10,mean,cm,"Description, p.344",30,344,,Madani_1995,10,inferred_from_species
+Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,10 cm diameter,10,10,mean,cm,"Description, p.344",30,344,Trunk diameter; no height of measurement stated.,Madani_1995,10,inferred_from_species
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--17 cm,10,10,minimum,cm,"Description, p.344",30,344,Dimension 1 of '10--17 × 3--5 cm' interpreted as length.,Madani_1995,10,inferred_from_species
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--17 cm,17,17,maximum,cm,"Description, p.344",30,344,Dimension 1 of '10--17 × 3--5 cm' interpreted as length.,Madani_1995,17,inferred_from_species
 Pellacalyx cristatus,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--5 cm,3,3,minimum,cm,"Description, p.344",30,344,Dimension 2 of '10--17 × 3--5 cm' interpreted as width.,Madani_1995,3,inferred_from_species
@@ -681,7 +681,7 @@ Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves obov
 Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Medium-sized tree,tree,tree,mode,,"Description, p.344",30,344,,Madani_1995,tree,inferred_from_species
 Pellacalyx lobbii,species,species,,sometimes,Sabah and Sarawak,,,root_system_type,x,stilt-roots at times present,stilt-root,stilt_roots,mode,,"Description, p.344",30,344,,Madani_1995,stilt-root,inferred_from_species
 Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,plant_height,x,to 45 m tall,45,45,maximum,m,"Description, p.344",30,344,,Madani_1995,45,inferred_from_species
-Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,65 cm diameter,65,65,mean,cm,"Description, p.344",30,344,,Madani_1995,65,inferred_from_species
+Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,65 cm diameter,65,65,mean,cm,"Description, p.344",30,344,Trunk diameter; no height of measurement stated.,Madani_1995,65,inferred_from_species
 Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--17 cm,7,7,minimum,cm,"Description, p.344",30,344,Dimension 1 of '7--17 × 2--6 cm' interpreted as length.,Madani_1995,7,inferred_from_species
 Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--17 cm,17,17,maximum,cm,"Description, p.344",30,344,Dimension 1 of '7--17 × 2--6 cm' interpreted as length.,Madani_1995,17,inferred_from_species
 Pellacalyx lobbii,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--6 cm,2,2,minimum,cm,"Description, p.344",30,344,Dimension 2 of '7--17 × 2--6 cm' interpreted as width.,Madani_1995,2,inferred_from_species
@@ -721,7 +721,7 @@ Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,leaf_margin,x,mar
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves ovate-oblong to obovate-oblong,ovate oblong obovate,ovate oblong obovate,mode,,"Description, p.345",31,345,,Madani_1995,ovate oblong obovate,inferred_from_species
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small to medium-sized tree,tree,tree,mode,,"Description, p.345",31,345,,Madani_1995,tree,inferred_from_species
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.345",31,345,,Madani_1995,25,inferred_from_species
-Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,40 cm diameter,40,40,mean,cm,"Description, p.345",31,345,,Madani_1995,40,inferred_from_species
+Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,stem_diameter,x,40 cm diameter,40,40,mean,cm,"Description, p.345",31,345,Trunk diameter; no height of measurement stated.,Madani_1995,40,inferred_from_species
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--19 cm,9,9,minimum,cm,"Description, p.345",31,345,Dimension 1 of '9--19 × 3.5--7 cm' interpreted as length.,Madani_1995,9,inferred_from_species
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--19 cm,19,19,maximum,cm,"Description, p.345",31,345,Dimension 1 of '9--19 × 3.5--7 cm' interpreted as length.,Madani_1995,19,inferred_from_species
 Pellacalyx symphiodiscus,species,species,,,Sabah and Sarawak,,,leaf_width,x,3.5--7 cm,3.5,3.5,minimum,cm,"Description, p.345",31,345,Dimension 2 of '9--19 × 3.5--7 cm' interpreted as width.,Madani_1995,3.5,inferred_from_species
@@ -761,7 +761,7 @@ Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves n
 Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Medium-sized tree to 30 m tall,tree,tree,mode,,"Description, p.347",33,347,,Madani_1995,tree,inferred_from_species
 Rhizophora apiculata,species,species,genus,,,,,root_system_type,x,Small to medium-sized trees with conspicuous branching stilt-roots but no pneumatophores,stilt-root,stilt_roots,mode,,"Genus description, p.347",33,347,Copied from the Rhizophora description.,Madani_1995,stilt-root,inferred_from_genus
 Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.347",33,347,,Madani_1995,30,inferred_from_species
-Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,75 cm diameter,75,75,mean,cm,"Description, p.347",33,347,,Madani_1995,75,inferred_from_species
+Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,stem_diameter,x,75 cm diameter,75,75,mean,cm,"Description, p.347",33,347,Trunk diameter; no height of measurement stated.,Madani_1995,75,inferred_from_species
 Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--16 cm,7,7,minimum,cm,"Description, p.347",33,347,Dimension 1 of '7--16 × 3--7 cm' interpreted as length.,Madani_1995,7,inferred_from_species
 Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--16 cm,16,16,maximum,cm,"Description, p.347",33,347,Dimension 1 of '7--16 × 3--7 cm' interpreted as length.,Madani_1995,16,inferred_from_species
 Rhizophora apiculata,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--7 cm,3,3,minimum,cm,"Description, p.347",33,347,Dimension 2 of '7--16 × 3--7 cm' interpreted as width.,Madani_1995,3,inferred_from_species
@@ -859,7 +859,7 @@ Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,cor
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves elliptic to sublanceolate,elliptic sublanceolate,elliptical lanceolate,mode,,"Description, p.348",34,348,,Madani_1995,elliptic sublanceolate,inferred_from_species
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Small tree to 15 m tall,tree,tree,mode,,"Description, p.348",34,348,,Madani_1995,tree,inferred_from_species
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.348",34,348,,Madani_1995,15,inferred_from_species
-Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,25 cm diameter,25,25,mean,cm,"Description, p.348",34,348,,Madani_1995,25,inferred_from_species
+Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,stem_diameter,x,25 cm diameter,25,25,mean,cm,"Description, p.348",34,348,Trunk diameter; no height of measurement stated.,Madani_1995,25,inferred_from_species
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,leaf_length,x,6.5--12 cm,6.5,6.5,minimum,cm,"Description, p.348",34,348,Dimension 1 of '6.5--12 × 3--6 cm' interpreted as length.,Madani_1995,6.5,inferred_from_species
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,leaf_length,x,6.5--12 cm,12,12,maximum,cm,"Description, p.348",34,348,Dimension 1 of '6.5--12 × 3--6 cm' interpreted as length.,Madani_1995,12,inferred_from_species
 Rhizophora stylosa,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--6 cm,3,3,minimum,cm,"Description, p.348",34,348,Dimension 2 of '6.5--12 × 3--6 cm' interpreted as width.,Madani_1995,3,inferred_from_species

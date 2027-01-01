@@ -274,7 +274,7 @@ arborescens <- taxon(
     k("plant_growth_form", "tree", "tree", q = "usually"),
     k("plant_growth_form", "shrub", "shrub", q = "sometimes"),
     v("plant_height", "to 60 m"),
-    v("plant_diameter_breast_height", "to 120 cm")
+    v("stem_diameter", "to 120 cm")
   ),
   C(
     "buttresses if present to 1 m high",
@@ -331,7 +331,7 @@ cochinchinense <- taxon(
     k("plant_growth_form", "tree", "tree", q = "usually"),
     k("plant_growth_form", "shrub", "shrub", q = "sometimes"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 65 cm")
+    v("stem_diameter", "to 65 cm")
   ),
   C(
     "trunk sometimes with small buttresses and sometimes spiny",
@@ -387,7 +387,7 @@ formosum <- taxon(
     k("plant_growth_form", "tree", "tree", q = "usually"),
     k("plant_growth_form", "shrub", "shrub", q = "sometimes"),
     v("plant_height", "to 20 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "trunk sometimes spiny",
@@ -450,7 +450,7 @@ glaucum <- taxon(
     "to 10 m tall, rarely to 25 m tall and 45 cm diameter",
     v("plant_height", "to 10 m", q = "usually"),
     v("plant_height", "to 25 m", q = "rarely"),
-    v("plant_diameter_breast_height", "to 45 cm", q = "rarely")
+    v("stem_diameter", "to 45 cm", q = "rarely")
   ),
   C("Bark reddish brown, flaky", k("bark_colour"), k("bark_texture")),
   C(
@@ -494,7 +494,7 @@ maingayi <- taxon(
     "Tree or shrub, to 10 m tall and 10 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 10 m"),
-    v("plant_diameter_breast_height", "to 10 cm")
+    v("stem_diameter", "to 10 cm")
   ),
   C("often crooked", "trunk | shape"),
   C(
@@ -553,7 +553,7 @@ sumatranum <- taxon(
     "Tree or shrub, to 35 m tall and 60 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 35 m"),
-    v("plant_diameter_breast_height", "to 60 cm")
+    v("stem_diameter", "to 60 cm")
   ),
   C(
     "trunk sometimes with buttresses to 1 m high",

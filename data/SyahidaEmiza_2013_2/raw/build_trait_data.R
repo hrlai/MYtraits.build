@@ -599,7 +599,7 @@ champereia_manillana_var <- taxon(
     "Small tree to 10 m tall and 8 cm diameter or a shrub",
     k("plant_growth_form", "tree shrub", "tree shrub"),
     v("plant_height", "to 10 m"),
-    v("plant_diameter_breast_height", "to 8 cm")
+    v("stem_diameter", "to 8 cm")
   ),
   C(
     "petioles 2--5 mm long, c. 1 mm diameter or leaves subsessile",
@@ -795,7 +795,7 @@ melientha_suavis <- taxon(
     k("sex_type", "Dioecious", "dioecious"),
     k("plant_growth_form", "trees", "tree"),
     v("plant_height", "to 11 m"),
-    v("plant_diameter_breast_height", "to 10 cm")
+    v("stem_diameter", "to 10 cm")
   ),
   C(
     "crown narrow and spreading, branches drooping",

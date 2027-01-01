@@ -536,6 +536,9 @@ substitutions:
   - trait_name: vegetative_reproduction_ability
     find: stolons
     replace: vegetative
+  - trait_name: stem_growth_habit
+    find: straggling
+    replace: sprawling
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

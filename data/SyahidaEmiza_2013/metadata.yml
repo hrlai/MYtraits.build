@@ -702,9 +702,9 @@ traits:
     replicates: .na
     methods: |
       Petiole thickness.
-  - var_in: plant_diameter_breast_height
+  - var_in: stem_diameter
     unit_in: unit
-    trait_name: plant_diameter_breast_height
+    trait_name: stem_diameter
     entity_type: species
     value_type: value_type
     basis_of_value: measurement
@@ -1002,7 +1002,7 @@ questions:
   question2: |
     Galearia maingayi (p. 345): the trunk is printed "1.6--2 m diameter" for
     a medium-sized tree 20--27 m tall. Scored as printed with a note
-    (plant_diameter_breast_height, 2 rows). Is it a misprint, for example of
+    (stem_diameter, 2 rows). Is it a misprint, for example of
     girth or of 16--20 cm?
   question3: |
     Galearia fulva (p. 344): the seed is printed "c. 1 mm long" in a drupe

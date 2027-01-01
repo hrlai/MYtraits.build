@@ -360,7 +360,7 @@ score_chunk <- function(cl) {
       }
       d <- diam(x)
       if (!is.na(d)) {
-        dr <- num_rows("plant_diameter_breast_height", d, cq_text = x)
+        dr <- num_rows("stem_diameter", d, cq_text = x)
         # "Tree up to 30 m tall, 50 cm diameter": the height's "to" also bounds
         # the diameter in the next chunk
         if (

@@ -17,7 +17,7 @@ Annonaceae,family,species,,generally,,,,leaf_arrangement,x,generally alternate a
 Annonaceae,family,species,,rarely,,,,leaf_arrangement,x,rarely spiral,spiral,spiral,mode,,"Description, p.1",12,1,,Turner_2014,spiral,inferred_from_family
 Annonaceae,family,species,,,,,,leaf_compoundness,x,Leaves simple,simple,simple,mode,,"Description, p.1",12,1,,Turner_2014,simple,inferred_from_family
 Annonaceae,family,species,,generally,,,,leaf_phyllotaxis,x,generally alternate and distichous,alternate,alternate,mode,,"Description, p.1",12,1,,Turner_2014,alternate,inferred_from_family
-Annonaceae,family,species,,rarely,,,,plant_growth_form,x,rarely shrubs and shrublets but never truly herbaceous,shrubs,shrub,mode,,"Description, p.1",12,1,,Turner_2014,shrubs,inferred_from_family
+Annonaceae,family,species,,rarely,,,,plant_growth_form,x,rarely shrubs and shrublets but never truly herbaceous,shrubs shrublets,shrub subshrub,mode,,"Description, p.1",12,1,,Turner_2014,shrubs shrublets,inferred_from_family
 Annonaceae,family,species,,usually,,,,plant_growth_form,x,trees | treelets and woody climbers,trees treelets woody_climbers,tree climber_woody,mode,,"Description, p.1",12,1,,Turner_2014,trees treelets woody_climbers,inferred_from_family
 Annonaceae,family,species,,rarely,,,monocarp,fruit_dehiscence,x,indehiscent or rarely dehiscent,dehiscent,dehiscent,mode,,"Description, p.2",13,2,,Turner_2014,dehiscent,inferred_from_family
 Annonaceae,family,species,,usually,,,monocarp,fruit_dehiscence,x,indehiscent or rarely dehiscent,indehiscent,indehiscent,mode,,"Description, p.2",13,2,,Turner_2014,indehiscent,inferred_from_family
@@ -39,6 +39,7 @@ Cananga,genus,species,,,,,,flower_scent_production,x,very fragrant,fragrant,scen
 Cananga,genus,species,,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Description, p.21",32,21,,Turner_2014,bisexual,inferred_from_genus
 Cananga,genus,species,,,,,,inflorescence_type,x,inflorescences axillary,axillary,axillary,mode,,"Description, p.21",32,21,,Turner_2014,axillary,inferred_from_genus
 Cananga,genus,species,,,,,,plant_growth_form,x,trees,trees,tree,mode,,"Description, p.21",32,21,,Turner_2014,trees,inferred_from_genus
+Cananga,genus,species,,,,,,seed_surface_texture,x,pitted,pitted,pitted,mode,,"Description, p.21",32,21,,Turner_2014,pitted,inferred_from_genus
 Cyathocalyx,genus,species,,often,,,,flower_scent_production,x,often fragrant,fragrant,scent_produced,mode,,"Description, p.24",35,24,,Turner_2014,fragrant,inferred_from_genus
 Cyathocalyx,genus,species,,,,,,flower_structural_sex_type,x,flowers bisexual,bisexual,bisexual,mode,,"Description, p.24",35,24,,Turner_2014,bisexual,inferred_from_genus
 Cyathocalyx,genus,species,,,,,,leaf_arrangement,x,leaves distichous,distichous,distichous,mode,,"Description, p.24",35,24,,Turner_2014,distichous,inferred_from_genus
@@ -209,7 +210,7 @@ Popowia,genus,species,,,,,,flower_structural_sex_type,x,flowers bisexual,bisexua
 Popowia,genus,species,,,,,,leaf_base_shape,x,base cuneate | obtuse or rounded | slightly unequal,cuneate obtuse rounded unequal,cuneate obtuse rounded oblique,mode,,"Description, p.165",176,165,,Turner_2014,cuneate obtuse rounded unequal,inferred_from_genus
 Popowia,genus,species,,,,,,leaf_margin,x,margin entire,entire,entire,mode,,"Description, p.165",176,165,,Turner_2014,entire,inferred_from_genus
 Popowia,genus,species,,,,,,plant_growth_form,x,shrubs or trees,shrubs trees,shrub tree,mode,,"Description, p.165",176,165,,Turner_2014,shrubs trees,inferred_from_genus
-Popowia,genus,species,,,,,,seed_surface_texture,x,rugose or pitted and with or without a circumferential ridge,rugose,rough,mode,,"Description, p.165",176,165,,Turner_2014,rugose,inferred_from_genus
+Popowia,genus,species,,,,,,seed_surface_texture,x,rugose or pitted and with or without a circumferential ridge,rugose pitted,rough pitted,mode,,"Description, p.165",176,165,,Turner_2014,rugose pitted,inferred_from_genus
 Popowia,genus,species,,,,,,flower_ovules_per_functional_carpel_count,x,ovules 2--4 in each carpel,2,2,minimum,{count},"Description, p.165",176,165,,Turner_2014,2,inferred_from_genus
 Popowia,genus,species,,,,,,flower_ovules_per_functional_carpel_count,x,ovules 2--4 in each carpel,4,4,maximum,{count},"Description, p.165",176,165,,Turner_2014,4,inferred_from_genus
 Popowia,genus,species,,,,,monocarp,seeds_per_fruit,x,Seeds 1--4 in each monocarp,1,1,minimum,{count}/{count},"Description, p.165",176,165,Monocarp (fruitlet of the apocarpous fruit) scored as the fruit.,Turner_2014,1,inferred_from_genus
@@ -266,7 +267,7 @@ Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,bas
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate to elliptic,ovate elliptic,ovate elliptical,mode,,"Description, p.12",23,12,,Turner_2014,ovate elliptic,inferred_from_species
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.12",23,12,,Turner_2014,tree,inferred_from_species
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 16 m tall,16,16,maximum,m,"Description, p.12",23,12,,Turner_2014,16,inferred_from_species
-Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,c. 20 cm,20,20,mean,cm,"Description, p.12",23,12,,Turner_2014,20,inferred_from_species
+Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,c. 20 cm,20,20,mean,cm,"Description, p.12",23,12,Trunk diameter; no height of measurement stated.,Turner_2014,20,inferred_from_species
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--13 cm,4,4,minimum,cm,"Description, p.12",23,12,Dimension 1 of '4--13 × 1.5--5 cm' interpreted as length.,Turner_2014,4,inferred_from_species
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--13 cm,13,13,maximum,cm,"Description, p.12",23,12,Dimension 1 of '4--13 × 1.5--5 cm' interpreted as length.,Turner_2014,13,inferred_from_species
 Alphonsea borneensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--5 cm,1.5,1.5,minimum,cm,"Description, p.12",23,12,Dimension 2 of '4--13 × 1.5--5 cm' interpreted as width.,Turner_2014,1.5,inferred_from_species
@@ -315,12 +316,13 @@ Alphonsea javanica,species,species,genus,,,,,flower_structural_sex_type,x,flower
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,flower_colour,x,Flowers yellow or greenish yellow,yellow green,yellow_orange green,mode,,"Description, p.13",24,13,,Turner_2014,yellow green,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,Flowers yellow or greenish yellow,yellow green,yellow green,mode,,"Description, p.13",24,13,,Turner_2014,yellow green,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.13",24,13,,Turner_2014,acuminate,inferred_from_species
-Alphonsea javanica,species,species,,rarely,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse or more rarely rounded,acute obtuse rounded,acute obtuse rounded,mode,,"Description, p.13",24,13,,Turner_2014,acute obtuse rounded,inferred_from_species
+Alphonsea javanica,species,species,,rarely,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse or more rarely rounded,rounded,rounded,mode,,"Description, p.13",24,13,,Turner_2014,rounded,inferred_from_species
+Alphonsea javanica,species,species,,usually,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse or more rarely rounded,acute obtuse,acute obtuse,mode,,"Description, p.13",24,13,,Turner_2014,acute obtuse,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to narrowly ovate or ovate-lanceolate,elliptic narrowly_ovate ovate lanceolate,elliptical narrowly_ovate ovate lanceolate,mode,,"Description, p.13",24,13,,Turner_2014,elliptic narrowly_ovate ovate lanceolate,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.13",24,13,,Turner_2014,tree,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,plant_height,x,10--30 m tall,10,10,minimum,m,"Description, p.13",24,13,,Turner_2014,10,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,plant_height,x,10--30 m tall,30,30,maximum,m,"Description, p.13",24,13,,Turner_2014,30,inferred_from_species
-Alphonsea javanica,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,c. 35 cm,35,35,mean,cm,"Description, p.13",24,13,,Turner_2014,35,inferred_from_species
+Alphonsea javanica,species,species,,,Sabah and Sarawak,,,stem_diameter,x,c. 35 cm,35,35,mean,cm,"Description, p.13",24,13,Trunk diameter; no height of measurement stated.,Turner_2014,35,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,8,8,minimum,cm,"Description, p.13",24,13,Dimension 1 of '8--19 × 2.5--7.5 cm' interpreted as length.,Turner_2014,8,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,19,19,maximum,cm,"Description, p.13",24,13,Dimension 1 of '8--19 × 2.5--7.5 cm' interpreted as length.,Turner_2014,19,inferred_from_species
 Alphonsea javanica,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--7.5 cm,2.5,2.5,minimum,cm,"Description, p.13",24,13,Dimension 2 of '8--19 × 2.5--7.5 cm' interpreted as width.,Turner_2014,2.5,inferred_from_species
@@ -353,7 +355,7 @@ Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades o
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.15",26,15,,Turner_2014,tree,inferred_from_species
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,plant_height,x,15--27 m tall,15,15,minimum,m,"Description, p.15",26,15,,Turner_2014,15,inferred_from_species
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,plant_height,x,15--27 m tall,27,27,maximum,m,"Description, p.15",26,15,,Turner_2014,27,inferred_from_species
-Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 30 cm,30,30,maximum,cm,"Description, p.15",26,15,,Turner_2014,30,inferred_from_species
+Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 30 cm,30,30,maximum,cm,"Description, p.15",26,15,Trunk diameter; no height of measurement stated.,Turner_2014,30,inferred_from_species
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,5.5--13.5 cm,5.5,5.5,minimum,cm,"Description, p.15",26,15,Dimension 1 of '5.5--13.5 × 2--5 cm' interpreted as length.,Turner_2014,5.5,inferred_from_species
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,5.5--13.5 cm,13.5,13.5,maximum,cm,"Description, p.15",26,15,Dimension 1 of '5.5--13.5 × 2--5 cm' interpreted as length.,Turner_2014,13.5,inferred_from_species
 Alphonsea johorensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--5 cm,2,2,minimum,cm,"Description, p.15",26,15,Dimension 2 of '5.5--13.5 × 2--5 cm' interpreted as width.,Turner_2014,2,inferred_from_species
@@ -382,7 +384,7 @@ Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades narrowly elliptic or ovate-lanceolate,narrowly_elliptic ovate lanceolate,narrowly_elliptical ovate lanceolate,mode,,"Description, p.17",28,17,,Turner_2014,narrowly_elliptic ovate lanceolate,inferred_from_species
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.17",28,17,,Turner_2014,tree,inferred_from_species
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.17",28,17,,Turner_2014,15,inferred_from_species
-Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 35 cm,35,35,maximum,cm,"Description, p.17",28,17,,Turner_2014,35,inferred_from_species
+Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 35 cm,35,35,maximum,cm,"Description, p.17",28,17,Trunk diameter; no height of measurement stated.,Turner_2014,35,inferred_from_species
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,4.5--13 cm,4.5,4.5,minimum,cm,"Description, p.17",28,17,Dimension 1 of '4.5--13 × 2--5.5 cm' interpreted as length.,Turner_2014,4.5,inferred_from_species
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,4.5--13 cm,13,13,maximum,cm,"Description, p.17",28,17,Dimension 1 of '4.5--13 × 2--5.5 cm' interpreted as length.,Turner_2014,13,inferred_from_species
 Alphonsea kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--5.5 cm,2,2,minimum,cm,"Description, p.17",28,17,Dimension 2 of '4.5--13 × 2--5.5 cm' interpreted as width.,Turner_2014,2,inferred_from_species
@@ -489,7 +491,7 @@ Cananga odorata,species,species,,usually,Sabah and Sarawak,,,leaf_base_shape,x,b
 Cananga odorata,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate to ovate-oblong or ovate-lanceolate,ovate oblong lanceolate,ovate oblong lanceolate,mode,,"Description, p.22",33,22,,Turner_2014,ovate oblong lanceolate,inferred_from_species
 Cananga odorata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.22",33,22,,Turner_2014,tree,inferred_from_species
 Cananga odorata,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoidal,ellipsoid,ellipsoid,mode,,"Description, p.22",33,22,,Turner_2014,ellipsoid,inferred_from_species
-Cananga odorata,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.22",33,22,,Turner_2014,smooth,inferred_from_species
+Cananga odorata,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x,smooth | irregularly pitted,smooth pitted,smooth pitted,mode,,"Description, p.22",33,22,,Turner_2014,smooth pitted,inferred_from_species
 Cananga odorata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.22",33,22,,Turner_2014,30,inferred_from_species
 Cananga odorata,species,species,,,Sabah and Sarawak,,,leaf_length,x,8.5--20 cm,8.5,8.5,minimum,cm,"Description, p.22",33,22,Dimension 1 of '8.5--20 × 3--9 cm' interpreted as length.,Turner_2014,8.5,inferred_from_species
 Cananga odorata,species,species,,,Sabah and Sarawak,,,leaf_length,x,8.5--20 cm,20,20,maximum,cm,"Description, p.22",33,22,Dimension 1 of '8.5--20 × 3--9 cm' interpreted as length.,Turner_2014,20,inferred_from_species
@@ -2336,7 +2338,7 @@ Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate to lanceolate,ovate lanceolate,ovate lanceolate,mode,,"Description, p.94",105,94,,Turner_2014,ovate lanceolate,inferred_from_species
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or small tree,treelet tree,tree,mode,,"Description, p.94",105,94,,Turner_2014,treelet tree,inferred_from_species
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.94",105,94,,Turner_2014,20,inferred_from_species
-Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 10 cm,10,10,maximum,cm,"Description, p.94",105,94,,Turner_2014,10,inferred_from_species
+Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 10 cm,10,10,maximum,cm,"Description, p.94",105,94,Trunk diameter; no height of measurement stated.,Turner_2014,10,inferred_from_species
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--21 cm,9,9,minimum,cm,"Description, p.94",105,94,Dimension 1 of '9--21 × 4.5--11 cm' interpreted as length.,Turner_2014,9,inferred_from_species
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,leaf_length,x,9--21 cm,21,21,maximum,cm,"Description, p.94",105,94,Dimension 1 of '9--21 × 4.5--11 cm' interpreted as length.,Turner_2014,21,inferred_from_species
 Mitrephora amdjahii,species,species,,,Sabah and Sarawak,,,leaf_width,x,4.5--11 cm,4.5,4.5,minimum,cm,"Description, p.94",105,94,Dimension 2 of '9--21 × 4.5--11 cm' interpreted as width.,Turner_2014,4.5,inferred_from_species
@@ -2377,7 +2379,7 @@ Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to ovate,elliptic ovate,elliptical ovate,mode,,"Description, p.95",106,95,,Turner_2014,elliptic ovate,inferred_from_species
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.95",106,95,,Turner_2014,tree,inferred_from_species
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.95",106,95,,Turner_2014,25,inferred_from_species
-Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 60 cm,60,60,maximum,cm,"Description, p.95",106,95,,Turner_2014,60,inferred_from_species
+Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 60 cm,60,60,maximum,cm,"Description, p.95",106,95,Trunk diameter; no height of measurement stated.,Turner_2014,60,inferred_from_species
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--20 cm,8,8,minimum,cm,"Description, p.95",106,95,Dimension 1 of '8--20 × 4--11 cm' interpreted as length.,Turner_2014,8,inferred_from_species
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--20 cm,20,20,maximum,cm,"Description, p.95",106,95,Dimension 1 of '8--20 × 4--11 cm' interpreted as length.,Turner_2014,20,inferred_from_species
 Mitrephora clemensiorum,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--11 cm,4,4,minimum,cm,"Description, p.95",106,95,Dimension 2 of '8--20 × 4--11 cm' interpreted as width.,Turner_2014,4,inferred_from_species
@@ -2414,7 +2416,7 @@ Mitrephora fragrans,species,species,genus,,,,,flower_structural_sex_type,x,flowe
 Mitrephora fragrans,species,species,genus,,,,monocarp,fruit_dehiscence,x,monocarps indehiscent,indehiscent,indehiscent,mode,,"Genus description, p.92",103,92,Copied from the Mitrephora description.,Turner_2014,indehiscent,inferred_from_genus
 Mitrephora fragrans,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.95",106,95,,Turner_2014,tree,inferred_from_species
 Mitrephora fragrans,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.95",106,95,,Turner_2014,40,inferred_from_species
-Mitrephora fragrans,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 50 cm,50,50,maximum,cm,"Description, p.95",106,95,,Turner_2014,50,inferred_from_species
+Mitrephora fragrans,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 50 cm,50,50,maximum,cm,"Description, p.95",106,95,Trunk diameter; no height of measurement stated.,Turner_2014,50,inferred_from_species
 Mitrephora fragrans,species,species,,,Sabah and Sarawak,,inner petals,flower_colour,x,inner petals white or yellow with longitudinal pink or red stripes,white yellow,white_cream yellow_orange,mode,,"Description, p.96",107,96,,Turner_2014,white yellow,inferred_from_species
 Mitrephora fragrans,species,species,,,Sabah and Sarawak,,inner petals,flower_colour_detailed,x,inner petals white or yellow with longitudinal pink or red stripes,white yellow,white yellow,mode,,"Description, p.96",107,96,,Turner_2014,white yellow,inferred_from_species
 Mitrephora fragrans,species,species,,,Sabah and Sarawak,,outer petals,flower_colour,x,outer petals white turning bright yellow,white yellow,white_cream yellow_orange,mode,,"Description, p.96",107,96,,Turner_2014,white yellow,inferred_from_species
@@ -2459,7 +2461,7 @@ Mitrephora glabra,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base c
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades narrowly elliptic or lanceolate,narrowly_elliptic lanceolate,narrowly_elliptical lanceolate,mode,,"Description, p.96",107,96,,Turner_2014,narrowly_elliptic lanceolate,inferred_from_species
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,small to medium-sized tree,tree,tree,mode,,"Description, p.96",107,96,,Turner_2014,tree,inferred_from_species
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.96",107,96,,Turner_2014,20,inferred_from_species
-Mitrephora glabra,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 40 cm,40,40,maximum,cm,"Description, p.96",107,96,,Turner_2014,40,inferred_from_species
+Mitrephora glabra,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 40 cm,40,40,maximum,cm,"Description, p.96",107,96,Trunk diameter; no height of measurement stated.,Turner_2014,40,inferred_from_species
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,leaf_length,x,6.5--25 cm,6.5,6.5,minimum,cm,"Description, p.96",107,96,Dimension 1 of '6.5--25 × 1.5--6.5 cm' interpreted as length.,Turner_2014,6.5,inferred_from_species
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,leaf_length,x,6.5--25 cm,25,25,maximum,cm,"Description, p.96",107,96,Dimension 1 of '6.5--25 × 1.5--6.5 cm' interpreted as length.,Turner_2014,25,inferred_from_species
 Mitrephora glabra,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--6.5 cm,1.5,1.5,minimum,cm,"Description, p.96",107,96,Dimension 2 of '6.5--25 × 1.5--6.5 cm' interpreted as width.,Turner_2014,1.5,inferred_from_species
@@ -2586,7 +2588,7 @@ Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate to lanceolate,ovate lanceolate,ovate lanceolate,mode,,"Description, p.100",111,100,,Turner_2014,ovate lanceolate,inferred_from_species
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.100",111,100,,Turner_2014,tree,inferred_from_species
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.100",111,100,,Turner_2014,20,inferred_from_species
-Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 25 cm,25,25,maximum,cm,"Description, p.100",111,100,,Turner_2014,25,inferred_from_species
+Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 25 cm,25,25,maximum,cm,"Description, p.100",111,100,Trunk diameter; no height of measurement stated.,Turner_2014,25,inferred_from_species
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--21.5 cm,5,5,minimum,cm,"Description, p.100",111,100,Dimension 1 of '5--21.5 × 1.5--9.5 cm' interpreted as length.,Turner_2014,5,inferred_from_species
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--21.5 cm,21.5,21.5,maximum,cm,"Description, p.100",111,100,Dimension 1 of '5--21.5 × 1.5--9.5 cm' interpreted as length.,Turner_2014,21.5,inferred_from_species
 Mitrephora maingayi,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--9.5 cm,1.5,1.5,minimum,cm,"Description, p.100",111,100,Dimension 2 of '5--21.5 × 1.5--9.5 cm' interpreted as width.,Turner_2014,1.5,inferred_from_species
@@ -2669,7 +2671,7 @@ Mitrephora vittata,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base 
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic or ovate,elliptic ovate,elliptical ovate,mode,,"Description, p.103",114,103,,Turner_2014,elliptic ovate,inferred_from_species
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or small tree,treelet tree,tree,mode,,"Description, p.103",114,103,,Turner_2014,treelet tree,inferred_from_species
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,plant_height,x,to 9 m tall,9,9,maximum,m,"Description, p.103",114,103,,Turner_2014,9,inferred_from_species
-Mitrephora vittata,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 20 cm,20,20,maximum,cm,"Description, p.103",114,103,,Turner_2014,20,inferred_from_species
+Mitrephora vittata,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 20 cm,20,20,maximum,cm,"Description, p.103",114,103,Trunk diameter; no height of measurement stated.,Turner_2014,20,inferred_from_species
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--27 cm,10,10,minimum,cm,"Description, p.103",114,103,Dimension 1 of '10--27 × 4--9 cm' interpreted as length.,Turner_2014,10,inferred_from_species
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,leaf_length,x,10--27 cm,27,27,maximum,cm,"Description, p.103",114,103,Dimension 1 of '10--27 × 4--9 cm' interpreted as length.,Turner_2014,27,inferred_from_species
 Mitrephora vittata,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--9 cm,4,4,minimum,cm,"Description, p.103",114,103,Dimension 2 of '10--27 × 4--9 cm' interpreted as width.,Turner_2014,4,inferred_from_species
@@ -2698,7 +2700,7 @@ Mitrephora woodii,species,species,genus,,,,,flower_structural_sex_type,x,flowers
 Mitrephora woodii,species,species,genus,,,,monocarp,fruit_dehiscence,x,monocarps indehiscent,indehiscent,indehiscent,mode,,"Genus description, p.92",103,92,Copied from the Mitrephora description.,Turner_2014,indehiscent,inferred_from_genus
 Mitrephora woodii,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.103",114,103,,Turner_2014,tree,inferred_from_species
 Mitrephora woodii,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.103",114,103,,Turner_2014,15,inferred_from_species
-Mitrephora woodii,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 50 cm,50,50,maximum,cm,"Description, p.103",114,103,,Turner_2014,50,inferred_from_species
+Mitrephora woodii,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 50 cm,50,50,maximum,cm,"Description, p.103",114,103,Trunk diameter; no height of measurement stated.,Turner_2014,50,inferred_from_species
 Mitrephora woodii,species,species,,,Sabah and Sarawak,,inner petals,flower_colour,x,inner petals yellow,yellow,yellow_orange,mode,,"Description, p.104",115,104,,Turner_2014,yellow,inferred_from_species
 Mitrephora woodii,species,species,,,Sabah and Sarawak,,inner petals,flower_colour_detailed,x,inner petals yellow,yellow,yellow,mode,,"Description, p.104",115,104,,Turner_2014,yellow,inferred_from_species
 Mitrephora woodii,species,species,,,Sabah and Sarawak,,outer petals,flower_colour,x,outer petals yellow,yellow,yellow_orange,mode,,"Description, p.104",115,104,,Turner_2014,yellow,inferred_from_species
@@ -2862,7 +2864,7 @@ Monoon congestum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,
 Monoon congestum,species,species,,,Sabah and Sarawak,,,stem_base_form,x,to 1 m diameter with low buttresses,buttressed,buttressed,mode,,"Description, p.111",122,111,,Turner_2014,buttressed,inferred_from_species
 Monoon congestum,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.111",122,111,,Turner_2014,glabrous,inferred_from_species
 Monoon congestum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 25 m tall,25,25,maximum,m,"Description, p.111",122,111,,Turner_2014,25,inferred_from_species
-Monoon congestum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 1 m,1,1,maximum,m,"Description, p.111",122,111,,Turner_2014,1,inferred_from_species
+Monoon congestum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 1 m,1,1,maximum,m,"Description, p.111",122,111,Trunk diameter; no height of measurement stated.,Turner_2014,1,inferred_from_species
 Monoon congestum,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--13 cm,5,5,minimum,cm,"Description, p.111",122,111,Dimension 1 of '5--13 × 2.5--8.5 cm' interpreted as length.,Turner_2014,5,inferred_from_species
 Monoon congestum,species,species,,,Sabah and Sarawak,,,leaf_length,x,5--13 cm,13,13,maximum,cm,"Description, p.111",122,111,Dimension 1 of '5--13 × 2.5--8.5 cm' interpreted as length.,Turner_2014,13,inferred_from_species
 Monoon congestum,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--8.5 cm,2.5,2.5,minimum,cm,"Description, p.111",122,111,Dimension 2 of '5--13 × 2.5--8.5 cm' interpreted as width.,Turner_2014,2.5,inferred_from_species
@@ -2884,7 +2886,7 @@ Monoon coriaceum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ellip
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.111",122,111,,Turner_2014,tree,inferred_from_species
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.111",122,111,,Turner_2014,glabrous,inferred_from_species
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.111",122,111,,Turner_2014,15,inferred_from_species
-Monoon coriaceum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 25 cm,25,25,maximum,cm,"Description, p.111",122,111,,Turner_2014,25,inferred_from_species
+Monoon coriaceum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 25 cm,25,25,maximum,cm,"Description, p.111",122,111,Trunk diameter; no height of measurement stated.,Turner_2014,25,inferred_from_species
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,leaf_length,x,18--35 cm,18,18,minimum,cm,"Description, p.111",122,111,Dimension 1 of '18--35 × 7--15 cm' interpreted as length.,Turner_2014,18,inferred_from_species
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,leaf_length,x,18--35 cm,35,35,maximum,cm,"Description, p.111",122,111,Dimension 1 of '18--35 × 7--15 cm' interpreted as length.,Turner_2014,35,inferred_from_species
 Monoon coriaceum,species,species,,,Sabah and Sarawak,,,leaf_width,x,7--15 cm,7,7,minimum,cm,"Description, p.111",122,111,Dimension 2 of '18--35 × 7--15 cm' interpreted as width.,Turner_2014,7,inferred_from_species
@@ -2943,7 +2945,7 @@ Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic-oblong,elliptic oblong,elliptical oblong,mode,,"Description, p.113",124,113,,Turner_2014,elliptic oblong,inferred_from_species
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.113",124,113,,Turner_2014,tree,inferred_from_species
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.113",124,113,,Turner_2014,15,inferred_from_species
-Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,c. 15 cm,15,15,mean,cm,"Description, p.113",124,113,,Turner_2014,15,inferred_from_species
+Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,c. 15 cm,15,15,mean,cm,"Description, p.113",124,113,Trunk diameter; no height of measurement stated.,Turner_2014,15,inferred_from_species
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,leaf_length,x,20--40 cm,20,20,minimum,cm,"Description, p.113",124,113,Dimension 1 of '20--40 × 7--17 cm' interpreted as length.,Turner_2014,20,inferred_from_species
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,leaf_length,x,20--40 cm,40,40,maximum,cm,"Description, p.113",124,113,Dimension 1 of '20--40 × 7--17 cm' interpreted as length.,Turner_2014,40,inferred_from_species
 Monoon grandiflorum,species,species,,,Sabah and Sarawak,,,leaf_width,x,7--17 cm,7,7,minimum,cm,"Description, p.113",124,113,Dimension 2 of '20--40 × 7--17 cm' interpreted as width.,Turner_2014,7,inferred_from_species
@@ -3052,7 +3054,7 @@ Monoon paradoxum,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base ac
 Monoon paradoxum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades narrowly elliptic | oblong-elliptic | oblong-obovate or oblanceolate,narrowly_elliptic oblong elliptic obovate oblanceolate,narrowly_elliptical oblong elliptical obovate oblanceolate,mode,,"Description, p.117",128,117,,Turner_2014,narrowly_elliptic oblong elliptic obovate oblanceolate,inferred_from_species
 Monoon paradoxum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or tree,treelet tree,tree,mode,,"Description, p.117",128,117,,Turner_2014,treelet tree,inferred_from_species
 Monoon paradoxum,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.117",128,117,,Turner_2014,30,inferred_from_species
-Monoon paradoxum,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 45 cm,45,45,maximum,cm,"Description, p.117",128,117,,Turner_2014,45,inferred_from_species
+Monoon paradoxum,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 45 cm,45,45,maximum,cm,"Description, p.117",128,117,Trunk diameter; no height of measurement stated.,Turner_2014,45,inferred_from_species
 Monoon paradoxum,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(10--)25--38 cm,25,25,minimum,cm,"Description, p.117",128,117,Dimension 1 of '(10--)25--38 × (3--)6.5--16 cm' interpreted as length.,Turner_2014,25,inferred_from_species
 Monoon paradoxum,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(10--)25--38 cm,38,38,maximum,cm,"Description, p.117",128,117,Dimension 1 of '(10--)25--38 × (3--)6.5--16 cm' interpreted as length.,Turner_2014,38,inferred_from_species
 Monoon paradoxum,species,species,,extreme_range,Sabah and Sarawak,,,leaf_length,x,(10--)25--38 cm,10,10,minimum,cm,"Description, p.117",128,117,Dimension 1 of '(10--)25--38 × (3--)6.5--16 cm' interpreted as length.,Turner_2014,10,inferred_from_species
@@ -3135,7 +3137,7 @@ Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,leaf_base_shape,
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to obovate,elliptic obovate,elliptical obovate,mode,,"Description, p.122",133,122,,Turner_2014,elliptic obovate,inferred_from_species
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.122",133,122,,Turner_2014,tree,inferred_from_species
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.122",133,122,,Turner_2014,30,inferred_from_species
-Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 40 cm,40,40,maximum,cm,"Description, p.122",133,122,,Turner_2014,40,inferred_from_species
+Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 40 cm,40,40,maximum,cm,"Description, p.122",133,122,Trunk diameter; no height of measurement stated.,Turner_2014,40,inferred_from_species
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,leaf_length,x,8.5--35 cm,8.5,8.5,minimum,cm,"Description, p.122",133,122,Dimension 1 of '8.5--35 × 4--13 cm' interpreted as length.,Turner_2014,8.5,inferred_from_species
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,leaf_length,x,8.5--35 cm,35,35,maximum,cm,"Description, p.122",133,122,Dimension 1 of '8.5--35 × 4--13 cm' interpreted as length.,Turner_2014,35,inferred_from_species
 Neo-uvaria acuminatissima,species,species,,,Sabah and Sarawak,,,leaf_width,x,4--13 cm,4,4,minimum,cm,"Description, p.122",133,122,Dimension 2 of '8.5--35 × 4--13 cm' interpreted as width.,Turner_2014,4,inferred_from_species
@@ -3166,7 +3168,7 @@ Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,leaf_base_shape,
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate | elliptic | ovate-lanceolate or lanceolate,ovate elliptic lanceolate,ovate elliptical lanceolate,mode,,"Description, p.124",135,124,,Turner_2014,ovate elliptic lanceolate,inferred_from_species
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.124",135,124,,Turner_2014,tree,inferred_from_species
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,plant_height,x,to 20 m tall,20,20,maximum,m,"Description, p.124",135,124,,Turner_2014,20,inferred_from_species
-Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 20 cm,20,20,maximum,cm,"Description, p.124",135,124,,Turner_2014,20,inferred_from_species
+Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 20 cm,20,20,maximum,cm,"Description, p.124",135,124,Trunk diameter; no height of measurement stated.,Turner_2014,20,inferred_from_species
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,leaf_length,x,9.5--21 cm,9.5,9.5,minimum,cm,"Description, p.124",135,124,Dimension 1 of '9.5--21 × 3--9 cm' interpreted as length.,Turner_2014,9.5,inferred_from_species
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,leaf_length,x,9.5--21 cm,21,21,maximum,cm,"Description, p.124",135,124,Dimension 1 of '9.5--21 × 3--9 cm' interpreted as length.,Turner_2014,21,inferred_from_species
 Neo-uvaria parallelivenia,species,species,,,Sabah and Sarawak,,,leaf_width,x,3--9 cm,3,3,minimum,cm,"Description, p.124",135,124,Dimension 2 of '9.5--21 × 3--9 cm' interpreted as width.,Turner_2014,3,inferred_from_species
@@ -3655,7 +3657,7 @@ Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,ba
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades oblong to oblong-oblanceolate,oblong oblanceolate,oblong oblanceolate,mode,,"Description, p.144",155,144,,Turner_2014,oblong oblanceolate,inferred_from_species
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or small tree,treelet tree,tree,mode,,"Description, p.144",155,144,,Turner_2014,treelet tree,inferred_from_species
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 5 m tall,5,5,maximum,m,"Description, p.144",155,144,,Turner_2014,5,inferred_from_species
-Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 4 cm,4,4,maximum,cm,"Description, p.144",155,144,,Turner_2014,4,inferred_from_species
+Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 4 cm,4,4,maximum,cm,"Description, p.144",155,144,Trunk diameter; no height of measurement stated.,Turner_2014,4,inferred_from_species
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,3--22 cm,3,3,minimum,cm,"Description, p.144",155,144,Dimension 1 of '3--22 × 1.5--6 cm' interpreted as length.,Turner_2014,3,inferred_from_species
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,3--22 cm,22,22,maximum,cm,"Description, p.144",155,144,Dimension 1 of '3--22 × 1.5--6 cm' interpreted as length.,Turner_2014,22,inferred_from_species
 Polyalthia borneensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--6 cm,1.5,1.5,minimum,cm,"Description, p.144",155,144,Dimension 2 of '3--22 × 1.5--6 cm' interpreted as width.,Turner_2014,1.5,inferred_from_species
@@ -3716,7 +3718,7 @@ Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades 
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or tree,treelet tree,tree,mode,,"Description, p.146",157,146,,Turner_2014,treelet tree,inferred_from_species
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,seed_shape,x,spherical or hemispherical,hemispherical,hemispheric,mode,,"Description, p.146",157,146,,Turner_2014,hemispherical,inferred_from_species
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.146",157,146,,Turner_2014,15,inferred_from_species
-Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 10 cm,10,10,maximum,cm,"Description, p.146",157,146,,Turner_2014,10,inferred_from_species
+Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 10 cm,10,10,maximum,cm,"Description, p.146",157,146,Trunk diameter; no height of measurement stated.,Turner_2014,10,inferred_from_species
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--18 cm,4,4,minimum,cm,"Description, p.146",157,146,Dimension 1 of '4--18 × 1.5--5 cm' interpreted as length.,Turner_2014,4,inferred_from_species
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--18 cm,18,18,maximum,cm,"Description, p.146",157,146,Dimension 1 of '4--18 × 1.5--5 cm' interpreted as length.,Turner_2014,18,inferred_from_species
 Polyalthia cauliflora,species,species,,,Sabah and Sarawak,,,leaf_width,x,1.5--5 cm,1.5,1.5,minimum,cm,"Description, p.146",157,146,Dimension 2 of '4--18 × 1.5--5 cm' interpreted as width.,Turner_2014,1.5,inferred_from_species
@@ -3907,7 +3909,7 @@ Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades 
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or small tree,treelet tree,tree,mode,,"Description, p.151",162,151,,Turner_2014,treelet tree,inferred_from_species
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,seed_shape,x,hemispherical,hemispherical,hemispheric,mode,,"Description, p.151",162,151,,Turner_2014,hemispherical,inferred_from_species
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,plant_height,x,to 7 m tall,7,7,maximum,m,"Description, p.151",162,151,,Turner_2014,7,inferred_from_species
-Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 10 cm,10,10,maximum,cm,"Description, p.151",162,151,,Turner_2014,10,inferred_from_species
+Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 10 cm,10,10,maximum,cm,"Description, p.151",162,151,Trunk diameter; no height of measurement stated.,Turner_2014,10,inferred_from_species
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,leaf_length,x,11.5--39 cm,11.5,11.5,minimum,cm,"Description, p.151",162,151,Dimension 1 of '11.5--39 × 3.5--16 cm' interpreted as length.,Turner_2014,11.5,inferred_from_species
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,leaf_length,x,11.5--39 cm,39,39,maximum,cm,"Description, p.151",162,151,Dimension 1 of '11.5--39 × 3.5--16 cm' interpreted as length.,Turner_2014,39,inferred_from_species
 Polyalthia ichthyosma,species,species,,,Sabah and Sarawak,,,leaf_width,x,3.5--16 cm,3.5,3.5,minimum,cm,"Description, p.151",162,151,Dimension 2 of '11.5--39 × 3.5--16 cm' interpreted as width.,Turner_2014,3.5,inferred_from_species
@@ -3984,7 +3986,7 @@ Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades narrowly elliptic,narrowly_elliptic,narrowly_elliptical,mode,,"Description, p.152",163,152,,Turner_2014,narrowly_elliptic,inferred_from_species
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,small tree,tree,tree,mode,,"Description, p.152",163,152,,Turner_2014,tree,inferred_from_species
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 9 m tall,9,9,maximum,m,"Description, p.152",163,152,,Turner_2014,9,inferred_from_species
-Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 20 cm,20,20,maximum,cm,"Description, p.152",163,152,,Turner_2014,20,inferred_from_species
+Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 20 cm,20,20,maximum,cm,"Description, p.152",163,152,Trunk diameter; no height of measurement stated.,Turner_2014,20,inferred_from_species
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,8,8,minimum,cm,"Description, p.152",163,152,Dimension 1 of '8--19 × 2--5 cm' interpreted as length.,Turner_2014,8,inferred_from_species
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,19,19,maximum,cm,"Description, p.152",163,152,Dimension 1 of '8--19 × 2--5 cm' interpreted as length.,Turner_2014,19,inferred_from_species
 Polyalthia kinabaluensis,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--5 cm,2,2,minimum,cm,"Description, p.152",163,152,Dimension 2 of '8--19 × 2--5 cm' interpreted as width.,Turner_2014,2,inferred_from_species
@@ -4079,7 +4081,7 @@ Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,treelet or small tree,treelet tree,tree,mode,,"Description, p.156",167,156,,Turner_2014,treelet tree,inferred_from_species
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,stem_hairs,x,glabrous,glabrous,glabrous,mode,,"Description, p.156",167,156,,Turner_2014,glabrous,inferred_from_species
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.156",167,156,,Turner_2014,15,inferred_from_species
-Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 18 cm,18,18,maximum,cm,"Description, p.156",167,156,,Turner_2014,18,inferred_from_species
+Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 18 cm,18,18,maximum,cm,"Description, p.156",167,156,Trunk diameter; no height of measurement stated.,Turner_2014,18,inferred_from_species
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,8,8,minimum,cm,"Description, p.156",167,156,Dimension 1 of '8--19 × 2--6 cm' interpreted as length.,Turner_2014,8,inferred_from_species
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,leaf_length,x,8--19 cm,19,19,maximum,cm,"Description, p.156",167,156,Dimension 1 of '8--19 × 2--6 cm' interpreted as length.,Turner_2014,19,inferred_from_species
 Polyalthia miliusoides,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--6 cm,2,2,minimum,cm,"Description, p.156",167,156,Dimension 2 of '8--19 × 2--6 cm' interpreted as width.,Turner_2014,2,inferred_from_species
@@ -4328,7 +4330,7 @@ Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades e
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.163",174,163,,Turner_2014,tree,inferred_from_species
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,seed_shape,x,round or ovoid and flat,ovoid,ovoid,mode,,"Description, p.163",174,163,,Turner_2014,ovoid,inferred_from_species
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,plant_height,x,to 15 m tall,15,15,maximum,m,"Description, p.163",174,163,,Turner_2014,15,inferred_from_species
-Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 12 cm,12,12,maximum,cm,"Description, p.163",174,163,,Turner_2014,12,inferred_from_species
+Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 12 cm,12,12,maximum,cm,"Description, p.163",174,163,Trunk diameter; no height of measurement stated.,Turner_2014,12,inferred_from_species
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,leaf_length,x,9.5--21 cm,9.5,9.5,minimum,cm,"Description, p.163",174,163,Dimension 1 of '9.5--21 × 2.5--6.5 cm' interpreted as length.,Turner_2014,9.5,inferred_from_species
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,leaf_length,x,9.5--21 cm,21,21,maximum,cm,"Description, p.163",174,163,Dimension 1 of '9.5--21 × 2.5--6.5 cm' interpreted as length.,Turner_2014,21,inferred_from_species
 Polyalthia trochilia,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--6.5 cm,2.5,2.5,minimum,cm,"Description, p.163",174,163,Dimension 2 of '9.5--21 × 2.5--6.5 cm' interpreted as width.,Turner_2014,2.5,inferred_from_species
@@ -4371,7 +4373,7 @@ Popowia alata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,shrub to
 Popowia alata,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.166",177,166,,Turner_2014,ellipsoid,inferred_from_species
 Popowia alata,species,species,,,Sabah and Sarawak,,,plant_height,x,3--8 m tall,3,3,minimum,m,"Description, p.166",177,166,,Turner_2014,3,inferred_from_species
 Popowia alata,species,species,,,Sabah and Sarawak,,,plant_height,x,3--8 m tall,8,8,maximum,m,"Description, p.166",177,166,,Turner_2014,8,inferred_from_species
-Popowia alata,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 15 cm,15,15,maximum,cm,"Description, p.166",177,166,,Turner_2014,15,inferred_from_species
+Popowia alata,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 15 cm,15,15,maximum,cm,"Description, p.166",177,166,Trunk diameter; no height of measurement stated.,Turner_2014,15,inferred_from_species
 Popowia alata,species,species,,,Sabah and Sarawak,,,leaf_length,x,11--21 cm,11,11,minimum,cm,"Description, p.166",177,166,Dimension 1 of '11--21 × 5--9 cm' interpreted as length.,Turner_2014,11,inferred_from_species
 Popowia alata,species,species,,,Sabah and Sarawak,,,leaf_length,x,11--21 cm,21,21,maximum,cm,"Description, p.166",177,166,Dimension 1 of '11--21 × 5--9 cm' interpreted as length.,Turner_2014,21,inferred_from_species
 Popowia alata,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--9 cm,5,5,minimum,cm,"Description, p.166",177,166,Dimension 2 of '11--21 × 5--9 cm' interpreted as width.,Turner_2014,5,inferred_from_species
@@ -4401,7 +4403,7 @@ Popowia hirta,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"L
 Popowia hirta,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to obovate,elliptic obovate,elliptical obovate,mode,,"Description, p.166",177,166,,Turner_2014,elliptic obovate,inferred_from_species
 Popowia hirta,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.166",177,166,,Turner_2014,tree,inferred_from_species
 Popowia hirta,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.166",177,166,,Turner_2014,30,inferred_from_species
-Popowia hirta,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 50 cm,50,50,maximum,cm,"Description, p.166",177,166,,Turner_2014,50,inferred_from_species
+Popowia hirta,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 50 cm,50,50,maximum,cm,"Description, p.166",177,166,Trunk diameter; no height of measurement stated.,Turner_2014,50,inferred_from_species
 Popowia hirta,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(7--)11--18 cm,11,11,minimum,cm,"Description, p.166",177,166,Dimension 1 of '(7--)11--18 × (3--)4--9 cm' interpreted as length.,Turner_2014,11,inferred_from_species
 Popowia hirta,species,species,,usually,Sabah and Sarawak,,,leaf_length,x,(7--)11--18 cm,18,18,maximum,cm,"Description, p.166",177,166,Dimension 1 of '(7--)11--18 × (3--)4--9 cm' interpreted as length.,Turner_2014,18,inferred_from_species
 Popowia hirta,species,species,,extreme_range,Sabah and Sarawak,,,leaf_length,x,(7--)11--18 cm,7,7,minimum,cm,"Description, p.166",177,166,Dimension 1 of '(7--)11--18 × (3--)4--9 cm' interpreted as length.,Turner_2014,7,inferred_from_species
@@ -4444,7 +4446,7 @@ Popowia odoardi,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,small 
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.167",178,167,,Turner_2014,ellipsoid,inferred_from_species
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x,rugose,rugose,rough,mode,,"Description, p.167",178,167,,Turner_2014,rugose,inferred_from_species
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,plant_height,x,to 7 m tall,7,7,maximum,m,"Description, p.167",178,167,,Turner_2014,7,inferred_from_species
-Popowia odoardi,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 7 cm,7,7,maximum,cm,"Description, p.167",178,167,,Turner_2014,7,inferred_from_species
+Popowia odoardi,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 7 cm,7,7,maximum,cm,"Description, p.167",178,167,Trunk diameter; no height of measurement stated.,Turner_2014,7,inferred_from_species
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--28 cm,12,12,minimum,cm,"Description, p.167",178,167,Dimension 1 of '12--28 × 5--9 cm' interpreted as length.,Turner_2014,12,inferred_from_species
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,leaf_length,x,12--28 cm,28,28,maximum,cm,"Description, p.167",178,167,Dimension 1 of '12--28 × 5--9 cm' interpreted as length.,Turner_2014,28,inferred_from_species
 Popowia odoardi,species,species,,,Sabah and Sarawak,,,leaf_width,x,5--9 cm,5,5,minimum,cm,"Description, p.167",178,167,Dimension 2 of '12--28 × 5--9 cm' interpreted as width.,Turner_2014,5,inferred_from_species
@@ -4477,10 +4479,11 @@ Popowia pisocarpa,species,species,,sometimes,Sabah and Sarawak,,,leaf_shape,x,so
 Popowia pisocarpa,species,species,,usually,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.168",179,168,,Turner_2014,elliptic lanceolate,inferred_from_species
 Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,shrub or small tree,shrub tree,shrub tree,mode,,"Description, p.168",179,168,,Turner_2014,shrub tree,inferred_from_species
 Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoid,ellipsoid,ellipsoid,mode,,"Description, p.168",179,168,,Turner_2014,ellipsoid,inferred_from_species
+Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,seed_surface_texture,x,pitted and with circumferential ridge,pitted,pitted,mode,,"Description, p.168",179,168,,Turner_2014,pitted,inferred_from_species
 Popowia pisocarpa,species,species,,usually,Sabah and Sarawak,,,plant_height,x,3--7(--9) m tall,3,3,minimum,m,"Description, p.168",179,168,,Turner_2014,3,inferred_from_species
 Popowia pisocarpa,species,species,,usually,Sabah and Sarawak,,,plant_height,x,3--7(--9) m tall,7,7,maximum,m,"Description, p.168",179,168,,Turner_2014,7,inferred_from_species
 Popowia pisocarpa,species,species,,extreme_range,Sabah and Sarawak,,,plant_height,x,3--7(--9) m tall,9,9,maximum,m,"Description, p.168",179,168,,Turner_2014,9,inferred_from_species
-Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 8 cm,8,8,maximum,cm,"Description, p.168",179,168,,Turner_2014,8,inferred_from_species
+Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 8 cm,8,8,maximum,cm,"Description, p.168",179,168,Trunk diameter; no height of measurement stated.,Turner_2014,8,inferred_from_species
 Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,leaf_length,x,5.5--14 cm,5.5,5.5,minimum,cm,"Description, p.168",179,168,Dimension 1 of '5.5--14 × 2.5--7 cm' interpreted as length.,Turner_2014,5.5,inferred_from_species
 Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,leaf_length,x,5.5--14 cm,14,14,maximum,cm,"Description, p.168",179,168,Dimension 1 of '5.5--14 × 2.5--7 cm' interpreted as length.,Turner_2014,14,inferred_from_species
 Popowia pisocarpa,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--7 cm,2.5,2.5,minimum,cm,"Description, p.168",179,168,Dimension 2 of '5.5--14 × 2.5--7 cm' interpreted as width.,Turner_2014,2.5,inferred_from_species
@@ -4507,7 +4510,8 @@ Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,outer petals,flower_
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,outer petals,flower_colour_detailed,x,outer petals yellow to purple,yellow purple,yellow purple,mode,,"Description, p.171",182,171,,Turner_2014,yellow purple,inferred_from_species
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.171",182,171,,Turner_2014,acuminate,inferred_from_species
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base acute to obtuse,acute obtuse,acute obtuse,mode,,"Description, p.171",182,171,,Turner_2014,acute obtuse,inferred_from_species
-Pseuduvaria borneensis,species,species,,rarely,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to more rarely obovate,elliptic obovate,elliptical obovate,mode,,"Description, p.171",182,171,,Turner_2014,elliptic obovate,inferred_from_species
+Pseuduvaria borneensis,species,species,,rarely,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to more rarely obovate,obovate,obovate,mode,,"Description, p.171",182,171,,Turner_2014,obovate,inferred_from_species
+Pseuduvaria borneensis,species,species,,usually,Sabah and Sarawak,,,leaf_shape,x,blades elliptic to more rarely obovate,elliptic,elliptical,mode,,"Description, p.171",182,171,,Turner_2014,elliptic,inferred_from_species
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.171",182,171,,Turner_2014,tree,inferred_from_species
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,,plant_height,x,to 30 m tall,30,30,maximum,m,"Description, p.171",182,171,,Turner_2014,30,inferred_from_species
 Pseuduvaria borneensis,species,species,,,Sabah and Sarawak,,,leaf_length,x,13--20 cm,13,13,minimum,cm,"Description, p.171",182,171,Dimension 1 of '13--20 × 3.5--8 cm' interpreted as length.,Turner_2014,13,inferred_from_species
@@ -4958,7 +4962,7 @@ Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate,ovate,ovate,mode,,"Description, p.190",201,190,,Turner_2014,ovate,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.190",201,190,,Turner_2014,tree,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,plant_height,x,to 40 m tall,40,40,maximum,m,"Description, p.190",201,190,,Turner_2014,40,inferred_from_species
-Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 70 cm,70,70,maximum,cm,"Description, p.190",201,190,,Turner_2014,70,inferred_from_species
+Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 70 cm,70,70,maximum,cm,"Description, p.190",201,190,Trunk diameter; no height of measurement stated.,Turner_2014,70,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--12 cm,7,7,minimum,cm,"Description, p.190",201,190,Dimension 1 of '7--12 × 2.5--4.5 cm' interpreted as length.,Turner_2014,7,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_length,x,7--12 cm,12,12,maximum,cm,"Description, p.190",201,190,Dimension 1 of '7--12 × 2.5--4.5 cm' interpreted as length.,Turner_2014,12,inferred_from_species
 Xylopia dehiscens,species,species,,,Sabah and Sarawak,,,leaf_width,x,2.5--4.5 cm,2.5,2.5,minimum,cm,"Description, p.190",201,190,Dimension 2 of '7--12 × 2.5--4.5 cm' interpreted as width.,Turner_2014,2.5,inferred_from_species
@@ -5203,7 +5207,7 @@ Xylopia orestera,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ellip
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,tree,tree,tree,mode,,"Description, p.198",209,198,,Turner_2014,tree,inferred_from_species
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,seed_shape,x,ellipsoidal,ellipsoid,ellipsoid,mode,,"Description, p.198",209,198,,Turner_2014,ellipsoid,inferred_from_species
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,plant_height,x,to 18 m tall,18,18,maximum,m,"Description, p.198",209,198,,Turner_2014,18,inferred_from_species
-Xylopia orestera,species,species,,,Sabah and Sarawak,,,plant_diameter_breast_height,x,to 20 cm,20,20,maximum,cm,"Description, p.198",209,198,,Turner_2014,20,inferred_from_species
+Xylopia orestera,species,species,,,Sabah and Sarawak,,,stem_diameter,x,to 20 cm,20,20,maximum,cm,"Description, p.198",209,198,Trunk diameter; no height of measurement stated.,Turner_2014,20,inferred_from_species
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--7 cm,4,4,minimum,cm,"Description, p.198",209,198,Dimension 1 of '4--7 × 2--3 cm' interpreted as length.,Turner_2014,4,inferred_from_species
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,leaf_length,x,4--7 cm,7,7,maximum,cm,"Description, p.198",209,198,Dimension 1 of '4--7 × 2--3 cm' interpreted as length.,Turner_2014,7,inferred_from_species
 Xylopia orestera,species,species,,,Sabah and Sarawak,,,leaf_width,x,2--3 cm,2,2,minimum,cm,"Description, p.198",209,198,Dimension 2 of '4--7 × 2--3 cm' interpreted as width.,Turner_2014,2,inferred_from_species

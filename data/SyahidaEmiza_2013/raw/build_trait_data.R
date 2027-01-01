@@ -489,7 +489,7 @@ galearia_fulva <- taxon(
   ),
   C(
     "bole straight, to 0.5 m diameter, with buttress to 1.5 m high",
-    v("plant_diameter_breast_height", "to 0.5 m"),
+    v("stem_diameter", "to 0.5 m"),
     k("stem_base_form", "buttress", "buttressed"),
     "bole | size | buttresses",
     "bole | shape"
@@ -721,7 +721,7 @@ galearia_maingayi <- taxon(
   C(
     "bole 1.6--2 m diameter, straight sometimes fluted, or buttresses steep to thick, to 1.5 m high",
     v(
-      "plant_diameter_breast_height",
+      "stem_diameter",
       "1.6--2 m",
       note = "As printed; very thick for a tree 20--27 m tall."
     ),
@@ -1118,7 +1118,7 @@ microdesmis_caseariifolia <- taxon(
   ),
   C(
     "bole 10(--20) cm diameter",
-    v("plant_diameter_breast_height", "10(--20) cm")
+    v("stem_diameter", "10(--20) cm")
   ),
   C(
     "outer bark grey to light yellow to dark brown or blackish, smooth sometimes with white patches",

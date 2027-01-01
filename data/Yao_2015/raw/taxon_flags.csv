@@ -1,11 +1,11 @@
 taxon_name,taxon_rank,status,flag,n_mapped_rows
-Aristolochia,genus,accepted,,21
-Aristolochia acuminata,species,accepted,,69
-Aristolochia curtisii,species,accepted,Flower described from a drawing.,52
-Aristolochia foveolata,species,accepted,,62
-Aristolochia jackii,species,accepted,Seeds adapted from Hou (1984); flower partly from Ridley (1924).,46
-Aristolochia minutiflora,species,accepted,,56
-Aristolochia vallisicola,species,accepted,Fruit and seed unknown: no fruit or seed values copied.,40
+Aristolochia,genus,accepted,,22
+Aristolochia acuminata,species,accepted,,70
+Aristolochia curtisii,species,accepted,Flower described from a drawing.,53
+Aristolochia foveolata,species,accepted,,63
+Aristolochia jackii,species,accepted,Seeds adapted from Hou (1984); flower partly from Ridley (1924).,47
+Aristolochia minutiflora,species,accepted,,57
+Aristolochia vallisicola,species,accepted,Fruit and seed unknown: no fruit or seed values copied.,41
 Aristolochiaceae,family,accepted,,21
 Thottea,genus,accepted,,28
 Thottea anthonysamyi,species,accepted,Flower possibly not fully developed (question 7).,70

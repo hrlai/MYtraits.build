@@ -322,7 +322,7 @@ score_chunk <- function(cl) {
       d <- grab(x, "(in )?(diam(eter|\\.)?|dbh)")
       if (!is.na(d)) {
         add(num_rows(
-          "plant_diameter_breast_height",
+          "stem_diameter",
           str_remove(d, "\\s?(in )?(diam|dbh).*"),
           cq_text = x
         ))

@@ -198,7 +198,7 @@ score_chunk <- function(cl) {
       bind_rows(
         cat_rows("plant_growth_form", lx),
         len_rows("plant_height", x, "tall"),
-        len_rows("plant_diameter_breast_height", x, "diameter")
+        len_rows("stem_diameter", x, "diameter")
       )
     },
     bark = bind_rows(

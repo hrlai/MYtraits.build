@@ -260,7 +260,7 @@ cuspidata <- taxon(
     "Tree to 40 m tall, and 40 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 40 m"),
-    v("plant_diameter_breast_height", "to 40 cm")
+    v("stem_diameter", "to 40 cm")
   ),
   C(
     "Bark greyish to chocolate-brown, smooth to shallowly fissured",
@@ -372,7 +372,7 @@ eugenioides <- taxon(
     "Tree to 30 m tall and 30 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 30 cm")
+    v("stem_diameter", "to 30 cm")
   ),
   C(
     "Bark greyish to yellowish brown, smooth",
@@ -468,7 +468,7 @@ glauca <- taxon(
     "Tree to 15 m tall, 25 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 15 m"),
-    v("plant_diameter_breast_height", "to 25 cm")
+    v("stem_diameter", "to 25 cm")
   ),
   C("Twigs yellowish, glabrous", k("stem_hairs"), "twigs | colour"),
   C("Leaves alternate", k("leaf_phyllotaxis")),
@@ -539,7 +539,7 @@ macrocarpa <- taxon(
     "Tree to 20 m tall, 20 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 20 m"),
-    v("plant_diameter_breast_height", "to 20 cm")
+    v("stem_diameter", "to 20 cm")
   ),
   C(
     "Twigs covered with sticky resin when fresh, rusty brown, rough-hairy and distinctly grooved",
@@ -634,7 +634,7 @@ scortechinii <- taxon(
     "Tree to 40 m tall, 80 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 40 m"),
-    v("plant_diameter_breast_height", "to 80 cm")
+    v("stem_diameter", "to 80 cm")
   ),
   C("buttresses short", k("stem_base_form")),
   C(
@@ -761,7 +761,7 @@ caudatifolia <- taxon(
     "Tree to 30 m tall and 50 cm in diameter",
     k("plant_growth_form"),
     v("plant_height", "to 30 m"),
-    v("plant_diameter_breast_height", "to 50 cm")
+    v("stem_diameter", "to 50 cm")
   ),
   C(
     "Bark greyish to chocolate-brown, smooth to occasionally shallowly fissured",
@@ -872,7 +872,7 @@ trichotoma <- taxon(
     "Tree to 40 m tall and 50 cm diameter",
     k("plant_growth_form"),
     v("plant_height", "to 40 m"),
-    v("plant_diameter_breast_height", "to 50 cm")
+    v("stem_diameter", "to 50 cm")
   ),
   C(
     "Bark yellowish grey to grey-brown, smooth to shallowly fissured",

@@ -2,8 +2,8 @@ organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,34,Lecythidaceae,"A pantropical family with 17 genera in 3 subfamilies with about 285 species Only members of the subfamily Planchonioideae in three genera, (Barringtonia with 25 species, Careya with one and Plancho...",173
 hypanthium,description,28,Barringtonia,hypanthium (ovary) obconical,175
 leaf lateral veins,count,27,Barringtonia acutangula,lateral veins 7--20 pairs,179
-fruits,description,26,Lecythidaceae,Fruits indehiscent,173
 inflorescences,description,26,Barringtonia,lateral or cauliflorous,175
+fruits,description,25,Lecythidaceae,Fruits indehiscent,173
 disc,description,24,Barringtonia,disc a thin or thick undulating ring surrounding the style base,175
 intercostal veins,venation,24,Barringtonia acutangula,intercostal veins finely reticulate and slightly prominent beneath,179
 hypanthium,indumentum,23,Barringtonia,glabrous or pulverulent,175
@@ -45,7 +45,6 @@ flowers apex,description,3,Barringtonia maxwelliana,apex obtuse,199
 flowers base,description,3,Planchonia,base slightly united into a tube,214
 leaf blade,description,3,Barringtonia,laminas longer than broad,175
 leaf scars,description,3,Barringtonia,leaf scars distinct,175
-leaves,description,3,Lecythidaceae,(rarely opposite and clustered),173
 ovule,description,3,Barringtonia,rarely more,175
 stamens,count,3,Barringtonia,stamens numerous,175
 style,size,3,Lecythidaceae,style short or long,173
@@ -62,6 +61,7 @@ habit,description,2,Barringtonia corneri,Small,188
 intercostal veins,description,2,Barringtonia badia,plane above,186
 leaf acumen,description,2,Planchonia grandis,the tip blunt,214
 leaf margin,description,2,Careya,decurrent onto petiole,211
+leaves,description,2,Planchonia,generally well-spaced on the twigs,213
 ovary,indumentum,2,Barringtonia reticulata,glabrous,205
 ovary,size,2,Careya,7 mm diameter,211
 ovule,count,2,Careya,with many ovules per locule,211

@@ -167,7 +167,7 @@ score_chunk <- function(cl) {
       cat_rows("stem_base_form", str_remove(lx, " and .*stilt-roots$")),
       cat_rows("root_system_type", str_extract(lx, "(sometimes )?[^,]*$")),
       len_rows("plant_height", x, "(tall)?$|tall\\b"),
-      len_rows("plant_diameter_breast_height", x, "diameter")
+      len_rows("stem_diameter", x, "diameter")
     ),
     buttresses = if (!str_detect(lx, "if present")) {
       bind_rows(
