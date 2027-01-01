@@ -1,0 +1,60 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,8,Erythroxylaceae,"Four genera with about 270 species; Aneulophus (2 species), Nectaropetalum (6 species) and Pinacopodium (2 species) are restricted to Africa, while Erythroxylum (c. 250 species) is a genus centered...",167
+seed,description,5,Erythroxylaceae,Seeds with or seldom without endosperm; embryo straight,167
+flower,arrangement,4,Erythroxylaceae,"Flowers axillary, solitary or in clusters, bisexual, heterostylous (with short- and long-styled forms), 5-merous, radially symmetrical",167
+fruit,division,4,Erythroxylum,"Fruit a drupe, 3-locular, with one containing a seed, the other two empty but enlarged",168
+lateral veins,description,4,Erythroxylum,"lateral veins numerous, fine, joining and forming marginal loops and anastomosing irregularly with the intermediate lateral, intercostal, and intramarginal veins to form a distintive reticulate ven...",168
+midrib,surface,4,Erythroxylum,"midrib often sunken above, prominent below",168
+stipule,shape,4,Erythroxylum,"Stipules small, entire, rarely two-lobed, often 2-keeled below, sometimes emarginate or 2-dentate at apex, caducous and leaving a distinct scar",168
+calyx lobes,shape,3,Erythroxylum cuneatum,"calyx lobes 0.5--1.2 mm high, triangular to lanceolate",169
+fruit,description,3,Erythroxylum cuneatum,"Fruits ripening bright red, ellipsoid, 8--12 x 2.5--4.5 mm, curved, glabrous, apex acute, triangular with curved sides in cross section",170
+fruit apex,shape,3,Erythroxylum cuneatum,"Fruits ripening bright red, ellipsoid, 8--12 x 2.5--4.5 mm, curved, glabrous, apex acute, triangular with curved sides in cross section",170
+intercostal veins,description,3,Erythroxylum cuneatum,intercostal veins slightly raised to faint on both surfaces,169
+leaf apex,description,3,Erythroxylum cuneatum,"base cuneate, acute to obtuse, apex obtuse to acute, with emarginate, rounded or rarely pointed tip",169
+pedicel,indumentum,3,Erythroxylum cuneatum,"pedicels 3--10 mm long, 0.2--0.7 mm thick, glabrous",169
+pedicel,size,3,Erythroxylum cuneatum,"pedicels 3--10 mm long, 0.2--0.7 mm thick, glabrous",169
+petal,description,3,Erythroxylaceae,"petals 5, free, caducous, imbricate or involute in bud, usually with a ligular appendage near the base on the inner side",167
+petiole,indumentum,3,Erythroxylum cuneatum,"petioles 2--9 mm long, 0.5--1 mm thick, glabrous",169
+staminal tube,size,3,Erythroxylum cuneatum,"staminal tube longer than calyx lobes, 1.5--2 mm high",170
+stigma,shape,3,Erythroxylaceae,"styles 3, erect, free or partly connate, stigmas capitate (often oblique) or clavate",167
+style,fusion,3,Erythroxylaceae,"styles 3, erect, free or partly connate, stigmas capitate (often oblique) or clavate",167
+twigs,colour,3,Erythroxylum cuneatum,Twigs drying brown to black,169
+calyx lobes,arrangement,2,Erythroxylaceae,"calyx campanulate, lobes 5, imbricate or valvate, persistent",167
+calyx lobes,persistence,2,Erythroxylaceae,"calyx campanulate, lobes 5, imbricate or valvate, persistent",167
+fruit,shape,2,Erythroxylum latifolium,"Fruits broadly obovoid, 9--12 x 4.5--8 mm, not curved, glabrous, apex acute, triangular with curved sides in cross-section",171
+ovary,description,2,Erythroxylaceae,"ovary superior, mostly 3-carpellate, 3-locular with 2 of the locules usually sterile, fertile locule 1- or 2-ovulate",167
+petal,arrangement,2,Erythroxylaceae,"petals 5, free, caducous, imbricate or involute in bud, usually with a ligular appendage near the base on the inner side",167
+stipule,persistence,2,Erythroxylaceae,"Stipules intrapetiolar, rarely extrapetiolar, completely fused or rarely bifid, often caducous",167
+style,count,2,Erythroxylaceae,"styles 3, erect, free or partly connate, stigmas capitate (often oblique) or clavate",167
+anther,division,1,Erythroxylaceae,"anthers basifixed, 2-locular, dehiscing longitudinally",167
+anther,shape,1,Erythroxylum,"anthers ellipsoid, basifixed, cordate at the base",168
+anther,size,1,Erythroxylum cuneatum,anthers 0.3--0.5 mm across,170
+bark,description,1,Erythroxylum cuneatum,"Bark grey to reddish brown, smooth to finely fissured and sometimes scaly, lenticellate, brittle",169
+bark,surface,1,Erythroxylum cuneatum,"Bark grey to reddish brown, smooth to finely fissured and sometimes scaly, lenticellate, brittle",169
+bract,presence,1,Erythroxylum,"Flowers appearing as the leaves mature, subtended by bracts",168
+bracteole,count,1,Erythroxylum,"pedicels thickened under the calyx, mostly angular, with 2 bracteoles at the base",168
+calyx,shape,1,Erythroxylaceae,"calyx campanulate, lobes 5, imbricate or valvate, persistent",167
+disc,presence,1,Erythroxylaceae,disc absent,167
+flower,phenology,1,Erythroxylum,"Flowers appearing as the leaves mature, subtended by bracts",168
+heartwood,colour,1,Erythroxylum cuneatum,inner bark orange-brown to reddish brown. Sapwood pale yellow; heartwood dark reddish brown,169
+inner bark,colour,1,Erythroxylum cuneatum,inner bark orange-brown to reddish brown. Sapwood pale yellow; heartwood dark reddish brown,169
+leaf,colour,1,Erythroxylum sarawakanum,"Leaves thick-coriaceous, drying brown and glabrous above, pruinose below",171
+leaf,description,1,Erythroxylum,"Leaves alternate (distichous), involute in bud, pinnately veined",168
+leaf,venation,1,Erythroxylum,"Leaves alternate (distichous), involute in bud, pinnately veined",168
+leaf apex,shape,1,Erythroxylum latifolium,"base cuneate to acute, apex acute with rounded or pointed tip, sometimes cuspidate or rarely obtuse with rounded or emarginate tip",171
+ovary,shape,1,Erythroxylum cuneatum,"ovary ellipsoid or ovoid, longer than staminal tube, 3-locular",170
+ovary,size,1,Erythroxylum cuneatum,"ovary ellipsoid or ovoid, longer than staminal tube, 3-locular",170
+ovules,description,1,Erythroxylaceae,"ovules pendulous, anatropous",167
+pedicel,shape,1,Erythroxylum,"pedicels thickened under the calyx, mostly angular, with 2 bracteoles at the base",168
+petal,persistence,1,Erythroxylaceae,"petals 5, free, caducous, imbricate or involute in bud, usually with a ligular appendage near the base on the inner side",167
+petiole,description,1,Erythroxylum,petioles articulate at the base,168
+ramenta,description,1,Erythroxylum,small distichous bracts (ramenta) often found at the base of lateral twigs and between the leaves,168
+sapwood,colour,1,Erythroxylum cuneatum,inner bark orange-brown to reddish brown. Sapwood pale yellow; heartwood dark reddish brown,169
+seed,shape,1,Erythroxylum,"Seeds flattened; with or without endosperm; testa thin-coriaceous; embryo oblong, straight, erect, cotyledons flat to planoconvex, radicle distinct, pointing towards the fruit apex",168
+seed,texture,1,Erythroxylum,"Seeds flattened; with or without endosperm; testa thin-coriaceous; embryo oblong, straight, erect, cotyledons flat to planoconvex, radicle distinct, pointing towards the fruit apex",168
+stamens,arrangement,1,Erythroxylum,"stamens 10, arranged in 2 whorls of 5, persistent, filaments connate into a persistent staminal tube at base, outermost alternate with the petals, arising directly from the staminal tube, innermost...",168
+stamens,persistence,1,Erythroxylum,"stamens 10, arranged in 2 whorls of 5, persistent, filaments connate into a persistent staminal tube at base, outermost alternate with the petals, arising directly from the staminal tube, innermost...",168
+stipule,arrangement,1,Erythroxylaceae,"Stipules intrapetiolar, rarely extrapetiolar, completely fused or rarely bifid, often caducous",167
+stipule,fusion,1,Erythroxylaceae,"Stipules intrapetiolar, rarely extrapetiolar, completely fused or rarely bifid, often caducous",167
+stipule,size,1,Erythroxylum cuneatum,"Stipules triangular to lanceolate, as long as petiole",169
+style,description,1,Erythroxylaceae,"Flowers axillary, solitary or in clusters, bisexual, heterostylous (with short- and long-styled forms), 5-merous, radially symmetrical",167
