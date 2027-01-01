@@ -1,0 +1,49 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Engelhardia apoensis,holotype,NY,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,isotype,BM,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,isotype,BO,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,isotype,GH,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,isotype,L,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,isotype,P,,Elmer,11744,,Mount Apo,Mindanao,Philippines,"Type, p.237",Type of the accepted name.
+Engelhardia apoensis,cited specimen,,,,SAN 27565,,Mount Kinabalu,Sabah,Malaysia,"Distribution, p.238",Cited in the Distribution paragraph; series code.
+Engelhardia apoensis,cited specimen,,,,SAN 22408,,Mount Kinabalu,Sabah,Malaysia,"Distribution, p.238",Cited in the Distribution paragraph; series code.
+Engelhardia apoensis,cited specimen,,,Richards,1521,,Mount Dulit,Sarawak,Malaysia,"Distribution, p.238",Cited in the Distribution paragraph.
+Engelhardia danumensis,holotype,SAN,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,A,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,BO,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,FHO,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,K,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,KEP,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,L,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,SAR,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,isotype,SING,,Cockburn,SAN 85066,,"Lahad Datu, Ulu Segama Forest Reserve, Ulu Sungai Segama",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia danumensis,figure specimen,,,Cockburn,SAN 85066,,,,,"Figure 1, p.236",Fig. 1; caption read from the page image; the type collection.
+Engelhardia kinabaluensis,holotype,SAN,,Gibot,SAN 66824,,"Ranau, Mamut Copper Mine",Sabah,Malaysia,"Type, p.238",Type of the accepted name.
+Engelhardia kinabaluensis,cited specimen,,,,SAN 74274,,On or near Mount Kinabalu,Sabah,Malaysia,"Distribution, p.239",Cited in the Distribution paragraph; series code.
+Engelhardia kinabaluensis,cited specimen,,,,SAN 111603,,On or near Mount Kinabalu,Sabah,Malaysia,"Distribution, p.239",Cited in the Distribution paragraph; series code.
+Engelhardia mendalomensis,holotype,SAN,,Fidilis,SAN 116714,,"Tenom District, Mendalom Forest Reserve",Sabah,Malaysia,"Type, p.239",Type of the accepted name.
+Engelhardia mersingensis,holotype,SAR,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,A,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,BO,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,K,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,KEP,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,L,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,MEL,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,SAN,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia mersingensis,isotype,SING,,Ashton,S. 16724,,"Bukit Mersing, Ulu Anap",Sarawak,Malaysia,"Type, p.240",Type of the accepted name.
+Engelhardia rigida,holotype,L,,Blume,1958,,,Java,Indonesia,"Type, p.240",Type of the accepted name.
+Engelhardia rigida,isotype,K,,Blume,1958,,,Java,Indonesia,"Type, p.240",Type of the accepted name.
+Engelhardia rigida,isotype,P,,Blume,1958,,,Java,Indonesia,"Type, p.240",Type of the accepted name.
+Engelhardia roxburghiana,holotype,CAL,,Wallich,Cat. 4942,,Malaya,,Malaysia,"Type, p.242",Type of the accepted name.
+Engelhardia roxburghiana,cited specimen,,,,SAN 44313,,Crocker Range,Sabah,Malaysia,"Distribution, p.242",Cited in the Distribution paragraph; series code.
+Engelhardia roxburghiana,cited specimen,,,,S. 28588,,,Sarawak,Malaysia,"Distribution, p.242",Cited in the Distribution paragraph; series code.
+Engelhardia roxburghiana,cited specimen,,,,S. 32811,,,Sarawak,Malaysia,"Distribution, p.242",Cited in the Distribution paragraph; series code.
+Engelhardia roxburghiana,cited specimen,,,Nooteboom & Chai,2153,,,Sarawak,Malaysia,"Distribution, p.242",Cited in the Distribution paragraph.
+Engelhardia serrata,holotype,L,,Blume,2221,,Mt. Salak,Java,Indonesia,"Type, p.242",Type of the accepted name.
+Engelhardia spicata,holotype,L,,Blume,s.n.,,,Java,Indonesia,"Type, p.244",Type of the accepted name of the species.
+Engelhardia spicata,isotype,K,,Blume,s.n.,,,Java,Indonesia,"Type, p.244",Type of the accepted name of the species.
+Engelhardia spicata,isotype,NY,,Blume,s.n.,,,Java,Indonesia,"Type, p.244",Type of the accepted name of the species.
+Engelhardia spicata,isotype,P,,Blume,s.n.,,,Java,Indonesia,"Type, p.244",Type of the accepted name of the species.
+Engelhardia spicata var. aceriflora,holotype,L,,Reinwardt,s.n.,,,Java,Indonesia,"Type, p.244",Type of the basionym Pterilema aceriflorum Reinw.
+Engelhardia spicata var. aceriflora,cited specimen,,,,SAN 42865,,Mount Kinabalu,Sabah,Malaysia,"Distribution, p.244",Cited in the Distribution paragraph; series code.
+Engelhardia spicata var. aceriflora,cited specimen,,,,SAN 61785,,Mount Kinabalu,Sabah,Malaysia,"Distribution, p.244",Cited in the Distribution paragraph; series code.
