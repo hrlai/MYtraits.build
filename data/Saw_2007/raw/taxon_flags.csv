@@ -1,0 +1,5 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Hernandiaceae,family,accepted,28,
+Illigera,genus,key annotation,2,"Annotated only in the key to genera (p. 12), no detailed treatment; only the habit is scored, at genus rank. Species named there: I. celebica and I. megaptera."
+Hernandia,genus,accepted,18,
+Hernandia nymphaeifolia,species,accepted,62,
