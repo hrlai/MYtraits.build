@@ -1,0 +1,65 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,9,Staphyleaceae,"5 genera with about 60 species. Staphylea (11 species), Tapiscia (1 species) and Euscaphis (1 species) are found in the north temperate region. Huertea (4 species) occurs from West Indies to Peru. ...",453
+stipules,persistence,8,Staphyleaceae,stipules usually falling off early,453
+fruit,shape,7,Turpinia,"Fruit a globose to subglobose or trilobed, indehiscent, fleshy berry",454
+fruit wall,texture,7,Turpinia,"fruit wall thin to thick, fleshy",454
+anthers,shape,6,Turpinia,"anthers oval, apex sometimes apiculate",454
+inflorescence,indumentum,6,Turpinia borneensis,"Inflorescences axillary panicles, to 30 cm long, rachis subglabrous",457
+intercostal veins,description,6,Turpinia borneensis,"intercostal veins reticulate or distinctly tessellate and prominent, with no or very few straight cross-veins between the lateral veins on both surfaces",457
+lateral veins,description,6,Turpinia borneensis,"lateral veins 7--11 pairs, distinctly looping at the margin, prominent on lower surface",457
+leaflet,colour,6,Turpinia borneensis,leaflets drying pale green above,456
+leaflet,size,6,Turpinia borneensis,"apex narrowly acuminate to caudate, acumen (0.5--)1--2 cm long",457
+petiole,indumentum,6,Turpinia borneensis,"petioles 3--11 cm long, 1--2 mm thick, glabrous",456
+petiolule,indumentum,6,Turpinia borneensis,"petiolules of lateral leaflets 2--15 mm long, glabrous",456
+petiolule,size,6,Turpinia borneensis,"petiolules of lateral leaflets 2--15 mm long, glabrous",456
+rachis,size,6,Turpinia borneensis,"leaf-rachis 4.5--13 cm long, glabrous",456
+sepals,shape,6,Turpinia,"outer sepals broader than the inner ones, ovate, margin ciliate",454
+stipules,indumentum,6,Turpinia borneensis,"glabrous, margin sparsely hairy to entire",456
+inner bark,colour,5,Turpinia borneensis,inner bark greyish,456
+leaflet,shape,5,Turpinia borneensis,"margin finely serrate, not recurved",457
+rachis,indumentum,5,Turpinia borneensis,"leaf-rachis 4.5--13 cm long, glabrous",456
+sapwood,colour,5,Turpinia borneensis,Sapwood brownish,456
+midrib,surface,3,Turpinia,midrib prominent,454
+stamens,indumentum,3,Turpinia borneensis,"stamens 0.8--1.8 mm long, glabrous",457
+cotyledons,shape,2,Staphyleaceae,embryo straight; cotyledons flat; endosperm fleshy or horny,453
+inflorescence,arrangement,2,Staphyleaceae,"Inflorescences terminal, subterminal or axillary panicles or racemes",453
+leaflet,surface,2,Turpinia borneensis,"chartaceous, glabrous, not shiny",456
+petals,texture,2,Turpinia sphaerocarpa,"petals spathulate to linear obovate, 1.7--3.5(--4) x 0.8--1.5 mm, thin",460
+seed,count,2,Staphyleaceae,"Seeds one to several, arillate or exarillate",453
+stigma,shape,2,Staphyleaceae,"styles 2--4, free or fused together, stigmas capitate or coherent, forming a peltate structure",453
+styles,fusion,2,Staphyleaceae,"styles 2--4, free or fused together, stigmas capitate or coherent, forming a peltate structure",453
+anthers,count,1,Staphyleaceae,"anthers 2-celled, longitudinally dehiscent, dorsifixed",453
+bark,size,1,Turpinia stipulacea,"Bark thin, greyish, slightly fissured",461
+bark,texture,1,Turpinia nitida,"Bark fissured or lenticellate, greyish brown to black",459
+buttresses,size,1,Turpinia sphaerocarpa,Tree to 35 m tall and 90 cm in diameter; buttresses to 6 m high,460
+disc,description,1,Turpinia,"disc lobed, fleshy",454
+disc,presence,1,Staphyleaceae,disc present or absent,453
+filaments,indumentum,1,Turpinia borneensis,"filaments 0.5--1.5 mm long, glabrous",457
+filaments,size,1,Turpinia nitida,filaments 1.5--8 mm long,459
+flower,colour,1,Turpinia nitida,Flowers yellowish to pink-tinged,459
+flower,description,1,Turpinia calciphila,Flowers not known in mature state,457
+fruit,description,1,Staphyleaceae,"Fruit an indehiscent berry, follicle or inflated capsule",453
+fruit,surface,1,Turpinia sphaerocarpa,smooth to wrinkled upon drying,460
+habitat,description,1,Turpinia,Evergreen understorey trees or shrubs,454
+lateral veins,surface,1,Turpinia calciphila,midrib and lateral veins raised and distinct on lower surface,457
+leaf,division,1,Staphyleaceae,"Leaves simple to compound (imparipinnate to paripinnate), oppposite or alternate",453
+leaflet,glands,1,Turpinia,glands present at base of leaflets and at the insertion of petiolules to the rachis,454
+leaflet midrib,indumentum,1,Turpinia grandis,midrib sparsely to densely short-hairy,459
+leaflet veins,indumentum,1,Turpinia grandis,sparsely to densely short-hairy,459
+ovule,arrangement,1,Turpinia,"ovules one to numerous in each cell, in axile plancentation in 2 rows",454
+petals,arrangement,1,Staphyleaceae,"petals 5, imbricate",453
+petals,count,1,Staphyleaceae,"petals 5, imbricate",453
+petals,indumentum,1,Turpinia,"petals of equal size, longer than sepals, margin ciliate",454
+petals,size,1,Turpinia,"petals of equal size, longer than sepals, margin ciliate",454
+petiole,surface,1,Turpinia,petioles wrinkled at base,454
+petiolule,description,1,Turpinia stipulacea,"petiolules of lateral leaflets 3--11 cm, stout, glabrous",461
+plant,description,1,Staphyleaceae,"Trees or shrubs, non-laticiferous",453
+seed,description,1,Staphyleaceae,"Seeds one to several, arillate or exarillate",453
+seed,shape,1,Turpinia,"Seeds mostly angular, one to a few in each cell, pale to dark brown",454
+sepals,arrangement,1,Staphyleaceae,"sepals 5, imbricate",453
+sepals,indumentum,1,Turpinia,"outer sepals broader than the inner ones, ovate, margin ciliate",454
+stamens,arrangement,1,Staphyleaceae,"stamens 5, alternating with the petals outside the disc",453
+stamens,description,1,Turpinia,"stamens of equal size, broad at the base, glabrous",454
+stipules,description,1,Turpinia,"Stipules interpetiolar, entire or bifid at apex",454
+styles,count,1,Staphyleaceae,"styles 2--4, free or fused together, stigmas capitate or coherent, forming a peltate structure",453
+twigs,description,1,Turpinia,"Twigs smooth, terete, pithy, glabrous or hairy",454

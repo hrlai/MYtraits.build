@@ -1,0 +1,26 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Turpinia borneensis,holotype,UC,,J. & M. S. Clemens,29391 bis,,"Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.456",Type of the basionym Turpinia montana var. borneensis Merr. & Perry.
+Turpinia borneensis,isotype,BO,,J. & M. S. Clemens,29391 bis,,"Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.456",Type of the basionym Turpinia montana var. borneensis Merr. & Perry.
+Turpinia borneensis,isotype,K,,J. & M. S. Clemens,29391 bis,,"Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.456",Type of the basionym Turpinia montana var. borneensis Merr. & Perry.
+Turpinia calciphila,holotype,SAR,,Anderson,S. 4710,,"Baram, Gunung Api",Sarawak,Malaysia,"Type, p.457",Type of the accepted name. S. is a series code.
+Turpinia calciphila,isotype,BO,,Anderson,S. 4710,,"Baram, Gunung Api",Sarawak,Malaysia,"Type, p.457",Type of the accepted name. S. is a series code.
+Turpinia calciphila,isotype,K,,Anderson,S. 4710,,"Baram, Gunung Api",Sarawak,Malaysia,"Type, p.457",Type of the accepted name. S. is a series code.
+Turpinia calciphila,isotype,L,,Anderson,S. 4710,,"Baram, Gunung Api",Sarawak,Malaysia,"Type, p.457",Type of the accepted name. S. is a series code.
+Turpinia calciphila,isotype,SING,,Anderson,S. 4710,,"Baram, Gunung Api",Sarawak,Malaysia,"Type, p.457",Type of the accepted name. S. is a series code.
+Turpinia grandis,holotype,L,,Endert,4669,,"E Borneo, W Koetai, Kiau River, 700 m alt.",,Indonesia,"Type, p.457",Type of the accepted name.
+Turpinia grandis,isotype,BO,,Endert,4669,,"E Borneo, W Koetai, Kiau River, 700 m alt.",,Indonesia,"Type, p.457",Type of the accepted name.
+Turpinia grandis,isotype,K,,Endert,4669,,"E Borneo, W Koetai, Kiau River, 700 m alt.",,Indonesia,"Type, p.457",Type of the accepted name.
+Turpinia grandis,cited specimen,,,,SAN 113560,,Tambunan,Sabah,Malaysia,"Distribution, p.459",Series number; collector not given.
+Turpinia grandis,cited specimen,,,,SAN 113536,,Tambunan,Sabah,Malaysia,"Distribution, p.459",Series number; collector not given.
+Turpinia grandis,cited specimen,,,,SAN 83167,,"Gunung Lotung, Lamag",Sabah,Malaysia,"Distribution, p.459",Series number; collector not given.
+Turpinia grandis,cited specimen,,,,S. 35520,,"Baram, Kelabit Highlands",Sarawak,Malaysia,"Distribution, p.459",Series number; collector not given.
+Turpinia nitida,holotype,UC,,J. & M. S. Clemens,30840,,"Mt. Kinabalu, Penibukan",Sabah,Malaysia,"Type, p.459",Type of the accepted name.
+Turpinia nitida,isotype,BO,,J. & M. S. Clemens,30840,,"Mt. Kinabalu, Penibukan",Sabah,Malaysia,"Type, p.459",Type of the accepted name.
+Turpinia nitida,isotype,K,,J. & M. S. Clemens,30840,,"Mt. Kinabalu, Penibukan",Sabah,Malaysia,"Type, p.459",Type of the accepted name.
+Turpinia sphaerocarpa,holotype,L,,,s.n.,,,,,"Type, p.460",Type of the accepted name. Collector not given; Herbarium Reinwardtianum in Acad. Lugduno-Batavo.
+Turpinia sphaerocarpa var. microcerotis,holotype,SING,,J. & M. S. Clemens,28707,,"Ranau, Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.461",Type of the accepted name.
+Turpinia sphaerocarpa var. microcerotis,isotype,BO,,J. & M. S. Clemens,28707,,"Ranau, Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.461",Type of the accepted name.
+Turpinia sphaerocarpa var. microcerotis,isotype,K,,J. & M. S. Clemens,28707,,"Ranau, Kinabalu, Tenompok",Sabah,Malaysia,"Type, p.461",Type of the accepted name.
+Turpinia sphaerocarpa var. microcerotis,figure specimen,,,J. & M. S. Clemens,28707,,,,,"Figure caption, p.458",Fig. 1 A and D; caption read from the page image.
+Turpinia sphaerocarpa var. microcerotis,figure specimen,,,Kostermans,10409,,,,,"Figure caption, p.458",Fig. 1 B and C; caption read from the page image.
+Turpinia stipulacea,holotype,SING,,Carr,SFN 27516,,"Mt. Kinabalu, near Tibabah River",Sabah,Malaysia,"Type, p.461",Type of the accepted name.
