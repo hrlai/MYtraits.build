@@ -41,8 +41,13 @@ Afzelia,Afzelia,genus,accepted,WCVP,,Afzelia,Fabaceae,,,,,Afzelia Sm.,2624953,26
 Afzelia rhomboidea,Afzelia rhomboidea,species,accepted,WCVP,,Afzelia,Fabaceae,Afzelia rhomboidea,,,,Afzelia rhomboidea (Blanco) Fern.-Vill.,2625005,2624953,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:473080-1,2625005,accepted
 Aganosma,Aganosma,genus,accepted,WCVP,,Aganosma,Apocynaceae,,,,,Aganosma (Blume) G.Don,4397,4397,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:2176-1,4397,accepted
 Aganosma wallichii,Aganosma wallichii,species,accepted,WCVP,,Aganosma,Apocynaceae,Aganosma wallichii,,,,Aganosma wallichii G.Don,4439,4397,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:76413-1,4439,accepted
+Agathis,Agathis,genus,accepted,WCVP,,Agathis,Araucariaceae,,,,,Agathis Salisb.,4503,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:331119-2,4503,accepted
 Agathis borneensis,Agathis borneensis,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis borneensis,,,,Agathis borneensis Warb.,4509,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:676636-1,4509,accepted
+Agathis endertii,Agathis borneensis,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis borneensis,,,,Agathis borneensis Warb.,4509,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:676636-1,4516,synonym
 Agathis flavescens,Agathis flavescens,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis flavescens,,,,Agathis flavescens Ridl.,4517,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:676640-1,4517,accepted
+Agathis kinabaluensis,Agathis kinabaluensis,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis kinabaluensis,,,,Agathis kinabaluensis de Laub.,4520,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:92691-1,4520,accepted
+Agathis lenticula,Agathis lenticula,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis lenticula,,,,Agathis lenticula de Laub.,4524,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:92692-1,4524,accepted
+Agathis orbicula,Agathis orbicula,species,accepted,WCVP,,Agathis,Araucariaceae,Agathis orbicula,,,,Agathis orbicula de Laub.,4535,4503,WCVP_family_Araucariaceae,urn:lsid:ipni.org:names:92694-1,4535,accepted
 Agelaea sp. [Burslem_2022],Agelaea sp. [Burslem_2022],genus,accepted,WCVP,,Agelaea,Connaraceae,,,,,,,2625966,WCVP_family_Connaraceae,,2625966,accepted
 Agelaea sp. [Burslem_2022_2],Agelaea sp. [Burslem_2022_2],genus,accepted,WCVP,,Agelaea,Connaraceae,,,,,,,2625966,WCVP_family_Connaraceae,,2625966,accepted
 Ageratina,Ageratina,genus,accepted,WCVP,,Ageratina,Asteraceae,,,,,Ageratina Spach,3133625,3133625,WCVP_family_Asteraceae,urn:lsid:ipni.org:names:30003158-2,3133625,accepted
@@ -297,6 +302,7 @@ Aquilaria,Aquilaria,genus,accepted,WCVP,,Aquilaria,Thymelaeaceae,,,,,Aquilaria L
 Aquilaria beccariana,Aquilaria beccariana,species,accepted,WCVP,,Aquilaria,Thymelaeaceae,Aquilaria beccariana,,,,Aquilaria beccariana Tiegh.,2644536,2644528,WCVP_family_Thymelaeaceae,urn:lsid:ipni.org:names:830819-1,2644536,accepted
 Aquilaria malaccensis,Aquilaria malaccensis,species,accepted,WCVP,,Aquilaria,Thymelaeaceae,Aquilaria malaccensis,,,,Aquilaria malaccensis Lam.,2644552,2644528,WCVP_family_Thymelaeaceae,urn:lsid:ipni.org:names:830835-1,2644552,accepted
 Aquilaria microcarpa,Aquilaria microcarpa,species,accepted,WCVP,,Aquilaria,Thymelaeaceae,Aquilaria microcarpa,,,,Aquilaria microcarpa Baill.,2644554,2644528,WCVP_family_Thymelaeaceae,urn:lsid:ipni.org:names:830836-1,2644554,accepted
+Araucariaceae,Araucariaceae,family,accepted,WCVP,,,Araucariaceae,,,,,Araucariaceae,WCVP_family_Araucariaceae,,WCVP_family_Araucariaceae,,WCVP_family_Araucariaceae,accepted
 Archidendron bubalinum,Archidendron bubalinum,species,accepted,WCVP,,Archidendron,Fabaceae,Archidendron bubalinum,,,,Archidendron bubalinum (Jack) I.C.Nielsen,2646936,2646920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:475039-1,2646936,accepted
 Archidendron clypearia,Archidendron clypearia,species,accepted,WCVP,,Archidendron,Fabaceae,Archidendron clypearia,,,,Archidendron clypearia (Jack) I.C.Nielsen,2646941,2646920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:475044-1,2646941,accepted
 Archidendron microcarpum,Archidendron microcarpum,species,accepted,WCVP,,Archidendron,Fabaceae,Archidendron microcarpum,,,,Archidendron microcarpum (Benth.) I.C.Nielsen,2647000,2646920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:475077-1,2647000,accepted
@@ -796,6 +802,10 @@ Clerodendrum speciosissimum,Clerodendrum speciosissimum,species,accepted,WCVP,,C
 Clerodendrum thomsoniae,Clerodendrum thomsoniae,species,accepted,WCVP,,Clerodendrum,Lamiaceae,Clerodendrum thomsoniae,,,,Clerodendrum thomsoniae Balf.,43106,42361,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:862437-1,43106,accepted
 Clerodendrum umbratile,Clerodendrum umbratile,species,accepted,WCVP,,Clerodendrum,Lamiaceae,Clerodendrum umbratile,,,,Clerodendrum umbratile King & Gamble,43140,42361,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:862462-1,43140,accepted
 Clerodendrum villosum,Clerodendrum villosum,species,accepted,WCVP,,Clerodendrum,Lamiaceae,Clerodendrum villosum,,,,Clerodendrum villosum Blume,43157,42361,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:862479-1,43157,accepted
+Clethra,Clethra,genus,accepted,WCVP,,Clethra,Clethraceae,,,,,Clethra L.,43184,43184,WCVP_family_Clethraceae,urn:lsid:ipni.org:names:14681-1,43184,accepted
+Clethra canescens var. clementis,Clethra canescens var. clementis,variety,accepted,WCVP,,Clethra,Clethraceae,Clethra canescens,Clethra canescens var. clementis,,,Clethra canescens var. clementis (Merr.) Sleumer,43226,43184,WCVP_family_Clethraceae,urn:lsid:ipni.org:names:77188426-1,43226,accepted
+Clethra longispicata,Clethra longispicata,species,accepted,WCVP,,Clethra,Clethraceae,Clethra longispicata,,,,Clethra longispicata J.J.Sm.,43307,43184,WCVP_family_Clethraceae,urn:lsid:ipni.org:names:169476-1,43307,accepted
+Clethra pachyphylla,Clethra pachyphylla,species,accepted,WCVP,,Clethra,Clethraceae,Clethra pachyphylla,,,,Clethra pachyphylla Merr.,43346,43184,WCVP_family_Clethraceae,urn:lsid:ipni.org:names:169489-1,43346,accepted
 Clinopodium,Clinopodium,genus,accepted,WCVP,,Clinopodium,Lamiaceae,,,,,Clinopodium L.,43424,43424,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:30008690-2,43424,accepted
 Clinopodium gracile,Clinopodium gracile,species,accepted,WCVP,,Clinopodium,Lamiaceae,Clinopodium gracile,,,,Clinopodium gracile (Benth.) Kuntze,43537,43424,WCVP_family_Lamiaceae,urn:lsid:ipni.org:names:445784-1,43537,accepted
 Coccinia,Coccinia,genus,accepted,WCVP,,Coccinia,Cucurbitaceae,,,,,Coccinia Wight & Arn.,2729062,2729062,WCVP_family_Cucurbitaceae,urn:lsid:ipni.org:names:13237-1,2729062,accepted
@@ -2036,6 +2046,9 @@ Ilex stapfiana,Ilex stapfiana,species,unplaced,WCVP,,Ilex,Aquifoliaceae,Ilex sta
 Ilex triflora,Ilex triflora,species,accepted,WCVP,,Ilex,Aquifoliaceae,Ilex triflora,,,,Ilex triflora Blume,2861572,2860299,WCVP_family_Aquifoliaceae,urn:lsid:ipni.org:names:83816-1,2861572,accepted
 Ilex wallichii,Ilex wallichii,species,accepted,WCVP,,Ilex,Aquifoliaceae,Ilex wallichii,,,,Ilex wallichii Hook.f.,2861654,2860299,WCVP_family_Aquifoliaceae,urn:lsid:ipni.org:names:83868-1,2861654,accepted
 Ilex zygophylla,Ilex zygophylla,species,unplaced,WCVP,,Ilex,Aquifoliaceae,Ilex zygophylla,,,,Ilex zygophylla Merr.,,2860299,WCVP_family_Aquifoliaceae,urn:lsid:ipni.org:names:83889-1,2861689,unplaced
+Illicium,Illicium,genus,accepted,WCVP,,Illicium,Schisandraceae,,,,,Illicium L.,519414,519414,WCVP_family_Schisandraceae,urn:lsid:ipni.org:names:25577-1,519414,accepted
+Illicium kinabaluense,Illicium stapfii,species,accepted,WCVP,,Illicium,Schisandraceae,Illicium stapfii,,,,Illicium stapfii Merr.,519492,519414,WCVP_family_Schisandraceae,urn:lsid:ipni.org:names:554543-1,519457,synonym
+Illicium stapfii,Illicium stapfii,species,accepted,WCVP,,Illicium,Schisandraceae,Illicium stapfii,,,,Illicium stapfii Merr.,519492,519414,WCVP_family_Schisandraceae,urn:lsid:ipni.org:names:554543-1,519492,accepted
 Intsia,Intsia,genus,accepted,WCVP,,Intsia,Fabaceae,,,,,Intsia Thouars,2865920,2865920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:22666-1,2865920,accepted
 Intsia bijuga,Intsia bijuga,species,accepted,WCVP,,Intsia,Fabaceae,Intsia bijuga,,,,Intsia bijuga (Colebr.) Kuntze,2865926,2865920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:500954-1,2865926,accepted
 Intsia palembanica,Intsia palembanica,species,accepted,WCVP,,Intsia,Fabaceae,Intsia palembanica,,,,Intsia palembanica Miq.,2865935,2865920,WCVP_family_Fabaceae,urn:lsid:ipni.org:names:500962-1,2865935,accepted
@@ -2835,6 +2848,9 @@ Nymphaea,Nymphaea,genus,accepted,WCVP,,Nymphaea,Nymphaeaceae,,,,,Nymphaea L.,237
 Nymphaea nouchali,Nymphaea nouchali,species,accepted,WCVP,,Nymphaea,Nymphaeaceae,Nymphaea nouchali,,,,Nymphaea nouchali Burm.f.,2384389,2377671,WCVP_family_Nymphaeaceae,urn:lsid:ipni.org:names:605643-1,2384389,accepted
 Nymphaea pubescens,Nymphaea pubescens,species,accepted,WCVP,,Nymphaea,Nymphaeaceae,Nymphaea pubescens,,,,Nymphaea pubescens Willd.,2384479,2377671,WCVP_family_Nymphaeaceae,urn:lsid:ipni.org:names:605673-1,2384479,accepted
 Nymphaeaceae,Nymphaeaceae,family,accepted,WCVP,,,Nymphaeaceae,,,,,Nymphaeaceae,WCVP_family_Nymphaeaceae,,WCVP_family_Nymphaeaceae,,WCVP_family_Nymphaeaceae,accepted
+Nyssa,Nyssa,genus,accepted,WCVP,,Nyssa,Nyssaceae,,,,,Nyssa Gronov. ex L.,136184,136184,WCVP_family_Nyssaceae,urn:lsid:ipni.org:names:12094-1,136184,accepted
+Nyssa javanica,Nyssa javanica,species,accepted,WCVP,,Nyssa,Nyssaceae,Nyssa javanica,,,,Nyssa javanica (Blume) Wangerin,136206,136184,WCVP_family_Nyssaceae,urn:lsid:ipni.org:names:271941-1,136206,accepted
+Nyssaceae,Nyssaceae,family,accepted,WCVP,,,Nyssaceae,,,,,Nyssaceae,WCVP_family_Nyssaceae,,WCVP_family_Nyssaceae,,WCVP_family_Nyssaceae,accepted
 Ochanostachys,Ochanostachys,genus,accepted,WCVP,,Ochanostachys,Olacaceae,,,,,Ochanostachys Mast.,2400271,2400271,WCVP_family_Olacaceae,urn:lsid:ipni.org:names:28238-1,2400271,accepted
 Ochanostachys amentacea,Ochanostachys amentacea,species,accepted,WCVP,,Ochanostachys,Olacaceae,Ochanostachys amentacea,,,,Ochanostachys amentacea Mast.,2400270,2400271,WCVP_family_Olacaceae,urn:lsid:ipni.org:names:608062-1,2400270,accepted
 Ochrosia,Ochrosia,genus,accepted,WCVP,,Ochrosia,Apocynaceae,,,,,Ochrosia Juss.,136688,136688,WCVP_family_Apocynaceae,urn:lsid:ipni.org:names:2461-1,136688,accepted
