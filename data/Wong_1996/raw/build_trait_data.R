@@ -970,7 +970,7 @@ leads <- bind_rows(
     ),
     C(
       "Leaves smaller typically, at most 3 cm wide",
-      v("leaf_width", "to 3 cm", q = "typically")
+      "leaf | size | a limit, not a measured value"
     )
   ),
   key_lead(

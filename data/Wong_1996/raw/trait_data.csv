@@ -1825,7 +1825,7 @@ Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,leaf_shape,x,Leaves
 Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,Climbing shrub,climbing_shrub,shrub climber,mode,,"Description in key, p.198",16,198,,
 Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,,,margin slightly recurved when dry,,,mode,,"Description in key, p.198",16,198,UNMAPPED: leaf margin | description,
 Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,,,"Corolla tube with a base 5--7 mm across, gradually flared upwards",,,mode,,"Key to Fagraea species (lead), p.198",16,198,UNMAPPED: corolla tube | size | width of the base,
-Fagraea longipetiolata,species,species,,typically,Sabah and Sarawak,,,leaf_width,x,"Leaves smaller typically, at most 3 cm wide",3,3,maximum,cm,"Key to Fagraea species (lead), p.198",16,198,,
+Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,,,"Leaves smaller typically, at most 3 cm wide",,,mode,,"Key to Fagraea species (lead), p.198",16,198,"UNMAPPED: leaf | size | a limit, not a measured value",
 Fagraea longipetiolata,species,species,,,Sabah and Sarawak,,,,,Borneo (Sarawak and Brunei). Primary mixed dipterocarp forest.,,,mode,,"Key to species (annotation), p.198",16,198,UNMAPPED: section | text | key to species (annotation),
 Fagraea oblonga,species,species,family,,,,,flower_anther_dehiscence,x,"anthers basifixed or rarely dorsifixed, dehiscing lengthwise",dehiscing_lengthwise,longitudinal_slit,mode,,"Family description, p.189",7,189,Copied from the Loganiaceae description.,
 Fagraea oblonga,species,species,family,,,,,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Family description, p.189",7,189,Copied from the Loganiaceae description.,

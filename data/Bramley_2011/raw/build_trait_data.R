@@ -828,9 +828,8 @@ manual <- read_csv(
 
 # Key lines that lead to one species described only in the key: what its
 # description lacks, or where it differs (#408).
-is_lead <- str_detect(manual$source_section, "[(]lead[)]$")
-leads <- manual[is_lead, ]
-manual <- manual[!is_lead, ]
+leads <- flora_key_leads(manual)
+manual <- filter(manual, !str_ends(source_section, fixed("(lead)")))
 
 # Native species described only in the key to species are scored like the
 # numbered ones, in full (Vitex; user, 2026-12-27) or in a short note (user,
@@ -860,7 +859,8 @@ stopifnot(n_distinct(desc_paras$block) == 64, nrow(desc_paras) == 65)
 own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 }) |>
-  distinct()
+  distinct() |>
+  bind_rows(leads)
 
 later_unmapped <- paras |>
   filter(section %notin% c("Description", "Nomenclature")) |>
@@ -935,7 +935,7 @@ out <- bind_rows(
     notes,
     source_id = NA_character_
   ) |>
-  bind_rows(manual, leads) |>
+  bind_rows(manual) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(

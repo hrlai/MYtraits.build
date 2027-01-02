@@ -1131,9 +1131,8 @@ manual <- read_csv(
 )
 # Key lines that lead to one species described only in the key: what its
 # description lacks, or where it differs (#408).
-is_lead <- str_detect(manual$source_section, "[(]lead[)]$")
-leads <- manual[is_lead, ]
-manual <- manual[!is_lead, ]
+leads <- flora_key_leads(manual)
+manual <- filter(manual, !str_ends(source_section, fixed("(lead)")))
 
 # Scandent species described in full, but only in the key to Zanthoxylum
 # species: scored like the numbered species. The distribution is printed
@@ -1153,7 +1152,6 @@ stopifnot(!anyNA(key_paras$text))
 paras <- bind_rows(paras, key_paras)
 manual <- manual |>
   filter(taxon_name %notin% key_species | !is.na(trait)) |>
-  bind_rows(leads) |>
   transmute(
     block = taxon_name,
     rank = taxon_rank,
@@ -1187,7 +1185,8 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
       rank == "genus" ~ "Genus description",
       TRUE ~ source_section
     )
-  )
+  ) |>
+  bind_rows(leads)
 
 # ---- later sections ----------------------------------------------------------------
 
