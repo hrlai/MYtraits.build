@@ -135,8 +135,10 @@ and silently returns about 190 of the 684 traits.
   scored, up to a "but" ("not cuneate but rounded" scores rounded). Levels
   matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable.
   "With or without X" (`flora_varies_re`) is not a negation: X is scored and
-  the row noted, since the phrase says X varies (user, 2026-12-05; #243). Do
-  not write a local guard for this; pass `negation_re = NULL` only where the
+  the row noted, since the phrase says X varies (user, 2026-12-05; #243). "X
+  or not" is read the same way. "Hardly", "scarcely" and "barely" deny only
+  the next word: "hardly buttressed tree" is a tree (#378). Do not write a
+  local guard for this; pass `negation_re = NULL` only where the
   dictionary scores the negation itself. Watch negation and contrast in any
   clause ("not", "never",
   "rather than", "unlike"): "insect-pollinated rather than self-pollinating"
@@ -1264,9 +1266,6 @@ are tracked by that marker
   Ashton_2004). Now unmapped. Options: route each value to the named
   subspecies as its own rows (blocking inheritance of that trait), or keep
   unmapped (#171).
-- **One piece giving two sizes for two forms** (Shorea ovalis p. 302,
-  Ashton_2004). Now the first size is scored. Options: first size, both
-  as separate observations with a `form` context, or unmapped (#171).
 - **Indumentum sentences listing several organs** ("Twig, inflorescence, petiole
   and leaf bud persistently pubescent", about 700 Ashton_2004 rows, question 10;
   "Twigs, buds and stipules with dense rusty stellate hairs", Pterospermum p.
