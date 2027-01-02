@@ -1,0 +1,36 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Adenia cordifolia,lectotype,L,L0010330,Blume,s.n.,,"W Java, Salak 'Salak, Aroj Bilimbi'",,Indonesia,"Type, p.275","Type of Modecca cordifolia Blume (basionym). Designated by de Wilde & Duyfjes, 2012."
+Adenia cordifolia,lectotype,CAL,,Scortechini,1609,,"Peninsular Malaysia, Perak",Perak,Peninsular Malaysia,"Type, p.275","Type of Adenia populifolia var. pentamera King (synonym). Lectotype designated here, n.v."
+Adenia cordifolia,isolectotype,K,K000036610,Scortechini,1609,,"Peninsular Malaysia, Perak",Perak,Peninsular Malaysia,"Type, p.275","Type of Adenia populifolia var. pentamera King (synonym). Lectotype designated here, n.v."
+Adenia macrophylla,lectotype,L,L0010383,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.276","Type of Modecca macrophylla Blume (basionym). Designated by de Wilde & Duyfjes, 2012."
+Adenia macrophylla,isolectotype,L,L0010378,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.276","Type of Modecca macrophylla Blume (basionym). Designated by de Wilde & Duyfjes, 2012."
+Adenia macrophylla,isolectotype,L,L0010380,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.276","Type of Modecca macrophylla Blume (basionym). Designated by de Wilde & Duyfjes, 2012."
+Adenia macrophylla,isolectotype,L,L0010381,Blume,s.n.,,"W Java, G. Salak",,Indonesia,"Type, p.276","Type of Modecca macrophylla Blume (basionym). Designated by de Wilde & Duyfjes, 2012."
+Adenia macrophylla,lectotype,K,K000036611,Evans,s.n.,1917-07-01,"Peninsular Malaysia, Pahang, Kuala Tekam",Pahang,Peninsular Malaysia,"Type, p.276",Type of Adenia grandifolia Ridl. (synonym). Lectotype designated here.
+Adenia macrophylla,isolectotype,SING,SING194772,Evans,s.n.,1917-07-01,"Peninsular Malaysia, Pahang, Kuala Tekam",Pahang,Peninsular Malaysia,"Type, p.276",Type of Adenia grandifolia Ridl. (synonym). Lectotype designated here.
+Adenia macrophylla var. singaporeana,holotype,K,K001112459,Wallich,1232,,Singapore,,Singapore,"Type, p.278",Type of Passiflora singaporeana Wall. ex G.Don (basionym).
+Adenia penangiana,holotype,K,K001112460,Wallich,1233,,"Peninsular Malaysia, Penang",Penang,Peninsular Malaysia,"Type, p.279",Type of Passiflora penangiana G.Don (basionym).
+Adenia penangiana,holotype,CAL,,S. Kurz,s.n.,,"India, Nicobar Is., Katchall",Nicobar Islands,India,"Type, p.279",Type of Modecca nicobarica Kurz (synonym). Holotype n.v.
+Adenia penangiana,isotype,K,K000036617,S. Kurz,s.n.,,"India, Nicobar Is., Katchall",Nicobar Islands,India,"Type, p.279",Type of Modecca nicobarica Kurz (synonym). Holotype n.v.
+Adenia penangiana,holotype,K,,Kerr,15242,,"Thailand, Trang, Kao Sung",Trang,Thailand,"Type, p.279",Type of Adenia nicobarica var. obliqua Craib (synonym). Holotype n.v.
+Adenia penangiana,isotype,BK,SN257286,Kerr,15242,,"Thailand, Trang, Kao Sung",Trang,Thailand,"Type, p.279",Type of Adenia nicobarica var. obliqua Craib (synonym). Holotype n.v.
+Adenia penangiana,isotype,BM,BM000944638,Kerr,15242,,"Thailand, Trang, Kao Sung",Trang,Thailand,"Type, p.279",Type of Adenia nicobarica var. obliqua Craib (synonym). Holotype n.v.
+Adenia penangiana var. parvifolia,lectotype,P,P00605707,Pierre,4498,,"Thailand, Rachaburi, Mt. Luang",Ratchaburi,Thailand,"Type, p.282","Type of Adenia parvifolia Pierre ex Gagnep. (basionym). Designated by Craib, 1931."
+Adenia penangiana var. parvifolia,isolectotype,K,K000036588,Pierre,4498,,"Thailand, Rachaburi, Mt. Luang",Ratchaburi,Thailand,"Type, p.282","Type of Adenia parvifolia Pierre ex Gagnep. (basionym). Designated by Craib, 1931."
+Adenia penangiana var. parvifolia,holotype,K,K000036592,Kerr,12812,,"Peninsular Thailand, Surat, Kaw Tao",Surat Thani,Thailand,"Type, p.282",Type of Adenia angustisepala Craib (synonym).
+Adenia penangiana var. parvifolia,isotype,BK,SN257284,Kerr,12812,,"Peninsular Thailand, Surat, Kaw Tao",Surat Thani,Thailand,"Type, p.282",Type of Adenia angustisepala Craib (synonym).
+Adenia penangiana var. parvifolia,isotype,BM,BM000944637,Kerr,12812,,"Peninsular Thailand, Surat, Kaw Tao",Surat Thani,Thailand,"Type, p.282",Type of Adenia angustisepala Craib (synonym).
+Adenia penangiana var. parvifolia,holotype,K,K000036591,Kerr,13725,,"Peninsular Thailand, Satun ('Satul')",Satun,Thailand,"Type, p.282",Type of Adenia linearis Craib (synonym).
+Adenia penangiana var. parvifolia,isotype,BK,SN257285,Kerr,13725,,"Peninsular Thailand, Satun ('Satul')",Satun,Thailand,"Type, p.282",Type of Adenia linearis Craib (synonym).
+Adenia penangiana var. parvifolia,isotype,BM,BM000944636,Kerr,13725,,"Peninsular Thailand, Satun ('Satul')",Satun,Thailand,"Type, p.282",Type of Adenia linearis Craib (synonym).
+Paropsia vareciformis,lectotype,K,K000634464,Griffith,2514,,Peninsular Malaysia,,Peninsular Malaysia,"Type, p.284",Type of Trichodia vareciformis Griff. (basionym). Lectotype designated here.
+Paropsia vareciformis,isolectotype,L,L0011170,Griffith,2514,,Peninsular Malaysia,,Peninsular Malaysia,"Type, p.284",Type of Trichodia vareciformis Griff. (basionym). Lectotype designated here.
+Paropsia vareciformis,isolectotype,L,L0011171,Griffith,2514,,Peninsular Malaysia,,Peninsular Malaysia,"Type, p.284",Type of Trichodia vareciformis Griff. (basionym). Lectotype designated here.
+Paropsia vareciformis,lectotype,K,,Maingay,662,,"Peninsular Malaysia, Melaka",Melaka,Peninsular Malaysia,"Type, p.284",Type of Paropsia malayana Masters ex Planch. (synonym). Designated here.
+Passiflora foetida,lectotype,LINN,,Herb Linn No.,1070.24,,"'Habitat in Dominica, Martinicana Curassao'",,,"Type, p.288",Type of Passiflora foetida L.. Sheet number of the Linnaean herbarium; designated by Killip (1938).
+Passiflora perakensis,holotype,L,L0010466,Scortechini,2192,,"Peninsular Malaysia, Perak",Perak,Peninsular Malaysia,"Type, p.290",Type of Passiflora perakensis.
+Passiflora perakensis,isotype,P,P00639100,Scortechini,2192,,"Peninsular Malaysia, Perak",Perak,Peninsular Malaysia,"Type, p.290",Type of Passiflora perakensis.
+Passiflora perakensis,lectotype,SING,SING0055185,Keith,407,,"Thailand, Rachaburi, Bangtaphan",Ratchaburi,Thailand,"Type, p.290",Type of Passiflora horsfieldii var. distans Craib (synonym). Designated here.
+Passiflora suberosa,lectotype,LINN,,Herb. Linn No.,1070.21,,"'Habitat in Dominica, Antillis'",,,"Type, p.291",Type of Passiflora suberosa L.. Sheet number of the Linnaean herbarium; designated by Wijnands (1983).
+Paropsia vareciformis,figure specimen,,,FRI,14417,,,,,"Figure 3, p.285",Figure 3 A--F.
+Paropsia vareciformis,figure specimen,,,FRI,2427,,,,,"Figure 3, p.285",Figure 3 G (fruit).

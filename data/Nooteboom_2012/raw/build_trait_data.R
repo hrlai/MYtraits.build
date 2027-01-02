@@ -225,147 +225,26 @@ own <- flora_describe_paras(
   organs = organs
 )
 
-# ---- later sections ----------------------------------------------------------
+# ---- higher ranks, varieties, files -------------------------------------------
 
-later <- paras |>
-  filter(
-    section %notin% c("Description", "Nomenclature"),
-    rank %in% c("family", "genus", "species", "variety")
-  ) |>
-  mutate(trait_value_raw = map(text, flora_split_sentences)) |>
-  select(block, rank, section, pdf_page, printed_page, trait_value_raw) |>
-  unnest(trait_value_raw) |>
-  mutate(
-    trait_value_raw = str_squish(trait_value_raw),
-    trait = NA_character_,
-    notes = flora_unmapped_note("section", "text", str_to_lower(section))
-  ) |>
-  filter(trait_value_raw != "") |>
-  rename(source_section = section)
-
-manual <- read_csv(
-  file.path(raw_dir, "manual_rows.csv"),
-  col_types = cols(.default = "c", pdf_page = "i", printed_page = "i")
-)
-
-# ---- higher ranks, varieties, assembly ---------------------------------------
-
-cultivated <- c("Magnolia ×alba", "Magnolia champaca var. champaca")
-taxa <- paras |>
-  filter(
-    rank %in% c("species", "variety"),
-    # only its variety is described and grows in the region
-    block != "Magnolia macklottii"
-  ) |>
-  distinct(block, rank) |>
-  mutate(species = word(block, 1, 2), genus = word(block, 1))
-members <- transmute(taxa, block, genus, group = NA_character_, species, rank)
-
-copied <- flora_copy_down(
-  higher_rows = manual |>
-    filter(taxon_rank == "genus") |>
-    select(
-      block = taxon_name,
-      rank = taxon_rank,
-      cq = commonness_qualifier,
-      everything(),
-      -rank_scored_from
-    ) |>
-    bind_rows(own),
-  own_rows = own,
-  members = members
+flags <- tribble(
+  ~taxon_name                                                                             , ~taxon_rank , ~status      , ~note                     , ~flag                     ,
+  "Magnolia ×alba"                                                                        , "species"   , "cultivated" , "Cultivated, not native." ,
+  "No description: a Note, and values of the genus and family."                           ,
+  "Magnolia champaca var. champaca"                                                       , "variety"   , "cultivated" , "Cultivated, not native." ,
+  "No description: values of the species, except those the key to varieties contradicts." ,
+  "Magnolia champaca var. pubinervia"                                                     , "variety"   , NA           , NA                        ,
+  "No description: values of the species, except those the key to varieties contradicts." ,
+  "Magnolia macklottii var. beccariana"                                                   , "variety"   , NA           , NA                        ,
+  "The only variety in the region; the species has no description."                       ,
+  "Magnolia bintuluensis"                                                                 , "species"   , NA           , NA                        ,
+  "One specimen from the region; flowers described from the type."                        ,
+  "Magnolia scortechinii"                                                                 , "species"   , NA           , NA                        , "Only young fruits seen."
 )
 # The key to the varieties gives each its own size and leaf shape (p. 228), so
 # those of the species do not hold for either (question 6).
-inherited <- flora_inherit_infraspecific(own, members) |>
-  select(-rank) |>
-  filter(
-    !(str_starts(block, "Magnolia champaca var") &
-      trait %in%
-        c("plant_height", "stem_diameter", "leaf_shape", "leaf_base_shape"))
-  )
-
-# what a variety takes from its species comes before the genus and family
-copied <- anti_join(copied, inherited, by = c("block", "trait"))
-
-out <- bind_rows(own, copied, inherited, later) |>
-  select(-rank) |>
-  left_join(distinct(paras, block, taxon_rank = rank), by = "block") |>
-  transmute(
-    taxon_name = block,
-    taxon_rank,
-    rank_scored_from,
-    commonness_qualifier = cq,
-    scoring_certainty,
-    # an FPM description is that of the taxon in Peninsular Malaysia; family
-    # and genus statements and cultivated taxa carry no region
-    population_region = if_else(
-      taxon_rank %in%
-        c("species", "variety") &
-        taxon_name %notin% cultivated &
-        !is.na(trait) &
-        coalesce(rank_scored_from, "species") == "species",
-      "Peninsular Malaysia",
-      NA_character_
-    ),
-    form = NA_character_,
-    entity_measured,
-    trait,
-    trait_value_raw,
-    trait_value,
-    trait_value_clean,
-    value_type,
-    unit,
-    source_section,
-    pdf_page,
-    printed_page,
-    notes = if_else(
-      taxon_name %in% cultivated & !is.na(trait),
-      str_trim(paste(coalesce(notes, ""), "Cultivated, not native.")),
-      notes
-    ),
-    source_id = NA_character_
-  ) |>
-  bind_rows(manual) |>
-  flora_merge_duplicate_keys() |>
-  flora_drop_redundant_ranks() |>
-  arrange(
-    match(taxon_rank, c("family", "genus", "species", "variety")),
-    taxon_name,
-    pdf_page
-  ) |>
-  flora_finalise(traits)
-
-write_csv(out, file.path(raw_dir, "trait_data.csv"), na = "")
-write_csv(
-  flora_unmapped_summary(out),
-  file.path(raw_dir, "unmapped_terms.csv"),
-  na = ""
+not_copied <- expand_grid(
+  block = paste0("Magnolia champaca var. ", c("champaca", "pubinervia")),
+  trait = c("plant_height", "stem_diameter", "leaf_shape", "leaf_base_shape")
 )
-flags <- taxa |>
-  left_join(
-    out |>
-      filter(!is.na(trait), trait != "") |>
-      count(taxon_name, name = "n_mapped_rows"),
-    by = c("block" = "taxon_name")
-  ) |>
-  transmute(
-    taxon_name = block,
-    taxon_rank = rank,
-    status = if_else(block %in% cultivated, "cultivated", "accepted"),
-    n_mapped_rows,
-    flag = case_when(
-      block == "Magnolia ×alba" ~
-        "No description: a Note, and values of the genus and family.",
-      species == "Magnolia champaca" & rank == "variety" ~
-        "No description: values of the species, except those the key to varieties contradicts.",
-      block == "Magnolia macklottii var. beccariana" ~
-        "The only variety in the region; the species has no description.",
-      block == "Magnolia bintuluensis" ~
-        "One specimen from the region; flowers described from the type.",
-      block == "Magnolia scortechinii" ~ "Only young fruits seen.",
-      TRUE ~ ""
-    )
-  )
-write_csv(flags, file.path(raw_dir, "taxon_flags.csv"), na = "")
-flora_make_data(id)
+flora_write_dataset(id, own, paras, traits, flags, not_copied)

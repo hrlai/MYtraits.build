@@ -1,0 +1,120 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,16,Passifloraceae,"A pantropical family of about 10 genera and 500 species, the largest genus Passiflora with about 375 species mostly in America",273
+ovary,description,12,Passifloraceae,subsessile or on a gynophore or androgynophore,273
+seed,description,11,Passifloraceae,Seeds few or numerous,273
+bract,description,9,Adenia,bracts small,274
+flower,description,9,Adenia,flowers (slenderly) stalked,274
+petal,description,9,Adenia,mostly smaller than the sepals,274
+receptacle,description,9,Adenia,hypanthium saucer-to cup-shaped (or tubiform),274
+receptacle,size,9,Adenia cordifolia,including calyx tube 8--12(--14) mm long,275
+gynophore,size,8,Adenia cordifolia,gynophores c. 1 mm long,275
+inflorescence,description,8,Passifloraceae,sessile or pedunculate,273
+sepal,description,8,Passiflora,often highly coloured,287
+staminode,description,8,Passifloraceae,mostly a complicated structure,273
+staminode,size,7,Adenia cordifolia,staminodes 1--1.5 mm long,275
+stigma,description,7,Passifloraceae,stigmas subglobose,273
+anther,description,6,Adenia,anthers narrow,274
+ovary,indumentum,6,Adenia,always glabrous,274
+anther,size,5,Adenia cordifolia,to 0.5 mm apiculate,275
+petiole,glands,5,Passifloraceae,petiole and/or lamina often with glands,273
+style,count,5,Passifloraceae,styles 1 or 3(--5),273
+style,fusion,5,Passifloraceae,sometimes partly connate,273
+disc,description,4,Passiflora,nectary ring annular,287
+disc,size,4,Adenia cordifolia,disc glands 1--2 mm in diameter,275
+filament,description,4,Paropsia,filaments flat,284
+fruit,count,4,Adenia cordifolia,Fruit 1 or 2 per infructescence,275
+spine,size,4,Adenia cordifolia,0.5--2.5 cm long,275
+staminode,indumentum,4,Passifloraceae,composed of threads or hairs,273
+style,description,4,Passifloraceae,short or distinct,273
+acumen,size,3,Adenia cordifolia,acumen to 1 cm long,275
+flower,size,3,Adenia cordifolia,septa c. 0.5 mm high,275
+fruit,description,3,Paropsia,inflated,284
+fruit part,description,3,Adenia cordifolia,apex acute,275
+habit,indumentum,3,Passiflora foetida,subglabrous or whitish or yellowish-brown hairy to various degree,288
+inflorescence,count,3,Passifloraceae,1 to many-flowered,273
+lamina apex,description,3,Adenia cordifolia,arching towards the apex,275
+petal,arrangement,3,Passifloraceae,mostly imbricate,273
+sepal,count,3,Passifloraceae,sepals (4--)5(--6),273
+side vein,count,3,Adenia macrophylla,lateral veins 3--5(--10) pairs,277
+spine,description,3,Adenia cordifolia,sometimes ending in adhesive discs,275
+staminode,count,3,Paropsia,corona consisting of 5 or 6 incised phalanges (corona-lobes),284
+stigma,size,3,Adenia cordifolia,each c. 1 mm in diameter,275
+acumen,venation,2,Adenia cordifolia,3--5-plinerved and with 2--10 pairs of minor veins,275
+bract,count,2,Passiflora edulis,forming a 3-parted involucre,288
+calyx lobe,description,2,Adenia cordifolia,calyx lobes elliptic-oblong,275
+calyx tube,size,2,Adenia penangiana,calyx tube 0(--2) mm long,279
+domatia,glands,2,Adenia penangiana,glands at lamina-base 2,279
+filament,arrangement,2,Adenia cordifolia,inserted at the base of the hypanthium,275
+flower,texture,2,Passiflora edulis,operculum membranous,288
+fruit,size,2,Adenia cordifolia,to 1 cm acuminate,275
+lamina,count,2,Passiflora edulis,3-plinerved,288
+lamina,glands,2,Passiflora edulis,lamina glands absent,288
+lamina lobe,description,2,Passiflora edulis,lobes elliptic to oblong,288
+lamina lobe,size,2,Passiflora edulis,to 8 cm long,288
+leaf,venation,2,Adenia,penni- or palmiveined,274
+pedicel,description,2,Passifloraceae,pedicel short or long,273
+petiole,fusion,2,Adenia cordifolia,free from lamina,275
+petiole,size,2,Adenia macrophylla,with 2 basal glands 1--4 mm in diameter,276
+receptacle,texture,2,Adenia cordifolia,hypanthium fleshy leathery,275
+sepal,arrangement,2,Passifloraceae,imbricate,273
+stamen,arrangement,2,Passifloraceae,inserted at the base of the hypanthium,273
+staminode,colour,2,Passiflora edulis,corona threads purplish towards the base,288
+style,size,2,Adenia penangiana,styles connate for up to 0.5 mm,279
+anther,count,1,Passifloraceae,anthers 2-celled,273
+anther part,description,1,Adenia macrophylla,somewhat tapering towards the apex,277
+bract,glands,1,Passiflora foetida,etc. gland-tipped,288
+bract,persistence,1,Passiflora suberosa,soon caducous,292
+bract part,count,1,Passiflora foetida,forming a 3-parted involucre just below,290
+calyx tube,description,1,Adenia penangiana var. penangiana,calyx tube absent,283
+disc,arrangement,1,Adenia,inserted near the base of the hypanthium,274
+disc,count,1,Adenia,disc mostly composed of 5 strap-shaped or clavate often outward-curved appendages opposite the sepals,274
+domatia,count,1,Adenia penangiana,situated on the mostly slightly 2-lobed,279
+domatia,fusion,1,Adenia penangiana,free or contiguous,279
+domatia,indumentum,1,Passiflora foetida,except the stronger hairs or processes on petiole,288
+domatia,size,1,Adenia penangiana,to 5 mm broad peltate base,279
+flower,fusion,1,Passiflora,free part of filaments at first erect,287
+flower,indumentum,1,Paropsia vareciformis,finely hairy,286
+flower bud,description,1,Adenia macrophylla,Flower buds ovoid,277
+flower stipe,size,1,Passiflora perakensis,stipe 5--15(--22) mm long,290
+fruit,persistence,1,Passiflora foetida,largely enveloped by the persistent involucre,290
+fruit stalk,description,1,Paropsia vareciformis,fruit stalk short,286
+fruit wall,description,1,Paropsia vareciformis,pericarp dry,286
+gynophore,description,1,Adenia,androgynophore absent or short,274
+gynophore part,description,1,Passiflora edulis,thickened towards base,288
+habit,description,1,Passiflora foetida,foetid,288
+habit,size,1,Adenia macrophylla,at base to 15 cm in diameter,276
+inflorescence,indumentum,1,Passiflora perakensis,hairy,290
+inflorescence,size,1,Adenia penangiana,rarely (sub)sessile in short-shoots to 3 cm long,279
+lamina,size,1,Passiflora perakensis,(0--)1--3 mm mucronate,290
+lamina,venation,1,Passiflora,penni- or palmiveined,286
+lamina apex,glands,1,Adenia,apex of petiole or lamina base with 1--2 glands (basal glands),274
+lamina apex,size,1,Adenia cordifolia,with 2 basal glands 2--2.5 mm in diameter in 2 deeply hollowed auricles at apex,275
+lamina surface,description,1,Paropsia vareciformis,sunken above,286
+lamina surface,glands,1,Passiflora perakensis,sparsely hairy or subglabrous beneath with 4--16 glands on the lower surface,290
+lamina surface,indumentum,1,Passiflora perakensis,(sub)glabrous above,290
+leaf,count,1,Passiflora suberosa,3--5-plinerved,291
+leaf,description,1,Adenia,sessile or on auricles,274
+leaf,glands,1,Paropsia,with 2 glands on the decurrent lamina base,284
+ovary,count,1,Passifloraceae,1-celled,273
+ovary,size,1,Passiflora perakensis,ovary on a gynophore to 1.5 mm long,291
+ovule,count,1,Passifloraceae,placentas 3(--5),273
+ovule,description,1,Passifloraceae,ovules many,273
+pedicel,size,1,Passiflora foetida,the straight flower stalk inserted beside a simple tendril 5--15 cm long,288
+peduncle,size,1,Passiflora edulis,inserted beside a simple tendril 5--20 cm long,288
+perianth lobe,arrangement,1,Passifloraceae,inserted on the rim of the saucer- or cup-shaped or tubiform hypanthium,273
+petal,fusion,1,Adenia,free or partly adnate to the calyx tube,274
+petal,texture,1,Passiflora,membranous,287
+seed part,count,1,Passiflora foetida,obscurely 3-dentate at apex,290
+seed part,description,1,Passifloraceae,embryo straight,273
+seed part,texture,1,Passifloraceae,testa crustaceous,273
+sepal,colour,1,Passiflora foetida,sepals white,290
+sepal,indumentum,1,Passiflora perakensis,sparsely hairy,290
+sepal,size,1,Passiflora foetida,2--4 mm awned dorsally just below the apex,290
+side vein,venation,1,Passifloraceae,venation pinnate or palmate,273
+stamen,description,1,Passifloraceae,or on an androgynophore,273
+stamen,fusion,1,Adenia,free or connected with the hypanthium by septa opposite the petals,274
+staminode,arrangement,1,Passifloraceae,corona inserted on the hypanthium,273
+staminode,fusion,1,Passifloraceae,free or annular,273
+staminode part,fusion,1,Adenia cordifolia,more-or-less connate at base,275
+twig,description,1,Paropsia vareciformis,clustered at ends of branches giving the false appearance of pinnate leaves,284
+twig,indumentum,1,Paropsia vareciformis,young twigs densely rusty-brown hairy,284

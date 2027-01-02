@@ -1,0 +1,937 @@
+source:
+  dataset:
+    key: DeWilde_2018_2
+    bibtype: InBook
+    year: 2018
+    author: W. J. J. O. de Wilde and B. E. E. Duyfjes
+    title: Passifloraceae
+    booktitle: 'Flora of Peninsular Malaysia, Series II: Seed Plants, Volume 7'
+    editor: R. Kiew and R. C. K. Chung and L. G. Saw and E. Soepadmo
+    series: Malayan Forest Records No. 49
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 273--292
+    isbn: 978-967-2149-28-6
+    doi: 10.26525/FPM27006
+contributors:
+  data_collectors:
+    - last_name: de Wilde
+      given_name: W. J. J. O.
+      ORCID: .na
+      affiliation: Naturalis Biodiversity Center, Section Botany, Leiden, The Netherlands
+    - last_name: Duyfjes
+      given_name: B. E. E.
+      ORCID: .na
+      affiliation: Naturalis Biodiversity Center, Section Botany, Leiden, The Netherlands
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2018'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Passifloraceae of Peninsular Malaysia (3
+    genera; 5 native species and 4 of their varieties, the cultivated
+    Passiflora edulis and the naturalised Passiflora foetida and P. suberosa),
+    extracted from the family treatment in the Flora of Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF
+    text layer (pdf pages 7--26, printed 273--292) read with
+    flora_read_pdf_lines() and segmented by raw/segment_source.R. No page was
+    image-checked; figure pages (pdf 14, 15, 19, 23) and plates hold captions
+    only. raw/build_trait_data.R reads the descriptions with the shared parser
+    (scripts/flora_describe.R of the skill): it splits each description into
+    clauses, assigns each to an organ and scores configured traits. 16
+    clauses that it read wrongly or not at all are typed in that script; every
+    other clause stays verbatim as an unmapped row. Unqualified single-level
+    family and genus values are copied to member taxa silent on the trait;
+    varieties silent on a trait take the value of their species. Ranges are
+    minimum and maximum, parenthetical extremes are extreme_range rows, a
+    single or "c." value is a mean and "to" values are maxima. Population
+    region is Peninsular Malaysia for native species and varieties (FPM
+    guide); copied family and genus values, and taxa that are not native, have
+    none. Keys and figure captions are not trait evidence.
+  original_file: |
+    Passifloraceae.pdf (de Wilde & Duyfjes 2018, Flora of Peninsular Malaysia
+    Series II vol. 7, pp. 273--292)
+  notes: |
+    data.csv is raw/trait_data.csv with the columns added by
+    flora_make_data(). Taxon names are as printed. Passiflora quadrangularis
+    and P. laurifolia, described only in the key as cultivated, and P.
+    coccinea, named in the family Uses, are not scored. The colours of fresh
+    flowers and fruits of the varieties of Adenia penangiana come from their
+    Notes (raw/manual_rows.csv). Of 1,430 rows in raw/trait_data.csv, 926
+    are mapped (603 from the taxa's own text, 71 copied from the family, 61
+    from the genus and 191 taken by varieties from their species) and 504
+    are unmapped. Most frequent unmapped characters: glands of petiole and
+    lamina, corona, operculum and disc, hypanthium, gynophore and
+    androgynophore, tendril length, vein number, acumen length, sepal and
+    ovary shape, number of styles, altitude, habitat and conservation status
+    (summary in raw/unmapped_terms.csv). Types and types of synonyms are in
+    raw/DeWilde_2018_2_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Passiflora suberosa: the stem is ''corky when older''.'
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''enveloped by a whitish juicy aril''; copied to all taxa. The colour of the aril has no trait.'
+  - var_in: flower_anther_attachment
+    unit_in: .na
+    trait_name: flower_anther_attachment
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus descriptions ''basifixed'' (Adenia) and ''dorsifixed'' (Passiflora); copied to their species.'
+  - var_in: flower_anther_dehiscence
+    unit_in: .na
+    trait_name: flower_anther_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''longitudinally dehiscent''; copied to all taxa.'
+  - var_in: flower_anther_length
+    unit_in: unit
+    trait_name: flower_anther_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Anther length, or the first dimension of ''L x W''; the length of the pointed tip (''to 0.5 mm apiculate'') is unmapped.'
+  - var_in: flower_bract_length
+    unit_in: unit
+    trait_name: flower_bract_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the bracts and bracteoles together (''bracts and bracteoles ovate, ... 1.5--2(--3) cm long'').'
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Flower colour; entity_measured ''petals'' when only the petals are described. Sepal and corona colours are unmapped.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Detailed flower colour, scored from the same colour words as flower_colour.'
+  - var_in: flower_diameter
+    unit_in: unit
+    trait_name: flower_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Adenia: second dimension of the flower size ''L x W''. Passiflora: ''corolla 40--70 mm in diameter'', entity_measured ''corolla'' (question 3).'
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stamen number (''stamens 5'').'
+  - var_in: flower_filament_fusion_categorical
+    unit_in: .na
+    trait_name: flower_filament_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''filaments ... connate for 1--2 mm'' is connate; ''free or partly connate into a tube'' scores both levels and is not copied (question 2).'
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Filament length; the length of the joined part is unmapped.'
+  - var_in: flower_gynoecium_placentation
+    unit_in: .na
+    trait_name: flower_gynoecium_placentation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''placentas ... parietal''; copied to all taxa.'
+  - var_in: flower_length
+    unit_in: unit
+    trait_name: flower_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'First dimension of the flower size ''L x W'' of Adenia, with the stipe (upper part of the flower stalk) included, as a note says (question 1).'
+  - var_in: flower_ovary_length
+    unit_in: unit
+    trait_name: flower_ovary_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Ovary length, or the first dimension of ''L x W''.'
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''ovary superior''; copied to all taxa.'
+  - var_in: flower_ovary_width
+    unit_in: unit
+    trait_name: flower_ovary_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the ovary size ''L x W''.'
+  - var_in: flower_perianth_fusion_categorical
+    unit_in: .na
+    trait_name: flower_perianth_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''sepals and petals free or nearly so'' is perianth_parts_unfused (question 2).'
+  - var_in: flower_perianth_merism
+    unit_in: unit
+    trait_name: flower_perianth_merism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Number of petals (''petals 5''); the number of sepals is then unmapped.'
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''actinomorphic''; copied to all taxa.'
+  - var_in: flower_petal_fusion
+    unit_in: .na
+    trait_name: flower_petal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Petals of Paropsia ''free''. Petals joined to the calyx tube (Adenia) are unmapped.'
+  - var_in: flower_petal_length
+    unit_in: unit
+    trait_name: flower_petal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Petal length, or the first dimension of ''L x W''.'
+  - var_in: flower_petal_shape
+    unit_in: .na
+    trait_name: flower_petal_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Petal shape (''petals oblong-lanceolate'').'
+  - var_in: flower_petal_width
+    unit_in: unit
+    trait_name: flower_petal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the petal size ''L x W''.'
+  - var_in: flower_pistil_length
+    unit_in: unit
+    trait_name: flower_pistil_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Adenia penangiana: ''pistil 3.5--6 mm long''.'
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Flowers fragrant'' (Paropsia).'
+  - var_in: flower_sepal_fusion
+    unit_in: .na
+    trait_name: flower_sepal_fusion
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''sepals 5, free'' (Paropsia), ''free or partly connate into a calyx tube'' (Adenia, both levels) (question 2).'
+  - var_in: flower_sepal_length
+    unit_in: unit
+    trait_name: flower_sepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Sepal length; the lobes of a calyx tube have entity_measured ''calyx lobe''. The length of the awn is unmapped.'
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Family description ''3(--5)-carpellate''.'
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Flowers bisexual'' (Paropsia, Passiflora), ''unisexual'' (Adenia); genus values copied to their species.'
+  - var_in: flower_style_colour
+    unit_in: .na
+    trait_name: flower_style_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Paropsia vareciformis: ''styles and stigmas whitish'' is white.'
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Style length (''styles 10--12 mm long''); the length of the style arms is unmapped.'
+  - var_in: flowers_per_inflorescence
+    unit_in: unit
+    trait_name: flowers_per_inflorescence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: '''to 60-flowered in male; 3--5-flowered in female'': entity_measured ''male inflorescence'' and ''female inflorescence''.'
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of the ripe fruit; ''bright scarlet'' is red.'
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Texture of the fruit, or of its wall (entity_measured ''pericarp'' or ''exocarp'').'
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''dehiscent from the apex into 3(--5) valves'' (Paropsia), ''mostly indehiscent'' (Passiflora).'
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Passiflora foetida: ''a rather dry berry''.'
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'First dimension of the fruit size ''L x W'', without the gynophore (stalk of the fruit), as a note says.'
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Fruit shape (''ellipsoid-oblong''); ''(ovoid-)oblong'' is oblong.'
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''sparsely hispid'' is hairy; ''nearly glabrous'' is glabrous.'
+  - var_in: fruit_type
+    unit_in: .na
+    trait_name: fruit_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''capsule'', ''berry'', ''berry-like''; genus values copied to their species.'
+  - var_in: fruit_wall_thickness
+    unit_in: unit
+    trait_name: fruit_wall_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Thickness of the pericarp (''pericarp ... 0.5--3 mm thick'').'
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the fruit size ''L x W'', or the diameter of a round fruit.'
+  - var_in: inflorescence_length
+    unit_in: unit
+    trait_name: inflorescence_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Adenia penangiana: ''Inflorescences to 10 cm long''.'
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Adenia: ''Inflorescences pedunculate for 0.5--10 cm''.'
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''axillary, cymose''; copied. ''pseudoracemes'' (Passiflora, rarely) is raceme, as in DeWilde_2012.'
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf apex (''apex acute, acuminate'').'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''spirally arranged'' (Passiflora), copied to its species; the family value is qualified and not copied.'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf base (''base rounded to deeply cordate'').'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Leaves simple'' (Adenia), copied to its species; the family value has an alternative and is not copied.'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf texture (''thickly coriaceous'', ''membranous''); ''herbaceous'' has no level.'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Passiflora edulis ''glabrous throughout''. Alternatives (''glabrous or glabrescent or hairy'') and hairs stated for stem and leaves together (question 5) are unmapped.'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'First dimension of the lamina size ''L x W''.'
+  - var_in: leaf_lobation
+    unit_in: .na
+    trait_name: leaf_lobation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''unlobed'', ''3-lobed to three quarters''; lobes of juvenile leaves are not scored.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf margin (''finely serrate to entire'').'
+  - var_in: leaf_petiole_presence
+    unit_in: .na
+    trait_name: leaf_petiole_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description ''shortly petioled'' (Paropsia), copied to its species.'
+  - var_in: leaf_phyllotaxis
+    unit_in: .na
+    trait_name: leaf_phyllotaxis
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description ''alternate'' (Paropsia), copied to its species.'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina shape; ''in outline'' for lobed leaves.'
+  - var_in: leaf_stipule_length
+    unit_in: unit
+    trait_name: leaf_stipule_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipule length (''Stipules ... c. 1 cm long'').'
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'A described stipule is present.'
+  - var_in: leaf_surface_colour
+    unit_in: .na
+    trait_name: leaf_surface_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''greenish beneath'', ''whitish green beneath'' are green.'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the lamina size ''L x W''.'
+  - var_in: life_history
+    unit_in: .na
+    trait_name: life_history
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''perennial'', ''annual or biennial''.'
+  - var_in: pedicel_length
+    unit_in: unit
+    trait_name: pedicel_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Pedicel length; of Passiflora edulis from ''pedicel 30--60 mm long'' (''the straight peduncle (pedicel) 3--6 cm long'' is the same stalk).'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Petiole length.'
+  - var_in: plant_climbing_mechanism
+    unit_in: .na
+    trait_name: plant_climbing_mechanism
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Climbers with tendrils'' (Adenia, Passiflora), copied to their species.'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Habit; ''Climber or creeper'' is climber, with a note.'
+  - var_in: seed_colour
+    unit_in: .na
+    trait_name: seed_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Seed colour (''Seeds black'', ''light-brown'').'
+  - var_in: seed_height
+    unit_in: unit
+    trait_name: seed_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Third dimension of the seed size.'
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Seed length, or the first dimension of the seed size.'
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Seed shape; ''suborbicular in outline'' is orbicular. ''flattened'' and ''obovoid'' have no level.'
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''reticulate'' is netted, ''pitted'', ''grooved'', ''smooth''; ''muricate'' is unmapped.'
+  - var_in: seed_width
+    unit_in: unit
+    trait_name: seed_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the seed size, or the diameter.'
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Seeds per fruit (''Seeds 10--30'').'
+  - var_in: sex_type
+    unit_in: .na
+    trait_name: sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''dioecious or monoecious'' (Adenia penangiana); the family is ''polygamous'' in part.'
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Passiflora edulis ''glabrous throughout''.'
+  - var_in: stem_length
+    unit_in: unit
+    trait_name: stem_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the climbing stem (''Climber to 25 m long''); the queried extreme of ''to 20(--?50) m'' is left out.'
+  - var_in: stem_shape
+    unit_in: .na
+    trait_name: stem_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Cross-section of the stem (''terete'', ''more-or-less angular'').'
+  - var_in: storage_organ
+    unit_in: .na
+    trait_name: storage_organ
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''with tubers'', ''with tuberous rootstock'', ''growing from a tuber'' are tuber (question 4).'
+substitutions:
+  - trait_name: flower_anther_dehiscence
+    find: 'longitudinally_dehiscent'
+    replace: 'longitudinal_slit'
+  - trait_name: flower_colour
+    find: 'green creamy white'
+    replace: 'green white_cream'
+  - trait_name: flower_colour
+    find: 'green or greenish yellow'
+    replace: 'green yellow_orange'
+  - trait_name: flower_colour
+    find: 'green yellow'
+    replace: 'green yellow_orange'
+  - trait_name: flower_colour
+    find: 'greenish or greenish yellow'
+    replace: 'green yellow_orange'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'whitish'
+    replace: 'white_cream'
+  - trait_name: flower_colour_detailed
+    find: 'green creamy white'
+    replace: 'green cream white'
+  - trait_name: flower_colour_detailed
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: flower_perianth_fusion_categorical
+    find: 'free'
+    replace: 'perianth_parts_unfused'
+  - trait_name: flower_perianth_fusion_categorical
+    find: 'free or partly connate'
+    replace: 'perianth_parts_unfused perianth_parts_partially_fused'
+  - trait_name: flower_perianth_symmetry
+    find: 'actinomorphic'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_petal_shape
+    find: 'elliptic oblong'
+    replace: 'elliptical oblong'
+  - trait_name: flower_scent_production
+    find: 'fragrant'
+    replace: 'scent_produced'
+  - trait_name: flower_style_colour
+    find: 'whitish'
+    replace: 'white'
+  - trait_name: fruit_colour
+    find: 'purplish yellow'
+    replace: 'purple yellow'
+  - trait_name: fruit_colour
+    find: 'scarlet'
+    replace: 'red'
+  - trait_name: fruit_colour
+    find: 'yellowish red'
+    replace: 'yellow red'
+  - trait_name: fruit_constitution
+    find: 'coriaceous leathery'
+    replace: 'coriaceous'
+  - trait_name: fruit_constitution
+    find: 'leathery'
+    replace: 'coriaceous'
+  - trait_name: fruit_shape
+    find: 'globose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'globose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_shape
+    find: 'globose ovoid'
+    replace: 'globoid ovoid'
+  - trait_name: fruit_shape
+    find: 'ovoid subglobose'
+    replace: 'ovoid globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_surface_hairs
+    find: 'hispid'
+    replace: 'hairy'
+  - trait_name: fruit_type
+    find: 'berry-like'
+    replace: 'berry'
+  - trait_name: fruit_type
+    find: 'capsular'
+    replace: 'capsule'
+  - trait_name: fruit_type
+    find: 'capsule berry-like'
+    replace: 'capsule berry'
+  - trait_name: inflorescence_type
+    find: 'axillary cymose'
+    replace: 'axillary cyme'
+  - trait_name: inflorescence_type
+    find: 'cymose'
+    replace: 'cyme'
+  - trait_name: inflorescence_type
+    find: 'in_the_axils_of_normal_leaves'
+    replace: 'axillary'
+  - trait_name: leaf_apex_shape
+    find: 'bluntly_acuminate'
+    replace: 'acuminate'
+  - trait_name: leaf_apex_shape
+    find: 'subobtuse acute acuminate'
+    replace: 'obtuse acute acuminate'
+  - trait_name: leaf_base_shape
+    find: 'cuneate subrotund'
+    replace: 'cuneate rounded'
+  - trait_name: leaf_base_shape
+    find: 'rounded subacute'
+    replace: 'rounded acute'
+  - trait_name: leaf_base_shape
+    find: 'rounded subcordate'
+    replace: 'rounded cordate'
+  - trait_name: leaf_compoundness
+    find: 'simple or compound'
+    replace: 'simple compound'
+  - trait_name: leaf_constitution
+    find: 'chartaceous subcoriaceous'
+    replace: 'chartaceous coriaceous'
+  - trait_name: leaf_constitution
+    find: 'membranous subcoriaceous'
+    replace: 'membranous coriaceous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_lobation
+    find: '3-lobed'
+    replace: 'lobed'
+  - trait_name: leaf_lobation
+    find: 'without lobes'
+    replace: 'unlobed'
+  - trait_name: leaf_margin
+    find: 'serrate'
+    replace: 'toothed_serrate'
+  - trait_name: leaf_margin
+    find: 'serrate entire'
+    replace: 'toothed_serrate entire'
+  - trait_name: leaf_petiole_presence
+    find: 'petioled'
+    replace: 'petiole_present'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate elliptic lanceolate'
+    replace: 'widely_ovate elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'broadly_ovate oblong'
+    replace: 'widely_ovate oblong'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic lanceolate'
+    replace: 'oblong elliptical lanceolate'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic'
+    replace: 'ovate elliptical'
+  - trait_name: leaf_shape
+    find: 'ovate elliptic linear'
+    replace: 'ovate elliptical linear'
+  - trait_name: leaf_shape
+    find: 'subcircular ovate oblong'
+    replace: 'orbicular ovate oblong'
+  - trait_name: leaf_shape
+    find: 'suborbicular broadly_ovate'
+    replace: 'orbicular widely_ovate'
+  - trait_name: leaf_shape
+    find: 'suborbicular oblong lanceolate'
+    replace: 'orbicular oblong lanceolate'
+  - trait_name: leaf_shape
+    find: 'suborbicular ovate'
+    replace: 'orbicular ovate'
+  - trait_name: leaf_surface_colour
+    find: 'greenish'
+    replace: 'green'
+  - trait_name: plant_climbing_mechanism
+    find: 'tendril'
+    replace: 'tendrils'
+  - trait_name: plant_growth_form
+    find: 'climbers'
+    replace: 'climber'
+  - trait_name: plant_growth_form
+    find: 'climbing herbs or lianas or small trees'
+    replace: 'climber_herbaceous climber_woody tree'
+  - trait_name: plant_growth_form
+    find: 'trees shrubs'
+    replace: 'tree shrub'
+  - trait_name: seed_colour
+    find: 'brown'
+    replace: 'red_brown'
+  - trait_name: seed_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: seed_shape
+    find: 'suborbicular'
+    replace: 'orbicular'
+  - trait_name: seed_shape
+    find: 'subovoid'
+    replace: 'ovoid'
+  - trait_name: seed_surface_texture
+    find: 'reticulate'
+    replace: 'netted'
+  - trait_name: seed_surface_texture
+    find: 'reticulate or pitted'
+    replace: 'netted pitted'
+  - trait_name: seed_surface_texture
+    find: 'reticulate pitted'
+    replace: 'netted pitted'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: 'Flower stipe. In Adenia the part of the flower stalk above its joint is called the ''stipe'', and the sizes include it: ''Male flowers including the 1--7 mm long stipe 8--17 x 1--4 mm''. Scored as flower_length with a note; the stipe length itself (also ''stipe 5--15(--22) mm long'' of Passiflora perakensis) is unmapped. Options: keep, or leave these flower lengths out.'
+  question2: 'Joined flower parts (#290). ''Sepals 5, free'' is scored as flower_sepal_fusion, as in 19 other datasets, and wording for sepals and petals together (''sepals and petals free or nearly so'') as flower_perianth_fusion_categorical. Filaments ''connate for 1--2 mm'' are scored as flower_filament_fusion_categorical = connate, like those joined only at the base. Confirm.'
+  question3: 'Corolla diameter. ''Corolla 40--70 mm in diameter'' (Passiflora) is scored as flower_diameter with entity_measured ''corolla'', as AusTraits does. Confirm.'
+  question4: 'Tubers. ''Often with tubers'', ''with tuberous rootstock'' and ''growing from a tuber'' (Adenia) are scored as storage_organ = tuber. The text does not say whether the tuber is a stem or a root. Options: keep tuber, or stem_tuber or root_tuber if known.'
+  question5: 'Hairs of several organs in one clause. Passiflora perakensis p. 290: ''stem and leaves (especially beneath) rather stiff hairy''. Unmapped, like such clauses in Ashton_2004 question 10; the leaf surfaces are then ''(sub)glabrous above, sparsely hairy or subglabrous beneath''. Options: score stem_hairs = hairy, or keep unmapped.'
+  question6: 'Hypanthium. Its length and width (''hypanthium 1.5--3.5 mm long, 1--2 mm wide'') are unmapped until the rule for these traits is settled (#290; Pinard_2002 question 1).'
+  question7: 'Likely misprint. Adenia cordifolia p. 275, ''excluding the 5--10(--15) long gynophore'': the unit is missing, probably mm. Only the note of the fruit size quotes it. Confirm the unit.'
