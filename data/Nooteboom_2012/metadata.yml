@@ -1,0 +1,881 @@
+source:
+  dataset:
+    key: Nooteboom_2012
+    bibtype: InBook
+    year: 2012
+    author: H. P. Nooteboom
+    title: Magnoliaceae
+    booktitle: 'Flora of Peninsular Malaysia, Series II: Seed Plants, Volume 3'
+    editor: R. Kiew and R. C. K. Chung and L. G. Saw and E. Soepadmo
+    series: Malayan Forest Records No. 49
+    publisher: Forest Research Institute Malaysia
+    place: Kepong, Selangor, Malaysia
+    pages: 219--247
+    isbn: 978-967-5221-73-6
+    doi: 10.26525/FPM23007
+  source:
+  - key: Keng_1973
+    bibtype: InBook
+    year: 1973
+    author: H. Keng
+    title: Magnoliaceae
+    booktitle: Tree Flora of Malaya, Volume 2
+    editor: T. C. Whitmore
+    series: Malayan Forest Records No. 26
+    publisher: Longman
+    place: London
+    pages: 281
+contributors:
+  data_collectors:
+    - last_name: Nooteboom
+      given_name: H. P.
+      ORCID: .na
+      affiliation: Netherlands Centre for Biodiversity Naturalis (section NHN), Leiden University, Leiden, The Netherlands
+  dataset_curators: Hao Ran Lai
+dataset:
+  data_is_long_format: yes
+  custom_R_code: .na
+  collection_date: '2012'
+  taxon_name: taxon_name
+  trait_name: trait
+  value: value
+  source_id: source_id
+  measurement_remarks: trait_value_raw
+  description: |
+    Morphological traits of the Magnoliaceae of Peninsular Malaysia (1 genus,
+    15 native species and 2 of their varieties, and the cultivated Magnolia
+    champaca var. champaca and Magnolia ×alba), extracted from the family
+    treatment in the Flora of Peninsular Malaysia.
+  basis_of_record: preserved_specimen
+  life_stage: adult
+  sampling_strategy: |
+    Born-digital PDF (assets/myflora_metadata.csv); rows come from the PDF
+    text layer (pdf pages 7--35, printed 219--247) read with
+    flora_read_pdf_lines() and segmented by raw/segment_source.R. No page was
+    image-checked; figure pages (pdf 19, 22, 27, 29) and plates hold captions
+    only. raw/build_trait_data.R reads the descriptions with the shared parser
+    (scripts/flora_describe.R of the skill): it splits each description into
+    clauses, assigns each to an organ and scores configured traits. 25
+    clauses that it read wrongly or not at all are typed in that script; every
+    other clause stays verbatim as an unmapped row. Unqualified single-level
+    family and genus values are copied to member taxa silent on the trait;
+    varieties silent on a trait take the value of their species. Ranges are
+    minimum and maximum, parenthetical extremes are extreme_range rows, a
+    single or "c." value is a mean and "to" values are maxima. Population
+    region is Peninsular Malaysia for species and variety descriptions (FPM
+    guide); copied values, cultivated taxa and values stated for other
+    regions have none or their own. Keys and figure captions are not trait
+    evidence.
+  original_file: |
+    Magnoliaceae.pdf (Nooteboom 2012, Flora of Peninsular Malaysia Series II
+    vol. 3, pp. 219--247)
+  notes: |
+    data.csv is raw/trait_data.csv with the columns added by
+    flora_make_data(). Taxon names are as printed. Magnolia macklottii has
+    only var. beccariana in the region and no description of its own, so only
+    the variety is scored. Magnolia ×alba has a Note but no description. The
+    varieties of Magnolia champaca take the values of the species (question
+    6). Magnolia figo, named only as a cultivated pot plant (p. 221), is not
+    scored. Of 1,598 rows in raw/trait_data.csv, 1012 are mapped (772 from the
+    taxa's own text, 90 copied from the family, 66 from the genus and 84
+    taken by varieties from their species) and 586 are unmapped. Most frequent
+    unmapped characters: lateral vein number and reticulation, acumen length,
+    thickness of twigs and peduncles, fusion of the stipules with the petiole,
+    stipular scars, tepal shape, hairs of petioles, peduncles and gynoecium,
+    gynophore, fusion and falling of the carpels, scars under the fruit,
+    altitude, habitat and conservation status (summary in
+    raw/unmapped_terms.csv). Source repairs are in raw/source_fixes.csv.
+    Types and types of synonyms are in raw/Nooteboom_2012_vouchers.csv.
+identifiers: .na
+locations: .na
+contexts:
+  - context_property: commonness qualifier
+    category: entity_context
+    var_in: commonness_qualifier
+  - context_property: population region
+    category: entity_context
+    var_in: population_region
+  - context_property: entity measured
+    category: method_context
+    var_in: entity_measured
+  - context_property: scoring certainty
+    category: method_context
+    var_in: scoring_certainty
+  - context_property: trait scoring method
+    category: method_context
+    var_in: trait_scoring_method
+traits:
+  - var_in: bark_colour
+    unit_in: .na
+    trait_name: bark_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of the outer bark (''Bark grey-brown''); every colour word scored in text order.'
+  - var_in: bark_texture
+    unit_in: .na
+    trait_name: bark_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Outer bark texture (''smooth or rugose''); ''cracking'' has no level and is unmapped.'
+  - var_in: dispersal_appendage
+    unit_in: .na
+    trait_name: dispersal_appendage
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''sarcotesta'' of the seeds; the genus value is copied to species that do not mention it.'
+  - var_in: dispersers
+    unit_in: .na
+    trait_name: dispersers
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Ecology of the genus (p. 221): ''generally bird dispersed''; Magnolia elegans from the animals attracted to its fruits (question 5).'
+  - var_in: flower_anther_connective_extension
+    unit_in: .na
+    trait_name: flower_anther_connective_extension
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''connective appendage'' of any shape (''triangular'', ''setaceous'', ''linguiform'') is present_general.'
+  - var_in: flower_anther_orientation
+    unit_in: .na
+    trait_name: flower_anther_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''anthers introrse'', ''anthers latrorse or sub-latrorse''; ''sub-latrorse'' scored as latrorse.'
+  - var_in: flower_colour
+    unit_in: .na
+    trait_name: flower_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of the tepals; entity_measured names the whorl when the outer and inner tepals differ.'
+  - var_in: flower_colour_detailed
+    unit_in: .na
+    trait_name: flower_colour_detailed
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Detailed flower colour, scored from the same colour words as flower_colour.'
+  - var_in: flower_fertile_stamens_count
+    unit_in: unit
+    trait_name: flower_fertile_stamens_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stamen number (''stamens 60--70'').'
+  - var_in: flower_filament_length
+    unit_in: unit
+    trait_name: flower_filament_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Filament length (''filaments 0.4--0.6 mm long'').'
+  - var_in: flower_length
+    unit_in: unit
+    trait_name: flower_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Magnolia ×alba only, from its Note: ''white flowers about 5 cm long''.'
+  - var_in: flower_opening_time
+    unit_in: .na
+    trait_name: flower_opening_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Ecology: ''night-flowering''; ''The flowers open in the afternoon'' (observations of Keng 1973 in Singapore).'
+  - var_in: flower_orientation
+    unit_in: .na
+    trait_name: flower_orientation
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Flowers drooping'' is down, ''erect'' is up.'
+  - var_in: flower_ovary_position
+    unit_in: .na
+    trait_name: flower_ovary_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''gynoecium superior''; copied to all taxa.'
+  - var_in: flower_ovules_per_functional_carpel_count
+    unit_in: unit
+    trait_name: flower_ovules_per_functional_carpel_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: '''ovules 2 per carpel''; ''ovules (3--)4 or more per carpel'' is a usual minimum of 4 and an extreme of 3.'
+  - var_in: flower_perianth_fusion_categorical
+    unit_in: .na
+    trait_name: flower_perianth_fusion_categorical
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''tepals free''; copied to all taxa.'
+  - var_in: flower_perianth_parts_count
+    unit_in: unit
+    trait_name: flower_perianth_parts_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Number of tepals in all whorls (''tepals 9''); the numbers in the outer and inner whorls are unmapped.'
+  - var_in: flower_perianth_symmetry
+    unit_in: .na
+    trait_name: flower_perianth_symmetry
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''actinomorphic''; copied to all taxa.'
+  - var_in: flower_scent_production
+    unit_in: .na
+    trait_name: flower_scent_production
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Flowers fragrant'', ''sweetly scented'', ''sweet smelling''.'
+  - var_in: flower_stamen_length
+    unit_in: unit
+    trait_name: flower_stamen_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stamen length; a note says when the appendage of the connective is included or left out. ''probably c. 15 mm long'' (Magnolia villosa) has scoring_certainty ''probably''.'
+  - var_in: flower_structural_carpels_count
+    unit_in: unit
+    trait_name: flower_structural_carpels_count
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Number of carpels (''carpels 40--100'').'
+  - var_in: flower_structural_sex_type
+    unit_in: .na
+    trait_name: flower_structural_sex_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family and genus descriptions ''usually with bisexual flowers''; qualified, so not copied.'
+  - var_in: flower_style_length
+    unit_in: unit
+    trait_name: flower_style_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Style length of Magnolia utilis (''styles 1.8--2.2 mm long'').'
+  - var_in: flower_tepal_length
+    unit_in: unit
+    trait_name: flower_tepal_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Tepal length, or the first dimension of ''L x W''; entity_measured names the whorl when the outer and inner tepals are described apart.'
+  - var_in: flower_tepal_width
+    unit_in: unit
+    trait_name: flower_tepal_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the tepal size ''L x W'', or ''mm broad'' (question 3).'
+  - var_in: flowering_time
+    unit_in: .na
+    trait_name: flowering_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Ecology (pp. 221, 245): months named; ''almost year-round'' scored as all months.'
+  - var_in: fruit_colour
+    unit_in: .na
+    trait_name: fruit_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Colour of the ripe fruit (''greenish white ripening pink'' is pink).'
+  - var_in: fruit_constitution
+    unit_in: .na
+    trait_name: fruit_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''woody'' fruits (Magnolia praecalva); ''like a bunch of woody grapes'' (Magnolia champaca) is unmapped.'
+  - var_in: fruit_dehiscence
+    unit_in: .na
+    trait_name: fruit_dehiscence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''dehiscing along the dorsal suture'', ''circumscissile'', ''loculicidal'' are dehiscent; the genus value is copied to species that do not state it.'
+  - var_in: fruit_fleshiness
+    unit_in: .na
+    trait_name: fruit_fleshiness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''fleshy syncarp'', ''dry syncarp''.'
+  - var_in: fruit_length
+    unit_in: unit
+    trait_name: fruit_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the whole fruit; entity_measured ''fruit carpel'' for the fruiting carpels (question 4).'
+  - var_in: fruit_shape
+    unit_in: .na
+    trait_name: fruit_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Shape of the whole fruit (''Fruits ellipsoid'').'
+  - var_in: fruit_surface_hairs
+    unit_in: .na
+    trait_name: fruit_surface_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairs of the fruit, or of the fruiting carpels (entity_measured ''fruit carpel'').'
+  - var_in: fruit_width
+    unit_in: unit
+    trait_name: fruit_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Fruit width (''4.5--7 cm wide'') or diameter.'
+  - var_in: fruiting_time
+    unit_in: .na
+    trait_name: fruiting_time
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Magnolia utilis Ecology (p. 245): ''fruits in July and August''.'
+  - var_in: inflorescence_peduncle_length
+    unit_in: unit
+    trait_name: inflorescence_peduncle_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Length of the peduncle of the single flower; lengths of the brachyblast and the pedicle are unmapped (question 1).'
+  - var_in: inflorescence_type
+    unit_in: .na
+    trait_name: inflorescence_type
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family ''solitary'', copied to all taxa; ''terminal on the twig'' of the species. ''pseudo-axillary on a brachyblast'' is unmapped (question 1).'
+  - var_in: leaf_apex_shape
+    unit_in: .na
+    trait_name: leaf_apex_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf apex; ''shortly acuminate'' scored as acuminate.'
+  - var_in: leaf_arrangement
+    unit_in: .na
+    trait_name: leaf_arrangement
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Leaves spirally arranged'', ''Leaves distichous''; the genus value is qualified (''rarely distichously'') and not copied.'
+  - var_in: leaf_base_shape
+    unit_in: .na
+    trait_name: leaf_base_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf base (''cuneate or attenuate-cuneate''); ridges decurrent on the petiole are unmapped.'
+  - var_in: leaf_compoundness
+    unit_in: .na
+    trait_name: leaf_compoundness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family description ''simple''; copied to all taxa.'
+  - var_in: leaf_constitution
+    unit_in: .na
+    trait_name: leaf_constitution
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Leaf texture (''thinly coriaceous'', ''membranous''); thin, thick and subcoriaceous scored as coriaceous.'
+  - var_in: leaf_glaucousness
+    unit_in: .na
+    trait_name: leaf_glaucousness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''slightly glaucous beneath'' is subglaucous; ''glaucous or not'' scores both levels.'
+  - var_in: leaf_hairs_adult_leaves
+    unit_in: .na
+    trait_name: leaf_hairs_adult_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairy when a surface is hairy, glabrous when the whole plant is; ''glabrous beneath'' alone, glabrescent leaves and alternatives are unmapped. Hairs on the midrib or veins count as hairy, with a note.'
+  - var_in: leaf_intramarginal_vein
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''meeting in an intramarginal vein''.'
+  - var_in: leaf_intramarginal_vein_position
+    unit_in: .na
+    trait_name: leaf_intramarginal_vein_position
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''close to the margin'', ''not close to the margin''.'
+  - var_in: leaf_length
+    unit_in: unit
+    trait_name: leaf_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'First dimension of the lamina size ''L x W''; sizes stated for other regions are separate rows.'
+  - var_in: leaf_margin
+    unit_in: .na
+    trait_name: leaf_margin
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus description ''entire''; copied to all taxa.'
+  - var_in: leaf_margin_posture
+    unit_in: .na
+    trait_name: leaf_margin_posture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''margin recurved'' (Magnolia praecalva) scored as revolute.'
+  - var_in: leaf_phenology
+    unit_in: .na
+    trait_name: leaf_phenology
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Family and genus ''evergreen (or elsewhere deciduous)''; evergreen scored for the region and copied to all taxa.'
+  - var_in: leaf_shape
+    unit_in: .na
+    trait_name: leaf_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Lamina shape; ''(narrowly) elliptic'' scores both levels.'
+  - var_in: leaf_stipule_length
+    unit_in: unit
+    trait_name: leaf_stipule_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Stipule length (''Stipules to 30 mm long'').'
+  - var_in: leaf_stipule_presence
+    unit_in: .na
+    trait_name: leaf_stipule_presence
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'A described stipule is present.'
+  - var_in: leaf_surface_reflectivity
+    unit_in: .na
+    trait_name: leaf_surface_reflectivity
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''glossy above'' (Magnolia praecalva).'
+  - var_in: leaf_width
+    unit_in: unit
+    trait_name: leaf_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Second dimension of the lamina size ''L x W''.'
+  - var_in: petiole_length
+    unit_in: unit
+    trait_name: petiole_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Petiole length.'
+  - var_in: plant_canopy_form
+    unit_in: .na
+    trait_name: plant_canopy_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''crown roundish, dense'' (Magnolia praecalva).'
+  - var_in: plant_growth_form
+    unit_in: .na
+    trait_name: plant_growth_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Habit (''Medium-sized tree'', ''Trees or treelets'').'
+  - var_in: plant_height
+    unit_in: unit
+    trait_name: plant_height
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Plant height (''tree to 24 m tall''); the height at first flowering is unmapped.'
+  - var_in: pollination_vector_known
+    unit_in: .na
+    trait_name: pollination_vector_known
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Genus Ecology (p. 221): ''Magnolia flowers are pollinated by beetles''; copied to all taxa.'
+  - var_in: seed_colour
+    unit_in: .na
+    trait_name: seed_colour
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Seed colour; the colour of the fleshy outer seed coat has entity_measured ''sarcotesta'' (question 2).'
+  - var_in: seed_length
+    unit_in: unit
+    trait_name: seed_length
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Seed length.'
+  - var_in: seed_shape
+    unit_in: .na
+    trait_name: seed_shape
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''Seeds irregularly ellipsoid'' (Magnolia singapurensis).'
+  - var_in: seed_surface_texture
+    unit_in: .na
+    trait_name: seed_surface_texture
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: '''smooth'' (Magnolia singapurensis).'
+  - var_in: seeds_per_fruit
+    unit_in: unit
+    trait_name: seeds_per_fruit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Seeds per fruit, or per fruiting carpel (entity_measured ''fruit carpel'').'
+  - var_in: stem_base_form
+    unit_in: .na
+    trait_name: stem_base_form
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Buttresses (''with short thick buttresses''); ''without buttresses'' has no level.'
+  - var_in: stem_diameter
+    unit_in: unit
+    trait_name: stem_diameter
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: 'Bole diameter (''bole to 70 cm diameter'').'
+  - var_in: stem_hairs
+    unit_in: .na
+    trait_name: stem_hairs
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: 'Hairs of the twigs, or ''glabrous'' of the whole plant; glabrescent twigs are unmapped.'
+substitutions:
+  - trait_name: bark_colour
+    find: 'grey pale_brown'
+    replace: 'grey brown_light'
+  - trait_name: bark_colour
+    find: 'greyish'
+    replace: 'grey'
+  - trait_name: bark_colour
+    find: 'greyish brown'
+    replace: 'grey brown'
+  - trait_name: bark_colour
+    find: 'yellowish grey brown'
+    replace: 'yellow grey brown'
+  - trait_name: bark_texture
+    find: 'flaking'
+    replace: 'flaky'
+  - trait_name: bark_texture
+    find: 'rugose'
+    replace: 'rough'
+  - trait_name: bark_texture
+    find: 'smooth rugose'
+    replace: 'smooth rough'
+  - trait_name: bark_texture
+    find: 'smooth rugose fissured'
+    replace: 'smooth rough furrowed'
+  - trait_name: dispersers
+    find: 'bird'
+    replace: 'birds'
+  - trait_name: flower_anther_orientation
+    find: 'introrse latrorse extrosely'
+    replace: 'introrse latrorse extrorse'
+  - trait_name: flower_anther_orientation
+    find: 'latrorse sub-latrorse'
+    replace: 'latrorse'
+  - trait_name: flower_anther_orientation
+    find: 'latrorse sublatrorse'
+    replace: 'latrorse'
+  - trait_name: flower_colour
+    find: 'creamy white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'green white'
+    replace: 'green white_cream'
+  - trait_name: flower_colour
+    find: 'orange'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'orange yellow brown'
+    replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour
+    find: 'red purplish'
+    replace: 'red_brown blue_purple'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white cream'
+    replace: 'white_cream'
+  - trait_name: flower_colour
+    find: 'white cream orange'
+    replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'white creamy yellow'
+    replace: 'white_cream yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'yellow green'
+    replace: 'yellow_orange green'
+  - trait_name: flower_colour_detailed
+    find: 'creamy white'
+    replace: 'cream white'
+  - trait_name: flower_colour_detailed
+    find: 'red purplish'
+    replace: 'red purple'
+  - trait_name: flower_colour_detailed
+    find: 'white creamy yellow'
+    replace: 'white cream yellow'
+  - trait_name: flower_opening_time
+    find: 'night-flowering'
+    replace: 'night'
+  - trait_name: flower_perianth_fusion_categorical
+    find: 'free'
+    replace: 'perianth_parts_unfused'
+  - trait_name: flower_perianth_symmetry
+    find: 'actinomorphic'
+    replace: 'actinomorphic_general'
+  - trait_name: flower_scent_production
+    find: 'fragrant'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'scented'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'sweet smelling'
+    replace: 'scent_produced'
+  - trait_name: flower_scent_production
+    find: 'very fragrant'
+    replace: 'scent_produced'
+  - trait_name: fruit_dehiscence
+    find: 'circumscissile'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'circumscissile dehisc'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'dehisc'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'dehiscing'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'loculicidal splitting_into'
+    replace: 'dehiscent'
+  - trait_name: fruit_dehiscence
+    find: 'opening'
+    replace: 'dehiscent'
+  - trait_name: fruit_shape
+    find: 'cylindric'
+    replace: 'cylindrical'
+  - trait_name: fruit_shape
+    find: 'subglobose'
+    replace: 'globoid'
+  - trait_name: fruit_shape
+    find: 'subglobose ellipsoid'
+    replace: 'globoid ellipsoid'
+  - trait_name: fruit_surface_hairs
+    find: 'hairs'
+    replace: 'hairy'
+  - trait_name: fruit_surface_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: leaf_arrangement
+    find: 'distichously'
+    replace: 'distichous'
+  - trait_name: leaf_constitution
+    find: 'subcoriaceous'
+    replace: 'coriaceous'
+  - trait_name: leaf_glaucousness
+    find: 'glaucous or not'
+    replace: 'glaucous not_glaucous'
+  - trait_name: leaf_glaucousness
+    find: 'slightly_glaucous'
+    replace: 'subglaucous'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intramarginal vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_intramarginal_vein
+    find: 'intramarginal_vein'
+    replace: 'intramarginal_vein_present'
+  - trait_name: leaf_margin_posture
+    find: 'recurved'
+    replace: 'revolute'
+  - trait_name: leaf_shape
+    find: 'elliptic'
+    replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic narrowly_elliptic'
+    replace: 'elliptical narrowly_elliptical'
+  - trait_name: leaf_shape
+    find: 'elliptic oblong lanceolate ovate'
+    replace: 'elliptical oblong lanceolate ovate'
+  - trait_name: leaf_shape
+    find: 'elliptic obovate'
+    replace: 'elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'narrowly_elliptic elliptic obovate'
+    replace: 'narrowly_elliptical elliptical obovate'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic narrowly_elliptic'
+    replace: 'oblong elliptical narrowly_elliptical'
+  - trait_name: leaf_surface_reflectivity
+    find: 'glossy'
+    replace: 'shiny'
+  - trait_name: plant_canopy_form
+    find: 'dense'
+    replace: 'dense-crowned'
+  - trait_name: plant_growth_form
+    find: 'trees treelets'
+    replace: 'tree'
+  - trait_name: pollination_vector_known
+    find: 'beetles'
+    replace: 'beetle'
+  - trait_name: seed_colour
+    find: 'brown'
+    replace: 'red_brown'
+  - trait_name: seed_colour
+    find: 'orange'
+    replace: 'yellow_orange'
+  - trait_name: seed_colour
+    find: 'pink or red'
+    replace: 'pink red_brown'
+  - trait_name: seed_colour
+    find: 'pink orange brown'
+    replace: 'pink yellow_orange red_brown'
+  - trait_name: seed_colour
+    find: 'pink red'
+    replace: 'pink red_brown'
+  - trait_name: seed_colour
+    find: 'pinkish'
+    replace: 'pink'
+  - trait_name: seed_colour
+    find: 'red'
+    replace: 'red_brown'
+  - trait_name: seed_colour
+    find: 'white'
+    replace: 'white_cream'
+  - trait_name: stem_base_form
+    find: 'buttress'
+    replace: 'buttressed'
+  - trait_name: stem_hairs
+    find: 'pubescent'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'pubescent tomentellous'
+    replace: 'hairy'
+  - trait_name: stem_hairs
+    find: 'tomentose'
+    replace: 'hairy'
+taxonomic_updates: .na
+exclude_observations: .na
+questions:
+  question1: 'Flower position and its two stalks. Four species (Magnolia champaca, M. koordersiana, M. montana, M. scortechinii) have flowers ''pseudo-axillary on a brachyblast'' (a short leafless shoot); the position is unmapped, like ''pseudo-terminal'' elsewhere, and their inflorescence_type is ''solitary'' from the family. The ''pedicle'' is the last node of the peduncle, ''0--2 mm or absent''. Its length and that of the brachyblast (''5--20 mm long'') are unmapped. Options: score the flowers as axillary and the brachyblast as peduncle, or keep unmapped.'
+  question2: 'Seed colour. ''Seeds black with pink sarcotesta'': the sarcotesta is the fleshy outer seed coat that the birds see. Its colour is scored as seed_colour with entity_measured ''sarcotesta'' (12 taxa), beside that of the seed under it when stated. Confirm.'
+  question3: 'Likely misprints. (a) M. elegans p. 229, outer tepals ''4--7 cm long, 1.5--1.8 mm broad'', narrowly obovate or elliptic: the width is probably in cm; not scored. (b) M. pahangensis p. 238, outer tepals ''18--22 x 0.6--0.7 cm'': the length is probably in mm; only the width is scored. (c) The same page, ''Stipules free from the petiole to 45 cm diameter'': probably part of a trunk diameter; not scored. Confirm the units, or give the right values.'
+  question4: 'Fruit or carpel. M. montana p. 237, ''Fruits glabrous, ... often with only a single pair of large carpels, ... 2.5--6.5 cm long, to 5 mm thick'': it is not clear whether the size is that of the fruit or of one carpel; unmapped. In the other species the size of a fruiting carpel (''1.5--2.5 cm long'') is scored as fruit_length with entity_measured ''fruit carpel''. Decide the M. montana size and confirm the entity.'
+  question5: 'Dispersers of M. elegans. The text (p. 221) says that the fruits ''attract a myriad of frugivorous birds, arboreal mammals ... as well as ground mammals including wild boar''; it does not say that they disperse the seeds. Scored as dispersers = birds mammals, as for fruits eaten by birds in Nooteboom_2010 question 5. Confirm.'
+  question6: 'Varieties of M. champaca. They have no description, so they take the values of the species. The key (p. 228) contradicts four of these (var. champaca: tree to c. 30 m, bole to 50 cm, lamina ovate with cuneate-attenuate base; var. pubinervia: tree to 40 m, bole c. 180 cm, lamina elliptic with cuneate to rounded base), so height, diameter, leaf shape and leaf base are left blank for both. Keys are not trait evidence for infraspecific taxa. Options: keep blank, or score the key here.'
+  question7: 'Reference. Keng (1973) in Tree Flora of Malaya 2 is cited from the treatment (''Tr. Fl. Malaya 2 (1973) 281''). The last page of the chapter could not be confirmed (assets/flora_references.csv and a web search). Supply it if known.'
