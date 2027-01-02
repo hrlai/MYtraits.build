@@ -353,13 +353,14 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     }
   } else if (!str_detect(lx, .flora_other_size_re)) {
     sizes <- .flora_sizes(x)
-    # "tree to 20(–25) m tall, 50 cm diameter": both are the largest
+    # "tree to 20(–25) m tall, 50 cm diameter", "tree 10–20 m tall, 50 cm
+    # diameter": the diameter is that of the largest trees
     if (
       u$group == "habit" &&
         "diam" %in% names(sizes) &&
         str_detect(
           u$piece_text,
-          "\\bto (c\\. )?[\\d.]+ ?(\\(–[\\d.]+\\) ?)?m\\b"
+          "(\\bto (c\\. )?|–)[\\d.]+\\)? ?(\\(–[\\d.]+\\) ?)?m\\b"
         )
     ) {
       sizes[["diam"]] <- paste("to", str_remove(sizes[["diam"]], "^(up )?to "))

@@ -46,7 +46,7 @@ stopifnot(
   "pileus 7 mm long" %in% d$trait_value_raw[is.na(d$trait)],
   "stamens 5 or 4" %in% d$trait_value_raw
 )
-# only a maximum height makes the trunk diameter a maximum
+# a trunk diameter is a maximum after a maximum or a range of heights
 trunk <- \(x) {
   d <- flora_describe(x, dict)
   paste(d$trait_value_clean, d$value_type)[d$trait %in% "stem_diameter"]
@@ -57,7 +57,8 @@ stopifnot(
     trunk("Tree to 20 m tall, 30-60 cm diameter."),
     c("30 minimum", "60 maximum")
   ),
-  identical(trunk("Tree 10-20 m tall, 50 cm diameter."), "50 mean")
+  identical(trunk("Tree 10-20 m tall, 50 cm diameter."), "50 maximum"),
+  identical(trunk("Tree 15 m tall, 50 cm diameter."), "50 mean")
 )
 # in a fern the lamina is the whole blade, also beside leaflets
 f <- flora_describe(
