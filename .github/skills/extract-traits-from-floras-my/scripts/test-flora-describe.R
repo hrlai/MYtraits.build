@@ -112,6 +112,69 @@ stopifnot(
   "sarcotesta" %in% s$trait_value_clean[s$trait %in% "dispersal_appendage"],
   identical(s$entity_measured[s$trait %in% "seed_colour"], "sarcotesta")
 )
+# found in the Passifloraceae (DeWilde_2018_2)
+p <- flora_describe(
+  paste(
+    "Climber or creeper to 20(\u2013?50) m long, at base to 15 cm in diameter, with tubers.",
+    "Leaves (mostly) spirally arranged; lamina unlobed (lobed in juvenile",
+    "forms); whitish green beneath. Inflorescences peduncled to 5 cm long; to",
+    "60-flowered in male; 1- or 2-flowered in female. Male flowers including",
+    "the 1\u20135 mm-long stipe 8 \u00d7 2 mm; stipe 9 mm long; sepals 5; petals 5",
+    "or 6; corolla 4 cm in",
+    "diameter; filaments 6 mm long, connate at base into a tube 3 mm; anthers",
+    "7 mm long, to 0.5 mm apiculate; style-arms 2 mm long. Fruits with",
+    "coriaceous pericarp. Seeds black, 15\u201340, reticulate, enveloped by a white",
+    "aril."
+  ),
+  dict
+)
+w <- \(t) {
+  x <- p[p$trait %in% t, ]
+  paste(x$trait_value_clean, x$value_type, x$cq, x$entity_measured)
+}
+stopifnot(
+  identical(w("stem_length"), "20 maximum NA NA"),
+  grepl("creeper", p$notes[p$trait %in% "plant_growth_form"]),
+  length(w("stem_diameter")) == 0,
+  identical(w("storage_organ"), "tuber mode NA NA"),
+  identical(w("leaf_arrangement"), "spiral mode mostly NA"),
+  identical(w("leaf_lobation"), "unlobed mode NA NA"),
+  length(w("leaf_glaucousness")) == 0,
+  identical(w("inflorescence_peduncle_length"), "5 maximum NA NA"),
+  length(w("inflorescence_length")) == 0,
+  identical(
+    w("flowers_per_inflorescence"),
+    c(
+      "60 maximum NA male inflorescence",
+      "1 minimum NA female inflorescence",
+      "2 maximum NA female inflorescence"
+    )
+  ),
+  identical(w("flower_length"), "8 mean NA male flower"),
+  grepl(
+    "including the 1\u20135 mm-long stipe",
+    p$notes[p$trait %in% "flower_length"]
+  ),
+  length(w("petiole_length")) == 0,
+  identical(
+    w("flower_perianth_merism"),
+    c("5 minimum NA male flower", "6 maximum NA male flower")
+  ),
+  identical(
+    w("flower_diameter"),
+    c("2 mean NA male flower", "4 mean NA male flower corolla")
+  ),
+  identical(w("flower_filament_length"), "6 mean NA male flower"),
+  identical(w("flower_anther_length"), "7 mean NA male flower"),
+  length(w("flower_style_length")) == 0,
+  identical(w("fruit_constitution"), "coriaceous mode NA pericarp"),
+  identical(w("seed_colour"), "black mode NA NA"),
+  identical(
+    w("seeds_per_fruit"),
+    c("15 minimum NA NA", "40 maximum NA NA")
+  ),
+  identical(w("seed_surface_texture"), "netted mode NA NA")
+)
 # in a fern the lamina is the whole blade, also beside leaflets
 f <- flora_describe(
   "Fronds tufted; laminae ovate, 30-40 x 10-15 cm; leaflets 3-4 cm long.",
@@ -179,5 +242,52 @@ stopifnot(
     ),
     "try-error"
   )
+)
+# the last step: higher ranks, varieties, a cultivated species, a later section
+paras <- tribble(
+  ~block                  , ~rank     , ~section       , ~text                         ,
+  "Adenia"                , "genus"   , "Description"  , "Climbers. Leaves simple."    ,
+  "Adenia"                , "genus"   , "Note"         , "Leaves vary."                ,
+  "Adenia alba"           , "species" , "Description"  , "Climber. Petiole 3 cm long." ,
+  "Adenia alba var. nana" , "variety" , "Description"  , "Petiole 1 cm long."          ,
+  "Adenia rubra"          , "species" , "Nomenclature" , "Bot. 1 (1900)."              ,
+  "Adenia rubra var. ima" , "variety" , "Description"  , "Climber to 6 m long."        ,
+  "Adenia culta"          , "species" , "Description"  , "Climber to 2 m long."
+) |>
+  mutate(
+    pdf_page = 1L,
+    printed_page = 10L,
+    label_len = 0L,
+    line_start = map(text, \(x) 1L),
+    line_pdf_page = map(text, \(x) 1L),
+    line_printed_page = map(text, \(x) 10L)
+  )
+rows <- .flora_all_rows(
+  flora_describe_paras(filter(paras, section == "Description"), dict),
+  paras,
+  yaml::read_yaml("config/traits.yml")$traits$elements,
+  flags = tibble(taxon_name = "Adenia culta", note = "Cultivated, not native."),
+  not_copied = tibble(block = "Adenia alba", trait = "leaf_compoundness")
+)
+of <- \(taxon, t) {
+  x <- rows[rows$taxon_name == taxon & rows$trait %in% t, ]
+  paste(x$trait_value_clean, x$rank_scored_from, x$population_region)
+}
+stopifnot(
+  identical(
+    of("Adenia alba var. nana", "petiole_length"),
+    "1 NA Peninsular Malaysia"
+  ),
+  identical(
+    of("Adenia alba var. nana", "plant_growth_form"),
+    "climber species Peninsular Malaysia"
+  ),
+  identical(of("Adenia culta", "leaf_compoundness"), "simple genus NA"),
+  identical(of("Adenia culta", "stem_length"), "2 NA NA"),
+  all(grepl("Cultivated", rows$notes[rows$taxon_name == "Adenia culta"])),
+  length(of("Adenia alba", "leaf_compoundness")) == 0,
+  # only its variety is described
+  "Adenia rubra" %notin% rows$taxon_name[!is.na(rows$trait)],
+  "Leaves vary." %in% rows$trait_value_raw[is.na(rows$trait)]
 )
 cat("flora_describe: ok\n")

@@ -61,7 +61,7 @@ Coode_2018 one.
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups, text of species described only in a key (`flora_key_paras()`); heading patterns are a parameter (`assets/heading_config_examples.R`) |
 | `scripts/flora_parse.R` | normalisation, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
-| `scripts/flora_describe.R` | the shared description parser (pilot, #414): `flora_describe_paras()` splits each description into organs and scores every piece (step 4); the organs are in `assets/flora_organs.csv`, and the traits of each organ in `assets/flora_routes.csv` |
+| `scripts/flora_describe.R` | the shared description parser (pilot, #414): `flora_describe_paras()` splits each description into organs and scores every piece (step 4); the organs are in `assets/flora_organs.csv`, and the traits of each organ in `assets/flora_routes.csv`; `flora_write_dataset()` is the last step: copied values, flags and the output files |
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
 | `scripts/flora_clauses.R` | clause-by-clause scripts for small families: `taxon`, `P`, `S`, `C` and one-letter scorers (Phoon_2012) |
@@ -742,6 +742,14 @@ family in three layers:
 3. **Single clauses, typed:** what is still wrong or missing, with `taxon()` and
    `C()` from `flora_clauses.R`, passed as `hand`. One `C()` is one clause as
    the parser cut it; its rows replace those of the parser.
+
+End the script with `flora_write_dataset(id, own, paras, traits, flags,
+not_copied)`. It adds `raw/manual_rows.csv`, copies values from higher ranks
+(step 5), gives varieties the values of their species, and writes `raw/` and
+`data.csv`. `flags` has one row for each taxon that is not native (its `note`
+goes on every value and its region stays blank) and for each name found only in
+a key. `not_copied` (`block`, `trait`) bars a value that a taxon must not take.
+`data/DeWilde_2018_2` is the model.
 
 Then read every scored value against its clause, and every unmapped clause. In
 the tests the parser found 86% of the values scored before, and about 6% of its

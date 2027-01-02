@@ -29,10 +29,10 @@ flora_asset <- function(file) {
   "(?:outer|inner)(?:most)?(?: \\d+(?:\\(–\\d+\\))?| two| three)?|",
   "sterile|fertile|upper|lower|lateral|terminal|middle|median|",
   "central|basal|common|main|ultimate|longest|largest|free|solitary|unlobed|lobed|juvenile|stem|cauline|",
-  "slender|stout|short|long|individual|single|single-flowered),? )*"
+  "slender|stout|straight|curved|short|long|individual|single|single-flowered),? )*"
 )
 .flora_sex_re <- paste0(
-  "^(?:(?:and|or|but|with|the|functionally) )*",
+  "^(?:(?:and|or|but|with|in|the|functionally) )*",
   "(male|female|staminate|pistillate|bisexual|hermaphrodite)\\b"
 )
 
@@ -115,7 +115,13 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     n <- len[i, ] * use
     if (any(n > 0)) which.max(n) else NA_integer_
   }
-  sex <- str_match(lx, .flora_sex_re)[, 2]
+  sex <- coalesce(
+    str_match(lx, .flora_sex_re)[, 2],
+    # "to 60-flowered in male"
+    str_match(lx, "\\bin (?:the )?(male|female)(?: (?:plants?|flowers?))?$")[,
+      2
+    ]
+  )
   tail_part <- case_when(
     str_detect(lx, "\\b(at|towards|near) (the |both )?(very )?base$") ~ "base",
     str_detect(lx, "\\b(at|towards|near) (the )?(very )?(apex|tip)$") ~ "apex",
@@ -191,6 +197,9 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
       # in a fruit sentence, "stipes" carry the fruit and the calyx is old
       if (head_group == "fruit" && cur == "petiole") {
         organ[i] <- cur <- last <- "fruit stalk"
+      } else if (head_group == "flower" && cur == "petiole") {
+        # "flowers ..., stipe 5 mm long": the top of the pedicel
+        organ[i] <- cur <- last <- "flower stipe"
       } else if (head_group == "fruit" && str_detect(cur, "calyx|sepal")) {
         organ[i] <- cur <- last <- "fruiting calyx"
       } else if (
@@ -249,7 +258,7 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
 }
 
 .flora_count <- paste0(
-  "((?:\\(\\d+–\\)\\s?)?\\d+(?:(?:–| or | to )\\d+)?(?:\\s?\\(–\\d+\\))?)(?![\\d.–/]|\\s?\\(–)"
+  "((?:\\(\\d+–\\)\\s?)?\\d+(?:(?:–|-? or |-? to )\\d+)?(?:\\s?\\(–\\d+\\))?)(?![\\d.–/]|\\s?\\(–)"
 )
 # Text that is not about the living plant of the region: dried specimens, other
 # countries, organs nobody has seen.
@@ -262,9 +271,12 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
 .flora_other_size_re <- paste0(
   "\\b(hairs?|bristles?|teeth|spines?|prickles?|warts?|scales?|glands?|",
   "lenticels?|apart|distant|papillae|ribs?|acumen|mucro|cusp|awns?|beak|deep|",
-  "incisions?|reticulations?|galls|connate (to|for)|widening|inserted|",
+  "incisions?|reticulations?|galls|widening|inserted|",
   "attached|part|wings?|scars?|synandrium|remnant)\\b|\\b(with|on) [^\\d,]*\\d|(mm|cm) (above|from|below) |",
-  "\\bfor (c\\. )?\\(?\\d|",
+  "(?<!pedunculate )(?<!peduncled )\\bfor (c\\. )?\\(?\\d|",
+  # "connate at base into a tube 4–10 mm", "to 0.5 mm apiculate"
+  "\\b(connate|united|fused|joined) [^\\d]*\\d|",
+  "(mm|cm) (long )?(apiculate|acuminate|mucronate|cuspidate|aristate|caudate|awned)|",
   # "pileus 4–8 mm long", "increasing to 65 mm"
   "^[^\\d]*\\b\\w+(ing|[^o]us|um) [^\\d]*\\d"
 )
@@ -321,11 +333,21 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
 }
 
 .flora_score_unit <- function(u, dict, routes) {
+  # "leaves (mostly) spiral" is mostly spiral
+  text <- str_replace_all(
+    u$text,
+    "\\((mostly|usually|often|sometimes|rarely)\\)",
+    "\\1"
+  )
   # "(or elsewhere deciduous)", "(elsewhere to 35 cm)": not about the region
-  x <- str_remove_all(u$text, "\\s?\\([^()]*\\belsewhere\\b[^()]*\\)")
+  x <- str_remove_all(text, "\\s?\\([^()]*\\belsewhere\\b[^()]*\\)") |>
+    # "to 20(–?50) m long": the book doubts the extreme
+    str_remove("\\(–\\s?\\?\\s?[\\d.]+\\)")
   # other asides give no value and no commonness word, "(sometimes longer)"
   plain <- flora_drop_asides(x)
-  lx <- str_to_lower(x)
+  lx <- str_to_lower(x) |>
+    # "1(or 2)-flowered"
+    str_replace_all("(?<=\\d)\\s?\\(or (\\d+)\\)", "(–\\1)")
   lplain <- str_to_lower(plain)
   r <- routes[routes$organ == u$organ & routes$part %in% u$part, ]
   # leaves of seedlings, saplings and young plants
@@ -337,7 +359,11 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
       # "1–1.5 cm (immature) diameter" is not the ripe fruit
       (u$group %in% c("fruit", "seed") && str_detect(lx, .flora_young_re)) ||
       (u$group == "leaf" &&
-        (str_detect(lx, .flora_young_re) ||
+        # "unlobed (lobed in juvenile forms)" is about the adult leaf
+        (str_detect(
+          str_remove_all(lx, "\\([^()]* (in|when) [^()]*\\)"),
+          .flora_young_re
+        ) ||
           # "Leaves when juvenile ovate, up to 14 × 4 cm"
           str_detect(u$piece_text, "^(?i)(\\w+ )?when (juvenile|young)\\b")))
   ) {
@@ -362,7 +388,7 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     }
     # "(narrowly) elliptic" is both
     shown <- str_replace_all(
-      u$text,
+      text,
       "\\((narrowly|broadly)\\) (\\w+)",
       "\\1 \\2 or \\2"
     ) |>
@@ -382,7 +408,9 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
         next
       }
       shown <- shown |>
-        str_remove("(?i) with (?!.*sarcotesta).*$") |>
+        str_remove(
+          "(?i)(^| )(with|(enveloped|covered|surrounded) by) (?!.*sarcotesta).*$"
+        ) |>
         str_remove("(?i)^.*\\b(turning|ripening|becoming) ")
     }
     out <- c(out, list(flora_cat_rows(r$trait[i], shown, dict, r$entity[i])))
@@ -402,14 +430,18 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
       ))
     )
   }
-  # "stamens including the appendage 7–9 mm long"
+  # "stamens including the appendage 7–9 mm long", "flowers including the
+  # 10–20 mm-long stipe 18–35 × 1.5–3 mm"
   size_note <- str_extract(
     lplain,
-    "\\b(including|without) the [a-z]+(?= (c\\. )?\\(?\\d)"
+    paste0(
+      "\\b(including|excluding|without) the ([\\d.(–)]+( ?mm| ?cm)?([ -]long)? )?",
+      "[a-z]+(?= (c\\. )?\\(?\\d)"
+    )
   )
   if (!is.na(size_note)) {
-    plain <- str_remove(plain, size_note)
-    lplain <- str_remove(lplain, size_note)
+    plain <- str_remove(plain, fixed(size_note))
+    lplain <- str_remove(lplain, fixed(size_note))
     size_note <- paste0("Size ", size_note, ".")
   }
   size_trait <- \(m) r[r$measure == m, ]
@@ -419,18 +451,25 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
   ) {
     k <- bind_rows(size_trait("long")[1, ], size_trait("wide")[1, ])
     if (!all(is.na(k$trait))) {
-      out <- c(
-        out,
-        list(flora_dim_rows(
-          c(k$trait, size_trait("thick")$trait[1]),
-          plain,
-          flora_grab_dims,
-          coalesce(k$entity[1], k$entity[2])
-        ))
+      dims <- flora_dim_rows(
+        c(k$trait, size_trait("thick")$trait[1]),
+        plain,
+        flora_grab_dims,
+        coalesce(k$entity[1], k$entity[2])
       )
+      if (!is.na(size_note)) {
+        dims$notes <- paste(size_note, dims$notes)
+      }
+      out <- c(out, list(dims))
     }
   } else if (!str_detect(lplain, .flora_other_size_re)) {
     sizes <- .flora_sizes(plain)
+    # the diameter of a climbing stem is not that of a trunk
+    if (
+      u$group == "habit" && str_detect(u$piece_text, "(?i)climb|liana|creep")
+    ) {
+      sizes <- sizes[names(sizes) != "diam"]
+    }
     # "tree to 20(–25) m tall, 50 cm diameter", "tree 10–20 m tall, 50 cm
     # diameter": the diameter is that of the largest trees
     if (
@@ -469,9 +508,9 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     if (!all(is.na(m))) {
       n <- m[!is.na(m)][1]
       # "5 or 4" is 4–5
-      if (str_detect(n, "^\\d+ (or|to) \\d+$")) {
+      if (str_detect(n, "^\\d+-? (or|to) \\d+$")) {
         n <- paste(
-          sort(parse_number(str_split_1(n, " (or|to) "))),
+          sort(parse_number(str_split_1(n, "-? (or|to) "))),
           collapse = "–"
         )
       }
@@ -506,7 +545,12 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     }
   }
   out <- bind_rows(out)
-  if (nrow(out)) mutate(out, trait_value_raw = u$text) else NULL
+  if (!nrow(out)) {
+    return(NULL)
+  }
+  creeper <- out$trait %in% "plant_growth_form" & str_detect(lplain, "creeper")
+  out$notes[creeper] <- "Source says 'creeper', scored as climber."
+  mutate(out, trait_value_raw = u$text)
 }
 
 # All rows of one description: scored pieces, and every other piece as an
@@ -573,6 +617,12 @@ flora_describe <- function(
   scored <- bind_rows(tibble(id = integer()), rows, hairs) |>
     left_join(select(u, id, organ, part, piece_text), by = "id") |>
     filter(!(trait %in% "stem_hairs" & piece_text %in% bare$piece_text))
+  # "sepals 5, petals 5 or 6": the petals give the number of parts
+  merism <- scored$trait %in% "flower_perianth_merism"
+  sex <- coalesce(u$sex[scored$id], "")
+  petals <- merism & scored$organ %in% c("petal", "corolla")
+  sepals <- merism & scored$organ %in% c("sepal", "calyx", "calyx lobe")
+  scored <- scored[!(sepals & sex %in% sex[petals]), ]
   unmapped <- u |>
     filter(
       id %notin% scored$id,
@@ -626,4 +676,192 @@ flora_describe_paras <- function(paras, dict, hand = NULL, ...) {
       select(-any_of(c("pdf_page", "printed_page"))) |>
       left_join(pages, by = key)
   )
+}
+
+# The rows of a family from the scored clauses: text of the later sections as
+# unmapped rows, the hand-made `manual` rows, and what species and varieties
+# take from higher ranks. `flags` has one row per taxon that needs a remark:
+#   taxon_name, taxon_rank, status, flag   for taxon_flags.csv
+#   note   added to every value of a taxon that is not native ("Cultivated, not
+#          native."); such a taxon gets no region.
+# `not_copied` (block, trait): what a taxon does not take from a higher rank.
+.flora_all_rows <- function(
+  own,
+  paras,
+  traits,
+  manual = NULL,
+  flags = NULL,
+  not_copied = NULL
+) {
+  later <- paras |>
+    filter(section %notin% c("Description", "Nomenclature")) |>
+    mutate(trait_value_raw = map(text, flora_split_sentences)) |>
+    select(block, rank, section, pdf_page, printed_page, trait_value_raw) |>
+    unnest(trait_value_raw) |>
+    mutate(
+      trait_value_raw = str_squish(trait_value_raw),
+      trait = NA_character_,
+      notes = flora_unmapped_note("section", "text", str_to_lower(section))
+    ) |>
+    filter(trait_value_raw != "") |>
+    rename(source_section = section)
+  members <- .flora_taxa(paras) |>
+    transmute(
+      block,
+      genus = word(block, 1),
+      group = NA_character_,
+      species,
+      rank
+    )
+  higher <- own
+  if (!is.null(manual)) {
+    higher <- manual |>
+      filter(taxon_rank %in% c("family", "genus")) |>
+      select(
+        block = taxon_name,
+        rank = taxon_rank,
+        cq = commonness_qualifier,
+        everything(),
+        -rank_scored_from
+      ) |>
+      bind_rows(own)
+  }
+  not_copied <- not_copied %||% tibble(block = character(), trait = character())
+  inherited <- flora_inherit_infraspecific(own, members) |>
+    select(-any_of("rank")) |>
+    anti_join(not_copied, by = c("block", "trait"))
+  # what a variety takes from its species comes before the genus and family
+  copied <- flora_copy_down(higher, own, members) |>
+    anti_join(inherited, by = c("block", "trait")) |>
+    anti_join(not_copied, by = c("block", "trait"))
+  not_native <- if (!is.null(flags)) {
+    filter(flags, !is.na(note)) |> select(taxon_name, native_note = note)
+  } else {
+    tibble(taxon_name = character(), native_note = character())
+  }
+  # no clause of the family may be hedged
+  bind_rows(
+    tibble(scoring_certainty = character()),
+    own,
+    copied,
+    inherited,
+    later
+  ) |>
+    select(-rank) |>
+    left_join(distinct(paras, block, taxon_rank = rank), by = "block") |>
+    left_join(not_native, by = c("block" = "taxon_name")) |>
+    transmute(
+      taxon_name = block,
+      taxon_rank,
+      rank_scored_from,
+      commonness_qualifier = cq,
+      scoring_certainty,
+      # an FPM description is that of the taxon in Peninsular Malaysia; family
+      # and genus statements carry no region
+      population_region = if_else(
+        taxon_rank %notin%
+          c("family", "genus") &
+          is.na(native_note) &
+          !is.na(trait) &
+          coalesce(rank_scored_from, "species") == "species",
+        "Peninsular Malaysia",
+        NA_character_
+      ),
+      form = NA_character_,
+      entity_measured,
+      trait,
+      trait_value_raw,
+      trait_value,
+      trait_value_clean,
+      value_type,
+      unit,
+      source_section,
+      pdf_page,
+      printed_page,
+      notes = if_else(
+        is.na(native_note) | is.na(trait),
+        notes,
+        str_trim(paste(coalesce(notes, ""), native_note))
+      ),
+      source_id = NA_character_
+    ) |>
+    bind_rows(manual) |>
+    flora_merge_duplicate_keys() |>
+    flora_drop_redundant_ranks() |>
+    arrange(
+      match(
+        taxon_rank,
+        c("family", "genus", "species", "subspecies", "variety")
+      ),
+      taxon_name,
+      pdf_page
+    ) |>
+    flora_finalise(traits)
+}
+
+# Species and varieties that get rows. A species with no description, of which
+# only a variety is described, is not in the region itself.
+.flora_taxa <- function(paras) {
+  described <- unique(paras$block[paras$section == "Description"])
+  paras |>
+    filter(rank %notin% c("family", "genus")) |>
+    distinct(block, rank) |>
+    mutate(species = word(block, 1, 2)) |>
+    filter(
+      rank != "species" |
+        block %in% described |
+        block %notin% species[block %in% described & rank != "species"]
+    )
+}
+
+# Last call of a build script: writes raw/trait_data.csv, unmapped_terms.csv and
+# taxon_flags.csv, then data.csv. Reads raw/manual_rows.csv if there is one.
+# The arguments are those of .flora_all_rows().
+flora_write_dataset <- function(
+  id,
+  own,
+  paras,
+  traits,
+  flags = NULL,
+  not_copied = NULL
+) {
+  raw_dir <- file.path("data", id, "raw")
+  manual_file <- file.path(raw_dir, "manual_rows.csv")
+  manual <- if (file.exists(manual_file)) {
+    read_csv(
+      manual_file,
+      col_types = cols(.default = "c", pdf_page = "i", printed_page = "i")
+    )
+  }
+  out <- .flora_all_rows(own, paras, traits, manual, flags, not_copied)
+  # a context column without values fails dataset_test()
+  if (all(is.na(out$scoring_certainty))) {
+    out$scoring_certainty <- NULL
+  }
+  taxa <- .flora_taxa(paras) |> transmute(taxon_name = block, taxon_rank = rank)
+  if (!is.null(flags)) {
+    taxa <- full_join(taxa, flags, by = c("taxon_name", "taxon_rank"))
+  }
+  flags_out <- taxa |>
+    left_join(
+      out |>
+        filter(!is.na(trait), trait != "") |>
+        count(taxon_name, name = "n_mapped_rows"),
+      by = "taxon_name"
+    ) |>
+    transmute(
+      taxon_name,
+      taxon_rank,
+      status = coalesce(status, "accepted"),
+      n_mapped_rows,
+      flag = coalesce(flag, "")
+    )
+  write_csv(out, file.path(raw_dir, "trait_data.csv"), na = "")
+  write_csv(
+    flora_unmapped_summary(out),
+    file.path(raw_dir, "unmapped_terms.csv"),
+    na = ""
+  )
+  write_csv(flags_out, file.path(raw_dir, "taxon_flags.csv"), na = "")
+  flora_make_data(id)
 }

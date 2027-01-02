@@ -131,9 +131,10 @@ captions and running heads are gone. Decisions:
 
 Write `data/<ID>/raw/build_trait_data.R`, again from the closest example. It
 sources `segment_source.R` and the shared scripts, scores each description
-with the shared parser (`flora_describe_paras()`) and the family's own rows,
-copies family and genus values down, and writes `raw/trait_data.csv`,
-`raw/unmapped_terms.csv` and `raw/taxon_flags.csv`. A family of one to three
+with the shared parser (`flora_describe_paras()`) and the family's own rows, and
+ends with `flora_write_dataset()`, which copies family and genus values down and
+writes `raw/trait_data.csv`, `raw/unmapped_terms.csv`, `raw/taxon_flags.csv` and
+`data.csv`. A family of one to three
 taxa needs no segmenter: write the rows with `flora_hand()`
 (`scripts/flora_hand.R`; `data/Yao_2010`).
 
@@ -158,6 +159,8 @@ Values from Ecology, Notes and other later sections go in
 source(file.path(S, "flora_assemble.R"))
 flora_make_data("<ID>")
 ```
+
+`flora_write_dataset()` already does this.
 
 It writes `data/<ID>/data.csv`. Unmapped rows stay in `raw/trait_data.csv`.
 Decisions: [step 9](SKILL.md#9-datacsv-g).
@@ -306,13 +309,12 @@ new trait. See
 
 `SKILL.md` lists a few more, one per pattern.
 
-Copy the segmenter and the assembly at the end of `build_trait_data.R`, not the
-parser in the middle. Families of flowering plants and gymnosperms with more
-than about 3 taxa now start with the shared parser,
+Copy the segmenter, not the parser. Families of flowering plants and gymnosperms
+with more than about 3 taxa now start with the shared parser,
 `flora_describe_paras()`, and add only what is their own
-([step 4](SKILL.md#4-parse-descriptions-b-with-g-helpers)). Scripts from before
-wave 9 each have a parser of their own, or are typed clause by clause
-(`data/Phoon_2012`).
+([step 4](SKILL.md#4-parse-descriptions-b-with-g-helpers)); copy
+`data/DeWilde_2018_2`. Scripts from before wave 9 each have a parser of their
+own, or are typed clause by clause (`data/Phoon_2012`).
 
 ## What an LLM does, and how to audit it
 
