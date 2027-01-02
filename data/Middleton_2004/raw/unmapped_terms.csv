@@ -18,7 +18,7 @@ anthers,description,21,Apocynaceae,free or adnate to the pistil head,1
 stamens,size,21,Cerbera odollam,stamens inserted at 6.5--15 mm from the base of corolla tube,25
 sepals,shape,20,Kibatalia,ovate,31
 corolla tube,description,19,Alstonia,tube longer than the lobes,14
-fruits,description,19,Apocynaceae,solitary if from a syncarpous ovary or paired if from an apocarpous ovary,1
+fruits,description,18,Apocynaceae,solitary if from a syncarpous ovary or paired if from an apocarpous ovary,1
 stamens,arrangement,18,Apocynaceae,stamens inserted on the inside of the corolla tube,1
 leaf midrib,description,17,Kibatalia,midrib prominent below,31
 pedicels,indumentum,16,Alstonia angustifolia,pubescent,17
@@ -63,13 +63,13 @@ inner bark,description,5,Alstonia,inner bark granular,14
 leaves,indumentum,5,Alstonia angustifolia,glabrous above,17
 peduncle,size,5,Kopsia dasyrachis,1.9--2.3 mm diameter,39
 bark,description,4,Alstonia scholaris,mostly with large horizontal lenticels,22
-corolla,shape,4,Apocynaceae,platter-shaped,1
 filaments,description,4,Alstonia,filaments filiform,14
 fruit appendage,size,4,Kopsia dasyrachis,3.5--6 mm long,39
 ovary,description,4,Apocynaceae,a single bilocular ovary or a unilocular ovary,1
 pistil head,description,4,Dyera,style and pistil head short,27
 seeds,shape,4,Cerbera,Seeds flattened,24
 stipules,description,4,Alstonia angustiloba,without distinct intrapetiolar stipule at the base of petiole,19
+corolla,shape,3,Apocynaceae,platter-shaped,1
 flowers,description,3,Ochrosia,small,42
 habit,size,3,Alstonia iwahigensis,to 2 m out,19
 leaves,count,3,Kibatalia,uppermost pair not concealing apical bud,31

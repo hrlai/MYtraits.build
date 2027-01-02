@@ -1064,6 +1064,12 @@ substitutions:
   - trait_name: flower_shape
     find: 'salver-shaped'
     replace: 'salverform'
+  - trait_name: flower_shape
+    find: 'funnel-shaped salver-shaped trumpet-shaped urn-shaped rotate'
+    replace: 'funnelform salverform urceolate rotate'
+  - trait_name: flower_shape
+    find: 'trumpet-shaped'
+    replace: 'funnelform'
   - trait_name: fruit_colour
     find: 'bluish black purplish'
     replace: 'blue black purple'
@@ -1118,6 +1124,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'ridged smooth'
     replace: 'ribbed smooth'
+  - trait_name: fruit_surface_texture
+    find: 'ridges'
+    replace: 'ribbed'
   - trait_name: fruit_type
     find: 'follicles'
     replace: 'follicle'

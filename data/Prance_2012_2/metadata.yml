@@ -1222,6 +1222,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: ribbed scurfy
     replace: ribbed scaly
+  - trait_name: fruit_surface_texture
+    find: 'ridges'
+    replace: 'ribbed'
 taxonomic_updates: .na
 exclude_observations: .na
 questions:

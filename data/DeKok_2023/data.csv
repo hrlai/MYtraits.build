@@ -1991,6 +1991,7 @@ Diospyros pauciflora,species,species,genus,,Peninsular Malaysia,,male flower,flo
 Diospyros pauciflora,species,species,genus,,Peninsular Malaysia,,male flower,flower_anther_dehiscence,x,dehiscing by longitudinal slits,longitudinal slits,longitudinal_slit,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,longitudinal slits,inferred_from_genus
 Diospyros pauciflora,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros pauciflora,species,species,,,Peninsular Malaysia,,,bark_colour,x,black,black,black,mode,,"Description, p.79",80,79,,DeKok_2023,black,inferred_from_species
+Diospyros pauciflora,species,species,,,Peninsular Malaysia,,,bark_texture,x,rugose,rugose,rough,mode,,"Description, p.79",80,79,,DeKok_2023,rugose,inferred_from_species
 Diospyros pauciflora,species,species,,,Peninsular Malaysia,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.79",80,79,,DeKok_2023,acuminate,inferred_from_species
 Diospyros pauciflora,species,species,,,Peninsular Malaysia,,,leaf_base_shape,x,base cuneate to rounded,cuneate rounded,cuneate rounded,mode,,"Description, p.79",80,79,,DeKok_2023,cuneate rounded,inferred_from_species
 Diospyros pauciflora,species,species,,,Peninsular Malaysia,,,leaf_constitution,x,coriaceous,coriaceous,coriaceous,mode,,"Description, p.79",80,79,,DeKok_2023,coriaceous,inferred_from_species
@@ -2369,7 +2370,7 @@ Diospyros rufa,species,species,genus,,Peninsular Malaysia,,male flower,flower_an
 Diospyros rufa,species,species,genus,,Peninsular Malaysia,,female flower,flower_ovary_position,x,ovary superior,superior,superior,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,superior,inferred_from_genus
 Diospyros rufa,species,species,genus,,Peninsular Malaysia,,,fruit_type,x,Fruit a berry,berry,berry,mode,,"Genus description, p.9",10,9,Copied from the Diospyros description.,DeKok_2023,berry,inferred_from_genus
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,bark_colour,x,black to grey brown,black grey brown,black grey brown,mode,,"Description, p.88",89,88,,DeKok_2023,black grey brown,inferred_from_species
-Diospyros rufa,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to rugose or fissured,smooth fissured,smooth furrowed,mode,,"Description, p.88",89,88,,DeKok_2023,smooth fissured,inferred_from_species
+Diospyros rufa,species,species,,,Peninsular Malaysia,,,bark_texture,x,smooth to rugose or fissured,smooth rugose fissured,smooth rough furrowed,mode,,"Description, p.88",89,88,,DeKok_2023,smooth rugose fissured,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,plant_growth_form,x,shrub to medium-sized trees,shrub trees,shrub tree,mode,,"Description, p.88",89,88,,DeKok_2023,shrub trees,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,twigs,plant_physical_defence_structures,x,without spines,without spines,absent,mode,,"Description, p.88",89,88,DeKok_2023 question 3,DeKok_2023,without spines,inferred_from_species
 Diospyros rufa,species,species,,,Peninsular Malaysia,,,plant_height,x,4--30 m tall,4,4,minimum,m,"Description, p.88",89,88,,DeKok_2023,4,inferred_from_species

@@ -3653,7 +3653,6 @@ Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_base_shape
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,leaves leathery,leathery,coriaceous,mode,,"Description, p.244",164,244,,Ashton_2011,leathery,inferred_from_species
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,Parts glabrous,glabrous,glabrous,mode,,"Description, p.244",164,244,Ashton_2011 question 3.,Ashton_2011,glabrous,inferred_from_species
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_intramarginal_vein,x,"intramarginal vein close to margin, not looped",intramarginal vein,intramarginal_vein_present,mode,,"Description, p.244",164,244,Ashton_2011 question 4.,Ashton_2011,intramarginal vein,inferred_from_species
-Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,x,margin hardly recurved,recurved,revolute,mode,,"Description, p.244",164,244,,Ashton_2011,recurved,inferred_from_species
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,ovate,ovate,ovate,mode,,"Description, p.244",164,244,,Ashton_2011,ovate,inferred_from_species
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,shrubby tree,tree,tree,mode,,"Description, p.244",164,244,,Ashton_2011,tree,inferred_from_species
 Syzygium multibracteolatum,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Parts glabrous,glabrous,glabrous,mode,,"Description, p.244",164,244,Ashton_2011 question 3.,Ashton_2011,glabrous,inferred_from_species
@@ -4111,7 +4110,7 @@ Syzygium pachysepalum,species,species,genus,,,,,fruit_type,x,crisp or fleshy ber
 Syzygium pachysepalum,species,species,genus,,,,,leaf_arrangement,x,decussate,decussate,decussate,mode,,"Genus description, p.123",44,123,Copied from the Syzygium description.,Ashton_2011,decussate,inferred_from_genus
 Syzygium pachysepalum,species,species,genus,,,,,leaf_phyllotaxis,x,leaves opposite,opposite,opposite,mode,,"Genus description, p.123",44,123,Copied from the Syzygium description.,Ashton_2011,opposite,inferred_from_genus
 Syzygium pachysepalum,species,species,genus,,,,,dispersers,x,"The fruit, a berry, is bird and squirrel dispersed",birds squirrels,birds rodents,mode,,"Ecology (genus), p.124",45,124,Copied from the Syzygium statement.,Ashton_2011,birds squirrels,inferred_from_genus
-Syzygium pachysepalum,species,species,,,Sabah and Sarawak,,,bark_texture,x,bark becoming rough | hardly flaking,rough flaking,rough flaky,mode,,"Description, p.256",176,256,,Ashton_2011,rough flaking,inferred_from_species
+Syzygium pachysepalum,species,species,,,Sabah and Sarawak,,,bark_texture,x,bark becoming rough,rough,rough,mode,,"Description, p.256",176,256,,Ashton_2011,rough,inferred_from_species
 Syzygium pachysepalum,species,species,,,Sabah and Sarawak,,,fruit_shape,x,fruits spherical,spherical,globoid,mode,,"Description, p.256",176,256,,Ashton_2011,spherical,inferred_from_species
 Syzygium pachysepalum,species,species,,,Sabah and Sarawak,,,fruit_surface_texture,x,smooth,smooth,smooth,mode,,"Description, p.256",176,256,,Ashton_2011,smooth,inferred_from_species
 Syzygium pachysepalum,species,species,,,Sabah and Sarawak,,,inflorescence_type,x,inflorescences paniculate,paniculate,panicle,mode,,"Description, p.256",176,256,,Ashton_2011,paniculate,inferred_from_species
@@ -5851,7 +5850,6 @@ Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,a
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base broadly wedge-shaped,broadly_wedge-shaped,cuneate,mode,,"Description, p.299",219,299,,Ashton_2011,broadly_wedge-shaped,inferred_from_species
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,leaves thickly leathery,leathery,coriaceous,mode,,"Description, p.299",219,299,,Ashton_2011,leathery,inferred_from_species
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,Parts glabrous,glabrous,glabrous,mode,,"Description, p.299",219,299,Ashton_2011 question 3.,Ashton_2011,glabrous,inferred_from_species
-Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_margin_posture,x,margin hardly recurved,recurved,revolute,mode,,"Description, p.299",219,299,,Ashton_2011,recurved,inferred_from_species
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,leaf_shape,x,blades ovate to lanceolate,ovate lanceolate,ovate lanceolate,mode,,"Description, p.299",219,299,,Ashton_2011,ovate lanceolate,inferred_from_species
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,plant_growth_form,x,canopy tree,tree,tree,mode,,"Description, p.299",219,299,,Ashton_2011,tree,inferred_from_species
 Syzygium valentissimum,species,species,,,Sabah and Sarawak,,,stem_hairs,x,Parts glabrous,glabrous,glabrous,mode,,"Description, p.299",219,299,Ashton_2011 question 3.,Ashton_2011,glabrous,inferred_from_species

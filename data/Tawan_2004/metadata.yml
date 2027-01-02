@@ -1268,6 +1268,9 @@ substitutions:
   - trait_name: fruit_constitution
     find: 'membranaceous coriaceous fibrous'
     replace: 'membranous coriaceous fibrous'
+  - trait_name: fruit_constitution
+    find: 'membranaceous pulpy coriaceous fibrous'
+    replace: 'membranous fleshy coriaceous fibrous'
   - trait_name: fruit_shape
     find: 'oblong rounded'
     replace: 'oblong globoid'
@@ -1292,6 +1295,12 @@ substitutions:
   - trait_name: leaf_constitution
     find: 'subcoriaceous coriaceous'
     replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'stiff coriaceous'
+    replace: 'rigid coriaceous'
+  - trait_name: leaf_constitution
+    find: 'coriaceous stiff'
+    replace: 'coriaceous rigid'
   - trait_name: leaf_hairs_adult_leaves
     find: 'puberul'
     replace: 'hairy'

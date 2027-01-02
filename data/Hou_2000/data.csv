@@ -86,6 +86,7 @@ Cynometra,genus,species,,extreme_range,,,,flower_ovules_per_functional_carpel_co
 Cynometra,genus,species,,usually,,,,seeds_per_fruit,x,1(--4)-seeded,1,1,mean,{count}/{count},"Description, p.140",28,140,,Hou_2000,1,inferred_from_genus
 Cynometra,genus,species,,extreme_range,,,,seeds_per_fruit,x,1(--4)-seeded,4,4,maximum,{count}/{count},"Description, p.140",28,140,,Hou_2000,4,inferred_from_genus
 Dialium,genus,species,,usually,,,,bark_colour,x,Bark usually pale brown or grey,pale_brown grey,brown_light grey,mode,,"Description, p.144",32,144,,Hou_2000,pale_brown grey,inferred_from_genus
+Dialium,genus,species,,often,,,,bark_texture,x,often rugose,rugose,rough,mode,,"Description, p.144",32,144,,Hou_2000,rugose,inferred_from_genus
 Dialium,genus,species,,,,,,flower_anther_attachment,x,basifixed,basifixed,basifixed,mode,,"Description, p.144",32,144,,Hou_2000,basifixed,inferred_from_genus
 Dialium,genus,species,,,,,,flower_perianth_symmetry,x,bilaterally symmetrical,bilaterally_symmetrical,zygomorphic,mode,,"Description, p.144",32,144,,Hou_2000,bilaterally_symmetrical,inferred_from_genus
 Dialium,genus,species,,,,,,flower_structural_sex_type,x,Flowers bisexual,bisexual,bisexual,mode,,"Description, p.144",32,144,,Hou_2000,bisexual,inferred_from_genus
