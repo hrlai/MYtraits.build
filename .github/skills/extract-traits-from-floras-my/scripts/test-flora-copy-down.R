@@ -494,6 +494,28 @@ stopifnot(
   gc$trait_value_clean[9] == "birds bats"
 )
 
+# a hedged value ("probably axillary") is never copied and keeps its hedge
+hedged <- mutate(gf, scoring_certainty = "probably")
+stopifnot(
+  nrow(flora_copy_down(
+    mutate(h2, scoring_certainty = "probably"),
+    own2,
+    mem
+  )) ==
+    0,
+  nrow(flora_copy_genus_facts(hedged, "Ga b")) == nrow(gf),
+  nrow(flora_merge_duplicate_keys(tibble(
+    taxon_name = "Ga b",
+    trait = "pollination_syndrome",
+    scoring_certainty = c(NA, "probably"),
+    trait_value = c("entomophily", "ornithophily"),
+    trait_value_raw = trait_value,
+    value_type = "mode"
+  ))) ==
+    2,
+  "scoring_certainty" %in% flora_trait_data_cols
+)
+
 # flora_vein_hairs_on(): the part of the adult leaf, midrib or veins, that a
 # clause calls hairy
 vh <- \(x, organ = "leaves") !is.na(flora_vein_hairs_on(x, organ))
