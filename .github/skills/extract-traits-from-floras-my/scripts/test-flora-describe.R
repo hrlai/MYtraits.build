@@ -60,6 +60,58 @@ stopifnot(
   identical(trunk("Tree 10-20 m tall, 50 cm diameter."), "50 maximum"),
   identical(trunk("Tree 15 m tall, 50 cm diameter."), "50 mean")
 )
+# found in the Magnoliaceae (Nooteboom_2012)
+m <- flora_describe(
+  paste(
+    "Tree, evergreen (or elsewhere deciduous). Twigs puberulous, soon",
+    "glabrescent. Leaves: lamina (narrowly) elliptic, 9\u201319 \u00d7 4\u201310 cm",
+    "(elsewhere to 35 \u00d7 20 cm); apex acuminate (acumen folded when dry);",
+    "meeting in an intramarginal vein not close to the margin. Peduncle 5 mm",
+    "long (sometimes longer). Flowers pseudo-axillary; outer 3 sepals 2 cm",
+    "long; inner sepals 6, oblong; 3 cm long; stamens including the appendage",
+    "7 mm long, connective appendage acute; styles probably 4 mm long; ovules",
+    "(3\u2013)4 or more per carpel. Fruits 6 cm long, carpels hairy, 1 cm long.",
+    "Seeds black with red sarcotesta."
+  ),
+  dict
+)
+w <- \(t) {
+  x <- m[m$trait %in% t, ]
+  paste(x$trait_value_clean, x$cq, x$entity_measured)
+}
+stopifnot(
+  identical(w("leaf_phenology"), "evergreen NA NA"),
+  length(w("stem_hairs")) == 0,
+  identical(w("leaf_shape"), "narrowly_elliptical elliptical NA NA"),
+  identical(w("leaf_length"), c("9 NA NA", "19 NA NA")),
+  identical(w("leaf_apex_shape"), "acuminate NA NA"),
+  identical(w("leaf_intramarginal_vein_position"), "remote_from_margin NA NA"),
+  identical(w("inflorescence_peduncle_length"), "5 NA NA"),
+  length(w("inflorescence_type")) == 0,
+  identical(
+    w("flower_sepal_length"),
+    c("2 NA outer sepals", "3 NA inner sepals")
+  ),
+  identical(w("flower_stamen_length"), "7 NA NA"),
+  identical(w("flower_anther_connective_extension"), "present_general NA NA"),
+  length(w("flower_style_length")) == 0,
+  identical(
+    w("flower_ovules_per_functional_carpel_count"),
+    c("4 usually NA", "3 extreme_range NA")
+  ),
+  identical(w("fruit_length"), c("6 NA NA", "1 NA fruit carpel")),
+  identical(w("fruit_surface_hairs"), "hairy NA fruit carpel"),
+  identical(w("seed_colour"), c("black NA NA", "red_brown NA sarcotesta"))
+)
+s <- flora_describe(
+  "Fruits woody, on woody stalks. Seeds with red sarcotesta.",
+  dict
+)
+stopifnot(
+  identical(s$trait_value_clean[s$trait %in% "fruit_constitution"], "woody"),
+  "sarcotesta" %in% s$trait_value_clean[s$trait %in% "dispersal_appendage"],
+  identical(s$entity_measured[s$trait %in% "seed_colour"], "sarcotesta")
+)
 # in a fern the lamina is the whole blade, also beside leaflets
 f <- flora_describe(
   "Fronds tufted; laminae ovate, 30-40 x 10-15 cm; leaflets 3-4 cm long.",

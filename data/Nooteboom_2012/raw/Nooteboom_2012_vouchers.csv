@@ -1,0 +1,68 @@
+taxon_name,specimen_status,institution_code,catalog_number,collector,record_number,collection_date,locality,state,country,source_section,notes
+Magnolia betongensis,holotype,K,,Kerr,7449,,"Thailand, Peninsular, Pattani, Betong",Pattani,Thailand,"Type, p.225",Type of Talauma betongensis Craib (basionym).
+Magnolia betongensis,isotype,BM,,Kerr,7449,,"Thailand, Peninsular, Pattani, Betong",Pattani,Thailand,"Type, p.225",Type of Talauma betongensis Craib (basionym).
+Magnolia betongensis,holotype,L,,Korthals,s.n.,,"Borneo, S Kalimantan, G. Pamatton",South Kalimantan,Indonesia,"Type, p.225",Type of Talauma obovata Korth. (synonym).
+Magnolia betongensis,isotype,BO,,Korthals,s.n.,,"Borneo, S Kalimantan, G. Pamatton",South Kalimantan,Indonesia,"Type, p.225",Type of Talauma obovata Korth. (synonym).
+Magnolia betongensis,holotype,SING,,Ridley,15590,,"Pahang, Semangkok Pass, Sempang",Pahang,Peninsular Malaysia,"Type, p.225",Type of Talauma oblanceolata Ridl. (synonym).
+Magnolia betongensis,isotype,K,,Ridley,15590,,"Pahang, Semangkok Pass, Sempang",Pahang,Peninsular Malaysia,"Type, p.225",Type of Talauma oblanceolata Ridl. (synonym).
+Magnolia bintuluensis,lectotype,FI,,Beccari,PB 2661,,"Borneo, Sarawak, Bintulu",Sarawak,Malaysia,"Type, p.226",Type of Talauma bintuluensis A.Agostini (basionym).
+Magnolia bintuluensis,isolectotype,K,,Beccari,PB 2661,,"Borneo, Sarawak, Bintulu",Sarawak,Malaysia,"Type, p.226",Type of Talauma bintuluensis A.Agostini (basionym).
+Magnolia bintuluensis,holotype,K,,Beccari,PB 3660,,"Borneo, Sarawak, Bintulu",Sarawak,Malaysia,"Type, p.226",Type of Aromadendron nutans Dandy (synonym).
+Magnolia bintuluensis,isotype,FI,,Beccari,PB 3660,,"Borneo, Sarawak, Bintulu",Sarawak,Malaysia,"Type, p.226",Type of Aromadendron nutans Dandy (synonym).
+Magnolia champaca,holotype,BM,,Hermann,Fl. Zeyl. 144,,Sri Lanka [Ceylon],,Sri Lanka,"Type, p.227",Type of Michelia champaca L. (basionym).
+Magnolia champaca var. pubinervia,holotype,L,,Blume,670,,Java,,Indonesia,"Type, p.228",Type of Michelia pubinervia Blume (basionym).
+Magnolia champaca var. pubinervia,isotype,BO,,Blume,670,,Java,,Indonesia,"Type, p.228",Type of Michelia pubinervia Blume (basionym).
+Magnolia champaca var. pubinervia,isotype,K,,Blume,670,,Java,,Indonesia,"Type, p.228",Type of Michelia pubinervia Blume (basionym).
+Magnolia elegans,holotype,L,L0038349,Blume,s.n.,,Java,,Indonesia,"Type, p.229",Type of Aromadendron elegans Blume (basionym).
+Magnolia elegans,isotype,BO,,Blume,s.n.,,Java,,Indonesia,"Type, p.229",Type of Aromadendron elegans Blume (basionym).
+Magnolia koordersiana,holotype,L,,van der Zwaan voor Thorenaar,E 997,,"Sumatra, Palembang, Lematang Ilir",Palembang,Indonesia,"Type, p.230",Type of Michelia koordersiana Noot. (basionym).
+Magnolia koordersiana,isotype,BM,,van der Zwaan voor Thorenaar,E 997,,"Sumatra, Palembang, Lematang Ilir",Palembang,Indonesia,"Type, p.230",Type of Michelia koordersiana Noot. (basionym).
+Magnolia koordersiana,isotype,BO,,van der Zwaan voor Thorenaar,E 997,,"Sumatra, Palembang, Lematang Ilir",Palembang,Indonesia,"Type, p.230",Type of Michelia koordersiana Noot. (basionym).
+Magnolia koordersiana,isotype,K,,van der Zwaan voor Thorenaar,E 997,,"Sumatra, Palembang, Lematang Ilir",Palembang,Indonesia,"Type, p.230",Type of Michelia koordersiana Noot. (basionym).
+Magnolia liliifera,lectotype,L,908.126.1939,Blume,s.n.,,"Java, Salak",,Indonesia,"Type, p.232","Type of Talauma candollii Blume (synonym). The basionym Liriodendron liliiferum L. is typified by a plate, Rumphius Herb. Amb. (1755) t. 69."
+Magnolia liliifera,lectotype,L,908.126.1903,Blume,s.n.,,Bantam,,Indonesia,"Type, p.232",Type of Talauma mutabilis Blume (synonym).
+Magnolia liliifera,lectotype,L,908.126.1918,Blume,s.n.,,Java,,Indonesia,"Type, p.232",Type of Talauma mutabilis var. longifolia Blume (synonym).
+Magnolia liliifera,holotype,U,,Teijsmann,HB 470,,?Sumatra,,Indonesia,"Type, p.232",Type of Talauma rubra Miq. (synonym). Locality queried in the source.
+Magnolia liliifera,isotype,BO,,Teijsmann,HB 470,,?Sumatra,,Indonesia,"Type, p.232",Type of Talauma rubra Miq. (synonym). Locality queried in the source.
+Magnolia liliifera,isotype,L,,Teijsmann,HB 470,,?Sumatra,,Indonesia,"Type, p.232",Type of Talauma rubra Miq. (synonym). Locality queried in the source.
+Magnolia liliifera,holotype,U,,Teijsmann,3983,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.233",Type of Talauma sebassa Miq. ex Dandy (synonym). Cited under Manglietia sebassa (Miq.) King.
+Magnolia liliifera,isotype,BO,,Teijsmann,3983,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.233",Type of Talauma sebassa Miq. ex Dandy (synonym). Cited under Manglietia sebassa (Miq.) King.
+Magnolia liliifera,isotype,K,,Teijsmann,3983,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.233",Type of Talauma sebassa Miq. ex Dandy (synonym). Cited under Manglietia sebassa (Miq.) King.
+Magnolia liliifera,isotype,L,,Teijsmann,3983,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.233",Type of Talauma sebassa Miq. ex Dandy (synonym). Cited under Manglietia sebassa (Miq.) King.
+Magnolia liliifera,holotype,BM,,Kunstler,6383,,Perak,Perak,Peninsular Malaysia,"Type, p.233",Type of Talauma kunstleri King (synonym).
+Magnolia liliifera,isotype,K,,Kunstler,6383,,Perak,Perak,Peninsular Malaysia,"Type, p.233",Type of Talauma kunstleri King (synonym).
+Magnolia liliifera,holotype,K,,Robinson & Kloss,6110,,G. Jerai [Kedah Peak],Kedah,Peninsular Malaysia,"Type, p.233",Type of Talauma gracilior Dandy (synonym).
+Magnolia liliifera,holotype,K,,Burkill & Haniff,16053,,"Pahang, Jerantut",Pahang,Peninsular Malaysia,"Type, p.233",Type of Talauma peninsularis Dandy (synonym).
+Magnolia liliifera,isotype,BO,,Burkill & Haniff,16053,,"Pahang, Jerantut",Pahang,Peninsular Malaysia,"Type, p.233",Type of Talauma peninsularis Dandy (synonym).
+Magnolia liliifera,isotype,SING,,Burkill & Haniff,16053,,"Pahang, Jerantut",Pahang,Peninsular Malaysia,"Type, p.233",Type of Talauma peninsularis Dandy (synonym).
+Magnolia liliifera,holotype,BM,,Kerr,15537,,"Peninsular Thailand, Khao Luang",,Thailand,"Type, p.233",Type of Magnolia craibiana Dandy (synonym).
+Magnolia liliifera,isotype,K,,Kerr,15537,,"Peninsular Thailand, Khao Luang",,Thailand,"Type, p.233",Type of Magnolia craibiana Dandy (synonym).
+Magnolia macklottii,holotype,L,908.126.1018,Korthals,s.n.,,"Sumatra, Mt Singalan",,Indonesia,"Type, p.235",Type of Manglietia macklottii Korth. (basionym).
+Magnolia macklottii,isotype,BO,,Korthals,s.n.,,"Sumatra, Mt Singalan",,Indonesia,"Type, p.235",Type of Manglietia macklottii Korth. (basionym).
+Magnolia macklottii var. beccariana,holotype,FI,,Beccari,PS 116,,"Sumatra, Mt Singalan",,Indonesia,"Type, p.235",Type of Michelia beccarii A.Agostini (basionym). A photo is at L.
+Magnolia macklottii var. beccariana,isotype,BM,,Beccari,PS 116,,"Sumatra, Mt Singalan",,Indonesia,"Type, p.235",Type of Michelia beccarii A.Agostini (basionym). A photo is at L.
+Magnolia macklottii var. beccariana,isotype,K,,Beccari,PS 116,,"Sumatra, Mt Singalan",,Indonesia,"Type, p.235",Type of Michelia beccarii A.Agostini (basionym). A photo is at L.
+Magnolia macklottii var. beccariana,holotype,CAL,,Maingay,17,,Penang,Penang,Peninsular Malaysia,"Type, p.235",Type of Magnolia maingayi King (synonym).
+Magnolia macklottii var. beccariana,isotype,K,,Maingay,17,,Penang,Penang,Peninsular Malaysia,"Type, p.235",Type of Magnolia maingayi King (synonym).
+Magnolia macklottii var. beccariana,isotype,L,,Maingay,17,,Penang,Penang,Peninsular Malaysia,"Type, p.235",Type of Magnolia maingayi King (synonym).
+Magnolia montana,lectotype,L,,Blume,575,,Java,,Indonesia,"Type, p.236",Type of Michelia montana Blume (basionym).
+Magnolia montana,isolectotype,NY,,Blume,575,,Java,,Indonesia,"Type, p.236",Type of Michelia montana Blume (basionym).
+Magnolia pahangensis,holotype,L,,Burgess,FRI 9030,,"Pahang, Fraser's Hill, Bt. Jeriau",Pahang,Peninsular Malaysia,"Type, p.238",Type of Magnolia pahangensis Noot..
+Magnolia pahangensis,isotype,KEP,,Burgess,FRI 9030,,"Pahang, Fraser's Hill, Bt. Jeriau",Pahang,Peninsular Malaysia,"Type, p.238",Type of Magnolia pahangensis Noot..
+Magnolia pahangensis,isotype,SING,,Burgess,FRI 9030,,"Pahang, Fraser's Hill, Bt. Jeriau",Pahang,Peninsular Malaysia,"Type, p.238",Type of Magnolia pahangensis Noot..
+Magnolia praecalva,holotype,K,,Haniff,4067,,Penang,Penang,Peninsular Malaysia,"Type, p.240",Type of Pachylarnax praecalva Dandy (basionym).
+Magnolia praecalva,isotype,SING,,Haniff,4067,,Penang,Penang,Peninsular Malaysia,"Type, p.240",Type of Pachylarnax praecalva Dandy (basionym).
+Magnolia scortechinii,holotype,BM,,Scortechini,764,,Perak,Perak,Peninsular Malaysia,"Type, p.242",Type of Manglietia scortechinii King (basionym).
+Magnolia scortechinii,isotype,K,,Scortechini,764,,Perak,Perak,Peninsular Malaysia,"Type, p.242",Type of Manglietia scortechinii King (basionym).
+Magnolia scortechinii,isotype,SING,,Scortechini,764,,Perak,Perak,Peninsular Malaysia,"Type, p.242",Type of Manglietia scortechinii King (basionym).
+Magnolia siamensis,holotype,BM,,Put,936,,Thailand [Siam],,Thailand,"Type, p.243",Type of Talauma siamensis Dandy (basionym).
+Magnolia siamensis,isotype,K,,Put,936,,Thailand [Siam],,Thailand,"Type, p.243",Type of Talauma siamensis Dandy (basionym).
+Magnolia singapurensis,holotype,BM,,Ridley,5091,,Selitar,,Singapore,"Type, p.243",Type of Talauma singapurensis Ridl. (basionym).
+Magnolia singapurensis,isotype,SING,,Ridley,5091,,Selitar,,Singapore,"Type, p.243",Type of Talauma singapurensis Ridl. (basionym).
+Magnolia utilis,holotype,K,,Parker,2320,,"Southern Myanmar [Burma], Tavoy Distrct",Tavoy,Myanmar,"Type, p.244",Type of Manglietia utilis Dandy (basionym). 'Distrct' as printed.
+Magnolia utilis,holotype,L,,Mikil,SAN 41051,,"Borneo, Sabah, Ranau, Hot Spring",Sabah,Malaysia,"Type, p.244",Type of Manglietia dolichogyna Dandy ex Noot. (synonym).
+Magnolia utilis,isotype,SAN,,Mikil,SAN 41051,,"Borneo, Sabah, Ranau, Hot Spring",Sabah,Malaysia,"Type, p.244",Type of Manglietia dolichogyna Dandy ex Noot. (synonym).
+Magnolia villosa,holotype,L,,Teijsmann,HB 3690,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.245",Type of Talauma villosa Miq. (basionym).
+Magnolia villosa,isotype,BO,,Teijsmann,HB 3690,,"Sumatra, Moeara Enim",,Indonesia,"Type, p.245",Type of Talauma villosa Miq. (basionym).
+Magnolia villosa,holotype,K,,Griffith,65,,"Johor, G. Ledang [Malacca, Mt. Ophir]",Johor,Peninsular Malaysia,"Type, p.245",Type of Talauma lanigera Hook.f. & Thoms. (synonym).
+Magnolia ×alba,lectotype,L,L0038386,Blume,s.n.,,Java,,Indonesia,"Type, p.247","Type of Michelia longifolia Blume (synonym). The basionym Michelia xalba DC. is typified by a plate, Rumphius Herb. Amb. 2 (1741) 200."

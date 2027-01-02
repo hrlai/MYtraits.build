@@ -1,0 +1,91 @@
+organ,character,n_taxa,example_taxon,example_text,printed_page
+section,text,21,Magnoliaceae,"Two genera: Liriodendron with one species in North America and another in China, and Magnolia with c. 220 species in temperate and tropical E and SE Asia (as far south as New Guinea) and from North...",219
+ovary,description,17,Magnoliaceae,sessile or stipitate on a gynophore,219
+perianth lobe,description,15,Magnoliaceae,similar or more-or-less differentiated (the outer tepals sepal-like),219
+side vein,count,15,Magnolia betongensis,lateral veins (10--)14--20 pairs,225
+ovary,indumentum,14,Magnolia betongensis,glabrous,225
+fine vein,venation,13,Magnolia betongensis,reticulation beneath distinct,225
+gynophore,description,12,Magnolia betongensis,gynophore under fruit absent,225
+acumen,size,11,Magnolia betongensis,acumen 0--10 mm,225
+fruit,size,11,Magnolia betongensis,scars of perianth and stamens along receptacle under fruit 8--12 mm long,225
+lamina base,description,11,Magnolia betongensis,often conspicuously dilated at base,225
+fine vein,description,10,Magnolia betongensis,laxly netted,225
+perianth lobe,count,10,Magnolia betongensis,outer tepals 3,225
+fruit carpel,fusion,8,Magnolia betongensis,fruiting carpels connate,225
+fruit stalk,description,8,Magnolia bintuluensis,Fruiting peduncles slender,226
+fruit stalk,indumentum,8,Magnolia betongensis,Fruiting peduncles glabrous,225
+pedicle,size,8,Magnolia betongensis,pedicle 0--2 mm or absent,225
+peduncle,size,8,Magnolia betongensis,at top (6--)8--12 mm thick,225
+petiole,indumentum,8,Magnolia bintuluensis,glabrous,226
+fruit carpel,description,7,Magnoliaceae,"or circumcissile (or in Liriodendron indehiscent, samaroid)",219
+pedicle,description,7,Magnoliaceae,the pedicle,219
+peduncle,description,7,Magnolia betongensis,Peduncle stout,225
+peduncle,indumentum,7,Magnolia liliifera,Peduncle with long brown appressed-pubescence at least when young or glabrous,233
+twig,size,7,Magnolia betongensis,Twigs 6--7 mm thick in innovations,225
+flower,description,6,Magnoliaceae,(elsewhere rarely unisexual),219
+fruit,description,6,Magnoliaceae,Fruits apocarpous or syncarpous,219
+lamina surface,indumentum,6,Magnolia bintuluensis,lamina glabrous beneath,226
+peduncle,count,6,Magnolia betongensis,with 2--18 nodes,225
+stipule,size,6,Magnolia betongensis,stipular scars 12--50 mm long,225
+bole,description,5,Magnolia betongensis,bole straight,225
+connective,size,5,Magnolia bintuluensis,9--11 mm long,226
+gynophore,size,5,Magnolia champaca,gynophore 2--5 mm long,228
+habit,size,5,Magnolia betongensis,beginning to flower at c. 2 m tall,225
+brachyblast,count,4,Magnolia champaca,with 2(--3) nodes,228
+brachyblast,size,4,Magnolia champaca,densely pubescent brachyblast (5--)10--18(--25) mm long,227
+lamina,indumentum,4,Magnolia liliifera,hairs straight or circular curved at base or both,233
+lamina base,count,4,Magnolia bintuluensis,base decurrent with 2 ridges,226
+sapwood,description,4,Magnolia koordersiana,sapwood strong aromatic,230
+seed,description,4,Magnolia,Seeds large,221
+brachyblast,description,3,Magnolia champaca,Fruiting brachyblast slender,228
+crown,description,3,Magnolia champaca,crown cylindric or conical,227
+fruit,fusion,3,Magnolia,"Fruits either elongated with free carpels (or sometimes fused, becoming free when ripe) arranged around the long axis and opening along the dorsal suture (especially when some carpels are abortive,...",220
+ovary,fusion,3,Magnoliaceae,free or (initially) concrescent,219
+perianth lobe,texture,3,Magnolia koordersiana,membranous,230
+seed part,description,3,Magnoliaceae,endosperm copious,219
+twig,description,3,Magnolia koordersiana,often zigzag,230
+twig,indumentum,3,Magnolia koordersiana,Twigs finely appressed-puberulous (or only so directly under the terminal bud),230
+bark,description,2,Magnolia pahangensis,longitudinally cracking,238
+brachyblast,indumentum,2,Magnolia champaca,hairy,228
+fruit stalk,size,2,Magnolia betongensis,(6--)8--12 mm thick,225
+lamina surface,description,2,Magnolia praecalva,less so beneath,240
+receptacle,description,2,Magnoliaceae,receptacle elongated and bearing many spirally arranged tepals,219
+acumen,description,1,Magnolia bintuluensis,acumen with rounded tip,226
+anther,count,1,Magnoliaceae,2-locular,219
+anther,description,1,Magnoliaceae,anthers linear,219
+buttress,description,1,Magnolia montana,spreading,237
+connective,description,1,Magnolia praecalva,narrowly triangular,240
+filament,description,1,Magnoliaceae,filaments thick and short,219
+fine vein,texture,1,Magnolia bintuluensis,more-or-less laxly netted (the smaller veins obscured because the leaves are coriaceous),226
+flower,arrangement,1,Magnoliaceae,terminal on a peduncle,219
+flower,indumentum,1,Magnolia,glabrous or with an indumentum of simple hairs,220
+flower bud,indumentum,1,Magnolia liliifera,buds grey woolly,233
+fruit,colour,1,Magnolia elegans,Fruits greyish brown with white flecks outside,229
+fruit,persistence,1,Magnolia praecalva,in the centre a columella persistent with the attached seeds,240
+fruit,texture,1,Magnolia champaca,like a bunch of woody grapes,228
+fruit carpel,armature,1,Magnolia singapurensis,beaked like a spine,244
+fruit carpel,size,1,Magnolia villosa,5--10 mm long beaked with a stout stylar spine,246
+fruit carpel wing,size,1,Magnolia siamensis,beak 5--10 mm long (recurved),243
+habit,description,1,Magnoliaceae,aromatic with resinous tissue,219
+inner bark,colour,1,Magnolia elegans,inner bark orange-yellow,229
+inner bark,description,1,Magnolia elegans,aromatic (smells of unripe mango),229
+inner bark,size,1,Magnolia elegans,3 cm thick,229
+inner bark,texture,1,Magnolia elegans,granular,229
+lamina,description,1,Magnolia liliifera,bullate,233
+lamina surface,venation,1,Magnolia scortechinii,reticulations very fine densely netted and prominent on both surfaces,242
+leaf,description,1,Magnoliaceae,penninerved,219
+ovary,count,1,Magnolia,rarely 1 or few,220
+ovule,count,1,Magnoliaceae,ovules 2 or more,219
+ovule,description,1,Magnoliaceae,biseriate on the ventral suture,219
+pedicle,persistence,1,Magnoliaceae,bearing 1 or more caducous,219
+perianth lobe,arrangement,1,Magnoliaceae,imbricate,219
+perianth lobe,persistence,1,Magnolia liliifera,caducous lasting c. one day,233
+perianth lobe,size,1,Magnolia elegans,1.5--1.8 mm broad,229
+perianth lobe part,colour,1,Magnolia liliifera,often red tinged or violet at base,233
+petiole,colour,1,Magnolia betongensis,black when dry,225
+sapwood,colour,1,Magnolia elegans,sapwood pale yellow,229
+seed part,colour,1,Magnolia champaca,hanging on the slender white funiculus,228
+stamen,description,1,Magnoliaceae,stamens and carpels,219
+stamen,fusion,1,Magnoliaceae,free,219
+stipule,persistence,1,Magnoliaceae,later caducous and leaving circular stipular scars at the attachment of the leaves,219
+twig part,indumentum,1,Magnolia villosa,hairs yellowish brown (glabrescent in patches),246

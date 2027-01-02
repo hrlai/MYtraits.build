@@ -25,7 +25,9 @@ flora_asset <- function(file) {
   "^(?:(?:and|or|but|with|the|an?|its|each|both|all|usually|often|sometimes|",
   "rarely|mostly|generally|very|young|younger|old|older|mature|ripe|fresh|",
   "adult|functionally|male|female|staminate|pistillate|bisexual|hermaphrodite|",
-  "sterile|fertile|upper|lower|outer|inner|lateral|terminal|middle|median|",
+  # a number after "outer" or "inner", as in AusTraits ("outer 3 tepals")
+  "(?:outer|inner)(?:most)?(?: \\d+(?:\\(–\\d+\\))?| two| three)?|",
+  "sterile|fertile|upper|lower|lateral|terminal|middle|median|",
   "central|basal|common|main|ultimate|longest|largest|free|solitary|unlobed|lobed|juvenile|stem|cauline|",
   "slender|stout|short|long|individual|single|single-flowered),? )*"
 )
@@ -33,6 +35,19 @@ flora_asset <- function(file) {
   "^(?:(?:and|or|but|with|the|functionally) )*",
   "(male|female|staminate|pistillate|bisexual|hermaphrodite)\\b"
 )
+
+# "outer petals", "inner 6 tepals": whorls described apart
+.flora_whorl <- function(lx) {
+  w <- str_match(
+    lx,
+    paste0(
+      "^(?:(?:and|or|but|with|the) )*((?:outer|inner)(?:most)?) ",
+      "(?:[\\d(–)]+ |two |three )?",
+      "(petals|sepals|tepals?|perianth[ -](?:lobes|segments))"
+    )
+  )
+  if (is.na(w[1])) NA_character_ else paste(w[2], str_replace(w[3], "l$", "ls"))
+}
 
 # A piece of nothing but words for a base or an apex goes on with the one before
 .flora_base_apex_re <- paste0(
@@ -67,7 +82,12 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
   sents <- flora_split_sentences(text) |>
     str_remove("\\.$") |>
     # "Leaves: petiole ..." heads the pieces of its sentence
-    str_replace_all("^([A-Za-z ]{3,30}): ", "\\1; ")
+    str_replace_all("^([A-Za-z ]{3,30}): ", "\\1; ") |>
+    # "Seeds black with a pink sarcotesta": the colour is that of the sarcotesta
+    str_replace_all(
+      "(?<=^|; )([Ss]eeds? [^,;]*?[^,; ]) (with [^,;]*sarcotesta)",
+      "\\1, \\2"
+    )
   u <- map_dfr(seq_along(sents), \(s) {
     pieces <- flora_split_pieces(sents[s], ";")
     map_dfr(seq_along(pieces), \(p) {
@@ -109,7 +129,7 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
   # the lamina of a fern frond is the whole blade, not that of a leaflet
   fern <- str_detect(str_to_lower(text), "\\b(fronds?|sori|sorus)\\b")
   n <- nrow(u)
-  organ <- part <- grp <- character(n)
+  organ <- part <- grp <- whorl <- character(n)
   first <- !duplicated(u$sentence)
   new_piece <- !duplicated(u[c("sentence", "piece")])
   for (i in seq_len(n)) {
@@ -136,16 +156,22 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
         "lamina"
       }
     }
-    if (new_piece[i]) {
+    # "tepals 9, oblong; 2.5–3 cm long": the size is that of the tepals
+    size_only <- !first[i] &&
+      head_group == "flower" &&
+      str_detect(lx[i], "^(c\\. )?\\(?\\d[^a-z]*(mm|cm)\\b")
+    if (new_piece[i] && !size_only) {
       cur <- head
       cur_part <- NA_character_
       group <- head_group
+      cur_whorl <- NA_character_
     }
     organ[i] <- cur
     part[i] <- cur_part
     if (!is.na(r)) {
       organ[i] <- cur <- last <- organs$organ[r]
       group <- organs$group[r]
+      cur_whorl <- .flora_whorl(lx[i])
       # a "stalk" is that of the organ of its sentence
       if (cur == "stalk") {
         organ[i] <- cur <- last <- recode_values(
@@ -167,6 +193,11 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
         organ[i] <- cur <- last <- "fruit stalk"
       } else if (head_group == "fruit" && str_detect(cur, "calyx|sepal")) {
         organ[i] <- cur <- last <- "fruiting calyx"
+      } else if (
+        head_group == "fruit" && str_detect(lx[i], "^(the )?carpels")
+      ) {
+        organ[i] <- cur <- last <- "fruit carpel"
+        group <- "fruit"
       }
       part[i] <- cur_part <- NA_character_
       if (cur == "leaflet") {
@@ -176,6 +207,11 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
           blade <- cur
         }
         organ[i] <- cur <- last <- blade
+      }
+      # "lamina slightly glaucous beneath"
+      if (cur %in% c("leaf", blade) && tail_part[i] %in% "surface") {
+        organ[i] <- blade
+        part[i] <- "surface"
       }
     } else {
       p <- best(i, is_part & organs$group == group)
@@ -206,9 +242,10 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
       }
     }
     grp[i] <- group
+    whorl[i] <- cur_whorl
     sex[i] <- coalesce(sex[i], head_sex)
   }
-  mutate(u, group = grp, organ, part, sex, .before = text)
+  mutate(u, group = grp, organ, part, sex, whorl, .before = text)
 }
 
 .flora_count <- paste0(
@@ -253,7 +290,8 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
 }
 
 # Who a value is about: "male flower", "upper surface", "corolla lobe".
-.flora_entity <- function(entity, trait, group, sex, lx) {
+.flora_entity <- function(entity, trait, group, sex, lx, whorl) {
+  entity <- coalesce(whorl, entity)
   if (entity %in% "surface") {
     side <- str_extract(lx, "upper|adaxial|above|lower|abaxial|beneath|below")
     return(case_when(
@@ -283,13 +321,21 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
 }
 
 .flora_score_unit <- function(u, dict, routes) {
-  x <- u$text
+  # "(or elsewhere deciduous)", "(elsewhere to 35 cm)": not about the region
+  x <- str_remove_all(u$text, "\\s?\\([^()]*\\belsewhere\\b[^()]*\\)")
+  # other asides give no value and no commonness word, "(sometimes longer)"
+  plain <- flora_drop_asides(x)
   lx <- str_to_lower(x)
+  lplain <- str_to_lower(plain)
   r <- routes[routes$organ == u$organ & routes$part %in% u$part, ]
   # leaves of seedlings, saplings and young plants
   if (
     !nrow(r) ||
-      str_detect(lx, .flora_skip_re) ||
+      str_detect(lplain, paste0(.flora_skip_re, "|", flora_hedge_re)) ||
+      # "(when dry)" is about the clause, "(acumen folded when dry)" is not
+      str_detect(lx, paste0("\\((\\w+ )?", .flora_skip_re)) ||
+      # "1–1.5 cm (immature) diameter" is not the ripe fruit
+      (u$group %in% c("fruit", "seed") && str_detect(lx, .flora_young_re)) ||
       (u$group == "leaf" &&
         (str_detect(lx, .flora_young_re) ||
           # "Leaves when juvenile ovate, up to 14 × 4 cm"
@@ -303,10 +349,9 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     (is.na(r$unless) | !str_detect(lx, coalesce(r$unless, "^$")))
   r <- r[ok, ]
   r$entity <- map2_chr(r$entity, r$trait, \(e, t) {
-    .flora_entity(e, t, u$group, u$sex, lx)
+    .flora_entity(e, t, u$group, u$sex, lx, u$whorl)
   })
   out <- list()
-  plain <- flora_drop_asides(x)
   young <- str_detect(lx, .flora_young_re)
   for (i in which(r$measure == "word")) {
     if (young && str_detect(r$trait[i], "hairs|colour|texture")) {
@@ -315,7 +360,14 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     if (str_detect(r$trait[i], "hairs") && str_detect(lx, flora_age_re)) {
       next
     }
-    shown <- plain
+    # "(narrowly) elliptic" is both
+    shown <- str_replace_all(
+      u$text,
+      "\\((narrowly|broadly)\\) (\\w+)",
+      "\\1 \\2 or \\2"
+    ) |>
+      str_remove_all("\\s?\\([^()]*\\belsewhere\\b[^()]*\\)") |>
+      flora_drop_asides()
     # "hairy on the entire surface" is not a margin
     if (r$trait[i] == "leaf_margin") {
       shown <- str_remove_all(shown, "\\bentire (?=surface|length)")
@@ -330,14 +382,40 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
         next
       }
       shown <- shown |>
-        str_remove("(?i) with .*$") |>
+        str_remove("(?i) with (?!.*sarcotesta).*$") |>
         str_remove("(?i)^.*\\b(turning|ripening|becoming) ")
     }
     out <- c(out, list(flora_cat_rows(r$trait[i], shown, dict, r$entity[i])))
   }
+  # a fixed level, for a word that means it in this organ only
+  for (i in which(startsWith(r$measure, "is:"))) {
+    level <- str_remove(r$measure[i], "^is:")
+    out <- c(
+      out,
+      list(flora_row(
+        r$trait[i],
+        level,
+        cq = str_match(lplain, flora_qual_re)[, 2],
+        em = r$entity[i],
+        notes = r$note[i],
+        raw = x
+      ))
+    )
+  }
+  # "stamens including the appendage 7–9 mm long"
+  size_note <- str_extract(
+    lplain,
+    "\\b(including|without) the [a-z]+(?= (c\\. )?\\(?\\d)"
+  )
+  if (!is.na(size_note)) {
+    plain <- str_remove(plain, size_note)
+    lplain <- str_remove(lplain, size_note)
+    size_note <- paste0("Size ", size_note, ".")
+  }
   size_trait <- \(m) r[r$measure == m, ]
   if (
-    !is.null(flora_grab_dims(x)) && !str_detect(lx, "\\b(wings?|scars?)\\b")
+    !is.null(flora_grab_dims(plain)) &&
+      !str_detect(lplain, "\\b(wings?|scars?)\\b")
   ) {
     k <- bind_rows(size_trait("long")[1, ], size_trait("wide")[1, ])
     if (!all(is.na(k$trait))) {
@@ -345,14 +423,14 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
         out,
         list(flora_dim_rows(
           c(k$trait, size_trait("thick")$trait[1]),
-          x,
+          plain,
           flora_grab_dims,
           coalesce(k$entity[1], k$entity[2])
         ))
       )
     }
-  } else if (!str_detect(lx, .flora_other_size_re)) {
-    sizes <- .flora_sizes(x)
+  } else if (!str_detect(lplain, .flora_other_size_re)) {
+    sizes <- .flora_sizes(plain)
     # "tree to 20(–25) m tall, 50 cm diameter", "tree 10–20 m tall, 50 cm
     # diameter": the diameter is that of the largest trees
     if (
@@ -374,14 +452,18 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
             k$trait[j],
             sizes[[m]],
             k$entity[j],
-            k$note[j],
-            cq_text = x
+            coalesce(size_note, k$note[j]),
+            cq_text = plain
           ))
         )
       }
     }
   }
   for (i in which(r$measure %in% c("count", "pairs"))) {
+    # the number of outer tepals is not that of all tepals
+    if (r$trait[i] == "flower_perianth_parts_count" && !is.na(u$whorl)) {
+      next
+    }
     # "(15°–)20°–30°"
     m <- str_match(str_remove_all(lx, "[°º](?=\\s?[–)(])"), r$when[i])[1, -1]
     if (!all(is.na(m))) {
@@ -393,25 +475,38 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
           collapse = "–"
         )
       }
-      out <- c(
-        out,
-        list(flora_count_rows(
-          r$trait[i],
-          x,
-          n,
-          r$entity[i],
-          r$note[i],
-          unit = if (r$measure[i] == "pairs") {
-            "pairs"
-          } else {
-            .flora_units[[r$trait[i]]] %||% "{count}"
-          }
-        ))
+      # "(3–)4 or more": at least 4, rarely 3
+      least <- if (str_detect(lx, "\\d or more\\b")) {
+        str_match(n, "^\\((\\d+)–\\)\\s?(\\d+)$")[1, ]
+      }
+      n_rows <- flora_count_rows(
+        r$trait[i],
+        x,
+        if (length(least) && !is.na(least[1])) least[3] else n,
+        r$entity[i],
+        r$note[i],
+        unit = if (r$measure[i] == "pairs") {
+          "pairs"
+        } else {
+          .flora_units[[r$trait[i]]] %||% "{count}"
+        }
       )
+      if (length(least) && !is.na(least[1])) {
+        n_rows <- bind_rows(
+          mutate(n_rows, cq = "usually"),
+          mutate(
+            n_rows,
+            cq = "extreme_range",
+            trait_value = least[2],
+            trait_value_clean = least[2]
+          )
+        )
+      }
+      out <- c(out, list(n_rows))
     }
   }
   out <- bind_rows(out)
-  if (nrow(out)) mutate(out, trait_value_raw = x) else NULL
+  if (nrow(out)) mutate(out, trait_value_raw = u$text) else NULL
 }
 
 # All rows of one description: scored pieces, and every other piece as an
@@ -469,8 +564,15 @@ flora_describe <- function(
         id = h$ids[1]
       )
     })
+  # "twigs puberulous, soon glabrescent" is a change with age
+  bare <- u |>
+    filter(
+      organ == "twig",
+      str_detect(map_chr(text, flora_drop_asides), "(?i)glabrescent|glabrate")
+    )
   scored <- bind_rows(tibble(id = integer()), rows, hairs) |>
-    left_join(select(u, id, organ, part, piece_text), by = "id")
+    left_join(select(u, id, organ, part, piece_text), by = "id") |>
+    filter(!(trait %in% "stem_hairs" & piece_text %in% bare$piece_text))
   unmapped <- u |>
     filter(
       id %notin% scored$id,
