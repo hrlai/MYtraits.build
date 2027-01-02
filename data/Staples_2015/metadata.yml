@@ -2355,3 +2355,11 @@ questions:
     nummularium', Current Science 93(6): 826--831. The flora prints page 836,
     which is outside these pages. The abstract says that honey bees pollinate
     the flowers too; the flora does not say so, so bees are not scored.
+  question12: |
+    Which species is Erycibe rheedii? The flora treats 'Erycibe rheedii Blume'
+    (no. 12 in Erycibe, citing Blume, Bijdr. 1826: 1047). The World Checklist
+    of Vascular Plants (version 16) accepts this name of Blume, spelled Erycibe
+    rheedei, and lists 'Erycibe rheedii' only as a name misapplied to E.
+    paniculata. For botanists: is the plant of this treatment E. rheedei Blume?
+    Until then its values are stored under E. paniculata, by automatic name
+    matching, with the printed name kept as the original name.

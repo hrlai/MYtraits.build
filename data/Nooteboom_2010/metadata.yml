@@ -613,3 +613,14 @@ questions:
   question8: 'Hypanthium. Symplocos has an inferior ovary enclosed by the hypanthium (''hypanthium broadly funnel-shaped, glabrous, 1--1.5 mm high, completely covering the fruit''). Its height (26 rows, 1 per taxon) is unmapped. Prance_2012 scores the free receptacle tube of Chrysobalanaceae as flower_tube_length (Prance_2012 question 2). Decide: score the hypanthium height as flower_tube_length with entity_measured hypanthium, or keep it unmapped.'
   question9: 'S. crassipes var. crassipes is known only from the type and its description ends ''Inflorescences and flowers as in var. brandiana''. The brandiana inflorescence and flower values (bract length, pedicel length, calyx lobe length, stamen count) are not copied to var. crassipes, which instead inherits the species values where it is silent. Decide whether to copy the var. brandiana values.'
   question10: 'Bract length below the traits.yml range. flower_bract_length allows 1--100 mm, but bracts and bracteoles of S. ophirensis and its varieties, S. sumuntia and S. cochinchinensis subsp. laurina var. laurina are printed as 0.5 or 0.8 mm (9 rows, minima of ranges such as ''bracts 0.5--2 mm long''). They will be excluded at build. Decide whether to lower the trait minimum in traits.yml (upstream, AusTraits Plant Dictionary).'
+  question11: |
+    For botanists: which species is the Symplocos theifolia of this flora (no.
+    20, p. 262)? It is known in the region from one collection, from Kranji in
+    Singapore (Ridley 5684, the type of S. ridleyi). The flora uses the name
+    of D.Don and treats S. ridleyi and S. lucida (Thunb.) Siebold & Zucc. as
+    the same species. The World Checklist of Vascular Plants (version 16) also
+    accepts S. theifolia D.Don, but places S. ridleyi under S. lucida subsp.
+    lucida. Is the plant S. theifolia D.Don or S. lucida? Until this is
+    answered, its values are filed under S. glomerata subsp. congesta, which
+    looks wrong: automatic name matching took the later S. theifolia of Hayata
+    for the name of D.Don. The printed name is kept as the original name.

@@ -46,6 +46,8 @@ jobs:
           for f in .github/skills/extract-traits-from-floras-my/scripts/test-flora-*.R; do
             uvr run "$f"
           done
+      - name: Taxonomy script test
+        run: uvr run .github/scripts/test-doubtful-names.R
       - name: build.R and remake.yml up to date
         run: |
           uvr run .github/scripts/setup_pipeline.R

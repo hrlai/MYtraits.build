@@ -11,10 +11,14 @@
 # - full_rebuild: runs inst/notes/taxonomy/rebuild_taxon_list.R, which aligns
 #   every dataset and rewrites config/taxon_list.csv. Fuzzy matches are
 #   written, as in a rebuild by hand; review.md lists them.
+#
+# Both modes also list exact matches that may be wrong (list_doubtful_names()).
+# They are only listed: the script changes no match because of them.
 
 source("R/build_taxonomic_reference.R")
 source("R/build_align_taxon_names.R")
 source("R/build_update_taxon_list.R")
+source("R/list_doubtful_names.R")
 
 args <- commandArgs(trailingOnly = TRUE)
 stopifnot(length(args) == 2, args[1] %in% c("align", "full_rebuild"))
@@ -24,28 +28,40 @@ database_path <- "export/data/curr/MYtraits.rds"
 
 # Markdown table of the names a curator should review, at most `max_rows`
 # rows (a PR body holds at most 65,536 characters).
-review_table <- function(x, max_rows = 200) {
+review_table <- function(
+  x,
+  columns = c("dataset_id", "find", "replace", "chars_changed"),
+  max_rows = 200
+) {
   if (nrow(x) == 0) {
     return("None.")
   }
-  cell <- function(v) ifelse(is.na(v), "", v)
+  cells <- lapply(x[columns], \(v) ifelse(is.na(v), "", v))
+  table_row <- function(...) paste0("| ", paste(..., sep = " | "), " |")
   c(
-    "| dataset_id | find | replace | chars changed |",
-    "|---|---|---|---|",
-    sprintf(
-      "| %s | %s | %s | %s |",
-      x$dataset_id,
-      x$find,
-      cell(x$replace),
-      cell(x$chars_changed)
-    )[seq_len(min(nrow(x), max_rows))],
+    do.call(table_row, as.list(columns)),
+    do.call(table_row, as.list(rep("---", length(columns)))),
+    do.call(table_row, unname(cells))[seq_len(min(nrow(x), max_rows))],
     if (nrow(x) > max_rows) {
       c("", sprintf("And %d more; see the workflow log.", nrow(x) - max_rows))
     }
   )
 }
 
-review_markdown <- function(aligned, written) {
+# Exact matches to review, from the files as they are after the last build
+doubtful_names <- function(dataset_ids, resources) {
+  readRDS(database_path)$taxonomic_updates |>
+    dplyr::filter(.data$dataset_id %in% dataset_ids) |>
+    list_doubtful_names(
+      readr::read_csv(
+        "config/taxon_list.csv",
+        col_types = readr::cols(.default = "c")
+      ),
+      resources$reference
+    )
+}
+
+review_markdown <- function(aligned, doubtful, written) {
   fuzzy <- dplyr::filter(aligned, .data$chars_changed > 0)
   genus_changed <- stringr::word(fuzzy$find, 1) !=
     stringr::word(fuzzy$replace, 1)
@@ -59,7 +75,16 @@ review_markdown <- function(aligned, written) {
     stringr::str_detect(.data$find, " ")
   )
   print(as.data.frame(dplyr::bind_rows(fuzzy, unmatched, higher_only)))
+  print(as.data.frame(doubtful))
   c(
+    "### Doubtful matches",
+    "",
+    "May be right. `why` is explained in `inst/notes/taxonomy/README.md`",
+    "(\"Doubtful matches\"). Fix a wrong one in `metadata.yml`, never in",
+    "`config/taxon_list.csv`.",
+    "",
+    review_table(doubtful, c("dataset_id", "name", "match", "why", "details")),
+    "",
     "### Species names matched only to genus or family",
     "",
     "Written. Check whether the epithet is a spelling variant of a WCVP name",
@@ -91,7 +116,8 @@ review_markdown <- function(aligned, written) {
 }
 
 if (mode == "full_rebuild") {
-  source("inst/notes/taxonomy/rebuild_taxon_list.R", local = new.env())
+  rebuild <- new.env()
+  source("inst/notes/taxonomy/rebuild_taxon_list.R", local = rebuild)
   aligned <- readr::read_csv(
     "inst/taxonomy/alignment_review.csv",
     col_types = readr::cols(.default = "c", chars_changed = "d")
@@ -99,6 +125,7 @@ if (mode == "full_rebuild") {
   writeLines(
     review_markdown(
       aligned,
+      doubtful_names(rebuild$dataset_ids, rebuild$resources),
       "Written to `metadata.yml`; fix or delete wrong ones on this branch."
     ),
     out_path
@@ -169,6 +196,7 @@ writeLines(
     "",
     review_markdown(
       aligned,
+      doubtful_names(dataset_ids, resources),
       "Not written: add the right entry to `metadata.yml` on this branch."
     )
   ),
