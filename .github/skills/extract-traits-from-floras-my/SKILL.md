@@ -61,6 +61,7 @@ Coode_2018 one.
 | `scripts/flora_review.R` | persistent page manifest, bounded review queue, on-demand rendering and next-chat handoff |
 | `scripts/flora_segment.R` | headings, blocks, paragraphs, sections, page lookups, text of species described only in a key (`flora_key_paras()`); heading patterns are a parameter (`assets/heading_config_examples.R`) |
 | `scripts/flora_parse.R` | normalisation, sentence and piece splitting outside parentheses, range and `a x b` parsers, commonness rows, dictionary scoring |
+| `scripts/flora_describe.R` | the shared description parser (pilot, #414): `flora_describe_paras()` splits each description into organs and scores every piece (step 4); the organs are in `assets/flora_organs.csv`, and the traits of each organ in `assets/flora_routes.csv` |
 | `scripts/flora_assemble.R` | scorer row collector, copy-down, species to infraspecific inheritance, duplicate merge, final column order, `data.csv`, unmapped summary |
 | `scripts/flora_hand.R` | row helpers for tiny families and single papers (`row`, `un`, `tri`, `rng`, `ext`) |
 | `scripts/flora_clauses.R` | clause-by-clause scripts for small families: `taxon`, `P`, `S`, `C` and one-letter scorers (Phoon_2012) |
@@ -116,11 +117,25 @@ and silently returns about 190 of the 684 traits.
   Preparing Manuscripts for The Flora of Peninsular Malaysia* (Kiew et al.,
   2006); TFSS guidance is *Guide to Preparing and Editing Manuscripts*
   (Soepadmo & Wong, 1995). Do not use one guide to interpret the other flora.
-  The guides are not in the repository; "Formal flora treatment grammar"
-  below is their digest and is the operative version. If the user supplies a
-  guide and it disagrees
-  with the digest, follow the guide and tell the user so the digest can be
-  corrected.
+  "Formal flora treatment grammar" below is their digest and is the operative
+  version. The guides themselves are in `inst/extdata/myflora/pdf/` on the
+  user's computer (git-ignored): `guideline_FPM_Manuscripts.pdf` (scanned: read
+  the page images) and `pd186-91-3 rev1(F) e_Guide to Preparing_E.pdf` (TFSS).
+  If a guide disagrees with the digest, follow the guide and tell the user so
+  the digest can be corrected. Authors do not always follow their guide: where
+  the printed text departs from it, read what is printed.
+- **In doubt, look at AusTraits first** (user, 2027-01-02). Do this at each
+  decision point: before you write a scoring rule, or a script for a case that
+  this skill does not cover, and before you ask the user. Look up how AusTraits
+  handles the same case, in its sister skill
+  (`.claude/skills/extract-traits-from-floras`, branch `develop`) or its shared
+  parser (`data/ABRS_AtoM_2026/raw/build_data_csv.R`, branch
+  `flora-extractions-2026`), both in `traitecoevo/austraits.build`. Its team
+  supports MYtraits: reuse what fits, and credit it in the code. Do not follow
+  it blindly. Its floras and some of its conventions differ (`README.md`,
+  "AusTraits and MYtraits conventions"), and a standing rule here comes first.
+  In the PR or the question, say in one line what AusTraits does, whether you
+  followed it and why; "AusTraits has no such case" is an answer too.
 - **Names as printed.** Do not match to a taxonomic backbone during extraction;
   alignment is a separate step (step 11). Keep `sp. nov.` under its printed
   label and flag it.
@@ -328,7 +343,12 @@ invent an unprinted character.
   base, margin, apex, venation and indumentum. Within flowers, expect
   sexuality, symmetry, merism, calyx, corolla, stamens, disc, ovary, carpels,
   style, stigma and ovules. This prevents dimensions or indumentum from leaking
-  across adjacent organs.
+  across adjacent organs. The blade itself runs shape, size, texture,
+  indumentum, base, margin, apex, venation in the FPM guide, and texture, shape,
+  size, base, margin, apex, veins, indumentum in the TFSS guide.
+- FPM asks each species to state a character that varies in its genus,
+  "including the negative character state". An absence in a species description
+  ("stipules absent") is therefore a statement, not filler.
 - FPM descriptions describe the species as known in Peninsular Malaysia. TFSS
   descriptions describe it as known in Sabah and Sarawak, or Borneo generally.
   A guide explicitly requires a wider-than-local range to be labelled (for
@@ -705,10 +725,38 @@ had 60 species-level headings, and contained infraspecific headings.
 Tiny family (about 1 to 3 taxa) or one taxon paper: create rows directly with
 `flora_hand()` (Yao_2010 pattern), using the verified text source chosen
 in step 2. A one-species family does not require hand transcription when its PDF
-text layer is reliable. Larger family: write `raw/build_trait_data.R` using
-`flora_parse.R` and the dictionary CSV. The parser itself (organ detection,
-clause rules) is bespoke because families differ; keep it short by reusing the
-helpers. In particular, do not write a local copy of `flora_chunk_pages()` (page
+text layer is reliable.
+
+**Any other family of flowering plants or gymnosperms: start with the shared
+parser** (`scripts/flora_describe.R`; pilot, #414). Do not write a parser for
+the family or copy one: the scripts of waves 1 to 8 hold 38 of them, and each
+has to be maintained alone. The parser is not meant to read everything. Build a
+family in three layers:
+
+1. **Shared:** `own <- flora_describe_paras(desc_paras, dict)`. What it cannot
+   place stays an unmapped row with its organ.
+2. **The family's own words, as data:** terms added to `dict`, and rows added to
+   `flora_asset("flora_organs.csv")` and `flora_asset("flora_routes.csv")`,
+   passed as `organs` and `routes`. Example: "receptacle-tube" of
+   Chrysobalanaceae, scored as `flower_tube_length`.
+3. **Single clauses, typed:** what is still wrong or missing, with `taxon()` and
+   `C()` from `flora_clauses.R`, passed as `hand`. One `C()` is one clause as
+   the parser cut it; its rows replace those of the parser.
+
+Then read every scored value against its clause, and every unmapped clause. In
+the tests the parser found 86% of the values scored before, and about 6% of its
+own values were wrong, mostly a size or a colour of something else in the
+sentence (#414).
+
+When a second family needs the same word, organ or route, move it into the
+shared tables. Keep what only one family needs in that family's `raw/`, so that
+the shared parser does not grow with every exception. In the PR, give the number
+of code lines in `build_trait_data.R` and the rows added to each shared table.
+
+**Ferns:** the shared parser found only 61% of the values of Lindsay_2020. Use
+the Jaman_2020 pattern until fern words are added (#414).
+
+In all of these, do not write a local copy of `flora_chunk_pages()` (page
 of each clause), `flora_usually()` (a plain state beside a rarer one),
 `flora_character_of()` (what an unscored clause is about),
 `flora_split_position()` ("axillary, rarely terminal cymes": a commonness word
@@ -735,9 +783,9 @@ sentence (#363). Read them after the first run and add hand rows:
 - "tube", "lobes" and "lips", which belong to the calyx or the corolla,
   whichever was named last (*Teijsmanniodendron*, Bramley_2022 pp. 183--192).
 
-**Survey the phrasing before writing rules.** Split the segmented text into
-sentences tagged with taxon and section, grep keyword families into a scratch
-file, and read that file: substrate and parasitism
+**Survey the phrasing before adding words, routes or hand rows.** Split the
+segmented text into sentences tagged with taxon and section, grep keyword
+families into a scratch file, and read that file: substrate and parasitism
 (`epiphyt|lithophyt|parasit|host|haustor`), climbing
 (`climb|liana|vine|scandent|twin|tendril|hook`), photosynthesis
 (`chlorophyll|saprophyt|non-green|leafless`), clonality
@@ -750,7 +798,7 @@ file, and read that file: substrate and parasitism
 **Scoring rules.** The bespoke checklist (decisions that changed per family,
 the mapping misfits, and the user decision or question behind each) is in
 [`references/scoring_rules.md`](references/scoring_rules.md), grouped by
-topic. Read the whole file before writing a parser or hand rows; the
+topic. Read the whole file before scoring; the
 standing rules above apply first. Change it as for this file ("Changing this
 skill").
 
@@ -799,7 +847,7 @@ skill").
   rows the same `entity_measured` labels as the species rows.
   `attr(, "rejected")` lists agreement-test failures (`reason = "agreement"`)
   and statements naming an alternative (`"alternative"`); inspect it and
-  preserve other ineligible clauses separately in the bespoke parser.
+  preserve other ineligible clauses separately in the family's script.
 - Do not copy a value for an organ to a species whose description says the
   organ is unknown or not seen in the region (Beentje_2023 question 12).
   `flora_copy_down()` does this for inflorescences, flowers, fruits and seeds,

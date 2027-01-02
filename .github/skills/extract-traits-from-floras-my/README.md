@@ -130,7 +130,8 @@ captions and running heads are gone. Decisions:
 ### 4. Build `raw/trait_data.csv`
 
 Write `data/<ID>/raw/build_trait_data.R`, again from the closest example. It
-sources `segment_source.R` and the shared scripts, scores each description,
+sources `segment_source.R` and the shared scripts, scores each description
+with the shared parser (`flora_describe_paras()`) and the family's own rows,
 copies family and genus values down, and writes `raw/trait_data.csv`,
 `raw/unmapped_terms.csv` and `raw/taxon_flags.csv`. A family of one to three
 taxa needs no segmenter: write the rows with `flora_hand()`
@@ -297,14 +298,21 @@ new trait. See
 | Family is | Copy | Why |
 | --- | --- | --- |
 | Tiny (1 to 3 taxa) | `data/Yao_2010` | rows by hand with `flora_hand()` |
-| Small (up to about 15 taxa) | `data/Phoon_2012` | clause by clause, by hand, with `flora_clauses.R` |
 | A scanned FPM PDF | `data/Nooteboom_2010` | OCR draft checked against every page image |
-| A born-digital FPM PDF | `data/DeKok_2023` | scripted clause parser on the text layer |
+| A born-digital FPM PDF | `data/DeKok_2023` | segmented from the text layer |
 | A large TFSS treatment | `data/Ashton_2004` | 267 species in one run |
 | Ferns | `data/Jaman_2020` | fern organs as leaf and leaflet traits |
 | Compound leaves | `data/Hou_2000` | leaf, leaflet and pinna sentences |
 
 `SKILL.md` lists a few more, one per pattern.
+
+Copy the segmenter and the assembly at the end of `build_trait_data.R`, not the
+parser in the middle. Families of flowering plants and gymnosperms with more
+than about 3 taxa now start with the shared parser,
+`flora_describe_paras()`, and add only what is their own
+([step 4](SKILL.md#4-parse-descriptions-b-with-g-helpers)). Scripts from before
+wave 9 each have a parser of their own, or are typed clause by clause
+(`data/Phoon_2012`).
 
 ## What an LLM does, and how to audit it
 
@@ -314,7 +322,7 @@ a trace a person can audit.
 | LLM step | How to audit it |
 | --- | --- |
 | Transcribing scanned pages | `raw/<Family>_transcription.txt` is committed. An `@page <pdf> <printed>` marker starts each page, so any line can be checked against that page image. `flora_compare_numbers()` lists every number that differs from the PDF's OCR layer. |
-| Writing the family parser (`raw/segment_source.R`, `raw/build_trait_data.R`) | Every row of `raw/trait_data.csv` carries the verbatim clause (`trait_value_raw`) and its page (`pdf_page`, `printed_page`). Sample rows and read the clause. Unscored clauses stay in the file as unmapped rows. |
+| Writing the family's segmenter and its additions to the shared parser (`raw/segment_source.R`, `raw/build_trait_data.R`) | Every row of `raw/trait_data.csv` carries the verbatim clause (`trait_value_raw`) and its page (`pdf_page`, `printed_page`). Sample rows and read the clause. Unscored clauses stay in the file as unmapped rows. |
 | Hand rows (`raw/manual_rows.csv`, `flora_hand()` rows, vouchers) | Same columns: verbatim clause and page on every row. |
 
 `flora_qa()` and `flora_dataset_test()` catch format errors, not misreads.

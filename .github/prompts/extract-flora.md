@@ -96,6 +96,10 @@ continue:
 - a decision that would change many rows in other datasets: do not make it.
   Keep the current treatment and mark it **DEFER**.
 
+At each of these decision points, look first at how AusTraits handles the case
+(standing rule "In doubt, look at AusTraits first"). Weigh it, do not copy it
+blindly, and say in the PR what you found.
+
 Ask only when the treatment's page boundaries are unclear, or when every
 download failed. While waiting, continue with the other treatments.
 
@@ -117,7 +121,11 @@ Then check CI and fix any failure the PR caused.
   terms in writing"). For a bundle, repeat the per-dataset part:
   - per dataset: taxa against accepted headings in the source; rows mapped and
     unmapped, and by `rank_scored_from`; `excluded_data`; numbered questions;
-    top unmapped terms; QA tables; pages processed and time taken;
+    top unmapped terms; QA tables; pages processed and time taken; code lines in
+    `build_trait_data.R`, and rows added to the shared organ, route and
+    dictionary tables;
+  - **AusTraits**: each case looked up, what AusTraits does, and whether it was
+    followed;
   - **Help wanted** for botanists, with no code names;
   - **Deferred**: a table with the item, the reason, the treatment used
     meanwhile, what would settle it, and where it is tracked;
