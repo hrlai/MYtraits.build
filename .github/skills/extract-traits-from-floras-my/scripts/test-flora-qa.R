@@ -20,6 +20,8 @@ td <- tribble(
   # min 5 mm < max 1 cm: not flagged, though 5 > 1 in the source units
   "A b"       , "species"   , NA                , "leaf_length"    , "5"          , "5"                , "minimum"   , "mm"  , NA           ,
   "A b"       , "species"   , NA                , "leaf_length"    , "1"          , "1"                , "maximum"   , "cm"  , NA           ,
+  # 150 cm against 15 mm: more than ten times the other species
+  "A c"       , "species"   , NA                , "leaf_length"    , "150"        , "150"              , "maximum"   , "cm"  , NA           ,
   # categorical: the build value is the source term
   "A b"       , "species"   , "genus"           , "leaf_shape"     , "oblong"     , "oblong"           , "mode"      , NA    , "Other_1999" ,
   "A"         , "genus"     , NA                , "flowering_time" , "March"      , "nnynnnnnnnnn"     , "mode"      , NA    , NA           ,
@@ -60,17 +62,18 @@ withr::with_dir(root, {
 unlink(root, recursive = TRUE)
 stopifnot(
   identical(out$min_gt_max$taxon_name, "A a"),
-  nrow(written) == 6,
+  identical(out$sizes_far_above_genus$taxon_name, "A c"),
+  nrow(written) == 7,
   !anyNA(written$trait),
   identical(
     written$value,
-    c("2", "15", "5", "1", "oblong", "nnynnnnnnnnn")
+    c("2", "15", "5", "1", "150", "oblong", "nnynnnnnnnnn")
   ),
   identical(
     written$trait_scoring_method,
-    c(rep("inferred_from_species", 4), rep("inferred_from_genus", 2))
+    c(rep("inferred_from_species", 5), rep("inferred_from_genus", 2))
   ),
-  identical(written$source_id, c(rep(id, 4), "Other_1999", id))
+  identical(written$source_id, c(rep(id, 5), "Other_1999", id))
 )
 # dictionary terms left in unmapped description clauses, for unscored traits only
 hits <- flora_dictionary_hits(
