@@ -66,17 +66,16 @@ dataset:
     their 36 species. Drapetes, Enkleia and Linostoma are described only
     in the key to genera (pp. 435--436): habit only, at genus rank. Three
     species of Wikstroemia are described only in the key to species and
-    are scored in full (question 6). The two varieties of Gonystylus
-    affinis (pp. 452--453) are described only in a key; following the
-    standing rule they are not scored and inherit nothing. Values from
-    immature fruits (6 species of Gonystylus) and from dried specimens are
+    are scored in full (question 6); the key lines that lead to them add
+    nothing, and the one that differs (W. indica) is an unmapped row. The two
+    varieties of Gonystylus affinis (pp. 452--453) are described only in a key;
+    following the standing rule they are not scored and inherit nothing. Values
+    from immature fruits (6 species of Gonystylus) and from dried specimens are
     not scored. Species description values have population region Sabah and
     Sarawak (TFSS guide); copied values have none. Source repairs are in
-    raw/source_fixes.csv. Of 4,559 rows in raw/trait_data.csv, 2,259 are
-    mapped (1,782 from the taxa's own text and the hand-scored rows; 477
-    copied from family or genus) and 2,300 are unmapped: 2,027
-    description clauses and key annotations, and 273 sentences of the
-    later paragraphs. The most frequent unmapped characters are hairs of
+    raw/source_fixes.csv. Of 4,550 rows in raw/trait_data.csv, 2,264 are mapped
+    and 2,286 are unmapped (description clauses, key annotations and sentences
+    of the later paragraphs). The most frequent unmapped characters are hairs of
     single organs, petaloid appendages, vein number and relief, stigma
     and ovary shape, calyx lobe shape and leaf colour on drying (summary
     in raw/unmapped_terms.csv). Type and figure specimens are in

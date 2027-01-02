@@ -1,24 +1,25 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,21,Rhamnaceae,"A cosmopolitan family of about 45 genera and 800 to 1000 species. In Sabah and Sarawak, represented by 8 native genera with 21 species of which only 4 species in 4 genera are trees, the others are ...",305
+leaf,venation,12,Rhamnaceae,pinnately veined or 3-veined,305
 disc,description,9,Rhamnaceae,"disc intrastaminal, nectariferous, thin to more or less fleshy, entire or lobed, glabrous or rarely pubescent, free from the ovary or adnate around the base",305
 hypanthium,shape,9,Rhamnaceae,"hypanthium resembling a calyx-tube, patelliform or hemispherical to tubular",305
 leaf,shape,8,Alphitonia,"ovate to obovate or elliptic to lanceolate, rarely almost cordate",307
-leaf,venation,8,Rhamnaceae,pinnately veined or 3-veined,305
+plant,description,8,Colubrina asiatica,Small coastal shrub,311
 sepals,shape,8,Rhamnaceae,"sepal 4 or 5, valvate in bud, triangular, erect to more or less recurved during anthesis, often medially keeled within",305
 stipule,persistence,8,Rhamnaceae,"Stipules generally present, small, deciduous or often transformed into straight to recurved spines",305
 fruit,texture,7,Alphitonia,"mesocarp thick, mealy",308
 petals,shape,7,Rhamnaceae,"concave or hooded (cucullate), rarely almost flat, often shortly clawed, enfolding the epipetalous stamens",305
-plant,description,7,Ziziphus,"Deciduous or evergreen, small to medium-sized trees, erect or straggling shrubs or to 30 m high woody climbers",314
 spines,description,7,Ziziphus borneensis,with recurved stipulary spines,317
 inflorescence,arrangement,5,Rhamnaceae,"Inflorescences basically cymose, cymes mostly axillary, sessile or peduncled, or reduced to many- to few-flowered fascicles",305
+leaf,texture,5,Colubrina asiatica,"very thin, pinnately veined",311
 petals,count,5,Rhamnaceae,"petals 4 or 5, rarely absent, usually smaller than the alternate sepals",305
 twigs,indumentum,5,Alphitonia,buds and young stems often more or less densely brownish pubescent,307
 fruit,count,4,Rhamnaceae,"Fruit a capsule or a dry or fleshy drupe with 1--3 dehiscent or indehiscent stones (endocarpids), often winged",305
 inner bark,colour,4,Alphitonia excelsa,"inner bark thin, greenish, more or less straw, cambium yellow",308
-leaf,texture,4,Colubrina asiatica,"very thin, pinnately veined",311
 sapwood,colour,4,Alphitonia excelsa,Sapwood whitish; heartwood reddish brown,308
 seed,description,4,Rhamnaceae,"Seeds with scanty fleshy endosperm or rarely without endosperm; embryo large, oily, straight or rarely bent",305
 style,division,4,Alphitonia,"style short, 2--3-lobed, basally often densely whitish to yellowish pubescent or glabrous",307
+twigs,colour,4,Rhamnus borneensis,"branches soon glabrescent, with smooth, red to red-brown bark, without lenticels",313
 bark,surface,3,Colubrina beccariana,"Bark smooth or slightly dimpled, very brittle, reddish brown to dark brown",312
 bole,size,3,Alphitonia excelsa,bole straight to 20 m high,308
 flower,description,3,Colubrina,perigynous,311
@@ -33,6 +34,7 @@ stipule,shape,3,Alphitonia excelsa,"Stipules minute, acute triangular, early dec
 bark,description,2,Alphitonia,Bark and wood of several species with rather strong smell of sarsaparilla,307
 bole,shape,2,Rhamnus borneensis,"bole straight, diameter to 20 cm",313
 fruit,colour,2,Alphitonia excelsa,"greenish when young, black when ripe",308
+fruit,shape,2,Colubrina,"Fruit a subglobose, 3-lobed capsule",311
 fruit,size,2,Colubrina beccariana,mesocarp thin,312
 leaf,size,2,Colubrina beccariana,"acumen 1--2 cm long and 2--3 mm wide, apically rounded",312
 ovary,shape,2,Alphitonia excelsa,"ovary obconical, whitish tomentose",308
@@ -40,7 +42,7 @@ plant,indumentum,2,Ziziphus borneensis,plant often densely ferruginous-tomentose
 seed,texture,2,Alphitonia,"testa smooth, crustaceous",308
 stigma,division,2,Rhamnus,stigma 3-lobed or stigmata 2--3,313
 stigma,shape,2,Colubrina beccariana,"style more or less deeply bi- to tri-fid, stigmas 3, slightly capitate",312
-twigs,colour,2,Rhamnus borneensis,"branches soon glabrescent, with smooth, red to red-brown bark, without lenticels",313
+twigs,surface,2,Ziziphus calophylla,"Bark of twigs brownish, not lenticellate",318
 anthers,arrangement,1,Rhamnaceae,"anthers minute, versatile, generally 2-thecate",305
 anthers,count,1,Rhamnaceae,"anthers minute, versatile, generally 2-thecate",305
 aril,colour,1,Alphitonia,"Seeds more or less completely enclosed by a loose, membranous, reddish brown aril",308
@@ -50,7 +52,6 @@ crown,size,1,Rhamnus borneensis,crown small,313
 filaments,colour,1,Ziziphus angustifolius,"filaments pale greenish, anthers green",319
 filaments,shape,1,Rhamnaceae,"filaments thin, adnate to the base of the petals",305
 flower,size,1,Ziziphus cumingiana,"Flowers in few-flowered axillary cymes, very small",317
-fruit,shape,1,Colubrina,"Fruit a subglobose, 3-lobed capsule",311
 lateral veins,arrangement,1,Rhamnus borneensis,"lateral veins 7--11 pairs, straight to slightly curved, parallel, ex-medially anastomosing with each forming well-developed marginal loopes",313
 leaf,description,1,Colubrina beccariana,"individual teeth minute, appressed, bearing a black, glandular apex",312
 midrib,surface,1,Alphitonia excelsa,"midrib prominent below, impressed above",308
@@ -65,6 +66,6 @@ staminodes,presence,1,Rhamnus,"stamens 4--5, sterile and rudimentary or complete
 stigma,count,1,Colubrina,"styles 3-lobed to trifid, stigmas 3",311
 stigma,surface,1,Ziziphus angustifolius,"style 2--3-lobed, increasingly diverging during anthesis, stigmas distinctly papillous",319
 style,count,1,Ziziphus,"styles 2--4, stigma 2--3(--4), very small, slightly capitate",314
+style,description,1,Ziziphus cumingiana,Style undivided and glabrous,317
 style,indumentum,1,Alphitonia,"style short, 2--3-lobed, basally often densely whitish to yellowish pubescent or glabrous",307
 style,shape,1,Rhamnus borneensis,"style undivided, cylindric, stigma slightly 3-partite, inconspicously capitate",313
-twigs,surface,1,Ziziphus crebrivenosa,Woody climber with one recurved stipulary spine per node and densely lenticellate branches,318

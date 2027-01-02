@@ -5,7 +5,7 @@
 
 <img src="../../figures/logo.png" alt="MYtraits logo" width="120" />
 
-*Updated 2027-01-01.*
+*Updated 2027-01-02.*
 
 **Thank you for helping the MYtraits project.** MYtraits scores plant traits for Malaysia from flora treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak). While scoring, we noted where the text could be read more than one way. Your answers decide how we score these cases, in the floras done so far and in every flora we add later.
 
@@ -135,7 +135,7 @@ Floras: Ashton_2011, Chai_2002, Chung_2002, Kiew_2002, Madani_1995, Staples_2015
 
 **May the number of calyx lobes alone, or of petals alone, stand for the number of perianth parts per whorl?**
 
-Floras: Ashton_2011, Chai_2002, DeKok_2023, DeWilde_2012, Mabberley_2007, Ng_2002, Pinard_2002, Prance_2012_2 (Cucurbitaceae, Ebenaceae, Lecythidaceae, Meliaceae, Myrtaceae, Sapotaceae). Rows affected: 596.
+Floras: Ashton_2011, Chai_2002, DayangAwa_1996, DeKok_2023, DeWilde_2012, Mabberley_2007, Ng_2002, Pinard_2002, Prance_2012_2 (Boraginaceae, Cucurbitaceae, Ebenaceae, Lecythidaceae, Meliaceae, Myrtaceae, Sapotaceae). Rows affected: 602.
 
 <details>
 <summary>The 3 questions this item covers</summary>
@@ -168,7 +168,7 @@ Floras: Bramley_2022, Kochummen_2000, Middleton_2011, Middleton_2011_2, Pinard_2
 
 **In flowers with a single perianth whorl (tepals, no petals), may tepal or perianth-lobe length and number be recorded as sepal length and perianth part count?**
 
-Floras: CampbellGasis_1996, Cheek_2012, DeWilde_2018, Kiew_2010, Kochummen_2000, Latiff_1996, Soepadmo_1996, Soepadmo_2000, Tawan_2004, Wilkie_2011, Yao_2015 (Aristolochiaceae, Balanophoraceae, Fagaceae, Moraceae, Myristicaceae, Nyctaginaceae, Scyphostegiaceae, Sterculiaceae, Thymelaeaceae, Ulmaceae). Rows affected: 529.
+Floras: CampbellGasis_1996, Cheek_2012, Chung_2007, DeWilde_2018, Kiew_2010, Kochummen_2000, Latiff_1996, Soepadmo_1996, Soepadmo_2000, Tawan_2004, Wilkie_2011, Yao_2015 (Aristolochiaceae, Balanophoraceae, Cunoniaceae, Fagaceae, Moraceae, Myristicaceae, Nyctaginaceae, Scyphostegiaceae, Sterculiaceae, Thymelaeaceae, Ulmaceae). Rows affected: 536.
 
 <details>
 <summary>The 10 questions this item covers</summary>
@@ -1784,3 +1784,5 @@ Scope and data-format choices we make ourselves; no reply needed.
 - **Yii_1996 q2** \[`conditional_values`\]: Lower leaf surface of Lagerstroemia speciosa (p. 230) is printed as "brown beneath". Scored leaf_surface_colour = brown (1 row). The text does not say whether this is the colour of living or dried leaves. Keep, or exclude?
 
 </details>
+
+*98 newer question(s) are not yet sorted and are not shown above.*

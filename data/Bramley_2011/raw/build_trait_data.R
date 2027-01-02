@@ -826,6 +826,12 @@ manual <- read_csv(
 ) |>
   mutate(across(c(pdf_page, printed_page), as.integer))
 
+# Key lines that lead to one species described only in the key: what its
+# description lacks, or where it differs (#408).
+is_lead <- str_detect(manual$source_section, "[(]lead[)]$")
+leads <- manual[is_lead, ]
+manual <- manual[!is_lead, ]
+
 # Native species described only in the key to species are scored like the
 # numbered ones, in full (Vitex; user, 2026-12-27) or in a short note (user,
 # 2026-12-28). The notes are unmapped rows of manual_rows.csv; the text from the
@@ -929,7 +935,7 @@ out <- bind_rows(
     notes,
     source_id = NA_character_
   ) |>
-  bind_rows(manual) |>
+  bind_rows(manual, leads) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>
   arrange(

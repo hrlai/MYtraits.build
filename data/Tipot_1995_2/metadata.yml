@@ -40,22 +40,22 @@ dataset:
     text layer of the 2007 electronic version of the treatment, clause by
     clause, from the family, genus and species descriptions, and from the text
     after the name of the species that are described only in the key to
-    Connarus species. The electronic version is retyped text (no scan). The
-    pages with the species descriptions (190--192 and 195--197) were compared
-    with their page renders: the measurements agree with the text layer. Range
-    dashes are missing in Connarus agamae (pairs of leaflets, p. 195) and
-    Ellipanthus tomentosus var. luzoniensis (leaflets, lateral veins and
-    petiole, p. 197), in the text layer and in the render alike. They are
-    repaired from figure 1 or as the only ascending reading
-    (raw/source_fixes.csv), and the values carry a note. The render comes from
-    the same electronic file, so a slip made when the 1995 print was retyped
-    would not show. A script checked that every clause is a verbatim part of
-    the text layer (hyphens at line ends joined, repairs applied) and that no
-    word of a description is left out. The caption of each figure was read
-    from the page image, for vouchers only. Each value keeps the clause it
-    came from (trait_value_raw), the source term (trait_value) and the page.
-    Several values are listed in text order, and alternatives qualified by a
-    commonness word are recorded on separate rows. A measured range is
+    Connarus species and the key line that leads to each of them. The electronic
+    version is retyped text (no scan). The pages with the species descriptions
+    (190--192 and 195--197) were compared with their page renders: the
+    measurements agree with the text layer. Range dashes are missing in Connarus
+    agamae (pairs of leaflets, p. 195) and Ellipanthus tomentosus var.
+    luzoniensis (leaflets, lateral veins and petiole, p. 197), in the text layer
+    and in the render alike. They are repaired from figure 1 or as the only
+    ascending reading (raw/source_fixes.csv), and the values carry a note. The
+    render comes from the same electronic file, so a slip made when the 1995
+    print was retyped would not show. A script checked that every clause is a
+    verbatim part of the text layer (hyphens at line ends joined, repairs
+    applied) and that no word of a description is left out. The caption of each
+    figure was read from the page image, for vouchers only. Each value keeps the
+    clause it came from (trait_value_raw), the source term (trait_value) and the
+    page. Several values are listed in text order, and alternatives qualified by
+    a commonness word are recorded on separate rows. A measured range is
     recorded as minimum and maximum values, a single or 'c.' value as a mean
     and 'to X' as a maximum; extreme values in brackets are kept as printed
     extremes. Categorical values stated singly and without qualification in
@@ -74,7 +74,10 @@ dataset:
     copied to the species. Species values have population region Sabah and
     Sarawak; family, genus and copied values have none. Ten climbing or
     shrubby species of Connarus are described only in the key (pp. 190--192):
-    the text after their name is scored in full, the key leads are not.
+    the text after their name is scored in full. The line of the key that
+    leads to one of them alone adds what this text lacks (source_section
+    'Key to Connarus species (lead)'); a line shared by several species is
+    not scored.
     Connarus sp. A and sp. B are unnamed and not scored. Agelaea, Roureopsis,
     Cnestis and Rourea are annotated only in the key to genera: only their
     habit is scored, at genus rank. Ellipanthus beccarii var. beccarii and
@@ -363,6 +366,15 @@ traits:
     replicates: .na
     methods: |
       Fruits 'follicular', family description.
+  - var_in: fruit_wall_thickness
+    unit_in: unit
+    trait_name: fruit_wall_thickness
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Thickness of the pericarp.
   - var_in: fruit_width
     unit_in: unit
     trait_name: fruit_width
@@ -688,6 +700,9 @@ substitutions:
   - trait_name: fruit_shape
     find: 'obovate'
     replace: 'obovoid'
+  - trait_name: fruit_shape
+    find: 'spindle-shaped'
+    replace: 'fusiform'
   - trait_name: fruit_surface_hairs
     find: 'pubescent'
     replace: 'hairy'
@@ -766,6 +781,9 @@ substitutions:
   - trait_name: leaf_shape
     find: 'elliptic ovate'
     replace: 'elliptical ovate'
+  - trait_name: leaf_shape
+    find: 'oblong elliptic'
+    replace: 'oblong elliptical'
   - trait_name: leaf_stipule_presence
     find: 'without stipules'
     replace: 'stipule_absent'

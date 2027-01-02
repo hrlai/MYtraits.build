@@ -73,3 +73,7 @@ Premna trichostoma,species,,,,,,fruiting_time,Flowering all year round; fruiting
 Premna trichostoma,species,,sometimes,,,,plant_growth_substrate,sometimes epiphytic,epiphytic,epiphyte,mode,,Ecology,56,49,,
 Callicarpa candicans,species,,,Sabah and Sarawak,,,leaf_shape,Leaves narrowly elliptic to narrowly ovate,narrowly_elliptic narrowly_ovate,narrowly_elliptical narrowly_ovate,mode,,Description in key,22,15,,
 Callicarpa coriacea,species,,,Sabah and Sarawak,,,leaf_constitution,Leaves leathery,leathery,coriaceous,mode,,Description in key,23,16,,
+Callicarpa clemensorum,species,,,,,,,Calyx 2–4 mm long,,,mode,,Key to Callicarpa species (lead),23,16,UNMAPPED: calyx | size | whole calyx,
+Callicarpa clemensorum,species,,,Sabah and Sarawak,,corolla,flower_length,corolla c. 4 mm long,4,4,mean,mm,Key to Callicarpa species (lead),23,16,,
+Callicarpa coriacea,species,,,,,,,Inflorescence sessile; surface of axes scarcely visible,,,mode,,Key to Callicarpa species (lead),23,16,UNMAPPED: inflorescence | description | sessile,
+Vitex trifolia,species,,,Sabah and Sarawak,,leaflet,leaf_margin,Leaves always with entire margins,entire,entire,mode,,Key to Vitex species (lead),85,78,,

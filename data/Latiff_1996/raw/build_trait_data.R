@@ -237,6 +237,17 @@ p_aculeata <- taxon(
     k("fruit_shape"),
     lw("fruit", "c. 15 x 2 mm"),
     k("fruit_surface_hairs", "sericeous", "hairy")
+  ),
+  # the key line adds what the description lacks (#408)
+  S("Key to Pisonia species (lead)"),
+  C(
+    "Perianth limb with 5 large lobes, alternating with 5 smaller ones",
+    "perianth lobes | description"
+  ),
+  C(
+    "Fruit 5-ribbed, each rib with a row of biseriate glandular appendages",
+    k("fruit_surface_texture", "ribbed", "ribbed"),
+    "fruit | description | glands on the ribs"
   )
 )
 

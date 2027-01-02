@@ -9,13 +9,13 @@ stigma,description,16,Fagraea belukar,"stigma small, capitate, very obscurely 2-
 anthers,description,13,Fagraea belukar,"anthers oblong, c. 1 mm long",200
 calyx,description,13,Fagraea belukar,"calyx campanulate, 1--2 mm long, 1--2 mm diameter, divided to the middle",200
 style,size,13,Fagraea,style as long as corolla tube or distinctly longer,191
+corolla tube,size,12,Fagraea belukar,"tube 7--10.5 mm long, 1--1.5 mm wide",200
 filaments,arrangement,12,Fagraea belukar,"filaments 6--8 mm long, inserted at the mouth of corolla, exserted for 8--9 mm",200
+inflorescence,description,12,Fagraea borneensis,"Inflorescence terminal, a 3--5-flowered cyme, sessile",202
 petiole base,fusion,12,Fagraea caudata,base with axillary scales adnate to and tightly clasping the node,203
-inflorescence,description,11,Fagraea borneensis,"Inflorescence terminal, a 3--5-flowered cyme, sessile",202
 inner bark,colour,11,Fagraea belukar,inner bark reddish-yellow,200
 corolla parts,size,10,Fagraea cuspidata,"narrowed basal part 5--6 mm long, expanded upper part 22--24 mm long, 11--18 mm wide",204
 wood,colour,10,Fagraea belukar,Sapwood yellowish white,200
-corolla tube,size,9,Fagraea belukar,"tube 7--10.5 mm long, 1--1.5 mm wide",200
 fruit calyx,description,9,Fagraea borneensis,"fruit calyx lobes 2--2.5 cm long, 1--1.5 cm wide, patent",203
 fruit calyx,size,9,Fagraea belukar,"fruit calyx 1--1.5 mm long, 1--1.5 mm wide",200
 bracteoles,description,8,Fagraea blumei,"bracteoles small, 1--3 mm long, attached halfway on the pedicel",202
@@ -25,23 +25,28 @@ bracteoles,count,7,Fagraea,"bracteoles subtending flowers 2--3 pairs, small or i
 habit,description,7,Fagraea kinabaluensis,"Shrub or tree to 6 m tall, sometimes a climber or epiphyte, possibly also a strangler",209
 inflorescence branches,count,7,Fagraea belukar,main axis branching 4--6 orders,200
 leaf apex,description,7,Fagraea caudata,apex caudate,203
+leaf veins,venation,6,Fagraea,pinnately nerved,191
 petiole base,description,6,Fagraea blumei,base with conspicuous axillary scales loosely clasping the node,202
 corolla,description,5,Fagraea blumei,"corolla narrowly to widely infundibular, 4.5--6.5 cm long, divided to about halfway down or slightly deeper",202
 corolla,indumentum,5,Geniostoma,"outside glabrous or short-hairy, inside glabrous or densely woolly, especially at the throat",218
 fruit,description,5,Fagraea,"Fruit a berry, apex with persistent remains of style",192
-leaf veins,venation,5,Fagraea,pinnately nerved,191
+leaf,size,5,Fagraea caudata,"elliptic to obovate, 1.5--4 x 6--12 cm",203
 seeds,count,5,Loganiaceae,"Seeds 1–many, with copious endosperm",189
 stamens,arrangement,5,Loganiaceae,"stamens inserted on the corolla tube, alternate with corolla lobes",189
 corolla lobes,arrangement,4,Loganiaceae,"petals fused and forming a tube, lobes (4--)5, valvate, imbricate or contorted in bud",189
 filaments,size,4,Fagraea belukar,"filaments 6--8 mm long, inserted at the mouth of corolla, exserted for 8--9 mm",200
 ovules,count,4,Loganiaceae,"ovule 1–many per locule, amphitropous or anatropous",189
 stigma,shape,4,Loganiaceae,stigma knob-like or club-shaped or faintly or deeply bifid,189
+bracts,arrangement,3,Fagraea macroscypha,Flower subtended by an involucre of large bracts,193
+bracts,shape,3,Fagraea kuminii,involucre bracts typically keeled,195
 calyx,indumentum,3,Norrisia,"calyx cupular, tube very short, lobes broadly rounded, densely hairy outside, glabrous inside",220
 calyx lobes,description,3,Fagraea dulitensis,"lobes ovate, c.1.4 cm long",205
+corolla tube,indumentum,3,Fagraea borneensis,"tube 9--11 cm long, 0.8--3.5 cm diameter, glabrous inside",202
 filaments,description,3,Fagraea spicata,"stamen filaments short, inserted at base of the inflated part",214
 flowers,description,3,Fagraea megalantha,Flower large,193
 inflorescence branches,size,3,Fagraea caudata,branches (when present) 1.8--3 cm long,203
-leaf,size,3,Fagraea caudata,"elliptic to obovate, 1.5--4 x 6--12 cm",203
+leaf apex,shape,3,Fagraea kuminii,the apex acute-caudate,195
+pedicel,description,3,Fagraea iliasii,pedicels indistinct (hidden by bracteoles),194
 stigma,size,3,Fagraea blumei,"stigma capitate, 1--5 mm diameter",202
 style,description,3,Fagraea spicata,"style 3--3.5 cm long, included or barely exsert",214
 anthers,size,2,Fagraea collina,"anthers c. 1 mm long, exsert for 6--7 mm",204
@@ -49,9 +54,13 @@ calyx,shape,2,Fagraea,"calyx with a firm cup-like basal part, lobes imbricate",1
 corolla lobes,description,2,Fagraea blumei,lobes patent,202
 corolla lobes,indumentum,2,Norrisia maior,"lobes 1--2 mm long, inside glabrous",221
 flowers,size,2,Fagraea,Flowers small to very large,191
+inflorescence,arrangement,2,Fagraea splendens,"Inflorescence a tight cluster of many flowers, the branches condensed and hidden by the flowers themselves (in fruit the axes visible but still short, supporting many fruits)",196
 inflorescence,indumentum,2,Geniostoma rupestre,"Inflorescence several-flowered, 0.5--1.5 cm long, glabrous",218
 inflorescence,size,2,Fagraea stenophylla,"Inflorescence terminal, 3.5--15 long, with clusters of condensed branches in distinct tiers along the main axis",214
+inflorescence branches,description,2,Fagraea ridleyi,Inflorescence with condensed branches,195
 inner bark,texture,2,Fagraea fragrans,"inner bark yellowish, fibrous",206
+leaf,shape,2,Fagraea,"Leaves strap-shaped, elliptic, lanceolate, oblanceolate, obovate to broadly ovate",191
+leaf,surface,2,Fagraea oblonga,Upper leaf surface parchment-like when dry,198
 leaf base,description,2,Fagraea caudata,"base acute, decurrent",203
 ovary,count,2,Loganiaceae,"usually 2-locular, rarely 1- or 4-locular",189
 ovary,indumentum,2,Geniostoma rupestre,ovary glabrous to densely shortly hairy,220
@@ -64,7 +73,7 @@ bark,colour,1,Fagraea floribunda,"Bark smooth, with white hoop marks",206
 bark,description,1,Fagraea resinosa,"Bark smooth, sometimes covered with big lenticels, whitish brown",212
 bracteoles,presence,1,Geniostoma,minute bracteoles often present,218
 bracts,description,1,Fagraea,bracts small and scale-like,191
-bracts,shape,1,Norrisia,bracts narrowly triangular,220
+branches,description,1,Fagraea oreophila,"Ultimate branches developing broadened, somewhat corky and very short internodes that form a series of coarse cicatrices (bands) along the branches",197
 branches,indumentum,1,Geniostoma rupestre,"Branches terete, rarely quadrangular, glabrous or the young twigs shortly yellowish brown hairy",218
 buttresses,presence,1,Fagraea,buttresses absent or very small,191
 calyx,count,1,Fagraea montana,"calyx 4--4.5 mm long, 4--6.5 wide",211
@@ -74,24 +83,25 @@ corolla,colour,1,Fagraea macroscypha,"corolla tubular, slightly widened upwards,
 corolla,size,1,Norrisia malaccensis,"corolla 2-A mm long, inside sparsely hairy to glabrous, outside usually sparsely hairy",223
 corolla lobes,size,1,Fagraea,"lobes contorted, shorter than to as long as the tube",191
 corolla parts,description,1,Fagraea borneensis,upper inflated part trumpet-shaped,203
-corolla tube,indumentum,1,Fagraea borneensis,"tube 9--11 cm long, 0.8--3.5 cm diameter, glabrous inside",202
+corolla tube,shape,1,Fagraea involucrata,Inflated upper part of corolla tube bell-shaped,194
 disc,presence,1,Loganiaceae,disc sometimes present,189
 filaments,indumentum,1,Geniostoma rupestre,"stamens with filaments 0.5--1 mm long, glabrous or hairy",220
 fruit,persistence,1,Fagraea volubilis,"Fruits ovoid to ellipsoid, 11--16 mm long, 8--12 mm wide, tipped with persistent style base",217
 fruit,size,1,Fagraea spicata,"Fruits ovoid-globose, 8--12 cm long, 8--10 mm wide",214
 habit,size,1,Fagraea gigantea,"Small to very large tree, to 45 m tall, 1.2 m diameter, trunk sometimes fluted, buttresses short, to 1 m high",208
-inflorescence,arrangement,1,Geniostoma,"Inflorescence axillary, sometimes at leafless nodes",218
 inflorescence,branching,1,Fagraea,"either without any branches (with only a solitary flower) or cyme-like, with well-developed primary branches that rebranch 1--6 times (sections Fagraea and Cyrtophyllum)",191
 inflorescence,count,1,Norrisia,"Inflorescence terminal, densely brown-hairy, a dichasially-branched to compound cyme, many-flowered",220
 inflorescence bracts,size,1,Fagraea floribunda,bracts subtending inflorescence branches 5--6 mm long,206
 infructescence,description,1,Fagraea tuyukii,"Infructescence terminal, of a few fruits in a cyme",197
-leaf,shape,1,Fagraea,"Leaves strap-shaped, elliptic, lanceolate, oblanceolate, obovate to broadly ovate",191
+leaf,colour,1,Fagraea tuyukii,Leaves drying black or dark brown,196
+leaf base,shape,1,Fagraea oreophila,"Leaf blades decurrent to the base of their petioles, which are broadly winged",197
 leaf margin,shape,1,Fagraea,margin mostly entire or crenulate (F. crenulata),191
 leaf veins,indumentum,1,Norrisia malaccensis,"midrib prominent and glabrous to sparsely hairy on lower side, flat to slightly channelled and glabrous on upper side, lateral veins 6--8 pairs, distinctly arching and joining at some distance from...",221
 ovary,shape,1,Norrisia,"ovary obovoid, densely short-hairy, 2-locular, ovules many",220
 ovules,description,1,Loganiaceae,"ovule 1–many per locule, amphitropous or anatropous",189
-pedicel,description,1,Fagraea iliasii,pedicels indistinct (hidden by bracteoles),194
 peduncle,description,1,Fagraea blumei,"peduncle nil to 2 cm long, smooth or lenticellate",202
+petiole,shape,1,Fagraea oreophila,"Leaf blades decurrent to the base of their petioles, which are broadly winged",197
+petiole base,shape,1,Fagraea involucrata,"Petiole base auricles large and conspicuous, resembling lobes",194
 pistil,colour,1,Fagraea dulitensis,pistil light green,205
 seeds,shape,1,Fagraea,"Seeds many, irregularly angular (sections Cyrtophyllum and Racemosae) or ellipsoid-rounded (section Fagraea)",192
 seeds,surface,1,Geniostoma,minutely warty,218

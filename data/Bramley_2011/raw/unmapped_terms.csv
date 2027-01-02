@@ -1,6 +1,6 @@
 organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,90,Lamiaceae,"The Lamiaceae (sensu Harley et al. 2004, see discussion below) family, with c. 236 genera and c. 7000 species, has a cosmopolitan distribution",2
-calyx,size,51,Callicarpa anomala,4--5 mm long,17
+calyx,size,52,Callicarpa anomala,4--5 mm long,17
 flower part,indumentum,50,Callicarpa,inner surface glabrous or sparsely hairy,13
 petiole,indumentum,43,Callicarpa erioclona,indumentum as twigs,18
 flower part,description,38,Vitex,apex emarginate to rounded to acute,78
@@ -205,6 +205,7 @@ habit,indumentum,1,Callicarpa clemensorum,indumentum of much-branched hairs with
 heartwood,description,1,Vitex quinata,exudates colourless or ochre,84
 indumentum,description,1,Callicarpa,leaf,13
 indumentum,indumentum,1,Callicarpa,Indumentum of young twig,13
+inflorescence,description,1,Callicarpa coriacea,Inflorescence sessile; surface of axes scarcely visible,16
 inflorescences,size,1,Callicarpa superposita,Inflorescences inserted c. 5 mm above leaf axils,31
 inflorescences,texture,1,Callicarpa saccata,thick,29
 internodes,indumentum,1,Premna serratifolia,patches of hairs often remaining on interpetiolar ridges,46

@@ -228,9 +228,10 @@ erythroxylum <- taxon(
   )
 )
 
-# Three forms are described only in keys. By the rule for infraspecific taxa
-# their text is kept and not scored, except the habit of the form in the key to
-# species (standing rule, as Ficus deltoidea var. motleyana in Kochummen_2000).
+# Three forms are described only in keys. By the rule for infraspecific taxa the
+# text of the two forms of E. cuneatum is kept and not scored. Forma calcicola,
+# in the key to species, is the only text on E. iwahigense: scored in full, like
+# a species described only in a key (user, 2027-01-01; #408).
 annotation <- "section | text | key annotation of a form; not scored"
 
 calcicola <- taxon(
@@ -238,26 +239,44 @@ calcicola <- taxon(
   "forma",
   region = region,
   P(169),
+  # the key line adds the habit; the flowers and pedicels repeat the description
   S("Key to Erythroxylum species (lead)"),
   C(
     "Shrub or treelet to 1.5 m tall",
-    k(
-      "plant_growth_form",
-      "shrub treelet",
-      "shrub tree",
-      note = "Habit from the key to species; nothing else is scored."
-    ),
-    annotation
+    k("plant_growth_form", "shrub treelet", "shrub tree"),
+    v("plant_height", "to 1.5 m")
   ),
-  C("Flowers solitary; pedicels 16--19 mm long", annotation),
+  S("Description in key"),
+  C(
+    "Leaves thick-coriaceous",
+    k("leaf_constitution", "coriaceous", "coriaceous")
+  ),
+  C(
+    "elliptic or obovate, (1.6--)2.4--4(--4.3) x (1.1--)1.3--1.8(--2) cm",
+    k("leaf_shape", "elliptic obovate", "elliptical obovate"),
+    lw("leaf", "(1.6--)2.4--4(--4.3) x (1.1--)1.3--1.8(--2) cm")
+  ),
+  C(
+    "base cuneate, apex acute with rounded or emarginate tip, rarely obtuse with rounded tip",
+    k("leaf_base_shape", "cuneate", "cuneate"),
+    k("leaf_apex_shape", "acute", "acute", q = "usually"),
+    k("leaf_apex_shape", "obtuse", "obtuse", q = "rarely"),
+    tip
+  ),
+  C("lateral veins (12--)14--20 pairs, 1--2(--2.5) mm apart", veins),
+  C(
+    "intercostal veins distinct, prominent to faint on both surfaces",
+    cross_veins
+  ),
+  C(
+    "Flowers solitary, pedicels 16--19 mm long",
+    k("inflorescence_type", "solitary", "solitary"),
+    v("pedicel_length", "16--19 mm")
+  ),
   S("Key to Erythroxylum species (annotation)"),
   C(
-    "Leaves thick-coriaceous; elliptic or obovate, (1.6--)2.4--4(--4.3) x (1.1--)1.3--1.8(--2) cm; base cuneate, apex acute with rounded or emarginate tip, rarely obtuse with rounded tip; lateral veins (12--)14--20 pairs, 1--2(--2.5) mm apart, intercostal veins distinct, prominent to faint on both surfaces. Flowers solitary, pedicels 16--19 mm long.",
-    annotation
-  ),
-  C(
     "Endemic to Sarawak. Very uncommon, known only from the type collection. Limestone hills to 1000 m. The typical form, E. iwahigense forma iwahigense from Palawan Is., differs from the present form by its thin-coriaceous leaves and broader spacing between lateral veins, (3--)4--8(--10) mm.",
-    annotation
+    "section | text | distribution"
   )
 )
 
@@ -655,15 +674,15 @@ own <- bind_rows(
 flags <- distinct(own, block, rank) |>
   mutate(
     status = case_when(
-      block == "Erythroxylum iwahigense forma calcicola" ~ "key annotation",
-      rank == "forma" ~ "infraspecific annotation",
+      startsWith(block, "Erythroxylum cuneatum forma") ~
+        "infraspecific annotation",
       .default = "accepted"
     ),
     flag = case_when(
       block == "Erythroxylum iwahigense forma calcicola" ~ paste(
         "Described only in the key to Erythroxylum species (p. 169); the",
-        "species has no other text. Habit scored, the annotation kept",
-        "unmapped (question 1)."
+        "only text on the species: scored in full like a species described",
+        "only in a key (question 1)."
       ),
       rank == "forma" ~ paste(
         "Annotated only in the key to forms (p. 170); the full description is",
@@ -699,7 +718,10 @@ stopifnot(all(sections$block %in% flags$block))
 
 members <- own |>
   distinct(block, rank) |>
-  filter(rank %notin% c("family", "genus", "forma")) |>
+  filter(
+    rank %notin% c("family", "genus"),
+    flags$status[match(block, flags$block)] == "accepted"
+  ) |>
   mutate(
     genus = word(block, 1),
     group = NA_character_,
@@ -712,7 +734,7 @@ copied <- flora_copy_down(
     rank %in% c("family", "genus"),
     source_section == "Description"
   ),
-  filter(with_pages, rank %notin% c("family", "genus", "forma")),
+  filter(with_pages, block %in% members$block),
   members
 )
 message("Not copied down:")

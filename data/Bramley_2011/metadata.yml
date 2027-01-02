@@ -61,7 +61,9 @@ dataset:
     trait agrees (trait_scoring_method inferred_from_family or
     inferred_from_genus); numbers and statements naming a genus or species
     are not copied. The habit of taxa described only in a key and the
-    flowering and fruiting months are scored by hand (raw/manual_rows.csv).
+    flowering and fruiting months are scored by hand (raw/manual_rows.csv), and
+    so is what the key line that leads to a species described only in the key
+    adds to its description (source_section 'Key to ... species (lead)').
     Keys and figure captions are not otherwise trait evidence.
   original_file: |
     Lamiaceae.pdf (Bramley et al. 2011, Tree Flora of Sabah and Sarawak
@@ -85,17 +87,16 @@ dataset:
     none. The leaves of Teijsmanniodendron and Vitex are compound, some with
     a single leaflet, so their blade characters are of the leaflet
     (entity_measured leaflet). Source repairs are in raw/source_fixes.csv
-    (question 1). Of 5877 rows in raw/trait_data.csv, 3161 are mapped (2728
-    from the taxa's own text and the hand-scored rows; 433 copied from
-    family or genus) and 2716 are unmapped: 2336 description clauses, 31 key
-    annotations and 349 sentences of the later paragraphs. The most frequent
-    unmapped characters are the hairs and glands of the calyx and corolla,
-    the size and shape of the whole calyx in flower and in fruit, vein number
-    and relief, the shape of the corolla lobe tips, sapwood and inner bark
-    colour, and petiolules (summary in raw/unmapped_terms.csv). One value is
-    refused at the build: the shortest corolla tube of Teijsmanniodendron
-    bogoriense, 0.5 mm, is below the trait's lower limit of 1 mm. Type and
-    figure specimens are in raw/Bramley_2011_vouchers.csv.
+    (question 1). Of 5,934 rows in raw/trait_data.csv, 3,218 are mapped and
+    2,716 are unmapped (description clauses, key annotations and sentences of
+    the later paragraphs). The most frequent unmapped characters are the hairs
+    and glands of the calyx and corolla, the size and shape of the whole calyx
+    in flower and in fruit, vein number and relief, the shape of the corolla
+    lobe tips, sapwood and inner bark colour, and petiolules (summary in
+    raw/unmapped_terms.csv). One value is refused at the build: the shortest
+    corolla tube of Teijsmanniodendron bogoriense, 0.5 mm, is below the trait's
+    lower limit of 1 mm. Type and figure specimens are in
+    raw/Bramley_2011_vouchers.csv.
 identifiers: .na
 locations: .na
 contexts:

@@ -62,7 +62,8 @@ dataset:
     recorded as minimum and maximum, a single or "c." value as a mean and
     "to X" as a maximum; parenthetical extremes are on extreme_range rows.
     Keys were not used as trait evidence, except the descriptions of
-    Zanthoxylum scandens and Z. nitidum, printed only in the key to species,
+    Zanthoxylum scandens and Z. nitidum, printed only in the key to species
+    (with what the key line that leads to each of them adds, here unmapped),
     and the habit of genera annotated only in a key (raw/manual_rows.csv).
   original_file: |
     Rutaceae.pdf (Jones 1995, Tree Flora of Sabah and Sarawak vol. 1,
