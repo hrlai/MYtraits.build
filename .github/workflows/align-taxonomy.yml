@@ -7,9 +7,9 @@ name: Align taxonomy
 #   Builds the database. If any dataset has taxa with no family (names not
 #   aligned yet, for example because the PR skipped skill step 11.4), aligns
 #   those datasets only with .github/scripts/align_taxonomy.R and opens a PR
-#   from taxonomy/align. Exact matches are committed; fuzzy matches and
-#   unmatched names are listed in the PR body for a curator, or @claude, to
-#   review. Batching here keeps parallel family PRs from conflicting on
+#   from taxonomy/align. Exact matches are committed; doubtful ones, fuzzy
+#   matches and unmatched names are listed in the PR body for a curator, or
+#   @claude, to review. Batching here keeps parallel family PRs from conflicting on
 #   config/taxon_list.csv.
 # - full_rebuild: by hand only, when the reference changes: a new WCVP
 #   version (wcvp_version in R/build_taxonomic_reference.R and

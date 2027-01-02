@@ -376,7 +376,8 @@ rules by hand.
 `.github/agent-setup.sh` it runs, in order:
 
 1. the pre-commit hooks on the files the PR changes;
-2. the skill tests (`scripts/test-flora-*.R`);
+2. the skill tests (`scripts/test-flora-*.R`) and the taxonomy script test
+   (`.github/scripts/test-doubtful-names.R`);
 3. `.github/scripts/setup_pipeline.R`, failing if it changes a tracked file,
    and a render of the upstream trait report. The render must succeed on
    every PR; it must leave the report unchanged only when the PR touches

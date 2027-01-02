@@ -73,11 +73,13 @@ updates in `metadata.yml`.
 | `R/build_taxonomic_reference.R` | `build_mytraits_reference()` builds the reference; `load_mytraits_resources()` loads it for taxonAlign. |
 | `R/build_align_taxon_names.R` | `build_align_taxon_names()` writes a dataset's `taxonomic_updates`. |
 | `R/build_update_taxon_list.R` | `build_update_taxon_list()` writes `config/taxon_list.csv`. |
+| `R/list_doubtful_names.R` | `list_doubtful_names()` lists exact matches that may be wrong; holds the table of old families. |
 | `inst/taxonomy/taxonomic_reference.parquet` | The reference used for matching. |
 | `inst/notes/taxonomy/gbif_names/` | Names GBIF records in each country, as fetched by taxonAlign.dataprep. |
 | `config/taxon_list.csv` | One row per aligned name, with its accepted name and identifiers. |
 | `inst/notes/taxonomy/rebuild_taxon_list.R` | Runs the whole rebuild. |
 | `.github/scripts/align_taxonomy.R` | Aligns after merge, for `align-taxonomy.yml`. |
+| `.github/scripts/test-doubtful-names.R` | Checks `list_doubtful_names()` on a small reference; run by `check-pr.yml`. |
 
 ## Add a new dataset's names
 
@@ -122,9 +124,10 @@ not been aligned yet. `unaligned_datasets()` (in
   to `main` that changes `data/**`, and by hand. It aligns only the datasets
   with taxa that have no family (`.github/scripts/align_taxonomy.R`) and
   opens one PR from `taxonomy/align`. This batches parallel family PRs into
-  one `config/taxon_list.csv` change. The PR commits exact matches only. It
-  lists fuzzy matches (genus-changing ones apart), unmatched names and
-  species names matched only to genus or family in its body. Add the right
+  one `config/taxon_list.csv` change. The PR commits exact matches only. Its
+  body lists doubtful exact matches ("Doubtful matches"), fuzzy matches
+  (genus-changing ones apart), unmatched names and species names matched only
+  to genus or family. Add the right
   entries on its branch ("Review alignments"), rerun `build.R` and push.
   Names left unresolved are listed again in the job summary of later runs,
   which open no PR for them alone.
@@ -186,6 +189,36 @@ A name that can only be placed in a genus or family becomes
 `genus` or `family`. Rerunning `build_align_taxon_names()` keeps manual
 entries: it skips names already aligned to a reference name or given a
 `taxonomic_resolution`.
+
+### Doubtful matches
+
+Names are matched without their authors, so an exact match can still be to
+another plant. `align_taxonomy.R` lists such matches in both modes, under
+"Doubtful matches". It only lists them: it changes no match. Many are right.
+
+| `why` | What it means | Example |
+|---|---|---|
+| `illegitimate` | The match goes through an illegitimate, invalid or misapplied name. | *Connarus monocarpus* L. to *Santaloides minor*, through the later name of Wight & Arn. |
+| `several records` | Two authors gave the name to different plants, and the match is not an accepted name itself. | *Ilex macrophylla*: of Blume, now *I. latifolia*, or of Wallich, now *I. malayana* |
+| `genus` | The species moves to another genus, and no other species of its printed genus in the dataset does. | *Davallia hymenophylloides* to *Lindsaea pectinata* |
+| `family` | The accepted family is not the one the flora treats. One row per genus. | *Fagraea*, treated in Loganiaceae, to Gentianaceae |
+| `species elsewhere` | A genus goes to one genus and all its species in the dataset to others. | *Gomphia* to *Ouratea*, its species to *Campylospermum* |
+| `old family` | WCVP includes the family in another. | Aceraceae, in Sapindaceae |
+| `hybrid` | WCVP writes the name with "×". | *Hibiscus rosa-sinensis*, *Hibiscus* × *rosa-sinensis* in WCVP |
+
+To check a row, compare the author printed in the source with the authors in
+`details`. Fix a wrong match in the dataset's `metadata.yml`, as above, with a
+`taxonomic_resolution`. Never fix it in `config/taxon_list.csv`: a full
+rebuild overwrites that file. For `old family` and `hybrid`, `details` gives
+the name to use. For a genus, use the genus its species go to.
+
+`old_families`, in `R/list_doubtful_names.R`, holds the families of the two
+floras that WCVP lacks. Add a family there when one turns up under "Unmatched
+names". Check the table after a WCVP version change.
+
+Some cases are not listed. A dataset that names no family, such as a field
+study, gets no `family` rows. A wrong match that is the only species of its
+genus in the dataset, with one record in WCVP, looks like any other synonym.
 
 ## Rebuild everything
 
