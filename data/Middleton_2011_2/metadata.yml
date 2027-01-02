@@ -1133,6 +1133,9 @@ substitutions:
   - trait_name: fruit_colour
     find: 'whitish purple'
     replace: 'white purple'
+  - trait_name: fruit_constitution
+    find: 'pulpy'
+    replace: 'fleshy'
   - trait_name: fruit_dehiscence
     find: 'dehisc'
     replace: 'dehiscent'
@@ -1220,6 +1223,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'warty'
     replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ridges'
+    replace: 'ribbed'
   - trait_name: fruit_type
     find: 'berries'
     replace: 'berry'

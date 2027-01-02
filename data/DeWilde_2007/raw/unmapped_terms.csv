@@ -91,7 +91,6 @@ twigs,glands,4,Xanthophyllum,sometimes with nodal glands,222
 axes,texture,3,Xanthophyllum brevipes,axes hardly thicker than pedicels,242
 axillary buds,surface,3,Xanthophyllum bicolor,with corky thickenings at the base,238
 fruiting pedicels,indumentum,3,Xanthophyllum contractum,glabrous,246
-fruits,count,3,Xanthophyllum ramiflorum,Fruits 1--4 on the branches,276
 fruits,size,3,Xanthophyllum bicolor,2 mm stipitate,239
 immature fruit,colour,3,Xanthophyllum hildebrandii,black,258
 immature fruit,description,3,Xanthophyllum hildebrandii,ovoid,258
@@ -111,6 +110,7 @@ bud scales,size,2,Xanthophyllum korthalsianum,6--18 x 1.5--8 mm,260
 disc,description,2,Polygalaceae,disc present or absent,219
 fruiting pedicels,colour,2,Xanthophyllum brevipes,blackish,242
 fruiting pedicels,description,2,Xanthophyllum neglectum,fruiting pedicels slender,264
+fruits,count,2,Xanthophyllum ramiflorum,Fruits 1--4 on the branches,276
 hairs,indumentum,2,Xanthophyllum obscurum,the hairs often intertwined,266
 intercostal venation,size,2,Xanthophyllum nitidum,c. 0.5 mm diameter,265
 leaf apex,description,2,Xanthophyllum griffithii,sometimes cuspidate,254

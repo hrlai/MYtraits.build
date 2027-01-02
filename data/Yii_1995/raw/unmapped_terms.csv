@@ -5,7 +5,6 @@ cone scales,shape,6,Araucariaceae,cone-scales wedge-shaped,27
 inner bark,colour,6,Agathis,"inner bark granular, reddish brown",27
 inner bark,texture,6,Agathis,"inner bark granular, reddish brown",27
 juvenile leaves,shape,6,Agathis,juvenile leaves distinctly larger than the adult leaves and often have more acuminate apices,28
-juvenile leaves,size,6,Agathis,juvenile leaves distinctly larger than the adult leaves and often have more acuminate apices,28
 pollen cones,shape,6,Araucariaceae,"Male cones solitary, lateral or rarely terminal, cylindrical, consisting of numerous spirally arranged microsporophylls, each bearing a few to numerous microsporangia at the abaxial or lower side o...",27
 cone scales,size,5,Agathis borneensis,"seed-scales 30--40 x 25--28 mm, roughly triangular in shape with well rounded apical margin",29
 exudate,colour,5,Araucariaceae,"Exudate resinous, colourless or slightly whitish",27
@@ -21,6 +20,7 @@ buds,description,1,Agathis,"Terminal buds globular, usually covered with several
 buds,shape,1,Agathis,"Terminal buds globular, usually covered with several pairs of overlapping scales",27
 cone scales,arrangement,1,Araucariaceae,"Female cones solitary, terminal on robust shoots or pedunculate with bracts at the base, ovoid or round, consisting of an axis with numerous spirally arranged seed-scales (megasporophylls), each be...",27
 cones,arrangement,1,Araucariaceae,Male and female cones on separate branches,27
+juvenile leaves,size,1,Agathis,juvenile leaves distinctly larger than the adult leaves and often have more acuminate apices,28
 leaf,description,1,Agathis orbicula,"broadly rounded to slightly angled at the apex, tapering toward the base",32
 leaf,shape,1,Agathis lenticula,"when adult lenti-cular, 5--7 x 1.7--2.4 cm, leathery, glaucous on the undersurface, apex and base more or less acute",30
 leaf,texture,1,Araucariaceae,scale- or needle-like or broad leathery blades with many faint closed longitudinal veins,27

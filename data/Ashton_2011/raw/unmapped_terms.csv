@@ -46,7 +46,7 @@ stamens,colour,31,Baeckea frutescens,stamens pale yellow,94
 petiole,colour,30,Syzygium anthicum,drying brown,167
 bracts,persistence,29,Myrtaceae,bracts and bracteoles caducous,87
 seeds,description,29,Baeckea,more or less angular,94
-bark,description,26,Seorsus,becoming scaly,120
+bark,description,27,Seorsus,becoming scaly,120
 calyx lobes,count,26,Rhodamnia,calyx lobes 4--5,112
 petals,description,26,Myrtaceae,petals generally present,87
 leaf venation,venation,25,Myrtaceae,venation mostly pinnate,87
@@ -62,10 +62,10 @@ young fruit,description,16,Syzygium bakoense,Fruits (young) ellipsoid,173
 calyx lobes,persistence,15,Rhodamnia,usually persistent,112
 filaments,description,15,Myrtaceae,filaments slender or columnar,87
 inner bark,description,15,Tristaniopsis,inner bark thin,309
+leaf margin,description,15,Syzygium brachyrachis,margin not wavy,182
 seed embryo,description,15,Myrtaceae,embryo of monosporic Polygonum-type,88
 calyx,description,13,Leptospermum,calyx spreading apically at anthesis,102
 leaf intramarginal vein,count,13,Syzygium antisepticum,intramarginal veins 2,168
-leaf margin,description,13,Syzygium brachyrachis,margin not wavy,182
 stigma,description,13,Myrtaceae,stigma small,88
 twigs,indumentum,13,Decaspermum,hairy or sometimes glabrous,96
 habit,size,12,Syzygium creaghii,sometimes exceeding 60 cm diameter,197

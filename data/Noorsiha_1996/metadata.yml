@@ -782,4 +782,5 @@ questions:
     adult leaves. The sizes are scored as leaf_length_juvenile_leaves and
     leaf_width_juvenile_leaves, traits for plants whose juvenile and adult
     leaves differ. The trait definition includes the petiole; the source
-    gives the blade only. Agree?
+    gives the blade only. Agree? Answered (maintainer, 2027-01-01): yes, keep
+    them, with the note.

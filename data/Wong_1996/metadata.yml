@@ -928,6 +928,9 @@ substitutions:
   - trait_name: leaf_constitution
     find: 'subcoriaceous'
     replace: 'coriaceous'
+  - trait_name: leaf_constitution
+    find: 'stiff coriaceous'
+    replace: 'rigid coriaceous'
   - trait_name: leaf_margin_posture
     find: 'plane'
     replace: 'flat'

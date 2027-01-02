@@ -59,9 +59,9 @@ female_width <- "female flower | size | width"
 timber <- C(
   "The timber of Trema orientalis and T. tomentosa is soft and light, with density ranging from 415--465 kg/m3 air dry",
   v(
-    "wood_density",
+    "wood_density_air_dry",
     "415--465 kg/m3",
-    note = "Air dry; one range for both species; region not stated."
+    note = "One range for both species; region not stated."
   )
 )
 
@@ -2350,7 +2350,7 @@ own <- bind_rows(
   orientalis,
   tomentosa
 )
-own$population_region[own$trait %in% "wood_density"] <- NA
+own$population_region[own$trait %in% "wood_density_air_dry"] <- NA
 flags <- distinct(own, block, rank) |>
   mutate(status = "accepted", flag = NA_character_)
 

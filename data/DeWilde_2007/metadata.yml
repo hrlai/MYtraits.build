@@ -1027,6 +1027,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'tuberculate'
     replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ribs'
+    replace: 'ribbed'
   - trait_name: fruit_type
     find: 'berry-like capsule samara drupe'
     replace: 'berry capsule samara drupe'

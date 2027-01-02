@@ -1084,6 +1084,9 @@ substitutions:
   - trait_name: flower_shape
     find: 'tubular sub-urceolate'
     replace: 'tubulate urceolate'
+  - trait_name: flower_shape
+    find: 'narrowly_cylindric'
+    replace: 'tubulate'
   - trait_name: flower_structural_sex_type
     find: 'bisexual pistillate staminate'
     replace: 'bisexual unisexual'

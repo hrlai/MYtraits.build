@@ -1,20 +1,20 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Alectryon glaber,species,accepted,37,
 Allophylus cobbe,species,accepted,43,
-Arytera litoralis,species,accepted,54,
-Cubilia cubili,species,accepted,47,
+Arytera litoralis,species,accepted,53,
+Cubilia cubili,species,accepted,46,
 Dictyoneura acuminata,species,accepted,0,No species description: the single local infraspecific taxon carries the description.
 Dictyoneura acuminata subsp. acuminata,subspecies,accepted,56,
-Dimocarpus dentatus,species,accepted,38,
+Dimocarpus dentatus,species,accepted,37,
 Dimocarpus fumatus,species,accepted,0,No species description: the single local infraspecific taxon carries the description.
-Dimocarpus fumatus subsp. fumatus,subspecies,accepted,37,
-Dimocarpus longan,species,accepted,41,
+Dimocarpus fumatus subsp. fumatus,subspecies,accepted,36,
+Dimocarpus longan,species,accepted,40,
 Dimocarpus longan subsp. longan var. longan,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dimocarpus longan subsp. malesianus var. echinatus,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Dimocarpus longan subsp. malesianus var. malesianus,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Ganophyllum falcatum,species,accepted,42,
-Glenniea philippinensis,species,accepted,44,
-Glenniea thorelii,species,accepted,39,
+Glenniea philippinensis,species,accepted,43,
+Glenniea thorelii,species,accepted,38,
 Guioa bijuga,species,accepted,60,
 Guioa diplopetala,species,accepted,59,
 Guioa koelreuteria,species,accepted,62,
@@ -38,46 +38,46 @@ Lepisanthes rubiginosa,species,accepted,47,
 Lepisanthes senegalensis,species,accepted,43,
 Lepisanthes tetraphylla,species,accepted,40,
 Litchi chinensis,species,accepted,0,No species description: the single local infraspecific taxon carries the description.
-Litchi chinensis subsp. chinensis,subspecies,accepted,48,
+Litchi chinensis subsp. chinensis,subspecies,accepted,47,
 Mischocarpus pentapetalus,species,accepted,43,
 Mischocarpus sundaicus,species,accepted,39,
-Nephelium aculeatum,species,accepted,24,
-Nephelium compressum,species,accepted,38,
-Nephelium cuspidatum,species,accepted,41,
+Nephelium aculeatum,species,accepted,19,
+Nephelium compressum,species,accepted,37,
+Nephelium cuspidatum,species,accepted,40,
 Nephelium cuspidatum var. cuspidatum subvar. cuspidatum,subvariety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium cuspidatum var. eriopetalum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium cuspidatum var. multinerve,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium cuspidatum var. ophioides subvar. beccarianum,subvariety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium cuspidatum var. robustum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
-Nephelium daedaleum,species,accepted,31,
-Nephelium havilandii,species,accepted,33,
-Nephelium lappaceum,species,accepted,33,
+Nephelium daedaleum,species,accepted,30,
+Nephelium havilandii,species,accepted,32,
+Nephelium lappaceum,species,accepted,32,
 Nephelium lappaceum var. lappaceum,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium lappaceum var. pallens,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Nephelium lappaceum var. xanthioides,variety,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
-Nephelium macrophyllum,species,accepted,28,
-Nephelium maingayi,species,accepted,35,
-Nephelium meduseum,species,accepted,31,
-Nephelium melanomiscum,species,accepted,32,
-Nephelium papillatum,species,accepted,29,
-Nephelium ramboutan-ake,species,accepted,38,
-Nephelium reticulatum,species,accepted,33,
-Nephelium subfalcatum,species,accepted,34,
-Nephelium uncinatum,species,accepted,35,
+Nephelium macrophyllum,species,accepted,27,
+Nephelium maingayi,species,accepted,34,
+Nephelium meduseum,species,accepted,30,
+Nephelium melanomiscum,species,accepted,31,
+Nephelium papillatum,species,accepted,28,
+Nephelium ramboutan-ake,species,accepted,37,
+Nephelium reticulatum,species,accepted,32,
+Nephelium subfalcatum,species,accepted,33,
+Nephelium uncinatum,species,accepted,34,
 Paranephelium joannis,species,accepted,45,
 Paranephelium xestophyllum,species,accepted,48,
-Pometia pinnata,species,accepted,44,
-Pometia ridleyi,species,accepted,35,
-Rhysotoechia koordersii,species,accepted,44,
+Pometia pinnata,species,accepted,43,
+Pometia ridleyi,species,accepted,34,
+Rhysotoechia koordersii,species,accepted,43,
 Trigonachras acuta,species,accepted,48,
 Trigonachras sp. A,species,accepted,29,"Unnamed species, kept under its printed label."
 Trigonachras sp. B,species,accepted,25,"Unnamed species, kept under its printed label."
 Tristiropsis ferruginea,species,accepted,36,
-Xerospermum laevigatum,species,accepted,44,
+Xerospermum laevigatum,species,accepted,43,
 Xerospermum laevigatum subsp. acuminatum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
 Xerospermum laevigatum subsp. laevigatum,subspecies,accepted,0,"Described only inside a key under its species: not scored, text kept as unmapped rows (user, 2026-12-07)."
-Xerospermum noronhianum,species,accepted,44,
-Zollingeria borneensis,species,accepted,45,
+Xerospermum noronhianum,species,accepted,43,
+Zollingeria borneensis,species,accepted,44,
 Cardiospermum,genus,key annotation,2,"Climbing genus annotated only in the key to genera (p. 265); habit scored at genus rank, rest of the annotation unmapped."
 Cardiospermum halicacabum,species,key annotation,0,"Only local species of Cardiospermum, named in the genus annotation in the key; no habit stated for it, genus habit (two alternatives) not copied down."
 Dodonaea,genus,key annotation,0,Genus annotated only in the key to genera (p. 265); no habit at genus rank; annotation unmapped.

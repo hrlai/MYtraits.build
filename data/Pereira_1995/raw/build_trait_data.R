@@ -1184,11 +1184,10 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# The mature flowers of T. calciphila are not known, and the fruit of T. nitida
-# is 3-lobed and woody, against "globose" and "fleshy" in the genus.
+# The fruit of T. nitida is 3-lobed and woody, against "globose" and "fleshy" in
+# the genus.
 copied <- filter(
   copied,
-  !(block == "Turpinia calciphila" & str_starts(trait, "flower_")),
   !(block == "Turpinia nitida" &
     trait %in% c("fruit_shape", "fruit_fleshiness"))
 )

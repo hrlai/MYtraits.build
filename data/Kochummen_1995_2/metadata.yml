@@ -1197,6 +1197,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'pustulate'
     replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ridges'
+    replace: 'ribbed'
 taxonomic_updates:
   - find: Lophopetalum subovatum
     replace: Lophopetalum subobovatum

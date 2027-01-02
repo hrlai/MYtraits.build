@@ -513,7 +513,7 @@ alba <- taxon(
   C(
     "petals 6--7, linear, inconspicous and almost resemble the filaments, white, pink at base",
     petal_shape("linear"),
-    k("flower_colour"),
+    k("flower_colour", "white", "white_cream"),
     "petals | description"
   ),
   filaments("filaments white"),

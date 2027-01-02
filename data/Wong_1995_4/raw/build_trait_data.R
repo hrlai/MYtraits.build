@@ -205,10 +205,9 @@ scaevola <- taxon(
     "calyx-tube fused to the ovary",
     "calyx | fusion | tube fused to the ovary"
   ),
-  # Split before "to form", which the copy-down reads as an alternative (#378).
-  C("corolla members all fused", petal_fusion("fused", "connate")),
   C(
-    "to form a broad lip-like structure in the open flower",
+    "corolla members all fused to form a broad lip-like structure in the open flower",
+    petal_fusion("fused", "connate"),
     "corolla | shape | one lip"
   ),
   C(
@@ -701,12 +700,8 @@ copied <- flora_copy_down(
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
 # The five species are shrubs or small trees: only other species of the genus
-# climb. "Ovary inferior or semi-inferior" is an alternative split over two
-# pages, so neither state is copied.
-copied <- filter(
-  copied,
-  trait %notin% c("plant_climbing_mechanism", "flower_ovary_position")
-)
+# climb.
+copied <- filter(copied, trait %notin% "plant_climbing_mechanism")
 
 out <- bind_rows(own, sections, copied) |>
   transmute(

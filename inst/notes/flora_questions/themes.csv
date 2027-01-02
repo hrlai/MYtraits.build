@@ -112,3 +112,4 @@ dried_fruit_size,taxonomist,"Some fleshy fruits are measured only on dried speci
 life_span_terms,taxonomist,"A flora calls a plant a 'short-lived herb'. Does it live for one year (annual), two years (biennial) or a few years (a short-lived perennial)?"
 native_status,taxonomist,"Which of these species are native to Peninsular Malaysia, and which are introduced? The flora gives no status or is unsure."
 regional_record,taxonomist,"These species are treated in full, but the flora says that they are not yet collected in the region or only grown there. Have they since been found wild in Peninsular Malaysia, and do the descriptions fit the plants there?"
+jointed_flower_stalk,taxonomist,"When a flower stalk has a joint and the flora measures the parts below and above it apart, is the flower stalk (pedicel) both parts together, or only the part above the joint?"

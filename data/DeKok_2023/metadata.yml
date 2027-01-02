@@ -563,6 +563,12 @@ substitutions:
   - trait_name: bark_texture
     find: smooth fissured
     replace: smooth furrowed
+  - trait_name: bark_texture
+    find: 'rugose'
+    replace: 'rough'
+  - trait_name: bark_texture
+    find: 'smooth rugose fissured'
+    replace: 'smooth rough furrowed'
   - trait_name: flower_anther_dehiscence
     find: longitudinal slits
     replace: longitudinal_slit

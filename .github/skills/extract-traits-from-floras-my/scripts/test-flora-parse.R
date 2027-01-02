@@ -180,6 +180,25 @@ stopifnot(
     neg
   ))
 )
+# "X or not" varies too; "hardly X" denies X alone (#378)
+orn <- flora_cat_rows("stem_base_form", "bole buttressed or not", neg)
+stopifnot(
+  orn$trait_value_clean == "buttressed",
+  str_detect(orn$notes, "'or not'"),
+  is.null(flora_cat_rows("leaf_base_shape", "base hardly cuneate", neg)),
+  flora_cat_rows(
+    "leaf_base_shape",
+    "base rounded to barely auriculate",
+    neg
+  )$trait_value_clean ==
+    "rounded",
+  flora_cat_rows(
+    "stem_hairs",
+    "hardly ridged hairy twigs",
+    neg
+  )$trait_value_clean ==
+    "hairy"
+)
 # flora_grab() and flora_grab_dims() take a dataset's own value regex (#244)
 up_to <- str_replace(.flora_dim_part, "to\\\\s", "(?:up )?to\\\\s")
 stopifnot(
@@ -584,6 +603,10 @@ stopifnot(
   lev("flower_anther_dehiscence", "by lengthwise slits") == "longitudinal_slit",
   lev("leaf_lobation", "unlobed or lobed") == "unlobed lobed",
   # fern terms of wave 6 round 2 (#348)
+  lev("leaf_phenology", "semi-evergreen") == "semi_deciduous",
+  lev("sex_type", "gynodioecious") == "gynodioecious",
+  lev("seed_shape", "long-ovoid") == "ovoid_elongated",
+  lev("plant_physical_defence_structures", "not spiny") == "absent",
   lev("leaf_shape", "narrowly lanceolate") == "narrowly_lanceolate",
   lev("leaf_shape", "linear-oblanceolate") == "narrowly_oblanceolate",
   lev("leaf_shape", "linear-lanceolate") == "linear lanceolate",

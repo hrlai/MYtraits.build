@@ -1691,6 +1691,12 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'tuberculate'
     replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'ridges smooth'
+    replace: 'ribbed smooth'
+  - trait_name: fruit_surface_texture
+    find: 'smooth longitudinal_ridges'
+    replace: 'smooth ribbed'
   - trait_name: fruit_type
     find: 'drupaceous'
     replace: 'drupe'
@@ -1961,6 +1967,9 @@ substitutions:
   - trait_name: leaf_constitution
     find: 'submembranous'
     replace: 'membranous'
+  - trait_name: leaf_constitution
+    find: 'stiff leathery coriaceous'
+    replace: 'rigid coriaceous'
   - trait_name: leaf_hairs_adult_leaves
     find: 'glabrous hairs'
     replace: 'glabrous hairy'

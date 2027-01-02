@@ -418,11 +418,16 @@ score_chunk <- function(cl) {
             lx,
             paste0(
               hair_re,
-              "|\\bat (the )?(base|apex)\\b|tinge|stripe|spot|blotch|veins?|outside|inside|exposed|margin"
+              "|\\bat (the )?(base|apex)\\b|tinge|stripe|spot|blotch|veins?|outside|inside|exposed|margin|towards (the )?base"
             )
           )
       ) {
-        add(cat_rows("flower_colour", lx))
+        # main colour only: "cream with a pink base" (Shorea foxworthyi
+        # p. 261), "cream suffused with pink" (S. pilosa p. 313)
+        add(cat_rows(
+          "flower_colour",
+          str_remove(lx, " (with (a )?[a-z]+ base|suffused with [a-z]+)\\b")
+        ))
       }
       if (!is.null(grab_dims(x))) {
         add(dim_rows(c("flower_petal_length", NA), x))
@@ -645,8 +650,17 @@ parse_description <- function(p) {
     ungroup() |>
     select(-sentence, -piece)
   # "10–18 × 3–7 cm, or narrowly oblong, 12–17 × 2–4.5 cm" (two forms, Shorea
-  # ovalis p. 302): only the first size of a trait in a piece is scored; the
-  # chunks of later sizes stay unmapped
+  # ovalis p. 302): both sizes, each labelled with its form (maintainer,
+  # 2027-01-01). In any other piece only the first size of a trait is scored;
+  # the chunks of later sizes stay unmapped
+  forms <- c(
+    "10\u201318 \u00d7 3\u20137 cm" = "narrowly oblong-ovate leaves",
+    "12\u201317 \u00d7 2\u20134.5 cm" = "narrowly oblong leaves"
+  )
+  two_forms <- cl$id[str_detect(cl$piece_text, "or narrowly oblong, 12")]
+  form <- forms[cl$text[match(mapped$id, cl$id)]]
+  is_form <- mapped$id %in% two_forms & !is.na(form)
+  mapped$entity_measured[is_form] <- form[is_form]
   dup_size <- mapped |>
     filter(unit %in% c("mm", "cm", "m")) |>
     left_join(cl |> select(id, sentence, piece), by = "id") |>

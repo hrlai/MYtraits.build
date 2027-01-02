@@ -1203,10 +1203,10 @@ questions:
     Applied in the wave 7 follow-up (#262). Species clauses naming a
     subspecies ("10--15 x 6--10 cm (subsp. agamii) or narrowly ovate,
     4.5--10 x 2.5--4 cm (subsp. diminuta)", Shorea agamii p. 220) are left
-    unmapped rather than assigned to the subspecies, and where one piece
-    gives two sizes for two forms (Shorea ovalis leaf blade, p. 302) only
-    the first is scored. Confirm, or ask for subspecies values to be scored
-    from these clauses.
+    unmapped rather than assigned to the subspecies. Confirm, or ask for
+    subspecies values to be scored from these clauses. Two sizes for two leaf
+    forms (Shorea ovalis, p. 302) are both scored, each labelled with its
+    form in entity_measured (maintainer, 2027-01-01).
   question12: |
     Canopy position. Nearly every habit names a canopy position
     ("emergent", "main canopy", "subcanopy", "understorey"; 247 taxa),
