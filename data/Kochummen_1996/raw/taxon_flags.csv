@@ -8,8 +8,8 @@ Buchanania splendens,species,accepted,29,
 Campnosperma auriculatum,species,accepted,31,
 Campnosperma coriaceum,species,accepted,34,
 Campnosperma squamatum,species,accepted,27,
-Dracontomelon costatum,species,accepted,29,
-Dracontomelon dao,species,accepted,32,
+Dracontomelon costatum,species,accepted,30,
+Dracontomelon dao,species,accepted,33,
 Drimycarpus luridus,species,accepted,31,
 Drimycarpus maximus,species,accepted,21,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
 Gluta aptera,species,accepted,39,
@@ -38,7 +38,7 @@ Mangifera parvifolia,species,accepted,30,
 Mangifera pentandra,species,cultivated,27,"Introduced, known only in cultivation; described inside the key to Mangifera species (pp. 34--35); scored like a native species with a blank population_region (Kochummen_1996 question 1)."
 Mangifera quadrifida,species,accepted,30,
 Mangifera rufocostata,species,accepted,32,
-Mangifera subsessilifolia,species,accepted,18,
+Mangifera subsessilifolia,species,accepted,15,
 Mangifera swintonioides,species,accepted,29,
 Mangifera torquenda,species,accepted,26,
 Melanochyla angustifolia,species,accepted,36,
@@ -53,7 +53,7 @@ Melanochyla condensata,species,accepted,36,Flowers or fruits unknown (or female 
 Melanochyla elmeri,species,accepted,34,
 Melanochyla fulvinervis,species,accepted,34,
 Melanochyla minutiflora,species,accepted,30,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
-Melanochyla montana,species,accepted,23,
+Melanochyla montana,species,accepted,20,
 Melanochyla scalarinervis,species,accepted,27,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
 Melanochyla semecarpoides,species,accepted,30,
 Melanochyla tomentosa,species,accepted,31,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
@@ -87,14 +87,14 @@ Semecarpus minutipetalus,species,accepted,22,Flowers or fruits unknown (or femal
 Semecarpus paucinervius,species,accepted,26,
 Semecarpus pulvinatus,species,accepted,34,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
 Semecarpus rufovelutinus,species,accepted,29,
-Semecarpus sandakanus,species,accepted,25,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
+Semecarpus sandakanus,species,accepted,24,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
 Semecarpus trengganuensis,species,accepted,20,
 Solenocarpus philippinensis,species,accepted,36,Only species of its genus in Sabah and Sarawak; heading unnumbered.
 Swintonia acuta,species,accepted,34,
 Swintonia foxworthyi,species,accepted,31,
 Swintonia glauca,species,accepted,30,
 Swintonia minutalata,species,accepted,28,
-Swintonia sarawakana,species,accepted,29,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
+Swintonia sarawakana,species,accepted,28,Flowers or fruits unknown (or female flowers not seen): no values for those organs copied down.
 Swintonia schwenkii,species,accepted,31,
 Pegia,genus,key annotation,1,"Woody-climber genus described only as an annotation in the key to genera (p. 4); habit scored by hand at genus rank (raw/manual_rows.csv), the annotation unmapped."
 Pegia sarmentosa,species,key annotation,0,"Named in the Pegia key annotation (p. 4) as the one Bornean species, recorded from Sabah; no description; the genus habit is not copied to it (standing rule)."

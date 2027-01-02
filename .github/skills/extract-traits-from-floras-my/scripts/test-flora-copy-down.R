@@ -722,3 +722,139 @@ stopifnot(
     c("Trunk diameter; no height of measurement stated.", NA)
   )
 )
+# pattern and crowding of the leaves are two characters: the genus "spiral" goes
+# to a species "crowded" at the twig ends (Nyssa javanica, Yii_1995_2 p. 255;
+# user, 2027-01-01), a genus "crowded" not to a species "spiral"
+row <- function(trait, value, raw, ...) {
+  tibble(
+    block = "G",
+    rank = "genus",
+    value_type = "mode",
+    cq = NA_character_,
+    trait = trait,
+    trait_value = value,
+    trait_value_clean = value,
+    trait_value_raw = raw,
+    entity_measured = NA_character_,
+    pdf_page = 1,
+    printed_page = 1,
+    ...
+  )
+}
+said <- function(block, trait, value, raw, entity = NA_character_) {
+  tibble(
+    block = block,
+    trait = trait,
+    trait_value = value,
+    trait_value_clean = value,
+    trait_value_raw = raw,
+    entity_measured = entity,
+    notes = NA_character_
+  )
+}
+mem <- tibble(block = c("s1", "s2"), genus = "G", group = NA)
+leaf <- "leaf_arrangement"
+cr <- said("s1", leaf, "crowded", "crowded toward the end of the twigs")
+o <- flora_copy_down(row(leaf, "spiral", "spirally arranged"), cr, mem)
+stopifnot(nrow(o) == 2, all(o$trait == leaf), all(o$trait_value == "spiral"))
+sp <- said("s1", leaf, "spiral", "spirally arranged")
+o <- flora_copy_down(row(leaf, "crowded", "crowded at the tips"), sp, mem)
+stopifnot(nrow(o) == 0)
+o <- flora_copy_down(row(leaf, "crowded", "crowded at the tips"), cr, mem)
+stopifnot(o$block == "s2", o$trait_value_clean == "crowded")
+o <- flora_copy_down(
+  row(leaf, "spiral crowded", "spirally arranged or crowded"),
+  cr,
+  mem
+)
+stopifnot(nrow(o) == 0)
+# a clause that starts with "or" is an alternative to the clause before it
+# (Scaevola, Wong_1995_4 pp. 213-214); two clauses without "or" are not
+two <- row(
+  "flower_ovary_position",
+  c("inferior", "half_inferior"),
+  c("Ovary inferior", "or semi-inferior")
+)
+none <- said("s1", "leaf_shape", "ovate", "ovate")
+stopifnot(
+  nrow(flora_copy_down(two, none, mem)) == 0,
+  nrow(flora_copy_down(
+    mutate(two, trait_value_raw = c("Ovary inferior", "semi-inferior")),
+    none,
+    mem
+  )) ==
+    4
+)
+# nothing is copied for an organ that the species text calls unknown
+# (Pittosporum linearifolium, Sugau_1995 p. 300)
+ovary <- two[1, ]
+na <- NA_character_
+unk <- \(raw) flora_copy_down(ovary, said("s1", na, na, raw), mem)$block
+stopifnot(
+  identical(unk("Flowers unknown"), "s2"),
+  identical(unk("Inflorescences axillary, flowers not known"), "s2"),
+  identical(unk("Inflorescences and flowers unknown"), "s2"),
+  # the other organ, the other sex, or only a part unknown: still copied
+  length(unk("Fruits unknown")) == 2,
+  length(unk("Female flowers not seen")) == 2,
+  length(unk("Mature flowers unknown")) == 2,
+  length(unk("flowers not seen in entirety")) == 2
+)
+male <- mutate(ovary, entity_measured = "male flower")
+stopifnot(
+  flora_copy_down(
+    male,
+    said("s1", na, na, "Male flowers unknown"),
+    mem
+  )$block ==
+    "s2",
+  nrow(flora_copy_down(
+    male,
+    said("s1", na, na, "Female flowers unknown"),
+    mem
+  )) ==
+    2
+)
+# flowering months are no flower trait
+stopifnot(
+  nrow(flora_copy_down(
+    row("flowering_cues", "rainfall", "after rain"),
+    said("s1", na, na, "Flowers unknown"),
+    mem
+  )) ==
+    2
+)
+# young bark of the species stops the genus bark, and the other way round
+# (Acer laurinum, Noorsiha_1995 p. 3; Agathis, Yii_1995 pp. 27, 29)
+bark <- row("bark_texture", "smooth", "Smooth bark")
+own <- said("s1", "bark_texture", "smooth", "initially smooth", "young bark")
+stopifnot(
+  flora_copy_down(bark, own, mem)$block == "s2",
+  flora_copy_down(
+    mutate(bark, entity_measured = "mature bark"),
+    mutate(own, entity_measured = NA_character_),
+    mem
+  )$block ==
+    "s2",
+  nrow(flora_copy_down(
+    bark,
+    mutate(own, entity_measured = "inner bark"),
+    mem
+  )) ==
+    2
+)
+# a shape or a place is no choice (Octomeles, CampbellGasis_1995 p. 210;
+# Clethra, Berhaman_1995_3 p. 181), "free or adnate to" is
+stopifnot(
+  !.flora_names_alt("female: sepals joined to form a tube", "joined"),
+  !.flora_names_alt("filaments adnate to the corolla at base", "adnate"),
+  .flora_names_alt("filaments free or adnate to the corolla", "adnate"),
+  .flora_names_alt("glabrous to hairy", "hairy")
+)
+# "spirally" is the term itself, not an adverb to skip (Rutaceae, Jones_1995
+# p. 351)
+stopifnot(
+  .flora_names_alt("alternate or spirally arranged", "spiral"),
+  .flora_names_alt("distichous or spirally arranged", "spiral"),
+  !.flora_names_alt("Leaves spirally arranged", "spiral")
+)

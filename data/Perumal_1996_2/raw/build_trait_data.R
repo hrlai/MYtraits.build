@@ -66,6 +66,8 @@ carpels <- function(x, q = NULL) {
 }
 veined <- function(x) n("leaf_primary_vein_count", x, note = main_veins)
 colours <- function(term, clean) k("flower_colour", term, clean)
+# only the main colour is scored (maintainer, 2027-01-01)
+centre <- "corolla | colour | centre or base"
 prickles <- function(em) {
   k("plant_physical_defence_structures", "prickles", "prickle", em = em)
 }
@@ -317,10 +319,11 @@ hibiscus <- taxon(
     "corolla mostly large and showy, of various colours, often yellow with a dark purple centre",
     k(
       "flower_colour",
-      "yellow dark_purple",
-      "yellow_orange blue_purple",
+      "yellow",
+      "yellow_orange",
       q = "often"
     ),
+    centre,
     "corolla | size"
   ),
   C(
@@ -419,7 +422,8 @@ surattensis <- taxon(
   C("calyx bell-shaped, accrescent", calyx_shape, "calyx | persistence"),
   C(
     "corolla yellow and mostly with a dark purple centre",
-    colours("yellow dark_purple", "yellow_orange blue_purple")
+    colours("yellow", "yellow_orange"),
+    centre
   ),
   C(
     "staminal column much shorter than the petals, bearing anthers throughout",
@@ -493,7 +497,8 @@ radiatus <- taxon(
   C("calyx bell-shaped, accrescent", calyx_shape, "calyx | persistence"),
   C(
     "corolla yellow with a dark purple centre",
-    colours("yellow dark_purple", "yellow_orange blue_purple")
+    colours("yellow", "yellow_orange"),
+    centre
   ),
   C(
     "staminal column much shorter than petals, bearing anthers throughout",
@@ -628,7 +633,8 @@ borneensis <- taxon(
   ),
   C(
     "corolla white or pinkish, base pale yellow, shiny",
-    colours("white pinkish yellow", "white_cream pink yellow_orange"),
+    colours("white pinkish", "white_cream pink"),
+    centre,
     "corolla | surface | shiny"
   ),
   C(
@@ -770,7 +776,8 @@ macrophyllus <- taxon(
   ),
   C(
     "corolla large and showy, yellow with maroon eye, often turning red before falling",
-    colours("yellow maroon", "yellow_orange red_brown"),
+    colours("yellow", "yellow_orange"),
+    centre,
     "corolla | colour | change with age"
   ),
   C(
@@ -935,7 +942,8 @@ tiliaceus <- taxon(
   ),
   C(
     "corolla large and showy, bright yellow with maroon eye, fading dull pink after falling",
-    colours("yellow maroon", "yellow_orange red_brown"),
+    colours("yellow", "yellow_orange"),
+    centre,
     "corolla | colour | change with age"
   ),
   C(
@@ -1039,10 +1047,11 @@ thespesia <- taxon(
     "corolla large and showy, mostly yellow with a dark purple centre",
     k(
       "flower_colour",
-      "yellow dark_purple",
-      "yellow_orange blue_purple",
+      "yellow",
+      "yellow_orange",
       q = "mostly"
     ),
+    centre,
     "corolla | size"
   ),
   C(
@@ -1153,7 +1162,8 @@ populnea <- taxon(
   C(
     "corolla bell-shaped, pale yellow with a maroon eye, fading pink on the tree and lasting several days",
     k("flower_shape", "bell-shaped", "campanulate"),
-    colours("yellow maroon", "yellow_orange red_brown"),
+    colours("yellow", "yellow_orange"),
+    centre,
     "corolla | colour | change with age",
     "corolla | phenology | lifespan"
   ),

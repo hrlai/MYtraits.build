@@ -915,13 +915,6 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# Flowers of two species are unknown (pp. 300, 303): nothing is copied to them.
-copied <- filter(
-  copied,
-  !(block %in%
-    c("Pittosporum linearifolium", "Pittosporum silamense") &
-    str_starts(trait, "flower_"))
-)
 
 out <- bind_rows(own, sections, copied) |>
   transmute(

@@ -135,8 +135,10 @@ and silently returns about 190 of the 684 traits.
   scored, up to a "but" ("not cuneate but rounded" scores rounded). Levels
   matching `flora_absence_level_re` (`absent`, `glabrous`) stay scorable.
   "With or without X" (`flora_varies_re`) is not a negation: X is scored and
-  the row noted, since the phrase says X varies (user, 2026-12-05; #243). Do
-  not write a local guard for this; pass `negation_re = NULL` only where the
+  the row noted, since the phrase says X varies (user, 2026-12-05; #243). "X
+  or not" is read the same way. "Hardly", "scarcely" and "barely" deny only
+  the next word: "hardly buttressed tree" is a tree (#378). Do not write a
+  local guard for this; pass `negation_re = NULL` only where the
   dictionary scores the negation itself. Watch negation and contrast in any
   clause ("not", "never",
   "rather than", "unlike"): "insect-pollinated rather than self-pollinating"
@@ -799,12 +801,17 @@ skill").
   and statements naming an alternative (`"alternative"`); inspect it and
   preserve other ineligible clauses separately in the bespoke parser.
 - Do not copy a value for an organ to a species whose description says the
-  organ is unknown or not seen in the region ("Male inflorescence unknown"):
-  filter the copied rows by `entity_measured` (Beentje_2023 question 12).
-  "Flowers unknown" (Kiew_2002 p. 137), "Fruits and Seeds unknown" and fruits
-  or seeds "not seen" (*Aganosma wallichii*, Middleton_2011 p. 115) block
-  the copy-down for those organs the same way (Kiew_2010:
-  family "1-seeded achenes" kept at family rank only).
+  organ is unknown or not seen in the region (Beentje_2023 question 12).
+  `flora_copy_down()` does this for inflorescences, flowers, fruits and seeds,
+  also for one sex ("Male inflorescence unknown"), when the clause is in
+  `own_rows`, mapped or not ("Flowers unknown", Kiew_2002 p. 137). "Mature
+  fruits unknown" stops nothing, because younger ones were seen.
+- **Crowded or clustered leaves keep the arrangement of their genus** (user,
+  2027-01-01). Both can be true: *Nyssa javanica* is "crowded toward the end of
+  the twigs" in a genus with leaves "spirally arranged" (Yii_1995_2 p. 255).
+  `flora_copy_down()` adds `spiral` (or `distichous`, ...) as a row of its own
+  marked with its rank. AusTraits also lets the two stand together
+  (*Terminalia*, `crowded spiral`).
 - An exception that names a species stops the copy to that species: "axillary
   cymes, rarely flowers in fascicles (E. javanicus)" (Euonymus,
   Kochummen_1995_2 p. 114) copies nothing on the inflorescence to E. javanicus.
@@ -1298,9 +1305,6 @@ are tracked by that marker
   Ashton_2004). Now unmapped. Options: route each value to the named
   subspecies as its own rows (blocking inheritance of that trait), or keep
   unmapped (#171).
-- **One piece giving two sizes for two forms** (Shorea ovalis p. 302,
-  Ashton_2004). Now the first size is scored. Options: first size, both
-  as separate observations with a `form` context, or unmapped (#171).
 - **Indumentum sentences listing several organs** ("Twig, inflorescence, petiole
   and leaf bud persistently pubescent", about 700 Ashton_2004 rows, question 10;
   "Twigs, buds and stipules with dense rusty stellate hairs", Pterospermum p.

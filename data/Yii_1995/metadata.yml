@@ -69,8 +69,8 @@ dataset:
     Sarawak; family, genus and copied values have none. The plants are conifers:
     the seed (female) cone is scored in the fruit traits with entity_measured
     'seed cone' and fruit type strobilus, as in Lim_2010. Pollen (male) cones,
-    microsporophylls, cone scales, seed wings (size) and juvenile leaves have no
-    trait and stay unmapped. A species with its own bark texture does not take
+    microsporophylls, cone scales, seed wings (size) and the shape of juvenile
+    leaves have no trait and stay unmapped. A species with its own bark texture does not take
     the 'mature bark' texture of the genus. The seeds of A. orbicula, 'similar
     to that of A. lenticula', are not scored. The microsporophylls of A.
     endertii ('c. 25 x 20 mm', p. 29) are wider than its male cone (7--10 mm),
@@ -256,7 +256,16 @@ traits:
     replicates: .na
     methods: |
       Length of the adult leaves; first dimension of 'L x W' read as length.
-      Juvenile leaves are not scored.
+  - var_in: leaf_length_juvenile_leaves
+    unit_in: unit
+    trait_name: leaf_length_juvenile_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Largest length of the juvenile leaves of Agathis ('up to 14 x 4 cm', p.
+      29); whether the petiole is included is not stated.
   - var_in: leaf_margin
     unit_in: .na
     trait_name: leaf_margin
@@ -303,6 +312,15 @@ traits:
     replicates: .na
     methods: |
       Width of the adult leaves.
+  - var_in: leaf_width_juvenile_leaves
+    unit_in: unit
+    trait_name: leaf_width_juvenile_leaves
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Largest width of the juvenile leaves of Agathis.
   - var_in: plant_growth_form
     unit_in: .na
     trait_name: plant_growth_form

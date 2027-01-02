@@ -375,9 +375,6 @@ copied <- flora_copy_down(
 )
 message("Not copied down:")
 print(attr(copied, "rejected"), n = 50)
-# The species has its own young and mature bark ("initially smooth", p. 3), so
-# the genus "smooth bark" is not copied.
-copied <- filter(copied, trait != "bark_texture")
 
 out <- bind_rows(own, sections, copied) |>
   transmute(

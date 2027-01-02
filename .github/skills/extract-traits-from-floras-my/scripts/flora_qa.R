@@ -125,6 +125,29 @@ flora_qa <- function(
       .groups = "drop"
     ) |>
     filter(str_detect(units, "/"))
+  # lost range dashes, to check in the PDF: a size more than ten times the
+  # largest of the other species of its genus ("2039 cm" for 20--39 cm,
+  # Turpinia grandis, Pereira_1995 p. 459), and a range with equal ends
+  size <- num |>
+    filter(unit %in% c("mm", "cm", "m"), is.na(rank_scored_from)) |>
+    mutate(
+      mm = v * c(mm = 1, cm = 10, m = 1000)[unit],
+      genus = word(taxon_name)
+    )
+  out$sizes_far_above_genus <- size |>
+    group_by(genus, trait, entity_measured) |>
+    filter(map2_lgl(mm, taxon_name, \(x, t) {
+      others <- mm[taxon_name != t]
+      length(others) > 0 && x > 10 * max(others)
+    })) |>
+    ungroup() |>
+    select(taxon_name, trait, trait_value_raw, v, unit, printed_page)
+  out$equal_range_ends <- size |>
+    filter(str_detect(
+      trait_value_raw,
+      "(?<![\\d.])(\\d+(\\.\\d+)?)--\\1(?![\\d.])"
+    )) |>
+    distinct(taxon_name, trait, trait_value_raw, printed_page)
   # allowed range in traits.yml (these rows are excluded at build). The range
   # is in the trait's unit, so convert each value first, as the build does
   # (`unit_in: unit`); a unit with no conversion is listed with a blank value.

@@ -1714,7 +1714,7 @@ Fagraea tuyukii,species,species,genus,,,,,fruit_type,x,"Fruit a berry, apex with
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,Leaf apex obtuse-rounded,obtuse rounded,obtuse rounded,mode,,"Key to Fagraea species (lead), p.196",14,196,,
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,,,Leaves drying black or dark brown,,,mode,,"Key to Fagraea species (lead), p.196",14,196,UNMAPPED: leaf | colour | when dry,
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,fruit_shape,x,"Fruit ellipsoid, mucronate apically, 2.5--3 cm long, 2.5--2.7 cm wide",ellipsoid,ellipsoid,mode,,"Description in key, p.197",15,197,,
-Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,"Leaves elliptic to obovate, 4--8 x 4--7 cm, stiff-coriaceous",coriaceous,coriaceous,mode,,"Description in key, p.197",15,197,,
+Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,"Leaves elliptic to obovate, 4--8 x 4--7 cm, stiff-coriaceous",stiff coriaceous,rigid coriaceous,mode,,"Description in key, p.197",15,197,,
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,leaf_shape,x,"Leaves elliptic to obovate, 4--8 x 4--7 cm, stiff-coriaceous",elliptic obovate,elliptical obovate,mode,,"Description in key, p.197",15,197,,
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,,,Probably epiphytic shrub to small tree,,,mode,,"Description in key, p.197",15,197,UNMAPPED: habit | description,
 Fagraea tuyukii,species,species,,,Sabah and Sarawak,,,leaf_length,x,"Leaves elliptic to obovate, 4--8 x 4--7 cm, stiff-coriaceous",4,4,minimum,cm,"Description in key, p.197",15,197,Dimension 1 of '4--8 × 4--7 cm' interpreted as length.,

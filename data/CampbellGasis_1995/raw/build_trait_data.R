@@ -153,10 +153,10 @@ octomeles <- taxon(
     "anthers | shape"
   ),
   C(
-    "female: sepals joined",
-    k("flower_sepal_fusion", "joined", "connate", em = female)
+    "female: sepals joined to form a tube",
+    k("flower_sepal_fusion", "joined", "connate", em = female),
+    "calyx | description"
   ),
-  C("to form a tube", "calyx | description"),
   C(
     "ovary apex cup-shaped by the thick calyx-tube",
     "ovary | shape"

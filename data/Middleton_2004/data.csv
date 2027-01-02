@@ -5,7 +5,7 @@ Apocynaceae,family,species,,,,,,flower_anther_dehiscence,x,dehiscing by longitud
 Apocynaceae,family,species,,,,,,flower_ovary_position,x,ovary superior or rarely semi-inferior,superior,superior,mode,,"Description, p.1",7,1,,Middleton_2004,superior,inferred_from_family
 Apocynaceae,family,species,,usually,,,,flower_perianth_symmetry,x,radially symmetrical or very rarely slightly bilaterally symmetrical,radially_symmetrical,actinomorphic_general,mode,,"Description, p.1",7,1,,Middleton_2004,radially_symmetrical,inferred_from_family
 Apocynaceae,family,species,,very rarely,,,,flower_perianth_symmetry,x,radially symmetrical or very rarely slightly bilaterally symmetrical,bilaterally_symmetrical,zygomorphic,mode,,"Description, p.1",7,1,,Middleton_2004,bilaterally_symmetrical,inferred_from_family
-Apocynaceae,family,species,,,,,,flower_shape,x,funnel-shaped | salver-shaped | urn-shaped or rotate,funnel-shaped salver-shaped urn-shaped rotate,funnelform salverform urceolate rotate,mode,,"Description, p.1",7,1,,Middleton_2004,funnel-shaped salver-shaped urn-shaped rotate,inferred_from_family
+Apocynaceae,family,species,,,,,,flower_shape,x,funnel-shaped | salver-shaped | trumpet-shaped | urn-shaped or rotate,funnel-shaped salver-shaped trumpet-shaped urn-shaped rotate,funnelform salverform urceolate rotate,mode,,"Description, p.1",7,1,,Middleton_2004,funnel-shaped salver-shaped trumpet-shaped urn-shaped rotate,inferred_from_family
 Apocynaceae,family,species,,,,,,flower_structural_sex_type,x,bisexual,bisexual,bisexual,mode,,"Description, p.1",7,1,,Middleton_2004,bisexual,inferred_from_family
 Apocynaceae,family,species,,,,,,fruit_type,x,fruit a drupe | berry | capsule or follicle,drupe berry capsule follicle,drupe berry capsule follicle,mode,,"Description, p.1",7,1,,Middleton_2004,drupe berry capsule follicle,inferred_from_family
 Apocynaceae,family,species,,rarely,,,,inflorescence_type,x,rarely fasciculate or paniculate,paniculate,panicle,mode,,"Description, p.1",7,1,,Middleton_2004,paniculate,inferred_from_family
@@ -78,7 +78,7 @@ Kibatalia,genus,species,,,,,,flower_sepal_fusion,x,sepals free except at the ver
 Kibatalia,genus,species,,,,,,flower_shape,x,salver-shaped,salver-shaped,salverform,mode,,"Description, p.31",37,31,,Middleton_2004,salver-shaped,inferred_from_genus
 Kibatalia,genus,species,,,,,,flower_style_shape,x,style filiform,filiform,filiform,mode,,"Description, p.31",37,31,,Middleton_2004,filiform,inferred_from_genus
 Kibatalia,genus,species,,,,,follicle,fruit_shape,x,narrowly ellipsoid or cylindrical,ellipsoid cylindrical,ellipsoid cylindrical,mode,,"Description, p.31",37,31,,Middleton_2004,ellipsoid cylindrical,inferred_from_genus
-Kibatalia,genus,species,,,,,follicle,fruit_surface_texture,x,lenticellate or not,lenticellate,lenticellate,mode,,"Description, p.31",37,31,,Middleton_2004,lenticellate,inferred_from_genus
+Kibatalia,genus,species,,,,,follicle,fruit_surface_texture,x,lenticellate or not,lenticellate,lenticellate,mode,,"Description, p.31",37,31,Source says 'or not': present in some plants only.,Middleton_2004,lenticellate,inferred_from_genus
 Kibatalia,genus,species,,,,,,fruit_type,x,fruits of paired follicles,follicles,follicle,mode,,"Description, p.31",37,31,,Middleton_2004,follicles,inferred_from_genus
 Kibatalia,genus,species,,,,,,leaf_constitution,x,coriaceous,coriaceous,coriaceous,mode,,"Description, p.31",37,31,,Middleton_2004,coriaceous,inferred_from_genus
 Kibatalia,genus,species,,,,,,leaf_phyllotaxis,x,leaves opposite,opposite,opposite,mode,,"Description, p.31",37,31,,Middleton_2004,opposite,inferred_from_genus
@@ -108,6 +108,7 @@ Ochrosia,genus,species,,,,,,flower_sepal_fusion,x,sepals connate only at base,co
 Ochrosia,genus,species,,,,,,flower_shape,x,salver-shaped,salver-shaped,salverform,mode,,"Description, p.42",48,42,,Middleton_2004,salver-shaped,inferred_from_genus
 Ochrosia,genus,species,,,,,,flower_style_shape,x,style filiform,filiform,filiform,mode,,"Description, p.42",48,42,,Middleton_2004,filiform,inferred_from_genus
 Ochrosia,genus,species,,,,,mericarp,fruit_shape,x,ellipsoid | obovoid | ovoid | or subglobose,ellipsoid obovoid ovoid subglobose,ellipsoid obovoid ovoid globoid,mode,,"Description, p.42",48,42,,Middleton_2004,ellipsoid obovoid ovoid subglobose,inferred_from_genus
+Ochrosia,genus,species,,sometimes,,,mericarp,fruit_surface_texture,x,sometimes with lateral and or apical ridges,ridges,ribbed,mode,,"Description, p.42",48,42,,Middleton_2004,ridges,inferred_from_genus
 Ochrosia,genus,species,,,,,,fruit_type,x,fruits drupes,drupe,drupe,mode,,"Description, p.42",48,42,,Middleton_2004,drupe,inferred_from_genus
 Ochrosia,genus,species,,,,,,inflorescence_type,x,inflorescences terminal and axillary cymes,terminal axillary cyme,terminal axillary cyme,mode,,"Description, p.42",48,42,,Middleton_2004,terminal axillary cyme,inferred_from_genus
 Ochrosia,genus,species,,,,,,leaf_constitution,x,coriaceous to papery,coriaceous papery,coriaceous chartaceous,mode,,"Description, p.42",48,42,,Middleton_2004,coriaceous papery,inferred_from_genus
@@ -163,6 +164,7 @@ Thevetia,genus,species,,,,,,plant_growth_form,x,Small trees or shrubs,tree shrub
 Urceola,genus,species,,,,,,plant_growth_form,x,Climbers,climber,climber,mode,,"Key to genera (annotation), p.9",15,9,"Genus described only in the key to genera; habit scored at genus rank, not copied down (standing rule, user 2026--11--04).",Middleton_2004,climber,inferred_from_genus
 Voacanga,genus,species,,,,,,dispersal_appendage,x,seeds covered in a fleshy aril,aril,aril,mode,,"Description, p.59",65,59,,Middleton_2004,aril,inferred_from_genus
 Voacanga,genus,species,,usually,,,,flower_scent_production,x,usually fragrant,fragrant,scent_produced,mode,,"Description, p.59",65,59,,Middleton_2004,fragrant,inferred_from_genus
+Voacanga,genus,species,,,,,,flower_shape,x,with narrow or trumpet-shaped tube and spreading lobes,trumpet-shaped,funnelform,mode,,"Description, p.59",65,59,,Middleton_2004,trumpet-shaped,inferred_from_genus
 Voacanga,genus,species,,,,,,flower_style_shape,x,style filiform,filiform,filiform,mode,,"Description, p.59",65,59,,Middleton_2004,filiform,inferred_from_genus
 Voacanga,genus,species,,,,,,fruit_type,x,fruits of paired follicles,follicles,follicle,mode,,"Description, p.59",65,59,,Middleton_2004,follicles,inferred_from_genus
 Voacanga,genus,species,,,,,,inflorescence_type,x,inflorescences cymose or flowers solitary,cymose solitary,cyme solitary,mode,,"Description, p.59",65,59,,Middleton_2004,cymose solitary,inferred_from_genus
@@ -1834,6 +1836,7 @@ Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,,flower_colour,
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,pale yellow to white,yellow white,yellow white,mode,,"Description, p.53",59,53,,Middleton_2004,yellow white,inferred_from_species
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,follicle,fruit_colour,x,orange,orange,orange,mode,,"Description, p.53",59,53,Ripeness not stated (Kochummen_1995_2 question 3).,Middleton_2004,orange,inferred_from_species
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,follicle,fruit_shape,x,obliquely obovoid,obovoid,obovoid,mode,,"Description, p.53",59,53,,Middleton_2004,obovoid,inferred_from_species
+Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,follicle,fruit_surface_texture,x,with or without ridges,ridges,ribbed,mode,,"Description, p.53",59,53,Source says 'with or without': present in some plants only.,Middleton_2004,ridges,inferred_from_species
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.53",59,53,,Middleton_2004,acuminate,inferred_from_species
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.53",59,53,,Middleton_2004,cuneate,inferred_from_species
 Tabernaemontana antheonycta,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,subcoriaceous,subcoriaceous,coriaceous,mode,,"Description, p.53",59,53,,Middleton_2004,subcoriaceous,inferred_from_species
@@ -1890,6 +1893,7 @@ Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,dispersal_append
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,flower_colour,x,white,white,white_cream,mode,,"Description, p.54",60,54,,Middleton_2004,white,inferred_from_species
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,white,white,white,mode,,"Description, p.54",60,54,,Middleton_2004,white,inferred_from_species
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,follicle,fruit_colour,x,red or yellow,red yellow,red yellow,mode,,"Description, p.54",60,54,Ripeness not stated (Kochummen_1995_2 question 3).,Middleton_2004,red yellow,inferred_from_species
+Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,follicle,fruit_surface_texture,x,with or without ridges,ridges,ribbed,mode,,"Description, p.54",60,54,Source says 'with or without': present in some plants only.,Middleton_2004,ridges,inferred_from_species
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate to caudate,acuminate,acuminate,mode,,"Description, p.54",60,54,,Middleton_2004,acuminate,inferred_from_species
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base cuneate,cuneate,cuneate,mode,,"Description, p.54",60,54,,Middleton_2004,cuneate,inferred_from_species
 Tabernaemontana corymbosa,species,species,,,Sabah and Sarawak,,,leaf_constitution,x,subcoriaceous to papery,subcoriaceous papery,coriaceous chartaceous,mode,,"Description, p.54",60,54,,Middleton_2004,subcoriaceous papery,inferred_from_species
@@ -1978,6 +1982,7 @@ Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,,flower_sepal_wi
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,,flower_sepal_width,x,3--5 mm,5,5,maximum,mm,"Description, p.54",60,54,Dimension 2 of '3--6 × 3--5 mm' interpreted as width.,Middleton_2004,5,inferred_from_species
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,,dispersal_appendage,x,seeds with a red aril,aril,aril,mode,,"Description, p.57",63,57,,Middleton_2004,aril,inferred_from_species
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,follicle,fruit_colour,x,orange,orange,orange,mode,,"Description, p.57",63,57,Ripeness not stated (Kochummen_1995_2 question 3).,Middleton_2004,orange,inferred_from_species
+Tabernaemontana macrocarpa,species,species,,sometimes,Sabah and Sarawak,,follicle,fruit_surface_texture,x,sometimes with faint ridges,ridges,ribbed,mode,,"Description, p.57",63,57,,Middleton_2004,ridges,inferred_from_species
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,corolla tube,flower_tube_length,x,10--21 mm,10,10,minimum,mm,"Description, p.57",63,57,,Middleton_2004,10,inferred_from_species
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,corolla tube,flower_tube_length,x,10--21 mm,21,21,maximum,mm,"Description, p.57",63,57,,Middleton_2004,21,inferred_from_species
 Tabernaemontana macrocarpa,species,species,,,Sabah and Sarawak,,corolla lobe,flower_corolla_lobe_length,x,14--31 mm,14,14,minimum,mm,"Description, p.57",63,57,Dimension 1 of '14--31 × 7--15 mm' interpreted as length.,Middleton_2004,14,inferred_from_species

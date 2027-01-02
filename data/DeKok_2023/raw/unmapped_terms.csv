@@ -98,7 +98,6 @@ fruit stalk,description,5,Diospyros conformis,swollen,43
 male flower calyx,size,5,Diospyros adenophora,0.5--0.7 mm long,22
 male inflorescences,count,5,Diospyros adenophora,Male inflorescences clustered several (2--5) together on short shoots on older (leafless) parts of twig,22
 twigs,description,5,Diospyros argentea,Twigs slender,28
-bark,description,4,Diospyros foxworthyi,Bark dark,51
 female flower corolla lobes,arrangement,4,Diospyros cauliflora,overlapping,39
 female inflorescences,colour,4,Diospyros conformis,reddish,43
 fruit calyx,persistence,4,Diospyros bibracteata,persistent,31
@@ -112,6 +111,7 @@ resting bud,arrangement,4,Diospyros johorensis,imbricate,60
 twigs,armature,4,Ebenaceae,Twigs rarely with spines,7
 twigs,colour,4,Diospyros bejaudii,Twigs white,29
 bark,colour,3,Diospyros maingayi,Bark brown to (grey) black,70
+bark,description,3,Diospyros foxworthyi,Bark dark,51
 bole,description,3,Diospyros adenophora,in swampy forest occasionally with stilt roots,22
 female flower calyx,count,3,Diospyros diepenhorstii,calyx 5--7-merous,47
 female flower calyx,size,3,Diospyros borneensis,10 x 10 mm,35

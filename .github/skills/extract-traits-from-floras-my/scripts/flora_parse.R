@@ -245,6 +245,12 @@ flora_negation_re <- "\\b(without|not|no|non|never|lacking|neither|nor)\\b"
 # and flora_cat_rows() notes the phrase (#243: Toona ciliata buttresses,
 # Mabberley_2007 p. 200).
 flora_varies_re <- "\\b(with or without|without or with)\\b"
+# "X or not" says the same (#378: fruits "faintly ridged or not", Symplocos
+# anomala, Pearce_2004 p. 399).
+flora_or_not_re <- "^[a-z-]* or not\\b"
+# "hardly X" denies only the word after it: "hardly buttressed tree" is a tree
+# (#378: margin "hardly revolute", Dipterocarpus pachyphyllus, Ashton_2004).
+flora_hardly_re <- "\\b(hardly|scarcely|barely)\\s+$"
 # Levels that mean absence stay scorable after a negation word.
 flora_absence_level_re <- "absent|glabrous"
 # A "sub" prefix meaning "nearly" (#270, sister rule, user 2026-12-08): a term
@@ -561,7 +567,12 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
               before,
               regex(flora_varies_re, ignore_case = TRUE)
             )
-            if (str_detect(before, regex(negation_re, ignore_case = TRUE))) {
+            varies <- varies ||
+              str_detect(str_sub(ch, loc[1, 2] + 1), flora_or_not_re)
+            if (
+              str_detect(before, regex(negation_re, ignore_case = TRUE)) ||
+                str_detect(before, regex(flora_hardly_re, ignore_case = TRUE))
+            ) {
               level <- ""
               varies <- FALSE
             }
@@ -630,7 +641,8 @@ flora_score_cat <- function(txt, trait, dict, negation_re = NULL) {
   # terms a blank row claimed in context ("greenish" in "greenish white"), for
   # flora_cat_rows(), which looks terms up again one by one
   attr(res, "blank_terms") <- unique(out$term[out$level == ""])
-  # terms after "with or without", for the note in flora_cat_rows()
+  # terms after "with or without" or before "or not", for the note in
+  # flora_cat_rows()
   attr(res, "varies_terms") <- unique(out$term[out$varies])
   res
 }
@@ -1004,7 +1016,15 @@ flora_cat_rows <- function(
         cq = cq,
         em = em,
         notes = if (any(terms[keep] %in% attr(s, "varies_terms"))) {
-          "Source says 'with or without': present in some plants only."
+          paste0(
+            "Source says '",
+            if (str_detect(x, regex(flora_varies_re, ignore_case = TRUE))) {
+              "with or without"
+            } else {
+              "or not"
+            },
+            "': present in some plants only."
+          )
         } else {
           NA_character_
         },

@@ -45,7 +45,7 @@ connective,description,74,Dipterocarpaceae,variously short or long,63
 sapwood,colour,68,Anisoptera,Sapwood pale yellowish white,71
 petiole,indumentum,67,Anisoptera costata,greyish brown short-hairy,73
 nuts,size,66,Cotylelobium melanoxylon,c. 0.6 cm across,83
-bark,description,63,Cotylelobium,hoop-marked,79
+bark,description,64,Cotylelobium,hoop-marked,79
 leaf apex,description,57,Shorea,rarely caudate,191
 pedicels,description,56,Parashorea,pedicels short,185
 leaf blade,venation,55,Anisoptera,main lateral veins distinctly raised below,71
@@ -67,17 +67,17 @@ fruit calyx,fusion,37,Anisoptera,with a subglobose base enclosing and adnate to 
 leaf blade,description,37,Dipterocarpaceae,blade simple,63
 leaf lateral veins,venation,36,Dipterocarpaceae,"lateral veins very slender (densely parallel in Cotylelobium, Dryobalanops and some Hopea)",63
 style,count,36,Dryobalanops,to 3x the length of ovary,127
+leaf margin,description,35,Dipterocarpus,margin usually sinuate towards apex,85
 connective,indumentum,34,Hopea,glabrous or minutely tuberculate,139
-leaf margin,description,34,Dipterocarpus,margin usually sinuate towards apex,85
 resin,colour,32,Anisoptera,yellow or white,71
 inner bark,texture,30,Anisoptera,inner bark prominently tangentially laminated,71
 filaments,description,29,Dipterocarpaceae,filaments generally compressed at base,63
 midrib,description,29,Dipterocarpus confertus,midrib above,98
 indumentum,venation,26,Dipterocarpus borneensis,leaf venation below and petiole,94
 leaf midrib,venation,26,Hopea montana,slender but raised below as also the veins,166
+petals,colour,26,Dipterocarpus,cream generally with a pink median stripe,85
 twigs,colour,25,Hopea,brown,139
 sepals,description,24,Dryobalanops,sepals equal or subequal,127
-petals,colour,23,Dipterocarpus,cream generally with a pink median stripe,85
 lamina,indumentum,22,Dipterocarpus sarawakensis,blade margin setose,121
 lamina,description,20,Dipterocarpus lamellatus,leaf blade and fruit calyx sparsely so,113
 resin,description,20,Dipterocarpaceae,resinous trees,63
@@ -114,7 +114,6 @@ petals,fusion,8,Dipterocarpaceae,weakly connate at base or free,63
 connective,count,7,Hopea pterygota,3--4x the length of anther,174
 fruit calyx,persistence,7,Dipterocarpaceae,calyx persistent,63
 inflorescences,persistence,7,Hopea montana,with small deltoid subpersistent bracts,167
-leaf blade,size,7,Cotylelobium melanoxylon,at c. 2 mm from margin,83
 nuts,persistence,7,Anisoptera,with broad discoid (in A. laevis) or cylindrical stylopodium and persistent columnar (in A. laevis) or short style,72
 rachis,texture,7,Shorea dispar,rachis rigid,249
 twigs,indumentum,7,Hopea latifolia,glabrescent,162
@@ -124,6 +123,7 @@ fruits,indumentum,6,Hopea,usually glabrous,139
 lateral veins,venation,6,Dipterocarpus hasseltii,veins below sparsely so,109
 leaf acumen,description,6,Dipterocarpus cuspidatus,slender,102
 leaf blade,indumentum,6,Anisoptera,peltate-lepidote below,71
+leaf blade,size,6,Cotylelobium melanoxylon,at c. 2 mm from margin,83
 ovary,persistence,6,Dipterocarpus lowii,and inflorescence persistently so,114
 sepals,arrangement,6,Anisoptera,sepals imbricate to valvate (in A. laevis),72
 branchlets,size,5,Hopea dryobalanoides,branchlets to 5 cm long,157

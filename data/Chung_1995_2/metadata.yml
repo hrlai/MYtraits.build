@@ -929,7 +929,7 @@ taxonomic_updates: .na
 exclude_observations: .na
 questions:
   question1: |
-    The flower stalk of Sarcotheca is jointed, and the lengths of the part
+    For botanists: the flower stalk of Sarcotheca is jointed, and the lengths of the part
     below the joint ("proximal part") and above it ("distal part") are given
     apart (S. diversifolia: 2.5--5 mm and 1--3 mm, p. 291). Neither is scored
     as pedicel_length. Should the two parts be recorded as pedicel_length with

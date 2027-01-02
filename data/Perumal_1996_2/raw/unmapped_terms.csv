@@ -2,6 +2,7 @@ organ,character,n_taxa,example_taxon,example_text,printed_page
 section,text,14,Malvaceae,"About 116 genera and 1550 species, distributed throughout the world, but mainly found in the tropics and subtropics. In Sabah and Sarawak, represented by 7 genera comprising 13 species and a hybrid...",233
 epicalyx,description,9,Malvaceae,"epicalyx usually present, usually persistent, with 3 to many free or connate leafy segments",233
 calyx,shape,8,Hibiscus,"calyx bell-shaped, distinctly 5-lobed, rarely splitting on one side, mostly with distinct venation, sometimes with nectaries, persistent",236
+corolla,colour,8,Hibiscus,"corolla mostly large and showy, of various colours, often yellow with a dark purple centre",236
 seed,count,8,Hibiscus,"Seeds 3 to many per locule, globose or reniform",236
 staminal tube,description,8,Hibiscus,"that adnates to the base of corolla, mostly as long as or shorter than the petals, rarely longer",236
 stigma,shape,8,Hibiscus,"style 1, distally 5-branched, stigma discoid, capitate or obscure",236
@@ -15,7 +16,6 @@ stipule,indumentum,4,Hibiscus borneensis,"Stipules large, 8--10 x 10 mm, orbicul
 bark,texture,3,Malvaceae,"Bark usually very fibrous, with slime canals",233
 calyx,glands,3,Hibiscus,"calyx bell-shaped, distinctly 5-lobed, rarely splitting on one side, mostly with distinct venation, sometimes with nectaries, persistent",236
 calyx,indumentum,3,Hibiscus borneensis,"stellate-tomentose outside, at base with a ring of fairly stiff stellate hairs inside",237
-corolla,colour,3,Hibiscus macrophyllus,"corolla large and showy, yellow with maroon eye, often turning red before falling",238
 leaf apex,shape,3,Hibiscus macrophyllus,apex cuspidate,238
 ovary,description,3,Hibiscus,"ovary mostly 5-locular, rarely 10-locular as a result of 5 false dissepiments",236
 pedicel,indumentum,3,Hibiscus macrophyllus,"pedicels stout, 1--2 cm long, stellate-hairy",238

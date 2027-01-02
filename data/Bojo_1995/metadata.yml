@@ -688,6 +688,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow cream'
     replace: 'yellow_orange white_cream'
+  - trait_name: flower_colour
+    find: 'white'
+    replace: 'white_cream'
   - trait_name: flower_opening_time
     find: 'sunset'
     replace: 'evening'

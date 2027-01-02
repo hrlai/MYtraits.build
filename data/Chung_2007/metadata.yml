@@ -843,6 +843,7 @@ questions:
     The leaflet size is given for the largest lateral leaflets and apart
     from it for the terminal leaflet. Both are scored, with entity_measured
     telling them apart. Should only one of them stand for the species?
+    Answered (maintainer, 2027-01-01): no, keep both sizes, each labelled.
   question3: |
     "Beetles and flies were observed visiting flowers of W. fraxinea" (p.
     1) is scored as flower_visitor, not as pollination_vector_known. Agree?

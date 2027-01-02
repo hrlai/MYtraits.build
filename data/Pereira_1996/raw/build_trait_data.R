@@ -1358,9 +1358,9 @@ stenostachys <- taxon(
   C(
     "The timber is moderately hard and moderately heavy, with density ranging from 495 to 610 kg/m3 air dry",
     v(
-      "wood_density",
+      "wood_density_air_dry",
       "495--610 kg/m3",
-      note = "Air dry; the paragraph cites Burgess (1966) and Wong (1982); region not stated."
+      note = "The paragraph cites Burgess (1966) and Wong (1982); region not stated."
     )
   )
 )
@@ -1381,7 +1381,7 @@ own <- bind_rows(
   dactylocladus,
   stenostachys
 )
-density <- own$trait %in% "wood_density"
+density <- own$trait %in% "wood_density_air_dry"
 own$population_region[density] <- NA
 flags <- distinct(own, block, rank) |>
   mutate(

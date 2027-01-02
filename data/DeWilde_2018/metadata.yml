@@ -733,6 +733,12 @@ substitutions:
   - trait_name: bark_texture
     find: 'smooth rough flakes'
     replace: 'smooth rough flaky'
+  - trait_name: bark_texture
+    find: 'smooth fissured flaky rugose'
+    replace: 'smooth furrowed flaky rough'
+  - trait_name: bark_texture
+    find: 'smooth fissured rugose'
+    replace: 'smooth furrowed rough'
   - trait_name: dispersal_syndrome
     find: 'dispersal by water'
     replace: 'hydrochory'

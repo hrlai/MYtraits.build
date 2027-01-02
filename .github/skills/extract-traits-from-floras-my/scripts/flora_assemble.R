@@ -82,7 +82,8 @@ flora_trait_data_cols <- c(
 # is not itself scored ("symmetric or slightly oblique", "introrse or
 # latero-introrse"). A word counts as scored when it starts with a scored term
 # ("corymbose" for "corymb"), and a hyphen prefix counts when a scored word
-# starts with it ("pari-" for "paripinnate"). An adverb between is skipped,
+# starts with it ("pari-" for "paripinnate"). An adverb between is skipped
+# (not "spirally": "alternate or spirally arranged", Rutaceae, Jones_1995),
 # and an adverb range ("slightly to strongly asymmetric") is one term. Words joined only to each
 # other ("imparipinnate or paripinnate", both scored) are not alternatives.
 # Comma lists ("spirally arranged, distichous (...) or crowded") are caught
@@ -102,13 +103,17 @@ flora_trait_data_cols <- c(
         "\\b(without|lacking|neither|no) [[:alnum:]-]+ n?or (?!with)[[:alnum:]-]+|",
         # an extent, not a choice: "winged to base" (Parris_2010 p. 188);
         # "adnate to and merged with" (Aristolochia, Yao_2015 p. 7)
-        "\\bto ((the )?(base|apex|wing)|and)\\b"
+        "\\bto ((the )?(base|apex|wing)|and)\\b|",
+        # a shape or a place, not a choice: "sepals joined to form a tube"
+        # (Octomeles, CampbellGasis_1995 p. 210), "filaments adnate to the
+        # corolla" (Clethra, Berhaman_1995_3 p. 181)
+        "\\bto form\\b|(?<=\\b(adnate|joined|fused|united) )to(?= (the|an?)\\b)"
       )
     ),
     # not a number: "a nut, to 5 per flower" (Eurycoma, Kulip_1995 p. 431)
-    "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?!\\d+ )(?:[a-z]+ly\\s+)?([[:alnum:]-]+)"
+    "([[:alnum:]-]+),?\\s+(?:or|to)\\s+(?!\\d+ )(?:(?!spirally)[a-z]+ly\\s+)?([[:alnum:]-]+)"
   )[[1]]
-  pairs <- pairs[!str_detect(pairs[, 2], "ly$"), , drop = FALSE]
+  pairs <- pairs[!str_detect(pairs[, 2], "(?<!spiral)ly$"), , drop = FALSE]
   if (!nrow(pairs)) {
     return(FALSE)
   }
@@ -160,6 +165,72 @@ flora_trait_data_cols <- c(
   "old(er)? (branch|twig|wood|stem))|\\b(below|behind) the leaves\\b"
 )
 
+# `leaf_arrangement` holds two characters too: the pattern (spiral, distichous,
+# ...) and the crowding (crowded, clustered). A species "crowded toward the end
+# of the twigs" still has the "spirally arranged" leaves of its genus (Nyssa
+# javanica, Yii_1995_2 p. 255; user, 2027-01-01), so flora_copy_down() tests
+# and copies the pattern apart. Crowding stays under the plain name, where any
+# arrangement of the species' own stops it; flora_copy_down() drops the plain
+# twin of a pattern row.
+.flora_leaf_split <- function(d) {
+  crowding <- "\\S*(crowded|clustered)\\S*"
+  pattern <- d |>
+    filter(trait %in% "leaf_arrangement") |>
+    mutate(
+      trait = "leaf_arrangement@pattern",
+      .blank = trait_value_clean %in% c("", NA),
+      across(
+        any_of(c("trait_value", "trait_value_clean")),
+        \(x) str_squish(str_remove_all(x, crowding))
+      )
+    ) |>
+    filter(.blank | trait_value_clean != "") |>
+    select(-.blank)
+  bind_rows(pattern, d)
+}
+
+# Organs that the species text calls unknown: "Inflorescences and flowers
+# unknown" (Ashton_2004), "Female flowers not seen". Not "mature fruits
+# unknown" or "fruits not seen in entirety", where a part was seen.
+# One row per block, organ and sex (NA when the text names none).
+.flora_unknown_organs <- function(own_rows) {
+  organ <- "(?:inflorescences?|flowers?|infructescences?|fruits?|seeds?)"
+  sex <- "(?:(?:male|female|pistillate|staminate) )"
+  own_rows |>
+    distinct(block, trait_value_raw) |>
+    mutate(
+      said = str_extract(
+        str_to_lower(trait_value_raw),
+        paste0(
+          "(?:^|(?<=[.,;] ))(?:",
+          sex,
+          "?(?:and ",
+          sex,
+          ")?",
+          organ,
+          "(?: and | & |, )?)+ ",
+          "(?:are )?(?:unknown|not (?:yet )?(?:known|seen))\\b(?! in entirety)"
+        )
+      )
+    ) |>
+    filter(!is.na(said)) |>
+    transmute(
+      block,
+      organ = str_extract_all(
+        said,
+        "inflorescence|flower|infructescence|fruit|seed"
+      ),
+      sex = case_when(
+        str_detect(said, "\\b(male|staminate)\\b") &
+          str_detect(said, "female|pistillate") ~ NA,
+        str_detect(said, "female|pistillate") ~ "female",
+        str_detect(said, "\\b(male|staminate)\\b") ~ "male"
+      )
+    ) |>
+    unnest(organ) |>
+    distinct()
+}
+
 # Copy an unqualified categorical value from a family / genus / group
 # description to member taxa that are silent on the trait. Rules (user rules,
 # written down in the notes and used by Coode_2018, Lim_2010 and Yao_2010):
@@ -180,7 +251,14 @@ flora_trait_data_cols <- c(
 #     and copy each entity separately, so male and female values never mix;
 #   - when several ranks state the trait, only the most specific rank
 #     (group > genus > family) is copied, even when its row failed a rule
-#     above; then nothing is copied (Castanopsis, Soepadmo_2000).
+#     above; then nothing is copied (Castanopsis, Soepadmo_2000);
+#   - two values are alternatives when the clause of one starts with "or"
+#     ("Ovary inferior | or semi-inferior", Scaevola, Wong_1995_4 p. 213;
+#     "Germination epigeal | or hypogeal", Vatica, Ashton_2004);
+#   - nothing on an organ goes to a species whose text calls it unknown
+#     (.flora_unknown_organs());
+#   - the bark of a species' own, young or mature, stops the genus bark of
+#     any age (Acer laurinum, Noorsiha_1995 p. 3; Agathis, Yii_1995 p. 27).
 # Optional columns of higher_rows, filled by the parser:
 #   source_id        the work a statement is cited from (Holttum 1968 for
 #                    Lecanopteris, Hovenkamp_2013); copied with the value;
@@ -220,6 +298,13 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       )
     own_rows <- bind_rows(.flora_infl_split(own_rows), elsewhere)
   }
+  unknown <- if ("trait_value_raw" %in% names(own_rows)) {
+    .flora_unknown_organs(own_rows)
+  }
+  if ("leaf_arrangement" %in% higher_rows$trait) {
+    higher_rows <- .flora_leaf_split(higher_rows)
+    own_rows <- .flora_leaf_split(own_rows)
+  }
   if ("single_term" %notin% names(higher_rows)) {
     higher_rows$single_term <- FALSE
   }
@@ -246,10 +331,11 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     summarise(
       .one_level = n_distinct(coalesce(trait_value_clean, "")) == 1 &
         n_distinct(coalesce(cq, "")) > 1,
-      # Two positions or two kinds of inflorescence are alternatives, with or
-      # without "or" ("paniculate, racemose, or spike-like", Cynometra,
-      # Hou_2000)
-      .two_infl = str_detect(first(trait), "@") &
+      # Values of two clauses are alternatives when one clause starts with
+      # "or". Two positions or two kinds of inflorescence always are ("paniculate,
+      # racemose, or spike-like", Cynometra, Hou_2000)
+      .two_infl = (str_detect(first(trait), "^inflorescence_type@") |
+        any(str_detect(trait_value_raw, "(?i)^or\\b"))) &
         n_distinct(setdiff(trait_value_clean, c("", NA))) > 1,
       .by = c(block, trait, entity_measured)
     )
@@ -277,6 +363,8 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
         select(block, trait, entity_measured, piece_text, trait_value_raw)
     }
   ) |>
+    # pattern and crowding of the leaves count together
+    mutate(trait = str_remove(trait, "@pattern$")) |>
     filter(
       !is.na(trait),
       !is.na(piece_text),
@@ -287,6 +375,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     filter(n_rows > 1)
   higher_rows$.one_level <- NULL
   in_list <- higher_rows |>
+    mutate(trait = str_remove(trait, "@pattern$")) |>
     left_join(
       list_rows,
       by = c("block", "trait", "entity_measured", "piece_text")
@@ -345,9 +434,20 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
     ) |>
     filter(n > 1)
   alt <- alt |
-    (higher$trait == "leaf_arrangement" &
+    (str_detect(higher$trait, "^leaf_arrangement") &
       higher$block %in% two_phyllotaxes$block &
       str_detect(higher$trait_value_raw, "\\bor\\b"))
+  # "spirally arranged or crowded" offers a choice, "spiral, crowded" does not
+  alt <- alt |
+    (higher$trait == "leaf_arrangement@pattern" &
+      str_detect(
+        higher$trait_value_raw,
+        paste0(
+          "(?i)(arranged|spiral\\w*|distichous|decussate),? or (\\w+ )?",
+          "(crowded|clustered)|(crowded|clustered)[^,;]* or ",
+          "(spiral|distichous|decussate)"
+        )
+      ))
   higher$.in_list <- NULL
   alt_rejected <- higher[alt, ] |>
     transmute(
@@ -374,6 +474,18 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       split(scored$trait_value_clean, scored$block),
       \(v) all(map_lgl(lv, \(l) any(str_detect(v, paste0("\\b", l, "\\b")))))
     ))
+    silent <- setdiff(mem, unique(scored$block))
+    if (str_starts(h$trait, "bark_")) {
+      aged <- own_rows |>
+        filter(
+          trait == h$trait,
+          str_detect(
+            paste(entity_measured, h$entity_measured),
+            "young|old|mature"
+          )
+        )
+      silent <- setdiff(silent, aged$block)
+    }
     tibble(
       from = h$block,
       from_rank = h$rank,
@@ -382,7 +494,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
       value = h$trait_value_clean,
       ok = ok,
       copied_to = list(
-        if (ok) setdiff(mem, unique(scored$block)) else character()
+        if (ok) silent else character()
       )
     )
   })
@@ -477,8 +589,25 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   if (!has_source) {
     copied$source_id <- NULL
   }
-  copied$trait <- str_remove(copied$trait, "@.*$")
-  rejected$trait <- str_remove(rejected$trait, "@.*$")
+  for (i in seq_len(NROW(unknown))) {
+    u <- unknown[i, ]
+    copied <- copied |>
+      filter(
+        !(block == u$block &
+          str_starts(trait, paste0(u$organ, "_")) &
+          (is.na(u$sex) |
+            str_detect(coalesce(entity_measured, ""), paste0("^", u$sex))))
+      )
+  }
+  copied <- copied |>
+    filter(
+      trait != "leaf_arrangement" |
+        str_detect(trait_value_clean, "crowded|clustered")
+    ) |>
+    mutate(trait = str_remove(trait, "@.*$"))
+  rejected <- rejected |>
+    mutate(trait = str_remove(trait, "@.*$")) |>
+    distinct()
   attr(copied, "rejected") <- rejected
   copied
 }

@@ -616,6 +616,9 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellowish pinkish'
     replace: 'yellow_orange pink'
+  - trait_name: flower_colour
+    find: 'pale_lilac'
+    replace: 'blue_purple'
   - trait_name: flower_colour_detailed
     find: 'purplish'
     replace: 'purple'

@@ -836,6 +836,9 @@ substitutions:
   - trait_name: fruit_surface_texture
     find: 'warty'
     replace: 'bumpy'
+  - trait_name: fruit_surface_texture
+    find: 'warty ridges'
+    replace: 'bumpy ribbed'
   - trait_name: inflorescence_type
     find: 'axillary paniculate'
     replace: 'axillary panicle'

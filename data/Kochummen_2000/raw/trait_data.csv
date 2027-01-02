@@ -2661,7 +2661,7 @@ Ficus aurita,species,species,,,Sabah and Sarawak,,,flower_colour_detailed,x,whit
 Ficus aurita,species,species,,,Sabah and Sarawak,,syconium,fruit_colour,x,ripening orange to red,orange red,orange red,mode,,"Description, p.260",86,260,"Ripe colour of the syconium scored as fruit_colour (provisional, Beentje_2023 questions 1--2; Kochummen_2000 question 1).",
 Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_apex_shape,x,apex acuminate,acuminate,acuminate,mode,,"Description, p.260",86,260,,
 Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_arrangement,x,Leaves distichous,distichous,distichous,mode,,"Description, p.260",86,260,,
-Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base asymmetric | cuneate | distinctly auriculate or not,asymmetric cuneate auriculate,oblique cuneate auriculate,mode,,"Description, p.260",86,260,,
+Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_base_shape,x,base asymmetric | cuneate | distinctly auriculate or not,asymmetric cuneate auriculate,oblique cuneate auriculate,mode,,"Description, p.260",86,260,Source says 'or not': present in some plants only.,
 Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_hairs_adult_leaves,x,"Leaves distichous, thin-coriaceous, soft-hairy below",hairy,hairy,mode,,"Description, p.260",86,260,,
 Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_margin,x,margin slightly toothed or incised,toothed,toothed,mode,,"Description, p.260",86,260,,
 Ficus aurita,species,species,,,Sabah and Sarawak,,,leaf_shape,x,elliptic to lanceolate,elliptic lanceolate,elliptical lanceolate,mode,,"Description, p.260",86,260,,
