@@ -203,6 +203,26 @@ and silently returns about 190 of the 684 traits.
   Middleton_2004; short notes, Bramley_2011). Add what the parser misses by
   hand. Family and genus values are copied to it. This does not cover
   cultivated species or infraspecific taxa ("Infraspecific taxa").
+- **The key line that leads to such a species** (user, 2027-01-02, #408).
+  The line directly before the name of a native species described only in a
+  key ("Petiole hairy ... F. kerkhovenii") is about that species alone. Compare
+  it by hand with the description after the name:
+  - a trait the description does not state: score it (habit too);
+  - the same statement again: no row;
+  - a different statement (description "10--20 x 5--8 cm", key "12--19 x
+    6--10 cm"): score only the description, and keep the key text as an
+    unmapped row whose detail says what the description has;
+  - new text with no trait: an unmapped row, as in a description.
+- **How to record that key line.** Limits are read as in descriptions: "to", "up
+  to", "at most" and "less than" give a maximum; lower limits ("more than 10
+  cm") are not scored. Use the section `Key to <Genus> species (lead)` and the
+  page of the line, which can be the page before the name. Type the rows in the
+  build script (Wong_1996) or in `raw/manual_rows.csv`, taken out before
+  `flora_key_paras()` and bound back at the end (`leads` in Bramley_2011). Do
+  not run key lines through a description parser: it stops on organs it does not
+  expect. A line that leads to several species, or to several genera, is not
+  scored for any of them (#410). Species with their own treatment: the next
+  section, "Shared rules".
 - **Regional counterparts.** Do not score a value borrowed from another FPM or
   TFSS treatment, even when quoted in the current treatment. That flora will be
   ingested as its own source; retaining the borrowed value would duplicate it.
@@ -237,10 +257,13 @@ invent an unprinted character.
   silent species has every higher-rank character.
 - Ignore keys as trait evidence. Their couplets are identification devices,
   not descriptions. Use them to detect taxon order and boundaries only. Do not
-  parse a key lead or its dotted indicator line into `trait_data.csv`. The
-  exceptions are the habit of a taxon omitted from detailed treatment
-  (standing rule "Habit is scored for every taxon") and native species
-  described only in a key (standing rule after it).
+  parse a key lead or its dotted indicator line into `trait_data.csv`. This
+  holds for every species with its own treatment, also where the key states a
+  trait the description lacks (user, 2027-01-02; AusTraits does the same for
+  floras). The exceptions are the habit of a taxon omitted from detailed
+  treatment (standing rule "Habit is scored for every taxon") and native
+  species described only in a key, with the line that leads to them (the two
+  standing rules after it).
 - Identify labelled blocks before parsing: `Distribution.`, `Ecology.`,
   `Uses.`, and `Taxonomy.` begin on the heading line. Species treatments also
   contain nomenclatural matter (`Basionym:`, `Type:`, `Synonym:` or
@@ -326,7 +349,11 @@ invent an unprinted character.
   couplet, not from text after its name, and no values inherited from the
   species. Keep each annotation as one unmapped `Infraspecific annotation` row
   at its rank and list the taxon in `taxon_flags.csv` (as in Kochummen_2000).
-  A taxon with its own treatment after the key is scored as above. A
+  A taxon with its own treatment after the key is scored as above. A taxon that
+  is the only one of its species in the region, and whose text in the key to
+  *species* is the only text on that species, is scored like a species described
+  only in a key, at its own rank (*Erythroxylum iwahigense* forma *calcicola*,
+  Chung_1996; user, 2027-01-01). A
   climbing variety annotated in a key to *species* still gets its habit
   (standing rule). In TFSS, call `flora_unscore_key_taxa()` just before
   `flora_merge_duplicate_keys()`: it empties the infraspecific taxa of each
@@ -1110,7 +1137,10 @@ Rare; not part of the flora programme. Do not let this section shape
 family-treatment rules. Same workflow with `flora_hand()`, plus: read the
 whole paper (introduction group statements, description, diagnosis,
 phenology, distribution and habitat, notes with subpopulation variation,
-figure captions). Keys are not trait evidence here either. Skip pure
+figure captions). Unlike in floras, score from the key what the description of
+a taxon lacks, from the line that leads to that taxon alone, as for a species
+described only in a key (standing rules; user, 2027-01-02, the AusTraits rule
+for papers). Skip pure
 comparisons ("much hairier than H. basaltica"); they cannot be scored for
 either taxon. When the paper's diagnosis disagrees with its description, keep
 the description and put the disagreement in `notes`. Values that apply through
@@ -1248,6 +1278,10 @@ the rule and delete the item here. Rules marked `provisional (<ID> question N)`
 are tracked by that marker
 (`grep -n provisional SKILL.md references/scoring_rules.md`), not listed here.
 
+- **A key line shared by several species** ("Flowers solitary", leading to four
+  *Fagraea*, Wong_1996 p. 195). Now not scored for any of them. Option: give it
+  to each as `rank_scored_from = species_group`, without numbers, as AusTraits
+  does for papers. Settled by: the maintainer (#410).
 - **Hedged statements.** Confirm whether accepted Yao_2010 hedges should
   remain scored; default for new families is not scored. Another option:
   score them with the hedge word as a `scoring_certainty` context, as the
