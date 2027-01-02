@@ -316,6 +316,7 @@ flora_key_leads <- function(manual) {
       block = taxon_name,
       rank = taxon_rank,
       cq = commonness_qualifier,
+      pick(any_of("scoring_certainty")),
       entity_measured,
       trait,
       trait_value_raw,

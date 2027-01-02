@@ -132,7 +132,14 @@ tryCatch(
     lead <- flora_key_leads(key)
     stopifnot(
       lead$block == "Aus cus",
-      identical(lead$printed_page, 12L)
+      identical(lead$printed_page, 12L),
+      "scoring_certainty" %notin% names(lead),
+      # a hedge in the key line is kept
+      flora_key_leads(mutate(
+        key,
+        scoring_certainty = "probably"
+      ))$scoring_certainty ==
+        "probably"
     )
     # a missing taxon, or a cut that matches nothing, is an error
     fails <- \(...) inherits(try(flora_key_paras(...), TRUE), "try-error")
