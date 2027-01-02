@@ -201,6 +201,11 @@ row (step 6), and the undecided cases ("Open questions for the user").
   stems and herbs are not scored. `flora_finalise()` writes the note. Look for
   "dbh" in the source text, not in `trait_value_raw`, which often holds the
   number only (DeKok_2023, where every bole is "dbh").
+- **Trunk diameter after a maximum height** (user, 2027-01-02). In "Tree to
+  20 m tall, 50 cm diameter" the "to" covers both sizes, so 50 cm is a maximum,
+  also as "c. 50 cm". A range keeps its two ends ("30--60 cm diameter"), and
+  "Tree 10--20 m tall, 50 cm diameter" stays a mean. AusTraits has no rule for
+  it. About 280 rows of older datasets still hold a mean (#410).
 - **Mapping misfits** (record every one as a metadata question):
   `spirally arranged` -> `leaf_arrangement: spiral`; `rugose` -> `rough`; fruit,
   seed or bud "diameter" -> `fruit_width` / `seed_width` / `bud_width` (user,

@@ -1346,12 +1346,6 @@ the rule and delete the item here. Rules marked `provisional (<ID> question N)`
 are tracked by that marker
 (`grep -n provisional SKILL.md references/scoring_rules.md`), not listed here.
 
-- **Trunk diameter after a maximum height** ("Tree to 20 m tall, 50 cm
-  diameter"). The finished datasets disagree: a maximum in about 600 rows
-  (Soepadmo_2000, Kochummen_2000), a mean in about 280 (Kochummen_1996,
-  Chai_2002, Hou_2000). The shared parser gives a maximum: "to" covers both
-  sizes. AusTraits has no rule for it. Options: keep the maximum and correct the
-  older rows, or score a mean (#411).
 - **Kiew_2015 questions 4, 17, 18 and 19** settle the aquatic,
   cultivated-plant and pollinator rules in step 4.
 - **Values per subspecies inside a species clause** ("10--15 x 6--10 cm

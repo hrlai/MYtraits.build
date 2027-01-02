@@ -353,11 +353,14 @@ flora_units <- function(text, organs = flora_asset("flora_organs.csv")) {
     }
   } else if (!str_detect(lx, .flora_other_size_re)) {
     sizes <- .flora_sizes(x)
-    # "tree to 20 m tall, 50 cm diameter": both are the largest
+    # "tree to 20(–25) m tall, 50 cm diameter": both are the largest
     if (
       u$group == "habit" &&
         "diam" %in% names(sizes) &&
-        str_detect(u$piece_text, "\\bto (c\\. )?[\\d.]+ ?m\\b")
+        str_detect(
+          u$piece_text,
+          "\\bto (c\\. )?[\\d.]+ ?(\\(–[\\d.]+\\) ?)?m\\b"
+        )
     ) {
       sizes[["diam"]] <- paste("to", str_remove(sizes[["diam"]], "^(up )?to "))
     }
@@ -422,6 +425,7 @@ flora_describe <- function(
     # "8–15 x1–3 mm", "(6–)10–20 x (2–)4 cm"
     str_replace_all(c(
       "\uf020" = " ", # a space of the symbol font in the 1996 PDFs
+      "(?<=\\()-(?=\\d)|(?<=\\d)-(?=\\))" = "–", # "15(-30) m"
       "(?<=[\\d)])\\s*[x×]\\s*(?=[(\\d])" = " × "
     ))
   u <- flora_units(text, organs) |> mutate(id = row_number())
