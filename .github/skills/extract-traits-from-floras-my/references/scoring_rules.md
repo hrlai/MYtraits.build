@@ -110,10 +110,14 @@ row (step 6), and the undecided cases ("Open questions for the user").
   ")" in every Description paragraph first: a missing ")" makes the rest of the
   paragraph one aside, and nothing after it is split or scored. Repair it in
   `source_fixes.csv` (Beentje_2023: P. klossii p. 193, Pandanus genus p. 169).
-- **Hedges.** Do not score hedged claims by default. `flora_hedge_re` catches
-  common words, not every hedge; inspect wording such as "suggest" and
-  "more-or-less" too. Ask before scoring an exception, then record the wording,
-  taxon, trait and decision in `metadata.yml` `questions:`.
+- **Hedges** (user, 2027-01-02, as in AusTraits). In new floras a hedged claim
+  about a taxon ("probably bird-pollinated") is scored, with the hedge word in
+  `scoring_certainty` (`probably`), so that users can filter it out. The parsers
+  skip hedged clauses: add the row by hand in `raw/manual_rows.csv`, with that
+  extra column. Never copy a hedged value to other taxa. Do not score a hedge
+  about the cause, or one with no value. `flora_hedge_re` catches common words,
+  not every hedge; inspect wording such as "suggest" and "more-or-less" too.
+  Older datasets leave hedged claims unmapped: change them when next edited.
   A query inside an extreme ("2--4(--?5) cm") hedges only the extreme: score
   the typical range and drop the extreme (provisional, Beentje_2023
   question 11).
@@ -683,19 +687,24 @@ of small flowers (florets) inside a ring of bracts.
   that state none, with `flora_copy_genus_facts()`. Leave out species with
   "Fruits unknown" for dispersers. A statement on the whole family stays at
   family rank.
+- **Fruits eaten by an animal** (user, 2027-01-02, as in AusTraits). "Fruits
+  eaten by birds" gives `dispersers = birds` and `dispersal_syndrome =
+  endozoochory`, also without the word "dispersed". People do not count
+  ("eaten in curry dishes"). "Seeds eaten by" alone is seed predation, not
+  dispersal: unmapped, with the detail "seed predation". Some datasets before
+  2027-01-02 lack these values (#410).
 - **Cues** (user, 2026-10-30). Fire is out of scope, other cues are not.
   Stated triggers of flowering or germination (rain, a dry spell, floods,
   temperature, gregarious or mast flowering) go to `flowering_cues` /
   `germination_cues` where a level fits, with the clause in
-  `trait_value_raw`. Hedged cues and cues with no level stay unmapped.
+  `trait_value_raw`. Cues with no level stay unmapped.
   Nursery treatments (scarification, soaking) are not cues.
 - **Pollinators** (Kiew_2015, pending its questions 17 and 18). Insects seen on
   flowers are `flower_visitor`. A pollinator stated without a hedge goes to
   `pollination_vector_known` or `pollination_syndrome`, as the text supports
   (user, 2026-10-30). A hedged pollinator ("suggesting bee pollination",
-  "possibly beetle-pollinated") is a hedge: unmapped by default.
-  `pollination_vector_possible` is the trait for an approved exception; record
-  the wording in `questions:`. Self-pollination and cleistogamy go to
+  "possibly beetle-pollinated") is scored with its hedge word in
+  `scoring_certainty` ("Hedges" above). Self-pollination and cleistogamy go to
   `breeding_system` (`autogamy`, `cleistogamy`).
 - **Cultivated plants of native taxa** (Kiew_2015, pending its question 19;
   whole cultivated and not-native taxa follow the standing rule). Score an
