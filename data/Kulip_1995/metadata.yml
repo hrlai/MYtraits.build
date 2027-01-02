@@ -998,6 +998,9 @@ substitutions:
     find: 'spirally arranged'
     replace: 'spiral'
   - trait_name: leaf_arrangement
+    find: 'spirally_arranged'
+    replace: 'spiral'
+  - trait_name: leaf_arrangement
     find: 'spirally_arranged clustered'
     replace: 'spiral clustered'
   - trait_name: leaf_base_shape
