@@ -1596,7 +1596,13 @@ harrisonia_perforata <- taxon(
     "branches with thorns",
     k("plant_physical_defence_structures", "thorns", "thorn")
   ),
-  C("leaf-stalk winged", "petiole | shape | winged")
+  C("leaf-stalk winged", "petiole | shape | winged"),
+  # the key line adds what the note lacks (#408)
+  S("Key to genera (lead)"),
+  C(
+    "Sprawling or scrambling spiny shrubs",
+    k("stem_growth_habit", "sprawling", "sprawling")
+  )
 )
 
 own <- bind_rows(

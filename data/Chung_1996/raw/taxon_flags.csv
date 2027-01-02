@@ -1,7 +1,7 @@
 taxon_name,taxon_rank,status,n_mapped_rows,flag
 Erythroxylaceae,family,accepted,23,
 Erythroxylum,genus,accepted,17,
-Erythroxylum iwahigense forma calcicola,forma,key annotation,1,"Described only in the key to Erythroxylum species (p. 169); the species has no other text. Habit scored, the annotation kept unmapped (question 1)."
+Erythroxylum iwahigense forma calcicola,forma,accepted,33,Described only in the key to Erythroxylum species (p. 169); the only text on the species: scored in full like a species described only in a key (question 1).
 Erythroxylum cuneatum,species,accepted,68,
 Erythroxylum cuneatum forma cuneatum,forma,infraspecific annotation,0,"Annotated only in the key to forms (p. 170); the full description is that of the species. Annotation kept unmapped, no trait scored."
 Erythroxylum cuneatum forma sumatranum,forma,infraspecific annotation,0,"Annotated only in the key to forms (p. 170); the full description is that of the species. Annotation kept unmapped, no trait scored."

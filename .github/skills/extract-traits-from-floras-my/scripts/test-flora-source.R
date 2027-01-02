@@ -117,6 +117,30 @@ tryCatch(
       identical(k$printed_page, rep(12L, 3)),
       flora_key_paras(key, "Aus cus")$text == "Shrub. In Sabah."
     )
+    # the key line is kept apart, in the columns of the parser
+    key <- mutate(
+      key,
+      source_section = c("Key to Aus", "Key to Aus", "Key to Aus (lead)"),
+      commonness_qualifier = NA,
+      entity_measured = NA,
+      trait_value = NA,
+      trait_value_clean = NA,
+      value_type = "mode",
+      unit = NA,
+      notes = NA
+    )
+    lead <- flora_key_leads(key)
+    stopifnot(
+      lead$block == "Aus cus",
+      identical(lead$printed_page, 12L),
+      "scoring_certainty" %notin% names(lead),
+      # a hedge in the key line is kept
+      flora_key_leads(mutate(
+        key,
+        scoring_certainty = "probably"
+      ))$scoring_certainty ==
+        "probably"
+    )
     # a missing taxon, or a cut that matches nothing, is an error
     fails <- \(...) inherits(try(flora_key_paras(...), TRUE), "try-error")
     stopifnot(

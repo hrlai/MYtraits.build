@@ -56,7 +56,9 @@ annotated <- function(name, page, ...) {
 }
 annotation <- "section | text | key annotation; only the habit is scored"
 # Species described only in the key to Connarus species: the text after the
-# name is scored in full, the key leads are not.
+# name is scored in full. The line of the key that leads to the species alone
+# adds what the text lacks; repeated values are not entered again (#408).
+lead <- "Key to Connarus species (lead)"
 key_species <- function(name, page, ...) {
   taxon(
     paste("Connarus", name),
@@ -387,6 +389,16 @@ impressinervis <- key_species(
   ),
   habitat(
     "Primary mixed dipterocarp forest; collected several times from Bukit Raya, Kapit District, Sarawak."
+  ),
+  S(lead),
+  C(
+    "Leaflets oblong-elliptic, apex shortly acuminate",
+    k("leaf_shape", "oblong elliptic", "oblong elliptical", em = leaflet),
+    k("leaf_apex_shape", "acuminate", "acuminate", em = leaflet)
+  ),
+  C(
+    "all veins distinctly raised below, inter-costal veins scalariform",
+    "leaflet | venation"
   )
 )
 
@@ -416,6 +428,15 @@ grandis <- key_species(
   P(191),
   habitat(
     "Primary and secondary mixed dipterocarp forests, also in open areas and along river banks. Distributed widely in Sabah and Sarawak, fairly common."
+  ),
+  P(190),
+  S(lead),
+  C("Leaflets drying reddish brown", dried),
+  C("Fruits obovoid", k("fruit_shape", "obovoid", "obovoid")),
+  C(
+    "pericarp coarse, thick and woody, c. 2 mm thick",
+    k("fruit_constitution", "woody", "woody"),
+    v("fruit_wall_thickness", "c. 2 mm")
   )
 )
 
@@ -444,7 +465,9 @@ lucens <- key_species(
     "fruit stalk | presence | not stipitate",
     "fruit | colour | when dry"
   ),
-  habitat("Recorded from Saribas and Kapit, Sarawak.")
+  habitat("Recorded from Saribas and Kapit, Sarawak."),
+  S(lead),
+  C("Leaflets drying pale green", dried)
 )
 
 monocarpus <- key_species(
@@ -460,6 +483,16 @@ monocarpus <- key_species(
   ),
   habitat(
     "Uncommon; in Sabah once found along the seashore in Lahad Datu; in Sarawak, collected from forest edges and river banks, and once on limestone."
+  ),
+  S(lead),
+  C(
+    "Fruits obliquely spindle-shaped, shortly stipitate",
+    k("fruit_shape", "spindle-shaped", "fusiform"),
+    stipitate
+  ),
+  C(
+    "Reticulation of intercostal veins conspicuous",
+    "leaflet | venation"
   )
 )
 
@@ -485,6 +518,17 @@ winkleri <- key_species(
   ),
   habitat(
     "Generally lowland forests. Few collections from Sabah, and only one from Sarawak."
+  ),
+  S(lead),
+  C(
+    "Fruits ellipsoid, more or less bulging, stipe 0.5--1 cm long",
+    k("fruit_shape", "ellipsoid", "ellipsoid"),
+    "fruit | shape | bulging",
+    stipe
+  ),
+  C(
+    "Reticulation of intercostal veins not conspicuous",
+    "leaflet | venation"
   )
 )
 
@@ -535,6 +579,13 @@ euphlebius <- key_species(
   ),
   habitat(
     "Generally lowland forests. Uncommon in Sabah and Sarawak, represented by only three collections."
+  ),
+  S(lead),
+  C(
+    "Leaflet attachment usually subpeltate, lateral veins 10--18 pairs, straight to slightly curved at margin",
+    "leaflet | shape | base subpeltate",
+    "lateral veins | count",
+    "lateral veins | description"
   )
 )
 
@@ -572,6 +623,11 @@ odoratus <- key_species(
   ),
   habitat(
     "Lowland forests and thickets. Widespread in Sabah and Sarawak."
+  ),
+  S(lead),
+  C(
+    "Leaflets progressively increasing in size from basal pair upwards",
+    "leaflet | size | increasing upwards"
   )
 )
 
@@ -604,7 +660,9 @@ villosus <- key_species(
   ),
   habitat(
     "Primary mixed dipterocarp and kerangas forests at low altitudes. Found mainly in the Kuching and Samarahan Divisions in Sarawak but only one record from Sabah."
-  )
+  ),
+  S(lead),
+  C("Fruits not compressed", "fruit | shape | not compressed")
 )
 
 cullionensis <- key_species(
@@ -623,7 +681,14 @@ cullionensis <- key_species(
   ),
   habitat(
     "Usually occurs in open areas in the lowland mixed dipterocarp forests."
-  )
+  ),
+  S(lead),
+  C(
+    "Fruits oblique-ellipsoid, shortly stipitate",
+    k("fruit_shape", "ellipsoid", "ellipsoid"),
+    stipitate
+  ),
+  C("hairs branched, usually stellate", "fruit | indumentum | hair type")
 )
 
 semidecandrus <- key_species(
@@ -651,7 +716,15 @@ semidecandrus <- key_species(
   ),
   habitat(
     "Primary and secondary mixed dipterocarp forests especially in open areas along forest edges and river banks, also in clearings along beaches and sometimes in swampy habitats, on granite and limestone. Widely distributed in Sabah and Sarawak."
-  )
+  ),
+  S(lead),
+  C(
+    "Fruits oblique-pyriform, stipitate, stipe to 1.5 cm long",
+    k("fruit_shape", "pyriform", "pyriform"),
+    stipitate,
+    stipe
+  ),
+  C("hairs simple, not stellate", "fruit | indumentum | hair type")
 )
 
 agamae <- taxon(

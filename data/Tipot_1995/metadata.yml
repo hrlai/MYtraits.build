@@ -73,7 +73,8 @@ dataset:
     Family and genus descriptions are kept as family- and genus-rank records
     as well as copied to member species. Erythropalum scandens, Olax
     imbricata and Ximenia americana are described only in annotations of the
-    key to genera: everything the annotation states is scored by hand
+    key to genera: everything the annotation states, and what the
+    key line that leads to it adds, is scored by hand
     (raw/manual_rows.csv), and family values are copied to them. Species
     values have population region Sabah and Sarawak; family, genus and copied values have none. Every
     clause with no trait in config/traits.yml stays in raw/trait_data.csv as
@@ -613,6 +614,15 @@ traits:
     replicates: .na
     methods: |
       Climbing organs as stated.
+  - var_in: plant_physical_defence_structures
+    unit_in: .na
+    trait_name: plant_physical_defence_structures
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Thorns on the twigs, as stated (Ximenia americana).
   - var_in: stem_diameter
     unit_in: unit
     trait_name: stem_diameter
@@ -845,6 +855,9 @@ substitutions:
   - trait_name: plant_growth_form
     find: 'woody_climbers'
     replace: 'climber_woody'
+  - trait_name: plant_physical_defence_structures
+    find: 'thorns'
+    replace: 'thorn'
   - trait_name: seed_shape
     find: 'subglobose'
     replace: 'globoid'

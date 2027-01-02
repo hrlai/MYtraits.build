@@ -38,12 +38,14 @@ flora_collector <- function() {
 }
 
 # Standard order of columns in raw/trait_data.csv (all three FPM datasets).
+# `scoring_certainty` is optional: only in datasets that score a hedged claim.
 flora_trait_data_cols <- c(
   "taxon_name",
   "taxon_rank",
   "entity_type",
   "rank_scored_from",
   "commonness_qualifier",
+  "scoring_certainty",
   "population_region",
   "form",
   "entity_measured",
@@ -308,6 +310,11 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
   }
   if ("piece_qualified" %notin% names(higher_rows)) {
     higher_rows$piece_qualified <- FALSE
+  }
+  # a hedged value is never copied, but still states the trait
+  if ("scoring_certainty" %in% names(higher_rows)) {
+    higher_rows$piece_qualified <- higher_rows$piece_qualified |
+      !is.na(higher_rows$scoring_certainty)
   }
   if ("piece_text" %notin% names(higher_rows)) {
     higher_rows$piece_text <- NA_character_
@@ -609,7 +616,7 @@ flora_copy_down <- function(higher_rows, own_rows, members) {
 # are dispersed by frugivorous birds", Sterculia, Wilkie_2011) go to each of
 # `taxa` in that genus with no row of its own for the trait (user,
 # 2026-12-27). Unlike flora_copy_down(), several levels are one value here.
-# Qualified statements and family statements are not copied. `d` has the
+# Qualified, hedged and family statements are not copied. `d` has the
 # trait_data.csv columns; leave out of `taxa` what the text excepts, such as
 # species with "Fruits unknown".
 flora_copy_genus_facts <- function(d, taxa) {
@@ -623,7 +630,8 @@ flora_copy_genus_facts <- function(d, taxa) {
           "flowering_time",
           "fruiting_time"
         ),
-      is.na(commonness_qualifier)
+      is.na(commonness_qualifier),
+      if_all(any_of("scoring_certainty"), is.na)
     ) |>
     mutate(
       genus = taxon_name,
@@ -737,6 +745,7 @@ flora_merge_duplicate_keys <- function(d) {
     "trait",
     "rank_scored_from",
     "commonness_qualifier",
+    "scoring_certainty",
     "population_region",
     "form",
     "entity_measured",
@@ -1330,6 +1339,7 @@ flora_drop_redundant_ranks <- function(d) {
       taxon_name,
       trait,
       commonness_qualifier,
+      pick(any_of("scoring_certainty")),
       population_region,
       form,
       entity_measured,

@@ -64,7 +64,9 @@ dataset:
     Family and genus descriptions are kept as family- and genus-rank records
     as well as copied to member species. Pisonia aculeata, a native climber, is
     described only in the key to species (p. 253) and is scored like the two
-    numbered species (source_section = Description in key). Boerhavia, Mirabilis
+    numbered species (source_section = Description in key); the key line
+    that leads to it adds the ribs of the fruit (source_section 'Key to Pisonia
+    species (lead)'). Boerhavia, Mirabilis
     and Bougainvillea are introduced genera described only in the key to genera
     (p. 252): only their growth form, and the spines of Bougainvillea, are
     scored, and their full annotations are kept as unmapped records. The flowers

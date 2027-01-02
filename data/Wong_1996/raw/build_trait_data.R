@@ -734,11 +734,273 @@ maior_ecology <- taxon(
   )
 )
 
+# ---- key lines ----------------------------------------------------------------
+# The line of the key that leads to one species described only in the key adds
+# what its description lacks; a repeated value is not entered again, and where
+# the two disagree the description is scored (#408).
+differs <- function(organ, character, own) {
+  paste(
+    organ,
+    character,
+    paste("the description has", own, "and is scored"),
+    sep = " | "
+  )
+}
+key_lead <- function(name, page, ...) {
+  taxon(
+    paste("Fagraea", name),
+    "species",
+    region = region,
+    P(page),
+    S("Key to Fagraea species (lead)"),
+    ...
+  )
+}
+calyx_lobes <- function(x) v("flower_sepal_length", x, em = "calyx lobe")
+corolla_tube <- function(x) v("flower_tube_length", x, em = "corolla tube")
+leads <- bind_rows(
+  key_lead(
+    "macroscypha",
+    193,
+    C(
+      "Lateral veins on the lower leaf surface distinct and prominent",
+      "leaf veins | venation"
+    ),
+    C(
+      "Flower subtended by an involucre of large bracts",
+      "bracts | arrangement"
+    ),
+    C(
+      "Corolla tube inside pale floccose (with loose long hairs) at the middle part",
+      "corolla tube | indumentum | inside"
+    )
+  ),
+  key_lead(
+    "megalantha",
+    193,
+    C("Flowers solitary", k("inflorescence_type", "solitary", "solitary")),
+    C("Corolla tube 13--14 cm long", corolla_tube("13--14 cm")),
+    C("Calyx lobes 3.5--4 cm long", calyx_lobes("3.5--4 cm")),
+    C(
+      "Leaf blades typically very large, 28--29 x 12--13 cm",
+      \(raw) lw("leaf", "28--29 x 12--13 cm")(raw) |> set_q("typically")
+    )
+  ),
+  key_lead(
+    "auriculata",
+    194,
+    C(
+      "Flowers 3--5 in a cyme",
+      k("inflorescence_type", "cyme", "cyme"),
+      n("flowers_per_inflorescence", "3--5")
+    ),
+    C("Calyx lobes 2.5--3 cm long", calyx_lobes("2.5--3 cm")),
+    C(
+      "Leaf blades typically smaller, 12--19 x 6--10 cm",
+      differs("leaf", "size", "10--20 x 5--8 cm")
+    )
+  ),
+  key_lead(
+    "involucrata",
+    194,
+    C("subtended by an involucre of bracts", "bracts | arrangement"),
+    C(
+      "Corolla tube inside pale floccose at the middle part",
+      "corolla tube | indumentum | inside"
+    ),
+    C(
+      "Inflated upper part of corolla tube bell-shaped",
+      "corolla tube | shape | upper part"
+    ),
+    C(
+      "Petiole base auricles large and conspicuous, resembling lobes",
+      "petiole base | shape | auricles"
+    )
+  ),
+  key_lead(
+    "iliasii",
+    194,
+    C(
+      "Cyme subsessile, the flowers individually subtended by bracts 1--1.5 cm long forming a loose involucre",
+      v("flower_bract_length", "1--1.5 cm"),
+      "inflorescence | description | subsessile",
+      "bracts | arrangement"
+    )
+  ),
+  key_lead(
+    "ridleyi",
+    195,
+    C(
+      "Leaves thick-coriaceous, the petioles massive (5--8 mm thick)",
+      k("leaf_constitution"),
+      v("petiole_width", "5--8 mm")
+    ),
+    C(
+      "Inflorescence with condensed branches",
+      "inflorescence branches | description"
+    ),
+    C("Calyx lobes in flower 10--12 mm long", calyx_lobes("10--12 mm"))
+  ),
+  key_lead(
+    "renae",
+    195,
+    C(
+      "Leaves thin-coriaceous, the petioles slender (2--3 mm thick)",
+      k("leaf_constitution"),
+      v("petiole_width", "2--3 mm")
+    ),
+    C(
+      "Inflorescence with distinct elongate branches",
+      "inflorescence branches | description"
+    ),
+    C("Calyx lobes in flower 5--8 mm long", calyx_lobes("5--8 mm"))
+  ),
+  key_lead(
+    "kuminii",
+    195,
+    C(
+      "Leaf blades narrowly elliptic",
+      differs("leaf", "shape", "narrowly obovate to oblanceolate")
+    ),
+    C(
+      "the apex acute-caudate",
+      k("leaf_apex_shape", "acute", "acute"),
+      "leaf apex | shape | caudate has no level"
+    ),
+    C("Petioles longer, 2.2--4 cm long", v("petiole_length", "2.2--4 cm")),
+    C(
+      "Flowers 1--3, each on a short but distinct and thick pedicel",
+      n("flowers_per_inflorescence", "1--3"),
+      "pedicel | description"
+    ),
+    C("involucre bracts typically keeled", "bracts | shape")
+  ),
+  key_lead(
+    "acutibracteata",
+    195,
+    C(
+      "Leaf blades obovate, the apex cuspidate",
+      k("leaf_shape"),
+      "leaf apex | shape | cuspidate has no level"
+    ),
+    C("Petioles shorter, 0.5--2 cm long", v("petiole_length", "0.5--2 cm")),
+    C(
+      "Flowers solitary, the pedicels hidden by the bracts and inconspicuous",
+      k("inflorescence_type", "solitary", "solitary"),
+      "pedicel | description"
+    ),
+    C("involucre bracts without distinct keels", "bracts | shape")
+  ),
+  key_lead(
+    "carnosa",
+    196,
+    C(
+      "Corolla tubular to narrowly infundibular (funnel-shaped), the tube 8.5--15 cm long",
+      k("flower_shape", "tubular infundibular", "tubulate funnelform"),
+      corolla_tube("8.5--15 cm")
+    )
+  ),
+  key_lead(
+    "stonei",
+    196,
+    C(
+      "Corolla lobes larger, 3.5--4 cm long, 2--2.5 cm broad",
+      v("flower_corolla_lobe_length", "3.5--4 cm", em = "corolla lobe"),
+      v("flower_petal_width", "2--2.5 cm", em = "corolla lobe")
+    ),
+    C("Petioles 1.2--3 cm", v("petiole_length", "1.2--3 cm"))
+  ),
+  key_lead(
+    "splendens",
+    196,
+    C(
+      "Inflorescence a tight cluster of many flowers, the branches condensed and hidden by the flowers themselves (in fruit the axes visible but still short, supporting many fruits)",
+      "inflorescence | arrangement"
+    )
+  ),
+  key_lead(
+    "tuyukii",
+    196,
+    C(
+      "Leaf apex obtuse-rounded",
+      k("leaf_apex_shape", "obtuse rounded", "obtuse rounded")
+    ),
+    C("Leaves drying black or dark brown", "leaf | colour | when dry")
+  ),
+  key_lead(
+    "havilandii",
+    197,
+    C(
+      "the tube more than twice as long as the lobes",
+      "corolla tube | size | relative to the lobes"
+    )
+  ),
+  key_lead(
+    "oreophila",
+    197,
+    C(
+      "Leaf blades decurrent to the base of their petioles, which are broadly winged",
+      "leaf base | shape | decurrent",
+      "petiole | shape | winged"
+    ),
+    C(
+      "Ultimate branches developing broadened, somewhat corky and very short internodes that form a series of coarse cicatrices (bands) along the branches",
+      "branches | description"
+    )
+  ),
+  key_lead(
+    "rarissima",
+    197,
+    C(
+      "Leaves small, to 9 x 2.5 cm",
+      differs("leaf", "size", "4--8.5 x 1.5--2.5 cm")
+    ),
+    C("the apex caudate", "leaf apex | shape | caudate has no level"),
+    C(
+      "Corolla tube 18--20 mm long",
+      differs("corolla tube", "size", "2--2.5 cm")
+    )
+  ),
+  key_lead(
+    "longipetiolata",
+    198,
+    C(
+      "Corolla tube with a base 5--7 mm across, gradually flared upwards",
+      "corolla tube | size | width of the base"
+    ),
+    C(
+      "Leaves smaller typically, at most 3 cm wide",
+      "leaf | size | a limit, not a measured value"
+    )
+  ),
+  key_lead(
+    "oblonga",
+    198,
+    C("Flower calyx lobes small, 2--4 mm long", calyx_lobes("2--4 mm")),
+    C("Leaves narrowly obovate-elliptic to oblong", k("leaf_shape")),
+    C(
+      "Upper leaf surface parchment-like when dry",
+      "leaf | surface | when dry"
+    )
+  ),
+  key_lead(
+    "littoralis",
+    198,
+    C("Flower calyx lobes larger, 7--8 mm long", calyx_lobes("7--8 mm")),
+    C("Leaves broadly ovate to elliptic", k("leaf_shape")),
+    C(
+      "Upper leaf surface coarsely shagreen when dry",
+      "leaf | surface | when dry"
+    )
+  )
+)
+
 own <- bind_rows(
   family,
   key_genera,
   fagraea,
   filter(species, str_starts(block, "Fagraea")),
+  leads,
   geniostoma,
   filter(species, str_starts(block, "Geniostoma")),
   norrisia,

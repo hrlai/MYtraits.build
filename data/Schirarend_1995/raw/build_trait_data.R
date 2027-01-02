@@ -34,6 +34,9 @@ dehiscent <- function(term) k("fruit_dehiscence", term, "dehiscent")
 explosive <- "fruit | description | explosive opening; candidate dispersal_syndrome ballistic (question 1)"
 veins3 <- "leaf | venation | 3-veined from the base"
 veins <- "leaf | venation"
+# The key line that leads to one species described only in the key adds what its
+# description lacks; repeated values are not entered again (#408).
+key_lead <- S("Key to Ziziphus species (lead)")
 fascicles <- "inflorescence | arrangement | fascicle has no level"
 organs <- "twigs | indumentum | several organs in one sentence"
 in_disc <- "ovary | arrangement | immersed in the disc"
@@ -464,7 +467,13 @@ colubrina_asiatica <- taxon(
     k("fruit_shape"),
     dehiscent("dehiscence"),
     explosive
-  )
+  ),
+  S("Key to Colubrina species (lead)"),
+  C(
+    "Small coastal shrub",
+    "plant | description | coastal"
+  ),
+  C("Leaves chartaceous", k("leaf_constitution"))
 )
 
 colubrina_beccariana <- taxon(
@@ -897,6 +906,12 @@ ziziphus_borneensis <- taxon(
     "Fruits a very large ellipsoid drupe",
     k("fruit_type"),
     k("fruit_shape")
+  ),
+  key_lead,
+  C(
+    "Fruits ellipsoid, with flattened base and acuminate apex, to 4 cm long",
+    v("fruit_length", "to 4 cm"),
+    "fruit | shape | base and apex"
   )
 )
 
@@ -925,7 +940,13 @@ ziziphus_cumingiana <- taxon(
     k("inflorescence_type"),
     "flower | size"
   ),
-  C("Drupes glabrous", k("fruit_type"), k("fruit_surface_hairs"))
+  C("Drupes glabrous", k("fruit_type"), k("fruit_surface_hairs")),
+  key_lead,
+  C(
+    "venation pattern of the lower surface dark coloured and typically distinct",
+    veins
+  ),
+  C("Style undivided and glabrous", "style | description")
 )
 
 ziziphus_horsfieldii <- taxon(
@@ -960,6 +981,11 @@ ziziphus_horsfieldii <- taxon(
     k("fruit_type"),
     k("fruit_shape"),
     k("fruit_surface_hairs")
+  ),
+  key_lead,
+  C(
+    "Leaves with distinct arcs of veins diverging from the lateral veins",
+    veins
   )
 )
 
@@ -998,6 +1024,11 @@ ziziphus_havilandii <- taxon(
     k("fruit_type"),
     k("fruit_shape"),
     k("fruit_surface_hairs")
+  ),
+  key_lead,
+  C(
+    "Leaves bearing a distinct intra-marginal vein",
+    k("leaf_intramarginal_vein")
   )
 )
 
@@ -1032,6 +1063,15 @@ ziziphus_suluensis <- taxon(
     k("fruit_type"),
     k("fruit_shape"),
     k("fruit_surface_hairs")
+  ),
+  key_lead,
+  C(
+    "Leaves without any intramarginal vein",
+    k(
+      "leaf_intramarginal_vein",
+      "without intramarginal vein",
+      "intramarginal_vein_absent"
+    )
   )
 )
 
@@ -1068,7 +1108,17 @@ ziziphus_crebrivenosa <- taxon(
     k("fruit_shape"),
     v("fruit_width", "to 3 cm"),
     k("fruit_surface_texture")
-  )
+  ),
+  key_lead,
+  C(
+    "Leaves chartaceous to subcoriaceous",
+    "leaf | texture | the description has chartaceous and is scored"
+  ),
+  C(
+    "venation pattern typically prominent on the lower surface",
+    veins
+  ),
+  C("Bark of twigs cream-coloured", "twigs | colour")
 )
 
 ziziphus_calophylla <- taxon(
@@ -1098,6 +1148,13 @@ ziziphus_calophylla <- taxon(
     k("fruit_type"),
     k("fruit_shape"),
     k("fruit_surface_hairs")
+  ),
+  key_lead,
+  C("venation pattern very delicate, never prominent", veins),
+  C(
+    "Bark of twigs brownish, not lenticellate",
+    "twigs | colour",
+    "twigs | surface | not lenticellate"
   )
 )
 

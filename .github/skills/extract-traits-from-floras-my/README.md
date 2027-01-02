@@ -385,7 +385,8 @@ term, the wording here is the same.
   "mostly", "sometimes" or "except in ...". An *unqualified* statement has
   none (`commonness_qualifier`).
 - **Hedge**: wording that makes a claim uncertain, such as "possibly" or
-  "suggests". Hedged claims are not scored by default (`flora_hedge_re`).
+  "suggests". New floras score hedged claims with the word in
+  `scoring_certainty`; the parsers skip them (`flora_hedge_re`).
 - **Copy down**: apply a statement made for a family or genus to each
   species in it. `rank_scored_from` names the rank the value came from:
   `family`, `genus`, `species_group`, or `species` for a subspecies or

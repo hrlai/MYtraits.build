@@ -302,3 +302,31 @@ flora_key_paras <- function(manual, taxa, until = NULL, from = NULL) {
     ) |>
     filter(text != "")
 }
+
+# The key line that leads to a species described only in a key ("The key line
+# that leads to such a species" in SKILL.md): the rows of raw/manual_rows.csv
+# whose section ends in "(lead)", in the columns of the parser's rows. Take them
+# out of `manual` before flora_key_paras(), and bind them to the rows scored from
+# the descriptions before flora_copy_down(), so that no genus or family value is
+# copied over them.
+flora_key_leads <- function(manual) {
+  manual |>
+    filter(str_ends(source_section, fixed("(lead)"))) |>
+    transmute(
+      block = taxon_name,
+      rank = taxon_rank,
+      cq = commonness_qualifier,
+      pick(any_of("scoring_certainty")),
+      entity_measured,
+      trait,
+      trait_value_raw,
+      trait_value,
+      trait_value_clean,
+      value_type,
+      unit,
+      source_section,
+      pdf_page = as.integer(pdf_page),
+      printed_page = as.integer(printed_page),
+      notes
+    )
+}

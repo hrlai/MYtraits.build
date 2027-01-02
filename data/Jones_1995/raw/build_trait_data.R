@@ -1129,6 +1129,11 @@ manual <- read_csv(
   col_types = cols(.default = "c"),
   na = ""
 )
+# Key lines that lead to one species described only in the key: what its
+# description lacks, or where it differs (#408).
+leads <- flora_key_leads(manual)
+manual <- filter(manual, !str_ends(source_section, fixed("(lead)")))
+
 # Scandent species described in full, but only in the key to Zanthoxylum
 # species: scored like the numbered species. The distribution is printed
 # before the description; the habit sentence, "Climbing (occasionally suberect)
@@ -1180,7 +1185,8 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
       rank == "genus" ~ "Genus description",
       TRUE ~ source_section
     )
-  )
+  ) |>
+  bind_rows(leads)
 
 # ---- later sections ----------------------------------------------------------------
 

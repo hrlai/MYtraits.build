@@ -49,19 +49,20 @@ dataset:
     plates were compared with page renders: the ranges and measurements of the
     descriptions agree with the text layer and no dash is missing, so there is
     no raw/source_fixes.csv. A key line on p. 439 has lost a dash ("Fruits 14
-    from each flower" for Quassia indica); keys are not scored and the species
-    description prints "Fruits 1--4 together". The renders come from the same electronic file,
-    so a slip made when the 1995 print was retyped would not show. Every
-    clause was also checked by script to be a verbatim part of the text layer.
-    Each value keeps the clause it came from (trait_value_raw), the source
-    term (trait_value) and the page. Several values are listed in text order,
-    and alternatives qualified by a commonness word (usually, rarely) are
-    recorded on separate rows. A measured range is recorded as minimum and
-    maximum values, a single or "about" value as a mean and "to X" as a
-    maximum. Categorical values stated singly and without qualification in the
-    family or genus description are applied to member species whose own
-    descriptions are silent, when every member that describes the trait agrees
-    (trait_scoring_method = inferred_from_family / inferred_from_genus).
+    from each flower" for Quassia indica); the species is not scored from the
+    key, and its description prints "Fruits 1--4 together". The renders come
+    from the same electronic file, so a slip made when the 1995 print was
+    retyped would not show. Every clause was also checked by script to be a
+    verbatim part of the text layer. Each value keeps the clause it came from
+    (trait_value_raw), the source term (trait_value) and the page. Several
+    values are listed in text order, and alternatives qualified by a commonness
+    word (usually, rarely) are recorded on separate rows. A measured range is
+    recorded as minimum and maximum values, a single or "about" value as a mean
+    and "to X" as a maximum. Categorical values stated singly and without
+    qualification in the family or genus description are applied to member
+    species whose own descriptions are silent, when every member that describes
+    the trait agrees (trait_scoring_method = inferred_from_family /
+    inferred_from_genus).
   original_file:
     Simaroubaceae.pdf (J. Kulip & K.M. Wong 1995, Tree Flora of Sabah and
     Sarawak vol. 1, pp. 421--442; electronic version)
@@ -81,7 +82,8 @@ dataset:
     Stamens of female flowers are sterile and stay unmapped. The two
     subspecies of Allantospermum borneense are described only in the key to
     subspecies: they are not scored and inherit nothing. Harrisonia perforata
-    is described only in the key to genera, in a short note scored in full;
+    is described only in the key to genera, in a short note scored in full
+    with the key line that leads to it (source_section 'Key to genera (lead)');
     family values are copied to it, and the note is kept as an unmapped record.
     Species values have population region Sabah and Sarawak; family, genus and copied values
     have none. Every clause with no trait in config/traits.yml stays in
@@ -870,6 +872,15 @@ traits:
     replicates: .na
     methods: |
       Buttresses or a fluted bole stated.
+  - var_in: stem_growth_habit
+    unit_in: .na
+    trait_name: stem_growth_habit
+    entity_type: species
+    value_type: value_type
+    basis_of_value: expert_score
+    replicates: .na
+    methods: |
+      Sprawling shrub, as stated (Harrisonia perforata).
   - var_in: stem_hairs
     unit_in: .na
     trait_name: stem_hairs

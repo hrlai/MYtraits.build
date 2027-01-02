@@ -69,6 +69,7 @@ flora_qa <- function(
     "taxon_name",
     "trait",
     "commonness_qualifier",
+    "scoring_certainty",
     "population_region",
     "form",
     "entity_measured",
@@ -273,6 +274,7 @@ flora_qa <- function(
       taxon_name,
       trait,
       commonness_qualifier,
+      pick(any_of("scoring_certainty")),
       population_region,
       form,
       entity_measured,
@@ -384,7 +386,13 @@ flora_qa <- function(
     dd <- read_csv(df, col_types = cols(.default = "c"), na = "")
     ctx <- map_chr(m$contexts %||% list(), \(c) c$var_in)
     ctx_used <- intersect(
-      c("commonness_qualifier", "population_region", "form", "entity_measured"),
+      c(
+        "commonness_qualifier",
+        "scoring_certainty",
+        "population_region",
+        "form",
+        "entity_measured"
+      ),
       names(dd)
     )
     ctx_used <- ctx_used[map_lgl(ctx_used, \(c) !all(is.na(dd[[c]])))]

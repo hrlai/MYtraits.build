@@ -205,6 +205,37 @@ and silently returns about 190 of the 684 traits.
   Middleton_2004; short notes, Bramley_2011). Add what the parser misses by
   hand. Family and genus values are copied to it. This does not cover
   cultivated species or infraspecific taxa ("Infraspecific taxa").
+- **The key line that leads to such a species** (user, 2027-01-02, #408).
+  The line directly before the name of a native species described only in a
+  key ("Petiole hairy ... F. kerkhovenii") is about that species alone. Compare
+  it by hand with the description after the name:
+  - a trait the description does not state: score it (habit too);
+  - the same statement again: no row;
+  - a different statement (description "10--20 x 5--8 cm", key "12--19 x
+    6--10 cm"): score only the description, and keep the key text as an
+    unmapped row whose detail says what the description has;
+  - new text with no trait: an unmapped row, as in a description.
+- **How to record that key line.** Limits are read as in descriptions: "to 4 cm
+  long" gives a maximum. A limit that only separates two species ("at most 3 cm
+  wide", "less than 5 m", "more than 10 cm") is not a measured value: unmapped
+  (user, 2027-01-02, as in AusTraits). Use the section
+  `Key to <Genus> species (lead)` and the page of the line, which can be the
+  page before the name. Type the rows in the build script (Wong_1996) or in
+  `raw/manual_rows.csv`, taken out with `flora_key_leads()` before
+  `flora_key_paras()` and bound to `own` before `flora_copy_down()` (`leads` in
+  Bramley_2011). Do not run key lines through a description parser: it stops on
+  organs it does not expect. Species with their own treatment: the next section,
+  "Shared rules".
+- **A key line shared by several species** (user, 2027-01-02, as AusTraits does
+  for papers). "Flowers solitary" (Wong_1996 p. 195) leads to four *Fagraea*.
+  Each line on the path to a native species described only in a key is scored
+  for that species with `rank_scored_from = species_group`, when neither its
+  description nor its own line states the trait. Never copy a number or a hedged
+  statement. Where two lines of the path differ, the one nearer to the species
+  counts. A line shared by several genera is not scored. Before the first use,
+  settle in #410 how the scripts keep the rank: `flora_key_leads()` rows are
+  bound to `own`, whose `rank_scored_from` is cleared at the end. Datasets
+  before 2027-01-02 still lack these values.
 - **Regional counterparts.** Do not score a value borrowed from another FPM or
   TFSS treatment, even when quoted in the current treatment. That flora will be
   ingested as its own source; retaining the borrowed value would duplicate it.
@@ -239,10 +270,13 @@ invent an unprinted character.
   silent species has every higher-rank character.
 - Ignore keys as trait evidence. Their couplets are identification devices,
   not descriptions. Use them to detect taxon order and boundaries only. Do not
-  parse a key lead or its dotted indicator line into `trait_data.csv`. The
-  exceptions are the habit of a taxon omitted from detailed treatment
-  (standing rule "Habit is scored for every taxon") and native species
-  described only in a key (standing rule after it).
+  parse a key lead or its dotted indicator line into `trait_data.csv`. This
+  holds for every species with its own treatment, also where the key states a
+  trait the description lacks (user, 2027-01-02; AusTraits does the same for
+  floras). The exceptions are the habit of a taxon omitted from detailed
+  treatment (standing rule "Habit is scored for every taxon") and native
+  species described only in a key, with the line that leads to them (the two
+  standing rules after it).
 - Identify labelled blocks before parsing: `Distribution.`, `Ecology.`,
   `Uses.`, and `Taxonomy.` begin on the heading line. Species treatments also
   contain nomenclatural matter (`Basionym:`, `Type:`, `Synonym:` or
@@ -328,7 +362,11 @@ invent an unprinted character.
   couplet, not from text after its name, and no values inherited from the
   species. Keep each annotation as one unmapped `Infraspecific annotation` row
   at its rank and list the taxon in `taxon_flags.csv` (as in Kochummen_2000).
-  A taxon with its own treatment after the key is scored as above. A
+  A taxon with its own treatment after the key is scored as above. A taxon that
+  is the only one of its species in the region, and whose text in the key to
+  *species* is the only text on that species, is scored like a species described
+  only in a key, at its own rank (*Erythroxylum iwahigense* forma *calcicola*,
+  Chung_1996; user, 2027-01-01). A
   climbing variety annotated in a key to *species* still gets its habit
   (standing rule). In TFSS, call `flora_unscore_key_taxa()` just before
   `flora_merge_duplicate_keys()`: it empties the infraspecific taxa of each
@@ -878,8 +916,9 @@ trait_value_raw, trait_value, trait_value_clean, value_type, unit,
 source_section, pdf_page, printed_page, notes, source_id
 ```
 
-`source_id` is filled for every row that cites another work (never inferred by
-regex from `notes`).
+`scoring_certainty` (after `commonness_qualifier`) is added only when a hedged
+claim is scored. `source_id` is filled for every row that cites another work
+(never inferred by regex from `notes`).
 
 ### 8. Vouchers (B, hand transcription)
 
@@ -955,9 +994,10 @@ from the other source, then check:
   available; do not present a hypothetical copy as a prerequisite to using the
   current scan.
 - `contexts`: `commonness_qualifier`, `population_region`, `entity_measured`,
-  `trait_scoring_method`, plus `form` when forms are merged. Declare every
-  context actually used in `data.csv`, and no other: a listed context with no
-  value fails `dataset_test()` with "not detected in context values: 'NA'".
+  `trait_scoring_method`, plus `form` when forms are merged and
+  `scoring_certainty` (`method_context`) when a hedged claim is scored. Declare
+  every context actually used in `data.csv`, and no other: a listed context with
+  no value fails `dataset_test()` with "not detected in context values: 'NA'".
 - `traits:` entries use `unit_in: unit` for measured values and an appropriate
   `basis_of_value` (`measurement` for dimensions, `expert_score` for scored
   categorical values). Generate a draft once in the console from `data.csv`,
@@ -1102,7 +1142,7 @@ APD". Copy `config/traits.yml` in, then map it with the previous section.
 | `source_id` set by regex on `notes` (Coode, Lim); Coode cites `Corner_1988`, `Roubik_2006`, `Ng_2014` with no `source` entry | `source_id` column, QA table, add the sources |
 | `manual_rows.csv` columns differ (Coode has no `rank_scored_from`) | same columns as `trait_data.csv` |
 | Voucher vocabulary differs (`illustrated specimen` vs `figure specimen`; `possible type`) | one vocabulary, step 8 |
-| Hedged statements scored in Yao, skipped in Coode | decide once per family, ask |
+| Hedged statements scored in Yao, skipped in Coode | scored with `scoring_certainty` from 2027-01-02 ("Hedges" in `references/scoring_rules.md`) |
 | `flora_merge_duplicate_keys()` dropped repeated words from single-row values (Adema_1996 calendars "July to November January"; fixed 2026-10) | rerun the build script; single rows now keep their term |
 | `flora_qa()` compared values with `traits.yml` ranges in the source unit (false flags for mm values of cm traits; fixed 2026-10) | trust `outside_allowed`; it converts units |
 | Shared dictionary mapped glabrescent to glabrous ahead of the Adema_1996 blocking rows (fixed 2026-10) | glabrescent is never scored |
@@ -1117,7 +1157,10 @@ Rare; not part of the flora programme. Do not let this section shape
 family-treatment rules. Same workflow with `flora_hand()`, plus: read the
 whole paper (introduction group statements, description, diagnosis,
 phenology, distribution and habitat, notes with subpopulation variation,
-figure captions). Keys are not trait evidence here either. Skip pure
+figure captions). Unlike in floras, score from the key what the description of
+a taxon lacks, from its own line and the lines it shares, as for a species
+described only in a key (standing rules; user, 2027-01-02, the AusTraits rule
+for papers). Skip pure
 comparisons ("much hairier than H. basaltica"); they cannot be scored for
 either taxon. When the paper's diagnosis disagrees with its description, keep
 the description and put the disagreement in `notes`. Values that apply through
@@ -1255,10 +1298,6 @@ the rule and delete the item here. Rules marked `provisional (<ID> question N)`
 are tracked by that marker
 (`grep -n provisional SKILL.md references/scoring_rules.md`), not listed here.
 
-- **Hedged statements.** Confirm whether accepted Yao_2010 hedges should
-  remain scored; default for new families is not scored. Another option:
-  score them with the hedge word as a `scoring_certainty` context, as the
-  AusTraits sister skill does ("probably bird-pollinated").
 - **Kiew_2015 questions 4, 17, 18 and 19** settle the aquatic,
   cultivated-plant and pollinator rules in step 4.
 - **Values per subspecies inside a species clause** ("10--15 x 6--10 cm
@@ -1286,13 +1325,6 @@ are tracked by that marker
 - **Scabrid, lepidote, epilose** have no hair level (Ashton_2004
   "cream-lepidote below": peltate scales). Now unmapped or blocked.
   Decide whether, and to which levels, they map (#171).
-- **"Fruits eaten by" an animal.** DeWilde_2018 family Ecology (p. 128,
-  primates, elephants, squirrels) is not scored; Nooteboom_2010 question 5
-  scored "eaten by birds" as `dispersers = birds`. Options: eating is not
-  dispersal unless the text says the animal disperses the seed, or a named
-  eater is a disperser (#177; user, 2026-11-06: decide later). The
-  AusTraits sister skill scores "fruit eaten by X" as `dispersers` X plus
-  `endozoochory`, and "seeds eaten by X" alone as a seed predator.
 - **"As in var. X"** in an infraspecific description ("Inflorescences and
   flowers as in var. brandiana", S. crassipes var. crassipes p. 240,
   Nooteboom_2010 question 9). Now the species values are inherited.

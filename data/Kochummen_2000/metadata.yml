@@ -66,8 +66,11 @@ dataset:
     and figure captions are not trait evidence, with two exceptions. The 72
     Ficus species described in full only in the key to Ficus species are
     scored by the same script as the numbered species (key_species; user,
-    2026-12-27). The habit of other taxa annotated only in keys is scored by
-    hand in raw/manual_rows.csv (standing rule, user 2026-11-04).
+    2026-12-27). The key line that leads to each of them repeats its
+    description; where it differs or says more (4 species) the description is
+    scored and the line is an unmapped row. The habit of other taxa
+    annotated only in keys is scored by hand in raw/manual_rows.csv
+    (standing rule, user 2026-11-04).
   original_file: |
     Moraceae.pdf (Kochummen & Go 2000, Tree Flora of Sabah and Sarawak vol.
     3, pp. 181--334; electronic edition 2007)
@@ -104,20 +107,17 @@ dataset:
     their ripe colour is fruit_colour with entity_measured syconium or
     syncarp, their sizes are unmapped (question 1); Ficus achenes are the
     measured fruits. Source repairs are in raw/source_fixes.csv (question 7).
-    Of 10,940 rows in raw/trait_data.csv, 4,162 are mapped (3,617 from the
-    taxa's own descriptions, Ecology months, the manual Ecology rows and the
-    key-annotation habit rows, and 545 copied from genus) and 6,778 are
-    unmapped: 5,477 description clauses, 7 key annotations and 1,294
-    sentences of Distribution, Ecology, Uses, vernacular names, notes and
-    infraspecific annotations. The most frequent unmapped
-    characters are lateral vein number and relief, midrib relief,
-    intercostal venation, stipules, twig thickness and colour, tepal shape
-    and indumentum, leaf texture, fig size, shape, bracts, bristles, apex and
-    peduncle, achene shape and surface, latex colour, and altitude, habitat
-    and distribution (summary in raw/unmapped_terms.csv). Type and figure
-    specimens are in raw/Kochummen_2000_vouchers.csv (types transcribed from
-    the nomenclature paragraphs; figure specimens from the 16 plate
-    captions).
+    Of 10,871 rows in raw/trait_data.csv, 4,162 are mapped and 6,709 are
+    unmapped (description clauses, key annotations and sentences of
+    Distribution, Ecology, Uses, vernacular names, notes and infraspecific
+    annotations). The most frequent unmapped characters are lateral vein number
+    and relief, midrib relief, intercostal venation, stipules, twig thickness
+    and colour, tepal shape and indumentum, leaf texture, fig size, shape,
+    bracts, bristles, apex and peduncle, achene shape and surface, latex colour,
+    and altitude, habitat and distribution (summary in raw/unmapped_terms.csv).
+    Type and figure specimens are in raw/Kochummen_2000_vouchers.csv (types
+    transcribed from the nomenclature paragraphs; figure specimens from the 16
+    plate captions).
 identifiers: .na
 locations: .na
 contexts:

@@ -101,6 +101,7 @@ leaf margin,description,4,Ficus sinuata,margin sinuate,305
 male flowers,count,4,Moraceae,Male (staminate) flowers with (1--)4(--8) stamens opposite the tepals,181
 male inflorescences peduncle,indumentum,4,Artocarpus sarawakensis,scabrid with scattered long hairs,210
 males,description,4,Artocarpus,males generally smaller than the females,188
+petiole,size,4,Antiaris toxicaria,petioles and veins on the lower leaf surface hispid with brown hairs 1--2 mm long,185
 syncarps,indumentum,4,Artocarpus annulatus,short-hairy processes intermixed with numerous intrafloral bracts,194
 anthers,size,3,Artocarpus longifolius,c. 0.2 mm across,202
 buds,description,3,Moraceae,Buds small to very large,181
@@ -116,7 +117,6 @@ habit,size,3,Ficus cumingii,up to 4 cm tall,269
 leaves,count,3,Artocarpus elasticus,Leaves of juvenile trees 2--3-times pinnatifid,197
 leaves,venation,3,Antiaris,pinnately veined,185
 midrib,indumentum,3,Artocarpus nitidus,midrib appressed short-hairy below,203
-petiole,size,3,Antiaris toxicaria,petioles and veins on the lower leaf surface hispid with brown hairs 1--2 mm long,185
 pistillode,count,3,Streblus glaber,4-angled,331
 stigmas,description,3,Moraceae,not capitate or peltate,181
 styles,count,3,Moraceae,styles 2 or 1,181
@@ -150,6 +150,7 @@ syncarps pulp,texture,2,Artocarpus anisophyllus,pulp (fleshy perianth) orange,19
 syncarps surface,texture,2,Artocarpus integer,fleshy perianth surrounding fruit yellow,199
 achenes,colour,1,Ficus microcarpa,with pink dots,288
 aerial roots,description,1,Ficus virens var. glabella,without or with a few to numerous tufted free hanging aerial roots,316
+branches,description,1,Ficus uncinulata,Syconia-bearing branches not hanging down,252
 buds,size,1,Streblus elongatus,c. 0.1 x 0.15 cm,330
 cotyledons,texture,1,Prainea,cotyledons equal fleshy,326
 female flowers,colour,1,Streblus,Female flowers solitary or paired,330
@@ -176,6 +177,7 @@ inflorescences surface,description,1,Ficus,surface smooth,213
 juvenile leaves,description,1,Artocarpus excelsus,Juvenile leaves shallowly irregularly pinnatifid,197
 lateral veins,colour,1,Ficus obscura,often with orange-brown glands in the axils below,293
 leaf acumen,description,1,Ficus virens var. glabella,acumen obtuse,316
+leaf apex,shape,1,Ficus tristaniifolia,apex obtuse or rounded,224
 leaf blade,count,1,Artocarpus teysmannii,5--25 x 3--13,211
 leaflets,description,1,Artocarpus anisophyllus,Leaflets oblong,191
 male flowers,size,1,Parartocarpus microcarpus,in hairy receptacle cavities 4--5 x 3--4 mm,321

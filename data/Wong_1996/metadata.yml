@@ -73,7 +73,10 @@ dataset:
     calls unknown (fruit of F. dulitensis, flower of F. tuyukii, corolla of F.
     acutibracteata). The 19 Fagraea species described only in the key to
     species (pp. 193--198) are scored like the 20 numbered ones, from the text
-    after their names and not from the key couplets. Fagraea sp. A (unnamed)
+    after their names. The line of the key that leads to one of them alone adds
+    what this text lacks (source_section 'Key to Fagraea species (lead)'); where
+    the two disagree the text is scored and the line is kept unmapped, and a
+    line shared by several species is not scored. Fagraea sp. A (unnamed)
     and the two varieties of F. volubilis (in a key to varieties) are not
     scored. Mitrasacme, Mitreola, Strychnos and Gelsemium are described only in
     the key to genera (pp. 190--191): only their growth form is scored. Full
@@ -650,6 +653,15 @@ traits:
     replicates: .na
     methods: |
       Petiole length as stated.
+  - var_in: petiole_width
+    unit_in: unit
+    trait_name: petiole_width
+    entity_type: species
+    value_type: value_type
+    basis_of_value: measurement
+    replicates: .na
+    methods: |
+      Petiole thickness, from the key to Fagraea species.
   - var_in: stem_diameter
     unit_in: unit
     trait_name: stem_diameter
@@ -890,6 +902,9 @@ substitutions:
     find: 'tubular'
     replace: 'tubulate'
   - trait_name: flower_shape
+    find: 'tubular infundibular'
+    replace: 'tubulate funnelform'
+  - trait_name: flower_shape
     find: 'tubular salverform infundibular'
     replace: 'tubulate salverform funnelform'
   - trait_name: fruit_colour
@@ -962,8 +977,14 @@ substitutions:
     find: 'broadly_obovate suborbicular'
     replace: 'widely_obovate orbicular'
   - trait_name: leaf_shape
+    find: 'broadly_ovate elliptic'
+    replace: 'widely_ovate elliptical'
+  - trait_name: leaf_shape
     find: 'elliptic'
     replace: 'elliptical'
+  - trait_name: leaf_shape
+    find: 'narrowly_obovate elliptic oblong'
+    replace: 'narrowly_obovate elliptical oblong'
   - trait_name: leaf_shape
     find: 'strap-shaped elliptic lanceolate oblanceolate obovate broadly_ovate'
     replace: 'strap-shaped elliptical lanceolate oblanceolate obovate widely_ovate'

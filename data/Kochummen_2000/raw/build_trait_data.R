@@ -880,6 +880,11 @@ manual <- read_csv(
   col_types = cols(.default = "c", pdf_page = "i", printed_page = "i")
 )
 
+# Key lines that lead to one species described only in the key: what its
+# description lacks, or where it differs (#408).
+leads <- flora_key_leads(manual)
+manual <- filter(manual, !str_ends(source_section, fixed("(lead)")))
+
 # The climbing and strangling figs are described in full, but only in the key
 # to Ficus species: scored like the numbered species (user, 2026-12-27). Their
 # annotations are unmapped rows of manual_rows.csv.
@@ -934,6 +939,7 @@ own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
 cumingii_h <- own$block == "Ficus cumingii" &
   own$trait %in% "plant_height"
 own <- bind_rows(
+  leads,
   own[!cumingii_h, ],
   own[cumingii_h, ] |>
     distinct(
@@ -1154,7 +1160,7 @@ out <- bind_rows(
     notes,
     source_id = NA_character_
   ) |>
-  bind_rows(manual |> mutate(across(c(pdf_page, printed_page), as.integer))) |>
+  bind_rows(manual) |>
   flora_copy_genus_facts(members$block) |>
   flora_merge_duplicate_keys() |>
   flora_drop_redundant_ranks() |>

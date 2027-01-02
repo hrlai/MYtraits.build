@@ -72,8 +72,9 @@ dataset:
     iwahigense forma calcicola in the key to species (p. 169), and E.
     cuneatum forma cuneatum and forma sumatranum in the key to forms (pp.
     170--171). By the rule for infraspecific taxa described only in a key
-    their text is kept and not scored; only the habit of forma calcicola
-    is scored, as for every taxon named in a key to species (question 1).
+    the text of the two forms of E. cuneatum is kept and not scored. Forma
+    calcicola is the only text on its species, so it is scored in full, like
+    a species described only in a key (question 1).
     Filament and style lengths are given for short-styled and long-styled
     flowers, and filaments also for flowers with equal and unequal
     stamens; the flower form is in entity_measured. Every clause with no
@@ -615,6 +616,9 @@ substitutions:
     find: 'elliptic elliptic-lanceolate obovate'
     replace: 'elliptical lanceolate obovate'
   - trait_name: leaf_shape
+    find: 'elliptic obovate'
+    replace: 'elliptical obovate'
+  - trait_name: leaf_shape
     find: 'obovate elliptic'
     replace: 'obovate elliptical'
   - trait_name: leaf_stipule_presence
@@ -640,7 +644,8 @@ questions:
     size, veins, pedicels). By the rule for infraspecific taxa described
     only in a key, only its habit is scored, so the species has no leaf
     or flower values. As it is the only text on the species, should it be
-    scored like a species described only in a key?
+    scored like a species described only in a key? Answered (maintainer,
+    2027-01-01): yes, it is now scored in full.
   question2: |
     For botanists: the flowers are "heterostylous (with short- and
     long-styled forms)" (p. 167). Style lengths are scored apart for the

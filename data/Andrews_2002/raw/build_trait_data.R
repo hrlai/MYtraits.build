@@ -453,6 +453,11 @@ manual <- read_csv(
 ) |>
   mutate(across(c(pdf_page, printed_page), as.integer))
 
+# Key lines that lead to one species described only in the key: what its
+# description lacks, or where it differs (#408).
+leads <- flora_key_leads(manual)
+manual <- filter(manual, !str_ends(source_section, fixed("(lead)")))
+
 # Native species described in full, but only in the key to species, are scored
 # like the numbered ones (user, 2026-12-27).
 key_species <- manual$taxon_name[manual$taxon_rank == "species"]
@@ -487,7 +492,8 @@ stopifnot(!anyDuplicated(desc_paras$block))
 own <- map_dfr(seq_len(nrow(desc_paras)), \(i) {
   parse_description(desc_paras[i, ])
 }) |>
-  distinct()
+  distinct() |>
+  bind_rows(leads)
 
 # one unmapped row per sentence
 later <- paras |>

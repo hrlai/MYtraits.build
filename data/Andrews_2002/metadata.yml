@@ -62,12 +62,13 @@ dataset:
     printed. Scored are the family, the genus, 21 numbered species, Ilex
     celebensis var. ranauana (the only variety of its species in the
     region, which carries the description) and 13 species described only
-    in the key to species (pp. 3--9). The two varieties of Ilex spicata
-    (pp. 23--24) are described only in a key; following the standing rule
-    they are not scored and inherit nothing. Size, shape and surface of
-    immature fruits and values from dried specimens are not scored.
-    Species values have population region Sabah and Sarawak (TFSS guide);
-    copied values have none. The most frequent unmapped characters are
+    in the key to species (pp. 3--9). The key lines that lead to these add
+    nothing; the one that differs (I. keranjiensis) is an unmapped row. The two
+    varieties of Ilex spicata (pp. 23--24) are described only in a key;
+    following the standing rule they are not scored and inherit nothing. Size,
+    shape and surface of immature fruits and values from dried specimens are not
+    scored. Species values have population region Sabah and Sarawak (TFSS
+    guide); copied values have none. The most frequent unmapped characters are
     leaf gland dots ('punctate below'), pyrene number and surface, vein
     number and relief, hairs of petioles and inflorescences, and fruit
     stalk length (summary in raw/unmapped_terms.csv). Type and figure
