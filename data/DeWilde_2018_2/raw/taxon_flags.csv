@@ -1,0 +1,16 @@
+taxon_name,taxon_rank,status,n_mapped_rows,flag
+Adenia cordifolia,species,accepted,80,
+Adenia macrophylla,species,accepted,74,
+Adenia macrophylla var. macrophylla,variety,accepted,75,
+Adenia macrophylla var. singaporeana,variety,accepted,76,
+Adenia penangiana,species,accepted,78,
+Adenia penangiana var. parvifolia,variety,accepted,82,
+Adenia penangiana var. penangiana,variety,accepted,81,
+Paropsia vareciformis,species,accepted,52,
+Passiflora edulis,species,cultivated,66,Cultivated; an occasional garden escape (p. 288).
+Passiflora foetida,species,naturalised,61,"An alien from America, naturalised (p. 290)."
+Passiflora perakensis,species,accepted,65,
+Passiflora suberosa,species,naturalised,57,"An alien from America, naturalised (p. 292)."
+Passiflora quadrangularis,species,key annotation,,"Cultivated, in the key only (p. 287). No habit stated."
+Passiflora laurifolia,species,key annotation,,"Cultivated, in the key only (p. 287). No habit stated."
+Passiflora coccinea,species,key annotation,,"Cultivated, named in the family Uses (p. 273). No habit stated."

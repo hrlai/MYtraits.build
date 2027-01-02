@@ -1,0 +1,6 @@
+taxon_name,taxon_rank,rank_scored_from,commonness_qualifier,scoring_certainty,population_region,form,entity_measured,trait,trait_value_raw,trait_value,trait_value_clean,value_type,unit,source_section,pdf_page,printed_page,notes,source_id
+Adenia penangiana var. parvifolia,variety,,,,Peninsular Malaysia,,,flower_colour,Fresh flowers recorded as greenish or greenish yellow.,greenish or greenish yellow,green yellow_orange,mode,,Note,16,282,,
+Adenia penangiana var. penangiana,variety,,,,Peninsular Malaysia,,,flower_colour,"Fresh flowers are green or greenish yellow, fruits yellowish red to brilliant cinnamon.",green or greenish yellow,green yellow_orange,mode,,Note,18,284,,
+Adenia penangiana var. penangiana,variety,,,,Peninsular Malaysia,,,fruit_colour,"Fresh flowers are green or greenish yellow, fruits yellowish red to brilliant cinnamon.",yellowish red,yellow red,mode,,Note,18,284,'Brilliant cinnamon' has no level and is not scored.,
+Passiflora,genus,,,,,,,,"Stem quadrangular, (sub)alate. (Cultivated for the fruit) P. quadrangularis",,,mode,,Key,21,287,UNMAPPED: section | text | key annotation,
+Passiflora,genus,,,,,,,,"Stem terete, not winged. (Cultivated for the fruit) P. laurifolia",,,mode,,Key,21,287,UNMAPPED: section | text | key annotation,
