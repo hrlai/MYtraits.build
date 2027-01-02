@@ -1695,7 +1695,7 @@ substitutions:
     find: 'ridges smooth'
     replace: 'ribbed smooth'
   - trait_name: fruit_surface_texture
-    find: 'smooth ridges'
+    find: 'smooth longitudinal_ridges'
     replace: 'smooth ribbed'
   - trait_name: fruit_type
     find: 'drupaceous'
