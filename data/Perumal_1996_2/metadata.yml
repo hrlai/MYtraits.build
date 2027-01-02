@@ -795,9 +795,18 @@ substitutions:
   - trait_name: flower_colour
     find: 'yellow maroon'
     replace: 'yellow_orange red_brown'
+  - trait_name: flower_colour
+    find: 'yellow'
+    replace: 'yellow_orange'
+  - trait_name: flower_colour
+    find: 'white pinkish'
+    replace: 'white_cream pink'
   - trait_name: flower_colour_detailed
     find: 'white pinkish yellow'
     replace: 'white pink yellow'
+  - trait_name: flower_colour_detailed
+    find: 'white pinkish'
+    replace: 'white pink'
   - trait_name: flower_filament_fusion_categorical
     find: 'connate adnates'
     replace: 'connate adnate'
@@ -949,9 +958,9 @@ questions:
     the two related species are 8--150 mm long, so cm seems meant. The size
     is not scored. Is it cm?
   question2: |
-    Hibiscus flowers are yellow with a dark purple or maroon centre. Both
-    colours are scored in flower_colour (yellow_orange and blue_purple or
-    red_brown). Should only the main colour be scored?
+    Hibiscus flowers are yellow with a dark purple or maroon centre. Should
+    only the main colour be scored in flower_colour? Answered (maintainer,
+    2027-01-01): yes, only the main colour. The centre is kept unmapped.
   question3: |
     For botanists: the ovary of Hibiscus tiliaceus is "10-locular (5
     true and 5 false dissepiments)" (p. 239). Five carpels are scored.

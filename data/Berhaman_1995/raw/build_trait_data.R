@@ -1613,11 +1613,11 @@ radermachera_pinnata <- bind_rows(
   s$row(
     "flower_colour",
     "basal part narrow tubular and white, upper inflated portion pale lilac, throat and medium inner surface of the lobes orange",
-    "white pale_lilac orange",
-    "white_cream blue_purple yellow_orange",
+    "pale_lilac",
+    "blue_purple",
     em = "corolla",
     p = "p42",
-    notes = "Colours of different corolla parts in one row; pale lilac scored as blue_purple."
+    notes = "Main colour only: the white base and the orange throat are not scored."
   ),
   s$un(
     "basal part narrow tubular ... upper inflated portion ... lobes 5 with pale, minute hairs on the margin",

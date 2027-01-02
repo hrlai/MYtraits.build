@@ -220,24 +220,23 @@ row (step 6), and the undecided cases ("Open questions for the user").
   Provisional (Cheek_2012 question 4): tepal length of a flower with one
   perianth whorl and no petals -> `flower_sepal_length`. Provisional
   (Saunders_1995 question 1): a perianth of many parts that is "not
-  differentiated into sepals and petals" (*Illicium*) ->
-  `flower_tepal_length` and `flower_tepal_width`; name the outermost, largest
-  or innermost tepals in `entity_measured`. Capsule valve length
-  ("Fruits: valves 25--29 x 2.2--2 mm") -> `fruit_length`; tepal colour ->
-  `flower_colour`. Soepadmo_2000 applies the tepal rule to perianth lobes and
-  asks again (question 1). Provisional (Prance_2012 questions 2, 3 and 7):
-  receptacle tube (hypanthium) length -> `flower_tube_length` with
-  `entity_measured = receptacle tube`; mesocarp thickness ->
-  `fruit_wall_thickness` with `entity_measured = mesocarp` (endocarp unmapped);
-  a printed leaf "(index 1.7--2.7)" -> `leaf_length_to_width_ratio`, unit
-  `{dimensionless}`. Provisional (Soepadmo_2000 question 10): "lateral
-  veins ..., forming an angle of 40--60 degrees with the midrib" ->
-  `leaf_secondary_vein_angle` (unit `deg`); vein number has no trait.
-  Provisional (Ashton_2004 questions 1--5): a winged fruit whose wings are the
-  persistent calyx lobes (Dipterocarpaceae) is measured on the nut: "Nuts ovoid,
-  to 3 x 2 cm" -> `fruit_length` / `fruit_width` with `entity_measured = nut`;
-  wing (calyx lobe) sizes stay unmapped as a candidate trait. A named
-  connectival appendage ->
+  differentiated into sepals and petals" (*Illicium*) -> `flower_tepal_length`
+  and `flower_tepal_width`; name the outermost, largest or innermost tepals in
+  `entity_measured`. Capsule valve length ("Fruits: valves 25--29 x 2.2--2 mm")
+  -> `fruit_length`; tepal colour -> `flower_colour`. Soepadmo_2000 applies the
+  tepal rule to perianth lobes and asks again (question 1). Provisional
+  (Prance_2012 questions 2, 3 and 7): receptacle tube (hypanthium) length ->
+  `flower_tube_length` with `entity_measured = receptacle tube`; mesocarp
+  thickness -> `fruit_wall_thickness` with `entity_measured = mesocarp`
+  (endocarp unmapped); a printed leaf "(index 1.7--2.7)" ->
+  `leaf_length_to_width_ratio`, unit `{dimensionless}`. Provisional
+  (Soepadmo_2000 question 10): "lateral veins ..., forming an angle of 40--60
+  degrees with the midrib" -> `leaf_secondary_vein_angle` (unit `deg`); vein
+  number has no trait. Provisional (Ashton_2004 questions 1--5): a winged fruit
+  whose wings are the persistent calyx lobes (Dipterocarpaceae) is measured on
+  the nut: "Nuts ovoid, to 3 x 2 cm" -> `fruit_length` / `fruit_width` with
+  `entity_measured = nut`; wing (calyx lobe) sizes stay unmapped as a candidate
+  trait. A named connectival appendage ->
   `flower_anther_connective_extension = present_general`. Inflorescence "rachis
   to 8 cm long" -> `inflorescence_length` with
   `entity_measured = inflorescence rachis`; an "axis 2--6 cm long" the same way
@@ -258,14 +257,14 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `flower_length` and `flower_diameter`, the lobes of *Thottea* -> sepal sizes
   with `entity_measured = perianth lobe`, the tube of *Aristolochia* ->
   `flower_tube_length`; the swollen chamber (utricle), its stalk and the limb
-  lobes stay unmapped.
-  Provisional (Ng_2002 questions 2--4): calyx lobe or tooth number of a male or
-  female flower ("calyx divided into 4 lobes") -> `flower_perianth_merism` with
-  `entity_measured = male flower` or `female flower`; a corolla length "in bud"
-  is not `flower_length`. Provisional (Mabberley_2007 questions 3 and 7): petal
-  or corolla lobe number of a polypetalous or shallowly lobed corolla ("petals
-  5", "corolla ... divided into 5 lobes") -> `flower_perianth_merism`, calyx
-  lobe number then unmapped; anthers of a staminal tube ("anthers 8--10") ->
+  lobes stay unmapped. Provisional (Ng_2002 questions 2--4): calyx lobe or tooth
+  number of a male or female flower ("calyx divided into 4 lobes") ->
+  `flower_perianth_merism` with `entity_measured = male flower` or
+  `female flower`; a corolla length "in bud" is not `flower_length`. Provisional
+  (Mabberley_2007 questions 3 and 7): petal or corolla lobe number of a
+  polypetalous or shallowly lobed corolla ("petals 5", "corolla ... divided into
+  5 lobes") -> `flower_perianth_merism`, calyx lobe number then unmapped;
+  anthers of a staminal tube ("anthers 8--10") ->
   `flower_fertile_stamens_count`, one stamen per anther, antherodes not counted.
   `leaf_intramarginal_vein` follows the treatment's own key where it defines the
   term: lateral veins "joining to form an intramarginal vein" -> present (with
@@ -297,10 +296,12 @@ row (step 6), and the undecided cases ("Open questions for the user").
   is the whole leaf: "Leaves 10--14 cm long" -> `leaf_length` with
   `entity_measured = compound leaf`; "each with 3--5 pairs of leaflets"
   (paripinnate) -> `leaflet_count` with `unit = pairs`, as for fern pinna pairs;
-  "each with 2--4 leaflets" -> `leaflet_count` `{count}`; bipinnate "pinnae 5--9
-  pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count` with
-  `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..." sentence
-  is the leaflet: shape, base, apex and hairs on the leaf traits with
+  "each with 2--4 leaflets" -> `leaflet_count` `{count}`; "(0--)1--4 pairs"
+  includes leaves with one leaflet, but the trait starts at 1, so leave the 0
+  out and keep "one leaflet" unmapped (*Weinmannia*, Chung_2007 p. 4); bipinnate
+  "pinnae 5--9 pairs" and "Leaflets 6--16 pairs per pinna" -> `leaflet_count`
+  with `entity_measured = pinnae` / `leaflets per pinna`. The "Leaflets ..."
+  sentence is the leaflet: shape, base, apex and hairs on the leaf traits with
   `entity_measured = leaflet`, size on `leaflet_length` / `leaflet_width`. The
   same holds for a "blades" piece inside the leaf sentence of a compound leaf.
   Lateral leaflets "on each side of rachis" ("lateral leaflets 9--12(--17) on
@@ -321,17 +322,17 @@ row (step 6), and the undecided cases ("Open questions for the user").
   `stipule_present` (alternatives such as "present or absent" not scored); sepal
   whorls described apart ("outer sepals ..., inner sepals ...") ->
   `flower_sepal_length` / `_width` with `entity_measured = outer sepals` or
-  `inner sepals`, as the petal whorls of Turner_2014; "sepals
-  long-triangular, 10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width`
-  (or `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
-  DeWilde_2012). Provisional (Ashton_2011
-  question 7): twig cross-section ("round in cross-section", "4-angled",
-  "narrowly 4-winged") -> `stem_shape` (terete, angular, winged, flattened) with
-  `entity_measured = twigs`; the dictionary rows block "hardly winged";
-  "4-ribbed" stays unmapped. Provisional (Pinard_2002 questions 5 and 6): leaves
-  "tufted at ends of twigs" -> `leaf_arrangement = clustered` and seeds "deeply
-  fissured" -> `seed_surface_texture = grooved`; both terms stay in that
-  dataset's script, not in the dictionary.
+  `inner sepals`, as the petal whorls of Turner_2014; "sepals long-triangular,
+  10--15 mm long, 2--3 mm wide at base" -> `flower_sepal_width` (or
+  `flower_petal_width`) with the note "Width at the base." (Berhaman_1995_2,
+  DeWilde_2012). Provisional (Ashton_2011 question 7): twig cross-section
+  ("round in cross-section", "4-angled", "narrowly 4-winged") -> `stem_shape`
+  (terete, angular, winged, flattened) with `entity_measured = twigs`; the
+  dictionary rows block "hardly winged"; "4-ribbed" stays unmapped. Provisional
+  (Pinard_2002 questions 5 and 6): leaves "tufted at ends of twigs" ->
+  `leaf_arrangement = clustered` and seeds "deeply fissured" ->
+  `seed_surface_texture = grooved`; both terms stay in that dataset's script,
+  not in the dictionary.
 - **Petal fusion is not perianth fusion** (user, 2026-12-26, #290). "Petals
   free" -> `flower_petal_fusion = free`; petals "united", "connate" or
   "joined", also only at the base -> `connate`. "Sepals free" and wording for
@@ -386,7 +387,6 @@ row (step 6), and the undecided cases ("Open questions for the user").
   "nearly globose" are not "sub" terms and stay unscored.
 - **"Semi-evergreen"** (provisional, Noorsiha_1995 question 1) is
   `semi_deciduous`: the crown thins but is not bare (*Acer laurinum*, p. 3).
-  The dictionary reads it as `evergreen`, so score it in the build script.
 - **Colour markings and tinges are not the colour** (user, 2026-10-30). Score
   only the ground colour. Stripes, spots, blotches, veins, "-tinged",
   "suffused", "flushed" and part-of-organ colours ("basally reddish", "red
@@ -574,6 +574,9 @@ of small flowers (florets) inside a ring of bracts.
   cut almost to the costule are segments, shallower lobes stay unmapped; reduced
   basal, lowest, fertile and sterile pinnae or pinnules are leaflet rows kept
   apart by `entity_measured`; a single "largest" or "longest" size is a maximum.
+  Two sizes for two leaf forms are both scored, each labelled with its form
+  ("elliptic leaves", "broadly elliptic leaves", *Champereia manillana*;
+  *Shorea ovalis*, Ashton_2004 p. 302; maintainer, 2027-01-01).
   NorEzzawanis_2010 also applies questions 2 and 3. Confirmed on two or three of
   the wave 6 families (Davalliaceae, Nooteboom_2013; Grammitidaceae,
   Parris_2010; Polypodiaceae, Hovenkamp_2013): fronds in two rows ->

@@ -28,8 +28,23 @@ inner_bark <- function(raw) {
   C(raw, "inner bark | texture", "inner bark | colour")
 }
 exudate <- function(raw) C(raw, "exudate | colour")
-juvenile <- function(raw) {
-  C(raw, "juvenile leaves | shape", "juvenile leaves | size")
+# size NULL: no size printed
+juvenile <- function(raw, size = NULL) {
+  if (is.null(size)) {
+    return(C(raw, "juvenile leaves | shape"))
+  }
+  d <- str_split_1(size, " x ")
+  C(
+    raw,
+    v(
+      "leaf_length_juvenile_leaves",
+      paste("to", d[1], "cm"),
+      em = "juvenile leaf",
+      note = "Whether the petiole is included is not stated."
+    ),
+    v("leaf_width_juvenile_leaves", paste("to", d[2]), em = "juvenile leaf"),
+    "juvenile leaves | shape"
+  )
 }
 male_cones <- function(raw) {
   C(raw, "pollen cones | shape", "pollen cones | size")
@@ -193,7 +208,10 @@ borneensis <- taxon(
     "bark | surface | lenticels"
   ),
   inner_bark("inner bark granular, pale brown"),
-  juvenile("Leaves when juvenile ovate to lanceolate, up to 14 x 4 cm"),
+  juvenile(
+    "Leaves when juvenile ovate to lanceolate, up to 14 x 4 cm",
+    "14 x 4 cm"
+  ),
   C(
     "when adult elliptic to ovate, 6--12 x 2--3.5 cm, leathery, glabrous",
     k("leaf_shape"),
@@ -305,7 +323,8 @@ kinabaluensis <- taxon(
   inner_bark("inner bark granular, reddish brown"),
   exudate("Exudate white"),
   juvenile(
-    "Leaves when juvenile ovate, up to 9 x 4.4 cm, apex strongly acuminate"
+    "Leaves when juvenile ovate, up to 9 x 4.4 cm, apex strongly acuminate",
+    "9 x 4.4 cm"
   ),
   C(
     "when adult ovate, 3.5--7 x 1.8--3.2 cm",
@@ -363,7 +382,8 @@ lenticula <- taxon(
   inner_bark("inner bark granular, reddish brown"),
   exudate("Exudate whitish, gradually turning yellow"),
   juvenile(
-    "Leaves when juvenile lenticular, up to 11 x 4.7 cm, tapering toward both ends"
+    "Leaves when juvenile lenticular, up to 11 x 4.7 cm, tapering toward both ends",
+    "11 x 4.7 cm"
   ),
   # "lenti-cular" as printed; the trait has no such level.
   C(
@@ -412,7 +432,8 @@ orbicula <- taxon(
   inner_bark("inner bark granular, reddish brown"),
   exudate("Exudate resinous, light yellow and produced in abundance"),
   juvenile(
-    "Leaves when juvenile ovate, up to 6.5 x 2.8 cm; apex bluntly acute"
+    "Leaves when juvenile ovate, up to 6.5 x 2.8 cm; apex bluntly acute",
+    "6.5 x 2.8 cm"
   ),
   C(
     "when adult ovate to orbicular, 2.4--4 x 1.2--2.4 cm",
