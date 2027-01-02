@@ -1,7 +1,7 @@
 # MYtraits coverage for taxonomists and botanists
 
 
-Generated 2027-01-01 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit bc6e7b9). Do not edit by hand.
+Generated 2027-01-02 by `inst/notes/flora_coverage/flora_summary.qmd` from `export/data/curr/MYtraits.rds` (version 0.0.1, commit c1513a1). Do not edit by hand.
 
 MYtraits compiles plant trait data for Malaysia from two kinds of source. **Flora** data are characters transcribed from family treatments (Flora of Peninsular Malaysia, Tree Flora of Sabah and Sarawak) and taxon descriptions, so each value describes a species from herbarium specimens. **Field-measured** data come from studies that measured plants in plots, gardens or nurseries. Taxon names are aligned with taxonAlign to the World Checklist of Vascular Plants (WCVP), restricted to taxa with GBIF records in Malaysia, Brunei and Singapore; a taxon is one aligned name, which may be a species, an infraspecific taxon, or a genus or family placeholder (`Genus sp. [...]`).
 
@@ -9,29 +9,29 @@ MYtraits compiles plant trait data for Malaysia from two kinds of source. **Flor
 
 | Source         | Datasets |  Taxa | Species-rank taxa | Families | Traits |    Rows |
 |:---------------|---------:|------:|------------------:|---------:|-------:|--------:|
-| Flora          |       77 | 3,740 |             2,995 |       70 |    192 | 142,511 |
+| Flora          |      112 | 3,974 |             3,123 |      102 |    202 | 151,375 |
 | Field-measured |       18 |   739 |               671 |       75 |     62 |  41,741 |
-| All            |       95 | 4,083 |             3,289 |       98 |    251 | 184,252 |
+| All            |      130 | 4,313 |             3,413 |      125 |    261 | 193,116 |
 
 Every taxon has a family match.
 
-A further 12,187 values were read from the sources but excluded during the build and are not counted above: missing unit conversion (10,393); value out of allowable range (1,619); observation excluded in metadata (169); unsupported trait value (6).
+A further 12,188 values were read from the sources but excluded during the build and are not counted above: missing unit conversion (10,393); value out of allowable range (1,620); observation excluded in metadata (169); unsupported trait value (6).
 
 ## Flora progress
 
-Family treatments ingested so far. A treatment is one family in one flora, so a family in both floras counts twice. 70 of 156 distinct families are ingested.
+Family treatments ingested so far. A treatment is one family in one flora, so a family in both floras counts twice. 102 of 156 distinct families are ingested.
 
 | Flora | Family treatments | Ingested | Done (%) |
 |:---|---:|---:|---:|
 | Flora of Peninsular Malaysia: ferns and lycophytes | 27 | 8 | 30 |
 | Flora of Peninsular Malaysia: seed plants | 86 | 26 | 30 |
-| Tree Flora of Sabah and Sarawak | 78 | 43 | 55 |
-| All | 191 | 77 | 40 |
+| Tree Flora of Sabah and Sarawak | 78 | 78 | 100 |
+| All | 191 | 112 | 59 |
 
 ## Overlap between flora and field data
 
-- **396** taxa have both flora and field-measured data (54% of field-measured taxa, 11% of flora taxa).
-- **56** taxon × trait combinations have values from both sources, so flora and field values can be compared directly.
+- **400** taxa have both flora and field-measured data (54% of field-measured taxa, 10% of flora taxa).
+- **55** taxon × trait combinations have values from both sources, so flora and field values can be compared directly.
 - For taxa in both, the median taxon has 30 flora traits and 12 field-measured traits.
 
 Families with the most taxa in both:
@@ -51,57 +51,57 @@ Families with the most taxa in both:
 
 ## Coverage by family
 
-The 20 families with the most taxa, of 98. *Taxon × trait* counts the combinations with at least one value. *Fill* is that count as a share of taxa × traits recorded for the family.
+The 20 families with the most taxa, of 125. *Taxon × trait* counts the combinations with at least one value. *Fill* is that count as a share of taxa × traits recorded for the family.
 
 | Family           | Taxa | Flora taxa | Field taxa | Traits | Taxon × trait |  Rows | Fill (%) |
 |:-----------------|-----:|-----------:|-----------:|-------:|--------------:|------:|---------:|
-| Dipterocarpaceae |  290 |        277 |         69 |    105 |          8756 | 24077 |       29 |
-| Myrtaceae        |  218 |        213 |         35 |    106 |          6111 |  8102 |       26 |
+| Dipterocarpaceae |  290 |        277 |         69 |    105 |          8610 | 23935 |       28 |
+| Myrtaceae        |  218 |        213 |         35 |    106 |          6266 |  8259 |       27 |
 | Annonaceae       |  206 |        195 |         49 |     85 |          4463 |  6992 |       25 |
 | Lamiaceae        |  185 |        185 |          4 |    141 |          6144 |  9646 |       24 |
 | Moraceae         |  179 |        175 |         16 |     88 |          3507 |  4742 |       22 |
-| Apocynaceae      |  173 |        173 |          6 |    127 |          5864 |  9593 |       27 |
-| Myristicaceae    |  168 |        166 |         20 |     93 |          5284 |  9858 |       34 |
-| Meliaceae        |  148 |        142 |         43 |     97 |          4497 |  6911 |       31 |
+| Apocynaceae      |  173 |        173 |          6 |    127 |          5873 |  9604 |       27 |
+| Myristicaceae    |  168 |        166 |         20 |     93 |          5278 |  9852 |       34 |
+| Meliaceae        |  148 |        142 |         43 |     97 |          4551 |  6970 |       32 |
 | Polypodiaceae    |  145 |        145 |          0 |     39 |          2066 |  3305 |       37 |
-| Sapotaceae       |  131 |        130 |         14 |    106 |          4984 |  6732 |       36 |
-| Ebenaceae        |  118 |        117 |         29 |     88 |          4249 |  7594 |       41 |
-| Anacardiaceae    |  118 |        116 |         17 |     96 |          2857 |  3668 |       25 |
+| Sapotaceae       |  131 |        130 |         14 |    106 |          4985 |  6734 |       36 |
+| Ebenaceae        |  118 |        117 |         29 |     88 |          4216 |  7559 |       41 |
+| Anacardiaceae    |  118 |        116 |         17 |     96 |          2850 |  3662 |       25 |
 | Asteraceae       |  116 |        116 |          0 |     81 |          2807 |  3894 |       30 |
-| Fagaceae         |  112 |        105 |         22 |     91 |          3707 |  5693 |       36 |
+| Fagaceae         |  112 |        105 |         22 |     91 |          3688 |  5674 |       36 |
 | Convolvulaceae   |  106 |        105 |          1 |    113 |          3916 |  5033 |       33 |
-| Sapindaceae      |   87 |         84 |         18 |     96 |          2454 |  3819 |       29 |
-| Malvaceae        |   78 |         63 |         24 |    109 |          2025 |  3080 |       24 |
-| Burseraceae      |   70 |         68 |         15 |     94 |          1791 |  2595 |       27 |
-| Rutaceae         |   66 |         66 |          5 |     93 |          1492 |  2012 |       24 |
-| Fabaceae         |   65 |         54 |         25 |     96 |          1736 |  3151 |       28 |
+| Malvaceae        |   93 |         78 |         24 |    140 |          2352 |  3463 |       18 |
+| Sapindaceae      |   90 |         87 |         18 |    117 |          2497 |  3875 |       24 |
+| Burseraceae      |   70 |         68 |         15 |     94 |          1848 |  2653 |       28 |
+| Rutaceae         |   66 |         66 |          5 |     93 |          1493 |  2013 |       24 |
+| Fabaceae         |   65 |         54 |         25 |     96 |          1732 |  3143 |       28 |
 
 ## Traits with the most taxa
 
-The 20 traits with the most taxa, of 251.
+The 20 traits with the most taxa, of 261.
 
 | Trait                        | Taxa | Flora taxa | Field taxa | Families | Datasets |
 |:-----------------------------|-----:|-----------:|-----------:|---------:|---------:|
-| `plant_growth_form`          | 3648 |       3648 |          0 |       70 |       77 |
-| `leaf_shape`                 | 3039 |       3039 |          0 |       65 |       74 |
-| `leaf_base_shape`            | 2864 |       2864 |          0 |       64 |       71 |
-| `leaf_length`                | 2776 |       2776 |          0 |       64 |       74 |
-| `petiole_length`             | 2750 |       2750 |          0 |       62 |       71 |
-| `leaf_apex_shape`            | 2706 |       2706 |          0 |       65 |       75 |
-| `leaf_compoundness`          | 2683 |       2683 |          0 |       63 |       68 |
-| `leaf_width`                 | 2622 |       2622 |          0 |       62 |       70 |
-| `inflorescence_type`         | 2497 |       2497 |          0 |       61 |       65 |
-| `plant_height`               | 2474 |       2411 |        106 |       72 |       69 |
-| `fruit_type`                 | 2412 |       2412 |          0 |       60 |       63 |
-| `fruit_width`                | 2084 |       2084 |          0 |       58 |       64 |
-| `flower_structural_sex_type` | 1999 |       1999 |          0 |       54 |       57 |
-| `fruit_length`               | 1932 |       1932 |          0 |       57 |       64 |
-| `leaf_margin`                | 1927 |       1927 |          0 |       60 |       68 |
-| `leaf_hairs_adult_leaves`    | 1827 |       1827 |          0 |       56 |       66 |
-| `leaf_phyllotaxis`           | 1763 |       1763 |          0 |       55 |       61 |
-| `inflorescence_length`       | 1661 |       1661 |          0 |       51 |       57 |
-| `flower_perianth_symmetry`   | 1626 |       1626 |          0 |       49 |       51 |
-| `flower_ovary_position`      | 1623 |       1623 |          0 |       52 |       55 |
+| `plant_growth_form`          | 3879 |       3879 |          0 |      102 |      112 |
+| `leaf_shape`                 | 3161 |       3161 |          0 |       95 |      109 |
+| `leaf_base_shape`            | 2975 |       2975 |          0 |       92 |      103 |
+| `leaf_length`                | 2869 |       2869 |          0 |       91 |      105 |
+| `petiole_length`             | 2858 |       2858 |          0 |       90 |      104 |
+| `leaf_compoundness`          | 2855 |       2855 |          0 |       94 |      103 |
+| `leaf_apex_shape`            | 2808 |       2808 |          0 |       94 |      108 |
+| `leaf_width`                 | 2707 |       2707 |          0 |       87 |       99 |
+| `inflorescence_type`         | 2675 |       2675 |          0 |       92 |       99 |
+| `plant_height`               | 2589 |       2526 |        106 |      100 |      103 |
+| `fruit_type`                 | 2550 |       2550 |          0 |       90 |       97 |
+| `fruit_width`                | 2179 |       2179 |          0 |       85 |       95 |
+| `flower_structural_sex_type` | 2141 |       2141 |          0 |       82 |       89 |
+| `leaf_margin`                | 2068 |       2068 |          0 |       87 |      100 |
+| `fruit_length`               | 2014 |       2014 |          0 |       82 |       93 |
+| `leaf_hairs_adult_leaves`    | 1932 |       1932 |          0 |       79 |       93 |
+| `leaf_phyllotaxis`           | 1846 |       1846 |          0 |       76 |       84 |
+| `inflorescence_length`       | 1738 |       1738 |          0 |       73 |       81 |
+| `flower_ovary_position`      | 1715 |       1715 |          0 |       81 |       85 |
+| `flower_perianth_symmetry`   | 1706 |       1706 |          0 |       69 |       75 |
 
 The 10 traits with the most field-measured taxa:
 
@@ -113,7 +113,7 @@ The 10 traits with the most field-measured taxa:
 | `leaf_P_per_dry_mass`     |        384 |          0 |        4 |
 | `leaf_N_per_dry_mass`     |        383 |          0 |        6 |
 | `leaf_thickness`          |        380 |          0 |        4 |
-| `wood_density`            |        363 |          4 |        8 |
+| `wood_density`            |        363 |          1 |        6 |
 | `leaf_dry_mass`           |        352 |          0 |        2 |
 | `leaf_Ca_per_dry_mass`    |        297 |          0 |        3 |
 | `leaf_K_per_dry_mass`     |        297 |          0 |        3 |
@@ -128,8 +128,8 @@ Treatments not yet extracted, with an expected gain of 3 or more:
 |:---------------------|------:|:-------------|--------------:|----------------:|
 | FPM Meliaceae (2013) |   244 | born_digital |             4 |             1.6 |
 
-- **Calibration:** in the treatments already extracted, 305 of 318 field taxa matched by family and region (96%) have flora data.
-- **277** field-measured taxa with no flora data fall in no FPM or TFSS treatment.
+- **Calibration:** in the treatments already extracted, 307 of 320 field taxa matched by family and region (96%) have flora data.
+- **275** field-measured taxa with no flora data fall in no FPM or TFSS treatment.
 
 Expected and actual gain of each wave ranked in advance. Both count field taxa with no flora data from datasets outside the wave. *Expected* counts those matched to the treatment by family and region. *Actual* counts those that now have flora data from the dataset, in any region. Datasets in one wave can share taxa.
 
@@ -164,7 +164,7 @@ Expected and actual gain of each wave ranked in advance. Both count field taxa w
 | 5 | Bojo_1995 | TFSS Sonneratiaceae (1995) | 1 | 1 |
 | 5 | Schirarend_1995 | TFSS Rhamnaceae (1995) | 1 | 1 |
 | 5 | Kulip_1995 | TFSS Simaroubaceae (1995) | 1 | 2 |
-| 5 | SyahidaEmiza_2013_2 | FPM Opiliaceae (2013) | 1 | 1 |
+| 5 | SyahidaEmiza_2013_2 | FPM Opiliaceae (2013) | 0 | 0 |
 | 6 | Yii_1996 | TFSS Lythraceae (1996) | 0 | 0 |
 | 6 | Latiff_1996 | TFSS Nyctaginaceae (1996) | 0 | 0 |
 | 6 | Haron_1996 | TFSS Caprifoliaceae (1996) | 0 | 0 |
